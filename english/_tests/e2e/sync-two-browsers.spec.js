@@ -10,8 +10,8 @@ import { fileURLToPath } from 'node:url';
 import { FAKE_TTS, trackErrors, openLab, readData, solveExercises } from './helpers.js';
 import { createFakeServer, attach, CODE } from './fake-supabase.js';
 
-const DIAG = readFileSync(join(dirname(fileURLToPath(import.meta.url)), '..', '..', '_docs', 'diagnostico-sincronizacion.js'), 'utf8')
-  .replace('setTimeout(r, 60000)', 'setTimeout(r, 3000)');                 /* 3 s watch window in tests */
+const DIAG_SRC = readFileSync(join(dirname(fileURLToPath(import.meta.url)), '..', '..', '_docs', 'diagnostico-sincronizacion.js'), 'utf8');
+const DIAG = DIAG_SRC.replace('setTimeout(r, 60000)', 'setTimeout(r, 3000)');      /* 3 s watch window in tests */
 const EMAIL = 'learner@example.test';
 
 async function browserCtx(browser, server, storageState) {
@@ -47,12 +47,12 @@ const serverRev = async (server) => {
   const r = await server.db.query('select s.rev from efl_learner_state s join auth.users u on u.id = s.user_id where u.email = $1', [EMAIL]);
   return r.rows[0] ? Number(r.rows[0].rev) : null;
 };
-const diag = (page) => page.evaluate(async (src) => {
+const diag = (page, src = DIAG) => page.evaluate(async (src) => {
   const logs = [];
   const orig = console.log; console.log = (m) => logs.push(m);
   try { await (0, eval)(src); } finally { console.log = orig; }
   return { report: JSON.parse(logs[logs.length - 1]), raw: logs.join('\n') };
-}, DIAG);
+}, src);
 const waitSynced = (page) => expect.poll(async () => page.evaluate(() => {
   const m = JSON.parse(localStorage.getItem(`efl-sync:${window.__efl.ctx.profileId}`) || '{}');
   return window.__efl.ctx.account.status === 'synced' && m.dirty === false;
@@ -80,6 +80,13 @@ test('Chrome → Edge → Chrome: same progress, changes flow both ways, reload/
   /* the diagnostic never prints emails, links or tokens */
   for (const r of [c.raw, e.raw]) { expect(r).not.toMatch(/@|access_token|refresh_token|eyJ|token_hash|\/auth\/v1/); }
   expect(c.report.escriturasEn60s).toBe(0);                                /* idle: no writes */
+  /* idle: start and end of the measurement agree */
+  for (const r of [c.report, e.report]) {
+    expect(r.cambioDuranteLaMedicion).toBe(false);
+    expect(r.inicio.huella).toBe(r.huella);
+    expect(r.inicio.revision).toBe(r.revision);
+    expect(r.vista).toBe('account');
+  }
 
   /* activity 1 in Chrome → reaches Edge when Edge's tab gets focus back */
   const rev0 = await serverRev(server);
@@ -145,5 +152,37 @@ test('focus pulls are rate-limited (no repetitive requests)', async ({ browser }
     return n;
   });
   expect(loads).toBe(1);
+  await a.context.close();
+});
+
+test('the diagnostic reports start AND end values when something changes during the measurement', async ({ browser }) => {
+  const server = await createFakeServer();
+  const a = await browserCtx(browser, server);
+  await signIn(a.page);
+  /* the simulated backend replaces supabase-js (no HTTP), so the network
+     counter is exercised with real requests to the same endpoint paths */
+  await a.page.route('**/rest/v1/**', (route) => route.fulfill({ status: 200, contentType: 'application/json', body: '{}' }));
+  const rev0 = await serverRev(server);
+  const long = DIAG_SRC.replace('setTimeout(r, 60000)', 'setTimeout(r, 8000)');
+  const running = diag(a.page, long);
+  await a.page.waitForTimeout(1000);
+  /* 1.5 practice minutes arrive while the diagnostic is watching */
+  await a.page.evaluate(async () => {
+    const { addPracticeMinutes } = await import(new URL('app/core/store.js', document.baseURI).href);
+    window.__efl.store.update((s) => addPracticeMinutes(s, 1.5));
+    const u = (p) => fetch(new URL(p, location.origin)).catch(() => {});
+    await u('/rest/v1/rpc/efl_save_state'); await u('/rest/v1/rpc/efl_save_state');
+    await u('/rest/v1/efl_learner_state?select=state'); await u('/rest/v1/other_table');
+  });
+  const { report: r, raw } = await running;
+  expect(await serverRev(server)).toBe(rev0 + 1);                          /* exactly one real write */
+  expect(r.cambioDuranteLaMedicion).toBe(true);
+  expect(r.inicio.huella).not.toBe(r.huella);
+  expect(r.revision).toBe(r.inicio.revision + 1);
+  expect(r.minutosExactos).toBeCloseTo(r.inicio.minutosExactos + 1.5, 2);
+  expect(r.minutosHoy).toBeCloseTo(r.inicio.minutosHoy + 1.5, 2);
+  expect(r.escriturasEn60s).toBe(2);                                       /* counter: writes vs reads vs others */
+  expect(r.lecturasEn60s).toBe(1);
+  expect(raw).not.toMatch(/@|access_token|refresh_token|eyJ|token_hash|\/auth\/v1/);
   await a.context.close();
 });

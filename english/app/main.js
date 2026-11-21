@@ -101,7 +101,9 @@ async function boot(container) {
     return;
   }
 
-  const NON_STUDY_VIEWS = new Set(['account', 'settings']);
+  /* screens where the learner browses or manages, not studies: time there
+     is not practice (dashboard, progress, account, settings) */
+  const NON_STUDY_VIEWS = new Set(['dashboard', 'progress', 'account', 'settings']);
   const timer = new PracticeTimer((minutes) => {
     store.update((s) => {
       addPracticeMinutes(s, minutes);
