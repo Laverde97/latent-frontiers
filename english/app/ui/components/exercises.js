@@ -9,9 +9,9 @@
    (listen & choose), order (build the sentence).
    ========================================================================= */
 
-import { h, add, clear, announce, nextId, pick } from '../dom.js';
+import { h, add, clear, announce, nextId, pick, pct } from '../dom.js';
 import { t, getLang } from '../../i18n.js';
-import { answersMatch } from '../../core/scoring.js';
+import { answersMatch, compareAttempt } from '../../core/scoring.js';
 import { listenButtons } from './audio.js';
 import { speak, ttsSupported } from '../../audio/tts.js';
 
@@ -29,7 +29,10 @@ function explain(ex, ctx) {
 }
 
 /* Generic shell: renders an exercise, handles attempts, calls done(). */
-export function renderExercise(ex, ctx, done) {
+/* round: 0 for the first presentation (same order as always), 1, 2… for
+   each «Repeat activity», which reshuffles the options. */
+export function renderExercise(ex, ctx, done, { round = 0 } = {}) {
+  const seed = (base) => (round ? `${base}:${round}` : base);
   const box = h('fieldset', { class: 'efl-ex', 'data-ex': ex.id });
   const legendId = nextId('lg');
   box.append(h('legend', { id: legendId, class: 'efl-ex__prompt' }, ex.prompt ? h('span', { lang: 'en' }, ex.prompt) : t(`ex.prompt.${ex.type}`)));
@@ -73,7 +76,7 @@ export function renderExercise(ex, ctx, done) {
       const opts = h('div', { class: 'efl-opts', role: 'group', 'aria-labelledby': legendId });
       /* options are shuffled (deterministically) so the key is never
          simply "the first one"; 2-option yes/no items keep their order */
-      const order = ex.options.length > 2 ? shuffle(ex.options.map((o, i) => i), `${ex.id}:${ex.prompt}`) : ex.options.map((o, i) => i);
+      const order = ex.options.length > 2 ? shuffle(ex.options.map((o, i) => i), seed(`${ex.id}:${ex.prompt}`)) : ex.options.map((o, i) => i);
       let correctBtn = null;
       order.forEach((i) => {
         const b = h('button', { type: 'button', class: 'efl-opt', lang: 'en' }, ex.options[i]);
@@ -135,7 +138,7 @@ export function renderExercise(ex, ctx, done) {
       const chosen = [];
       const line = h('p', { class: 'efl-order__line', lang: 'en', 'aria-live': 'polite' });
       const bank = h('div', { class: 'efl-opts', role: 'group', 'aria-label': t('ex.wordBank') });
-      const words = shuffle(ex.words.map((w, i) => ({ w, i })), ex.id);
+      const words = shuffle(ex.words.map((w, i) => ({ w, i })), seed(ex.id));
       const redraw = () => { line.textContent = chosen.map((c) => c.w).join(' ') || '…'; };
       words.forEach((item) => {
         const b = h('button', { type: 'button', class: 'efl-chip', lang: 'en' }, item.w);
@@ -174,26 +177,87 @@ export function shuffle(arr, seedStr) {
   return a;
 }
 
-/* A list of exercises; onComplete({score, max, results}) once all done. */
-export function exerciseSet(exercises, ctx, onComplete) {
+/* A list of exercises; onComplete({score, max, results}) once all done.
+   opts:
+     history()        → the activity entry it is saved to (attempts, best,
+                        history…), read before and after each attempt
+     shuffleQuestions  reorder the questions on repeats (only for sets with
+                        no sequence: vocabulary, grammar, retrieval,
+                        dictation, minimal pairs)
+     repeatable        show «Repeat activity» once done (default true) */
+export function exerciseSet(exercises, ctx, onComplete, { history = null, shuffleQuestions = false, repeatable = true } = {}) {
   const wrap = h('div', { class: 'efl-exset' });
-  const results = new Map();
-  const summary = h('div', { class: 'efl-exset__summary', 'aria-live': 'polite' });
-  exercises.forEach((ex, i) => {
-    const el = renderExercise(ex, ctx, (r) => {
-      results.set(ex.id, r);
-      if (results.size === exercises.length) {
-        const score = [...results.values()].reduce((s, x) => s + x.score, 0);
-        clear(summary);
-        summary.append(h('p', { class: 'efl-score' }, t('ex.setScore', { score, max: exercises.length })));
-        onComplete({ score, max: exercises.length, results: [...results.values()] });
-      }
+  const build = (round) => {
+    clear(wrap);
+    const results = new Map();
+    const summary = h('div', { class: 'efl-exset__summary', 'aria-live': 'polite' });
+    const list = shuffleQuestions && round > 0 ? shuffle(exercises, `set:${round}:${exercises.map((e) => e.id).join('|')}`) : exercises;
+    list.forEach((ex, i) => {
+      const el = renderExercise(ex, ctx, (r) => {
+        results.set(ex.id, r);
+        if (results.size === exercises.length) {
+          const score = [...results.values()].reduce((s, x) => s + x.score, 0);
+          const prev = history ? snapshotEntry(history()) : null;
+          onComplete({ score, max: exercises.length, results: [...results.values()] });
+          clear(summary);
+          const kind = compareAttempt(prev, score / exercises.length);
+          const wrong = list.map((x, k) => ({ x, k })).filter(({ x }) => results.get(x.id) && !results.get(x.id).correct).map(({ k }) => String(k + 1));
+          add(summary,
+            h('p', { class: 'efl-score' }, t('ex.setScore', { score, max: exercises.length })),
+            history ? h('p', { class: kind === 'lower' ? 'efl-warn' : 'efl-ok', 'data-testid': 'attempt-compare', 'data-kind': kind }, t(`rep.cmp.${kind}`)) : null,
+            wrong.length ? h('p', { class: 'efl-small' }, t('rep.toReview', { items: wrong.join(', ') })) : null,
+            history ? attemptHistory(history(), ctx) : null,
+            repeatable ? repeatButton(() => build(round + 1)) : null);
+        }
+      }, { round });
+      el.querySelector('legend').prepend(h('span', { class: 'efl-ex__num' }, `${i + 1}. `));
+      wrap.append(el);
     });
-    el.querySelector('legend').prepend(h('span', { class: 'efl-ex__num' }, `${i + 1}. `));
-    wrap.append(el);
-  });
-  wrap.append(summary);
+    wrap.append(summary);
+    if (round > 0) {
+      announce(t('rep.newRound'));
+      const first = wrap.querySelector('.efl-ex button:not([disabled]), .efl-ex input');
+      if (first) { first.focus(); }
+    }
+  };
+  build(0);
   return wrap;
+}
+
+function snapshotEntry(e) {
+  return e ? { attempts: e.attempts, best: e.best, ratio: e.ratio } : null;
+}
+
+/* «Repeat activity» button (shared by exercise sets, rubrics, writing) */
+export function repeatButton(onRepeat) {
+  const b = h('button', { type: 'button', class: 'efl-btn efl-btn--repeat', 'data-testid': 'repeat-activity', 'aria-label': t('rep.repeatAria') }, '↻ ', t('rep.repeat'));
+  b.addEventListener('click', onRepeat);
+  return b;
+}
+
+/* Best · last · attempts, plus an expandable list of attempts with dates.
+   Older (pre-history) attempts are counted, not invented. */
+export function attemptHistory(entry, ctx) {
+  if (!entry || !(entry.attempts > 0)) { return null; }
+  const fmt = (r) => (r == null ? t('rep.noScore') : pct(r));
+  const hist = (entry.history || []).slice().reverse();
+  const older = Math.max(0, (entry.attempts || 0) - hist.length);
+  const locale = ctx && ctx.lang ? (ctx.lang() === 'es' ? 'es' : 'en') : undefined;
+  return h('div', { class: 'efl-attempts', 'data-testid': 'attempt-history' },
+    h('p', { class: 'efl-small' },
+      h('strong', null, t('rep.best')), ` ${fmt(entry.best)} · `,
+      h('strong', null, t('rep.last')), ` ${fmt(entry.ratio)} · `,
+      h('span', { 'data-testid': 'attempt-count' }, t('rep.attempts', { n: entry.attempts }))),
+    hist.length || older ? h('details', { class: 'efl-attempts__more' },
+      h('summary', null, t('rep.history')),
+      hist.length ? h('table', { class: 'efl-table efl-table--compact' },
+        h('caption', { class: 'efl-sr' }, t('rep.historyCaption')),
+        h('thead', null, h('tr', null, h('th', { scope: 'col' }, '#'), h('th', { scope: 'col' }, t('rep.when')), h('th', { scope: 'col' }, t('rep.result')))),
+        h('tbody', null, hist.map((x, i) => h('tr', null,
+          h('td', null, String(entry.attempts - i)),
+          h('td', null, new Date(x.at).toLocaleString(locale, { dateStyle: 'medium', timeStyle: 'short' })),
+          h('td', null, fmt(x.ratio)))))) : null,
+      older ? h('p', { class: 'efl-small efl-muted' }, t('rep.legacy', { n: older })) : null) : null);
 }
 
 export { getLang };

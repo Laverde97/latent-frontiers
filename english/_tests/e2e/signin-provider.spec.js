@@ -6,7 +6,7 @@
    as what it is — a rejection is never presented as "sent". */
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-import { FAKE_TTS, trackErrors, openLab } from './helpers.js';
+import { FAKE_TTS, trackErrors, openLab, progress } from './helpers.js';
 
 const PROJECT = 'https://e2e-test.supabase.co';
 
@@ -277,7 +277,7 @@ test('guest mode works for anyone: after declining the age confirmation, lessons
   await page.evaluate(() => window.__efl.store.update((s) => { s.practice['2026-11-21'] = 5; }));
   await page.reload();
   await expect(page.locator('#efl-app')).toHaveAttribute('data-ready', 'true');
-  const practice = await page.evaluate(() => JSON.parse(localStorage.getItem('efl-progress')).practice);
+  const practice = await (await progress(page)).practice;
   expect(practice['2026-11-21']).toBe(5);
   expect(otp).toHaveLength(0);
   expect(other).toEqual([]);

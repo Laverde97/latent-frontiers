@@ -9,6 +9,7 @@
 import { h, clear, setLiveRegion, announce } from './ui/dom.js';
 import { t, getLang, onLangChange, missingKeys } from './i18n.js';
 import { Store, addPracticeMinutes, safeLocalStorage } from './core/store.js';
+import { mergeStates } from './core/sync.js';
 import { ProfileRegistry, profileStorageKey } from './core/profiles.js';
 import { AuthService } from './account/auth.js';
 import { AccountController } from './account/controller.js';
@@ -79,7 +80,13 @@ async function boot(container) {
   /* local profile (guest mode): each profile has its own storage key */
   const ls = safeLocalStorage();
   const profiles = new ProfileRegistry(ls.storage);
-  const store = new Store(ls.storage, profileStorageKey(profiles.activeId()));
+  /* several tabs of the same profile cooperate: every write is read →
+     merge → write under a Web Lock, and other tabs' writes are merged in */
+  const store = new Store(ls.storage, profileStorageKey(profiles.activeId()), {
+    merge: mergeStates,
+    locks: (typeof navigator !== 'undefined' && navigator.locks) || null
+  });
+  if (ls.persistent) { store.listenToOtherTabs(window); }
   store.persistent = ls.persistent;
   configureTTS({ voiceURI: store.state.settings.voiceURI, rate: store.state.settings.rate });
 
@@ -113,7 +120,7 @@ async function boot(container) {
   ttsHooks.onStart = () => timer.hold();
   ttsHooks.onEnd = () => timer.release();
   let unloading = false;
-  window.addEventListener('pagehide', () => { unloading = true; timer.flush(); });
+  window.addEventListener('pagehide', () => { unloading = true; timer.flush(); store.flushNow(); });
   window.addEventListener('beforeunload', () => { unloading = true; });
 
   let route = readRoute();

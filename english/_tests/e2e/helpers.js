@@ -202,3 +202,10 @@ export async function completeLesson(page, lessonId) {
   await expect(page.locator('[data-testid="lesson-complete"]')).toBeVisible();
   return L;
 }
+
+/* the stored progress document, after the app finished writing it (with
+   multi-tab locking the write lands a few milliseconds after the change) */
+export const progress = (page) => page.evaluate(async () => {
+  if (window.__efl && window.__efl.store.flushed) { await window.__efl.store.flushed(); }
+  return JSON.parse(localStorage.getItem('efl-progress'));
+});

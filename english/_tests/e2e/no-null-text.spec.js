@@ -131,6 +131,7 @@ for (const es of [true, false]) {
     /* existing recordings: reload; progress and stored recordings are kept */
     const before = await page.evaluate(async () => {
       const db = await import(new URL('app/audio/recording-db.js', document.baseURI).href);
+      await window.__efl.store.flushed();
       const p = JSON.parse(localStorage.getItem('efl-progress'));
       return { recordings: await db.countRecordings(), attempts: Object.values(p.lessons.studio.activities).reduce((n, a) => n + a.attempts, 0), evidence: p.evidence.length };
     });
@@ -140,6 +141,7 @@ for (const es of [true, false]) {
     await check('recargada');
     const after = await page.evaluate(async () => {
       const db = await import(new URL('app/audio/recording-db.js', document.baseURI).href);
+      await window.__efl.store.flushed();
       const p = JSON.parse(localStorage.getItem('efl-progress'));
       return { recordings: await db.countRecordings(), attempts: Object.values(p.lessons.studio.activities).reduce((n, a) => n + a.attempts, 0), evidence: p.evidence.length };
     });

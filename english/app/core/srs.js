@@ -78,3 +78,10 @@ export function dueItems(srs, candidateIds, now = new Date(), limit = 20) {
 export function countDue(srs, now = new Date()) {
   return Object.values(srs).filter((c) => isDue(c, now)).length;
 }
+
+/* On a REPEAT of an activity a card is reviewed only if it is due or was
+   answered wrongly: practising again right away must not push its interval
+   forward. (The first attempt always reviews.) */
+export function reviewOnRepeat(card, correct, now = new Date()) {
+  return !card || !correct || isDue(card, now);
+}

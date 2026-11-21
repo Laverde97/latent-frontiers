@@ -63,7 +63,31 @@ english/
 
 ## Estado y migraciones
 
-`STATE_VERSION = 2`. Cada documento lleva `version`; `migrate()` aplica pasos `N → N+1` (`MIGRATIONS` en `store.js`). Para cambiar el formato: sube `STATE_VERSION`, añade el paso de migración y una prueba en `_tests/unit/core.test.js`. Si los datos no se pueden leer, se guarda una copia en `efl-progress-corrupt-<timestamp>` y se empieza de cero con un aviso.
+`STATE_VERSION = 3`. Cada documento lleva `version`; `migrate()` aplica pasos `N → N+1` (`MIGRATIONS` en `store.js`). Para cambiar el formato: sube `STATE_VERSION`, añade el paso de migración y una prueba en `_tests/unit/core.test.js`. Si los datos no se pueden leer, se guarda una copia en `efl-progress-corrupt-<timestamp>` y se empieza de cero con un aviso.
+
+### Repetición de actividades (v3)
+
+- **Por actividad:**
+  - `attempts`: el total;
+  - `counts: { [escritor]: n }`: un contador que solo crece;
+  - `history`: los últimos 50 intentos, cada uno con su `id` UUID;
+  - `best`: la mejor nota de todas;
+  - `score`, `ratio` y `lastAt`: el último intento.
+- **Escritor:** es un UUID nuevo en cada carga de página (`core/writer.js`), solo en memoria. Dos pestañas, aunque una esté duplicada, nunca lo comparten.
+- **Al combinar** dispositivos o pestañas (`mergeStates`):
+  - `counts`: el máximo por escritor;
+  - total = suma;
+  - `history`: unión por `id`.
+
+  El total es exacto aunque haya más de 50 intentos o se trabaje sin conexión.
+- **v2 → v3:** los intentos previos pasan a `counts.legacy` y no se inventa historial. Las evaluaciones semanales conservan `first` (resultado oficial), `best` y `counts`.
+- **Versiones antiguas:** `migrate()` rechaza una versión futura, así que un cliente antiguo no puede combinar ni sobrescribir un documento v3 (el motor de sincronización lee y combina antes de guardar).
+- **Pestañas del mismo perfil:** `Store` con `merge` hace leer → combinar → escribir dentro de un Web Lock (`navigator.locks`) y combina los eventos `storage` de las demás pestañas. Si a una pestaña le falta algo, lo reescribe.
+  - `replace()` (importar, usar la copia de la cuenta, reiniciar) cambia la época (`efl-epoch:<clave>`): las demás pestañas adoptan el estado nuevo en lugar de resucitar datos.
+- **Límites conocidos:**
+  - sin Web Locks, la secuencia no es atómica entre pestañas, y la reparación depende del evento `storage`;
+  - si una pestaña se cierra a la fuerza en los milisegundos entre registrar un intento y escribirlo, ese intento puede perderse. En `pagehide` se intenta un último guardado síncrono.
+  - Ver `_tests/e2e/repeat-tabs.spec.js` para las mediciones.
 
 ## Idioma
 

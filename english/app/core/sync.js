@@ -5,13 +5,19 @@
    idempotent (merge(x, x) == x; merging the same remote twice changes
    nothing). Rules per field:
      lessons/activities  union; for the same activity the most recent
-                          result (lastAt) wins, attempts = max, best = max
+                          result (lastAt) wins, best = max; counts: max
+                          per writer (grow-only counter) and attempts =
+                          their sum; history: union by attempt id, newest
+                          HISTORY_MAX kept
      lesson status        completed if completed anywhere (earliest date)
-     evidence             union (key: lesson|activity|at|source), by date
+     evidence             union (key: attempt id, or lesson|activity|at|
+                          source for entries older than v3), by date
      srs                  per card, the one with the most recent review
      practice minutes     max per day (summing would double-count on
                           repeated merges)
-     badges               earliest award; assessments/diagnostic: latest
+     badges               earliest award; diagnostic: latest
+     assessments          latest attempt wins; first = earliest (official),
+                          best = highest mean, counts as for activities
      settings             the current device's (they are preferences)
 
    SyncEngine pushes the local document with optimistic concurrency (rev)
@@ -19,17 +25,55 @@
    the engine is testable without a network.
    ========================================================================= */
 
-import { STATE_VERSION, validateState, migrate } from './store.js';
+import { STATE_VERSION, HISTORY_MAX, validateState, migrate, canonicalJSON, sumCounts } from './store.js';
+
+export { canonicalJSON };
 
 const t = (x) => (x ? new Date(x).getTime() : 0);
 const newer = (a, b, key) => (t(b && b[key]) > t(a && a[key]) ? b : a);
+
+function mergeCounts(a, b) {
+  const out = {};
+  for (const k of new Set([...Object.keys(a || {}), ...Object.keys(b || {})])) {
+    out[k] = Math.max((a && a[k]) || 0, (b && b[k]) || 0);
+  }
+  return out;
+}
+
+function mergeHistory(a, b) {
+  const byId = new Map();
+  for (const x of [...(a || []), ...(b || [])]) { if (x && !byId.has(x.id)) { byId.set(x.id, x); } }
+  return [...byId.values()].sort((x, y) => t(x.at) - t(y.at) || String(x.id).localeCompare(String(y.id))).slice(-HISTORY_MAX);
+}
 
 function mergeActivity(a, b) {
   if (!a) { return { ...b }; }
   if (!b) { return { ...a }; }
   const base = newer(a, b, 'lastAt');
   const bests = [a.best, b.best].filter((x) => x != null);
-  return { ...base, attempts: Math.max(a.attempts || 0, b.attempts || 0), best: bests.length ? Math.max(...bests) : base.best };
+  const out = { ...base, best: bests.length ? Math.max(...bests) : base.best };
+  if (a.counts || b.counts) {
+    out.counts = mergeCounts(a.counts, b.counts);
+    out.attempts = sumCounts(out.counts);
+  } else {
+    out.attempts = Math.max(a.attempts || 0, b.attempts || 0);
+  }
+  if (a.history || b.history) { out.history = mergeHistory(a.history, b.history); }
+  return out;
+}
+
+function mergeAssessment(a, b) {
+  if (!a || !b) { return a || b; }
+  const base = newer(a, b, 'at');
+  const firsts = [a.first, b.first].filter(Boolean);
+  const first = firsts.length ? firsts.reduce((x, y) => (t(y.at) < t(x.at) ? y : x)) : base.first;
+  const bests = [a.best, b.best].filter(Boolean);
+  const best = bests.length ? bests.reduce((x, y) => ((y.mean ?? -1) > (x.mean ?? -1) || ((y.mean ?? -1) === (x.mean ?? -1) && t(y.at) < t(x.at)) ? y : x)) : base.best;
+  const out = { ...base };
+  if (first) { out.first = first; }
+  if (best) { out.best = best; }
+  if (a.counts || b.counts) { out.counts = mergeCounts(a.counts, b.counts); out.attempts = sumCounts(out.counts); }
+  return out;
 }
 
 function lastTouch(lesson) {
@@ -91,7 +135,7 @@ export function mergeStates(localIn, remoteIn) {
   }
   const seen = new Map();
   for (const e of [...remote.evidence, ...local.evidence]) {
-    const k = `${e.lessonId}|${e.activityId}|${e.at}|${e.source}`;
+    const k = e.aid || `${e.lessonId}|${e.activityId}|${e.at}|${e.source}`;
     if (!seen.has(k)) { seen.set(k, e); }
   }
   out.evidence = [...seen.values()].sort((x, y) => t(x.at) - t(y.at) || String(x.activityId).localeCompare(String(y.activityId))).slice(-2000);
@@ -107,7 +151,7 @@ export function mergeStates(localIn, remoteIn) {
     out.badges[id] = [local.badges[id], remote.badges[id]].filter(Boolean).sort()[0];
   }
   for (const id of new Set([...Object.keys(local.assessments), ...Object.keys(remote.assessments)])) {
-    out.assessments[id] = newer(local.assessments[id], remote.assessments[id], 'at') || local.assessments[id] || remote.assessments[id];
+    out.assessments[id] = mergeAssessment(local.assessments[id], remote.assessments[id]);
   }
   out.diagnostic = newer(local.diagnostic, remote.diagnostic, 'at') || local.diagnostic || remote.diagnostic || null;
   const errors = validateState(out);
@@ -137,14 +181,6 @@ export function summarize(s) {
    meta: persisted { userId, rev, lastSyncedAt, dirty } (per profile)      */
 /* JSON with sorted keys: PostgreSQL jsonb does not keep key order, so a
    plain JSON.stringify comparison would always report a difference. */
-export function canonicalJSON(v) {
-  if (Array.isArray(v)) { return `[${v.map(canonicalJSON).join(',')}]`; }
-  if (v && typeof v === 'object') {
-    return `{${Object.keys(v).sort().filter((k) => v[k] !== undefined).map((k) => `${JSON.stringify(k)}:${canonicalJSON(v[k])}`).join(',')}}`;
-  }
-  return JSON.stringify(v);
-}
-
 export class SyncEngine {
   constructor({ backend, store, readMeta, writeMeta, onStatus = () => {}, debounceMs = 2000, device = null }) {
     Object.assign(this, { backend, store, readMeta, writeMeta, onStatus, debounceMs, device });
@@ -173,7 +209,7 @@ export class SyncEngine {
 
   applyRemote(state) {
     this.applyingRemote = true;
-    try { this.store.replace(state); } finally { this.applyingRemote = false; }
+    try { this.store.replace(state, { force: false }); } finally { this.applyingRemote = false; }
   }
 
   /* Pull remote, merge if it moved on, push if we have local changes. */

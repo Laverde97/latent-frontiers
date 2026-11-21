@@ -154,9 +154,19 @@ export function runWritingChecks(text, checks) {
 /* ---- skill summaries ------------------------------------------------------
    Kept separate per source; the UI never blends auto and self scores. */
 export function skillSummary(evidence, recent = 20) {
+  /* one evidence per activity (its most recent attempt): repeating an
+     easy activity many times must not inflate a skill. The full log is
+     kept and shown elsewhere. */
+  const latest = new Map();
+  for (const e of evidence) {
+    const k = `${e.lessonId}|${e.activityId}|${e.source}`;
+    const p = latest.get(k);
+    if (!p || new Date(e.at).getTime() >= new Date(p.at).getTime()) { latest.set(k, e); }
+  }
+  const unique = [...latest.values()].sort((a, b) => new Date(a.at) - new Date(b.at));
   const out = {};
   for (const skill of SKILLS) {
-    const ev = evidence.filter((e) => e.skill === skill);
+    const ev = unique.filter((e) => e.skill === skill);
     const bySource = {};
     for (const src of ['auto', 'asr', 'self']) {
       const list = ev.filter((e) => e.source === src).slice(-recent);
@@ -167,6 +177,19 @@ export function skillSummary(evidence, recent = 20) {
     out[skill] = { ...bySource, pending: ev.filter((e) => e.source === 'pending').length, total: ev.length };
   }
   return out;
+}
+
+/* How this attempt compares with the learner's earlier ones.
+   prev: the activity entry BEFORE this attempt (or null). */
+export function compareAttempt(prev, ratio) {
+  if (!prev || !(prev.attempts > 0)) { return 'first'; }
+  if (ratio == null) { return 'noScore'; }
+  const eps = 1e-9;
+  if (prev.best == null || ratio > prev.best + eps) { return 'newBest'; }
+  if (Math.abs(ratio - prev.best) <= eps) { return 'equalBest'; }
+  if (prev.ratio != null && ratio > prev.ratio + eps) { return 'improved'; }
+  if (prev.ratio != null && ratio < prev.ratio - eps) { return 'lower'; }
+  return 'same';
 }
 
 /* Evidence-based level estimate. It only reports what the evidence

@@ -5,10 +5,10 @@ import { test, expect, chromium } from '@playwright/test';
 import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { FAKE_TTS, FAKE_ASR, trackErrors, openLab, recordFor, readData, solveExercises, completeLesson, setSiteLang } from './helpers.js';
+import { FAKE_TTS, FAKE_ASR, trackErrors, openLab, recordFor, readData, solveExercises, completeLesson, setSiteLang, progress } from './helpers.js';
 
 const BASE = 'http://127.0.0.1:4173/latent-frontiers/';
-const state = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('efl-progress')));
+const state = (page) => progress(page);
 
 test.describe('speaking & listening audit', () => {
   test.beforeEach(async ({ page }) => {

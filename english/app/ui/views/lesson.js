@@ -10,10 +10,10 @@
 import { h, add, clear, announce, pick, pct } from '../dom.js';
 import { t } from '../../i18n.js';
 import { listenButtons, segmentPlayerUI, repeatCard, syntheticNotice } from '../components/audio.js';
-import { exerciseSet } from '../components/exercises.js';
+import { exerciseSet, attemptHistory } from '../components/exercises.js';
 import { dialogueRunner, writingTask, speakingChallenge } from '../components/tasks.js';
-import { recordActivity, completeLesson, ensureLesson, awardBadge } from '../../core/store.js';
-import { newCard, review, qualityFromAttempt } from '../../core/srs.js';
+import { recordActivity, completeLesson, ensureLesson, awardBadge, recordAssessment } from '../../core/store.js';
+import { newCard, review, qualityFromAttempt, reviewOnRepeat } from '../../core/srs.js';
 import { recommend } from '../../core/recommender.js';
 
 const STEP_SKILL = {
@@ -56,7 +56,8 @@ export async function renderLesson(ctx, params) {
 
   const stepper = h('ol', { class: 'efl-stepper', 'aria-label': t('lesson.steps') });
   const stage = h('section', { class: 'efl-stage', 'aria-live': 'off' });
-  root.append(h('nav', { 'aria-label': t('lesson.steps') }, stepper), stage);
+  const resumeSlot = h('div');
+  root.append(h('nav', { 'aria-label': t('lesson.steps') }, stepper), resumeSlot, stage);
 
   const steps = lesson.steps;
   const drawStepper = (current) => {
@@ -64,8 +65,8 @@ export async function renderLesson(ctx, params) {
     steps.forEach((s, i) => {
       const a = rec().activities[s.id];
       const b = h('button', { type: 'button', class: `efl-stepper__btn${i === current ? ' is-current' : ''}${a ? ' is-done' : ''}`, 'aria-current': i === current ? 'step' : null, 'data-step': s.id },
-        h('span', { class: 'efl-stepper__n', 'aria-hidden': 'true' }, a ? '✓' : String(i + 1)),
-        h('span', null, t(`step.${s.type}`)),
+        h('span', { class: 'efl-stepper__n', 'aria-hidden': 'true' }, a ? `✓ ${i + 1}` : String(i + 1)),
+        h('span', null, h('span', { class: 'efl-sr' }, `${t('lesson.stepOf', { n: i + 1, total: steps.length })}: `), t(`step.${s.type}`)),
         h('span', { class: 'efl-sr' }, a ? ` (${t('lesson.done')})` : ''));
       b.addEventListener('click', () => show(i));
       stepper.append(h('li', null, b));
@@ -84,12 +85,16 @@ export async function renderLesson(ctx, params) {
     });
   };
 
-  const srsFromResults = (step, results) => {
+  /* spaced repetition: the first attempt reviews every card it touches; a
+     REPEAT only reviews cards that are due or answered wrongly, so practising
+     again right away cannot push intervals forward artificially */
+  const srsFromResults = (step, results, isRepeat = false) => {
     const byId = Object.fromEntries((step.exercises || []).map((e) => [e.id, e]));
     ctx.store.update((s) => {
       for (const r of results) {
         const ex = byId[r.id];
         if (ex && ex.vocab && ctx.data.vocab.has(ex.vocab)) {
+          if (isRepeat && !reviewOnRepeat(s.srs[ex.vocab], r.correct)) { continue; }
           const card = s.srs[ex.vocab] || newCard();
           s.srs[ex.vocab] = review(card, qualityFromAttempt({ correct: r.correct, attempts: r.attempts }));
         }
@@ -97,28 +102,34 @@ export async function renderLesson(ctx, params) {
     });
   };
 
-  const show = (i) => {
+  const show = (i, { resumed = false } = {}) => {
     drawStepper(i);
     clear(stage);
+    clear(resumeSlot);
+    if (resumed) { add(resumeSlot, resumeNotice(i)); }
     if (i >= steps.length) { stage.append(summary()); focusHeading(); return; }
     const step = steps[i];
     const prev = rec().activities[step.id];
     const next = h('button', { type: 'button', class: 'efl-btn efl-btn--primary', 'data-testid': 'next-step', disabled: !prev }, i === steps.length - 1 ? t('lesson.toSummary') : t('lesson.nextStep'), ' →');
     next.addEventListener('click', () => show(i + 1));
     const status = h('p', { class: 'efl-small', 'aria-live': 'polite' }, prev ? t('lesson.stepDonePrev', { score: describe(prev) }) : '');
+    const prevHistory = h('div', null, prev ? attemptHistory(prev, ctx) : null);
+    const back = i > 0 ? h('button', { type: 'button', class: 'efl-btn efl-btn--ghost', 'data-testid': 'prev-step', onclick: () => show(i - 1) }, '← ', t('lesson.prevStep')) : null;
     const onDone = (result) => {
       save(step, result);
       next.disabled = false;
       status.textContent = t('lesson.stepSaved');
+      clear(prevHistory);
       announce(t('lesson.stepSaved'));
       drawStepper(i);
     };
     add(stage,
+      h('p', { class: 'efl-eyebrow efl-stage__pos', 'data-testid': 'step-position' }, t('lesson.stepOf', { n: i + 1, total: steps.length })),
       h('h3', { class: 'efl-h3', tabindex: '-1' }, `${i + 1}. ${t(`step.${step.type}`)}: `, h('span', { lang: 'en' }, step.title)),
       step.intro ? h('p', null, pick(step.intro, 'en')) : null,
       step.intro && step.intro.es && es ? h('p', { class: 'efl-es', lang: 'es' }, step.intro.es) : null,
       renderStep(step, lesson, ctx, onDone, srsFromResults),
-      h('div', { class: 'efl-stage__foot' }, status, next)
+      h('div', { class: 'efl-stage__foot' }, h('div', null, status, prevHistory), h('div', { class: 'efl-row' }, back, next))
     );
     focusHeading();
   };
@@ -140,7 +151,7 @@ export async function renderLesson(ctx, params) {
         /* vocabulary enters spaced repetition as NEW cards (not "learned") */
         for (const id of lesson.vocabIds || []) { if (!s.srs[id]) { s.srs[id] = newCard(); } }
         if (lesson.kind === 'review') {
-          s.assessments[`week${lesson.week}`] = buildAssessment(s.lessons[lesson.id], lesson);
+          recordAssessment(s, `week${lesson.week}`, buildAssessment(s.lessons[lesson.id], lesson));
           awardBadge(s, `week${lesson.week}`);
         }
       }
@@ -186,8 +197,21 @@ export async function renderLesson(ctx, params) {
     return box;
   };
 
+  /* «You are continuing at step N»: the lesson reopens at the next pending
+     step, so say so and offer the finished steps for repetition */
+  function resumeNotice(i) {
+    const done = steps.map((s, k) => ({ s, k })).filter(({ s }) => rec().activities[s.id]);
+    if (!done.length || i >= steps.length) { return null; }
+    return h('div', { class: 'efl-notice efl-resume', role: 'note', 'data-testid': 'resume-notice' },
+      h('p', null, t('lesson.resumeAt', { n: i + 1, type: t(`step.${steps[i].type}`) })),
+      h('p', { class: 'efl-small' }, t('lesson.doneSteps')),
+      h('ul', { class: 'efl-plain efl-resume__list' }, done.map(({ s, k }) => h('li', null,
+        h('button', { type: 'button', class: 'efl-linkbtn', 'data-testid': `resume-repeat-${s.id}`, onclick: () => show(k) },
+          `✓ ${t('lesson.stepOf', { n: k + 1, total: steps.length })} · ${t(`step.${s.type}`)} — `, h('span', { lang: 'en' }, s.title))))));
+  }
+
   const start = Math.min(rec().cursor || 0, steps.length);
-  show(rec().status === 'completed' ? 0 : start);
+  if (rec().status === 'completed') { show(0); } else { show(start, { resumed: start > 0 }); }
   return root;
 }
 
@@ -201,7 +225,10 @@ function buildAssessment(lessonRec, lesson) {
     const checks = lessonRec.activities[`${s.id}-checks`];
     if (checks) { bySkill[skill].push({ ratio: checks.ratio, source: checks.source, step: `${s.id}-checks` }); }
   }
-  return { at: new Date().toISOString(), lessonId: lesson.id, bySkill };
+  /* basedOn: the newest activity result it summarises — re-opening the
+     summary without new results does not create another attempt */
+  const basedOn = Object.values(lessonRec.activities).map((a) => a.lastAt || '').sort().pop() || null;
+  return { at: new Date().toISOString(), lessonId: lesson.id, bySkill, basedOn };
 }
 
 /* ---------------------------------------------------------------------- */
@@ -209,10 +236,13 @@ function buildAssessment(lessonRec, lesson) {
 function renderStep(step, lesson, ctx, onDone, srsFromResults) {
   const es = ctx.esOn();
   const box = h('div', { class: `efl-step efl-step--${step.type}` });
+  const entry = () => ((ctx.store.state.lessons[lesson.id] || { activities: {} }).activities[step.id]);
   const exDone = (r) => {
-    srsFromResults(step, r.results);
+    srsFromResults(step, r.results, !!entry());
     onDone({ score: r.score, max: r.max, source: 'auto' });
   };
+  /* questions are reshuffled on repeats only where there is no sequence */
+  const setOpts = { history: entry, shuffleQuestions: ['vocab', 'grammar', 'retrieval', 'pronunciation'].includes(step.type) };
 
   switch (step.type) {
     case 'vocab': {
@@ -221,7 +251,7 @@ function renderStep(step, lesson, ctx, onDone, srsFromResults) {
         const v = ctx.data.vocab.get(id);
         grid.append(vocabCard(v, ctx));
       }
-      box.append(grid, h('h4', null, t('lesson.quickCheck')), exerciseSet(step.exercises, ctx, exDone));
+      box.append(grid, h('h4', null, t('lesson.quickCheck')), exerciseSet(step.exercises, ctx, exDone, setOpts));
       break;
     }
     case 'listening': {
@@ -229,7 +259,7 @@ function renderStep(step, lesson, ctx, onDone, srsFromResults) {
         h('p', { class: 'efl-small' }, t('lesson.listenFirst')),
         segmentPlayerUI(step.lines, ctx, { transcript: false }),
         h('h4', null, t('lesson.comprehension')),
-        exerciseSet(step.exercises, ctx, exDone)
+        exerciseSet(step.exercises, ctx, exDone, setOpts)
       );
       break;
     }
@@ -249,7 +279,7 @@ function renderStep(step, lesson, ctx, onDone, srsFromResults) {
         box.append(h('div', { class: 'efl-callout' }, h('strong', null, t('lesson.watchOut')), ' ', pick(step.watchOut, 'en'),
           es && step.watchOut.es ? h('p', { class: 'efl-es', lang: 'es' }, step.watchOut.es) : null));
       }
-      box.append(h('h4', null, t('lesson.practice')), exerciseSet(step.exercises, ctx, exDone));
+      box.append(h('h4', null, t('lesson.practice')), exerciseSet(step.exercises, ctx, exDone, setOpts));
       break;
     }
     case 'pronunciation': {
@@ -260,7 +290,7 @@ function renderStep(step, lesson, ctx, onDone, srsFromResults) {
         box.append(h('h4', null, t('lesson.listenRepeat')), h('div', { class: 'efl-repeat-list' },
           step.repeat.map((p, k) => repeatCard(p, ctx, { key: `${lesson.id}/${step.id}/${k}`, tips: ctx.data.tips, attempt: { lessonId: lesson.id, activityId: `${step.id}-rec-${k}` } }))));
       }
-      box.append(h('h4', null, t('lesson.discriminate')), exerciseSet(step.exercises, ctx, exDone));
+      box.append(h('h4', null, t('lesson.discriminate')), exerciseSet(step.exercises, ctx, exDone, setOpts));
       break;
     }
     case 'speaking': {
@@ -297,7 +327,7 @@ function renderStep(step, lesson, ctx, onDone, srsFromResults) {
         box.append(h('details', { class: 'efl-model' }, h('summary', null, t('lesson.glossary')),
           h('dl', { class: 'efl-dl' }, Object.entries(step.glossary).flatMap(([k, v]) => [h('dt', { lang: 'en' }, k), h('dd', { lang: 'es' }, v)]))));
       }
-      box.append(h('h4', null, t('lesson.comprehension')), exerciseSet(step.exercises, ctx, exDone));
+      box.append(h('h4', null, t('lesson.comprehension')), exerciseSet(step.exercises, ctx, exDone, setOpts));
       break;
     }
     case 'writing': {
@@ -306,11 +336,11 @@ function renderStep(step, lesson, ctx, onDone, srsFromResults) {
           recordActivity(s, lesson.id, `${step.id}-checks`, { score: r.checkScore, max: r.checkMax, source: 'auto', skill: 'writing', detail: { checks: r.checks.map((c) => ({ id: c.id, pass: c.pass })) } });
         });
         onDone({ score: r.rubric.score, max: r.rubric.max, source: 'self', detail: { text: r.text.slice(0, 2000), ratings: r.rubric.ratings } });
-      }));
+      }, { history: entry }));
       break;
     }
     case 'retrieval': {
-      box.append(h('p', { class: 'efl-small' }, t('lesson.retrievalHelp')), exerciseSet(step.exercises, ctx, exDone));
+      box.append(h('p', { class: 'efl-small' }, t('lesson.retrievalHelp')), exerciseSet(step.exercises, ctx, exDone, setOpts));
       break;
     }
     default:

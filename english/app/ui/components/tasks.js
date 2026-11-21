@@ -8,11 +8,14 @@ import { listenButtons, recorderPanel } from './audio.js';
 import { speak, ttsSupported, stopSpeaking } from '../../audio/tts.js';
 import { asrSupported, recognizeOnce } from '../../audio/asr.js';
 import { closestOption, runWritingChecks, countWords } from '../../core/scoring.js';
+import { repeatButton, attemptHistory } from './exercises.js';
 
 /* ---- rubric ---------------------------------------------------------------
    criteria: [{ id, label:{en,es}, levels?: [{en,es} x4] }]
-   4-point scale. onSubmit({ score, max, ratings }) */
-export function rubricForm(criteria, ctx, onSubmit, { title } = {}) {
+   4-point scale. onSubmit({ score, max, ratings })
+   repeatable: show «Repeat activity» after saving (a fresh form; earlier
+   ratings stay saved). history(): the activity entry, to show attempts. */
+export function rubricForm(criteria, ctx, onSubmit, { title, repeatable = true, history = null } = {}) {
   const lang = ctx.lang();
   const form = h('form', { class: 'efl-rubric', novalidate: true });
   form.append(h('h4', null, title || t('rubric.title')), h('p', { class: 'efl-small efl-muted' }, t('rubric.help')));
@@ -49,6 +52,14 @@ export function rubricForm(criteria, ctx, onSubmit, { title } = {}) {
     form.append(h('p', { class: 'efl-ok' }, t('rubric.saved', { score, max })));
     announce(t('rubric.saved', { score, max }));
     onSubmit({ score, max, ratings });
+    add(form, history ? attemptHistory(history(), ctx) : null,
+      repeatable ? repeatButton(() => {
+        const fresh = rubricForm(criteria, ctx, onSubmit, { title, repeatable, history });
+        form.replaceWith(fresh);
+        announce(t('rep.newRound'));
+        const first = fresh.querySelector('input');
+        if (first) { first.focus(); }
+      }) : null);
   });
   return form;
 }
@@ -154,8 +165,10 @@ export function dialogueRunner(dialogue, ctx, { difficulty = 'guided', onComplet
 
 /* ---- writing task -----------------------------------------------------------
    step: { prompt, promptEs, minWords, checks[], rubric[], model }
-   onSubmit({ checks, checkScore, checkMax, rubric }) */
-export function writingTask(step, ctx, onSubmit) {
+   onSubmit({ checks, checkScore, checkMax, rubric })
+   After saving, «Repeat activity» offers a fresh text (the saved one stays
+   in the history). */
+export function writingTask(step, ctx, onSubmit, { history = null } = {}) {
   const lang = ctx.lang();
   const wrap = h('div', { class: 'efl-writing' });
   const id = nextId('wr');
@@ -183,7 +196,13 @@ export function writingTask(step, ctx, onSubmit) {
           check.disabled = true;
           const passed = lastChecks.filter((c) => c.pass).length;
           onSubmit({ checks: lastChecks, checkScore: passed, checkMax: lastChecks.length, rubric: rub, text: ta.value });
-        }, { title: t('wr.selfTitle') })
+          add(after, history ? attemptHistory(history(), ctx) : null, repeatButton(() => {
+            const fresh = writingTask(step, ctx, onSubmit, { history });
+            wrap.replaceWith(fresh);
+            announce(t('rep.newRound'));
+            fresh.querySelector('textarea').focus();
+          }));
+        }, { title: t('wr.selfTitle'), repeatable: false })
       );
     }
   });

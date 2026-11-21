@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { FAKE_TTS, FAKE_ASR, NO_ASR, NO_TTS, NO_RECORDER, MIC_DENIED, trackErrors, openLab, recordFor, rateRubric } from './helpers.js';
+import { FAKE_TTS, FAKE_ASR, NO_ASR, NO_TTS, NO_RECORDER, MIC_DENIED, trackErrors, openLab, recordFor, rateRubric, progress } from './helpers.js';
 
 test.describe('Speaking & listening with full browser support', () => {
   test.beforeEach(async ({ page }) => {
@@ -81,7 +81,7 @@ test.describe('Speaking & listening with full browser support', () => {
     await expect(card.locator('[data-testid="asr-transcript"]')).toBeVisible();
     await expect(card.locator('.efl-word--miss')).toHaveCount(1);
     await expect(card.locator('.efl-asr__out')).toContainText(/no es una puntuación de pronunciación|not a pronunciation score/);
-    const badge = await page.evaluate(() => JSON.parse(localStorage.getItem('efl-progress')).badges.firstRecording);
+    const badge = await (await progress(page)).badges.firstRecording;
     expect(badge).toBeTruthy();
     await page.screenshot({ path: '_tests/screenshots/speaking-studio.png' });
     expect(errors).toEqual([]);
@@ -148,7 +148,7 @@ test.describe('Fallbacks when browser APIs are missing', () => {
     await ch.locator('[data-testid="practised-aloud"]').click();
     await rateRubric(ch, 2);
     await expect(page.locator('[data-testid="next-step"]')).toBeEnabled();
-    const a = await page.evaluate(() => JSON.parse(localStorage.getItem('efl-progress')).lessons['w01-l1'].activities.s5);
+    const a = await (await progress(page)).lessons['w01-l1'].activities.s5;
     expect(a.source).toBe('self');
     expect(a.detail.recorded).toBe(false);
     expect(errors).toEqual([]);

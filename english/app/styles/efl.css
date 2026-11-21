@@ -309,3 +309,13 @@
 @media (prefers-reduced-motion: reduce) {
   #efl-app * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
+
+/* ---- activity repetition: history, repeat button, step position ---------- */
+#efl-app .efl-attempts { margin-top: 0.5rem; }
+#efl-app .efl-attempts__more summary { cursor: pointer; color: var(--lf-blue, #1f4e79); font-size: 0.9rem; }
+#efl-app .efl-table--compact th, #efl-app .efl-table--compact td { padding: 0.2rem 0.6rem; font-size: 0.9rem; }
+#efl-app .efl-btn--repeat { margin-top: 0.5rem; }
+#efl-app .efl-stage__pos { margin: 0 0 0.25rem; }
+#efl-app .efl-resume { margin: 0.75rem 0; }
+#efl-app .efl-resume__list li { margin: 0.2rem 0; }
+#efl-app .efl-stage__foot .efl-row { gap: 0.5rem; flex-wrap: wrap; }

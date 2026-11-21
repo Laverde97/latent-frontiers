@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { FAKE_TTS, FAKE_ASR, trackErrors, openLab, completeLesson, readData, solveExercises } from './helpers.js';
+import { FAKE_TTS, FAKE_ASR, trackErrors, openLab, completeLesson, readData, solveExercises, progress } from './helpers.js';
 
 test.beforeEach(async ({ page }) => {
   await page.addInitScript(FAKE_TTS);
@@ -19,7 +19,7 @@ test('Week 1: all five lessons and the integrative session can be completed, and
   await openLab(page, '?view=progress');
   const history = page.locator('[data-testid="history"] tbody tr');
   await expect(history).toHaveCount(6);
-  const state = await page.evaluate(() => JSON.parse(localStorage.getItem('efl-progress')));
+  const state = await (await progress(page));
   for (const id of ['w01-l1', 'w01-l2', 'w01-l3', 'w01-l4', 'w01-l5', 'w01-review']) {
     expect(state.lessons[id].status, id).toBe('completed');
     expect(state.lessons[id].needsReview, id).toBe(false);
@@ -65,11 +65,11 @@ test('a step can be repeated and attempts are counted; wrong answers get feedbac
   await page.locator('[data-step="s1"]').click();
   await expect(page.locator('.efl-stage')).toContainText(/Ya hiciste este paso|You already did this step/);
   await solveExercises(page, page.locator('.efl-stage'), L.steps[0].exercises);
-  const a = await page.evaluate(() => JSON.parse(localStorage.getItem('efl-progress')).lessons['w01-l1'].activities.s1);
+  const a = await (await progress(page)).lessons['w01-l1'].activities.s1;
   expect(a.attempts).toBe(2);
   expect(a.best).toBe(1);
   /* SRS got a lapse for the wrong item */
-  const card = await page.evaluate(() => JSON.parse(localStorage.getItem('efl-progress')).srs['nice-to-meet-you']);
+  const card = await (await progress(page)).srs['nice-to-meet-you'];
   expect(card.lapses).toBeGreaterThanOrEqual(1);
   expect(errors).toEqual([]);
 });

@@ -21,6 +21,9 @@ function logEvidence(ctx, activityId, result) {
   ctx.store.update((s) => { recordActivity(s, STUDIO, activityId, result); });
 }
 
+/* the studio activity entry an exercise set / rubric is saved to */
+const studioEntry = (ctx, activityId) => () => ((ctx.store.state.lessons[STUDIO] || { activities: {} }).activities[activityId]);
+
 function lessonPicker(lessons, ctx, onPick, label) {
   const id = nextId('pick');
   const sel = h('select', { id, class: 'efl-select', 'data-testid': 'lesson-picker' }, lessons.map((l) => h('option', { value: l.id }, `${t('lesson.week', { n: l.week })} · ${l.title}`)));
@@ -106,7 +109,7 @@ function shadowing(lines, ctx, lessonId) {
   wrap.append(h('p', { class: 'efl-small' }, t('sp.shadowSteps')),
     h('p', null, noText, h('label', { for: noText.id }, ` ${t('sp.noTranscript')}`)),
     segmentPlayerUI(lines, ctx, { transcript: false }), list,
-    rubricForm(SHADOW_RUBRIC, ctx, (r) => logEvidence(ctx, `shadow-${lessonId}`, { score: r.score, max: r.max, source: 'self', skill: 'speaking' }), { title: t('sp.shadowRubric') }));
+    rubricForm(SHADOW_RUBRIC, ctx, (r) => logEvidence(ctx, `shadow-${lessonId}`, { score: r.score, max: r.max, source: 'self', skill: 'speaking' }), { title: t('sp.shadowRubric'), history: studioEntry(ctx, `shadow-${lessonId}`) }));
   return wrap;
 }
 
@@ -160,7 +163,7 @@ export async function renderListening(ctx) {
     clear(slot);
     const step = L.steps.find((s) => s.type === 'listening');
     slot.append(segmentPlayerUI(step.lines, ctx, { transcript: false }),
-      exerciseSet(step.exercises.map((e) => ({ ...e, id: `lab-${e.id}` })), ctx, (r) => logEvidence(ctx, `listening-${L.id}`, { score: r.score, max: r.max, source: 'auto', skill: 'listening' })));
+      exerciseSet(step.exercises.map((e) => ({ ...e, id: `lab-${e.id}` })), ctx, (r) => logEvidence(ctx, `listening-${L.id}`, { score: r.score, max: r.max, source: 'auto', skill: 'listening' }), { history: studioEntry(ctx, `listening-${L.id}`) }));
   };
   root.append(section('li-dialogues', t('li.dialoguesTitle'), t('li.dialoguesHelp'), lessonPicker(lessons, ctx, draw), slot));
   draw(lessons[0]);
@@ -171,7 +174,7 @@ export async function renderListening(ctx) {
   const runDict = () => {
     clear(dictSlot);
     const pickN = shuffle(dict, String(Date.now())).slice(0, 5).map((e, i) => ({ ...e, id: `dict-${i}-${e.id}` }));
-    dictSlot.append(exerciseSet(pickN, ctx, (r) => logEvidence(ctx, 'dictation', { score: r.score, max: r.max, source: 'auto', skill: 'listening' })));
+    dictSlot.append(exerciseSet(pickN, ctx, (r) => logEvidence(ctx, 'dictation', { score: r.score, max: r.max, source: 'auto', skill: 'listening' }), { history: studioEntry(ctx, 'dictation'), shuffleQuestions: true }));
   };
   const again = h('button', { type: 'button', class: 'efl-btn' }, t('li.newSet'));
   again.addEventListener('click', runDict);
@@ -184,7 +187,7 @@ export async function renderListening(ctx) {
   const runMp = () => {
     clear(mpSlot);
     const set = shuffle(pairs, String(Date.now())).slice(0, 6).map((e, i) => ({ ...e, id: `mp-${i}-${e.id}` }));
-    mpSlot.append(exerciseSet(set, ctx, (r) => logEvidence(ctx, 'minimal-pairs', { score: r.score, max: r.max, source: 'auto', skill: 'listening' })));
+    mpSlot.append(exerciseSet(set, ctx, (r) => logEvidence(ctx, 'minimal-pairs', { score: r.score, max: r.max, source: 'auto', skill: 'listening' }), { history: studioEntry(ctx, 'minimal-pairs'), shuffleQuestions: true }));
   };
   const again2 = h('button', { type: 'button', class: 'efl-btn' }, t('li.newSet'));
   again2.addEventListener('click', runMp);
@@ -320,7 +323,7 @@ export async function renderReadWrite(ctx) {
     const s = L.steps.find((x) => x.type === 'reading');
     rSlot.append(h('article', { class: 'efl-reading', lang: 'en' }, s.text.split(/\n\n+/).map((p) => h('p', null, p))),
       listenButtons(s.text, ctx, { label: t('lesson.listenText') }),
-      exerciseSet(s.exercises.map((e) => ({ ...e, id: `rw-${e.id}` })), ctx, (r) => logEvidence(ctx, `reading-${L.id}`, { score: r.score, max: r.max, source: 'auto', skill: 'reading' })));
+      exerciseSet(s.exercises.map((e) => ({ ...e, id: `rw-${e.id}` })), ctx, (r) => logEvidence(ctx, `reading-${L.id}`, { score: r.score, max: r.max, source: 'auto', skill: 'reading' }), { history: studioEntry(ctx, `reading-${L.id}`) }));
   };
   root.append(section('rw-read', t('rw.readTitle'), t('rw.readHelp'), lessonPicker(lessons, ctx, drawR), rSlot));
   drawR(lessons[0]);
@@ -332,7 +335,7 @@ export async function renderReadWrite(ctx) {
     wSlot.append(writingTask(s, ctx, (r) => {
       logEvidence(ctx, `writing-checks-${L.id}`, { score: r.checkScore, max: r.checkMax, source: 'auto', skill: 'writing' });
       logEvidence(ctx, `writing-${L.id}`, { score: r.rubric.score, max: r.rubric.max, source: 'self', skill: 'writing' });
-    }));
+    }, { history: studioEntry(ctx, `writing-${L.id}`) }));
   };
   root.append(section('rw-write', t('rw.writeTitle'), t('rw.writeHelp'),
     h('ul', { class: 'efl-plain efl-small' }, ['auto', 'self', 'ai', 'human'].map((k) => h('li', null, h('strong', null, t(`rw.fb.${k}`)), ' — ', t(`rw.fb.${k}.desc`)))),

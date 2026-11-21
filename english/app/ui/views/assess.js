@@ -19,7 +19,7 @@ import { exerciseSet } from '../components/exercises.js';
 import { speakingChallenge } from '../components/tasks.js';
 import { syntheticNotice } from '../components/audio.js';
 import { runWritingChecks, countWords } from '../../core/scoring.js';
-import { awardBadge, SKILLS } from '../../core/store.js';
+import { awardBadge, SKILLS, assessmentMean } from '../../core/store.js';
 import { sourceLabel } from './lesson.js';
 import { placement } from '../../core/placement.js';
 
@@ -57,10 +57,15 @@ export async function renderAssess(ctx) {
     } else if (!a) {
       row.append(h('p', null, t('as.notTaken')), h('button', { type: 'button', class: 'efl-btn', onclick: () => ctx.go('lesson', { id: integ.id }) }, t('as.take')));
     } else {
-      row.append(h('table', { class: 'efl-table' },
+      add(row, h('table', { class: 'efl-table' },
         h('thead', null, h('tr', null, h('th', { scope: 'col' }, t('prog.skill')), h('th', { scope: 'col' }, t('lesson.result')), h('th', { scope: 'col' }, t('lesson.source')))),
         h('tbody', null, SKILLS.flatMap((sk) => (a.bySkill[sk] || []).map((r) => h('tr', null, h('td', null, t(`skill.${sk}`)), h('td', null, r.ratio == null ? '—' : pct(r.ratio)), h('td', null, sourceLabel(r.source))))))),
       h('p', { class: 'efl-small efl-muted' }, t('as.takenAt', { d: a.at.slice(0, 10) })),
+      a.first || a.best ? h('ul', { class: 'efl-plain efl-small', 'data-testid': `assessment-attempts-week${integ.week}` },
+        a.first ? h('li', null, h('strong', null, t('as.official')), ` · ${a.first.at.slice(0, 10)} · `, t('as.mean', { p: pct(a.first.mean) })) : null,
+        h('li', null, h('strong', null, t('as.latest')), ` · ${a.at.slice(0, 10)} · `, t('as.mean', { p: pct(assessmentMean(a)) })),
+        a.best ? h('li', null, h('strong', null, t('as.bestTry')), ` · ${a.best.at.slice(0, 10)} · `, t('as.mean', { p: pct(a.best.mean) })) : null,
+        h('li', null, t('rep.attempts', { n: a.attempts || 1 }))) : null,
       h('button', { type: 'button', class: 'efl-btn', onclick: () => ctx.go('lesson', { id: integ.id }) }, t('as.retake')));
     }
     weekSec.append(row);
@@ -98,7 +103,7 @@ async function runDiagnostic(ctx, onFinish) {
         });
         sectionsDone.add(sec.id);
         check();
-      }));
+      }, { repeatable: false }));
   }
 
   /* writing sample: rule checks only */

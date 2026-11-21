@@ -3,7 +3,7 @@ import AxeBuilder from '@axe-core/playwright';
 import { readdirSync, statSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { FAKE_TTS, trackErrors, openLab, setSiteLang } from './helpers.js';
+import { FAKE_TTS, trackErrors, openLab, setSiteLang, progress } from './helpers.js';
 
 const repo = join(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
 
@@ -66,7 +66,7 @@ test('progress export, validated import, corrupt data and reset', async ({ page 
   const path = await download.path();
   const exported = JSON.parse((await import('node:fs')).readFileSync(path, 'utf8'));
   expect(exported.app).toBe('english-fluency-lab');
-  expect(exported.state.version).toBe(2);
+  expect(exported.state.version).toBe(3);                                  /* v3: attempt history and counters */
 
   /* invalid file is rejected without touching progress */
   const bad = join(dirname(path), 'bad.json');
@@ -77,11 +77,11 @@ test('progress export, validated import, corrupt data and reset', async ({ page 
   /* reset, then import the export back */
   page.on('dialog', (d) => d.accept());
   await page.locator('[data-testid="reset"]').click();
-  let st = await page.evaluate(() => JSON.parse(localStorage.getItem('efl-progress')));
+  let st = await (await progress(page));
   expect(Object.keys(st.lessons)).toEqual([]);
   await page.locator('[data-testid="import-file"]').setInputFiles(path);
   await expect(page.locator('.efl-settings .efl-ok')).toHaveText(/Progreso importado|Progress imported/);
-  st = await page.evaluate(() => JSON.parse(localStorage.getItem('efl-progress')));
+  st = await (await progress(page));
   expect(st.lessons['w01-l1']).toBeTruthy();
 
   /* corrupt storage → notice, fresh state, backup kept */
