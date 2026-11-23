@@ -353,7 +353,8 @@ export function vocabCard(v, ctx) {
   const es = ctx.esOn();
   return h('li', { class: 'efl-vcard' },
     h('p', { class: 'efl-vcard__word', lang: 'en' }, v.word),
-    h('p', { class: 'efl-ipa' }, v.ipa, v.pos ? h('span', { class: 'efl-pos' }, ` · ${v.pos}`) : null),
+    v.ipa ? h('p', { class: 'efl-ipa' }, v.ipa, v.pos ? h('span', { class: 'efl-pos' }, ` · ${v.pos}`) : null) : null,
+    !v.ipa && v.scene ? h('p', { class: 'efl-small efl-muted' }, t('cin.fromScene')) : null,
     es ? h('p', { class: 'efl-es', lang: 'es' }, v.es) : null,
     listenButtons(v.word, ctx),
     h('p', { class: 'efl-vcard__ex', lang: 'en' }, v.example, ' ', listenButtons(v.example, ctx, { slow: false, label: t('lesson.example') })),

@@ -20,9 +20,10 @@ english/
       store.js              estado, persistencia, versión, migraciones, import/export
       srs.js                repetición espaciada (SM-2 adaptado)
       scoring.js            normalización, coincidencias, alineación ASR, reglas de escritura, resúmenes
-      recommender.js        recomendaciones por reglas transparentes (R1–R7)
+      recommender.js        recomendaciones por reglas transparentes (R1–R8)
+      cues.js               Cinema English: frases con tiempos → líneas, WebVTT, frase activa, segmentos
       placement.js          regla de ubicación del diagnóstico
-      content.js            validación y carga de contenido
+      content.js            validación y carga de contenido (lecciones, currículo, escenas y licencias)
       time.js               modalidades de estudio y medición aproximada del tiempo
     audio/                  APIs del navegador, aisladas
       tts.js                speechSynthesis + reproductor por segmentos
@@ -32,8 +33,8 @@ english/
     ui/
       dom.js                helpers h(), anuncios aria-live
       badges.js             logros (sin rachas ni rankings)
-      components/           audio.js, exercises.js, tasks.js (rúbrica, diálogo, escritura, reto oral)
-      views/                lesson, overview (dashboard/ruta/progreso), studios, assess, settings
+      components/           audio.js, exercises.js, tasks.js (rúbrica, diálogo, escritura, reto oral), video.js (reproductor de escenas)
+      views/                lesson, overview (dashboard/ruta/progreso), studios, assess, settings, cinema
     styles/efl.css          estilos con los tokens --lf-* del sitio, aislados en #efl-app
   data/                     contenido educativo (JSON)
   _docs/  _tests/           ignorados por Quarto (prefijo _)
@@ -89,6 +90,31 @@ english/
   - si una pestaña se cierra a la fuerza en los milisegundos entre registrar un intento y escribirlo, ese intento puede perderse. En `pagehide` se intenta un último guardado síncrono.
   - Ver `_tests/e2e/repeat-tabs.spec.js` para las mediciones.
 
+## Cinema English (Etapa 2)
+
+- **Rutas:** `?view=cinema` (lista A1 → C1) y `?view=cinema&id=<id>` (escena). Datos en `data/cinema/index.json` y `data/cinema/scenes/<id>.json`; las escenas se cargan bajo demanda (`ctx.data.getScene`).
+- **Fases:** Watch → Understand → Repeat → Speak → Remember (`SCENE_PHASES`). Cada fase es una actividad del registro v3 con `lessonId = cinema:<id>`, así que hereda el historial de intentos, «Repetir actividad», la combinación entre dispositivos y `completeLesson`. El estado **no cambia de versión**.
+  - Evidencias: `understand` y `remember` → listening/auto; `repeat` (rúbrica de shadowing) y `speak` → speaking/self; ASR por frase → speaking/asr. `watch` no se califica (sin evidencia).
+  - Repaso espaciado: las expresiones pasan al SRS como `cin:<escena>:<expresión>`. `main.js` las añade al mapa de vocabulario (`registerSceneVocab`, `loadSceneVocab`), de modo que el repaso muestra exactamente las tarjetas que cuenta el panel. En las repeticiones se aplica la misma guarda `reviewOnRepeat` que en las lecciones.
+  - Recomendador: R2 también continúa una escena empezada y R8 propone una escena disponible tras completar la primera lección (parámetro opcional `{ scenes }`).
+- **Reproductor** (`ui/components/video.js`), con despacho por `media.provider`:
+  - `script`: modo guion. TTS frase a frase (`segmentPlayerUI`, con los nuevos ganchos `onSegment`/`onState`), ilustración y franja de subtítulos. Se declara en la interfaz.
+  - `self`: `<video>` HTML5 con pistas WebVTT en inglés y español, generadas desde `cues` (`cuesToVTT`, Blob URL) o tomadas de `media.captions`. Ofrece pausa, velocidad, frase anterior/siguiente, repetir frase (se detiene al final de la frase), reinicio y transcripción con salto por clic. Si el archivo no carga, vuelve al modo guion y lo dice. Si `allowsSegments` es `false`, se reproduce completo.
+  - `youtube-nocookie` / `vimeo`: el esquema los acepta (con licencia), pero esta versión **no carga iframes de terceros**: muestra un aviso y usa el modo guion.
+  - Los subtítulos (`en` | `en-es` | `off`) se dibujan en una franja propia; las pistas nativas solo se muestran en pantalla completa. El modo se guarda solo durante la sesión de la página: no es progreso, así que no se escribe en el estado.
+- **Licencias:** `validateScene` exige, para todo proveedor que no sea `script`, `license {type, holder, url https, verifiedAt}` y `allowsSegments`, rechaza proveedores no listados y rutas `src` externas o con `..`. No se descargan ni recortan películas comerciales.
+- **Pendiente de contenido:** la reproducción de vídeos reales está implementada y probada con un fixture técnico generado en la prueba (un tono WAV, sin contenido didáctico, nunca publicado), pero **no hay todavía ningún vídeo propio o con licencia verificada**: todas las escenas publicadas están en modo guion.
+
+## Vistas previas y entornos
+
+| Vista previa | Rama | Directorio | Puerto | Configuración |
+|---|---|---|---|---|
+| Validación (cuenta real, documento v2) | `feat/efl-phase2-accounts` | worktree `../lf-validacion` con su propio `_site` | 8765 | `EFL_LOCAL_CONFIG=1` |
+| Desarrollo (v3, datos simulados) | `feat/efl-activity-repeat`, `feat/efl-cinema-english` | repositorio principal | 8766 | ninguna (modo invitado) |
+| Pruebas E2E | la rama actual | repositorio principal | 4173 | backend simulado |
+
+`_tests/serve.js` **se niega a arrancar** con `EFL_LOCAL_CONFIG=1` si el `_site` servido es v3 (contiene `core/writer.js`). Así un `quarto render` del código v3 nunca puede llegar a la cuenta real, que sigue en v2.
+
 ## Idioma
 
 `lang-toggle.js` (del sitio) cambia `<html lang>` y oculta todo `[data-lang]` que no coincida. La app **no** usa `[data-lang]` dentro de `#efl-app`: observa `<html lang>` con un `MutationObserver` y vuelve a renderizar con `i18n.js`. Las ayudas pedagógicas en español son otro ajuste (`settings.esSupport`).
@@ -98,6 +124,7 @@ english/
 - **Nueva vista**: crea `ui/views/x.js` que exporte `renderX(ctx, params)`, regístrala en `VIEWS`/`NAV` de `main.js` y añade `nav.x` en ES y EN (`i18n.test.js` falla si falta).
 - **Nuevo tipo de ejercicio**: añade el caso en `renderExercise` (`exercises.js`), su validación en `content.js` (`EXERCISE_TYPES`) y el resolvedor en `_tests/e2e/helpers.js`.
 - **Nueva semana**: ver CONTENT_AUTHORING.md.
+- **Nueva escena de Cinema English**: ver CONTENT_AUTHORING.md («Escenas de Cinema English»). No requiere código.
 
 ## Modo avanzado con IA (diseño, no implementado)
 

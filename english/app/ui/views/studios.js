@@ -9,7 +9,7 @@ import { h, clear, announce, nextId, pick } from '../dom.js';
 import { t } from '../../i18n.js';
 import { listenButtons, segmentPlayerUI, repeatCard, recorderPanel, syntheticNotice } from '../components/audio.js';
 import { exerciseSet, renderExercise, shuffle } from '../components/exercises.js';
-import { rubricForm, dialogueRunner, writingTask, speakingChallenge } from '../components/tasks.js';
+import { rubricForm, dialogueRunner, writingTask, speakingChallenge, SHADOW_RUBRIC } from '../components/tasks.js';
 import { recordActivity } from '../../core/store.js';
 import { newCard, review, isDue, cardStage, qualityFromAttempt } from '../../core/srs.js';
 import { vocabCard } from './lesson.js';
@@ -30,12 +30,6 @@ function lessonPicker(lessons, ctx, onPick, label) {
   sel.addEventListener('change', () => onPick(lessons.find((l) => l.id === sel.value)));
   return h('div', { class: 'efl-field-inline' }, h('label', { for: id }, label || t('studio.chooseLesson')), sel);
 }
-
-const SHADOW_RUBRIC = [
-  { id: 'rhythm', label: { en: 'Rhythm and pauses match the model', es: 'Ritmo y pausas como el modelo' } },
-  { id: 'stress', label: { en: 'Stressed words stand out', es: 'Las palabras acentuadas se destacan' } },
-  { id: 'linking', label: { en: 'Words are linked, not separated one by one', es: 'Las palabras se enlazan, no van separadas una a una' } }
-];
 
 /* ---- Speaking Studio ------------------------------------------------------ */
 export async function renderSpeaking(ctx) {
@@ -217,6 +211,8 @@ export async function renderListening(ctx) {
 /* ---- Vocabulary & pronunciation ---------------------------------------------- */
 export async function renderVocab(ctx) {
   const lessons = await ctx.data.availableLessons();
+  /* Cinema English expressions already in spaced repetition */
+  await ctx.data.loadSceneVocab(ctx.store.state.srs);
   const root = h('div', { class: 'efl-studio' });
   root.append(h('h2', { class: 'efl-h2', tabindex: '-1' }, t('nav.vocab')), h('p', null, t('vo.intro')));
   const st = ctx.store.state;
@@ -236,7 +232,7 @@ export async function renderVocab(ctx) {
   root.append(section('vo-review', t('vo.reviewTitle'), t('vo.reviewHelp'), rev));
 
   /* B. browse */
-  const lessonVocab = [...new Set(lessons.flatMap((L) => L.vocabIds || []))];
+  const lessonVocab = [...new Set([...lessons.flatMap((L) => L.vocabIds || []), ...cardIds.filter((id) => id.startsWith('cin:'))])];
   const browseList = h('ul', { class: 'efl-vocab-grid' });
   const filter = h('input', { type: 'search', class: 'efl-input', id: nextId('f'), placeholder: t('vo.filter') });
   const drawBrowse = () => {

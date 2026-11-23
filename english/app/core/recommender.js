@@ -9,6 +9,9 @@
      R5 weak-skill the weakest skill (auto evidence) is < 70 % -> its lab
      R6 next       the next available lesson whose prerequisites are done
      R7 speaking   no speaking evidence in the last 2 days -> Speaking Studio
+     R8 scene      Cinema English: an available scene not started yet, once
+                   the first lesson is completed (optional { scenes })
+   A Cinema English scene in progress is also offered by R2.
    ========================================================================= */
 
 import { countDue } from './srs.js';
@@ -36,7 +39,9 @@ export function nextLesson(state, curriculum) {
 
 const SKILL_VIEW = { speaking: 'speaking', listening: 'listening', reading: 'readwrite', writing: 'readwrite' };
 
-export function recommend(state, curriculum, now = new Date()) {
+const sceneRec = (state, id) => state.lessons[`cinema:${id}`];
+
+export function recommend(state, curriculum, now = new Date(), { scenes = null } = {}) {
   const recs = [];
   const mode = STUDY_MODES[state.settings.studyMode] || STUDY_MODES.standard;
   const today = state.practice[todayKey(now)] || 0;
@@ -49,6 +54,12 @@ export function recommend(state, curriculum, now = new Date()) {
   const inProgress = curriculum.lessons.find((l) => lessonStatus(state, l) === 'in_progress');
   if (inProgress) {
     recs.push({ rule: 'R2', key: 'rec.continue', params: { title: inProgress.title }, view: 'lesson', id: inProgress.id });
+  }
+  const available = (scenes || []).filter((s) => s.status === 'available');
+  const sceneInProgress = available.find((s) => sceneRec(state, s.id) && sceneRec(state, s.id).status === 'in_progress'
+    && Object.keys(sceneRec(state, s.id).activities || {}).length > 0);
+  if (sceneInProgress) {
+    recs.push({ rule: 'R2', key: 'rec.continueScene', params: { title: sceneInProgress.title }, view: 'cinema', id: sceneInProgress.id });
   }
 
   if (due > 0) {
@@ -80,6 +91,12 @@ export function recommend(state, curriculum, now = new Date()) {
   const recentSpeaking = state.evidence.some((e) => e.skill === 'speaking' && new Date(e.at).getTime() >= twoDaysAgo);
   if (!recentSpeaking) {
     recs.push({ rule: 'R7', key: 'rec.speaking', params: {}, view: 'speaking' });
+  }
+
+  const anyCompleted = curriculum.lessons.some((l) => state.lessons[l.id] && state.lessons[l.id].status === 'completed');
+  const newScene = available.find((s) => !sceneRec(state, s.id));
+  if (anyCompleted && newScene && !sceneInProgress) {
+    recs.push({ rule: 'R8', key: 'rec.scene', params: { title: newScene.title }, view: 'cinema', id: newScene.id });
   }
 
   return recs;

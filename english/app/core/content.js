@@ -6,12 +6,25 @@
    in CI and in the browser.
    ========================================================================= */
 
+import { cueErrors } from './cues.js';
+
 export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 export const STEP_TYPES = ['vocab', 'listening', 'grammar', 'pronunciation', 'speaking', 'interaction', 'reading', 'writing', 'retrieval'];
 /* Every available lesson must contain these steps (lesson structure,
    master prompt §7). */
 export const REQUIRED_STEPS = ['vocab', 'listening', 'grammar', 'pronunciation', 'speaking', 'interaction', 'reading', 'writing', 'retrieval'];
 export const EXERCISE_TYPES = ['mcq', 'gap', 'dictation', 'minimalPair', 'order'];
+
+/* Cinema English. "script" = script mode (browser TTS line by line, no
+   video). Every other provider plays audiovisual material and therefore
+   needs a complete, verified licence. Commercial films are never
+   downloaded or cut: only own or properly licensed media. */
+export const MEDIA_PROVIDERS = ['script', 'self', 'youtube-nocookie', 'vimeo'];
+/* providers the player can actually play in this release */
+export const PLAYABLE_PROVIDERS = ['script', 'self'];
+export const SCENE_REVIEW = ['draft', 'reviewed'];
+export const SCENE_STATUS = ['available', 'planned'];
+export const SCENE_PHASES = ['watch', 'understand', 'repeat', 'speak', 'remember'];
 
 const isStr = (x) => typeof x === 'string' && x.trim().length > 0;
 
@@ -147,6 +160,139 @@ export function validateCurriculum(cur, availableIds = null) {
   });
   if (core !== 130) { errors.push(`expected 130 core lessons, got ${core}`); }
   return errors;
+}
+
+/* ---- Cinema English scenes ------------------------------------------------ */
+const isDate = (x) => isStr(x) && /^\d{4}-\d{2}-\d{2}/.test(x) && !Number.isNaN(Date.parse(x));
+const isSafePath = (x) => isStr(x) && !/^[a-z]+:/i.test(x) && !x.startsWith('/') && !x.split('/').includes('..');
+
+export function validateScene(scene, { vocabIds = null } = {}) {
+  const errors = [];
+  if (!scene || typeof scene !== 'object') { return ['scene is not an object']; }
+  const w = isStr(scene.id) ? `cinema/${scene.id}` : 'cinema/(scene)';
+  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(scene.id || '')) { errors.push(`${w}: id must be kebab-case (e.g. restaurant-a1)`); }
+  if (!isStr(scene.title)) { errors.push(`${w}: missing title`); }
+  if (!LEVELS.includes(scene.level)) { errors.push(`${w}: invalid level`); }
+  if (!isStr(scene.topic)) { errors.push(`${w}: missing topic`); }
+  if (!(scene.minutes > 0)) { errors.push(`${w}: minutes required`); }
+  if (!['formal', 'informal', 'neutral'].includes(scene.register)) { errors.push(`${w}: register must be formal|informal|neutral`); }
+  if (!scene.goal || !isStr(scene.goal.en)) { errors.push(`${w}: goal.en required`); }
+  if (!scene.review || !SCENE_REVIEW.includes(scene.review.status)) { errors.push(`${w}: review.status must be ${SCENE_REVIEW.join('|')}`); }
+  if (scene.review && scene.review.status === 'reviewed' && (!isStr(scene.review.reviewer) || !isDate(scene.review.date))) { errors.push(`${w}: a reviewed scene needs reviewer and date`); }
+
+  /* media + licence */
+  const m = scene.media;
+  if (!m || !MEDIA_PROVIDERS.includes(m.provider)) {
+    errors.push(`${w}: media.provider must be one of ${MEDIA_PROVIDERS.join(', ')}`);
+  } else if (m.provider !== 'script') {
+    const L = m.license;
+    if (!L || !isStr(L.type) || !isStr(L.holder) || !isStr(L.url) || !isDate(L.verifiedAt)) {
+      errors.push(`${w}: ${m.provider} media needs a complete license {type, holder, url, verifiedAt}`);
+    }
+    if (L && isStr(L.url) && !/^https:\/\//.test(L.url)) { errors.push(`${w}: license.url must be https`); }
+    if (typeof m.allowsSegments !== 'boolean') { errors.push(`${w}: media.allowsSegments must be true or false`); }
+    if (m.provider === 'self' && !isSafePath(m.src)) { errors.push(`${w}: self media needs a relative src inside the site`); }
+    if (m.provider !== 'self' && !/^[A-Za-z0-9_-]{6,20}$/.test(m.videoId || '')) { errors.push(`${w}: ${m.provider} needs a videoId`); }
+  }
+  if (m && m.captions !== undefined && !isSafePath(m.captions)) { errors.push(`${w}: media.captions must be a relative path`); }
+  if (m && m.illustration !== undefined && !isSafePath(m.illustration)) { errors.push(`${w}: media.illustration must be a relative path`); }
+
+  /* cues */
+  const cues = Array.isArray(scene.cues) ? scene.cues : [];
+  if (cues.length < 4) { errors.push(`${w}: needs >= 4 cues`); }
+  cueErrors(cues).forEach((e) => errors.push(`${w}: ${e}`));
+  const cueIds = new Set(cues.map((c) => c && c.id));
+
+  /* expressions (contextual vocabulary) */
+  const exprs = Array.isArray(scene.expressions) ? scene.expressions : [];
+  if (exprs.length < 3) { errors.push(`${w}: needs >= 3 expressions`); }
+  const exprIds = new Set();
+  exprs.forEach((x, i) => {
+    const xw = `${w}/expr ${x && x.id ? x.id : i}`;
+    if (!x || !/^[a-z0-9-]+$/.test(x.id || '')) { errors.push(`${xw}: id must be kebab-case`); return; }
+    if (exprIds.has(x.id)) { errors.push(`${xw}: duplicate id`); }
+    exprIds.add(x.id);
+    if (!isStr(x.text)) { errors.push(`${xw}: missing text`); }
+    if (!x.meaning || !isStr(x.meaning.en) || !isStr(x.meaning.es)) { errors.push(`${xw}: meaning {en, es} required`); }
+    if (!['formal', 'informal', 'neutral'].includes(x.register)) { errors.push(`${xw}: register must be formal|informal|neutral`); }
+    if (x.cue !== undefined && !cueIds.has(x.cue)) { errors.push(`${xw}: unknown cue ${x.cue}`); }
+    if (x.cue && cueIds.has(x.cue)) {
+      const c = cues.find((k) => k.id === x.cue);
+      if (!c.text.toLowerCase().includes(String(x.text).toLowerCase())) { errors.push(`${xw}: text does not appear in cue ${x.cue}`); }
+    }
+  });
+  for (const id of scene.vocab || []) {
+    if (vocabIds && !vocabIds.has(id)) { errors.push(`${w}: unknown vocab id ${id}`); }
+  }
+
+  /* phases */
+  const exIds = new Set();
+  const checkSet = (list, where, min) => {
+    if (!Array.isArray(list) || list.length < min) { errors.push(`${w}/${where}: needs >= ${min} exercises`); return; }
+    list.forEach((ex) => {
+      if (exIds.has(ex.id)) { errors.push(`${w}/${where}/${ex.id}: duplicate exercise id`); }
+      exIds.add(ex.id);
+      validateExercise(ex, `${w}/${where}`, errors);
+      if (ex.cue !== undefined && !cueIds.has(ex.cue)) { errors.push(`${w}/${where}/${ex.id}: unknown cue ${ex.cue}`); }
+    });
+  };
+  checkSet(scene.understand && scene.understand.exercises, 'understand', 3);
+  const rep = scene.repeat && scene.repeat.cues;
+  if (!Array.isArray(rep) || !rep.length) { errors.push(`${w}/repeat: needs cues[]`); }
+  (rep || []).forEach((id) => { if (!cueIds.has(id)) { errors.push(`${w}/repeat: unknown cue ${id}`); } });
+  const sp = scene.speak;
+  const secs = sp && sp.challenge && sp.challenge.seconds;
+  if (!sp || !sp.challenge || !isStr(sp.challenge.prompt) || !(Array.isArray(secs) && secs.length === 2 && secs[0] > 0 && secs[1] >= secs[0])) {
+    errors.push(`${w}/speak: needs challenge {prompt, seconds:[min,max]}`);
+  }
+  if (sp && sp.challenge && (!isStr(sp.challenge.model) || sp.challenge.model.split(/\s+/).length < 10)) { errors.push(`${w}/speak: challenge needs a model answer`); }
+  if (!sp || !Array.isArray(sp.rubric) || sp.rubric.length < 3) { errors.push(`${w}/speak: needs rubric (>= 3 criteria)`); }
+  const rem = scene.remember;
+  if (!rem || !Array.isArray(rem.items) || !rem.items.length) { errors.push(`${w}/remember: needs items[]`); }
+  ((rem && rem.items) || []).forEach((id) => { if (!exprIds.has(id)) { errors.push(`${w}/remember: unknown expression ${id}`); } });
+  checkSet(rem && rem.exercises, 'remember', 2);
+  ((rem && rem.exercises) || []).forEach((ex) => { if (ex.expr !== undefined && !exprIds.has(ex.expr)) { errors.push(`${w}/remember/${ex.id}: unknown expression ${ex.expr}`); } });
+  return errors;
+}
+
+/* index.json: [{ id, title, level, topic, minutes, status }] */
+export function validateCinemaIndex(index, availableIds = null) {
+  const errors = [];
+  if (!index || !Array.isArray(index.scenes)) { return ['cinema index: scenes[] missing']; }
+  const ids = new Set();
+  index.scenes.forEach((s, i) => {
+    const w = `cinema index/${s && s.id ? s.id : i}`;
+    if (!s || !isStr(s.id)) { errors.push(`${w}: missing id`); return; }
+    if (ids.has(s.id)) { errors.push(`${w}: duplicate id`); }
+    ids.add(s.id);
+    if (!isStr(s.title)) { errors.push(`${w}: missing title`); }
+    if (!LEVELS.includes(s.level)) { errors.push(`${w}: invalid level`); }
+    if (!isStr(s.topic)) { errors.push(`${w}: missing topic`); }
+    if (!SCENE_STATUS.includes(s.status)) { errors.push(`${w}: status must be available|planned`); }
+    if (availableIds && s.status === 'available' && !availableIds.has(s.id)) { errors.push(`${w}: marked available but no validated scene file`); }
+    if (availableIds && s.status !== 'available' && availableIds.has(s.id)) { errors.push(`${w}: scene file exists but marked planned`); }
+  });
+  return errors;
+}
+
+/* Activity ids of a scene in the learner's record (lessonId cinema:<id>). */
+export const sceneLessonId = (id) => `cinema:${id}`;
+export const sceneCardId = (sceneId, exprId) => `cin:${sceneId}:${exprId}`;
+
+/* An expression as a vocabulary item (spaced repetition / vocab cards). */
+export function expressionAsVocab(scene, x) {
+  return {
+    id: sceneCardId(scene.id, x.id),
+    word: x.text,
+    ipa: x.ipa || '',
+    pos: x.register,
+    es: x.meaning.es,
+    meaning: x.meaning,
+    example: x.example || (x.cue ? (scene.cues.find((c) => c.id === x.cue) || {}).text : '') || x.text,
+    accept: x.accept || [],
+    note: x.note,
+    scene: scene.id
+  };
 }
 
 /* Flatten weeks -> lessons with level/week, for lookups. */

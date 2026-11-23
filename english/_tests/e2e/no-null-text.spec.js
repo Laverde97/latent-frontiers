@@ -8,7 +8,7 @@
 import { test, expect } from '@playwright/test';
 import { FAKE_TTS, FAKE_ASR, openLab, rateRubric, trackErrors } from './helpers.js';
 
-const VIEWS = ['', '?view=path', '?view=speaking', '?view=listening', '?view=vocab', '?view=readwrite', '?view=assess', '?view=progress', '?view=settings', '?view=account'];
+const VIEWS = ['', '?view=path', '?view=speaking', '?view=listening', '?view=vocab', '?view=readwrite', '?view=assess', '?view=progress', '?view=settings', '?view=account', '?view=cinema', '?view=cinema&id=restaurant-a1'];
 const LESSONS = ['w01-l1', 'w01-l2', 'w01-l3', 'w01-l4', 'w01-l5', 'w01-review'];
 const BAD = /(^|[^\w-])(null|undefined|NaN)([^\w-]|$)/;
 

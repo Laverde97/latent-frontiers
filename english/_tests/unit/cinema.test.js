@@ -1,0 +1,208 @@
+/* Cinema English: cue utilities, scene validation (licences, providers,
+   cues, references), progress in the v3 record, merges between devices,
+   recommendations and spaced-repetition ids. Pure: no network, no account. */
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { cuesToLines, cuesToVTT, cueAt, cueAtOrBefore, segment, cueErrors, vttTime } from '../../app/core/cues.js';
+import { validateScene, validateCinemaIndex, expressionAsVocab, sceneCardId, sceneLessonId, MEDIA_PROVIDERS, flattenCurriculum } from '../../app/core/content.js';
+import { createInitialState, recordActivity, completeLesson, validateState } from '../../app/core/store.js';
+import { mergeStates } from '../../app/core/sync.js';
+import { recommend } from '../../app/core/recommender.js';
+import { countDue, newCard } from '../../app/core/srs.js';
+import { skillSummary } from '../../app/core/scoring.js';
+
+const dataDir = join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'data');
+const read = (p) => JSON.parse(readFileSync(join(dataDir, p), 'utf8'));
+const SCENE = read('cinema/scenes/restaurant-a1.json');
+const INDEX = read('cinema/index.json');
+const clone = (x) => JSON.parse(JSON.stringify(x));
+const T = (m) => new Date(Date.UTC(2026, 10, 23, 10, m, 0));
+
+const CUES = [
+  { id: 'a', start: 0, end: 2, speaker: 'A', text: 'Hello <there> & welcome', es: 'Hola' },
+  { id: 'b', start: 2.5, end: 4, speaker: 'B', text: 'Hi!' },
+  { id: 'c', start: 4.2, end: 6, speaker: 'A', text: 'How are you?', es: '¿Cómo estás?' }
+];
+
+test('cues: lines, active cue by time (binary search), gaps, segments', () => {
+  assert.deepEqual(cuesToLines(CUES)[0], { id: 'a', speaker: 'A', text: 'Hello <there> & welcome', es: 'Hola' });
+  assert.equal(cueAt(CUES, 0), 0);
+  assert.equal(cueAt(CUES, 1.99), 0);
+  assert.equal(cueAt(CUES, 2), -1, 'end is exclusive');
+  assert.equal(cueAt(CUES, 2.2), -1, 'gap between cues');
+  assert.equal(cueAt(CUES, 2.5), 1);
+  assert.equal(cueAt(CUES, 5.9), 2);
+  assert.equal(cueAt(CUES, 99), -1);
+  assert.equal(cueAtOrBefore(CUES, 2.2), 0);
+  assert.equal(cueAtOrBefore(CUES, -1), -1);
+  assert.deepEqual(segment(CUES, 'b', 'c'), { start: 2.5, end: 6, cues: CUES.slice(1) });
+  assert.equal(segment(CUES, 'c', 'a'), null);
+  assert.equal(segment(CUES, 'zz'), null);
+});
+
+test('cues: WebVTT in English and Spanish, escaped, with voices; Spanish skips untranslated cues', () => {
+  assert.equal(vttTime(75.5), '00:01:15.500');
+  assert.equal(vttTime(3723.004), '01:02:03.004');
+  const en = cuesToVTT(CUES);
+  assert.ok(en.startsWith('WEBVTT\n\n'));
+  assert.match(en, /a\n00:00:00\.000 --> 00:00:02\.000\n<v A>Hello &lt;there&gt; &amp; welcome\n/);
+  assert.equal((en.match(/-->/g) || []).length, 3);
+  const es = cuesToVTT(CUES, { lang: 'es', speaker: false });
+  assert.equal((es.match(/-->/g) || []).length, 2);
+  assert.match(es, /c\n00:00:04\.200 --> 00:00:06\.000\n¿Cómo estás\?\n/);
+});
+
+test('cues: structural errors (overlap, order, times, ids, arrows)', () => {
+  assert.deepEqual(cueErrors(CUES), []);
+  const bad = clone(CUES);
+  bad[1].start = 1.5;
+  assert.ok(cueErrors(bad).some((e) => /overlaps/.test(e)));
+  const bad2 = clone(CUES); bad2[2].end = 4.2;
+  assert.ok(cueErrors(bad2).some((e) => /start < end/.test(e)));
+  const bad3 = clone(CUES); bad3[2].id = 'a';
+  assert.ok(cueErrors(bad3).some((e) => /duplicate id/.test(e)));
+  const bad4 = clone(CUES); bad4[0].text = 'a --> b';
+  assert.ok(cueErrors(bad4).some((e) => /-->/.test(e)));
+});
+
+test('the pilot scene and the index are valid; the pilot is script mode and a draft', () => {
+  assert.deepEqual(validateScene(SCENE), []);
+  assert.equal(SCENE.media.provider, 'script');
+  assert.equal(SCENE.review.status, 'draft');
+  assert.deepEqual(validateCinemaIndex(INDEX, new Set(['restaurant-a1'])), []);
+  /* A1 → C1 progression is kept in the index */
+  assert.deepEqual([...new Set(INDEX.scenes.map((s) => s.level))], ['A1', 'A2', 'B1', 'B2', 'C1']);
+  assert.ok(validateCinemaIndex(INDEX, new Set()).some((e) => /no validated scene file/.test(e)));
+});
+
+test('licences: any audiovisual provider needs a complete, verified licence; unknown providers are rejected', () => {
+  assert.deepEqual(MEDIA_PROVIDERS, ['script', 'self', 'youtube-nocookie', 'vimeo']);
+  const own = clone(SCENE);
+  own.media = { provider: 'self', src: 'cinema/media/restaurant-a1.webm', allowsSegments: true };
+  assert.ok(validateScene(own).some((e) => /complete license/.test(e)), 'no licence');
+  own.media.license = { type: 'CC BY 4.0', holder: 'Latent Frontiers', url: 'https://example.org/licence', verifiedAt: '2026-11-23' };
+  assert.deepEqual(validateScene(own), []);
+  own.media.license.verifiedAt = 'soon';
+  assert.ok(validateScene(own).some((e) => /complete license/.test(e)), 'unverified');
+  own.media.license.verifiedAt = '2026-11-23';
+  own.media.license.url = 'http://example.org';
+  assert.ok(validateScene(own).some((e) => /https/.test(e)));
+  own.media.license.url = 'https://example.org/licence';
+  delete own.media.allowsSegments;
+  assert.ok(validateScene(own).some((e) => /allowsSegments/.test(e)));
+  own.media.allowsSegments = false;
+  own.media.src = 'https://cdn.example.com/film.mp4';
+  assert.ok(validateScene(own).some((e) => /relative src/.test(e)), 'remote files are not accepted for self');
+  own.media.src = '../../secret.mp4';
+  assert.ok(validateScene(own).some((e) => /relative src/.test(e)));
+
+  const yt = clone(SCENE);
+  yt.media = { provider: 'youtube-nocookie', videoId: 'abcDEF12345', allowsSegments: false, license: { type: 'Standard YouTube', holder: 'Owner', url: 'https://example.org', verifiedAt: '2026-11-23' } };
+  assert.deepEqual(validateScene(yt), []);
+  yt.media.videoId = '';
+  assert.ok(validateScene(yt).some((e) => /videoId/.test(e)));
+
+  const film = clone(SCENE);
+  film.media = { provider: 'netflix', src: 'clip.mp4' };
+  assert.ok(validateScene(film).some((e) => /media.provider must be one of/.test(e)));
+});
+
+test('scene references: repeat cues, remember expressions, exercise cues, expression text in its cue', () => {
+  const s = clone(SCENE);
+  s.repeat.cues.push('c99');
+  s.remember.items.push('nope');
+  s.understand.exercises[1].cue = 'c77';
+  s.expressions[0].cue = 'c3';
+  s.review.status = 'reviewed';
+  const errs = validateScene(s);
+  for (const re of [/repeat: unknown cue c99/, /remember: unknown expression nope/, /unknown cue c77/, /does not appear in cue c3/, /reviewed scene needs reviewer/]) {
+    assert.ok(errs.some((e) => re.test(e)), `expected ${re}`);
+  }
+});
+
+test('progress: one activity per phase under cinema:<id>, evidence by skill, completion like a lesson, state stays v3-valid', () => {
+  const st = createInitialState(T(0));
+  const L = sceneLessonId(SCENE.id);
+  assert.equal(L, 'cinema:restaurant-a1');
+  recordActivity(st, L, 'watch', { score: 0, max: 0, source: 'self', skill: null }, T(1));
+  recordActivity(st, L, 'understand', { score: 4, max: 6, source: 'auto', skill: 'listening' }, T(2));
+  recordActivity(st, L, 'understand', { score: 6, max: 6, source: 'auto', skill: 'listening' }, T(3));
+  recordActivity(st, L, 'repeat', { score: 9, max: 12, source: 'self', skill: 'speaking' }, T(4));
+  recordActivity(st, L, 'speak', { score: 12, max: 16, source: 'self', skill: 'speaking' }, T(5));
+  assert.equal(completeLesson(st, L, ['watch', 'understand', 'repeat', 'speak', 'remember']).ok, false);
+  recordActivity(st, L, 'remember', { score: 2, max: 4, source: 'auto', skill: 'listening' }, T(6));
+  const res = completeLesson(st, L, ['watch', 'understand', 'repeat', 'speak', 'remember'], 0.7, T(7));
+  assert.equal(res.ok, true);
+  assert.deepEqual(res.weak, ['remember']);
+  const a = st.lessons[L].activities.understand;
+  assert.equal(a.attempts, 2);
+  assert.equal(a.best, 1);
+  assert.equal(a.history.length, 2);
+  /* watching is not graded: no evidence; repeats count once in indicators */
+  assert.equal(st.evidence.filter((e) => e.activityId === 'watch').length, 0);
+  const sum = skillSummary(st.evidence);
+  assert.equal(sum.listening.auto.n, 2, 'understand (latest) + remember');
+  assert.equal(sum.speaking.self.n, 2);
+  assert.deepEqual(validateState(st), []);
+});
+
+test('merge between devices: cinema attempts from two writers are summed, history is united, nothing is lost', () => {
+  const base = createInitialState(T(0));
+  const L = sceneLessonId(SCENE.id);
+  const A = clone(base);
+  const B = clone(base);
+  recordActivity(A, L, 'understand', { score: 3, max: 6, source: 'auto', skill: 'listening' }, T(1), 'writer-a');
+  recordActivity(B, L, 'understand', { score: 5, max: 6, source: 'auto', skill: 'listening' }, T(2), 'writer-b');
+  recordActivity(B, L, 'understand', { score: 6, max: 6, source: 'auto', skill: 'listening' }, T(3), 'writer-b');
+  A.srs[sceneCardId(SCENE.id, 'id-like')] = newCard(T(1));
+  const m1 = mergeStates(A, B);
+  const m2 = mergeStates(B, A);
+  for (const m of [m1, m2]) {
+    const e = m.lessons[L].activities.understand;
+    assert.equal(e.attempts, 3);
+    assert.deepEqual(e.counts, { 'writer-a': 1, 'writer-b': 2 });
+    assert.equal(e.history.length, 3);
+    assert.equal(e.best, 1);
+    assert.ok(m.srs['cin:restaurant-a1:id-like']);
+    assert.equal(m.evidence.length, 3);
+    assert.deepEqual(validateState(m), []);
+  }
+  assert.deepEqual(m1.lessons, m2.lessons, 'merge is symmetric');
+});
+
+test('spaced repetition ids: every expression card the scene creates resolves to a vocabulary item', () => {
+  const ids = SCENE.remember.items.map((x) => sceneCardId(SCENE.id, x));
+  const vocab = new Map(SCENE.expressions.map((x) => expressionAsVocab(SCENE, x)).map((v) => [v.id, v]));
+  for (const id of ids) {
+    assert.ok(vocab.has(id), id);
+    const v = vocab.get(id);
+    assert.ok(v.word && v.es && v.example, `${id} has word, Spanish meaning and example`);
+  }
+  /* what the dashboard counts is exactly what the review can show */
+  const st = createInitialState(T(0));
+  ids.forEach((id) => { st.srs[id] = newCard(T(0)); });
+  const shown = Object.keys(st.srs).filter((id) => vocab.has(id));
+  assert.equal(countDue(st.srs, T(1)), shown.length);
+  assert.equal(expressionAsVocab(SCENE, SCENE.expressions.find((x) => x.id === 'id-like')).example, "Yes. I'd like the chicken salad, please.");
+});
+
+test('recommendations: a scene in progress is continued (R2); a new scene is offered after the first lesson (R8); no scenes = unchanged', () => {
+  const cur = flattenCurriculum(read('curriculum.json'));
+  const scenes = INDEX.scenes;
+  const st = createInitialState(T(0));
+  const base = recommend(st, cur, T(10)).map((r) => r.rule);
+  assert.deepEqual(recommend(st, cur, T(10), { scenes }).map((r) => r.rule), base, 'nothing completed yet: no scene suggestion');
+  st.lessons['w01-l1'] = { status: 'completed', activities: {}, completedAt: T(1).toISOString() };
+  let recs = recommend(st, cur, T(10), { scenes });
+  const r8 = recs.find((r) => r.rule === 'R8');
+  assert.deepEqual(r8 && { view: r8.view, id: r8.id }, { view: 'cinema', id: 'restaurant-a1' });
+  assert.ok(!recs.some((r) => r.id === 'airport-a1'), 'planned scenes are never recommended');
+  recordActivity(st, 'cinema:restaurant-a1', 'watch', { score: 0, max: 0, source: 'self', skill: null }, T(2));
+  recs = recommend(st, cur, T(10), { scenes });
+  assert.ok(recs.some((r) => r.rule === 'R2' && r.view === 'cinema' && r.id === 'restaurant-a1'));
+  assert.ok(!recs.some((r) => r.rule === 'R8'));
+  assert.deepEqual(recommend(st, cur, T(10)).map((r) => r.rule).filter((r) => r === 'R8'), []);
+});

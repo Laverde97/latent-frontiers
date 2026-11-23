@@ -36,7 +36,7 @@ export async function renderDashboard(ctx) {
   const cur = ctx.data.curriculum;
   const est = estimateLevel(st, cur);
   const sum = skillSummary(st.evidence);
-  const recs = recommend(st, cur);
+  const recs = recommend(st, cur, new Date(), { scenes: ctx.data.cinemaIndex.scenes });
   const next = nextLesson(st, cur);
   const completed = cur.lessons.filter((l) => st.lessons[l.id] && st.lessons[l.id].status === 'completed').length;
   const available = cur.lessons.filter((l) => l.status === 'available').length;
@@ -204,6 +204,20 @@ export function renderProgress(ctx) {
     rows.length ? h('table', { class: 'efl-table', 'data-testid': 'history' }, h('thead', null, h('tr', null,
       h('th', { scope: 'col' }, t('prog.lesson')), h('th', { scope: 'col' }, t('prog.status')), h('th', { scope: 'col' }, t('prog.autoMean')), h('th', { scope: 'col' }, t('prog.completedAt')))), h('tbody', null, rows))
       : h('p', { class: 'efl-muted' }, t('prog.noHistory'))));
+
+  /* Cinema English scenes */
+  const scenes = ctx.data.cinemaIndex.scenes.filter((sc) => st.lessons[`cinema:${sc.id}`]);
+  root.append(h('section', { class: 'efl-card efl-card--wide' }, h('h3', { class: 'efl-h4' }, t('prog.cinema')),
+    scenes.length ? h('table', { class: 'efl-table', 'data-testid': 'cinema-history' }, h('thead', null, h('tr', null,
+      h('th', { scope: 'col' }, t('prog.scene')), h('th', { scope: 'col' }, t('prog.status')), h('th', { scope: 'col' }, t('cin.phasesCol')), h('th', { scope: 'col' }, t('prog.autoMean')), h('th', { scope: 'col' }, t('prog.completedAt')))),
+    h('tbody', null, scenes.map((sc) => {
+      const r = st.lessons[`cinema:${sc.id}`];
+      const done = ['watch', 'understand', 'repeat', 'speak', 'remember'].filter((p) => r.activities[p]).length;
+      return h('tr', null, h('td', null, h('button', { type: 'button', class: 'efl-linkbtn', lang: 'en', onclick: () => ctx.go('cinema', { id: sc.id }) }, sc.title), ` · ${sc.level}`),
+        h('td', null, t(`status.${r.status === 'completed' ? (r.needsReview ? 'review' : 'completed') : 'in_progress'}`)),
+        h('td', null, `${done} / 5`), h('td', null, r.autoMean == null ? '—' : pct(r.autoMean)), h('td', null, r.completedAt ? r.completedAt.slice(0, 10) : '—'));
+    })))
+      : h('p', { class: 'efl-muted' }, t('prog.noScenes'))));
 
   /* evidence log */
   const recent = st.evidence.slice(-15).reverse();

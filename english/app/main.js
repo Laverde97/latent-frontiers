@@ -15,13 +15,14 @@ import { AuthService } from './account/auth.js';
 import { AccountController } from './account/controller.js';
 import { ACCOUNT_CONFIG } from './config.js';
 import { renderAccount } from './ui/views/account.js';
-import { loadJSON, flattenCurriculum } from './core/content.js';
+import { loadJSON, flattenCurriculum, expressionAsVocab } from './core/content.js';
 import { PracticeTimer, studyDays } from './core/time.js';
 import { configureTTS, ttsHooks } from './audio/tts.js';
 import { renderDashboard, renderPath, renderProgress } from './ui/views/overview.js';
 import { renderLesson } from './ui/views/lesson.js';
 import { renderSpeaking, renderListening, renderVocab, renderReadWrite } from './ui/views/studios.js';
 import { renderAssess } from './ui/views/assess.js';
+import { renderCinema } from './ui/views/cinema.js';
 import { renderSettings } from './ui/views/settings.js';
 
 const VIEWS = {
@@ -32,16 +33,17 @@ const VIEWS = {
   listening: renderListening,
   vocab: renderVocab,
   readwrite: renderReadWrite,
+  cinema: renderCinema,
   assess: renderAssess,
   progress: renderProgress,
   settings: renderSettings,
   account: renderAccount
 };
-const NAV = ['dashboard', 'path', 'speaking', 'listening', 'vocab', 'readwrite', 'assess', 'progress', 'settings'];
+const NAV = ['dashboard', 'path', 'cinema', 'speaking', 'listening', 'vocab', 'readwrite', 'assess', 'progress', 'settings'];
 
 async function loadData() {
-  const [rawCur, vocabFile, tipsFile] = await Promise.all([
-    loadJSON('curriculum.json'), loadJSON('vocab/a1-w01.json'), loadJSON('pronunciation.json')
+  const [rawCur, vocabFile, tipsFile, cinemaIndex] = await Promise.all([
+    loadJSON('curriculum.json'), loadJSON('vocab/a1-w01.json'), loadJSON('pronunciation.json'), loadJSON('cinema/index.json')
   ]);
   const curriculum = flattenCurriculum(rawCur);
   const integratives = rawCur.weeks.map((w) => ({ ...w.integrative, week: w.week, level: w.level, order: 6 }));
@@ -55,7 +57,24 @@ async function loadData() {
     lessonCache.set(id, full);
     return full;
   };
+  /* Cinema English: scenes load on demand; their expressions join the
+     vocabulary map (as «cin:<scene>:<expression>») so spaced repetition
+     shows exactly the cards it counts */
+  const getScene = (id) => loadJSON(`cinema/scenes/${id}.json`);
+  const registerSceneVocab = (scene) => {
+    for (const x of scene.expressions) { const v = expressionAsVocab(scene, x); vocab.set(v.id, v); }
+  };
+  const loadSceneVocab = async (srs) => {
+    const ids = new Set(Object.keys(srs).filter((k) => k.startsWith('cin:')).map((k) => k.split(':')[1]));
+    const known = new Set(cinemaIndex.scenes.filter((s) => s.status === 'available').map((s) => s.id));
+    const scenes = await Promise.all([...ids].filter((id) => known.has(id)).map((id) => getScene(id).catch(() => null)));
+    scenes.filter(Boolean).forEach(registerSceneVocab);
+  };
   return {
+    cinemaIndex,
+    getScene,
+    registerSceneVocab,
+    loadSceneVocab,
     curriculum,
     integratives,
     vocab,

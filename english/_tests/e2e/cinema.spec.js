@@ -1,0 +1,313 @@
+/* Cinema English: scene list A1 → C1, the five phases of the pilot scene in
+   script mode, «Repeat activity» with history, captions, progress in the
+   v3 record (panel, «My progress», spaced repetition), English interface,
+   accessibility and mobile layout. The HTML5 video player is checked with
+   a TECHNICAL fixture generated inside the test (a WAV tone, no teaching
+   content, never written to the site): there is no own or licensed scene
+   video yet. Guest mode only, simulated data, no account. */
+import { test, expect } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
+import { FAKE_TTS, trackErrors, openLab, readData, solveExercises, rateRubric, recordFor, setSiteLang } from './helpers.js';
+
+const SCENE = readData('cinema/scenes/restaurant-a1.json');
+const INDEX = readData('cinema/index.json');
+const LID = 'cinema:restaurant-a1';
+const AXE_TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];
+const BAD = /(^|[^\w-])(null|undefined|NaN)([^\w-]|$)/;
+const rec = (page) => page.evaluate((l) => JSON.parse(JSON.stringify(window.__efl.store.state.lessons[l] || null)), LID);
+
+async function axe(page) {
+  const r = await new AxeBuilder({ page }).include('#efl-app').withTags(AXE_TAGS).analyze();
+  expect(r.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(' ')}`)).toEqual([]);
+}
+
+/* ---- technical video fixture -------------------------------------------- */
+function wavTone(seconds = 52, rate = 8000) {
+  const n = seconds * rate;
+  const buf = Buffer.alloc(44 + n);
+  buf.write('RIFF', 0); buf.writeUInt32LE(36 + n, 4); buf.write('WAVE', 8);
+  buf.write('fmt ', 12); buf.writeUInt32LE(16, 16); buf.writeUInt16LE(1, 20); buf.writeUInt16LE(1, 22);
+  buf.writeUInt32LE(rate, 24); buf.writeUInt32LE(rate, 28); buf.writeUInt16LE(1, 32); buf.writeUInt16LE(8, 34);
+  buf.write('data', 36); buf.writeUInt32LE(n, 40);
+  for (let i = 0; i < n; i++) { buf[44 + i] = 128 + Math.round(20 * Math.sin((2 * Math.PI * 220 * i) / rate)); }
+  return buf;
+}
+const WAV = wavTone();
+
+/* serves an extra, available fixture scene that uses provider "self" (or
+   another provider), only inside this browser context */
+async function withFixtureScene(page, media, { serveMedia = true } = {}) {
+  const fixture = { ...JSON.parse(JSON.stringify(SCENE)), id: 'fixture-self', title: 'Technical fixture (not content)', media };
+  await page.route('**/data/cinema/index.json', (route) => route.fulfill({
+    contentType: 'application/json',
+    body: JSON.stringify({ scenes: [...INDEX.scenes, { id: 'fixture-self', title: fixture.title, level: 'A1', topic: 'restaurant', minutes: 5, status: 'available' }] })
+  }));
+  await page.route('**/data/cinema/scenes/fixture-self.json', (route) => route.fulfill({ contentType: 'application/json', body: JSON.stringify(fixture) }));
+  /* byte ranges, like a static server: the browser can seek */
+  await page.route('**/data/cinema/media/fixture.wav', (route) => {
+    if (!serveMedia) { return route.fulfill({ status: 404, body: 'not found' }); }
+    const m = /bytes=(\d+)-(\d*)/.exec(route.request().headers().range || '');
+    if (!m) { return route.fulfill({ status: 200, contentType: 'audio/wav', body: WAV, headers: { 'Accept-Ranges': 'bytes' } }); }
+    const start = Number(m[1]);
+    const end = m[2] ? Math.min(Number(m[2]), WAV.length - 1) : WAV.length - 1;
+    return route.fulfill({ status: 206, contentType: 'audio/wav', body: WAV.subarray(start, end + 1),
+      headers: { 'Accept-Ranges': 'bytes', 'Content-Range': `bytes ${start}-${end}/${WAV.length}` } });
+  });
+}
+const SELF_MEDIA = { provider: 'self', src: 'cinema/media/fixture.wav', allowsSegments: true, license: { type: 'test fixture', holder: 'Latent Frontiers tests', url: 'https://example.org/test-fixture', verifiedAt: '2026-11-23' } };
+
+/* ------------------------------------------------------------------------- */
+
+test('scene list: A1 → C1 levels, only the pilot is available, planned scenes cannot be opened; nav entry; axe', async ({ page }) => {
+  const errors = trackErrors(page);
+  await page.addInitScript(FAKE_TTS);
+  await openLab(page, '?view=cinema');
+  await expect(page.locator('.efl-nav [data-view="cinema"]')).toHaveAttribute('aria-current', 'page');
+  for (const lv of ['A1', 'A2', 'B1', 'B2', 'C1']) { await expect(page.locator(`section[data-level="${lv}"]`)).toHaveCount(1); }
+  await expect(page.locator('[data-testid="cinema-media-note"]')).toContainText(/modo guion|script mode/);
+  const available = INDEX.scenes.filter((s) => s.status === 'available');
+  await expect(page.locator('.efl-scene-card:not(.is-planned)')).toHaveCount(available.length);
+  await expect(page.locator('[data-testid="scene-airport-a1"] button')).toHaveCount(0);
+  await expect(page.locator('[data-testid="scene-airport-a1"]')).toContainText(/Próximamente|Coming soon/);
+  await axe(page);
+  await page.screenshot({ path: '_tests/results/cinema-list-es.png', fullPage: true });
+  /* a planned scene opened by URL is refused, not half-rendered */
+  await openLab(page, '?view=cinema&id=airport-a1');
+  await expect(page.locator('h2')).toHaveText(/todavía no está disponible|not available yet/);
+  expect(errors).toEqual([]);
+});
+
+test('pilot scene in script mode: 5 phases, captions EN / EN+ES / off, progress v3, SRS, repeat with history, summary', async ({ page }) => {
+  test.setTimeout(240000);
+  const errors = trackErrors(page);
+  await page.addInitScript(FAKE_TTS);
+  await openLab(page, '?view=cinema&id=restaurant-a1');
+  const stage = page.locator('.efl-stage');
+  await expect(page.locator('[data-testid="scene-draft"]')).toBeVisible();
+  await expect(page.locator('[data-testid="step-position"]')).toHaveText(/Paso 1 de 5|Step 1 of 5/);
+  await expect(stage.locator('[data-testid="script-mode"]')).toBeVisible();
+  await expect(stage.locator('.efl-scene__art img')).toHaveAttribute('alt', /restaurante|restaurant/);
+  await expect(stage.locator('[data-testid="next-step"]')).toBeDisabled();
+
+  /* 1. Watch: captions follow the line being spoken; mode changes apply */
+  await stage.locator('[data-testid="player-play"]').click();
+  const caps = stage.locator('[data-testid="captions"]');
+  await expect(caps.locator('.efl-captions__en')).not.toHaveText('');
+  await stage.locator('[data-testid="caption-mode"]').selectOption('en-es');
+  await expect(caps).toHaveAttribute('data-mode', 'en-es');
+  await expect(caps.locator('.efl-captions__es')).toBeVisible();
+  /* the whole scene plays → «watched» is saved on its own */
+  await expect(stage).toContainText(/Paso guardado en tu progreso|Step saved/, { timeout: 30000 });
+  await expect(caps.locator('.efl-captions__en')).toHaveText(SCENE.cues[SCENE.cues.length - 1].text);
+  await expect(caps.locator('.efl-captions__es')).toHaveText(SCENE.cues[SCENE.cues.length - 1].es);
+  await page.screenshot({ path: '_tests/results/cinema-watch-es.png', fullPage: false });
+  await stage.locator('[data-testid="caption-mode"]').selectOption('off');
+  await expect(caps).toBeHidden();
+  const spoken = await page.evaluate(() => window.__spoken.map((s) => s.text));
+  expect(spoken).toEqual(SCENE.cues.map((c) => c.text));
+  let r = await rec(page);
+  expect(r.activities.watch.attempts).toBe(1);
+  expect(await page.evaluate(() => window.__efl.store.state.evidence.length)).toBe(0);   /* watching is not graded */
+  await stage.locator('[data-testid="next-step"]').click();
+
+  /* 2. Understand */
+  await expect(page.locator('[data-testid="step-position"]')).toHaveText(/Paso 2 de 5|Step 2 of 5/);
+  await solveExercises(page, stage, SCENE.understand.exercises, 'cin-');
+  await expect(stage.locator('[data-testid="attempt-compare"]')).toHaveAttribute('data-kind', 'first');
+  await stage.locator('[data-testid="next-step"]').click();
+
+  /* 3. Repeat (shadowing rubric) */
+  await expect(stage.locator('.efl-repeat')).toHaveCount(SCENE.repeat.cues.length);
+  await rateRubric(stage, 3);
+  await stage.locator('[data-testid="next-step"]').click();
+
+  /* 4. Speak: record, then self-assess */
+  await expect(stage.locator('.efl-challenge__prompt')).toHaveText(SCENE.speak.challenge.prompt);
+  await recordFor(page, stage);
+  await rateRubric(stage, 4);
+  await stage.locator('[data-testid="next-step"]').click();
+
+  /* 5. Remember: expression cards + quick check → SRS */
+  await expect(stage.locator('.efl-expr')).toHaveCount(SCENE.remember.items.length);
+  await solveExercises(page, stage, SCENE.remember.exercises, 'cin-');
+  await stage.locator('[data-testid="next-step"]').click();
+  await expect(page.locator('[data-testid="scene-complete"]')).toBeVisible();
+  await page.screenshot({ path: '_tests/results/cinema-summary-es.png', fullPage: false });
+
+  r = await rec(page);
+  expect(r.status).toBe('completed');
+  expect(r.needsReview).toBe(false);
+  expect(Object.keys(r.activities)).toEqual(expect.arrayContaining(['watch', 'understand', 'repeat', 'speak', 'remember', 'speak-rec']));
+  const st = await page.evaluate(() => JSON.parse(JSON.stringify(window.__efl.store.state)));
+  const ev = st.evidence.filter((e) => e.lessonId === LID);
+  expect(ev.map((e) => `${e.activityId}:${e.skill}:${e.source}`).filter((x) => !x.startsWith('speak-rec'))).toEqual(
+    ['understand:listening:auto', 'repeat:speaking:self', 'speak:speaking:self', 'remember:listening:auto']);
+  const cards = Object.keys(st.srs).filter((k) => k.startsWith('cin:restaurant-a1:'));
+  expect(cards.sort()).toEqual(SCENE.remember.items.map((x) => `cin:restaurant-a1:${x}`).sort());
+  expect(st.version).toBe(3);
+
+  /* «Repeat activity» on Understand: a 2nd attempt with dates; completed stays */
+  const srsBefore = JSON.stringify(st.srs);
+  await page.locator('.efl-stepper [data-step="understand"]').click();
+  await expect(stage.locator('[data-testid="attempt-history"]')).toBeVisible();   /* earlier attempt shown; a fresh round is ready */
+  await solveExercises(page, stage, SCENE.understand.exercises, 'cin-');
+  await expect(stage.locator('[data-testid="attempt-compare"]')).toHaveAttribute('data-kind', 'equalBest');
+  const hist = stage.locator('[data-testid="attempt-history"]').last();
+  await expect(hist.locator('[data-testid="attempt-count"]')).toHaveText(/Intentos: 2|Attempts: 2/);
+  r = await rec(page);
+  expect(r.activities.understand.attempts).toBe(2);
+  expect(r.activities.understand.history).toHaveLength(2);
+  expect(r.status).toBe('completed');
+  expect(JSON.stringify(await page.evaluate(() => window.__efl.store.state.srs))).toBe(srsBefore);
+
+  /* «My progress» shows the scene; the dashboard counts its cards as due */
+  await page.locator('.efl-nav [data-view="progress"]').click();
+  const row = page.locator('[data-testid="cinema-history"] tbody tr');
+  await expect(row).toHaveCount(1);
+  await expect(row).toContainText('5 / 5');
+  await expect(row).toContainText(SCENE.title);
+
+  /* spaced repetition: the review shows exactly the cards the dashboard counts */
+  await page.locator('.efl-nav [data-view="dashboard"]').click();
+  const due = Number(await page.locator('.efl-card', { hasText: /Repasos|Reviews/ }).locator('.efl-big').textContent());
+  expect(due).toBeGreaterThan(0);   /* new cards are due now; cards answered right today are not */
+  await page.locator('.efl-nav [data-view="vocab"]').click();
+  await expect(page.locator('[data-testid="srs-session"]')).toContainText(new RegExp(`(Tarjeta|Card) 1 (de|of) ${Math.min(20, due)}`));
+  const browse = page.locator('.efl-vocab-grid .efl-vcard', { hasText: 'Can I have the bill' });
+  await expect(browse).toHaveCount(1);
+  await expect(browse).toContainText(/Expresión de Cinema English|Cinema English expression/);
+  expect(errors).toEqual([]);
+});
+
+test('resume and navigation: reopening continues at the next phase, «← Previous» works, the recommender offers the scene', async ({ page }) => {
+  const errors = trackErrors(page);
+  await page.addInitScript(FAKE_TTS);
+  await openLab(page, '?view=cinema&id=restaurant-a1');
+  const stage = page.locator('.efl-stage');
+  await stage.locator('[data-testid="player-play"]').click();
+  await expect(stage.locator('[data-testid="mark-watched"]')).toBeEnabled();
+  await stage.locator('[data-testid="mark-watched"]').click();
+  await expect(stage.locator('[data-testid="next-step"]')).toBeEnabled();
+  await openLab(page, '?view=cinema&id=restaurant-a1');
+  await expect(page.locator('[data-testid="step-position"]')).toHaveText(/Paso 2 de 5|Step 2 of 5/);
+  await expect(page.locator('[data-testid="resume-notice"]')).toBeVisible();
+  await stage.locator('[data-testid="prev-step"]').click();
+  await expect(page.locator('[data-testid="step-position"]')).toHaveText(/Paso 1 de 5|Step 1 of 5/);
+  await page.locator('.efl-nav [data-view="dashboard"]').click();
+  const recBtn = page.locator('[data-testid="recs"] button', { hasText: SCENE.title });
+  await expect(recBtn).toHaveCount(1);
+  await recBtn.click();
+  await expect(page.locator('h2')).toHaveText(SCENE.title);
+  expect(errors).toEqual([]);
+});
+
+test('English interface: every phase translated (no missing keys), no "null"/"undefined", axe on every phase', async ({ page }) => {
+  const errors = trackErrors(page);
+  await setSiteLang(page, 'en');
+  await page.addInitScript(FAKE_TTS);
+  await openLab(page, '?view=cinema&id=restaurant-a1');
+  await expect(page.locator('.efl-nav [data-view="cinema"]')).toHaveText('Cinema English');
+  await expect(page.locator('[data-testid="step-position"]')).toHaveText('Step 1 of 5');
+  for (const phase of ['watch', 'understand', 'repeat', 'speak', 'remember']) {
+    await page.locator(`.efl-stepper [data-step="${phase}"]`).click();
+    await expect(page.locator('.efl-stage h3').first()).toContainText(/Watch|Understand|Repeat|Speak|Remember/);
+    const text = await page.locator('#efl-app').innerText();
+    expect(text).not.toMatch(BAD);
+    expect(await page.evaluate(() => [...window.__efl.missingKeys])).toEqual([]);
+    await axe(page);
+    if (phase === 'remember') { await page.screenshot({ path: '_tests/results/cinema-remember-en.png', fullPage: false }); }
+  }
+  expect(errors).toEqual([]);
+});
+
+test('HTML5 video player (technical fixture): WebVTT tracks EN/ES, line navigation stops at the end of the line, speed, captions, transcript', async ({ page }) => {
+  const errors = trackErrors(page);
+  await page.addInitScript(FAKE_TTS);
+  await withFixtureScene(page, SELF_MEDIA);
+  await openLab(page, '?view=cinema&id=fixture-self');
+  const stage = page.locator('.efl-stage');
+  const video = stage.locator('[data-testid="scene-video"]');
+  await expect(video).toHaveCount(1);
+  await expect(stage.locator('[data-testid="media-license"]')).toContainText('Latent Frontiers tests');
+  await expect.poll(() => video.evaluate((v) => v.readyState)).toBeGreaterThanOrEqual(1);
+  /* two subtitle tracks generated from the cues, with every cue */
+  const tracks = await video.evaluate((v) => [...v.textTracks].map((t) => ({ lang: t.language, kind: t.kind })));
+  expect(tracks).toEqual([{ lang: 'en', kind: 'subtitles' }, { lang: 'es', kind: 'subtitles' }]);
+  await expect.poll(() => video.evaluate((v) => (v.textTracks[0].cues ? v.textTracks[0].cues.length : 0))).toBe(SCENE.cues.length);
+  const firstCue = await video.evaluate((v) => ({ id: v.textTracks[0].cues[0].id, start: v.textTracks[0].cues[0].startTime, end: v.textTracks[0].cues[0].endTime }));
+  expect(firstCue).toEqual({ id: 'c1', start: SCENE.cues[0].start, end: SCENE.cues[0].end });
+
+  /* play one line from the transcript: it starts at the cue and pauses at its end */
+  await stage.locator('[data-testid="transcript-toggle"]').click();
+  const c3 = SCENE.cues.find((c) => c.id === 'c3');
+  await stage.locator('[data-testid="cue-c3"]').click();
+  await expect(stage.locator('[data-testid="captions"] .efl-captions__en')).toHaveText(c3.text, { timeout: 2000 });   /* it seeks, it does not play from 0 */
+  await expect.poll(() => video.evaluate((v) => v.paused), { timeout: 10000 }).toBe(true);
+  const t3 = await video.evaluate((v) => v.currentTime);
+  expect(t3).toBeGreaterThanOrEqual(c3.end - 0.05);
+  expect(t3).toBeLessThan(c3.end + 0.5);
+  await expect(stage.locator('.efl-transcript li').nth(2)).toHaveClass(/is-current/);
+
+  /* next / previous line, repeat line */
+  const c4 = SCENE.cues[3];
+  await stage.locator('[data-testid="player-next"]').click();
+  await expect(stage.locator('[data-testid="captions"] .efl-captions__en')).toHaveText(c4.text, { timeout: 2000 });
+  await expect.poll(() => video.evaluate((v) => v.paused), { timeout: 10000 }).toBe(true);
+  /* «previous» well into a line restarts it… */
+  await stage.locator('[data-testid="player-prev"]').click();
+  await expect.poll(() => video.evaluate((v) => v.currentTime), { timeout: 2000 }).toBeLessThan(c4.start + 0.6);
+  await expect(stage.locator('[data-testid="captions"] .efl-captions__en')).toHaveText(c4.text);
+  /* …and right at its start goes to the line before */
+  await stage.locator('[data-testid="player-prev"]').click();
+  await expect(stage.locator('[data-testid="captions"] .efl-captions__en')).toHaveText(c3.text, { timeout: 2000 });
+  await stage.locator('[data-testid="player-repeat"]').click();
+  await expect.poll(() => video.evaluate((v) => v.currentTime < 9.9 && v.currentTime >= 6.5)).toBe(true);
+
+  /* speed and captions mode */
+  await stage.locator('.efl-player__controls select').first().selectOption('0.8');
+  expect(await video.evaluate((v) => v.playbackRate)).toBe(0.8);
+  await stage.locator('[data-testid="caption-mode"]').selectOption('en-es');
+  await expect(stage.locator('[data-testid="captions"] .efl-captions__es')).toHaveText(c3.es);
+  await page.screenshot({ path: '_tests/results/cinema-video-fixture.png', fullPage: false });
+  await stage.locator('[data-testid="caption-mode"]').selectOption('off');
+  await expect(stage.locator('[data-testid="captions"]')).toBeHidden();
+  /* play / pause (the repeated line has stopped by itself first) */
+  await expect.poll(() => video.evaluate((v) => v.paused), { timeout: 10000 }).toBe(true);
+  await stage.locator('[data-testid="player-play"]').click();
+  await expect.poll(() => video.evaluate((v) => !v.paused)).toBe(true);
+  await stage.locator('[data-testid="player-play"]').click();
+  await expect.poll(() => video.evaluate((v) => v.paused)).toBe(true);
+  await axe(page);
+  expect(errors).toEqual([]);
+});
+
+test('video that cannot be loaded falls back to script mode and says so; YouTube/Vimeo are not loaded (no iframe)', async ({ page }) => {
+  const errors = trackErrors(page);
+  await page.addInitScript(FAKE_TTS);
+  await withFixtureScene(page, SELF_MEDIA, { serveMedia: false });
+  await openLab(page, '?view=cinema&id=fixture-self');
+  const stage = page.locator('.efl-stage');
+  await expect(stage.locator('[data-testid="video-error"]')).toBeVisible();
+  await expect(stage.locator('[data-testid="script-mode"]')).toBeVisible();
+  await stage.locator('[data-testid="player-play"]').click();
+  await expect(stage.locator('[data-testid="captions"] .efl-captions__en')).not.toHaveText('');
+
+  await page.unrouteAll({ behavior: 'ignoreErrors' });
+  await withFixtureScene(page, { provider: 'youtube-nocookie', videoId: 'abcDEF12345', allowsSegments: false, license: SELF_MEDIA.license });
+  await openLab(page, '?view=cinema&id=fixture-self');
+  await expect(stage.locator('[data-testid="provider-pending"]')).toBeVisible();
+  await expect(page.locator('iframe')).toHaveCount(0);
+  await expect(stage.locator('[data-testid="script-mode"]')).toBeVisible();
+  /* the failed media request is the only expected console error */
+  expect(errors.filter((e) => !/404|Failed to load resource/.test(e))).toEqual([]);
+});
+
+test('mobile: scene list and scene fit the screen (no horizontal scroll) @mobile', async ({ page }) => {
+  await page.addInitScript(FAKE_TTS);
+  for (const q of ['?view=cinema', '?view=cinema&id=restaurant-a1']) {
+    await openLab(page, q);
+    const over = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    expect(over).toBeLessThanOrEqual(0);
+  }
+  await page.screenshot({ path: '_tests/results/cinema-mobile.png', fullPage: false });
+});

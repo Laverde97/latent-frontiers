@@ -1,0 +1,98 @@
+{
+  "id": "restaurant-a1",
+  "title": "Ordering at a restaurant",
+  "level": "A1",
+  "topic": "restaurant",
+  "minutes": 25,
+  "register": "neutral",
+  "goal": {
+    "en": "Understand a waiter, order food and drinks politely and ask for the bill.",
+    "es": "Entender a un mesero, pedir comida y bebida con cortesía y pedir la cuenta."
+  },
+  "media": {
+    "provider": "script",
+    "illustration": "cinema/img/restaurant-a1.svg",
+    "illustrationAlt": {
+      "en": "Illustration: a small restaurant with a table for two, a waiter holding a menu and a customer sitting at the table.",
+      "es": "Ilustración: un restaurante pequeño con una mesa para dos, un mesero con una carta y una clienta sentada a la mesa."
+    }
+  },
+  "characters": [
+    { "name": "Waiter", "voice": "en-US" },
+    { "name": "Laura", "voice": "en-US" }
+  ],
+  "cues": [
+    { "id": "c1", "start": 0.0, "end": 3.2, "speaker": "Waiter", "text": "Good evening! A table for one?", "es": "¡Buenas noches! ¿Una mesa para una persona?" },
+    { "id": "c2", "start": 3.4, "end": 6.4, "speaker": "Laura", "text": "Yes, please. Can I sit by the window?", "es": "Sí, por favor. ¿Me puedo sentar junto a la ventana?" },
+    { "id": "c3", "start": 6.6, "end": 9.8, "speaker": "Waiter", "text": "Of course. Here is the menu.", "es": "Claro. Aquí tiene la carta." },
+    { "id": "c4", "start": 10.0, "end": 13.4, "speaker": "Waiter", "text": "Are you ready to order?", "es": "¿Está lista para pedir?" },
+    { "id": "c5", "start": 13.6, "end": 17.6, "speaker": "Laura", "text": "Yes. I'd like the chicken salad, please.", "es": "Sí. Quisiera la ensalada de pollo, por favor." },
+    { "id": "c6", "start": 17.8, "end": 20.6, "speaker": "Waiter", "text": "And what would you like to drink?", "es": "¿Y qué le gustaría tomar?" },
+    { "id": "c7", "start": 20.8, "end": 24.6, "speaker": "Laura", "text": "Just water, please. No ice.", "es": "Solo agua, por favor. Sin hielo." },
+    { "id": "c8", "start": 24.8, "end": 28.0, "speaker": "Waiter", "text": "Sure. Anything else?", "es": "Claro. ¿Algo más?" },
+    { "id": "c9", "start": 28.2, "end": 31.4, "speaker": "Laura", "text": "No, that's all, thank you.", "es": "No, eso es todo, gracias." },
+    { "id": "c10", "start": 31.6, "end": 35.0, "speaker": "Waiter", "text": "Here you are. Enjoy your meal!", "es": "Aquí tiene. ¡Buen provecho!" },
+    { "id": "c11", "start": 35.4, "end": 38.8, "speaker": "Laura", "text": "Excuse me. Can I have the bill, please?", "es": "Disculpe. ¿Me trae la cuenta, por favor?" },
+    { "id": "c12", "start": 39.0, "end": 42.6, "speaker": "Waiter", "text": "Of course. That's twelve dollars.", "es": "Claro. Son doce dólares." },
+    { "id": "c13", "start": 42.8, "end": 46.0, "speaker": "Laura", "text": "Can I pay by card?", "es": "¿Puedo pagar con tarjeta?" },
+    { "id": "c14", "start": 46.2, "end": 49.6, "speaker": "Waiter", "text": "Yes, no problem. Have a nice evening!", "es": "Sí, no hay problema. ¡Que tenga una buena noche!" }
+  ],
+  "expressions": [
+    { "id": "table-for-one", "text": "A table for one", "cue": "c1", "register": "neutral", "meaning": { "en": "A table for one person (said when you arrive at a restaurant).", "es": "Una mesa para una persona (se dice al llegar a un restaurante)." }, "accept": ["a table for one", "table for one"] },
+    { "id": "ready-to-order", "text": "ready to order", "cue": "c4", "register": "neutral", "meaning": { "en": "Prepared to say what food you want.", "es": "Listo para decir qué quieres comer (pedir)." }, "example": "Are you ready to order?" },
+    { "id": "id-like", "text": "I'd like", "cue": "c5", "register": "formal", "meaning": { "en": "A polite way to say 'I want'.", "es": "Forma cortés de decir «quiero»: «quisiera»." }, "note": { "en": "I'd like = I would like. 'I want' can sound rude when you order.", "es": "I'd like = I would like. «I want» puede sonar brusco al pedir." }, "accept": ["i would like"] },
+    { "id": "what-to-drink", "text": "what would you like to drink", "cue": "c6", "register": "formal", "meaning": { "en": "A polite question about drinks.", "es": "Pregunta cortés sobre la bebida: «¿qué le gustaría tomar?»." }, "example": "And what would you like to drink?" },
+    { "id": "thats-all", "text": "that's all", "cue": "c9", "register": "neutral", "meaning": { "en": "You don't want anything more.", "es": "No quieres nada más: «eso es todo»." }, "accept": ["that is all"] },
+    { "id": "enjoy-your-meal", "text": "Enjoy your meal", "cue": "c10", "register": "neutral", "meaning": { "en": "Said when food is served, like 'have a good meal'.", "es": "Se dice al servir la comida: «buen provecho»." } },
+    { "id": "the-bill", "text": "Can I have the bill", "cue": "c11", "register": "neutral", "meaning": { "en": "A polite request to pay at the end of the meal.", "es": "Pedido cortés para pagar al final: «¿me trae la cuenta?»." }, "note": { "en": "In the US people also say 'the check'.", "es": "En EE. UU. también se dice «the check»." }, "accept": ["can i have the check", "can i have the bill please"] },
+    { "id": "pay-by-card", "text": "pay by card", "cue": "c13", "register": "neutral", "meaning": { "en": "Pay with a credit or debit card, not cash.", "es": "Pagar con tarjeta (no en efectivo)." }, "example": "Can I pay by card?" }
+  ],
+  "understand": {
+    "intro": { "en": "Watch the scene once without subtitles. Then answer. You can listen to each line again.", "es": "Mira la escena una vez sin subtítulos. Después responde. Puedes volver a escuchar cada frase." },
+    "exercises": [
+      { "id": "u1", "type": "mcq", "kind": "gist", "prompt": "What is the scene about?", "options": ["A customer orders dinner and pays", "A waiter looks for a new job", "Two friends cook at home"], "answer": 0 },
+      { "id": "u2", "type": "mcq", "kind": "detail", "cue": "c5", "prompt": "What does Laura order to eat?", "options": ["Fish and chips", "A chicken salad", "A pizza"], "answer": 1 },
+      { "id": "u3", "type": "mcq", "kind": "detail", "cue": "c7", "prompt": "What does she want to drink?", "options": ["Water with ice", "Orange juice", "Water without ice"], "answer": 2 },
+      { "id": "u4", "type": "mcq", "kind": "intention", "cue": "c8", "prompt": "The waiter asks 'Anything else?'. What does he want to know?", "options": ["If she wants more food or drinks", "If she likes the restaurant", "If she wants to pay now"], "answer": 0,
+        "explanation": { "en": "'Anything else?' asks if you want something more.", "es": "«Anything else?» pregunta si quieres algo más." } },
+      { "id": "u5", "type": "gap", "kind": "detail", "cue": "c12", "prompt": "Listen to line 12. The meal costs ___ dollars.", "accept": ["twelve", "12"] },
+      { "id": "u6", "type": "mcq", "kind": "context", "cue": "c13", "prompt": "Laura asks 'Can I pay by card?'. Why?", "options": ["She has no cash and wants to use her card", "She wants a discount", "She wants to give the waiter a card with her name"], "answer": 0 }
+    ]
+  },
+  "repeat": {
+    "intro": { "en": "Listen to each line, then say it with the same rhythm. Record yourself and compare.", "es": "Escucha cada frase y repítela con el mismo ritmo. Grábate y compara." },
+    "cues": ["c2", "c5", "c7", "c11"]
+  },
+  "speak": {
+    "challenge": {
+      "prompt": "You are at a restaurant. Ask for a table, order one dish and one drink, and ask for the bill.",
+      "promptEs": "Estás en un restaurante. Pide una mesa, pide un plato y una bebida, y pide la cuenta.",
+      "seconds": [30, 60],
+      "prepare": ["A table for two, please.", "I'd like the … , please.", "Just … , please.", "Can I have the bill, please?"],
+      "model": "Good evening. A table for two, please. I'd like the tomato soup, please. And just water, no ice. Thank you. Excuse me, can I have the bill, please? Can I pay by card?"
+    },
+    "rubric": [
+      { "id": "task", "label": { "en": "I asked for a table, ordered food and a drink, and asked for the bill.", "es": "Pedí una mesa, comida y bebida, y la cuenta." } },
+      { "id": "polite", "label": { "en": "I used polite forms: 'I'd like', 'please', 'Can I have…?'.", "es": "Usé formas corteses: «I'd like», «please», «Can I have…?»." } },
+      { "id": "fluency", "label": { "en": "I spoke without long pauses (short pauses are fine).", "es": "Hablé sin pausas largas (las pausas cortas están bien)." } },
+      { "id": "clarity", "label": { "en": "A waiter could understand my order the first time.", "es": "Un mesero entendería mi pedido a la primera." } }
+    ]
+  },
+  "remember": {
+    "intro": { "en": "These expressions go to your spaced-repetition review.", "es": "Estas expresiones pasan a tu repaso espaciado." },
+    "items": ["table-for-one", "ready-to-order", "id-like", "what-to-drink", "thats-all", "enjoy-your-meal", "the-bill", "pay-by-card"],
+    "exercises": [
+      { "id": "r1", "type": "gap", "expr": "id-like", "prompt": "Order politely: I'd ___ the soup, please.", "accept": ["like"] },
+      { "id": "r2", "type": "mcq", "expr": "the-bill", "prompt": "You finished your meal and want to pay. You say:", "options": ["Can I have the bill, please?", "Can I have the menu, please?", "Enjoy your meal!"], "answer": 0 },
+      { "id": "r3", "type": "order", "expr": "pay-by-card", "prompt": "Build the question.", "words": ["by", "Can", "pay", "I", "card?"], "accept": ["Can I pay by card?"] },
+      { "id": "r4", "type": "dictation", "expr": "thats-all", "audio": "No, that's all, thank you.", "accept": ["no, that's all, thank you", "no that's all thank you", "no, that is all, thank you"] }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "author": "AI-assisted draft for Latent Frontiers",
+    "date": "2026-11-23",
+    "reviewer": null,
+    "checks": "schema, answer keys and references validated automatically; pedagogical review pending"
+  }
+}

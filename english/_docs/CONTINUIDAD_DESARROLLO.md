@@ -1,6 +1,6 @@
 # Continuidad del desarrollo — English Fluency Lab
 
-Última actualización: 2026-11-21. Este archivo resume el estado del proyecto para retomar el trabajo sin reconstruir el contexto.
+Última actualización: 2026-11-23. Este archivo resume el estado del proyecto para retomar el trabajo sin reconstruir el contexto.
 
 ## 1. Estado de ramas, PR y publicación
 
@@ -9,7 +9,8 @@
 | `main` | Sin cambios del laboratorio | `a4ad8c3` |
 | PR #12 `feat/english-fluency-lab` → `main` | **Borrador**, abierto, sin fusionar | `42bc304` |
 | PR #13 `feat/efl-phase2-accounts` → `feat/english-fluency-lab` | **Borrador**, abierto, sin fusionar | `47015b5` |
-| `feat/efl-activity-repeat` (desde `47015b5`) | **Solo local, sin push** | `81144ef` + commit de este archivo |
+| `feat/efl-activity-repeat` (desde `47015b5`) | **Solo local, sin push** | `81144ef` + `11ba8eb` |
+| `feat/efl-cinema-english` (desde `11ba8eb`) | **Solo local, sin push** | Cinema English, Etapa 2 (ver sección 8) |
 | GitHub Pages | No publicado | — |
 
 Reglas vigentes:
@@ -120,7 +121,7 @@ Capturas de la sesión (temporales; se pueden regenerar con `repeat.spec.js`):
   4. verificar en real.
 - No se ejecutan migraciones sobre la cuenta real ni se modifica su progreso.
 
-### Separar las vistas previas de desarrollo y de validación
+### Separar las vistas previas de desarrollo y de validación (hecho el 2026-11-23)
 
 Causa del riesgo: tanto la vista previa como las pruebas sirven el mismo `_site`, que está ignorado por git y se reescribe con cada `quarto render`. Propuesta para la próxima sesión, antes de compilar código nuevo:
 
@@ -204,3 +205,54 @@ Restricciones permanentes:
 - No pedir claves `service_role`.
 - No enviar correos repetidamente.
 - Commits sin la línea Co-Authored-By.
+
+## 8. Sesión del 2026-11-23: aislamiento y Cinema English
+
+**Aislamiento de vistas previas: hecho y verificado.**
+- Worktree de validación `../lf-validacion` en `feat/efl-phase2-accounts` (`47015b5`), con `english/_local/config.js` copiado (ignorado por git) y su propio `_site`.
+  - Se sirve con `cd ../lf-validacion/english && PORT=8765 EFL_LOCAL_CONFIG=1 node _tests/serve.js`.
+  - Comprobado con `curl`: `STATE_VERSION = 2` y `core/writer.js` → 404.
+  - No se abrió la app con la cuenta real ni se escribió nada en ella.
+- Desarrollo en el repositorio principal, `PORT=8766 node _tests/serve.js`: v3, `config.js` vacío (invitado). Comprobado con `curl`.
+- Salvaguarda nueva en `_tests/serve.js`: con `EFL_LOCAL_CONFIG=1` y un `_site` v3 **se niega a arrancar** (comprobado: sale con código 1 y lo explica).
+- El riesgo v2/v3 de la sección 4 sigue igual. Sigue sin saberse si el navegador recargó durante la exposición del 2026-11-21. Si al reabrir `:8765` aparece «Error» o el aviso de datos dañados, no tocar nada y avisar.
+
+**Cinema English (`feat/efl-cinema-english`):**
+- Esquema y validador de escenas (`validateScene`, `validateCinemaIndex`) con licencias y proveedores permitidos. Conectados a `npm run validate`.
+- `core/cues.js`: líneas, WebVTT (EN y ES), frase activa por tiempo y segmentos.
+- `ui/components/video.js`:
+  - modo guion: TTS + ilustración + subtítulos;
+  - reproductor HTML5 funcional (`provider: self`) con pistas WebVTT, pausa, velocidad, frase anterior/siguiente, repetir frase y transcripción con salto;
+  - si el vídeo falla, vuelve al modo guion;
+  - YouTube/Vimeo se validan pero no se cargan (no hay iframes).
+- `ui/views/cinema.js`:
+  - lista A1 → C1: 1 escena disponible y 8 planificadas;
+  - escena con 5 fases y la misma navegación que las lecciones;
+  - «Repetir actividad» e historial v3.
+- Integración: `lessonId = cinema:<id>` y evidencias por habilidad; expresiones al SRS como `cin:<escena>:<expr>` (el repaso las muestra); «Mi progreso» (tabla Cinema English); recomendador R2 (continuar escena) y R8 (probar una escena).
+- Escena piloto `restaurant-a1`, en modo guion y `review.status = draft`:
+  - guion original de 14 frases, 8 expresiones;
+  - 6 ejercicios de comprensión y 4 de recuerdo;
+  - reto oral con rúbrica.
+- **Vídeo real: pendiente de contenido.** No hay ningún vídeo propio ni con licencia verificada. No se inventó ninguno ni se descargó material protegido. El reproductor se probó con un fixture técnico generado dentro de la prueba (un tono WAV que no se publica). Los pasos para añadir un vídeo autorizado están en `CONTENT_AUTHORING.md`.
+
+**Pruebas (resultados reales del 2026-11-23, todas con datos simulados):**
+
+| Batería | Resultado |
+|---|---|
+| `npm run validate` | contenido válido, con 1 escena y 10 ejercicios |
+| Unitarias | 79/79 (10 nuevas en `_tests/unit/cinema.test.js`) |
+| PostgreSQL local (RLS/RPC) | 18/18 |
+| `cinema.spec.js` | 8/8 (escritorio + móvil) |
+| E2E completo | 83/84 en la ejecución única. Falló `repeat-tabs.spec.js` › «interruptions» (esperaba 3 intentos guardados y leyó 0 en la pestaña observadora). Volvió a ejecutarse sola y pasó. |
+| `quarto render` | sin errores |
+
+- El fallo de «interruptions» se trata como **intermitente, sin diagnosticar**. No toca código modificado en esta sesión (lee `localStorage` con la clave de perfil de una pestaña abierta justo después de iniciar sesión). Antes no había aparecido (18/18 con `--repeat-each=3`). Pendiente de investigar; no se declara resuelto.
+- No se repitieron las mediciones de concurrencia, ni la prueba Chrome ↔ Edge real, ni `--repeat-each=3`.
+
+**Próximos pasos sugeridos:**
+1. Revisión pedagógica de `restaurant-a1`.
+2. Las escenas A1–A2 restantes (aeropuerto, hotel, universidad, farmacia y entrevista).
+3. Grabar o licenciar el primer vídeo propio.
+4. Investigar el fallo intermitente de `repeat-tabs` › «interruptions».
+5. Decidir el push y los PR.

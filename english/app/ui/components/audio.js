@@ -53,7 +53,9 @@ export function syntheticNotice() {
 }
 
 /* Multi-line player with segment controls and optional transcript. */
-export function segmentPlayerUI(lines, ctx, { transcript = true, onFirstPlay } = {}) {
+/* onSegment(i) / onState(s): optional hooks for wrappers (Cinema English
+   captions and «watched» tracking); the player behaves the same without. */
+export function segmentPlayerUI(lines, ctx, { transcript = true, onFirstPlay, onSegment, onState } = {}) {
   const wrap = h('div', { class: 'efl-player' });
   if (!ttsSupported()) {
     wrap.append(h('p', { class: 'efl-notice efl-notice--warn', role: 'note' }, t('audio.noTtsPlayer')));
@@ -67,6 +69,7 @@ export function segmentPlayerUI(lines, ctx, { transcript = true, onFirstPlay } =
     onSegment: (i) => {
       status.textContent = t('audio.segment', { n: i + 1, total: lines.length });
       list.querySelectorAll('li').forEach((li, k) => li.classList.toggle('is-current', k === i));
+      if (onSegment) { onSegment(i); }
     },
     onState: (s) => {
       const playing = s === 'playing';
@@ -75,6 +78,7 @@ export function segmentPlayerUI(lines, ctx, { transcript = true, onFirstPlay } =
       if (playing) { ctx.timer.hold(); } else { ctx.timer.release(); }
       if (s === 'ended') { status.textContent = t('audio.ended'); }
       if (s === 'paused') { status.textContent = t('audio.paused'); }
+      if (onState) { onState(s); }
     }
   });
   player.rate = ctx.store.state.settings.rate;

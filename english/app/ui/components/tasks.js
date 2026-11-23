@@ -10,6 +10,13 @@ import { asrSupported, recognizeOnce } from '../../audio/asr.js';
 import { closestOption, runWritingChecks, countWords } from '../../core/scoring.js';
 import { repeatButton, attemptHistory } from './exercises.js';
 
+/* shadowing self-assessment (Speaking Studio, Cinema English «Repeat») */
+export const SHADOW_RUBRIC = [
+  { id: 'rhythm', label: { en: 'Rhythm and pauses match the model', es: 'Ritmo y pausas como el modelo' } },
+  { id: 'stress', label: { en: 'Stressed words stand out', es: 'Las palabras acentuadas se destacan' } },
+  { id: 'linking', label: { en: 'Words are linked, not separated one by one', es: 'Las palabras se enlazan, no van separadas una a una' } }
+];
+
 /* ---- rubric ---------------------------------------------------------------
    criteria: [{ id, label:{en,es}, levels?: [{en,es} x4] }]
    4-point scale. onSubmit({ score, max, ratings })

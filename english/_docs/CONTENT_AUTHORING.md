@@ -56,3 +56,35 @@ Esta entrega usa la síntesis de voz del navegador (`speechSynthesis`), así que
 2. Formato recomendado: AAC `.m4a` o Opus `.webm`, mono, 64–96 kbps, normalizado.
 3. Añade `audioSrc` a la línea o ejercicio y amplía `SegmentPlayer`/`listenButtons` para preferir `<audio>` cuando exista (mantén TTS como alternativa).
 4. Documenta la variedad (en-US, en-GB…) solo si está verificada; nunca atribuyas un acento a una voz sintética.
+
+## Escenas de Cinema English
+
+`data/cinema/scenes/<id>.json` (el id en kebab-case, igual que el nombre del archivo) y una entrada en `data/cinema/index.json` con `status: "available"`. Las escenas sin archivo van como `planned`. El validador (`npm run validate`) comprueba ambas cosas.
+
+| Campo | Contenido |
+|---|---|
+| `id`, `title`, `level` (A1–C1), `topic`, `minutes`, `register` | `formal` · `informal` · `neutral` |
+| `goal` | `{en, es}` |
+| `media` | ver «Medios y licencias» |
+| `cues[]` | `{id, start, end, speaker, text, es}`, en segundos, ordenadas y sin solaparse. Son a la vez guion, subtítulos (WebVTT) y transcripción |
+| `expressions[]` | `{id, text, cue?, register, meaning{en,es}, note?{en,es}, example?, accept?[]}`. Si lleva `cue`, el `text` tiene que aparecer en esa frase |
+| `understand` | `{intro?, exercises[]}`: idea general, detalle, intención y contexto (`kind`), con los tipos de ejercicio de las lecciones; `cue` opcional |
+| `repeat` | `{intro?, cues[]}`: ids de frases para escuchar y repetir |
+| `speak` | `{challenge{prompt, promptEs, seconds[min,max], prepare[], model}, rubric[≥3]}` |
+| `remember` | `{intro?, items[]` (ids de expresiones → SRS), `exercises[≥2]}`. Cada ejercicio puede llevar `expr` |
+| `review` | `{status: draft | reviewed, reviewer, date}`. `reviewed` exige revisor y fecha; mientras sea `draft`, la interfaz lo indica |
+
+### Medios y licencias
+
+- **Modo guion** (`provider: "script"`): no hay vídeo. La escena se reproduce con TTS frase a frase, con `illustration` (SVG dentro de `data/`) e `illustrationAlt {en, es}`. Es el modo de todas las escenas actuales.
+- **Vídeo propio o con licencia** (`provider: "self"`): `src` relativo dentro de `data/` (por ejemplo `cinema/media/<id>.webm`), `captions` opcional (`.vtt`; si falta, se generan desde `cues`), `poster` opcional, `allowsSegments` (true/false) y `license {type, holder, url (https), verifiedAt (AAAA-MM-DD)}`.
+- `youtube-nocookie` / `vimeo` con `videoId` están reservados: se validan, pero esta versión no los reproduce (la escena cae en modo guion y lo indica).
+
+Pasos para incorporar un vídeo real **con derechos de uso verificados**:
+
+1. Comprueba la licencia (autoría propia o una licencia que permita alojarlo, mostrarlo y, si `allowsSegments`, reproducir fragmentos). Guarda el enlace y la fecha de verificación.
+2. Exporta un vídeo corto (1–3 min) en WebM (VP9 + Opus) o MP4 (H.264 + AAC), con un peso razonable (idealmente menos de 15 MB).
+3. Ajusta los tiempos de `cues` al vídeo (o añade un `.vtt` en `captions`) y revisa la sincronía.
+4. Cambia `media` a `self` y ejecuta `npm run validate` y `cinema.spec.js`.
+
+**Nunca** se descargan, recortan ni redistribuyen fragmentos de películas o series sin autorización. Mientras no haya un vídeo autorizado, la escena sigue en modo guion: es una versión completa de la experiencia, no un error.

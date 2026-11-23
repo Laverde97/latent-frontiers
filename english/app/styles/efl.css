@@ -319,3 +319,25 @@
 #efl-app .efl-resume { margin: 0.75rem 0; }
 #efl-app .efl-resume__list li { margin: 0.2rem 0; }
 #efl-app .efl-stage__foot .efl-row { gap: 0.5rem; flex-wrap: wrap; }
+
+/* ---- Cinema English ------------------------------------------------------- */
+.efl-lead { font-family: var(--lf-serif, Georgia, serif); font-style: italic; font-size: 1.1rem; color: var(--lf-indigo, #4C4A7D); }
+.efl-scenes { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0.75rem; list-style: none; padding: 0; margin: 0.5rem 0 0; }
+.efl-scene-card { border: 1px solid var(--lf-line, #E2E8F0); border-radius: var(--efl-radius); padding: 0.75rem; background: #fff; display: flex; flex-direction: column; gap: 0.25rem; }
+.efl-scene-card p { margin: 0; }
+.efl-scene-card .efl-btn { align-self: flex-start; margin-top: 0.4rem; }
+.efl-scene-card.is-planned { background: var(--lf-surface, #F7F9FC); border-style: dashed; }
+.efl-scene-card__title { font-weight: 600; color: var(--lf-ink, #1A1A1A); }
+.efl-scene-player { margin: 0.6rem 0; }
+.efl-scene__art { margin: 0.4rem 0; }
+.efl-scene__art img { display: block; width: 100%; max-width: 40rem; height: auto; border-radius: var(--efl-radius); border: 1px solid var(--lf-line, #E2E8F0); }
+.efl-video-frame { background: #111; border-radius: var(--efl-radius); overflow: hidden; max-width: 48rem; }
+.efl-video { display: block; width: 100%; height: auto; min-height: 8rem; }
+.efl-captions {
+  max-width: 48rem; min-height: 3.2rem; margin: 0.4rem 0; padding: 0.45rem 0.8rem;
+  background: #1b1b1f; color: #fff; border-radius: 8px; text-align: center; font-size: 1.05rem; line-height: 1.35;
+}
+.efl-captions__en, .efl-captions__es { display: block; }
+.efl-captions__es { color: #d9d6ff; font-style: italic; font-size: 0.95em; }
+.efl-expr .efl-pos { border: 1px solid var(--lf-line, #E2E8F0); border-radius: 999px; padding: 0 0.5rem; font-size: 0.8rem; }
+@media (forced-colors: active) { .efl-captions { border: 1px solid CanvasText; } }

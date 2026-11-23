@@ -20,6 +20,19 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; ch
 const LOCAL_CONFIG = process.env.EFL_LOCAL_CONFIG === '1'
   ? join(dirname(fileURLToPath(import.meta.url)), '..', '_local', 'config.js') : null;
 
+/* Guard: the real account still holds a v2 document. A v3 build (it ships
+   core/writer.js) would migrate it and lock out every v2 client, so the
+   real-account config is refused whenever the served _site is v3. Use the
+   validation worktree (feat/efl-phase2-accounts, port 8765) for that. */
+if (LOCAL_CONFIG) {
+  const v3 = await stat(join(root, 'english', 'app', 'core', 'writer.js')).then(() => true, () => false);
+  if (v3) {
+    console.error('Refusing EFL_LOCAL_CONFIG=1: this _site is a v3 build (core/writer.js present).\n'
+      + 'The real account is v2; serve it only from the validation worktree (feat/efl-phase2-accounts, port 8765).');
+    process.exit(1);
+  }
+}
+
 http.createServer(async (req, res) => {
   const url = new URL(req.url, 'http://x');
   if (LOCAL_CONFIG && url.pathname === `${PREFIX}english/app/config.js`) {
