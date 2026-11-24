@@ -1,6 +1,6 @@
 # Revisión pedagógica — Cinema English · `restaurant-a1` (A1)
 
-**Estado:** `draft`. Esta es una revisión **asistida** (preparada por Claude el 2026-11-23) para que el autor la confirme o la corrija. No sustituye la revisión del autor: la escena pasa a `reviewed` solo cuando el autor la confirme, con su nombre y la fecha en `review`.
+**Estado:** `draft`. Revisión pedagógica **completa** el 2026-11-24, con las decisiones del autor aplicadas. Solo falta la comprobación de escucha del autor (sección 5). Esta es una revisión **asistida** (preparada por Claude el 2026-11-23) para que el autor la confirme o la corrija. No sustituye la revisión del autor: la escena pasa a `reviewed` solo cuando el autor la confirme, con su nombre y la fecha en `review`.
 
 Leyenda: ✅ cumple · ⚠️ propuesta que requiere decisión del autor · ❌ error objetivo (se corrige directamente).
 
@@ -15,8 +15,8 @@ Leyenda: ✅ cumple · ⚠️ propuesta que requiere decisión del autor · ❌ 
 | Carga léxica | ✅ | 8 expresiones en 25 minutos: es el límite superior razonable para A1. |
 | Coherencia de turnos | ✅ | Llegada → mesa → carta → pedido → bebida → «Anything else?» → servicio → cuenta → pago → despedida. El salto temporal entre c9 y c10 (llega la comida) se entiende por el contexto. |
 | Traducciones (español latinoamericano) | ✅ | «mesero», «carta», «la cuenta» y «¿Está lista para pedir?» (con «usted» y en femenino, coherente con Laura). |
-| **Variedad del inglés: «bill» o «check»** | ⚠️ | Los personajes usan voz en-US y la cuenta es en **dólares**, pero dicen **«the bill»**, que es más británico; en EE. UU. lo habitual es **«the check»». La nota de `the-bill` ya lo menciona. **Opciones:** (a) mantener en-US y cambiar a «Can I have the check, please?», dejando «bill» (UK) en la nota; (b) cambiar a en-GB y a libras. Recomendación: (a), por coherencia con la ruta en-US. Se cambia solo con tu decisión: afecta a c11, a la expresión `the-bill`, al ejercicio r2 y al modelo del reto. |
-| «Here you are» (c10) | ⚠️ | Es muy frecuente al entregar algo y no figura entre las expresiones. Se propone añadirla como expresión 9, o dejarla para la escena de la farmacia. |
+| **Variedad del inglés: «bill» o «check»** | ✅ | Resuelto por el autor el 2026-11-24: «check» (en-US) como forma principal y «bill» como variante británica. Ver la sección 4 ter. |
+| «Here you are» (c10) | ✅ | Resuelto por el autor el 2026-11-24: expresión complementaria explicada, sin tarjeta evaluada. Ver la sección 4 ter. |
 
 ## 2. Comprensión (Understand)
 
@@ -56,17 +56,28 @@ Leyenda: ✅ cumple · ⚠️ propuesta que requiere decisión del autor · ❌ 
 | Dictado r4 | ✅ | **Decisión del autor (2026-11-24):** «that's» y «that is» (también «that’s») son válidas. «thats» **no se acepta**, pero recibe una explicación breve del apóstrofo (campo `nearMiss` del ejercicio, en inglés y español). El intento cuenta como fallido y se puede volver a intentar. La normalización global de respuestas no cambia. |
 | Escena lista para grabar | ✅ | 14 intervenciones, 2 personajes, unos 50 s y un lugar fácil de recrear. Es la candidata para el primer vídeo propio (ver `../PROPUESTA_VIDEOS_REALES.md`). |
 
-**Cambios preparados por si eliges «check»** (opción (a); se aplican solo con tu confirmación):
-- c11: «Excuse me. Can I have the check, please?»;
-- expresión `the-bill`: texto «Can I have the check»; nota EN «In the UK people say 'the bill'.» y ES «En el Reino Unido se dice «the bill».»;
-- r2, opción 0: «Can I have the check, please?»;
-- reto oral: frase de preparación 4 y modelo con «check»; el enunciado en español no cambia («la cuenta»).
+## 4 ter. Revisión final (2026-11-24): decisiones del autor aplicadas
 
-## 5. Decisiones pendientes del autor
+| Decisión | Aplicado en la escena |
+|---|---|
+| **«check» como forma principal (en-US); «bill» como variante británica** | c11 «Excuse me. Can I have the check, please?»; `goal.en`; la expresión `the-bill` (se mantiene el id para no dejar huérfanas las tarjetas de repaso ya creadas) dice «Can I have the check», con la nota «In British English: 'Can I have the bill?' Both are correct; in the US, 'check' is more common.» y su versión en español; r2 con «check» (ningún distractor usa «bill»). |
+| **«bill» no se penaliza en respuesta abierta** | Reto oral: «…ask for the check»; preparación «Can I have the check, please? (UK: the bill)»; criterio de la rúbrica «asked for the check (or the bill)» / «la cuenta (check o bill)». |
+| **Coherencia del dictado** | El dictado de repaso de `the-bill` aceptaba antes «bill» al oír «check» (y al revés). Ahora solo acepta lo que se oye, porque un dictado es una transcripción, no una respuesta abierta. |
+| **«Here you are» complementaria, sin tarjeta evaluada** | Expresión `here-you-are` (c10) con significado en inglés y español y la nota «Here you go (more informal)». Aparece en Remember, en el bloque «También útil (sin repaso)». No está en `remember.items`: las tarjetas siguen siendo 8. |
+| **Dos voces diferenciadas** | Se mantienen: camarero (voz masculina preferida, en-US) y Laura (voz femenina preferida, en-US). |
+| **Grabaciones originales** | Repeat y «Escuchar en la escena» de Remember reproducen la grabación de la frase cuando existe (`cue.audio` con licencia). Si falla, se usa la voz sintética del personaje y se avisa. Hoy no hay grabaciones. |
 
-1. «bill» o «check» (y la variedad del inglés de la escena).
-2. Añadir o no «Here you are» como expresión.
-3. Escuchar la escena con las voces reales de tu navegador y confirmar si se distinguen bien.
-4. Confirmar la revisión. Entonces `review` pasa a `{ "status": "reviewed", "reviewer": "<autor>", "date": "<fecha>" }`.
+**Resultado de la revisión pedagógica:** completa. No quedan errores objetivos ni propuestas abiertas sobre el contenido.
 
-No se encontraron errores objetivos (❌) que corregir.
+## 5. Pendiente: comprobación de escucha del autor (antes de `reviewed`)
+
+Abre la escena en el puerto 8766 (modo invitado) con tu navegador habitual y comprueba:
+
+1. **Voces distinguibles:** el camarero y Laura suenan claramente distintos. Anota los nombres de voz que muestra el reparto.
+2. **Claridad a 0.8×** (velocidad A1 sugerida): se entiende cada palabra y no suena entrecortado. Prueba también 1.0×.
+3. **Naturalidad:** entonación de las preguntas (c1, c4, c6, c8 y c11) y pausas entre turnos.
+4. **Subtítulos sincronizados:** cada subtítulo cambia con su intervención, el nombre del hablante es el correcto y «habla ahora» marca a quien habla.
+5. **Pronunciación:** «check», «I'd like», «that's all», «Here's your menu» y «twelve dollars».
+6. **Repeat y Remember:** la voz de cada frase es la de su personaje.
+
+Si todo está bien, `review` pasa a `{ "status": "reviewed", "reviewer": "<autor>", "date": "<fecha>" }`. Si alguna voz no convence, se puede limitar el reparto (por ejemplo, preferir otras voces) sin tocar el guion.

@@ -260,3 +260,43 @@ test('nearMiss validation: only gap/dictation, needs feedback.en, never contradi
   s.remember.exercises.find((e) => e.id === 'r2').nearMiss = [{ answers: ['x'], feedback: { en: 'x' } }];
   assert.ok(validateScene(s).some((e) => /only for gap\/dictation/.test(e)));
 });
+
+test('Restaurant A1 final review: "check" is the main form (en-US), "bill" is the UK variant, not penalised in the open challenge; the dictation card only accepts what is heard', () => {
+  assert.equal(SCENE.cues.find((c) => c.id === 'c11').text, 'Excuse me. Can I have the check, please?');
+  const x = SCENE.expressions.find((e) => e.id === 'the-bill');          /* id kept: existing review cards stay valid */
+  assert.equal(x.text, 'Can I have the check');
+  assert.match(x.note.en, /British English.*bill/);
+  assert.ok(!x.accept.some((a) => /bill/.test(a)), 'a dictation of "check" must not accept "bill"');
+  const r2 = SCENE.remember.exercises.find((e) => e.id === 'r2');
+  assert.equal(r2.options[r2.answer], 'Can I have the check, please?');
+  assert.ok(!r2.options.some((o) => /bill/.test(o)));
+  assert.match(SCENE.speak.rubric.find((r) => r.id === 'task').label.en, /check \(or the bill\)/);
+  assert.match(SCENE.speak.challenge.model, /check/);
+  assert.match(SCENE.goal.en, /check/);
+});
+
+test('"Here you are" is a complementary expression: explained, in its cue, but not a review card', () => {
+  const x = SCENE.expressions.find((e) => e.id === 'here-you-are');
+  assert.ok(x && x.cue === 'c10' && x.meaning.en && x.meaning.es && x.note);
+  assert.ok(!SCENE.remember.items.includes('here-you-are'));
+  assert.equal(SCENE.remember.items.length, 8);
+  assert.deepEqual(validateScene(SCENE), []);
+});
+
+test('licences: CC needs attribution, ND is refused; attributions are collected from videos and recorded voices only', async () => {
+  const { collectAttributions } = await import('../../app/core/content.js');
+  const lic = (type, extra = {}) => ({ type, holder: 'H', url: 'https://example.org/l', verifiedAt: '2026-11-24', ...extra });
+  const att = { title: 'T', author: 'A', source: 'https://example.org/v', licenseUrl: 'https://creativecommons.org/licenses/by/4.0/' };
+  const withMedia = (license) => { const s = clone(SCENE); s.media = { provider: 'self', src: 'cinema/media/x.webm', allowsSegments: true, license }; return validateScene(s); };
+  assert.ok(withMedia(lic('CC-BY-4.0')).some((e) => /needs attribution/.test(e)));
+  assert.ok(!withMedia(lic('CC-BY-4.0', { attribution: att })).some((e) => /attribution|adaptations/.test(e)));
+  assert.ok(withMedia(lic('CC-BY-ND-4.0', { attribution: att })).some((e) => /does not allow adaptations/.test(e)));
+  assert.ok(!withMedia(lic('own-production')).some((e) => /attribution/.test(e)));
+  assert.deepEqual(collectAttributions([SCENE]), [], 'script mode + synthetic voices: nothing to credit');
+  const s = clone(SCENE);
+  s.media = { provider: 'self', src: 'cinema/media/x.webm', allowsSegments: true, license: lic('CC-BY-4.0', { attribution: att }) };
+  s.characters[0].recorded = { license: lic('own-production') };
+  const rows = collectAttributions([s]);
+  assert.deepEqual(rows.map((r) => [r.kind, r.character || null, r.type]), [['video', null, 'CC-BY-4.0'], ['voice', 'Waiter', 'own-production']]);
+  assert.equal(rows[0].attribution.author, 'A');
+});

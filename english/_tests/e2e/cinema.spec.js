@@ -134,7 +134,11 @@ test('pilot scene in script mode: 5 phases, captions EN / EN+ES / off, progress 
   await stage.locator('[data-testid="next-step"]').click();
 
   /* 5. Remember: expression cards + quick check → SRS */
-  await expect(stage.locator('.efl-expr')).toHaveCount(SCENE.remember.items.length);
+  /* evaluated expressions + complementary ones («Also useful», no review card) */
+  const extras = SCENE.expressions.filter((x) => !SCENE.remember.items.includes(x.id));
+  await expect(stage.locator('.efl-expr')).toHaveCount(SCENE.remember.items.length + extras.length);
+  await expect(stage.locator('[data-testid="also-useful"] .efl-expr')).toHaveCount(extras.length);
+  await expect(stage.locator('[data-testid="also-useful"]')).toContainText('Here you are');
   await solveExercises(page, stage, SCENE.remember.exercises, 'cin-');
   await stage.locator('[data-testid="next-step"]').click();
   await expect(page.locator('[data-testid="scene-complete"]')).toBeVisible();
@@ -179,7 +183,7 @@ test('pilot scene in script mode: 5 phases, captions EN / EN+ES / off, progress 
   expect(due).toBeGreaterThan(0);   /* new cards are due now; cards answered right today are not */
   await page.locator('.efl-nav [data-view="vocab"]').click();
   await expect(page.locator('[data-testid="srs-session"]')).toContainText(new RegExp(`(Tarjeta|Card) 1 (de|of) ${Math.min(20, due)}`));
-  const browse = page.locator('.efl-vocab-grid .efl-vcard', { hasText: 'Can I have the bill' });
+  const browse = page.locator('.efl-vocab-grid .efl-vcard', { hasText: 'Can I have the check' });
   await expect(browse).toHaveCount(1);
   await expect(browse).toContainText(/Expresión de Cinema English|Cinema English expression/);
   expect(errors).toEqual([]);
@@ -486,5 +490,49 @@ test('pre-recorded voices (licensed, technical fixture): recorded and synthetic 
   await expect(stage.locator('[data-testid="clip-fallback"]')).toBeVisible();
   /* the whole dialogue, recorded or not, was shown in order */
   expect(collapse(await page.evaluate(() => window.__capLog)).map((x) => x[2])).toEqual(SCENE.cues.map((c) => c.text));
+  expect(errors.filter((e) => !/404|Failed to load resource/.test(e))).toEqual([]);
+});
+
+test('original recordings in Repeat and Remember (licensed, technical fixture): the recorded line plays instead of TTS; a missing one falls back to the character voice and says so', async ({ page }) => {
+  const errors = trackErrors(page);
+  await setVoices(page, [PLAIN, JENNY, GUY]);
+  await page.addInitScript(FAKE_TTS);
+  const lic = { type: 'test fixture', holder: 'Latent Frontiers tests', url: 'https://example.org/test-fixture', verifiedAt: '2026-11-24' };
+  await withFixtureScene(page, { provider: 'script' }, {
+    mutate: (f) => {
+      f.characters.forEach((c) => { c.recorded = { license: lic }; });
+      f.cues.find((c) => c.id === 'c2').audio = 'cinema/audio/fixture/c2-ok.wav';
+      f.cues.find((c) => c.id === 'c5').audio = 'cinema/audio/fixture/c5-missing.wav';
+      f.cues.find((c) => c.id === 'c10').audio = 'cinema/audio/fixture/c10-ok.wav';
+    }
+  });
+  const clips = [];
+  page.on('request', (r) => { const m = /cinema\/audio\/fixture\/(c\d+)-/.exec(r.url()); if (m) { clips.push(m[1]); } });
+  await openLab(page, '?view=cinema&id=fixture-self');
+  const stage = page.locator('.efl-stage');
+  const c2 = SCENE.cues.find((c) => c.id === 'c2');
+  const c5 = SCENE.cues.find((c) => c.id === 'c5');
+  await page.locator('.efl-stepper [data-step="repeat"]').click();
+  await page.evaluate(() => { window.__spoken = []; });
+  /* c2: recorded → the clip plays, nothing is synthesised */
+  const card2 = stage.locator('.efl-repeat').filter({ hasText: c2.text });
+  const b2 = card2.locator('.efl-btn--audio').first();
+  await b2.click();
+  await expect.poll(() => clips.includes('c2')).toBe(true);
+  await expect(b2).toHaveAttribute('aria-pressed', 'false');
+  expect(await page.evaluate(() => window.__spoken.map((x) => x.text))).toEqual([]);
+  await expect(card2.locator('[data-testid="clip-fallback-inline"]')).toHaveCount(0);
+  /* c5: the file is missing → Laura's synthetic voice, and a notice */
+  const card5 = stage.locator('.efl-repeat').filter({ hasText: c5.text });
+  await card5.locator('.efl-btn--audio').first().click();
+  await expect.poll(() => page.evaluate(() => window.__spoken.map((x) => [x.text, x.voiceURI]))).toEqual([[c5.text, 'uri-jenny']]);
+  await expect(card5.locator('[data-testid="clip-fallback-inline"]')).toBeVisible();
+  /* Remember: «Hear it in the scene» of "Here you are" plays the waiter's recorded c10 */
+  await page.locator('.efl-stepper [data-step="remember"]').click();
+  const also = stage.locator('[data-testid="also-useful"]');
+  await also.getByRole('button', { name: /Escuchar en la escena|Hear it in the scene/ }).first().click();
+  await expect.poll(() => clips.includes('c10')).toBe(true);
+  expect(await page.evaluate(() => window.__spoken.map((x) => x.text))).toEqual([c5.text]);
+  await axe(page);
   expect(errors.filter((e) => !/404|Failed to load resource/.test(e))).toEqual([]);
 });

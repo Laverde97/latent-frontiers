@@ -74,6 +74,39 @@ Esta entrega usa la síntesis de voz del navegador (`speechSynthesis`), así que
 | `remember` | `{intro?, items[]` (ids de expresiones → SRS), `exercises[≥2]}`. Cada ejercicio puede llevar `expr` |
 | `review` | `{status: draft | reviewed, reviewer, date}`. `reviewed` exige revisor y fecha; mientras sea `draft`, la interfaz lo indica |
 
+### Expresiones complementarias
+
+Una expresión que está en `expressions` pero **no** en `remember.items` es **complementaria**:
+- se explica en Remember, en el bloque «También útil (sin repaso)», con su significado, su nota y el botón «Escuchar en la escena»;
+- se puede consultar en Vocabulario;
+- **no** crea tarjeta de repaso espaciado ni se evalúa.
+
+Sirve para fórmulas frecuentes que conviene reconocer sin cargar la evaluación (por ejemplo, «Here you are» en restaurant-a1).
+
+El `accept` de una expresión se usa en el **dictado** del repaso espaciado. Solo admite variantes de lo que se oye (mayúsculas, puntuación o «please»), nunca otra palabra: por ejemplo, «bill» no se acepta al oír «check». Las variantes que sí son válidas en respuesta abierta van en el reto oral y su rúbrica.
+
+### Acentos por nivel (decisión del autor, 2026-11-24)
+
+| Nivel | Acento principal | Personajes |
+|---|---|---|
+| A1 | en-US claro | en-US |
+| A2 | en-US | en-US, con uno en-GB como introducción |
+| B1 | en-GB (Standard Southern British English) | en-GB principalmente |
+| B2 | en-GB estándar + variedades regionales del Reino Unido | con grabación real para las regionales |
+| C1 | británicos e internacionales | variados, habla espontánea |
+
+- **Declaración:** cada escena nueva declara `accent` (acento principal) y cada personaje `voice.accent`.
+- **Desde B1,** el reparto prioriza voces en-GB del navegador cuando existen, sin garantizar la pronunciación.
+- **Grabaciones reales,** con hablantes del acento declarado.
+- **Velocidad:**
+  - la dificultad sale del habla natural (contracciones, enlaces, ritmo), no de acelerar una voz sintética;
+  - la velocidad sugerida es 0.8× en A1, 0.9× en A2 y 1.0× desde B1, y el estudiante solo la baja si lo necesita.
+- **Actividades de listening por nivel:**
+  - contracciones;
+  - enlaces entre palabras y formas débiles;
+  - diferencias de vocabulario británico y estadounidense (check/bill, apartment/flat, elevator/lift).
+- **Practicar con otro acento** cambia solo las voces de la sesión: no altera el progreso ni la evaluación oficial.
+
 ### Personajes y voces
 
 `characters[]` es obligatorio cuando hay dos hablantes o más, y cada `cue.speaker` debe ser uno de ellos:
@@ -97,6 +130,14 @@ Esta entrega usa la síntesis de voz del navegador (`speechSynthesis`), así que
 
 - **Modo guion** (`provider: "script"`): no hay vídeo. La escena se reproduce con TTS frase a frase, con `illustration` (SVG dentro de `data/`) e `illustrationAlt {en, es}`. Es el modo de todas las escenas actuales.
 - **Vídeo propio o con licencia** (`provider: "self"`): `src` relativo dentro de `data/` (por ejemplo `cinema/media/<id>.webm`), `captions` opcional (`.vtt`; si falta, se generan desde `cues`), `poster` opcional, `allowsSegments` (true/false) y `license {type, holder, url (https), verifiedAt (AAAA-MM-DD)}`.
+- **Creative Commons** (`license.type` que empieza por `CC-`, por ejemplo `CC-BY-4.0`):
+  - se exige `license.attribution {title, author, source (https), licenseUrl (https), changes?}`;
+  - las licencias **ND** (sin obras derivadas) se rechazan, porque cortar frases y subtitular son adaptaciones;
+  - un aviso de «uso educativo» nunca es una licencia.
+- **Página de licencias:** `english/licencias.qmd` (borrador, `draft: true`, sin publicar).
+  - Su tabla de atribuciones se genera desde los datos (`collectAttributions`): cada vídeo con licencia y cada voz grabada aparecen solos.
+  - Para publicarla, el autor quita `draft: true` y la enlaza.
+- **Grabaciones originales en las fases:** con `cue.audio`, Repeat y el botón «Escuchar en la escena» de Remember reproducen la grabación real; la voz sintética del personaje es la alternativa si falla. El texto aislado de una expresión sigue con voz sintética mientras no haya grabación aislada.
 - `youtube-nocookie` / `vimeo` con `videoId` están reservados: se validan, pero esta versión no los reproduce (la escena cae en modo guion y lo indica).
 
 Pasos para incorporar un vídeo real **con derechos de uso verificados**:

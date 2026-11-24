@@ -180,6 +180,44 @@ export function validateCurriculum(cur, availableIds = null) {
 const isDate = (x) => isStr(x) && /^\d{4}-\d{2}-\d{2}/.test(x) && !Number.isNaN(Date.parse(x));
 const isSafePath = (x) => isStr(x) && !/^[a-z]+:/i.test(x) && !x.startsWith('/') && !x.split('/').includes('..');
 
+/* Licence rules shared by scene media and recorded voices.
+   - Creative Commons (type "CC-…"): the licence asks for attribution, so
+     license.attribution {title, author, source https, licenseUrl https} is
+     required (changes: optional, e.g. "cut and subtitled").
+   - No-derivatives (CC-…-ND) is refused: cutting lines and subtitling are
+     adaptations. A notice of "educational use" is never a licence. */
+const isHttps = (u) => typeof u === 'string' && /^https:\/\//.test(u);
+function licenseRuleErrors(L, where, errors) {
+  if (!L || typeof L.type !== 'string') { return; }
+  const type = L.type.toUpperCase();
+  if (!type.startsWith('CC-')) { return; }
+  if (/(^|-)ND(-|$)/.test(type)) { errors.push(`${where}: ${L.type} does not allow adaptations (cutting, subtitles): not usable`); }
+  const a = L.attribution;
+  if (!a || !isStr(a.title) || !isStr(a.author) || !isHttps(a.source) || !isHttps(a.licenseUrl)) {
+    errors.push(`${where}: ${L.type} needs attribution {title, author, source https, licenseUrl https}`);
+  }
+}
+
+/* Rows for the licences and attributions page: every licensed scene video
+   and recorded voice. Script-mode scenes with synthetic voices add none. */
+export function collectAttributions(scenes) {
+  const rows = [];
+  for (const sc of scenes || []) {
+    if (!sc) { continue; }
+    const m = sc.media;
+    if (m && m.provider !== 'script' && m.license) {
+      rows.push({ scene: sc.id, title: sc.title, kind: 'video', ...pickLicense(m.license) });
+    }
+    for (const c of sc.characters || []) {
+      if (c && c.recorded && c.recorded.license) {
+        rows.push({ scene: sc.id, title: sc.title, kind: 'voice', character: c.name, ...pickLicense(c.recorded.license) });
+      }
+    }
+  }
+  return rows;
+}
+const pickLicense = (L) => ({ type: L.type, holder: L.holder, url: L.url, verifiedAt: L.verifiedAt, attribution: L.attribution || null });
+
 export function validateScene(scene, { vocabIds = null } = {}) {
   const errors = [];
   if (!scene || typeof scene !== 'object') { return ['scene is not an object']; }
@@ -204,6 +242,7 @@ export function validateScene(scene, { vocabIds = null } = {}) {
       errors.push(`${w}: ${m.provider} media needs a complete license {type, holder, url, verifiedAt}`);
     }
     if (L && isStr(L.url) && !/^https:\/\//.test(L.url)) { errors.push(`${w}: license.url must be https`); }
+    licenseRuleErrors(L, `${w}: media`, errors);
     if (typeof m.allowsSegments !== 'boolean') { errors.push(`${w}: media.allowsSegments must be true or false`); }
     if (m.provider === 'self' && !isSafePath(m.src)) { errors.push(`${w}: self media needs a relative src inside the site`); }
     if (m.provider !== 'self' && !/^[A-Za-z0-9_-]{6,20}$/.test(m.videoId || '')) { errors.push(`${w}: ${m.provider} needs a videoId`); }
@@ -237,6 +276,7 @@ export function validateScene(scene, { vocabIds = null } = {}) {
       if (!L || !isStr(L.type) || !isStr(L.holder) || !isStr(L.url) || !/^https:\/\//.test(L.url) || !isDate(L.verifiedAt)) {
         errors.push(`${cw}: recorded voice needs a complete license {type, holder, url https, verifiedAt}`);
       }
+      licenseRuleErrors(L, `${cw}: recorded voice`, errors);
     }
   });
   const speakers = new Set(cues.map((c) => c && c.speaker).filter(Boolean));

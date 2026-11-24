@@ -337,3 +337,27 @@ Restricciones permanentes:
   - escucha con voces reales en :8766;
   - confirmación final (`review.status` sigue en `draft`).
 - **Propuesta de vídeos reales autorizados:** `_docs/PROPUESTA_VIDEOS_REALES.md` (pendiente de decisión del autor).
+
+## 12. Restaurant A1 cerrada pedagógicamente; licencias; grabaciones en Repeat y Remember; acentos (2026-11-24)
+
+- **Decisiones del autor aplicadas:**
+  - «check» como forma principal (en-US) y «bill» como variante británica, no penalizada en el reto oral;
+  - el dictado de repaso ya no acepta la otra palabra;
+  - «Here you are» complementaria, en el bloque «También útil», sin tarjeta.
+  - El id `the-bill` se mantiene, para no dejar huérfanas las tarjetas existentes.
+- **Estado de la revisión:** completa. `review.status` sigue en `draft` hasta la comprobación de escucha del autor; la lista está en `_docs/reviews/restaurant-a1.md`, sección 5.
+- **Grabaciones originales:** `listenButtons(..., {clip})` y `repeatCard(..., {clip})` reproducen `cue.audio` en Repeat y en «Escuchar en la escena». Si falla, se usa la voz sintética del personaje y se avisa.
+- **Licencias:**
+  - validador: CC exige `attribution` y ND se rechaza;
+  - `collectAttributions`;
+  - página `english/licencias.qmd` como borrador. Con `draft-mode: gone`, Quarto deja `_site/english/licencias.html` como archivo vacío de 90 bytes, sin búsqueda ni sitemap. Se revisó una vez sin borrador (axe, ES/EN) y se restauró.
+- **Pruebas** (solo las necesarias):
+  - unitarias 94/94 y base de datos 18/18;
+  - `cinema.spec.js` 14/14 (2 nuevas, y 1 expectativa actualizada de «bill» a «check» en la prueba del piloto);
+  - no se repitió el E2E completo.
+- **Acentos A1–C1:** decisión documentada en `PHASE2_ROADMAP.md` y `CONTENT_AUTHORING.md`. Se implementa con las próximas escenas:
+  - `accent` de escena;
+  - prioridad en-GB desde B1;
+  - «practicar con otro acento», solo de sesión;
+  - listening de contracciones y enlaces.
+- **Siguiente paso:** airport-a1, hotel-a2 y pharmacy-a2, con varios personajes. hotel-a2 introduce el británico con una recepcionista en-GB.

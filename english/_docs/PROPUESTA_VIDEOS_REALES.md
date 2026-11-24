@@ -1,6 +1,20 @@
 # Propuesta — primeros vídeos reales autorizados para Cinema English
 
-**Estado:** propuesta para decisión del autor (2026-11-24). No se ha descargado ni incorporado ningún vídeo. Este documento no es asesoría jurídica: los modelos de autorización deben revisarse antes de usarse.
+**Estado (actualizado el 2026-11-24):** propuesta **aprobada por el autor** en sus líneas principales. No se ha descargado ni incorporado ningún vídeo. Este documento no es asesoría jurídica: los modelos de autorización deben revisarse antes de usarse.
+
+## 0. Estado actual
+
+| Punto | Estado |
+|---|---|
+| Producción propia con adultos que autorizan imagen y voz, como vía principal | ✅ **Aprobado** |
+| Primero inglés estadounidense; después otras variedades | ✅ **Aprobado**. Progresión de acentos A1–C1: en-US en A1–A2 y prioridad en-GB desde B1 (ver `PHASE2_ROADMAP.md`). Las grabaciones reales usarán hablantes del acento declarado. |
+| Licencias abiertas compatibles como complemento, verificadas archivo por archivo | ✅ **Aprobado**. El validador exige atribución en CC y rechaza ND. |
+| Página pública de licencias y atribuciones | ✅ **Preparada sin publicar**: `english/licencias.qmd` (`draft: true`), con tabla generada desde los datos. Revisada en local (axe, ES/EN) y restaurada como borrador. |
+| Fragmentos originales en Repeat y Remember, con la voz sintética como alternativa | ✅ **Implementado** y probado con un fixture técnico (no hay grabaciones reales todavía). |
+| Restaurant A1 lista para grabar | ✅ Guion cerrado (check, «Here you are», «Here's your menu»). Falta la comprobación de escucha del autor. |
+| Modelo de cesión de imagen y voz | ⏳ Pendiente: redactarlo y que lo revise un profesional. |
+| Quién graba (personas adultas, hablantes en-US) y cuándo | ⏳ Pendiente de decisión del autor. |
+| Publicar la página de licencias | ⏳ Cuando exista el primer vídeo, por decisión del autor. |
 
 ## 1. Principios
 

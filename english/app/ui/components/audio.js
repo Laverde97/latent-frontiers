@@ -6,7 +6,7 @@
 
 import { h, add, clear, announce, nextId, pick } from '../dom.js';
 import { t } from '../../i18n.js';
-import { speak, stopSpeaking, ttsSupported, SegmentPlayer } from '../../audio/tts.js';
+import { speak, stopSpeaking, ttsSupported, SegmentPlayer, playClip } from '../../audio/tts.js';
 import { startRecording, recordingSupported } from '../../audio/recorder.js';
 import { saveRecording } from '../../audio/recording-db.js';
 import { asrSupported, recognizeOnce } from '../../audio/asr.js';
@@ -20,15 +20,36 @@ export const RATES = [0.6, 0.8, 0.9, 1.0, 1.2];
    not contain the text (a screen reader would read the answer aloud). */
 /* voice: optional { voiceURI, pitch, lang } or a function returning it
    (a Cinema English character's voice, read when the button is pressed). */
-export function listenButtons(text, ctx, { slow = true, label, hideText = false, voice = null } = {}) {
-  if (!ttsSupported()) {
+/* clip: optional URL (or function returning it) of an original, licensed
+   recording of this text (Cinema English cue.audio). It is played first; if
+   it cannot be loaded, the synthetic voice (same character voice) says it
+   and a notice explains why, once. */
+export function listenButtons(text, ctx, { slow = true, label, hideText = false, voice = null, clip = null } = {}) {
+  const clipSrc = () => (typeof clip === 'function' ? clip() : clip);
+  if (!ttsSupported() && !clipSrc()) {
     return h('span', { class: 'efl-muted efl-small' }, t('audio.noTtsInline'));
   }
+  let notice = null;
+  const say = (rate) => {
+    const v = typeof voice === 'function' ? voice() : voice;
+    return ttsSupported() ? speak(text, { rate, ...(v || {}) }) : Promise.resolve();
+  };
   const play = async (rate, btn) => {
     btn.setAttribute('aria-pressed', 'true');
     ctx.timer.hold();
-    const v = typeof voice === 'function' ? voice() : voice;
-    try { await speak(text, { rate, ...(v || {}) }); } finally { ctx.timer.release(); btn.setAttribute('aria-pressed', 'false'); }
+    try {
+      const src = clipSrc();
+      const r = src ? await playClip(src, { rate }).done : 'none';
+      if (r === 'error') {
+        if (!notice) {
+          notice = h('span', { class: 'efl-small efl-muted', role: 'note', 'data-testid': 'clip-fallback-inline' }, t('cin.clipFallback'));
+          wrap.append(notice);
+        }
+        await say(rate);
+      } else if (r === 'none') {
+        await say(rate);
+      }
+    } finally { ctx.timer.release(); btn.setAttribute('aria-pressed', 'false'); }
   };
   const normal = h('button', { type: 'button', class: 'efl-btn efl-btn--audio', 'aria-pressed': 'false', 'aria-label': hideText ? (label || t('audio.listenAudio')) : `${label || t('audio.listen')}: ${text}` }, '▶ ', label || t('audio.listen'));
   normal.addEventListener('click', () => play(ctx.store.state.settings.rate, normal));
@@ -38,7 +59,8 @@ export function listenButtons(text, ctx, { slow = true, label, hideText = false,
     s.addEventListener('click', () => play(0.6, s));
     out.push(s);
   }
-  return h('span', { class: 'efl-listen' }, out);
+  const wrap = h('span', { class: 'efl-listen' }, out);
+  return wrap;
 }
 
 export function speedSelect(value, onChange) {
@@ -339,7 +361,7 @@ export function asrPanel(target, ctx, { tips = {}, onResult } = {}) {
 }
 
 /* Listen + record + compare + optional ASR for one phrase. */
-export function repeatCard(phrase, ctx, { key, tips, onPractised, attempt, voice = null } = {}) {
+export function repeatCard(phrase, ctx, { key, tips, onPractised, attempt, voice = null, clip = null } = {}) {
   const es = ctx.esOn();
   let done = false;
   const mark = () => { if (!done) { done = true; card.classList.add('is-done'); if (onPractised) { onPractised(); } } };
@@ -348,7 +370,7 @@ export function repeatCard(phrase, ctx, { key, tips, onPractised, attempt, voice
     h('p', { class: 'efl-repeat__text', lang: 'en' }, phrase.text),
     phrase.ipa ? h('p', { class: 'efl-ipa' }, phrase.ipa) : null,
     es && phrase.es ? h('p', { class: 'efl-es', lang: 'es' }, phrase.es) : null,
-    listenButtons(phrase.text, ctx, { voice }),
+    listenButtons(phrase.text, ctx, { voice, clip }),
     recorderPanel(ctx, { key, attempt, maxSeconds: 15, modelText: phrase.text, onRecorded: mark }),
     asrPanel(phrase.text, ctx, { tips, onResult: (r) => { mark(); if (phrase.onAsr) { phrase.onAsr(r); } } })
   );

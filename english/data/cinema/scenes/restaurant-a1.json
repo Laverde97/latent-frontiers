@@ -6,7 +6,7 @@
   "minutes": 25,
   "register": "neutral",
   "goal": {
-    "en": "Understand a waiter, order food and drinks politely and ask for the bill.",
+    "en": "Understand a waiter, order food and drinks politely and ask for the check.",
     "es": "Entender a un mesero, pedir comida y bebida con cortesía y pedir la cuenta."
   },
   "media": {
@@ -34,7 +34,7 @@
     { "id": "c8", "start": 24.8, "end": 28.0, "speaker": "Waiter", "text": "Sure. Anything else?", "es": "Claro. ¿Algo más?" },
     { "id": "c9", "start": 28.2, "end": 31.4, "speaker": "Laura", "text": "No, that's all, thank you.", "es": "No, eso es todo, gracias." },
     { "id": "c10", "start": 31.6, "end": 35.0, "speaker": "Waiter", "text": "Here you are. Enjoy your meal!", "es": "Aquí tiene. ¡Buen provecho!" },
-    { "id": "c11", "start": 35.4, "end": 38.8, "speaker": "Laura", "text": "Excuse me. Can I have the bill, please?", "es": "Disculpe. ¿Me trae la cuenta, por favor?" },
+    { "id": "c11", "start": 35.4, "end": 38.8, "speaker": "Laura", "text": "Excuse me. Can I have the check, please?", "es": "Disculpe. ¿Me trae la cuenta, por favor?" },
     { "id": "c12", "start": 39.0, "end": 42.6, "speaker": "Waiter", "text": "Of course. That's twelve dollars.", "es": "Claro. Son doce dólares." },
     { "id": "c13", "start": 42.8, "end": 46.0, "speaker": "Laura", "text": "Can I pay by card?", "es": "¿Puedo pagar con tarjeta?" },
     { "id": "c14", "start": 46.2, "end": 49.6, "speaker": "Waiter", "text": "Yes, no problem. Have a nice evening!", "es": "Sí, no hay problema. ¡Que tenga una buena noche!" }
@@ -46,7 +46,8 @@
     { "id": "what-to-drink", "text": "what would you like to drink", "cue": "c6", "register": "formal", "meaning": { "en": "A polite question about drinks.", "es": "Pregunta cortés sobre la bebida: «¿qué le gustaría tomar?»." }, "example": "And what would you like to drink?" },
     { "id": "thats-all", "text": "that's all", "cue": "c9", "register": "neutral", "meaning": { "en": "You don't want anything more.", "es": "No quieres nada más: «eso es todo»." }, "accept": ["that is all"] },
     { "id": "enjoy-your-meal", "text": "Enjoy your meal", "cue": "c10", "register": "neutral", "meaning": { "en": "Said when food is served, like 'have a good meal'.", "es": "Se dice al servir la comida: «buen provecho»." } },
-    { "id": "the-bill", "text": "Can I have the bill", "cue": "c11", "register": "neutral", "meaning": { "en": "A polite request to pay at the end of the meal.", "es": "Pedido cortés para pagar al final: «¿me trae la cuenta?»." }, "note": { "en": "In the US people also say 'the check'.", "es": "En EE. UU. también se dice «the check»." }, "accept": ["can i have the check", "can i have the bill please"] },
+    { "id": "the-bill", "text": "Can I have the check", "cue": "c11", "register": "neutral", "meaning": { "en": "A polite request to pay at the end of the meal.", "es": "Pedido cortés para pagar al final: «¿me trae la cuenta?»." }, "note": { "en": "In British English: 'Can I have the bill?' Both are correct; in the US, 'check' is more common.", "es": "En inglés británico se dice «Can I have the bill?». Las dos son correctas; en EE. UU. es más común «check»." }, "accept": ["can i have the check please"] },
+    { "id": "here-you-are", "text": "Here you are", "cue": "c10", "register": "neutral", "meaning": { "en": "What you say when you give something to someone.", "es": "Se dice al entregar algo: «aquí tiene» / «aquí tienes»." }, "note": { "en": "Also: 'Here you go' (more informal).", "es": "También: «Here you go» (más informal)." } },
     { "id": "pay-by-card", "text": "pay by card", "cue": "c13", "register": "neutral", "meaning": { "en": "Pay with a credit or debit card, not cash.", "es": "Pagar con tarjeta (no en efectivo)." }, "example": "Can I pay by card?" }
   ],
   "understand": {
@@ -67,14 +68,14 @@
   },
   "speak": {
     "challenge": {
-      "prompt": "You are at a restaurant. Ask for a table, order one dish and one drink, and ask for the bill.",
+      "prompt": "You are at a restaurant. Ask for a table, order one dish and one drink, and ask for the check.",
       "promptEs": "Estás en un restaurante. Pide una mesa, pide un plato y una bebida, y pide la cuenta.",
       "seconds": [30, 60],
-      "prepare": ["A table for two, please.", "I'd like the … , please.", "Just … , please.", "Can I have the bill, please?"],
-      "model": "Good evening. A table for two, please. I'd like the tomato soup, please. And just water, no ice. Thank you. Excuse me, can I have the bill, please? Can I pay by card?"
+      "prepare": ["A table for two, please.", "I'd like the … , please.", "Just … , please.", "Can I have the check, please? (UK: the bill)"],
+      "model": "Good evening. A table for two, please. I'd like the tomato soup, please. And just water, no ice. Thank you. Excuse me, can I have the check, please? Can I pay by card?"
     },
     "rubric": [
-      { "id": "task", "label": { "en": "I asked for a table, ordered food and a drink, and asked for the bill.", "es": "Pedí una mesa, comida y bebida, y la cuenta." } },
+      { "id": "task", "label": { "en": "I asked for a table, ordered food and a drink, and asked for the check (or the bill).", "es": "Pedí una mesa, comida y bebida, y la cuenta (check o bill)." } },
       { "id": "polite", "label": { "en": "I used polite forms: 'I'd like', 'please', 'Can I have…?'.", "es": "Usé formas corteses: «I'd like», «please», «Can I have…?»." } },
       { "id": "fluency", "label": { "en": "I spoke without long pauses (short pauses are fine).", "es": "Hablé sin pausas largas (las pausas cortas están bien)." } },
       { "id": "clarity", "label": { "en": "A waiter could understand my order the first time.", "es": "Un mesero entendería mi pedido a la primera." } }
@@ -85,7 +86,7 @@
     "items": ["table-for-one", "ready-to-order", "id-like", "what-to-drink", "thats-all", "enjoy-your-meal", "the-bill", "pay-by-card"],
     "exercises": [
       { "id": "r1", "type": "gap", "expr": "id-like", "prompt": "Order politely: I'd ___ the soup, please.", "accept": ["like"] },
-      { "id": "r2", "type": "mcq", "expr": "the-bill", "prompt": "You finished your meal and want to pay. You say:", "options": ["Can I have the bill, please?", "Can I have the menu, please?", "Enjoy your meal!"], "answer": 0 },
+      { "id": "r2", "type": "mcq", "expr": "the-bill", "prompt": "You finished your meal and want to pay. You say:", "options": ["Can I have the check, please?", "Can I have the menu, please?", "Enjoy your meal!"], "answer": 0 },
       { "id": "r3", "type": "order", "expr": "pay-by-card", "prompt": "Build the question.", "words": ["by", "Can", "pay", "I", "card?"], "accept": ["Can I pay by card?"] },
       { "id": "r4", "type": "dictation", "expr": "thats-all", "audio": "No, that's all, thank you.", "accept": ["no, that's all, thank you", "no that's all thank you", "no, that is all, thank you"],
         "nearMiss": [{ "answers": ["no, thats all, thank you", "no thats all thank you"], "feedback": { "en": "Almost! Write the apostrophe: that's = that is.", "es": "¡Casi! Falta el apóstrofo: that's = that is. Sin él, «thats» no es una palabra en inglés." } }] }

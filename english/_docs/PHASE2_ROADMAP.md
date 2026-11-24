@@ -5,7 +5,7 @@ Principio: cada etapa entrega funciones reales y probadas. Se reutiliza el motor
 | Etapa | Contenido | Estado |
 |---|---|---|
 | 1 | Perfiles locales, cuentas opcionales (Supabase Auth + PostgreSQL + RLS), migración voluntaria, sincronización | **Implementada** (pendiente de activar en un proyecto real) |
-| 2 | Cinema English | **En desarrollo** (`feat/efl-cinema-english`, local): motor, reproductor y escena piloto en modo guion. Vídeo real pendiente de contenido con licencia |
+| 2 | Cinema English | **En desarrollo** (`feat/efl-cinema-english`, local): motor, reproductor, varias voces y escena piloto en modo guion (revisión pedagógica completa; falta la comprobación de escucha del autor). Vídeo real: producción propia aprobada, pendiente de grabación |
 | 3 | Professional English + biblioteca de vocabulario | Diseñada |
 | 4 | Speaking interactivo ampliado, adaptación y tutor IA opcional | Diseñada |
 | 5 | Ampliación de contenidos por lotes revisados | Proceso definido |
@@ -34,6 +34,36 @@ review: { status, reviewer, date }
 - **Licencias**: no se descargan ni recortan películas comerciales. El validador exige `license` completa y bloquea `provider` no permitidos.
 - **Primer lote**: 6 escenas originales A1–A2 (aeropuerto, restaurante, hotel, universidad, farmacia, entrevista breve). Se producen como guion propio + audio/vídeo propios; hasta tenerlos, la escena funciona en «modo guion» (TTS + ilustración) y se declara así.
 - **Seguimiento**: evidencias `listening` (auto) y `speaking` (self/asr) con `lessonId = cinema:<id>`; las expresiones pasan al SRS.
+
+### Progresión de acentos A1–C1 (decisión del autor, 2026-11-24)
+
+| Nivel | Acento principal | Velocidad y habla |
+|---|---|---|
+| **A1** | Inglés estadounidense claro (en-US) | Adaptada a principiantes: frases cortas y voz sintética a 0.8× sugerida. |
+| **A2** | en-US con introducción gradual al británico | Uno o dos personajes en-GB por escena y diferencias de vocabulario explicadas (check/bill, apartment/flat). |
+| **B1** | **Inglés británico estándar** (Standard Southern British English, en-GB) como prioridad | Diálogos naturales; velocidad progresivamente más auténtica (1.0× por defecto). |
+| **B2** | en-GB estándar combinado con variedades regionales del Reino Unido | Por ejemplo, norte de Inglaterra, Escocia o Gales, siempre con grabaciones reales: la síntesis del navegador no las ofrece de forma fiable. |
+| **C1** | Acentos británicos e internacionales | Lenguaje espontáneo, expresiones idiomáticas, solapamientos y conversaciones complejas. |
+
+- **Declaración:** cada escena declara su acento principal (`accent`), y cada personaje el suyo (`voice.accent`).
+- **Escenas A1 actuales:** no se modifican; ya declaran en-US por personaje. El acento de escena se añadirá con las próximas escenas.
+- **Síntesis de voz:** a partir de B1, el reparto prioriza voces en-GB cuando el navegador las tiene. La interfaz nunca afirma que la pronunciación esté garantizada, porque depende de las voces instaladas.
+- **Velocidad:** la dificultad viene del habla natural (contracciones, enlaces entre palabras, ritmo), no de acelerar una voz. El ajuste de velocidad sirve para bajar el ritmo y no se usa como sustituto de la autenticidad.
+- **Voces diferenciadas por personaje** en todos los niveles.
+- **Grabaciones reales:** con hablantes del acento correspondiente.
+- **Listening específico:**
+  - reconocer contracciones (*I'm*, *wouldn't*, *gonna*);
+  - enlaces entre palabras (*want to* → /ˈwɒnə/, *a cup of* → /əˈkʌpəv/);
+  - formas débiles y pronunciación natural;
+  - diferencias de vocabulario británico y estadounidense.
+- **Práctica con otro acento:** el estudiante puede elegir otro acento disponible para practicar una escena. Solo cambia las voces de su sesión: el progreso y la evaluación oficial no cambian.
+- **Plan de implementación** (con las próximas escenas, sin reabrir lo aprobado):
+  1. campo `accent` de escena en el esquema y el índice;
+  2. preferencia de voces en-GB desde B1 en `castVoices`;
+  3. selector «Practicar con otro acento», solo de sesión;
+  4. tipo de ejercicio de listening para contracciones y enlaces, con pruebas;
+  5. las escenas airport-a1 y pharmacy-a2 en en-US (pharmacy-a2 con un personaje en-GB), y hotel-a2 con una recepcionista en-GB como introducción al británico.
+
 
 ## Etapa 3 — English for Every Career + biblioteca de vocabulario
 

@@ -1,0 +1,69 @@
+---
+pagetitle: "Licencias y atribuciones — English Fluency Lab · Latent Frontiers"
+description-meta: "Licencias, permisos y atribuciones de los vídeos, grabaciones de voz y recursos de English Fluency Lab."
+lang: es
+toc: false
+# BORRADOR: no se publica. Con draft-mode "gone" (valor por defecto de
+# Quarto), el render solo deja un archivo vacío: sin contenido, sin enlace,
+# sin búsqueda ni sitemap. Para
+# publicarla, el autor quita esta línea y la añade al menú o al pie.
+draft: true
+resources:
+  - app/**
+  - data/**
+---
+
+```{=html}
+<link rel="stylesheet" href="app/styles/efl.css">
+```
+
+<h1>Licencias y atribuciones <span lang="en">· Licences and attributions</span></h1>
+
+::: {data-lang="es"}
+## Cómo elegimos el contenido audiovisual
+
+- **Producción propia (vía principal).** Las escenas de Cinema English se graban con personas adultas que autorizan por escrito el uso de su imagen y su voz para este curso: alojarlas, mostrarlas, dividirlas en frases y subtitularlas. Empezamos con inglés estadounidense y después incorporaremos otras variedades.
+- **Licencias abiertas compatibles (complemento).** Solo vídeos y audios cuya licencia permita alojarlos, adaptarlos (cortar frases y subtitular) y mostrarlos aquí, verificada archivo por archivo en su fuente. No usamos licencias «sin obras derivadas» (ND). Indicamos autor, título, fuente, licencia y cambios realizados.
+- **No usamos películas, series ni programas protegidos.** Un aviso de «uso educativo» no sustituye una autorización, y poder insertar un vídeo no autoriza a dividirlo ni a subtitularlo.
+
+## Voces sintéticas e ilustraciones
+
+- Mientras una escena no tiene grabación autorizada, las frases las lee la **síntesis de voz de tu navegador**: se genera en tu dispositivo y no se envía a ningún servidor. Las voces disponibles dependen de tu sistema.
+- Las ilustraciones de las escenas son originales de Latent Frontiers.
+
+## Software incluido en el sitio
+
+- [supabase-js](https://github.com/supabase/supabase-js) (licencia MIT), solo para la cuenta opcional.
+
+## Retirar o corregir contenido
+
+Si apareces en un vídeo o eres titular de un material y quieres retirarlo o corregir su atribución, escríbenos a través de los enlaces de contacto de la página [About](../about.qmd). Lo retiraremos mientras lo revisamos.
+:::
+
+::: {data-lang="en" hidden="hidden"}
+## How we choose audiovisual content
+
+- **Our own productions (main source).** Cinema English scenes are recorded with adults who give written permission to use their image and voice for this course: to host, show, split into lines and subtitle them. We start with American English and will add other varieties later.
+- **Compatible open licences (complement).** Only videos and audio whose licence allows hosting, adapting (cutting lines, subtitling) and showing them here, verified file by file at the source. No "no-derivatives" (ND) licences. We credit author, title, source, licence and changes made.
+- **No protected films, series or shows.** An "educational use" notice is not permission, and being able to embed a video does not allow splitting or subtitling it.
+
+## Synthetic voices and illustrations
+
+- Until a scene has an authorised recording, lines are read by **your browser's speech synthesis**: it runs on your device and nothing is sent to a server. The voices available depend on your system.
+- Scene illustrations are original works by Latent Frontiers.
+
+## Software included in the site
+
+- [supabase-js](https://github.com/supabase/supabase-js) (MIT licence), only for the optional account.
+
+## Removing or correcting content
+
+If you appear in a video or hold the rights to a material and want it removed or its credit corrected, contact us through the links on the [About](../about.qmd) page. We will take it down while we review it.
+:::
+
+```{=html}
+<section id="efl-licenses" class="efl-licenses" aria-live="polite">
+  <noscript><p>La tabla de atribuciones necesita JavaScript. / The attribution table needs JavaScript.</p></noscript>
+</section>
+<script type="module" src="app/ui/licenses-page.js"></script>
+```
