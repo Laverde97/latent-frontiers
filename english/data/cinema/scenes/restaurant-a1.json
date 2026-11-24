@@ -18,8 +18,10 @@
     }
   },
   "characters": [
-    { "name": "Waiter", "voice": "en-US" },
-    { "name": "Laura", "voice": "en-US" }
+    { "name": "Waiter", "role": { "en": "The waiter who serves Laura's table.", "es": "El mesero que atiende la mesa de Laura." },
+      "voice": { "gender": "male", "age": "adult", "accent": "en-US" } },
+    { "name": "Laura", "role": { "en": "A customer having dinner alone.", "es": "Una clienta que cena sola." },
+      "voice": { "gender": "female", "age": "adult", "accent": "en-US" } }
   ],
   "cues": [
     { "id": "c1", "start": 0.0, "end": 3.2, "speaker": "Waiter", "text": "Good evening! A table for one?", "es": "¡Buenas noches! ¿Una mesa para una persona?" },

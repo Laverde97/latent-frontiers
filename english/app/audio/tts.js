@@ -37,9 +37,14 @@ export function configureTTS({ voiceURI, rate } = {}) {
   if (rate) { defaultRate = rate; }
 }
 
-async function chooseVoice(langHint) {
+async function chooseVoice(langHint, voiceURI = null) {
   const voices = await getEnglishVoices();
   if (!voices.length) { return null; }
+  /* a voice cast for a character (Cinema English) wins over the default */
+  if (voiceURI) {
+    const v = voices.find((x) => x.voiceURI === voiceURI);
+    if (v) { return v; }
+  }
   if (preferredURI) {
     const v = voices.find((x) => x.voiceURI === preferredURI);
     if (v) { return v; }
@@ -55,12 +60,15 @@ async function chooseVoice(langHint) {
    which segment is playing and keep the practice timer active. */
 export const ttsHooks = { onStart: null, onEnd: null };
 
-export async function speak(text, { rate, lang } = {}) {
+/* voiceURI / pitch: optional, for a character's own voice; without them
+   speak() behaves as before (preferred voice from Settings). */
+export async function speak(text, { rate, lang, voiceURI, pitch } = {}) {
   if (!ttsSupported()) { throw new Error('tts-unsupported'); }
-  const voice = await chooseVoice(lang);
+  const voice = await chooseVoice(lang, voiceURI);
   return new Promise((resolve) => {
     const u = new window.SpeechSynthesisUtterance(text);
     u.rate = rate || defaultRate;
+    if (typeof pitch === 'number' && pitch > 0) { u.pitch = Math.min(2, pitch); }
     u.lang = voice ? voice.lang : (lang || 'en-US');
     if (voice) { u.voice = voice; }
     let settled = false;
@@ -81,18 +89,55 @@ export function stopSpeaking() {
   if (ttsSupported()) { synth.cancel(); }
 }
 
+/* Pre-recorded line (own or licensed voice): resolves 'ended', 'cancelled'
+   or 'error'. The returned handle can stop it. */
+export function playClip(src, { rate = 1 } = {}) {
+  const audio = new window.Audio();
+  let settle;
+  const done = new Promise((resolve) => { settle = resolve; });
+  let settled = false;
+  const end = (r) => { if (!settled) { settled = true; if (ttsHooks.onEnd) { ttsHooks.onEnd(); } settle(r); } };
+  audio.addEventListener('ended', () => end('ended'));
+  audio.addEventListener('error', () => end('error'));
+  audio.preload = 'auto';
+  audio.src = src;
+  audio.playbackRate = rate;
+  audio.defaultPlaybackRate = rate;
+  if (ttsHooks.onStart) { ttsHooks.onStart(src); }
+  audio.play().catch(() => end('error'));
+  return { done, stop: () => { audio.pause(); end('cancelled'); } };
+}
+
 /* Sequential player for multi-line audio (dialogues). Pause is
    implemented as "stop after/at the current segment and resume from it",
    because native speechSynthesis.pause() is unreliable across browsers. */
+/* A line may carry its character's voice: { voiceURI, pitch, lang } and
+   an optional pre-recorded clip { audioSrc } (falls back to TTS with the
+   same voice if the clip fails; onFallback(i) is called). Lines are chained
+   on 'end': there is no cancel() between lines, so a change of voice never
+   cuts the dialogue. */
 export class SegmentPlayer {
-  constructor(lines, { onSegment, onState } = {}) {
+  constructor(lines, { onSegment, onState, onFallback } = {}) {
     this.lines = lines;
     this.index = 0;
     this.playing = false;
     this.rate = defaultRate;
     this.onSegment = onSegment || (() => {});
     this.onState = onState || (() => {});
+    this.onFallback = onFallback || (() => {});
     this.runId = 0;
+    this.clip = null;
+  }
+
+  async sayLine(ln, k) {
+    if (ln.audioSrc) {
+      this.clip = playClip(ln.audioSrc, { rate: this.rate });
+      const r = await this.clip.done;
+      this.clip = null;
+      if (r !== 'error') { return r; }
+      this.onFallback(k);
+    }
+    return speak(ln.text, { rate: this.rate, lang: ln.lang, voiceURI: ln.voiceURI, pitch: ln.pitch });
   }
 
   async playFrom(i = this.index, { single = false } = {}) {
@@ -104,7 +149,7 @@ export class SegmentPlayer {
       if (run !== this.runId) { return; }
       this.index = k;
       this.onSegment(k);
-      const r = await speak(this.lines[k].text, { rate: this.rate, lang: this.lines[k].lang });
+      const r = await this.sayLine(this.lines[k], k);
       if (run !== this.runId || r === 'cancelled') { return; }
       if (single) { break; }
       await new Promise((res) => setTimeout(res, 350));
@@ -123,7 +168,9 @@ export class SegmentPlayer {
 
   stop(notify = true) {
     this.runId++;
-    stopSpeaking();
+    if (this.clip) { this.clip.stop(); this.clip = null; }
+    /* only cancel when something is actually speaking */
+    if (this.playing || (synth && (synth.speaking || synth.pending))) { stopSpeaking(); }
     this.playing = false;
     if (notify) { this.onState('paused'); }
   }

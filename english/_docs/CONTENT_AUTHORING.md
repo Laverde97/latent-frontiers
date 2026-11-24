@@ -74,6 +74,19 @@ Esta entrega usa la síntesis de voz del navegador (`speechSynthesis`), así que
 | `remember` | `{intro?, items[]` (ids de expresiones → SRS), `exercises[≥2]}`. Cada ejercicio puede llevar `expr` |
 | `review` | `{status: draft | reviewed, reviewer, date}`. `reviewed` exige revisor y fecha; mientras sea `draft`, la interfaz lo indica |
 
+### Personajes y voces
+
+`characters[]` es obligatorio cuando hay dos hablantes o más, y cada `cue.speaker` debe ser uno de ellos:
+
+```json
+{ "name": "Waiter", "role": { "en": "…", "es": "…" },
+  "voice": { "gender": "male | female | any", "age": "adult | child", "accent": "en-US | en-GB | en-AU | en-CA | en-IE | en-IN | en-NZ | en-ZA", "pitch": 1.0 } }
+```
+
+- `voice` es una **preferencia**, no una garantía: el navegador decide qué voces hay. Usa `child` solo cuando el diálogo lo justifique; se reproducirá con una voz adulta con tono más agudo, y así se indica.
+- **Voces pregrabadas:** el personaje declara `recorded: { license: {type, holder, url https, verifiedAt} }` y cada frase grabada lleva `cue.audio` (ruta relativa, por ejemplo `cinema/audio/<escena>/<cue>.webm`). El validador exige la licencia y que exista el archivo. Las frases sin `audio` usan la voz sintética del personaje. Solo se admiten grabaciones propias o con permiso de uso verificado; los acentos se declaran por personaje (`accent`).
+- Las revisiones pedagógicas se documentan en `_docs/reviews/<id>.md`.
+
 ### Medios y licencias
 
 - **Modo guion** (`provider: "script"`): no hay vídeo. La escena se reproduce con TTS frase a frase, con `illustration` (SVG dentro de `data/`) e `illustrationAlt {en, es}`. Es el modo de todas las escenas actuales.

@@ -23,7 +23,7 @@ async function axe(page) {
 
 /* ---- technical video fixture -------------------------------------------- */
 function wavTone(seconds = 52, rate = 8000) {
-  const n = seconds * rate;
+  const n = Math.round(seconds * rate);
   const buf = Buffer.alloc(44 + n);
   buf.write('RIFF', 0); buf.writeUInt32LE(36 + n, 4); buf.write('WAVE', 8);
   buf.write('fmt ', 12); buf.writeUInt32LE(16, 16); buf.writeUInt16LE(1, 20); buf.writeUInt16LE(1, 22);
@@ -33,11 +33,17 @@ function wavTone(seconds = 52, rate = 8000) {
   return buf;
 }
 const WAV = wavTone();
+const CLIP = wavTone(0.4);   /* a 0.4 s tone standing in for a recorded line */
 
 /* serves an extra, available fixture scene that uses provider "self" (or
    another provider), only inside this browser context */
-async function withFixtureScene(page, media, { serveMedia = true } = {}) {
+async function withFixtureScene(page, media, { serveMedia = true, mutate = null } = {}) {
   const fixture = { ...JSON.parse(JSON.stringify(SCENE)), id: 'fixture-self', title: 'Technical fixture (not content)', media };
+  if (mutate) { mutate(fixture); }
+  /* pre-recorded voice fixtures: files named *-ok.wav exist, others 404 */
+  await page.route('**/data/cinema/audio/**', (route) => (/-ok\.wav$/.test(route.request().url())
+    ? route.fulfill({ status: 200, contentType: 'audio/wav', body: CLIP, headers: { 'Accept-Ranges': 'bytes' } })
+    : route.fulfill({ status: 404, body: 'not found' })));
   await page.route('**/data/cinema/index.json', (route) => route.fulfill({
     contentType: 'application/json',
     body: JSON.stringify({ scenes: [...INDEX.scenes, { id: 'fixture-self', title: fixture.title, level: 'A1', topic: 'restaurant', minutes: 5, status: 'available' }] })
@@ -310,4 +316,151 @@ test('mobile: scene list and scene fit the screen (no horizontal scroll) @mobile
     expect(over).toBeLessThanOrEqual(0);
   }
   await page.screenshot({ path: '_tests/results/cinema-mobile.png', fullPage: false });
+});
+
+/* ---- several voices ------------------------------------------------------- */
+const GUY = { name: 'Microsoft Guy Online (Natural) - English (United States)', lang: 'en-US', voiceURI: 'uri-guy', default: false, localService: false };
+const JENNY = { name: 'Microsoft Jenny Online (Natural) - English (United States)', lang: 'en-US', voiceURI: 'uri-jenny', default: false, localService: false };
+const PLAIN = { name: 'Test Voice', lang: 'en-US', voiceURI: 'test-en-us', default: true, localService: true };
+const setVoices = (page, list) => page.addInitScript((l) => { window.__fakeVoices = l; }, list);
+const collapse = (arr) => arr.filter((x, i) => i === 0 || JSON.stringify(x) !== JSON.stringify(arr[i - 1]));
+
+/* records, as they happen, each subtitle (speaker + text) and each change
+   of the highlighted speaker in the cast list */
+const watchSpeakers = (page) => page.evaluate(() => {
+  window.__capLog = [];
+  window.__castLog = [];
+  const caps = document.querySelector('[data-testid="captions"]');
+  new MutationObserver(() => {
+    const t = caps.querySelector('.efl-captions__en').textContent;
+    if (t) { window.__capLog.push([caps.dataset.speaker, caps.querySelector('[data-testid="caption-speaker"]').textContent, t]); }
+  }).observe(caps, { subtree: true, childList: true, characterData: true, attributes: true });
+  const cast = document.querySelector('[data-testid="cast"]');
+  new MutationObserver(() => {
+    const cur = cast.querySelector('[aria-current="true"]');
+    if (cur) { window.__castLog.push(cur.dataset.character); }
+  }).observe(cast, { subtree: true, attributes: true, attributeFilter: ['aria-current'] });
+});
+
+test('several voices: waiter and customer keep their own voice, lines follow the dialogue order, switching voice never cancels, subtitles and highlight follow the speaker', async ({ page }) => {
+  const errors = trackErrors(page);
+  await setVoices(page, [PLAIN, JENNY, GUY]);
+  await page.addInitScript(FAKE_TTS);
+  await openLab(page, '?view=cinema&id=restaurant-a1');
+  const stage = page.locator('.efl-stage');
+  await expect(stage.locator('[data-testid="voice-Waiter"]')).toContainText('Microsoft Guy');
+  await expect(stage.locator('[data-testid="voice-Laura"]')).toContainText('Microsoft Jenny');
+  await expect(stage.locator('[data-testid="voice-Waiter"]')).toContainText(/deducido del nombre|inferred from the name/);
+  await expect(stage.locator('[data-testid="voices-fallback"]')).toHaveCount(0);
+  await expect(stage.locator('[data-testid="suggested-rate"]')).toContainText('0.8');
+  await expect(stage.locator('.efl-player__controls select')).toHaveValue('0.8');
+  await watchSpeakers(page);
+  await page.evaluate(() => { window.__spoken = []; window.__cancels = 0; });
+
+  await stage.locator('[data-testid="player-play"]').click();
+  await expect(stage).toContainText(/Paso guardado en tu progreso|Step saved/, { timeout: 30000 });
+  const spoken = await page.evaluate(() => window.__spoken);
+  /* order of the dialogue, one voice per character, every line complete */
+  expect(spoken.map((x) => x.text)).toEqual(SCENE.cues.map((c) => c.text));
+  const voiceOf = { Waiter: 'uri-guy', Laura: 'uri-jenny' };
+  expect(spoken.map((x) => x.voiceURI)).toEqual(SCENE.cues.map((c) => voiceOf[c.speaker]));
+  expect(spoken.every((x) => x.rate === 0.8)).toBe(true);
+  for (let i = 1; i < spoken.length; i++) {
+    expect(spoken[i - 1].end).not.toBeNull();
+    expect(spoken[i].start).toBeGreaterThanOrEqual(spoken[i - 1].end);   /* each line starts after the previous one ENDED */
+  }
+  expect(await page.evaluate(() => window.__cancels)).toBe(0);            /* no line was cut when the voice changed */
+  /* subtitles: speaker + text for every intervention, in order */
+  const caps = collapse(await page.evaluate(() => window.__capLog));
+  expect(caps).toEqual(SCENE.cues.map((c) => [c.speaker, `${c.speaker}:`, c.text]));
+  expect(collapse(await page.evaluate(() => window.__castLog))).toEqual(collapse(SCENE.cues.map((c) => c.speaker)));
+  await expect(stage.locator('.efl-cast__item[data-character="Waiter"]')).toHaveAttribute('aria-current', 'true');  /* last line: waiter */
+  await stage.locator('.efl-scene-player--script').screenshot({ path: '_tests/results/cinema-voices-es.png' });
+
+  /* the same voices everywhere: a single line, the Repeat cards, after a reload */
+  await page.evaluate(() => { window.__spoken = []; });
+  await stage.locator('[data-testid="player-prev"]').click();   /* line 13, Laura */
+  await expect.poll(() => page.evaluate(() => window.__spoken.length)).toBe(1);
+  expect(await page.evaluate(() => window.__spoken[0])).toMatchObject({ text: SCENE.cues[12].text, voiceURI: 'uri-jenny' });
+  await stage.locator('[data-testid="next-step"]').click();
+  await page.locator('.efl-stepper [data-step="repeat"]').click();
+  await page.evaluate(() => { window.__spoken = []; });
+  const lauraCard = stage.locator('.efl-repeat', { hasText: SCENE.cues.find((c) => c.id === 'c5').text });
+  await expect(lauraCard.locator('.efl-repeat__who')).toHaveText('Laura:');
+  await lauraCard.locator('.efl-btn--audio').click();
+  await expect.poll(() => page.evaluate(() => window.__spoken.length)).toBe(1);
+  expect(await page.evaluate(() => window.__spoken[0].voiceURI)).toBe('uri-jenny');
+  await openLab(page, '?view=cinema&id=restaurant-a1');
+  await expect(page.locator('[data-testid="voice-Waiter"]').first()).toContainText('Microsoft Guy');
+  expect(errors).toEqual([]);
+});
+
+test('a browser with one English voice: honest fallback (shared voice, different pitch), no voice-type claim, the scene still plays completely', async ({ page }) => {
+  const errors = trackErrors(page);
+  await setVoices(page, [PLAIN]);
+  await page.addInitScript(FAKE_TTS);
+  await openLab(page, '?view=cinema&id=restaurant-a1');
+  const stage = page.locator('.efl-stage');
+  await expect(stage.locator('[data-testid="voices-fallback"]')).toBeVisible();
+  await expect(stage.locator('[data-testid="voice-Laura"]')).toContainText(/comparte voz|shares a voice/);
+  await expect(stage.locator('[data-testid="voice-Waiter"]')).toContainText(/no indica el tipo|does not say what type/);
+  await expect(stage.locator('[data-testid="cast"]')).not.toContainText(/deducido del nombre|inferred from the name/);
+  await page.evaluate(() => { window.__spoken = []; window.__cancels = 0; });
+  await stage.locator('[data-testid="player-play"]').click();
+  await expect(stage).toContainText(/Paso guardado en tu progreso|Step saved/, { timeout: 30000 });
+  const spoken = await page.evaluate(() => window.__spoken);
+  expect(spoken.map((x) => x.text)).toEqual(SCENE.cues.map((c) => c.text));
+  const pitchOf = Object.fromEntries(SCENE.cues.map((c, i) => [c.speaker, spoken[i].pitch]));
+  expect(pitchOf.Waiter).not.toBe(pitchOf.Laura);
+  SCENE.cues.forEach((c, i) => expect(spoken[i].pitch).toBe(pitchOf[c.speaker]));   /* consistent per character */
+  expect(await page.evaluate(() => window.__cancels)).toBe(0);
+  await axe(page);
+  expect(errors).toEqual([]);
+});
+
+test('«one voice for everyone» (session only): the same voice for all lines, said in the interface, progress untouched', async ({ page }) => {
+  await setVoices(page, [PLAIN, JENNY, GUY]);
+  await page.addInitScript(FAKE_TTS);
+  await openLab(page, '?view=cinema&id=restaurant-a1');
+  const stage = page.locator('.efl-stage');
+  const before = await page.evaluate(() => JSON.stringify(window.__efl.store.state.settings));
+  await stage.locator('[data-testid="single-voice"]').check();
+  await expect(stage.locator('[data-testid="voices-fallback"]')).toContainText(/una sola voz|one voice for everyone/);
+  await page.evaluate(() => { window.__spoken = []; });
+  await stage.locator('[data-testid="player-play"]').click();
+  await expect(stage).toContainText(/Paso guardado en tu progreso|Step saved/, { timeout: 30000 });
+  const uris = new Set(await page.evaluate(() => window.__spoken.map((x) => x.voiceURI)));
+  expect(uris.size).toBe(1);
+  expect(await page.evaluate(() => JSON.stringify(window.__efl.store.state.settings))).toBe(before);
+  await stage.locator('[data-testid="single-voice"]').uncheck();
+  await expect(stage.locator('[data-testid="voices-fallback"]')).toHaveCount(0);
+});
+
+test('pre-recorded voices (licensed, technical fixture): recorded and synthetic lines play in dialogue order; a missing recording falls back to the character voice and says so', async ({ page }) => {
+  const errors = trackErrors(page);
+  await setVoices(page, [PLAIN, JENNY, GUY]);
+  await page.addInitScript(FAKE_TTS);
+  await withFixtureScene(page, { provider: 'script' }, {
+    mutate: (f) => {
+      f.characters[0].recorded = { license: { type: 'test fixture', holder: 'Latent Frontiers tests', url: 'https://example.org/test-fixture', verifiedAt: '2026-11-23' } };
+      f.cues[0].audio = 'cinema/audio/fixture/c1-ok.wav';
+      f.cues[2].audio = 'cinema/audio/fixture/c3-ok.wav';
+      f.cues[3].audio = 'cinema/audio/fixture/c4-missing.wav';
+    }
+  });
+  await openLab(page, '?view=cinema&id=fixture-self');
+  const stage = page.locator('.efl-stage');
+  await watchSpeakers(page);
+  await page.evaluate(() => { window.__spoken = []; window.__cancels = 0; });
+  await stage.locator('[data-testid="player-play"]').click();
+  await expect(stage).toContainText(/Paso guardado en tu progreso|Step saved/, { timeout: 30000 });
+  /* c1 and c3 came from the recordings; c4 (missing file) was spoken by TTS with the waiter's voice */
+  const spoken = await page.evaluate(() => window.__spoken);
+  const recorded = new Set(['c1', 'c3']);
+  expect(spoken.map((x) => x.text)).toEqual(SCENE.cues.filter((c) => !recorded.has(c.id)).map((c) => c.text));
+  expect(spoken.find((x) => x.text === SCENE.cues[3].text).voiceURI).toBe('uri-guy');
+  await expect(stage.locator('[data-testid="clip-fallback"]')).toBeVisible();
+  /* the whole dialogue, recorded or not, was shown in order */
+  expect(collapse(await page.evaluate(() => window.__capLog)).map((x) => x[2])).toEqual(SCENE.cues.map((c) => c.text));
+  expect(errors.filter((e) => !/404|Failed to load resource/.test(e))).toEqual([]);
 });

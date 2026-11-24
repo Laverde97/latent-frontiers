@@ -9,22 +9,29 @@ import { dirname, join } from 'node:path';
 const dataDir = join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'data');
 export const readData = (p) => JSON.parse(readFileSync(join(dataDir, p), 'utf8'));
 
-/* Deterministic speechSynthesis: records every utterance and "speaks"
-   instantly. cancel() interrupts like Chrome does. */
+/* Deterministic speechSynthesis: records every utterance (text, rate,
+   lang, voiceURI, pitch, start/end times) and "speaks" in 40 ms. cancel()
+   interrupts like Chrome does and is counted in window.__cancels. The voice
+   list can be replaced by setting window.__fakeVoices in an earlier init
+   script (see withVoices). */
 export const FAKE_TTS = () => {
   window.__spoken = [];
+  window.__cancels = 0;
   let current = null;
   let timer = null;
-  class Utterance { constructor(text) { this.text = text; this.rate = 1; this.lang = ''; this.voice = null; } }
+  class Utterance { constructor(text) { this.text = text; this.rate = 1; this.pitch = 1; this.lang = ''; this.voice = null; } }
+  const VOICES = window.__fakeVoices || [{ name: 'Test Voice', lang: 'en-US', voiceURI: 'test-en-us', default: true, localService: true }, { name: 'Test Voice GB', lang: 'en-GB', voiceURI: 'test-en-gb', default: false, localService: true }];
   const fake = {
     speaking: false, pending: false, paused: false,
-    getVoices() { return [{ name: 'Test Voice', lang: 'en-US', voiceURI: 'test-en-us', default: true, localService: true }, { name: 'Test Voice GB', lang: 'en-GB', voiceURI: 'test-en-gb', default: false, localService: true }]; },
+    getVoices() { return VOICES; },
     speak(u) {
-      window.__spoken.push({ text: u.text, rate: u.rate, lang: u.lang });
+      const rec = { text: u.text, rate: u.rate, lang: u.lang, voiceURI: u.voice ? u.voice.voiceURI : null, pitch: u.pitch, start: performance.now(), end: null };
+      window.__spoken.push(rec);
       current = u; this.speaking = true;
-      timer = setTimeout(() => { this.speaking = false; current = null; if (u.onend) { u.onend({}); } }, 40);
+      timer = setTimeout(() => { rec.end = performance.now(); this.speaking = false; current = null; if (u.onend) { u.onend({}); } }, 40);
     },
     cancel() {
+      window.__cancels += 1;
       clearTimeout(timer);
       const u = current; current = null; this.speaking = false;
       if (u && u.onerror) { u.onerror({ error: 'interrupted' }); }

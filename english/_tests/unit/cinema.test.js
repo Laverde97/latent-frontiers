@@ -206,3 +206,28 @@ test('recommendations: a scene in progress is continued (R2); a new scene is off
   assert.ok(!recs.some((r) => r.rule === 'R8'));
   assert.deepEqual(recommend(st, cur, T(10)).map((r) => r.rule).filter((r) => r === 'R8'), []);
 });
+
+test('characters and voices: every speaker is cast; unknown speakers, bad voice wishes and unlicensed recordings are rejected', () => {
+  assert.deepEqual(SCENE.characters.map((c) => [c.name, c.voice.gender, c.voice.age, c.voice.accent]),
+    [['Waiter', 'male', 'adult', 'en-US'], ['Laura', 'female', 'adult', 'en-US']]);
+  const s = clone(SCENE);
+  s.cues[1].speaker = 'Ghost';
+  assert.ok(validateScene(s).some((e) => /speaker Ghost is not in characters/.test(e)));
+  const s2 = clone(SCENE);
+  delete s2.characters;
+  assert.ok(validateScene(s2).some((e) => /needs characters\[\]/.test(e)));
+  const s3 = clone(SCENE);
+  s3.characters[0].voice = { gender: 'boy', age: 'teen', accent: 'en-XX', pitch: 5 };
+  const e3 = validateScene(s3);
+  for (const re of [/voice.gender/, /voice.age/, /voice.accent/, /voice.pitch/]) { assert.ok(e3.some((e) => re.test(e)), `expected ${re}`); }
+  /* pre-recorded voices: only with a complete, verified licence */
+  const s4 = clone(SCENE);
+  s4.cues[0].audio = 'cinema/audio/restaurant-a1/c1.webm';
+  assert.ok(validateScene(s4).some((e) => /licensed recorded voice/.test(e)));
+  s4.characters[0].recorded = { license: { type: 'own recording', holder: 'Latent Frontiers', url: 'https://example.org/l', verifiedAt: 'soon' } };
+  assert.ok(validateScene(s4).some((e) => /recorded voice needs a complete license/.test(e)));
+  s4.characters[0].recorded.license.verifiedAt = '2026-11-23';
+  assert.deepEqual(validateScene(s4), []);
+  s4.cues[0].audio = 'https://cdn.example.com/c1.mp3';
+  assert.ok(validateScene(s4).some((e) => /audio must be a relative path/.test(e)));
+});

@@ -341,3 +341,29 @@
 .efl-captions__es { color: #d9d6ff; font-style: italic; font-size: 0.95em; }
 .efl-expr .efl-pos { border: 1px solid var(--lf-line, #E2E8F0); border-radius: 999px; padding: 0 0.5rem; font-size: 0.8rem; }
 @media (forced-colors: active) { .efl-captions { border: 1px solid CanvasText; } }
+
+/* Cinema English: characters and voices. Each speaker has a colour AND an
+   initial + name (never colour alone). Colours meet 4.5:1 on white. */
+.efl-cast-wrap { margin: 0.5rem 0; }
+.efl-cast { list-style: none; padding: 0; margin: 0.3rem 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 0.4rem; }
+.efl-cast__item { display: flex; gap: 0.55rem; align-items: flex-start; border: 1px solid var(--lf-line, #E2E8F0); border-left: 5px solid var(--efl-spk, #4C4A7D); border-radius: var(--efl-radius); padding: 0.45rem 0.6rem; background: #fff; }
+.efl-cast__item.is-speaking { box-shadow: 0 0 0 2px var(--efl-spk, #4C4A7D); background: #f6f8ff; }
+.efl-cast__badge { flex: none; width: 2rem; height: 2rem; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; color: #fff; background: var(--efl-spk, #4C4A7D); }
+.efl-cast__body { display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0; }
+.efl-cast__voice { display: block; }
+.efl-cast__now { font-weight: 700; color: var(--efl-spk, #4C4A7D); white-space: nowrap; }
+.efl-spk-0 { --efl-spk: #1D4E89; }
+.efl-spk-1 { --efl-spk: #A3322A; }
+.efl-spk-2 { --efl-spk: #116329; }
+.efl-spk-3 { --efl-spk: #6B3FA0; }
+.efl-spk-4 { --efl-spk: #8A4B00; }
+.efl-spk-5 { --efl-spk: #00636E; }
+.efl-captions__who { display: block; font-weight: 700; font-size: 0.85em; letter-spacing: 0.02em; }
+.efl-captions__who.efl-spk-0 { color: #9cc3ff; }
+.efl-captions__who.efl-spk-1 { color: #ffb3ab; }
+.efl-captions__who.efl-spk-2 { color: #9fe0ad; }
+.efl-captions__who.efl-spk-3 { color: #d7bcff; }
+.efl-captions__who.efl-spk-4 { color: #ffd29a; }
+.efl-captions__who.efl-spk-5 { color: #8fe3ec; }
+.efl-repeat__who { margin: 0; }
+@media (forced-colors: active) { .efl-cast__item.is-speaking { outline: 3px solid Highlight; } .efl-cast__badge { border: 1px solid CanvasText; } }

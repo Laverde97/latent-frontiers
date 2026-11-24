@@ -17,7 +17,7 @@ import { t } from '../../i18n.js';
 import { listenButtons, repeatCard } from '../components/audio.js';
 import { exerciseSet, attemptHistory } from '../components/exercises.js';
 import { rubricForm, speakingChallenge, SHADOW_RUBRIC } from '../components/tasks.js';
-import { scenePlayer } from '../components/video.js';
+import { scenePlayer, sceneCast } from '../components/video.js';
 import { recordActivity, completeLesson, ensureLesson } from '../../core/store.js';
 import { newCard, review, qualityFromAttempt, reviewOnRepeat } from '../../core/srs.js';
 import { LEVELS, SCENE_PHASES, sceneLessonId, sceneCardId } from '../../core/content.js';
@@ -81,6 +81,8 @@ async function renderScene(ctx, id) {
   }
   const scene = await ctx.data.getScene(id);
   ctx.data.registerSceneVocab(scene);
+  /* one voice per character, the same in every phase */
+  const cast = await sceneCast(scene, ctx);
   const lessonId = sceneLessonId(scene.id);
   const lang = ctx.lang();
   const es = ctx.esOn();
@@ -202,12 +204,12 @@ async function renderScene(ctx, id) {
         const mark = () => { if (!marked) { marked = true; onDone({ score: 0, max: 0, source: 'self' }); markBtn.remove(); } };
         const markBtn = h('button', { type: 'button', class: 'efl-btn', 'data-testid': 'mark-watched', disabled: true }, t('cin.markWatched'));
         markBtn.addEventListener('click', mark);
-        player = scenePlayer(scene, ctx, { onFirstPlay: () => { markBtn.disabled = false; }, onEnded: mark });
+        player = scenePlayer(scene, ctx, { onFirstPlay: () => { markBtn.disabled = false; }, onEnded: mark, cast });
         add(box, h('p', { class: 'efl-small' }, t('cin.watchTip')), player, marked ? null : markBtn);
         break;
       }
       case 'understand': {
-        player = scenePlayer(scene, ctx, {});
+        player = scenePlayer(scene, ctx, { cast });
         const exs = scene.understand.exercises.map((e) => ({ ...e, id: `cin-${e.id}` }));
         add(box, h('details', { class: 'efl-model' }, h('summary', null, t('cin.listenAgain')), player),
           h('h4', null, t('lesson.comprehension')),
@@ -217,9 +219,9 @@ async function renderScene(ctx, id) {
       case 'repeat': {
         const lines = scene.repeat.cues.map((cid) => scene.cues.find((c) => c.id === cid));
         add(box, h('h4', null, t('lesson.listenRepeat')), h('div', { class: 'efl-repeat-list' },
-          lines.map((c) => repeatCard({ text: c.text, es: c.es, onAsr: (r) => ctx.store.update((s) => {
+          lines.map((c) => repeatCard({ text: c.text, es: c.es, speaker: c.speaker, onAsr: (r) => ctx.store.update((s) => {
             recordActivity(s, lessonId, `repeat-asr-${c.id}`, { score: r.matched, max: r.total, source: 'asr', skill: 'speaking' });
-          }) }, ctx, { key: `cinema/${scene.id}/${c.id}`, tips: ctx.data.tips, attempt: { lessonId, activityId: `repeat-rec-${c.id}` } }))),
+          }) }, ctx, { key: `cinema/${scene.id}/${c.id}`, tips: ctx.data.tips, attempt: { lessonId, activityId: `repeat-rec-${c.id}` }, voice: () => cast.voiceFor(c.speaker) }))),
         rubricForm(SHADOW_RUBRIC, ctx, (r) => onDone({ score: r.score, max: r.max, source: 'self', detail: { ratings: r.ratings } }), { title: t('sp.shadowRubric'), history: entry('repeat') }));
         break;
       }
@@ -232,7 +234,7 @@ async function renderScene(ctx, id) {
       case 'remember': {
         const items = scene.remember.items.map((x) => scene.expressions.find((e) => e.id === x));
         const exs = scene.remember.exercises.map((e) => ({ ...e, id: `cin-${e.id}` }));
-        add(box, h('ul', { class: 'efl-vocab-grid' }, items.map((x) => expressionCard(x, scene, ctx, (k) => playLine(k)))),
+        add(box, h('ul', { class: 'efl-vocab-grid' }, items.map((x) => expressionCard(x, scene, ctx, (k) => playLine(k), cast))),
           h('h4', null, t('lesson.quickCheck')),
           exerciseSet(exs, ctx, (r) => {
             const isRepeat = !!rec().activities.remember;
@@ -250,7 +252,7 @@ async function renderScene(ctx, id) {
   /* a line from the scene, spoken (expression cards) */
   function playLine(cueId) {
     const c = scene.cues.find((x) => x.id === cueId);
-    return c ? listenButtons(c.text, ctx, { slow: true, label: t('cin.hearInScene') }) : null;
+    return c ? listenButtons(c.text, ctx, { slow: true, label: `${t('cin.hearInScene')} (${c.speaker})`, voice: () => cast.voiceFor(c.speaker) }) : null;
   }
 
   function summary() {
@@ -302,7 +304,7 @@ async function renderScene(ctx, id) {
   return root;
 }
 
-export function expressionCard(x, scene, ctx, lineButton) {
+export function expressionCard(x, scene, ctx, lineButton, cast = null) {
   const es = ctx.esOn();
   const lang = ctx.lang();
   return h('li', { class: 'efl-vcard efl-expr', 'data-testid': `expr-${x.id}` },
@@ -310,7 +312,7 @@ export function expressionCard(x, scene, ctx, lineButton) {
     h('p', { class: 'efl-small' }, h('span', { class: 'efl-pos' }, t(`cin.reg.${x.register}`))),
     h('p', { lang: 'en' }, x.meaning.en),
     es ? h('p', { class: 'efl-es', lang: 'es' }, x.meaning.es) : null,
-    listenButtons(x.text, ctx),
+    listenButtons(x.text, ctx, { voice: cast && x.cue ? () => cast.voiceForCue(x.cue) : null }),
     x.cue && lineButton ? h('p', { class: 'efl-vcard__ex', lang: 'en' }, scene.cues.find((c) => c.id === x.cue).text, ' ', lineButton(x.cue)) : null,
     x.note ? h('p', { class: 'efl-small efl-trap' }, pick(x.note, lang)) : null);
 }

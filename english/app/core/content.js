@@ -7,6 +7,7 @@
    ========================================================================= */
 
 import { cueErrors } from './cues.js';
+import { ACCENTS } from '../audio/voices.js';
 
 export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 export const STEP_TYPES = ['vocab', 'listening', 'grammar', 'pronunciation', 'speaking', 'interaction', 'reading', 'writing', 'retrieval'];
@@ -202,6 +203,40 @@ export function validateScene(scene, { vocabIds = null } = {}) {
   if (cues.length < 4) { errors.push(`${w}: needs >= 4 cues`); }
   cueErrors(cues).forEach((e) => errors.push(`${w}: ${e}`));
   const cueIds = new Set(cues.map((c) => c && c.id));
+
+  /* characters and their voices (synthetic by default; pre-recorded only
+     with a complete, verified licence) */
+  const chars = Array.isArray(scene.characters) ? scene.characters : [];
+  const byName = new Map();
+  chars.forEach((c, i) => {
+    const cw = `${w}/character ${c && c.name ? c.name : i}`;
+    if (!c || !isStr(c.name)) { errors.push(`${cw}: missing name`); return; }
+    if (byName.has(c.name)) { errors.push(`${cw}: duplicate name`); }
+    byName.set(c.name, c);
+    if (!c.role || !isStr(c.role.en) || !isStr(c.role.es)) { errors.push(`${cw}: role {en, es} required`); }
+    const v = c.voice || {};
+    if (!['male', 'female', 'any'].includes(v.gender)) { errors.push(`${cw}: voice.gender must be male|female|any`); }
+    if (!['adult', 'child'].includes(v.age)) { errors.push(`${cw}: voice.age must be adult|child`); }
+    if (!ACCENTS.includes(v.accent)) { errors.push(`${cw}: voice.accent must be one of ${ACCENTS.join(', ')}`); }
+    if (v.pitch !== undefined && !(typeof v.pitch === 'number' && v.pitch >= 0.5 && v.pitch <= 2)) { errors.push(`${cw}: voice.pitch must be within 0.5..2`); }
+    if (c.recorded !== undefined) {
+      const L = c.recorded && c.recorded.license;
+      if (!L || !isStr(L.type) || !isStr(L.holder) || !isStr(L.url) || !/^https:\/\//.test(L.url) || !isDate(L.verifiedAt)) {
+        errors.push(`${cw}: recorded voice needs a complete license {type, holder, url https, verifiedAt}`);
+      }
+    }
+  });
+  const speakers = new Set(cues.map((c) => c && c.speaker).filter(Boolean));
+  if (speakers.size > 1 && chars.length < 2) { errors.push(`${w}: a dialogue with ${speakers.size} speakers needs characters[] (one per speaker)`); }
+  if (chars.length) {
+    for (const sp of speakers) { if (!byName.has(sp)) { errors.push(`${w}: speaker ${sp} is not in characters[]`); } }
+  }
+  cues.forEach((c) => {
+    if (!c || c.audio === undefined) { return; }
+    if (!isSafePath(c.audio)) { errors.push(`${w}: cue ${c.id}: audio must be a relative path inside the site`); return; }
+    const ch = byName.get(c.speaker);
+    if (!ch || !ch.recorded) { errors.push(`${w}: cue ${c.id}: pre-recorded audio needs its character (${c.speaker}) to declare a licensed recorded voice`); }
+  });
 
   /* expressions (contextual vocabulary) */
   const exprs = Array.isArray(scene.expressions) ? scene.expressions : [];

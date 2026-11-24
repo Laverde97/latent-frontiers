@@ -385,7 +385,21 @@ const DICT = {
     "rec.scene": "Prueba Cinema English: «{title}»",
     "prog.cinema": "Cinema English",
     "prog.scene": "Escena",
-    "prog.noScenes": "Todavía no has empezado ninguna escena."
+    "prog.noScenes": "Todavía no has empezado ninguna escena.",
+    "cin.castTitle": "Personajes y voces",
+    "cin.voice": "Voz",
+    "cin.voiceInVideo": "Voz grabada en el vídeo",
+    "cin.voiceTypeByName": "tipo de voz deducido del nombre que da el navegador; no garantizado",
+    "cin.voiceTypeUnknown": "el navegador no indica el tipo de esta voz",
+    "cin.voiceChildApprox": "voz adulta con tono más agudo (aproximación, no es una voz infantil)",
+    "cin.voiceSharedPitch": "comparte voz con otro personaje; cambia el tono",
+    "cin.speakingNow": "· habla ahora",
+    "cin.voicesFallback": "Tu navegador ofrece {n} voz(ces) en inglés: algunos personajes comparten voz y se distinguen por el tono y por el nombre en los subtítulos. Puedes instalar más voces en inglés en tu sistema y recargar la página.",
+    "cin.voicesSingleChosen": "Elegiste una sola voz para todos: distingue a los personajes por el nombre en los subtítulos.",
+    "cin.voicesHonest": "Las voces son sintéticas y dependen de tu navegador y tu sistema. El navegador no informa si una voz es masculina, femenina o infantil: lo deducimos del nombre de la voz cuando es posible, sin garantizarlo.",
+    "cin.singleVoice": "Usar una sola voz para todos los personajes",
+    "cin.suggestedRate": "Velocidad sugerida para {level}: {rate}×. Puedes cambiarla.",
+    "cin.clipFallback": "No se pudo cargar una grabación de voz: esa frase se reproduce con voz sintética."
   },
   en: {
     loading: 'Loading…',
@@ -762,7 +776,21 @@ const DICT = {
     "rec.scene": "Try Cinema English: “{title}”",
     "prog.cinema": "Cinema English",
     "prog.scene": "Scene",
-    "prog.noScenes": "You have not started any scene yet."
+    "prog.noScenes": "You have not started any scene yet.",
+    "cin.castTitle": "Characters and voices",
+    "cin.voice": "Voice",
+    "cin.voiceInVideo": "Voice recorded in the video",
+    "cin.voiceTypeByName": "voice type inferred from the name the browser gives; not guaranteed",
+    "cin.voiceTypeUnknown": "the browser does not say what type of voice this is",
+    "cin.voiceChildApprox": "adult voice with a higher pitch (an approximation, not a child’s voice)",
+    "cin.voiceSharedPitch": "shares a voice with another character; the pitch changes",
+    "cin.speakingNow": "· speaking now",
+    "cin.voicesFallback": "Your browser offers {n} English voice(s): some characters share a voice and are told apart by pitch and by their name in the subtitles. You can install more English voices on your system and reload the page.",
+    "cin.voicesSingleChosen": "You chose one voice for everyone: tell the characters apart by their name in the subtitles.",
+    "cin.voicesHonest": "Voices are synthetic and depend on your browser and system. The browser does not say whether a voice is male, female or a child’s: we infer it from the voice name when possible, without guaranteeing it.",
+    "cin.singleVoice": "Use one voice for all characters",
+    "cin.suggestedRate": "Suggested speed for {level}: {rate}×. You can change it.",
+    "cin.clipFallback": "A voice recording could not be loaded: that line plays with a synthetic voice."
   }
 };
 

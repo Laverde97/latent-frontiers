@@ -105,6 +105,23 @@ english/
 - **Licencias:** `validateScene` exige, para todo proveedor que no sea `script`, `license {type, holder, url https, verifiedAt}` y `allowsSegments`, rechaza proveedores no listados y rutas `src` externas o con `..`. No se descargan ni recortan películas comerciales.
 - **Pendiente de contenido:** la reproducción de vídeos reales está implementada y probada con un fixture técnico generado en la prueba (un tono WAV, sin contenido didáctico, nunca publicado), pero **no hay todavía ningún vídeo propio o con licencia verificada**: todas las escenas publicadas están en modo guion.
 
+### Varias voces en un diálogo
+
+- **Reparto** (`audio/voices.js`, lógica pura): `castVoices(characters, voices)` asigna a cada personaje una voz en inglés del navegador.
+  - Es determinista: ordena por nombre, así que el mismo conjunto de voces da siempre el mismo reparto.
+  - Prioridad: el acento pedido y el tipo de voz deseado, luego una voz libre y, si no quedan, reutiliza una voz con otro tono.
+  - La voz elegida en Ajustes solo se aplica a un personaje sin preferencia de tipo (por ejemplo, un narrador).
+  - `quality` = `distinct` | `pitch-only` | `single` | `none` decide el aviso que se muestra.
+- **Límites declarados:** `SpeechSynthesisVoice` no da el género ni la edad.
+  - `inferVoiceProfile` deduce el tipo **solo** a partir de nombres conocidos («Guy», «Jenny», «… Female»…). Si no reconoce el nombre, devuelve `null` y no adivina. La interfaz lo marca como «no garantizado».
+  - Un niño o una niña recibe una voz adulta con tono más agudo (`pitch` ≥ 1.35), declarada como aproximación.
+- **Consistencia:** `sceneCast(scene, ctx)` (`ui/components/video.js`) calcula el reparto **una vez por escena** y lo comparte durante la sesión entre el reproductor, las tarjetas de Repeat y las expresiones. Por eso `listenButtons` y `repeatCard` aceptan `voice` (un objeto o una función).
+  - «Usar una sola voz» también vale solo para la sesión: no se escribe en el estado.
+- **Reproducción:** `speak(text, { voiceURI, pitch })` y `SegmentPlayer` con voz por línea.
+  - Las líneas se encadenan al terminar la anterior: **no se llama a `cancel()` entre líneas**, de modo que el cambio de voz no corta nada. `stop()` solo cancela si algo está sonando.
+  - Una línea con `audioSrc` (voz pregrabada con licencia) se reproduce con `HTMLAudioElement` a la misma velocidad. Si falla, usa TTS con la voz del personaje y lo avisa una vez.
+- **Interfaz:** reparto con inicial, nombre, color, papel y voz asignada. El personaje que habla se marca con `aria-current` y «habla ahora». El subtítulo muestra el nombre del personaje y cambia con cada intervención. Velocidad sugerida por nivel (`LEVEL_RATE`), ajustable.
+
 ## Vistas previas y entornos
 
 | Vista previa | Rama | Directorio | Puerto | Configuración |

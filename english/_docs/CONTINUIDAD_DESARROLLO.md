@@ -256,3 +256,29 @@ Restricciones permanentes:
 3. Grabar o licenciar el primer vídeo propio.
 4. Investigar el fallo intermitente de `repeat-tabs` › «interruptions».
 5. Decidir el push y los PR.
+
+## 9. Sesión del 2026-11-23 (2): diálogos con varias voces
+
+- **Reparto de voces:**
+  - `audio/voices.js`: tipo de voz deducido **solo** del nombre (nunca garantizado) y reparto determinista por personaje;
+  - con pocas voces: misma voz con otro tono y un aviso;
+  - niño o niña: voz adulta con tono más agudo, declarado como aproximación;
+  - acentos por personaje.
+- **Reproducción:** `SegmentPlayer` lleva voz por línea, sin `cancel()` entre líneas, y admite audio pregrabado con licencia (`cue.audio`), con voz sintética de reserva.
+- **Interfaz:**
+  - reparto con nombre, inicial, color y voz asignada, más «habla ahora» (`aria-current`);
+  - subtítulo con el nombre del hablante;
+  - opción de sesión «una sola voz»;
+  - velocidad sugerida por nivel (A1 0.8×).
+- **Restaurant A1:** Waiter (masculina preferida, en-US) y Laura (femenina preferida, en-US). Revisión asistida en `_docs/reviews/restaurant-a1.md`; sigue en `draft`. Decisiones pendientes del autor: «bill»/«check», «Here you are» y la escucha con voces reales.
+
+**Pruebas (2026-11-23, datos simulados):**
+
+| Batería | Resultado |
+|---|---|
+| Unitarias | 89/89 (9 en `voices.test.js` y 1 caso nuevo en `cinema.test.js`) |
+| PostgreSQL local | 18/18 |
+| `cinema.spec.js` | 12/12. Comprueba el orden del diálogo, la voz por personaje, 0 `cancel()`, que cada frase empieza después de que termine la anterior, la alternativa con una voz, «una sola voz» y el audio pregrabado con su reserva. |
+| E2E completo | 87/88 |
+
+- **Hallazgo abierto:** `repeat-tabs.spec.js` › «interruptions» falla en el E2E completo (2 de 2 ejecuciones completas desde que existe la rama Cinema). Pasa sola (1/1) y con su archivo completo (6/6). Antes de Cinema, el E2E completo daba 76/76. No está diagnosticado: puede ser una interacción con otras pruebas o con la carga de `cinema/index.json` al arrancar. **Conviene investigarlo antes de crear más escenas.**

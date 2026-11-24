@@ -143,6 +143,9 @@ for (const f of sceneFiles) {
   for (const k of ['illustration', 'src', 'captions', 'poster']) {
     if (m[k] && !existsSync(join(root, m[k]))) { err(`cinema/${S.id}: media.${k} file not found (${m[k]})`); }
   }
+  for (const c of S.cues || []) {
+    if (c.audio && !existsSync(join(root, c.audio))) { err(`cinema/${S.id}: cue ${c.id} audio file not found (${c.audio})`); }
+  }
   for (const ex of [...((S.understand && S.understand.exercises) || []), ...((S.remember && S.remember.exercises) || [])]) {
     sceneExercises++;
     if (ex.accept && !answersMatch(ex.accept[0], ex.accept)) { err(`cinema/${S.id}/${ex.id}: accept[0] does not self-match`); }

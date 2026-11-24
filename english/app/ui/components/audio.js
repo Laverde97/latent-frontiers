@@ -18,14 +18,17 @@ export const RATES = [0.6, 0.8, 0.9, 1.0, 1.2];
 /* "Listen" button (+ optional slow button). */
 /* hideText: for dictations / listening questions the accessible name must
    not contain the text (a screen reader would read the answer aloud). */
-export function listenButtons(text, ctx, { slow = true, label, hideText = false } = {}) {
+/* voice: optional { voiceURI, pitch, lang } or a function returning it
+   (a Cinema English character's voice, read when the button is pressed). */
+export function listenButtons(text, ctx, { slow = true, label, hideText = false, voice = null } = {}) {
   if (!ttsSupported()) {
     return h('span', { class: 'efl-muted efl-small' }, t('audio.noTtsInline'));
   }
   const play = async (rate, btn) => {
     btn.setAttribute('aria-pressed', 'true');
     ctx.timer.hold();
-    try { await speak(text, { rate }); } finally { ctx.timer.release(); btn.setAttribute('aria-pressed', 'false'); }
+    const v = typeof voice === 'function' ? voice() : voice;
+    try { await speak(text, { rate, ...(v || {}) }); } finally { ctx.timer.release(); btn.setAttribute('aria-pressed', 'false'); }
   };
   const normal = h('button', { type: 'button', class: 'efl-btn efl-btn--audio', 'aria-pressed': 'false', 'aria-label': hideText ? (label || t('audio.listenAudio')) : `${label || t('audio.listen')}: ${text}` }, '▶ ', label || t('audio.listen'));
   normal.addEventListener('click', () => play(ctx.store.state.settings.rate, normal));
@@ -55,7 +58,7 @@ export function syntheticNotice() {
 /* Multi-line player with segment controls and optional transcript. */
 /* onSegment(i) / onState(s): optional hooks for wrappers (Cinema English
    captions and «watched» tracking); the player behaves the same without. */
-export function segmentPlayerUI(lines, ctx, { transcript = true, onFirstPlay, onSegment, onState } = {}) {
+export function segmentPlayerUI(lines, ctx, { transcript = true, onFirstPlay, onSegment, onState, onFallback, rate = null } = {}) {
   const wrap = h('div', { class: 'efl-player' });
   if (!ttsSupported()) {
     wrap.append(h('p', { class: 'efl-notice efl-notice--warn', role: 'note' }, t('audio.noTtsPlayer')));
@@ -66,6 +69,7 @@ export function segmentPlayerUI(lines, ctx, { transcript = true, onFirstPlay, on
   const status = h('span', { class: 'efl-player__status', 'aria-live': 'polite' }, t('audio.ready'));
   const playBtn = h('button', { type: 'button', class: 'efl-btn efl-btn--primary', 'data-testid': 'player-play' }, '▶ ', t('audio.play'));
   const player = new SegmentPlayer(lines, {
+    onFallback,
     onSegment: (i) => {
       status.textContent = t('audio.segment', { n: i + 1, total: lines.length });
       list.querySelectorAll('li').forEach((li, k) => li.classList.toggle('is-current', k === i));
@@ -81,7 +85,7 @@ export function segmentPlayerUI(lines, ctx, { transcript = true, onFirstPlay, on
       if (onState) { onState(s); }
     }
   });
-  player.rate = ctx.store.state.settings.rate;
+  player.rate = rate || ctx.store.state.settings.rate;
   const first = () => { if (!played) { played = true; if (onFirstPlay) { onFirstPlay(); } } };
   playBtn.addEventListener('click', () => {
     if (player.playing) { player.stop(); return; }
@@ -335,15 +339,16 @@ export function asrPanel(target, ctx, { tips = {}, onResult } = {}) {
 }
 
 /* Listen + record + compare + optional ASR for one phrase. */
-export function repeatCard(phrase, ctx, { key, tips, onPractised, attempt } = {}) {
+export function repeatCard(phrase, ctx, { key, tips, onPractised, attempt, voice = null } = {}) {
   const es = ctx.esOn();
   let done = false;
   const mark = () => { if (!done) { done = true; card.classList.add('is-done'); if (onPractised) { onPractised(); } } };
   const card = h('div', { class: 'efl-repeat' },
+    phrase.speaker ? h('p', { class: 'efl-small efl-muted efl-repeat__who', lang: 'en' }, `${phrase.speaker}:`) : null,
     h('p', { class: 'efl-repeat__text', lang: 'en' }, phrase.text),
     phrase.ipa ? h('p', { class: 'efl-ipa' }, phrase.ipa) : null,
     es && phrase.es ? h('p', { class: 'efl-es', lang: 'es' }, phrase.es) : null,
-    listenButtons(phrase.text, ctx),
+    listenButtons(phrase.text, ctx, { voice }),
     recorderPanel(ctx, { key, attempt, maxSeconds: 15, modelText: phrase.text, onRecorded: mark }),
     asrPanel(phrase.text, ctx, { tips, onResult: (r) => { mark(); if (phrase.onAsr) { phrase.onAsr(r); } } })
   );
