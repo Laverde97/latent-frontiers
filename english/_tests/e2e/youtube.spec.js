@@ -265,79 +265,129 @@ test('scene list filters by topic and accent (session only)', async ({ page }) =
   expect(errors).toEqual([]);
 });
 
-test('author timing tool (local only): parses the pasted transcript, flags doubtful lines, stamps times from the official player, copies a table', async ({ page }) => {
-  const errors = trackErrors(page);
-  const net = { api: 0, blocked: [] };
-  await page.route(/^https:\/\/([a-z0-9-]+\.)*(youtube|youtube-nocookie|ytimg|googlevideo|doubleclick)\.com\//, (route) => {
-    const url = route.request().url();
-    if (url === 'https://www.youtube.com/iframe_api') { net.api += 1; return route.fulfill({ contentType: 'text/javascript', body: FAKE_YT }); }
-    net.blocked.push(url);
-    return route.abort();
-  });
-  await page.goto('english/_tools/yt-timing.html');
-  /* technical text, same layout as a YouTube description transcript */
-  await page.locator('[data-testid="src"]').fill('Intro text\n\nTRANSCRIPT\n\nAlice\nFirst technical line.\n\nBob   \nSecond line… err, with a pause.\n\nAlice: Third line.');
-  await page.locator('[data-testid="parse"]').click();
-  await expect(page.locator('#list li')).toHaveCount(3);
-  await expect(page.locator('#list li.doubt')).toHaveCount(1);
-  expect(net.api).toBe(0);
-  await page.locator('[data-testid="load"]').click();
-  await expect(page.locator('[data-testid="msg"]')).toHaveText('Vídeo listo.');
-  const at = (s) => page.evaluate((x) => window.__yt.player.seekTo(x), s);
-  await at(5);
-  await page.locator('h1').click();
-  await page.keyboard.press('Space');
-  await at(9.3);
-  await page.keyboard.press('Space');
-  await at(12);
-  await page.locator('[data-testid="endseg"]').click();
-  await expect(page.locator('[data-testid="t-1"]')).toHaveText('0:05.0–0:09.2');
-  await expect(page.locator('[data-testid="t-2"]')).toHaveText('0:09.3–0:12.0');
-  await page.locator('[data-testid="copy"]').click();
-  const out = await page.locator('[data-testid="out"]').inputValue();
-  expect(out).toContain('Tramo: 0:05.0–0:12.0 (7.0 s)');
-  expect(out).toContain('| 1 | 5.0 | 9.2 | Alice | First technical line. |  |');
-  expect(out).toContain('| 2 | 9.3 | 12.0 | Bob | Second line… err, with a pause. | sí |');
-  expect(out).not.toContain('Third line');
-  expect(net.blocked).toEqual([]);
-  expect(errors).toEqual([]);
-});
 
-test('author timing tool: mark only a stretch — start here, own play/pause (Space keeps marking), go to m:ss, a skipped line inside the stretch is kept with «?»', async ({ page }) => {
-  const errors = trackErrors(page);
+/* ---- author timing tool (english/_tools/yt-timing.html, local only) ------ */
+async function openTool(page, text) {
   await page.route(/^https:\/\/([a-z0-9-]+\.)*(youtube|youtube-nocookie|ytimg|googlevideo|doubleclick)\.com\//, (route) => (route.request().url() === 'https://www.youtube.com/iframe_api'
     ? route.fulfill({ contentType: 'text/javascript', body: FAKE_YT }) : route.abort()));
   await page.goto('english/_tools/yt-timing.html');
-  await page.locator('[data-testid="src"]').fill('Alice\nLine one.\n\nBob\nLine two… err.\n\nAlice\nLine three.\n\nBob\nLine four.\n\nAlice\nLine five.');
-  await page.locator('[data-testid="parse"]').click();
+  if (text) {
+    await page.locator('[data-testid="src"]').fill(text);
+    await page.locator('[data-testid="parse"]').click();
+  }
+}
+const SIX = 'Intro\n\nTRANSCRIPT\n\nAlice\nLine one.\n\nBob\nLine two… err.\n\nAlice\nLine three.\n\nBob\nLine four.\n\nAlice\nLine five.\n\nAlice: Line six.';
+const now = (page) => page.evaluate(() => window.__yt.player.getCurrentTime());
+const seek = (page, s) => page.evaluate((x) => window.__yt.player.seekTo(x), s);
+
+test('timing tool: parses the creator transcript without editing it; Space marks only while playing, with the real player time, one line per press', async ({ page }) => {
+  const errors = trackErrors(page);
+  await openTool(page, SIX);
+  await expect(page.locator('#list li')).toHaveCount(6);
+  await expect(page.locator('#list li.doubt')).toHaveCount(1);
+  await expect(page.locator('#list li').nth(1)).toContainText('Line two… err.');
   await page.locator('[data-testid="load"]').click();
   await expect(page.locator('[data-testid="msg"]')).toHaveText('Vídeo listo.');
-  /* go to m:ss */
-  await page.locator('[data-testid="goto"]').fill('1:05');
-  await page.locator('[data-testid="go"]').click();
-  expect(await page.evaluate(() => window.__yt.player.getCurrentTime())).toBe(65);
-  /* own play / pause; Space right after it marks (it does not pause the video) */
+  /* paused: Space never records a time (this is how 3, 4 and 5 got 102.8) */
+  await seek(page, 102.8);
+  await page.locator('h1').click();
+  for (let k = 0; k < 3; k++) { await page.keyboard.press('Space'); }
+  await expect(page.locator('[data-testid="msg"]')).toContainText('en pausa');
+  for (let n = 1; n <= 3; n++) { await expect(page.locator(`[data-testid="t-${n}"]`)).toHaveText('—–—'); }
+  /* «Empezar aquí» only selects */
   await page.locator('[data-testid="here-2"]').click();
+  await expect(page.locator('#list li.current')).toHaveAttribute('data-i', '1');
+  await expect(page.locator('[data-testid="t-2"]')).toHaveText('—–—');
+  /* playing: each press = player time, exactly one line */
+  await page.locator('[data-testid="playpause"]').click();
+  await seek(page, 30);
+  await page.keyboard.press('Space');
+  const t2 = await page.evaluate(() => window.__yt.calls.length);
+  expect(t2).toBeGreaterThan(0);
+  await expect(page.locator('#list li.current')).toHaveAttribute('data-i', '2');
+  await seek(page, 33);
+  await page.keyboard.press('Space');
+  await expect(page.locator('#list li.current')).toHaveAttribute('data-i', '3');
+  await expect(page.locator('[data-testid="t-2"]')).toHaveText(/^0:30\.\d–0:32\.\d$/);
+  await expect(page.locator('[data-testid="t-3"]')).toHaveText(/^0:33\.\d–—$/);
+  /* a time not after the previous start is refused */
+  await seek(page, 31);
+  await page.keyboard.press('Space');
+  await expect(page.locator('[data-testid="msg"]')).toContainText('no es posterior');
+  await expect(page.locator('[data-testid="t-4"]')).toHaveText('—–—');
+  expect(errors).toEqual([]);
+});
+
+test('timing tool: stretch 2–4 only; never overwrites; «Borrar» frees one line without touching the others; checks; copy = exactly the stretch', async ({ page }) => {
+  const errors = trackErrors(page);
+  await openTool(page, SIX);
+  await page.locator('[data-testid="range-from"]').fill('2');
+  await page.locator('[data-testid="range-to"]').fill('4');
+  await page.locator('[data-testid="range-set"]').click();
+  await expect(page.locator('#list li.out')).toHaveCount(3);
+  await expect(page.locator('[data-testid="here-1"]')).toHaveCount(0);
+  await page.locator('[data-testid="load"]').click();
+  await expect(page.locator('[data-testid="msg"]')).toHaveText('Vídeo listo.');
+  await page.locator('[data-testid="goto"]').fill('0:29');
+  await page.locator('[data-testid="go"]').click();
+  expect(await now(page)).toBe(29);
   await page.locator('[data-testid="playpause"]').click();
   await expect(page.locator('[data-testid="playpause"]')).toHaveText('⏸ Pausa');
+  await seek(page, 32.9); await page.keyboard.press('Space');
+  await seek(page, 36); await page.keyboard.press('Space');
+  await seek(page, 40); await page.keyboard.press('Space');
+  await expect(page.locator('[data-testid="msg"]')).toContainText('Tramo completo');
+  /* one more press: nothing beyond the stretch, nothing overwritten */
+  await seek(page, 44); await page.keyboard.press('Space');
+  await expect(page.locator('[data-testid="msg"]')).toContainText('ya tiene tiempo');
+  await expect(page.locator('[data-testid="t-4"]')).toHaveText(/^0:40\.\d–—$/);
+  await expect(page.locator('[data-testid="t-5"]')).toHaveText('—–—');
+  await seek(page, 43.5);
+  await page.locator('[data-testid="end-4"]').click();
+  await expect(page.locator('[data-testid="checks"]')).toContainText('sin avisos');
+  /* correct line 3 only */
+  await page.locator('[data-testid="clear-3"]').click();
+  await expect(page.locator('[data-testid="t-3"]')).toHaveText('—–—');
+  await expect(page.locator('[data-testid="t-2"]')).toHaveText(/^0:32\.\d–—$/);   /* its end came from line 3: freed */
+  await expect(page.locator('[data-testid="t-4"]')).toHaveText(/^0:40\.\d–0:43\.\d$/);   /* untouched */
+  await expect(page.locator('[data-testid="checks"]')).toContainText('3: sin inicio');
+  await page.locator('[data-testid="here-3"]').click();
+  await seek(page, 36.4); await page.keyboard.press('Space');
+  await expect(page.locator('[data-testid="t-3"]')).toHaveText(/^0:36\.\d–—$/);
+  await expect(page.locator('[data-testid="t-2"]')).toHaveText(/^0:32\.\d–0:36\.\d$/);
+  /* line 3 end: «Fin aquí» */
+  await seek(page, 39.8);
+  await page.locator('[data-testid="end-3"]').click();
+  await expect(page.locator('[data-testid="checks"]')).toContainText('sin avisos');
   await page.locator('[data-testid="playpause"]').click();
-  await page.evaluate(() => window.__yt.player.seekTo(70));
-  await page.keyboard.press('Space');
-  await expect(page.locator('[data-testid="t-2"]')).toHaveText(/^1:10\.0–/);
-  /* skip line 3, mark line 4; Space with the focus on a just-clicked button still marks */
-  await page.locator('[data-testid="here-4"]').click();
-  await page.evaluate(() => window.__yt.player.seekTo(80));
-  await page.locator('[data-testid="endseg"]').focus();
-  await page.keyboard.press('Space');
-  await page.evaluate(() => window.__yt.player.seekTo(84.5));
-  await page.locator('[data-testid="endseg"]').click();
   await page.locator('[data-testid="copy"]').click();
   const out = await page.locator('[data-testid="out"]').inputValue();
-  expect(out).toContain('Tramo: 1:10.0–1:24.5 (14.5 s)');
-  expect(out).not.toContain('Line one.');
-  expect(out).not.toContain('Line five.');
-  expect(out).toContain('| 2 | 70.0 | ? | Bob | Line two… err. | sí |');
-  expect(out).toContain('| 3 | ? | ? | Alice | Line three. | sí |');
-  expect(out).toContain('| 4 | 80.0 | 84.5 | Bob | Line four. |  |');
+  expect(out).toMatch(/Tramo: líneas 2–4, 0:32\.\d–0:43\.\d/);
+  expect(out).not.toMatch(/Line one\.|Line five\.|Line six\./);
+  expect(out).toMatch(/\| 2 \| 32\.\d \| 36\.\d \| Bob \| Line two… err\. \| sí \|/);
+  expect(out).toMatch(/\| 4 \| 40\.\d \| 43\.\d \| Bob \| Line four\. \|  \|/);
+  expect(out).not.toContain('Avisos');
+  expect(errors).toEqual([]);
+});
+
+test('timing tool: a damaged draft (duplicate starts, inverted interval, pending end, suspicious jump) is reported, not fixed silently', async ({ page }) => {
+  const errors = trackErrors(page);
+  const L = (who, text, start, end) => ({ who, text, start, end, doubt: false, linked: false });
+  await page.addInitScript((d) => { localStorage.setItem('efl-yt-timing-draft', JSON.stringify(d)); }, {
+    src: '', vid: 'FIXTUREvid1', cur: 0, range: { from: 0, to: 4 },
+    lines: [L('A', 'one', 102.8, null), L('B', 'two', 102.8, null), L('A', 'three', 102.8, 104.8), L('B', 'four', 106, 105), L('A', 'five', 130, 131)]
+  });
+  await openTool(page);
+  const c = page.locator('[data-testid="checks"]');
+  await expect(c).toContainText('2: mismo inicio que la 1');
+  await expect(c).toContainText('3: mismo inicio que la 1');
+  await expect(c).toContainText('1: sin fin');
+  await expect(c).toContainText('4: intervalo invertido');
+  await expect(c).toContainText('5: salto de 25.0 s desde la 4');
+  await page.locator('[data-testid="copy"]').click();
+  const out = await page.locator('[data-testid="out"]').inputValue();
+  expect(out).toContain('Avisos:');
+  expect(out).toContain('- 4: intervalo invertido');
+  await expect(page.locator('[data-testid="t-3"]')).toHaveText('1:42.8–1:44.8');   /* data kept as it was */
   expect(errors).toEqual([]);
 });

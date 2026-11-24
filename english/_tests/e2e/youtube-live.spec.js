@@ -79,20 +79,30 @@ test('real YouTube: the author timing tool loads the chosen video, stamps a time
   await page.locator('[data-testid="load"]').click();
   await expect(page.locator('[data-testid="msg"]')).toHaveText('Vídeo listo.', { timeout: 30000 });
   await expect(page.locator('iframe')).toHaveAttribute('src', /^https:\/\/www\.youtube-nocookie\.com\/embed\/i5KWMkGsPOk\?/);
+  /* paused: Space records nothing */
   await page.locator('h1').click();
   await page.keyboard.press('Space');
-  await expect(page.locator('[data-testid="t-1"]')).toHaveText(/^0:00\.0–/);
-  /* own play button (the focus stays on the page), then «go to» */
+  await expect(page.locator('[data-testid="msg"]')).toContainText('en pausa');
+  await expect(page.locator('[data-testid="t-1"]')).toHaveText('—–—');
+  /* playing (own button, focus stays on the page): two presses = two increasing real times, one line each */
   await page.locator('[data-testid="playpause"]').click();
   await expect(page.locator('[data-testid="playpause"]')).toHaveText('⏸ Pausa', { timeout: 30000 });
-  await expect.poll(async () => page.locator('[data-testid="now"]').textContent(), { timeout: 30000 }).not.toBe('0:00.0');
+  const secs = async () => { const m = /^(\d+):([\d.]+)$/.exec(await page.locator('[data-testid="now"]').textContent()); return m ? Number(m[1]) * 60 + Number(m[2]) : 0; };
+  await expect.poll(secs, { timeout: 30000 }).toBeGreaterThan(0.5);
   await page.keyboard.press('Space');
-  await expect(page.locator('[data-testid="t-2"]')).not.toHaveText(/^—/);
+  const first = await secs();
+  await expect.poll(secs, { timeout: 30000 }).toBeGreaterThan(first + 1);
+  await page.keyboard.press('Space');
+  const t1 = await page.locator('[data-testid="t-1"]').textContent();
+  const t2 = await page.locator('[data-testid="t-2"]').textContent();
+  const start = (x) => { const m = /^(\d+):([\d.]+)–/.exec(x); return Number(m[1]) * 60 + Number(m[2]); };
+  expect(start(t2)).toBeGreaterThan(start(t1));
   await page.locator('[data-testid="playpause"]').click();
   await expect(page.locator('[data-testid="playpause"]')).toHaveText('▶ Reproducir', { timeout: 30000 });
   await page.locator('[data-testid="goto"]').fill('1:00');
   await page.locator('[data-testid="go"]').click();
   await expect.poll(async () => page.locator('[data-testid="now"]').textContent(), { timeout: 30000 }).toMatch(/^1:0/);
+  console.log(JSON.stringify({ t1, t2 }));
   await page.screenshot({ path: '_tests/results/youtube-live-timing-tool.png' });
   console.log(JSON.stringify({ missing, errors }));
   /* nothing of ours may be missing (404s inside YouTube's own frame are not ours) */

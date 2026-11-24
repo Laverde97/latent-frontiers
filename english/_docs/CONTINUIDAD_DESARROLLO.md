@@ -448,3 +448,23 @@ Restricciones permanentes:
   - «Copiar resultado» copia solo el tramo (de la primera a la última línea con tiempo) y conserva con «?» y «Revisar: sí» las líneas sin tiempo que haya dentro.
 - **Tramo propuesto para el piloto:** intervenciones 5–24 (Denise, Anna, Paul y Rachel; sin narrador). Dentro del tramo, las dudosas son 11, 12, 14 y 20; la 17 trae «Rache» en el texto del creador.
 - **Pruebas:** E2E del marcador con API simulada 2/2; comprobación real `YT_LIVE=1` 1/1.
+
+## 19. Marcador: tiempos repetidos diagnosticados y marcado seguro (2026-11-24)
+
+- **Diagnóstico** (líneas 3, 4 y 5 con 102.8; la 5 perdió su 32.9):
+  - `stamp()` marcaba aunque el vídeo estuviera en pausa, así que varias pulsaciones con el vídeo parado dieron el mismo tiempo;
+  - sobrescribía sin aviso los tiempos ya registrados;
+  - con tiempos iguales no escribía el fin de la línea anterior;
+  - la línea actual se recuperaba del borrador (la 3) y no había un tramo que limitara el marcado.
+  - «Empezar aquí» nunca registraba tiempos: queda comprobado por una prueba.
+- **Corrección:**
+  - Espacio solo marca con el vídeo en marcha, nunca sobrescribe, exige tiempos crecientes y avanza una línea por pulsación;
+  - tramo explícito «desde / hasta», con las líneas de fuera atenuadas y sin marcar;
+  - botones por línea «Borrar» (solo libera el fin anterior si venía de ese inicio) y «Fin aquí»;
+  - «−0,2» / «+0,2» solo mueven el fin anterior si estaba enlazado;
+  - panel «Comprobaciones» y «Avisos» al copiar: inicios duplicados, intervalos invertidos, inicio o fin pendiente, orden, saltos de más de 6 s y duraciones de menos de 0,5 s o más de 20 s;
+  - «Borrar tiempos del tramo» pide confirmación;
+  - «Copiar resultado» copia exactamente las líneas del tramo.
+- **Pruebas:**
+  - E2E con API simulada: `youtube.spec.js` 8/8 (3 del marcador);
+  - comprobación real `YT_LIVE=1` 1/1: en pausa no marca; reproduciendo, dos pulsaciones dieron 0:00.7 y 0:02.6.
