@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisión del piloto</title>
+<link rel="icon" href="data:,">
+<!-- Author tool, LOCAL ONLY (english/_tools/, never published).
+     One screen to check ONLY the lines the questions rely on: the official
+     YouTube player (youtube-nocookie, loaded after a click), each selected
+     line with its quote, «mark start / end» with the real player time,
+     «listen to the fragment», «verified», and every question with its answer
+     and the fragment that supports it. Claude has not listened to the video:
+     the hints are word-count estimates to help searching, never times. -->
+<style>
+  :root { --ink: #1a1a1a; --muted: #5b6470; --line: #d9dee5; --accent: #1f4e79; --ok: #1d6b3a; --warn: #8a4b00; --bg: #fff; --card: #f6f8fb; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #eceff3; --muted: #a7b0bb; --line: #3a414b; --accent: #8ab4f8; --ok: #7bd69b; --warn: #f0b36b; --bg: #15181c; --card: #1d2228; } }
+  body { margin: 0; padding: 16px; font: 15px/1.45 system-ui, sans-serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 80rem; margin: 0 auto; display: grid; gap: 1rem; }
+  h1 { font-size: 1.3rem; margin: 0; } h2 { font-size: 1.05rem; margin: 0 0 .5rem; }
+  .muted { color: var(--muted); font-size: .9rem; }
+  button { font: inherit; padding: .3rem .6rem; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); cursor: pointer; }
+  button.primary { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+  button:disabled { opacity: .5; cursor: not-allowed; }
+  input[type=text] { font: inherit; padding: .25rem .4rem; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; }
+  .row { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+  .cols { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 72rem) { .cols { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); } .sticky { position: sticky; top: 8px; align-self: start; } }
+  .frame { aspect-ratio: 16 / 9; background: #111; border-radius: 8px; overflow: hidden; }
+  .frame iframe, .frame > div { width: 100%; height: 100%; border: 0; display: block; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: .6rem .75rem; display: grid; gap: .35rem; }
+  .card.done { border-color: var(--ok); }
+  .quote { font-weight: 500; } .es { color: var(--muted); font-size: .9rem; }
+  .t { font: 13px ui-monospace, monospace; }
+  .badge { font-size: .8rem; padding: .05rem .4rem; border-radius: 999px; border: 1px solid currentColor; }
+  .badge.ok { color: var(--ok); } .badge.pend { color: var(--warn); }
+  ol.opts { margin: .2rem 0; padding-left: 1.3rem; } ol.opts li.right { font-weight: 700; color: var(--ok); }
+  .checks ul { margin: .25rem 0 0; padding-left: 1.2rem; color: var(--warn); }
+  textarea { width: 100%; box-sizing: border-box; min-height: 6rem; font: 12px ui-monospace, monospace; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">Revisión del piloto</h1>
+  <p class="muted" id="intro"></p>
+  <div class="cols">
+    <section class="sticky" aria-labelledby="h-player">
+      <h2 id="h-player">Reproductor oficial</h2>
+      <div class="row">
+        <button id="load" class="primary" data-testid="load">Cargar el vídeo de YouTube</button>
+        <span class="muted" id="loadnote">Al cargarlo, YouTube (Google) recibe datos de tu navegador. Modo youtube-nocookie.</span>
+      </div>
+      <div class="frame" style="margin-top:.5rem"><div id="mount"></div></div>
+      <div class="row" style="margin-top:.5rem">
+        <button id="playpause" data-testid="playpause">▶ Reproducir</button>
+        <button id="back2" data-testid="back2">−2 s</button>
+        <label>Ir a (m:ss) <input id="goto" type="text" size="6" data-testid="goto"></label><button id="go" data-testid="go">Ir</button>
+        <span id="now" class="t" data-testid="now">0:00.0</span>
+      </div>
+      <p id="msg" class="muted" aria-live="polite" data-testid="msg"></p>
+      <div class="card" data-testid="segment">
+        <strong>Tramo para Watch</strong>
+        <span class="t" id="seg" data-testid="seg"></span>
+        <span class="muted">Por defecto, del inicio del primer fragmento al fin del último. El estudiante ve la conversación seguida.</span>
+      </div>
+      <div class="checks" id="checks" data-testid="checks" aria-live="polite"></div>
+      <div class="row" style="margin-top:.5rem">
+        <button id="copy" class="primary" data-testid="copy">Copiar para Claude</button>
+      </div>
+      <textarea id="out" readonly data-testid="out" aria-label="Resultado para copiar"></textarea>
+    </section>
+    <div style="display:grid;gap:1rem">
+      <section aria-labelledby="h-frag">
+        <h2 id="h-frag">Fragmentos (solo los que usan las preguntas)</h2>
+        <div id="frags" style="display:grid;gap:.6rem" data-testid="frags"></div>
+      </section>
+      <section aria-labelledby="h-q">
+        <h2 id="h-q">Preguntas, respuestas y fragmento de apoyo</h2>
+        <div id="qs" style="display:grid;gap:.6rem" data-testid="questions"></div>
+      </section>
+    </div>
+  </div>
+</main>
+<script type="module">
+import { loadYouTubeAPI, YT_HOST } from '../app/ui/components/youtube.js';
+
+const $ = (id) => document.getElementById(id);
+const el = (tag, attrs = {}, ...kids) => {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) { if (v == null) { continue; } if (k === 'class') { n.className = v; } else if (k.startsWith('on')) { n.addEventListener(k.slice(2), v); } else { n.setAttribute(k, v); } }
+  for (const k of kids.flat()) { if (k != null) { n.append(k.nodeType ? k : document.createTextNode(String(k))); } }
+  return n;
+};
+const fmt = (s) => (s == null ? '—' : `${Math.floor(s / 60)}:${(s % 60).toFixed(1).padStart(4, '0')}`);
+const r1 = (x) => Math.round(x * 10) / 10;
+const MAX_LEN = 20;
+
+const id = new URLSearchParams(location.search).get('pilot') || 'work-new-colleague-b1';
+if (!/^[a-z0-9-]+$/.test(id)) { throw new Error('bad pilot id'); }
+const P = await (await fetch(`pilots/${id}.json`, { cache: 'no-store' })).json();
+const KEY = `efl-pilot-review-${id}`;
+/* author's work: times, verification, «listened», notes per question */
+let W = { cues: {}, notes: {} };
+try { W = { ...W, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { /* none */ }
+for (const c of P.cues) { W.cues[c.id] = { start: c.start, end: c.end, verified: false, listened: false, ...(W.cues[c.id] || {}) }; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(W)); } catch { /* private mode */ } };
+const say = (m) => { $('msg').textContent = m; };
+
+let yt = null, ready = false, stopAt = null, playingCue = null;
+const t = () => r1(yt.getCurrentTime());
+const need = () => { if (!yt || !ready) { say('Primero pulsa «Cargar el vídeo de YouTube».'); return false; } return true; };
+
+$('title').textContent = `Revisión del piloto: ${P.title} (${P.level}, ${P.accent})`;
+$('intro').textContent = `Borrador local, sin publicar. Vídeo: ${P.media.videoTitle} · ${P.media.channel.name}. Solo ${P.cues.length} fragmentos del texto publicado por el creador. Claude no ha escuchado el vídeo: las «pistas» son estimaciones para buscar, no tiempos. Marca inicio y fin con el reproductor, escucha cada fragmento y márcalo como verificado. ${P.media.captionsNote ? P.media.captionsNote.es : ''}`;
+
+function issues() {
+  const out = [];
+  let prev = null;
+  for (const c of P.cues) {
+    const w = W.cues[c.id];
+    if (w.start == null || w.end == null) { out.push(`${c.id} (línea ${c.line}): falta ${w.start == null ? 'el inicio' : 'el fin'}`); prev = null; continue; }
+    if (w.end <= w.start) { out.push(`${c.id}: intervalo invertido`); }
+    else if (w.end - w.start > MAX_LEN) { out.push(`${c.id}: dura ${(w.end - w.start).toFixed(1)} s (¿demasiado largo?)`); }
+    if (prev && w.start < W.cues[prev.id].end) { out.push(`${c.id}: empieza antes de que termine ${prev.id} (orden o solapamiento)`); }
+    if (!w.verified) { out.push(`${c.id}: sin verificar`); }
+    prev = c;
+  }
+  return out;
+}
+const segment = () => {
+  const a = W.cues[P.cues[0].id].start, z = W.cues[P.cues[P.cues.length - 1].id].end;
+  return { start: a, end: z };
+};
+
+function fragCard(c) {
+  const w = W.cues[c.id];
+  const has = w.start != null && w.end != null && w.end > w.start;
+  const btn = (label, fn, tid, dis = false) => el('button', { type: 'button', 'data-testid': `${tid}-${c.id}`, onclick: fn, ...(dis ? { disabled: '' } : {}) }, label);
+  const nudge = (k, d) => () => { if (w[k] == null) { return; } w[k] = r1(Math.max(0, w[k] + d)); w.verified = false; w.listened = false; save(); draw(); };
+  const verify = el('input', { type: 'checkbox', 'data-testid': `verify-${c.id}`, ...(w.verified ? { checked: '' } : {}), ...(has && w.listened ? {} : { disabled: '' }) });
+  verify.addEventListener('change', () => { w.verified = verify.checked; save(); draw(); });
+  return el('article', { class: `card${w.verified ? ' done' : ''}`, id: `frag-${c.id}`, 'data-testid': `frag-${c.id}` },
+    el('div', { class: 'row' }, el('strong', {}, `${c.id} · línea ${c.line} · ${c.speaker}`),
+      el('span', { class: `badge ${w.verified ? 'ok' : 'pend'}` }, w.verified ? 'verificado' : 'pendiente')),
+    el('div', { class: 'quote', lang: 'en' }, `«${c.text}»`),
+    el('div', { class: 'es' }, c.es),
+    el('div', { class: 'row' },
+      el('span', { class: 't', 'data-testid': `times-${c.id}` }, `${fmt(w.start)}–${fmt(w.end)}`),
+      el('span', { class: 'muted' }, `pista ≈ ${fmt(c.hint)} (estimación para buscar, no es un tiempo)`)),
+    el('div', { class: 'row' },
+      btn('Ir cerca', () => { if (need()) { yt.seekTo(Math.max(0, (w.start != null ? w.start : c.hint) - 5), true); } }, 'near'),
+      btn('Marcar inicio', () => {
+        if (!need()) { return; }
+        if (w.start != null) { say(`${c.id} ya tiene inicio (${fmt(w.start)}): pulsa «Borrar» para volver a marcarlo.`); return; }
+        w.start = t(); if (w.end != null && w.end <= w.start) { w.end = null; }
+        w.verified = false; w.listened = false; save(); draw(); say(`${c.id}: inicio ${fmt(w.start)}. Ahora «Marcar fin» cuando acabe la frase.`);
+      }, 'start'),
+      btn('Marcar fin', () => {
+        if (!need()) { return; }
+        if (w.start == null) { say(`${c.id}: marca antes el inicio.`); return; }
+        if (w.end != null) { say(`${c.id} ya tiene fin (${fmt(w.end)}): pulsa «Borrar» para volver a marcarlo.`); return; }
+        const x = t(); if (x <= w.start) { say(`${fmt(x)} no es posterior al inicio (${fmt(w.start)}).`); return; }
+        w.end = x; w.verified = false; w.listened = false; save(); draw(); say(`${c.id}: fin ${fmt(w.end)}. Escucha el fragmento para verificarlo.`);
+      }, 'end'),
+      btn('▶ Escuchar fragmento', () => { if (need() && has) { playingCue = c.id; stopAt = w.end; yt.seekTo(w.start, true); yt.playVideo(); } }, 'listen', !has),
+      btn('inicio −0,2', nudge('start', -0.2), 'sminus'), btn('inicio +0,2', nudge('start', 0.2), 'splus'),
+      btn('fin −0,2', nudge('end', -0.2), 'eminus'), btn('fin +0,2', nudge('end', 0.2), 'eplus'),
+      btn('Borrar', () => { Object.assign(w, { start: null, end: null, verified: false, listened: false }); save(); draw(); }, 'clear')),
+    el('label', { class: 'row' }, verify, has && w.listened ? 'Verificado: la cita coincide con lo que se oye y los límites son correctos' : 'Verificado (se activa tras marcar inicio y fin y escuchar el fragmento completo)'));
+}
+
+function qCard(q, n) {
+  const c = q.cue ? P.cues.find((x) => x.id === q.cue) : null;
+  const w = c ? W.cues[c.id] : null;
+  const seg = segment();
+  const ok = c ? w.verified : P.cues.every((x) => W.cues[x.id].verified);
+  const play = () => {
+    if (!need()) { return; }
+    const a = c ? w.start : seg.start, z = c ? w.end : seg.end;
+    if (a == null || z == null) { say('Ese fragmento todavía no tiene tiempos.'); return; }
+    playingCue = c ? c.id : null; stopAt = z; yt.seekTo(a, true); yt.playVideo();
+  };
+  const note = el('input', { type: 'text', size: '40', placeholder: '«ok» o tu corrección', 'data-testid': `note-${q.id}`, value: W.notes[q.id] || '' });
+  note.addEventListener('input', () => { W.notes[q.id] = note.value; save(); });
+  const answer = q.type === 'mcq'
+    ? el('ol', { class: 'opts', type: 'a' }, q.options.map((o, i) => el('li', { class: i === q.answer ? 'right' : null, lang: 'en' }, o, i === q.answer ? ' ✓' : '')))
+    : el('p', {}, 'Respuesta: ', el('strong', { lang: 'en' }, q.accept.join(' / ')));
+  return el('article', { class: `card${ok ? ' done' : ''}`, 'data-testid': `q-${q.id}` },
+    el('div', { class: 'row' }, el('strong', {}, `${n}. ${q.id} · ${q.kind}`),
+      el('span', { class: `badge ${ok ? 'ok' : 'pend'}` }, ok ? 'fragmento verificado' : 'fragmento pendiente')),
+    el('p', { lang: 'en', style: 'margin:0' }, q.prompt), answer,
+    el('div', { class: 'row' },
+      el('button', { type: 'button', 'data-testid': `qplay-${q.id}`, onclick: play }, c
+        ? `▶ ${c.id} (línea ${c.line}, ${fmt(w.start)}–${fmt(w.end)})`
+        : `▶ Tramo completo (${fmt(seg.start)}–${fmt(seg.end)})`),
+      c ? el('a', { href: `#frag-${c.id}` }, 'ver fragmento') : null),
+    el('label', { class: 'row' }, 'Nota del autor:', note));
+}
+
+function draw() {
+  const scrollY = window.scrollY;
+  $('frags').replaceChildren(...P.cues.map(fragCard));
+  $('qs').replaceChildren(...P.understand.exercises.map((q, i) => qCard(q, i + 1)));
+  const s = segment();
+  $('seg').textContent = `${fmt(s.start)}–${fmt(s.end)}${s.start != null && s.end != null ? ` (${(s.end - s.start).toFixed(1)} s)` : ''}`;
+  const list = issues();
+  $('checks').replaceChildren(el('p', {}, list.length ? `Comprobaciones: ${list.length} pendiente(s)` : 'Comprobaciones: todo verificado'),
+    list.length ? el('ul', {}, list.map((x) => el('li', {}, x))) : null);
+  window.scrollTo(0, scrollY);
+}
+
+/* only ids, times, flags and the author's notes: no transcript text */
+function exportJSON() {
+  const s = segment();
+  return JSON.stringify({ pilot: P.id, videoId: P.media.videoId, segment: s,
+    cues: P.cues.map((c) => ({ id: c.id, line: c.line, start: W.cues[c.id].start, end: W.cues[c.id].end, verified: W.cues[c.id].verified })),
+    notes: W.notes, pending: issues() }, null, 1);
+}
+
+$('load').addEventListener('click', async () => {
+  let YT;
+  try { YT = await loadYouTubeAPI(); } catch { say('No se pudo cargar el reproductor de YouTube.'); return; }
+  if (yt) { yt.destroy(); }
+  const mount = el('div', { id: 'mount' });
+  $('mount').replaceWith(mount);
+  yt = new YT.Player(mount, {
+    host: YT_HOST, videoId: P.media.videoId,
+    playerVars: { playsinline: 1, rel: 0, autoplay: 0, origin: location.origin },
+    events: {
+      onReady: () => {
+        ready = true; say('Vídeo listo.');
+        setInterval(() => {
+          if (!ready) { return; }
+          const x = yt.getCurrentTime();
+          $('now').textContent = fmt(x);
+          if (stopAt != null && x >= stopAt) {
+            stopAt = null; yt.pauseVideo();
+            if (playingCue) { W.cues[playingCue].listened = true; playingCue = null; save(); draw(); }
+          }
+        }, 100);
+      },
+      onStateChange: (e) => { $('playpause').textContent = e.data === 1 ? '⏸ Pausa' : '▶ Reproducir'; },
+      onError: (e) => { say(`YouTube no permite reproducir este vídeo aquí (error ${e.data}).`); }
+    }
+  });
+  $('loadnote').textContent = 'Vídeo cargado (youtube-nocookie).';
+});
+$('playpause').addEventListener('click', () => { if (!need()) { return; } if (yt.getPlayerState() === 1) { yt.pauseVideo(); } else { stopAt = null; playingCue = null; yt.playVideo(); } });
+$('back2').addEventListener('click', () => { if (need()) { yt.seekTo(Math.max(0, yt.getCurrentTime() - 2), true); } });
+$('go').addEventListener('click', () => {
+  const m = /^(\d{1,2}):(\d{1,2}(?:\.\d)?)$/.exec($('goto').value.trim());
+  if (!m) { say('Escribe el minuto como m:ss (por ejemplo 0:30).'); return; }
+  if (need()) { yt.seekTo(Number(m[1]) * 60 + Number(m[2]), true); }
+});
+$('copy').addEventListener('click', async () => {
+  const r = exportJSON();
+  $('out').value = r;
+  try { await navigator.clipboard.writeText(r); say('Copiado: pégalo en el chat.'); } catch { $('out').select(); say('Selecciona el texto y cópialo (Ctrl+C).'); }
+});
+draw();
+document.body.dataset.ready = 'true';
+</script>
+</body>
+</html>

@@ -468,3 +468,25 @@ Restricciones permanentes:
 - **Pruebas:**
   - E2E con API simulada: `youtube.spec.js` 8/8 (3 del marcador);
   - comprobación real `YT_LIVE=1` 1/1: en pausa no marca; reproduciendo, dos pulsaciones dieron 0:00.7 y 0:02.6.
+
+## 20. Piloto YouTube B1: verificar solo los fragmentos que usan las preguntas (2026-11-24)
+
+- **Cambio de enfoque** pedido por el autor: no se sincroniza toda la conversación. Solo se cronometran los fragmentos que sustentan respuestas, y el tramo de Watch va del inicio del primero al fin del último.
+- **Borrador del piloto:** `english/_tools/pilots/work-new-colleague-b1.json`, local y no publicado. Generado con un script a partir del texto publicado por el creador.
+  - Contiene solo 8 citas: líneas 5, 6, 9, 18, 19, 21, 22 y 24. No incluye ninguna de las dudosas.
+  - Tiempos vacíos (`null`) y una «pista» estimada por recuento de palabras, solo para buscar.
+  - 8 preguntas: idea principal, detalles, intención y expresiones británicas.
+  - Repeat, Speak y Remember con 8 expresiones.
+- **Pantalla única de revisión:** `english/_tools/pilot-review.html?pilot=work-new-colleague-b1`, con el reproductor oficial (reutiliza `loadYouTubeAPI` y `YT_HOST`). Por fragmento:
+  - «Ir cerca», «Marcar inicio» y «Marcar fin» con el tiempo real; nunca sobrescribe y el fin debe ser posterior al inicio;
+  - «Escuchar fragmento», que pausa en el fin;
+  - ajustes de ±0,2 s, que obligan a verificar de nuevo;
+  - «Verificado», que solo se activa tras escuchar el fragmento completo.
+  - Cada pregunta muestra su respuesta, el botón de su fragmento y una nota del autor.
+  - Comprobaciones de tiempos que faltan, intervalos invertidos, orden, duración y fragmentos sin verificar.
+  - «Copiar para Claude» exporta solo ids, tiempos, verificación y notas, sin texto de la transcripción.
+- **Pruebas:**
+  - unitarias 108/108; el borrador es una escena válida en cuanto tenga tiempos;
+  - `youtube.spec.js` 9/9 con API simulada;
+  - comprobación real `YT_LIVE=1` de la pantalla, 1/1.
+- **Pendiente:** el autor marca y verifica los 8 fragmentos y aprueba o corrige las preguntas. Después: escena en `data/`, sin índice ni «revisada» hasta su aprobación.

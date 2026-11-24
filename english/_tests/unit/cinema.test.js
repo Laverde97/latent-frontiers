@@ -457,3 +457,26 @@ test('YouTube scenes: the licences page lists them; the index accepts a provider
   assert.deepEqual(validateCinemaIndex(idx), []);
   assert.ok(validateCinemaIndex({ scenes: [{ ...idx.scenes[0], provider: 'dailymotion' }] }).some((e) => /provider/.test(e)));
 });
+
+/* ---- YouTube B1 pilot draft (english/_tools/pilots/, local, unpublished) -- */
+test('YouTube B1 pilot draft: 5–8 questions on at most 8 quoted lines; answers come from the quotes; no times invented; valid once the author adds times', () => {
+  const P = JSON.parse(readFileSync(join(dataDir, '..', '_tools', 'pilots', 'work-new-colleague-b1.json'), 'utf8'));
+  assert.equal(P.review.status, 'draft');
+  assert.ok(P.cues.length <= 8, 'only short quotes, never the whole transcript');
+  assert.ok(P.cues.every((c) => c.start === null && c.end === null && c.verified === false), 'times are left to the author');
+  const qs = P.understand.exercises;
+  assert.ok(qs.length >= 5 && qs.length <= 8);
+  const kinds = new Set(qs.map((q) => q.kind));
+  for (const k of ['gist', 'detail', 'intention', 'context']) { assert.ok(kinds.has(k), k); }
+  for (const q of qs) {
+    if (q.kind !== 'gist') { assert.ok(P.cues.some((c) => c.id === q.cue), `${q.id} points to a quoted line`); }
+    if (q.type === 'gap') { assert.ok(q.accept.some((a) => P.cues.find((c) => c.id === q.cue).text.toLowerCase().includes(a.toLowerCase())), `${q.id}: answer in its quote`); }
+  }
+  for (const x of P.expressions) { assert.ok(P.cues.find((c) => c.id === x.cue).text.includes(x.text.replace(/^be /, '').replace('get on', 'get on')), `${x.id} in its quote`); }
+  /* the same file becomes a valid scene once the author's times are added (test-only times) */
+  const s = JSON.parse(JSON.stringify(P));
+  s.cues.forEach((c, i) => { c.start = 30 + i * 10; c.end = 36 + i * 10; delete c.hint; delete c.line; delete c.verified; });
+  s.media.clip = { start: 30, end: 36 + (s.cues.length - 1) * 10 };
+  s.media.transcript = { source: 'author-verified', verifiedBy: 'test', verifiedAt: '2026-11-24' };
+  assert.deepEqual(validateScene(s), []);
+});

@@ -1,6 +1,6 @@
 # Piloto YouTube B1 (inglés británico estándar): candidatos para el autor
 
-**Estado:** el autor eligió el **candidato 1** (2026-11-24), con un tramo continuo de 2–3 minutos, B1 e inglés británico. Falta su transcripción: la plantilla está en `youtube-pilot-b1-transcripcion.md`. **Aún no se ha incorporado:** no existe el archivo de escena y el índice no lo menciona.
+**Estado (actualizado):** se revisa en `english/_tools/pilot-review.html?pilot=work-new-colleague-b1`, con 8 fragmentos y 8 preguntas propuestas; los tiempos los marca el autor. Antes: el autor eligió el **candidato 1** (2026-11-24), con un tramo continuo de 2–3 minutos, B1 e inglés británico. Falta su transcripción: la plantilla está en `youtube-pilot-b1-transcripcion.md`. **Aún no se ha incorporado:** no existe el archivo de escena y el índice no lo menciona.
 
 **Comprobación real del reproductor (2026-11-24),** con `YT_LIVE=1`, `_tests/e2e/youtube-live.spec.js`, en Chromium y con una escena técnica de frases de relleno (no es contenido):
 

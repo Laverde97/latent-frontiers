@@ -108,3 +108,29 @@ test('real YouTube: the author timing tool loads the chosen video, stamps a time
   /* nothing of ours may be missing (404s inside YouTube's own frame are not ours) */
   expect(missing.filter((m) => /127\.0\.0\.1|localhost/.test(m))).toEqual([]);
 });
+
+test('real YouTube: pilot review screen — load, «Ir cerca», mark a start and an end with the real player', async ({ page }) => {
+  test.setTimeout(120000);
+  const errors = trackErrors(page);
+  await page.goto('english/_tools/pilot-review.html?pilot=work-new-colleague-b1');
+  await expect(page.locator('body')).toHaveAttribute('data-ready', 'true');
+  await page.locator('[data-testid="load"]').click();
+  await expect(page.locator('[data-testid="msg"]')).toHaveText('Vídeo listo.', { timeout: 30000 });
+  await expect(page.locator('iframe')).toHaveAttribute('src', /^https:\/\/www\.youtube-nocookie\.com\/embed\/i5KWMkGsPOk\?/);
+  await page.locator('[data-testid="near-c5"]').click();
+  await expect.poll(async () => page.locator('[data-testid="now"]').textContent(), { timeout: 30000 }).toMatch(/^0:2\d/);
+  await page.locator('[data-testid="playpause"]').click();
+  await expect(page.locator('[data-testid="playpause"]')).toHaveText('⏸ Pausa', { timeout: 30000 });
+  await page.locator('[data-testid="start-c5"]').click();
+  const secs = async () => { const m = /^(\d+):([\d.]+)$/.exec(await page.locator('[data-testid="now"]').textContent()); return Number(m[1]) * 60 + Number(m[2]); };
+  const s0 = await secs();
+  await expect.poll(secs, { timeout: 30000 }).toBeGreaterThan(s0 + 1);
+  await page.locator('[data-testid="end-c5"]').click();
+  await page.locator('[data-testid="playpause"]').click();
+  const times = await page.locator('[data-testid="times-c5"]').textContent();
+  expect(times).toMatch(/^0:\d\d\.\d–0:\d\d\.\d$/);
+  await page.screenshot({ path: '_tests/results/youtube-live-pilot-review.png' });
+  /* leave no trace of this check in the author's draft */
+  await page.evaluate(() => localStorage.clear());
+  console.log(JSON.stringify({ times, errors }));
+});

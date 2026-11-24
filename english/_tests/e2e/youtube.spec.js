@@ -11,6 +11,9 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { FAKE_TTS, trackErrors, openLab, readData, solveExercises, rateRubric, recordFor } from './helpers.js';
+import { readFileSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const BASE = readData('cinema/scenes/restaurant-a1.json');
 const INDEX = readData('cinema/index.json');
@@ -389,5 +392,72 @@ test('timing tool: a damaged draft (duplicate starts, inverted interval, pending
   expect(out).toContain('Avisos:');
   expect(out).toContain('- 4: intervalo invertido');
   await expect(page.locator('[data-testid="t-3"]')).toHaveText('1:42.8–1:44.8');   /* data kept as it was */
+  expect(errors).toEqual([]);
+});
+
+/* ---- pilot review screen (english/_tools/pilot-review.html, local only) -- */
+test('pilot review: one screen with the selected fragments (times pending), questions and answers; mark start/end with the player time; listen; verify; export without transcript text', async ({ page }) => {
+  const errors = trackErrors(page);
+  const P = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), '..', '..', '_tools', 'pilots', 'work-new-colleague-b1.json'), 'utf8'));
+  await page.route(/^https:\/\/([a-z0-9-]+\.)*(youtube|youtube-nocookie|ytimg|googlevideo|doubleclick)\.com\//, (route) => (route.request().url() === 'https://www.youtube.com/iframe_api'
+    ? route.fulfill({ contentType: 'text/javascript', body: FAKE_YT }) : route.abort()));
+  await page.addInitScript(() => { window.__ytDuration = 418; });
+  await page.goto('english/_tools/pilot-review.html?pilot=work-new-colleague-b1');
+  await expect(page.locator('body')).toHaveAttribute('data-ready', 'true');
+  await expect(page.locator('[data-testid^="frag-c"]')).toHaveCount(P.cues.length);
+  await expect(page.locator('[data-testid^="q-u"]')).toHaveCount(P.understand.exercises.length);
+  await expect(page.locator('[data-testid="times-c5"]')).toHaveText('—–—');
+  await expect(page.locator('[data-testid="frag-c5"]')).toContainText('estimación para buscar, no es un tiempo');
+  await expect(page.locator('[data-testid="verify-c5"]')).toBeDisabled();
+  await expect(page.locator('[data-testid="listen-c5"]')).toBeDisabled();
+  await expect(page.locator('[data-testid="q-u2"]')).toContainText('grumpy');
+  await expect(page.locator('[data-testid="checks"]')).toContainText(`${P.cues.length} pendiente`);
+
+  await page.locator('[data-testid="load"]').click();
+  await expect(page.locator('[data-testid="msg"]')).toHaveText('Vídeo listo.');
+  /* «Ir cerca» = 5 s before the hint */
+  await page.locator('[data-testid="near-c5"]').click();
+  expect(await page.evaluate(() => window.__yt.player.getCurrentTime())).toBe(P.cues[0].hint - 5);
+  /* mark start / end with the player time; end must be after start; no silent overwrite */
+  await page.evaluate(() => window.__yt.player.seekTo(32.9));
+  await page.locator('[data-testid="start-c5"]').click();
+  await page.locator('[data-testid="start-c5"]').click();
+  await expect(page.locator('[data-testid="msg"]')).toContainText('ya tiene inicio');
+  await page.evaluate(() => window.__yt.player.seekTo(30));
+  await page.locator('[data-testid="end-c5"]').click();
+  await expect(page.locator('[data-testid="msg"]')).toContainText('no es posterior');
+  await page.evaluate(() => window.__yt.player.seekTo(37.2));
+  await page.locator('[data-testid="end-c5"]').click();
+  await expect(page.locator('[data-testid="times-c5"]')).toHaveText('0:32.9–0:37.2');
+  /* verify only after listening to the whole fragment, which stops at its end */
+  await expect(page.locator('[data-testid="verify-c5"]')).toBeDisabled();
+  await page.evaluate(() => { window.__yt.calls = []; });
+  await page.locator('[data-testid="listen-c5"]').click();
+  await expect.poll(() => page.evaluate(() => window.__yt.calls.filter((c) => c[0] === 'pauseVideo').length), { timeout: 15000 }).toBe(1);
+  const paused = await page.evaluate(() => window.__yt.calls.find((c) => c[0] === 'pauseVideo')[1]);
+  expect(paused).toBeGreaterThanOrEqual(37.2);
+  expect(paused).toBeLessThan(37.7);
+  await page.locator('[data-testid="verify-c5"]').check();
+  await expect(page.locator('[data-testid="q-u2"]')).toContainText('fragmento verificado');
+  /* the question button plays its own fragment */
+  await page.evaluate(() => { window.__yt.calls = []; });
+  await page.locator('[data-testid="qplay-u2"]').click();
+  await expect.poll(() => page.evaluate(() => window.__yt.calls.find((c) => c[0] === 'seekTo'))).toEqual(['seekTo', 32.9]);
+  await page.evaluate(() => window.__yt.player.pauseVideo());
+  /* nudging a verified fragment asks to verify it again */
+  await page.locator('[data-testid="eplus-c5"]').click();
+  await expect(page.locator('[data-testid="times-c5"]')).toHaveText('0:32.9–0:37.4');
+  await expect(page.locator('[data-testid="verify-c5"]')).not.toBeChecked();
+  await page.locator('[data-testid="note-u2"]').fill('ok');
+  /* export: ids, times, flags, notes — no transcript text */
+  await page.locator('[data-testid="copy"]').click();
+  const out = JSON.parse(await page.locator('[data-testid="out"]').inputValue());
+  expect(out.cues.find((c) => c.id === 'c5')).toEqual({ id: 'c5', line: 5, start: 32.9, end: 37.4, verified: false });
+  expect(out.notes).toEqual({ u2: 'ok' });
+  const raw = await page.locator('[data-testid="out"]').inputValue();
+  for (const c of P.cues) { expect(raw).not.toContain(c.text.slice(0, 20)); }
+  /* the work survives a reload */
+  await page.reload();
+  await expect(page.locator('[data-testid="times-c5"]')).toHaveText('0:32.9–0:37.4');
   expect(errors).toEqual([]);
 });
