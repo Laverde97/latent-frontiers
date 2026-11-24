@@ -281,4 +281,38 @@ Restricciones permanentes:
 | `cinema.spec.js` | 12/12. Comprueba el orden del diálogo, la voz por personaje, 0 `cancel()`, que cada frase empieza después de que termine la anterior, la alternativa con una voz, «una sola voz» y el audio pregrabado con su reserva. |
 | E2E completo | 87/88 |
 
-- **Hallazgo abierto:** `repeat-tabs.spec.js` › «interruptions» falla en el E2E completo (2 de 2 ejecuciones completas desde que existe la rama Cinema). Pasa sola (1/1) y con su archivo completo (6/6). Antes de Cinema, el E2E completo daba 76/76. No está diagnosticado: puede ser una interacción con otras pruebas o con la carga de `cinema/index.json` al arrancar. **Conviene investigarlo antes de crear más escenas.**
+- **Hallazgo (diagnosticado en la sección 10):** `repeat-tabs.spec.js` › «interruptions» fallaba en el E2E completo (2 de 2 ejecuciones completas desde que existe la rama Cinema). Pasa sola (1/1) y con su archivo completo (6/6). Antes de Cinema, el E2E completo daba 76/76. No está diagnosticado: puede ser una interacción con otras pruebas o con la carga de `cinema/index.json` al arrancar. **Conviene investigarlo antes de crear más escenas.**
+
+## 10. Diagnóstico de `repeat-tabs` › «interruptions» (2026-11-24)
+
+**Causa raíz: problema de la prueba, no pérdida de datos.** El paso 1 leía la `localStorage` de la pestaña observadora (`keeper`) justo después de cerrar la pestaña `a`. Cada pestaña lee su propia copia de `localStorage` por proceso, y Chromium la actualiza de forma asíncrona (llega con el evento `storage`). Si la lectura llega antes que el evento, ve 0.
+
+- **No depende de Cinema:** la prueba sola falló 2 de 20 veces (`--repeat-each=20`).
+- **Registro instrumentado del fallo** (1 de 30 en el diagnóstico):
+
+  | Tiempo desde el cierre de `a` | Qué pasó |
+  |---|---|
+  | −3 ms | `a` escribe 3 (su única escritura, tras `flushed()`) |
+  | +8 ms | `keeper` lee: almacenamiento 0, memoria 0 |
+  | +8 ms | llega el evento `storage` con 3 |
+  | +16 ms | `keeper` escribe el estado combinado (3) |
+  | +114 ms | almacenamiento 3, memoria 3 |
+  | — | una página nueva lee 3 (el valor real del navegador) |
+
+- **No se perdió ningún intento.** Web Locks, `flushed()` y la escritura funcionaron: el retraso es la propagación entre procesos.
+- **Corrección, solo en la prueba:**
+  - en el paso 1, `expect.poll` espera a que `keeper` refleje el valor (con el límite de 10 s de `expect` que ya estaba configurado);
+  - una página recién abierta comprueba el valor real del navegador;
+  - los pasos 2 y 3 tenían el mismo patrón: el valor tras el cierre brusco lo lee `c`, que se abre después del cierre, y el valor local final se espera por condición.
+  - Una escritura realmente perdida nunca converge, así que la prueba seguiría fallando.
+  - No se tocó código de la aplicación ni se aumentó ningún tiempo de espera.
+- **Verificación:**
+  - la prueba corregida pasó 40 de 40 veces en un mismo worker;
+  - el archivo `repeat-tabs.spec.js` completo pasó 6 de 6.
+  - El E2E completo **no se ha vuelto a ejecutar** tras la corrección (pendiente, a petición del autor).
+- **Los 13 minutos de `--repeat-each=20`:**
+  - Playwright crea un worker nuevo por repetición, porque la identidad del worker incluye `repeatEachIndex` (`playwright/lib/common/suiteUtils.js:98`).
+  - Cada worker pasa entre 35 y 50 s bloqueado en `p9_client_rpc`, leyendo `node_modules` desde `/mnt/c` (9P de WSL); la prueba en sí tarda unos 4 s.
+  - Es un coste del entorno, no de la aplicación.
+  - Para repetir muchas veces, conviene declarar la prueba en un bucle dentro de un mismo worker, o tener el repositorio en el sistema de archivos de Linux.
+- **Registros conservados** en `_tests/logs/repeat-tabs-interruptions/`: las 2 ejecuciones completas fallidas, la de 20 repeticiones, el diagnóstico instrumentado (`.jsonl`), las 40 repeticiones con la corrección y el archivo completo.

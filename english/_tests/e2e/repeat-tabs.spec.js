@@ -183,10 +183,21 @@ test('interruptions: closing after the write lands loses nothing; closing immedi
   const keeper = await context.newPage();
   await openLab(keeper, '?view=progress');
 
-  /* 1. close right after the write completed */
+  /* 1. close right after the write completed.
+     Another tab reads its own per-process copy of localStorage, which
+     Chromium updates asynchronously (the 'storage' event arrives a few ms
+     later), so `keeper` is checked once it has caught up — a lost write
+     never converges and still fails. A page opened afterwards reads the
+     browser's stored value: the ground truth. (Diagnosis 2026-11-24:
+     keeper read 0 at +8 ms, its storage event arrived at +8 ms, 3 at
+     +114 ms, fresh page 3.) */
   await attempts(a, 3, 'flushed');
   await a.close({ runBeforeUnload: false });
-  expect((await storedTotal(keeper)).attempts).toBe(3);
+  await expect.poll(async () => (await storedTotal(keeper)).attempts).toBe(3);
+  const fresh = await context.newPage();
+  await openLab(fresh, '?view=progress');
+  expect((await storedTotal(fresh)).attempts).toBe(3);
+  await fresh.close();
 
   /* 2. close IMMEDIATELY after recording (no await): measured, reported */
   const b = await context.newPage();
@@ -196,19 +207,20 @@ test('interruptions: closing after the write lands loses nothing; closing immedi
     for (let i = 0; i < 5; i++) { window.__efl.store.update((s) => { recordActivity(s, 'w01-l1', 's1', { score: 1, max: 1, source: 'auto', skill: 'reading' }); }); }
   });
   await b.close({ runBeforeUnload: false });
-  const afterAbrupt = (await storedTotal(keeper)).attempts;
-  test.info().annotations.push({ type: 'abrupt-close', description: `5 attempts recorded, ${afterAbrupt - 3} persisted after an immediate close` });
-  expect(afterAbrupt - 3).toBeGreaterThanOrEqual(0);
 
   /* 3. offline: attempts saved locally, tab closed during the failed sync;
-        reopening syncs them */
+        reopening syncs them. `c` opens after `b` closed, so it loads the
+        browser's stored value: that is what the abrupt close kept. */
   server.offline = true;
   const c = await context.newPage();
   await openLab(c, '?view=account');
+  const afterAbrupt = (await storedTotal(c)).attempts;
+  test.info().annotations.push({ type: 'abrupt-close', description: `5 attempts recorded, ${afterAbrupt - 3} persisted after an immediate close` });
+  expect(afterAbrupt - 3).toBeGreaterThanOrEqual(0);
   await attempts(c, 2, 'offline-closed');
   await c.close({ runBeforeUnload: false });
-  const local = (await storedTotal(keeper)).attempts;
-  expect(local).toBe(afterAbrupt + 2);
+  const local = afterAbrupt + 2;
+  await expect.poll(async () => (await storedTotal(keeper)).attempts).toBe(local);
   server.offline = false;
   const d = await context.newPage();
   await openLab(d, '?view=account');

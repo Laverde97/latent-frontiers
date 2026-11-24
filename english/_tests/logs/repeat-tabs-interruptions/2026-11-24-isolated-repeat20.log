@@ -1,0 +1,65 @@
+
+Running 20 tests using 1 worker
+
+  ✓   1 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (4.3s)
+  ✓   2 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (4.1s)
+  ✓   3 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (4.3s)
+  ✘   4 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (3.3s)
+  ✓   5 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (4.0s)
+  ✓   6 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (4.2s)
+  ✓   7 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (4.2s)
+  ✓   8 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (4.1s)
+  ✓   9 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (4.3s)
+  ✓  10 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (4.0s)
+  ✓  11 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (4.4s)
+  ✓  12 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (4.1s)
+  ✓  13 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (4.3s)
+  ✘  14 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (3.1s)
+  ✓  15 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (4.6s)
+  ✓  16 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (4.3s)
+  ✓  17 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (4.0s)
+  ✓  18 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (4.2s)
+  ✓  19 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (4.5s)
+  ✓  20 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (4.4s)
+
+
+  1) [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m3[39m
+    Received: [31m0[39m
+
+      187 |   await attempts(a, 3, 'flushed');
+      188 |   await a.close({ runBeforeUnload: false });
+    > 189 |   expect((await storedTotal(keeper)).attempts).toBe(3);
+          |                                                ^
+      190 |
+      191 |   /* 2. close IMMEDIATELY after recording (no await): measured, reported */
+      192 |   const b = await context.newPage();
+        at /mnt/c/Users/USUARIO/Documents/latent-frontiers/english/_tests/e2e/repeat-tabs.spec.js:189:48
+
+    Error Context: _tests/results/repeat-tabs-interruptions--b3345--attempts-for-the-next-sync-desktop-repeat3/error-context.md
+
+  2) [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m3[39m
+    Received: [31m0[39m
+
+      187 |   await attempts(a, 3, 'flushed');
+      188 |   await a.close({ runBeforeUnload: false });
+    > 189 |   expect((await storedTotal(keeper)).attempts).toBe(3);
+          |                                                ^
+      190 |
+      191 |   /* 2. close IMMEDIATELY after recording (no await): measured, reported */
+      192 |   const b = await context.newPage();
+        at /mnt/c/Users/USUARIO/Documents/latent-frontiers/english/_tests/e2e/repeat-tabs.spec.js:189:48
+
+    Error Context: _tests/results/repeat-tabs-interruptions--b3345--attempts-for-the-next-sync-desktop-repeat13/error-context.md
+
+  2 failed
+    [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync 
+    [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync 
+  18 passed (13.0m)

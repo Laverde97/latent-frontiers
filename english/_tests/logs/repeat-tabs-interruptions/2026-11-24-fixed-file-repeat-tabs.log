@@ -1,0 +1,11 @@
+
+Running 6 tests using 1 worker
+
+  ✓  1 [desktop] › _tests/e2e/repeat-tabs.spec.js:46:1 › duplicated tab: distinct writers; offline attempts in both tabs reach the server exactly once; reload continues the count; no idle writes (13.7s)
+  ✓  2 [desktop] › _tests/e2e/repeat-tabs.spec.js:101:1 › two browsers repeat the same activity (Chrome ×2, Edge ×1): both end with +3 attempts, the same history and fingerprint (6.1s)
+  ✓  3 [desktop] › _tests/e2e/repeat-tabs.spec.js:144:1 › real concurrency (Web Locks): two tabs × 100 simultaneous attempts × 5 rounds — nothing lost, history without duplicates (2.8s)
+  ✓  4 [desktop] › _tests/e2e/repeat-tabs.spec.js:158:1 › real concurrency without Web Locks (older browsers): read → merge → write plus storage events still converge (measured) (2.2s)
+  ✓  5 [desktop] › _tests/e2e/repeat-tabs.spec.js:167:1 › negative control: the old overwrite behaviour (no merge) DOES lose attempts under the same load (1.7s)
+  ✓  6 [desktop] › _tests/e2e/repeat-tabs.spec.js:176:1 › interruptions: closing after the write lands loses nothing; closing immediately is measured; a tab closed while offline keeps its attempts for the next sync (3.8s)
+
+  6 passed (1.1m)
