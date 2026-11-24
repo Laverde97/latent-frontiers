@@ -17,7 +17,7 @@ import { t } from '../../i18n.js';
 import { listenButtons, repeatCard } from '../components/audio.js';
 import { exerciseSet, attemptHistory } from '../components/exercises.js';
 import { rubricForm, speakingChallenge, SHADOW_RUBRIC } from '../components/tasks.js';
-import { scenePlayer, sceneCast, dataURL } from '../components/video.js';
+import { scenePlayer, sceneCast, dataURL, accentName } from '../components/video.js';
 import { recordActivity, completeLesson, ensureLesson } from '../../core/store.js';
 import { newCard, review, qualityFromAttempt, reviewOnRepeat } from '../../core/srs.js';
 import { LEVELS, SCENE_PHASES, sceneLessonId, sceneCardId } from '../../core/content.js';
@@ -60,6 +60,8 @@ function renderSceneList(ctx) {
         return h('li', { class: `efl-scene-card${available ? '' : ' is-planned'}`, 'data-testid': `scene-${s.id}` },
           h('p', { class: 'efl-scene-card__title', lang: 'en' }, s.title),
           h('p', { class: 'efl-small efl-muted' }, `${s.level} · ${t(`cin.topic.${s.topic}`)} · ${t('lesson.minutes', { n: s.minutes })}`),
+          s.accent ? h('p', { class: 'efl-small', 'data-testid': `accent-${s.id}` }, t('cin.accentLabel', { accent: accentName(s.accent) }),
+            s.introduces ? ` · ${t('cin.accentIntro', { accent: accentName(s.introduces) })}` : '') : null,
           available
             ? h('p', { class: 'efl-small' }, p.status === 'new' ? t('cin.notStarted') : `${t(`status.${p.status}`)} · ${t('cin.phasesDone', { n: p.done, total: p.total })}`)
             : h('p', { class: 'efl-small efl-muted' }, t('cin.planned')),
@@ -98,7 +100,10 @@ async function renderScene(ctx, id) {
       h('dl', { class: 'efl-dl' },
         h('dt', null, t('lesson.level')), h('dd', null, scene.level),
         h('dt', null, t('lesson.duration')), h('dd', null, t('lesson.minutes', { n: scene.minutes })),
-        h('dt', null, t('cin.register')), h('dd', null, t(`cin.reg.${scene.register}`)))),
+        h('dt', null, t('cin.register')), h('dd', null, t(`cin.reg.${scene.register}`)),
+        scene.accent ? h('dt', null, t('cin.accent')) : null, scene.accent ? h('dd', { 'data-testid': 'scene-accent' }, accentName(scene.accent)) : null)),
+    scene.accentNote ? h('p', { class: 'efl-notice', role: 'note', 'data-testid': 'accent-note' }, pick(scene.accentNote, lang),
+      es && lang !== 'es' ? h('span', { class: 'efl-es', lang: 'es' }, ` ${scene.accentNote.es}`) : null) : null,
     scene.review && scene.review.status !== 'reviewed' ? h('p', { class: 'efl-notice', role: 'note', 'data-testid': 'scene-draft' }, t('cin.draft')) : null);
 
   const stepper = h('ol', { class: 'efl-stepper', 'aria-label': t('cin.phases') });

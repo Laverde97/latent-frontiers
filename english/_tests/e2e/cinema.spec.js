@@ -64,7 +64,7 @@ const SELF_MEDIA = { provider: 'self', src: 'cinema/media/fixture.wav', allowsSe
 
 /* ------------------------------------------------------------------------- */
 
-test('scene list: A1 → C1 levels, only the pilot is available, planned scenes cannot be opened; nav entry; axe', async ({ page }) => {
+test('scene list: A1 → C1 levels, available scenes can be opened, planned scenes cannot; accent shown; nav entry; axe', async ({ page }) => {
   const errors = trackErrors(page);
   await page.addInitScript(FAKE_TTS);
   await openLab(page, '?view=cinema');
@@ -73,12 +73,13 @@ test('scene list: A1 → C1 levels, only the pilot is available, planned scenes 
   await expect(page.locator('[data-testid="cinema-media-note"]')).toContainText(/modo guion|script mode/);
   const available = INDEX.scenes.filter((s) => s.status === 'available');
   await expect(page.locator('.efl-scene-card:not(.is-planned)')).toHaveCount(available.length);
-  await expect(page.locator('[data-testid="scene-airport-a1"] button')).toHaveCount(0);
-  await expect(page.locator('[data-testid="scene-airport-a1"]')).toContainText(/Próximamente|Coming soon/);
+  await expect(page.locator('[data-testid="scene-university-a2"] button')).toHaveCount(0);
+  await expect(page.locator('[data-testid="scene-university-a2"]')).toContainText(/Próximamente|Coming soon/);
+  await expect(page.locator('[data-testid="accent-hotel-a2"]')).toContainText(/inglés estadounidense \(en-US\).*introduce el inglés británico \(en-GB\)|American English \(en-US\).*introduces British English \(en-GB\)/);
   await axe(page);
   await page.screenshot({ path: '_tests/results/cinema-list-es.png', fullPage: true });
   /* a planned scene opened by URL is refused, not half-rendered */
-  await openLab(page, '?view=cinema&id=airport-a1');
+  await openLab(page, '?view=cinema&id=university-a2');
   await expect(page.locator('h2')).toHaveText(/todavía no está disponible|not available yet/);
   expect(errors).toEqual([]);
 });
@@ -536,3 +537,100 @@ test('original recordings in Repeat and Remember (licensed, technical fixture): 
   await axe(page);
   expect(errors.filter((e) => !/404|Failed to load resource/.test(e))).toEqual([]);
 });
+
+/* ---- airport-a1, hotel-a2, pharmacy-a2 (scripts, simulated voices) ------- */
+const GB_F = { name: 'Google UK English Female', lang: 'en-GB', voiceURI: 'uri-gb-f', default: false, localService: false };
+const GB_M = { name: 'Google UK English Male', lang: 'en-GB', voiceURI: 'uri-gb-m', default: false, localService: false };
+const ALL_VOICES = [PLAIN, JENNY, GUY, GB_F, GB_M];
+const NEW_SCENES = [
+  { id: 'airport-a1', voices: { Agent: 'uri-jenny', Daniel: 'uri-guy', Announcer: 'test-en-us' }, rate: '0.8' },
+  { id: 'hotel-a2', voices: { Emma: 'uri-gb-f', Mark: 'uri-guy' }, rate: '0.9', british: 'Emma' },
+  { id: 'pharmacy-a2', voices: { Pharmacist: 'uri-guy', Sophie: 'uri-gb-f' }, rate: '0.9', british: 'Sophie' }
+];
+
+for (const def of NEW_SCENES) {
+  test(`${def.id}: five phases in script mode; each character keeps a distinct voice (British character → en-GB voice), dialogue order, synced subtitles; progress v3 and review cards`, async ({ page }) => {
+    const errors = trackErrors(page);
+    const S = readData(`cinema/scenes/${def.id}.json`);
+    await setVoices(page, ALL_VOICES);
+    await page.addInitScript(FAKE_TTS);
+    await openLab(page, `?view=cinema&id=${def.id}`);
+    const stage = page.locator('.efl-stage');
+    await expect(page.locator('h2')).toHaveText(S.title);
+    await expect(page.locator('[data-testid="scene-accent"]')).toContainText(S.accent);
+    if (S.accentNote) { await expect(page.locator('[data-testid="accent-note"]')).toContainText(S.accentNote.es); }
+    await expect(page.locator('[data-testid="scene-draft"]')).toBeVisible();
+    if (def.british) { await expect(stage.locator(`[data-testid="voice-${def.british}"]`)).toContainText('en-GB'); }
+    await expect(stage.locator('.efl-player__controls select')).toHaveValue(def.rate);
+    await axe(page);
+
+    /* 1. Watch */
+    await watchSpeakers(page);
+    await page.evaluate(() => { window.__spoken = []; window.__cancels = 0; });
+    await stage.locator('[data-testid="player-play"]').click();
+    await expect(stage).toContainText(/Paso guardado en tu progreso|Step saved/, { timeout: 30000 });
+    const spoken = await page.evaluate(() => window.__spoken);
+    expect(spoken.map((x) => x.text)).toEqual(S.cues.map((c) => c.text));
+    expect(spoken.map((x) => x.voiceURI)).toEqual(S.cues.map((c) => def.voices[c.speaker]));
+    expect(new Set(Object.values(def.voices)).size).toBe(Object.keys(def.voices).length);   /* distinct voices */
+    expect(await page.evaluate(() => window.__cancels)).toBe(0);
+    expect(collapse(await page.evaluate(() => window.__capLog))).toEqual(S.cues.map((c) => [c.speaker, `${c.speaker}:`, c.text]));
+    await stage.locator('.efl-scene-player--script').screenshot({ path: `_tests/results/cinema-${def.id}-watch.png` });
+    await stage.locator('[data-testid="next-step"]').click();
+
+    /* 2–5 */
+    await solveExercises(page, stage, S.understand.exercises, 'cin-');
+    await stage.locator('[data-testid="next-step"]').click();
+    await expect(stage.locator('.efl-repeat')).toHaveCount(S.repeat.cues.length);
+    await rateRubric(stage, 3);
+    await stage.locator('[data-testid="next-step"]').click();
+    await expect(stage.locator('.efl-challenge__prompt')).toHaveText(S.speak.challenge.prompt);
+    await recordFor(page, stage);
+    await rateRubric(stage, 4);
+    await stage.locator('[data-testid="next-step"]').click();
+    await expect(stage.locator('[data-testid="also-useful"] .efl-expr')).toHaveCount(S.expressions.length - S.remember.items.length);
+    await page.screenshot({ path: `_tests/results/cinema-${def.id}-remember.png`, fullPage: false });
+    await solveExercises(page, stage, S.remember.exercises, 'cin-');
+    await stage.locator('[data-testid="next-step"]').click();
+    await expect(page.locator('[data-testid="scene-complete"]')).toBeVisible();
+    const st = await page.evaluate(() => JSON.parse(JSON.stringify(window.__efl.store.state)));
+    expect(st.lessons[`cinema:${def.id}`].status).toBe('completed');
+    expect(Object.keys(st.srs).filter((k) => k.startsWith(`cin:${def.id}:`)).sort()).toEqual(S.remember.items.map((x) => `cin:${def.id}:${x}`).sort());
+    expect(st.version).toBe(3);
+    expect(errors).toEqual([]);
+  });
+}
+
+test('«practise with another accent» (session only): voices change, distinct voices kept, progress and assessment untouched, back to the original after a reload', async ({ page }) => {
+  const errors = trackErrors(page);
+  await setVoices(page, ALL_VOICES);
+  await page.addInitScript(FAKE_TTS);
+  await openLab(page, '?view=cinema&id=hotel-a2');
+  const stage = page.locator('.efl-stage');
+  await expect(stage.locator('[data-testid="voice-Mark"]')).toContainText('Microsoft Guy');
+  const progress = () => page.evaluate(() => {
+    const raw = JSON.parse(localStorage.getItem(window.__efl.store.key));
+    const mem = JSON.parse(JSON.stringify(window.__efl.store.state));
+    delete raw.updatedAt; delete mem.updatedAt;
+    return { raw: JSON.stringify(raw), mem: JSON.stringify(mem) };
+  });
+  const before = await progress();
+  const sel = stage.locator('[data-testid="practice-accent"]');
+  await expect(sel.locator('option')).toHaveText([/Original de la escena|Scene original/, /\(en-US\)/, /\(en-GB\)/]);
+  await sel.selectOption('en-GB');
+  await expect(stage.locator('[data-testid="voice-Mark"]')).toContainText('Google UK English Male');
+  await expect(stage.locator('[data-testid="voice-Emma"]')).toContainText('Google UK English Female');
+  await expect(stage.locator('[data-testid="practice-note"]')).toContainText(/no cambian|stay the same/);
+  await page.evaluate(() => { window.__spoken = []; });
+  await stage.locator('[data-testid="player-next"]').click();   /* line 2: Mark */
+  await expect.poll(() => page.evaluate(() => window.__spoken.map((x) => x.voiceURI))).toEqual(['uri-gb-m']);
+  await page.evaluate(() => window.__efl.store.flushed());     /* any pending write has landed */
+  expect(await progress()).toEqual(before);                     /* nothing saved by practising */
+  await axe(page);
+  await page.reload();
+  await expect(page.locator('#efl-app')).toHaveAttribute('data-ready', 'true');
+  await expect(page.locator('[data-testid="practice-accent"]')).toHaveValue('');
+  await expect(page.locator('[data-testid="voice-Mark"]')).toContainText('Microsoft Guy');
+  expect(errors).toEqual([]);
+});
+

@@ -22,7 +22,7 @@ import { segmentPlayerUI, speedSelect, syntheticNotice } from './audio.js';
 import { cuesToLines, cuesToVTT, cueAt, cueAtOrBefore } from '../../core/cues.js';
 import { PLAYABLE_PROVIDERS } from '../../core/content.js';
 import { getEnglishVoices, ttsSupported } from '../../audio/tts.js';
-import { castVoices, LEVEL_RATE } from '../../audio/voices.js';
+import { castVoices, LEVEL_RATE, ACCENTS } from '../../audio/voices.js';
 
 export const CAPTION_MODES = ['en', 'en-es', 'off'];
 let captionMode = 'en';
@@ -36,6 +36,9 @@ export const dataURL = (path) => new URL(`../../../data/${path}`, import.meta.ur
    by every phase, so each character keeps the same voice throughout. The
    «one voice for everyone» choice is session-only: it is not progress. */
 let singleVoiceSession = false;
+/* «Practise with another accent»: session-only, per scene. Only the voices
+   change; exercises, scores and progress are exactly the same. */
+const practiceAccents = new Map();
 const castStates = new Map();
 
 export function characterIndex(scene, name) {
@@ -67,17 +70,32 @@ export async function sceneCast(scene, ctx) {
     st.recompute = async () => {
       const voices = ttsSupported() ? await getEnglishVoices() : [];
       const plain = voices.map((v) => ({ name: v.name, lang: v.lang, voiceURI: v.voiceURI }));
-      const r = castVoices(sceneCharacters(scene), plain, { singleVoice: singleVoiceSession, preferredURI: ctx.store.state.settings.voiceURI || null });
-      Object.assign(st, r, { single: singleVoiceSession });
+      const practice = practiceAccents.get(scene.id) || null;
+      const r = castVoices(sceneCharacters(scene), plain, {
+        singleVoice: singleVoiceSession, preferredURI: ctx.store.state.settings.voiceURI || null,
+        sceneAccent: scene.accent || null, practiceAccent: practice
+      });
+      /* accents the learner can practise with: those with at least one voice */
+      const tags = new Set(plain.map((v) => String(v.lang || '').replace('_', '-').toLowerCase()));
+      Object.assign(st, r, { single: singleVoiceSession, practice, accents: ACCENTS.filter((a) => tags.has(a.toLowerCase())) });
       st.listeners.forEach((fn) => fn(st));
     };
     castStates.set(scene.id, st);
     await st.recompute();
-  } else if (st.single !== singleVoiceSession) {
+  } else if (st.single !== singleVoiceSession || st.practice !== (practiceAccents.get(scene.id) || null)) {
     await st.recompute();
   }
   return st;
 }
+
+export function setPracticeAccent(sceneId, accent) {
+  if (accent) { practiceAccents.set(sceneId, accent); } else { practiceAccents.delete(sceneId); }
+  const st = castStates.get(sceneId);
+  return st ? st.recompute() : Promise.resolve();
+}
+
+/* "inglés británico (en-GB)" / "British English (en-GB)" */
+export const accentName = (a) => `${t(`cin.accent.${a}`)} (${a})`;
 
 export function setSingleVoice(on) {
   singleVoiceSession = !!on;
@@ -104,6 +122,7 @@ function castPanel(scene, ctx, castState, { mode = 'tts' } = {}) {
         const notes = [];
         if (e.approx === 'child-pitch') { notes.push(t('cin.voiceChildApprox')); } else if (e.approx === 'shared-pitch') { notes.push(t('cin.voiceSharedPitch')); }
         if (c.voice && c.voice.gender !== 'any' && !(castState && castState.single)) { notes.push(e.genderMatch === 'name' ? t('cin.voiceTypeByName') : t('cin.voiceTypeUnknown')); }
+        if (e.accent && !e.accentMatch) { notes.push(t('cin.voiceAccentMissing', { accent: accentName(e.accent) })); }
         voiceText = `${t('cin.voice')}: ${e.label}${notes.length ? ` — ${notes.join(' · ')}` : ''}`;
       }
       const li = h('li', { class: `efl-cast__item efl-spk-${k % 6}`, 'data-character': c.name },
@@ -119,6 +138,10 @@ function castPanel(scene, ctx, castState, { mode = 'tts' } = {}) {
     if (mode === 'tts' && castState && castState.quality !== 'distinct' && castState.quality !== 'none' && chars.length > 1) {
       notice.append(h('p', { class: 'efl-notice efl-notice--warn', role: 'note', 'data-testid': 'voices-fallback' },
         castState.single ? t('cin.voicesSingleChosen') : t('cin.voicesFallback', { n: castState.voiceCount })));
+    }
+    if (mode === 'tts' && castState && castState.practice) {
+      notice.append(h('p', { class: 'efl-notice', role: 'note', 'data-testid': 'practice-note' },
+        t('cin.practiceNote', { accent: accentName(castState.practice) })));
     }
     if (current) { mark(current); }
   };
@@ -141,8 +164,19 @@ function castPanel(scene, ctx, castState, { mode = 'tts' } = {}) {
       h('label', { for: singleId }, ` ${t('cin.singleVoice')}`))
     : null;
   if (single) { single.querySelector('input').addEventListener('change', (ev) => setSingleVoice(ev.target.checked)); }
+  /* «Practise with another accent» (session only; never progress) */
+  let practice = null;
+  if (mode === 'tts' && castState && ttsSupported() && castState.accents && castState.accents.length) {
+    const pid = nextId('acc');
+    const original = scene.accent || (chars[0] && chars[0].voice && chars[0].voice.accent) || 'en-US';
+    const sel = h('select', { id: pid, class: 'efl-select', 'data-testid': 'practice-accent' },
+      h('option', { value: '', selected: !castState.practice }, t('cin.practiceOriginal', { accent: accentName(original) })),
+      castState.accents.map((a) => h('option', { value: a, selected: castState.practice === a }, accentName(a))));
+    sel.addEventListener('change', () => { setPracticeAccent(scene.id, sel.value || null); });
+    practice = h('p', { class: 'efl-small efl-field-inline' }, h('label', { for: pid }, `${t('cin.practiceAccent')} `), sel);
+  }
   const el = h('section', { class: 'efl-cast-wrap', 'aria-label': t('cin.castTitle') },
-    h('h4', { class: 'efl-h4' }, t('cin.castTitle')), list, notice, single,
+    h('h4', { class: 'efl-h4' }, t('cin.castTitle')), list, notice, single, practice,
     mode === 'tts' ? h('p', { class: 'efl-small efl-muted' }, t('cin.voicesHonest')) : null);
   el.mark = mark;
   el.release = () => { if (castState) { castState.listeners.delete(draw); } };

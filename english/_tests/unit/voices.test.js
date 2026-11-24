@@ -94,3 +94,31 @@ test('the voice chosen in Settings does not flatten the cast: it goes only to a 
 test('suggested starting speed by level', () => {
   assert.deepEqual(LEVEL_RATE, { A1: 0.8, A2: 0.9, B1: 1, B2: 1, C1: 1 });
 });
+
+test('accents: a British receptionist gets an en-GB voice; practising with another accent changes every character but keeps distinct voices', () => {
+  const emma = { name: 'Emma', voice: { gender: 'female', age: 'adult', accent: 'en-GB' } };
+  const mark = { name: 'Mark', voice: { gender: 'male', age: 'adult', accent: 'en-US' } };
+  const all = [GUY, JENNY, GB_M, GB_F];
+  const r = castVoices([emma, mark], all);
+  assert.equal(r.cast.get('Emma').voiceURI, GB_F.voiceURI);
+  assert.equal(r.cast.get('Mark').voiceURI, GUY.voiceURI);
+  assert.equal(r.cast.get('Emma').accentMatch, true);
+  const gb = castVoices([emma, mark], all, { practiceAccent: 'en-GB' });
+  assert.equal(gb.cast.get('Mark').voiceURI, GB_M.voiceURI, 'Mark practised with a British voice');
+  assert.equal(gb.cast.get('Mark').accent, 'en-GB');
+  assert.equal(gb.quality, 'distinct');
+  const us = castVoices([emma, mark], all, { practiceAccent: 'en-US' });
+  assert.equal(us.cast.get('Emma').voiceURI, JENNY.voiceURI);
+  /* no voice for the accent: an honest mismatch flag, never a claim */
+  const au = castVoices([emma, mark], all, { practiceAccent: 'en-AU' });
+  assert.equal(au.cast.get('Emma').accentMatch, false);
+  assert.equal(au.quality, 'distinct');
+});
+
+test('scene accent: characters without an accent use it, and its voices come before any other English voice (en-GB from B1)', () => {
+  const a = { name: 'A', voice: { gender: 'any', age: 'adult' } };
+  const b = { name: 'B', voice: { gender: 'any', age: 'adult' } };
+  const r = castVoices([a, b], [GUY, JENNY, GB_M, GB_F], { sceneAccent: 'en-GB' });
+  assert.deepEqual([r.cast.get('A').lang, r.cast.get('B').lang], ['en-GB', 'en-GB']);
+});
+

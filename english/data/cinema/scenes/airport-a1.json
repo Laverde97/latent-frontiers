@@ -1,0 +1,93 @@
+{
+  "id": "airport-a1",
+  "title": "Checking in at the airport",
+  "level": "A1",
+  "topic": "airport",
+  "minutes": 25,
+  "register": "neutral",
+  "accent": "en-US",
+  "goal": {
+    "en": "Check in for a flight: show your passport, check a bag, choose a seat and understand your gate and boarding time.",
+    "es": "Hacer el check-in de un vuelo: mostrar el pasaporte, documentar una maleta, elegir asiento y entender la puerta y la hora de embarque."
+  },
+  "media": {
+    "provider": "script",
+    "illustration": "cinema/img/airport-a1.svg",
+    "illustrationAlt": {
+      "en": "Illustration: an airport check-in desk with an agent behind the counter, a traveller with a suitcase and a departures screen.",
+      "es": "Ilustración: un mostrador de facturación con una agente, un viajero con una maleta y una pantalla de salidas."
+    }
+  },
+  "characters": [
+    {"name": "Agent", "role": {"en": "The check-in agent at the airline desk.", "es": "La agente de facturación de la aerolínea."}, "voice": {"gender": "female", "age": "adult", "accent": "en-US"}},
+    {"name": "Daniel", "role": {"en": "A traveller flying to Chicago.", "es": "Un viajero que vuela a Chicago."}, "voice": {"gender": "male", "age": "adult", "accent": "en-US"}},
+    {"name": "Announcer", "role": {"en": "The voice of the gate announcement.", "es": "La voz del anuncio de la puerta de embarque."}, "voice": {"gender": "any", "age": "adult", "accent": "en-US"}}
+  ],
+  "cues": [
+    {"id": "c1", "start": 0.0, "end": 3.7, "speaker": "Agent", "text": "Good morning! Where are you flying today?", "es": "¡Buenos días! ¿A dónde vuela hoy?"},
+    {"id": "c2", "start": 3.9, "end": 6.1, "speaker": "Daniel", "text": "To Chicago.", "es": "A Chicago."},
+    {"id": "c3", "start": 6.3, "end": 9.7, "speaker": "Agent", "text": "Can I see your passport, please?", "es": "¿Me permite su pasaporte, por favor?"},
+    {"id": "c4", "start": 9.9, "end": 12.5, "speaker": "Daniel", "text": "Sure. Here you go.", "es": "Claro. Aquí tiene."},
+    {"id": "c5", "start": 12.7, "end": 17.1, "speaker": "Agent", "text": "Thank you. Do you have any bags to check?", "es": "Gracias. ¿Tiene maletas para documentar?"},
+    {"id": "c6", "start": 17.3, "end": 21.0, "speaker": "Daniel", "text": "Just one. And this is my carry-on.", "es": "Solo una. Y este es mi equipaje de mano."},
+    {"id": "c7", "start": 21.2, "end": 23.8, "speaker": "Agent", "text": "OK. Window or aisle?", "es": "Bien. ¿Ventanilla o pasillo?"},
+    {"id": "c8", "start": 24.0, "end": 26.6, "speaker": "Daniel", "text": "An aisle seat, please.", "es": "Pasillo, por favor."},
+    {"id": "c9", "start": 26.8, "end": 30.9, "speaker": "Agent", "text": "Here's your boarding pass. Your gate is B12.", "es": "Aquí tiene su pase de abordar. Su puerta es la B12."},
+    {"id": "c10", "start": 31.1, "end": 34.1, "speaker": "Daniel", "text": "What time does boarding start?", "es": "¿A qué hora empieza el embarque?"},
+    {"id": "c11", "start": 34.3, "end": 37.3, "speaker": "Agent", "text": "Boarding starts at ten fifteen.", "es": "El embarque empieza a las diez y cuarto."},
+    {"id": "c12", "start": 37.5, "end": 39.8, "speaker": "Daniel", "text": "Great. Thank you!", "es": "Perfecto. ¡Gracias!"},
+    {"id": "c13", "start": 40.0, "end": 43.4, "speaker": "Agent", "text": "You're welcome. Have a nice flight!", "es": "De nada. ¡Que tenga buen vuelo!"},
+    {"id": "c14", "start": 43.6, "end": 48.4, "speaker": "Announcer", "text": "Flight 304 to Chicago is now boarding at gate B12.", "es": "El vuelo 304 a Chicago está embarcando en la puerta B12."},
+    {"id": "c15", "start": 48.6, "end": 52.0, "speaker": "Announcer", "text": "Please have your boarding pass ready.", "es": "Por favor, tengan listo su pase de abordar."}
+  ],
+  "expressions": [
+    {"id": "where-flying", "text": "Where are you flying", "cue": "c1", "register": "neutral", "meaning": {"en": "A question about your destination.", "es": "Pregunta por tu destino: «¿a dónde vuela?»."}},
+    {"id": "see-passport", "text": "Can I see your passport", "cue": "c3", "register": "neutral", "meaning": {"en": "A polite request to show your passport.", "es": "Petición cortés para que muestres el pasaporte."}},
+    {"id": "bags-to-check", "text": "Do you have any bags to check", "cue": "c5", "register": "neutral", "meaning": {"en": "Do you have a suitcase to put in the plane's hold?", "es": "¿Tiene maletas para documentar (que viajan en la bodega del avión)?"}, "note": {"en": "'Check a bag' = give it to the airline. It is not 'check' = look at.", "es": "«Check a bag» = documentar una maleta; no es «check» = revisar."}},
+    {"id": "carry-on", "text": "carry-on", "cue": "c6", "register": "neutral", "meaning": {"en": "The small bag you take into the plane with you.", "es": "El equipaje de mano que llevas contigo en la cabina."}},
+    {"id": "window-or-aisle", "text": "Window or aisle", "cue": "c7", "register": "neutral", "meaning": {"en": "A seat next to the window or next to the aisle (the passage).", "es": "Asiento de ventanilla o de pasillo."}, "note": {"en": "'Aisle' sounds like 'I'll': the s is silent.", "es": "«Aisle» suena como «I'll»: la s no se pronuncia."}},
+    {"id": "boarding-pass", "text": "boarding pass", "cue": "c9", "register": "neutral", "meaning": {"en": "The card or screen you show to get on the plane.", "es": "La tarjeta (o pantalla) para subir al avión: pase de abordar."}},
+    {"id": "boarding-starts", "text": "Boarding starts at", "cue": "c11", "register": "neutral", "meaning": {"en": "The time when passengers start to get on the plane.", "es": "La hora a la que empieza el embarque."}},
+    {"id": "nice-flight", "text": "Have a nice flight", "cue": "c13", "register": "neutral", "meaning": {"en": "A friendly goodbye to a traveller.", "es": "Despedida amable: «¡que tenga buen vuelo!»."}},
+    {"id": "here-you-go", "text": "Here you go", "cue": "c4", "register": "informal", "meaning": {"en": "What you say when you give something to someone (more informal than 'Here you are').", "es": "Se dice al entregar algo; más informal que «Here you are»."}},
+    {"id": "now-boarding", "text": "is now boarding", "cue": "c14", "register": "formal", "meaning": {"en": "Announcement: passengers can get on the plane now.", "es": "Anuncio: los pasajeros ya pueden embarcar."}}
+  ],
+  "understand": {
+    "intro": {"en": "Watch the scene once without subtitles. Then answer. You can listen to each line again.", "es": "Mira la escena una vez sin subtítulos. Después responde. Puedes volver a escuchar cada frase."},
+    "exercises": [
+      {"id": "u1", "type": "mcq", "kind": "gist", "prompt": "What is happening in the scene?", "options": ["A passenger checks in for a flight", "A passenger buys a train ticket", "A passenger looks for a lost bag"], "answer": 0},
+      {"id": "u2", "type": "mcq", "kind": "detail", "cue": "c2", "prompt": "Where is Daniel flying?", "options": ["To Boston", "To Chicago", "To Dallas"], "answer": 1},
+      {"id": "u3", "type": "mcq", "kind": "detail", "cue": "c8", "prompt": "Which seat does Daniel choose?", "options": ["A window seat", "An aisle seat", "A seat in the middle"], "answer": 1},
+      {"id": "u4", "type": "gap", "kind": "detail", "cue": "c9", "prompt": "Listen to line 9. Daniel's gate is ___.", "accept": ["B12", "B 12", "B twelve"]},
+      {"id": "u5", "type": "gap", "kind": "detail", "cue": "c11", "prompt": "Listen to line 11. Boarding starts at ___.", "accept": ["ten fifteen", "10:15", "10.15", "10 15"]},
+      {"id": "u6", "type": "mcq", "kind": "intention", "cue": "c5", "prompt": "The agent asks 'Do you have any bags to check?'. What does she want to know?", "options": ["If Daniel has a suitcase for the plane's hold", "If Daniel wants to check his email", "If Daniel has a ticket"], "answer": 0, "explanation": {"en": "To 'check a bag' = to give it to the airline so it travels in the hold.", "es": "«Check a bag» = documentar una maleta para que viaje en la bodega."}}
+    ]
+  },
+  "repeat": {"intro": {"en": "Listen to each line, then say it with the same rhythm. Record yourself and compare.", "es": "Escucha cada frase y repítela con el mismo ritmo. Grábate y compara."}, "cues": ["c4", "c6", "c8", "c10"]},
+  "speak": {
+    "challenge": {"prompt": "You are at the check-in desk. Say where you are flying, give your passport, say how many bags you have, choose a seat and ask what time boarding starts.", "promptEs": "Estás en el mostrador de facturación. Di a dónde vuelas, entrega el pasaporte, di cuántas maletas llevas, elige asiento y pregunta a qué hora empieza el embarque.", "seconds": [30, 60], "prepare": ["I'm flying to …", "Here you go.", "I have one bag to check.", "A window / an aisle seat, please.", "What time does boarding start?"], "model": "Good morning. I'm flying to Miami. Here you go. I have one bag to check, and this is my carry-on. A window seat, please. What time does boarding start? Thank you!"},
+    "rubric": [
+      {"id": "task", "label": {"en": "I said my destination, gave my passport, talked about my bags, chose a seat and asked about boarding.", "es": "Dije mi destino, entregué el pasaporte, hablé de mis maletas, elegí asiento y pregunté por el embarque."}},
+      {"id": "polite", "label": {"en": "I used polite forms ('please', 'Could I…?', 'thank you').", "es": "Usé formas corteses («please», «Could I…?», «thank you»)."}},
+      {"id": "fluency", "label": {"en": "I spoke without long pauses (short pauses are fine).", "es": "Hablé sin pausas largas (las pausas cortas están bien)."}},
+      {"id": "clarity", "label": {"en": "An agent could understand me the first time.", "es": "Una agente me entendería a la primera."}}
+    ]
+  },
+  "remember": {
+    "intro": {"en": "These expressions go to your spaced-repetition review.", "es": "Estas expresiones pasan a tu repaso espaciado."},
+    "items": ["where-flying", "see-passport", "bags-to-check", "carry-on", "window-or-aisle", "boarding-pass", "boarding-starts", "nice-flight"],
+    "exercises": [
+      {"id": "r1", "type": "gap", "expr": "window-or-aisle", "prompt": "The agent asks about your seat: Window or ___?", "accept": ["aisle"], "nearMiss": [{"answers": ["isle"], "feedback": {"en": "Almost! It's spelled 'aisle' (the s is silent). 'Isle' means an island.", "es": "¡Casi! Se escribe «aisle» (la s no suena). «Isle» significa «isla»."}}]},
+      {"id": "r2", "type": "mcq", "expr": "bags-to-check", "prompt": "You want to know if a passenger has a suitcase for the plane's hold. You ask:", "options": ["Do you have any bags to check?", "Do you have your boarding pass?", "Where are you flying today?"], "answer": 0},
+      {"id": "r3", "type": "order", "expr": "boarding-starts", "prompt": "Build the sentence.", "words": ["starts", "Boarding", "at", "ten", "fifteen."], "accept": ["Boarding starts at ten fifteen."]},
+      {"id": "r4", "type": "dictation", "expr": "nice-flight", "audio": "You're welcome. Have a nice flight!", "accept": ["you're welcome. have a nice flight", "you're welcome, have a nice flight", "you are welcome. have a nice flight"], "nearMiss": [{"answers": ["your welcome have a nice flight", "your welcome. have a nice flight"], "feedback": {"en": "Almost! Write 'you're' (= you are), not 'your'.", "es": "¡Casi! Se escribe «you're» (= you are), no «your» (= tu/su)."}}]}
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "author": "AI-assisted draft for Latent Frontiers",
+    "date": "2026-11-24",
+    "reviewer": null,
+    "checks": "schema, answer keys, references and 'answer is heard in its line' validated automatically; pedagogical review pending"
+  }
+}

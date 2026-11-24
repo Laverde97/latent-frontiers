@@ -361,3 +361,27 @@ Restricciones permanentes:
   - «practicar con otro acento», solo de sesión;
   - listening de contracciones y enlaces.
 - **Siguiente paso:** airport-a1, hotel-a2 y pharmacy-a2, con varios personajes. hotel-a2 introduce el británico con una recepcionista en-GB.
+
+## 13. Escenas airport-a1, hotel-a2 y pharmacy-a2; acento de escena y «Practicar con otro acento» (2026-11-24)
+
+**Escenas** (guiones originales en modo guion, borradores con revisión asistida en `_docs/reviews/<id>.md`):
+
+| Escena | Acento | Personajes | Duración |
+|---|---|---|---|
+| airport-a1 | en-US | Agent, Daniel y Announcer | 15 intervenciones, unos 52 s |
+| hotel-a2 | en-US, con introducción al británico | Emma (en-GB) y Mark (en-US) | 16 intervenciones, unos 66 s |
+| pharmacy-a2 | en-US | Pharmacist (en-US) y Sophie (en-GB) | 16 intervenciones, unos 70 s |
+
+- **Ajustes del autor aplicados:**
+  - pharmacy-a2, sin dosis, cantidades ni frecuencias: solo instrucciones generales de seguridad, con una prueba unitaria que rechaza el lenguaje de dosificación;
+  - hotel-a2: la equivalencia first floor (UK) = second floor (US) se explica en c6 y c7 antes de evaluarla en u3, con una prueba del orden.
+- **Esquema:**
+  - `accent` y `accentNote` de escena (opcionales; las escenas nuevas los declaran);
+  - `accent` e `introduces` en el índice.
+- **Reparto:** `castVoices` con `sceneAccent` y `practiceAccent`.
+- **Selector «Practicar con otro acento»:** solo de sesión, sin escribir en el almacén.
+- **Ilustraciones:** `data/cinema/img/{airport-a1,hotel-a2,pharmacy-a2}.svg`, generadas con un script y validadas con minidom.
+- **Pruebas** (datos simulados; sin E2E completo):
+  - unitarias 101/101 y base de datos 18/18;
+  - `cinema.spec.js` 18/18: las 5 fases de cada escena nueva con voces diferenciadas y orden del diálogo, más el selector de acento sin cambios en el progreso.
+- **Restaurant A1:** sin cambios de contenido; sigue en `draft` hasta la comprobación de escucha del autor.

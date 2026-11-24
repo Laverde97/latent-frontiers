@@ -72,7 +72,7 @@ test('the pilot scene and the index are valid; the pilot is script mode and a dr
   assert.deepEqual(validateScene(SCENE), []);
   assert.equal(SCENE.media.provider, 'script');
   assert.equal(SCENE.review.status, 'draft');
-  assert.deepEqual(validateCinemaIndex(INDEX, new Set(['restaurant-a1'])), []);
+  assert.deepEqual(validateCinemaIndex(INDEX, new Set(['restaurant-a1', 'airport-a1', 'hotel-a2', 'pharmacy-a2'])), []);
   /* A1 → C1 progression is kept in the index */
   assert.deepEqual([...new Set(INDEX.scenes.map((s) => s.level))], ['A1', 'A2', 'B1', 'B2', 'C1']);
   assert.ok(validateCinemaIndex(INDEX, new Set()).some((e) => /no validated scene file/.test(e)));
@@ -199,7 +199,7 @@ test('recommendations: a scene in progress is continued (R2); a new scene is off
   let recs = recommend(st, cur, T(10), { scenes });
   const r8 = recs.find((r) => r.rule === 'R8');
   assert.deepEqual(r8 && { view: r8.view, id: r8.id }, { view: 'cinema', id: 'restaurant-a1' });
-  assert.ok(!recs.some((r) => r.id === 'airport-a1'), 'planned scenes are never recommended');
+  assert.ok(!recs.some((r) => r.id === 'university-a2'), 'planned scenes are never recommended');
   recordActivity(st, 'cinema:restaurant-a1', 'watch', { score: 0, max: 0, source: 'self', skill: null }, T(2));
   recs = recommend(st, cur, T(10), { scenes });
   assert.ok(recs.some((r) => r.rule === 'R2' && r.view === 'cinema' && r.id === 'restaurant-a1'));
@@ -300,3 +300,74 @@ test('licences: CC needs attribution, ND is refused; attributions are collected 
   assert.deepEqual(rows.map((r) => [r.kind, r.character || null, r.type]), [['video', null, 'CC-BY-4.0'], ['voice', 'Waiter', 'own-production']]);
   assert.equal(rows[0].attribution.author, 'A');
 });
+
+/* ---- airport-a1, hotel-a2, pharmacy-a2 ---------------------------------- */
+const NEW = ['airport-a1', 'hotel-a2', 'pharmacy-a2'].map((id) => read(`cinema/scenes/${id}.json`));
+
+test('new scenes: valid, drafts in script mode, declare their accent, 2+ characters with distinct roles, five phases', () => {
+  for (const s of NEW) {
+    assert.deepEqual(validateScene(s), [], s.id);
+    assert.equal(s.review.status, 'draft', s.id);
+    assert.equal(s.media.provider, 'script', s.id);
+    assert.ok(s.accent, `${s.id} declares its main accent`);
+    assert.equal(INDEX.scenes.find((x) => x.id === s.id).status, 'available');
+    assert.ok(s.characters.length >= 2 && new Set(s.cues.map((c) => c.speaker)).size >= 2, s.id);
+    assert.ok(s.characters.every((c) => c.voice.age === 'adult'), `${s.id}: adults only (recordable later)`);
+    assert.ok(s.understand.exercises.length >= 6 && s.repeat.cues.length >= 4 && s.speak.rubric.length >= 4 && s.remember.exercises.length >= 4, s.id);
+  }
+  const accents = (id) => NEW.find((s) => s.id === id).characters.map((c) => c.voice.accent);
+  assert.deepEqual([...new Set(accents('airport-a1'))], ['en-US'], 'A1: American English only');
+  assert.ok(accents('hotel-a2').includes('en-GB') && accents('hotel-a2').includes('en-US'), 'A2: a British receptionist and an American guest');
+  assert.ok(accents('pharmacy-a2').includes('en-GB') && accents('pharmacy-a2').includes('en-US'), 'A2: American English with a British character');
+});
+
+test('exercises assess what is heard: every gap answer appears in the text of its line; detail questions point to their line', async () => {
+  const { answersMatch, tokenize } = await import('../../app/core/scoring.js');
+  for (const s of NEW) {
+    for (const ex of s.understand.exercises) {
+      if (ex.kind !== 'gist') { assert.ok(ex.cue, `${s.id}/${ex.id} points to the line where the answer is heard`); }
+      if (ex.type === 'gap') {
+        const heard = tokenize(s.cues.find((c) => c.id === ex.cue).text).join(' ');
+        assert.ok(ex.accept.some((a) => ` ${heard} `.includes(` ${tokenize(a).join(' ')} `)), `${s.id}/${ex.id}: answer heard in ${ex.cue}`);
+      }
+    }
+    for (const ex of s.remember.exercises.filter((e) => e.type === 'dictation')) {
+      assert.ok(answersMatch(ex.audio, ex.accept), `${s.id}/${ex.id}: the dictated text is accepted`);
+    }
+  }
+});
+
+test('hotel-a2: the UK first floor = US second floor equivalence is said in the dialogue BEFORE it is assessed', () => {
+  const s = NEW.find((x) => x.id === 'hotel-a2');
+  const u3 = s.understand.exercises.find((e) => e.id === 'u3');
+  const line = s.cues.find((c) => c.id === u3.cue);
+  assert.match(line.text, /In America, you'd call it the second floor/);
+  const first = s.cues.findIndex((c) => /first floor is one floor up/.test(c.text));
+  assert.ok(first >= 0 && first < s.cues.indexOf(line), 'the explanation comes first');
+  assert.deepEqual(u3.accept.slice(0, 1), ['second']);
+});
+
+test('pharmacy-a2: no doses, quantities or frequencies of medicines; general safety instructions; paracetamol / acetaminophen', () => {
+  const s = NEW.find((x) => x.id === 'pharmacy-a2');
+  const all = JSON.stringify(s).toLowerCase();
+  for (const bad of [/every \w+ hours/, /\d+\s?mg\b/, /times a day/, /no more than/, /tablets? a day/, /\bdose\b/, /teaspoon/]) {
+    assert.ok(!bad.test(all), `no dosing language: ${bad}`);
+  }
+  const text = s.cues.map((c) => c.text).join(' ');
+  assert.match(text, /read the label/);
+  assert.match(text, /follow the directions on the box/);
+  assert.match(text, /any other medicine/);
+  assert.match(text, /see a doctor/);
+  assert.match(text, /paracetamol/);
+  assert.match(text, /acetaminophen/);
+  assert.match(s.goal.en, /not medical advice/);
+});
+
+test('new scenes: complementary expressions are explained but never become review cards', () => {
+  for (const s of NEW) {
+    const extra = s.expressions.filter((x) => !s.remember.items.includes(x.id));
+    assert.ok(extra.length >= 1, s.id);
+    assert.equal(s.remember.items.length, 8, s.id);
+  }
+});
+

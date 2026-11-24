@@ -5,7 +5,7 @@ Principio: cada etapa entrega funciones reales y probadas. Se reutiliza el motor
 | Etapa | Contenido | Estado |
 |---|---|---|
 | 1 | Perfiles locales, cuentas opcionales (Supabase Auth + PostgreSQL + RLS), migración voluntaria, sincronización | **Implementada** (pendiente de activar en un proyecto real) |
-| 2 | Cinema English | **En desarrollo** (`feat/efl-cinema-english`, local): motor, reproductor, varias voces y escena piloto en modo guion (revisión pedagógica completa; falta la comprobación de escucha del autor). Vídeo real: producción propia aprobada, pendiente de grabación |
+| 2 | Cinema English | **En desarrollo** (`feat/efl-cinema-english`, local): motor, reproductor, varias voces, selector de acento de práctica y 4 escenas en modo guion: restaurant-a1 (revisión pedagógica completa; falta la comprobación de escucha del autor), airport-a1, hotel-a2 y pharmacy-a2 (borradores con revisión asistida). Vídeo real: producción propia aprobada, pendiente de grabación |
 | 3 | Professional English + biblioteca de vocabulario | Diseñada |
 | 4 | Speaking interactivo ampliado, adaptación y tutor IA opcional | Diseñada |
 | 5 | Ampliación de contenidos por lotes revisados | Proceso definido |

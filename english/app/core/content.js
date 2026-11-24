@@ -232,6 +232,11 @@ export function validateScene(scene, { vocabIds = null } = {}) {
   if (!scene.review || !SCENE_REVIEW.includes(scene.review.status)) { errors.push(`${w}: review.status must be ${SCENE_REVIEW.join('|')}`); }
   if (scene.review && scene.review.status === 'reviewed' && (!isStr(scene.review.reviewer) || !isDate(scene.review.date))) { errors.push(`${w}: a reviewed scene needs reviewer and date`); }
 
+  /* main accent of the scene (A1–C1 progression: en-US in A1–A2, en-GB
+     from B1). Optional for scenes written before the decision. */
+  if (scene.accent !== undefined && !ACCENTS.includes(scene.accent)) { errors.push(`${w}: accent must be one of ${ACCENTS.join(', ')}`); }
+  if (scene.accentNote !== undefined && (!scene.accentNote || !isStr(scene.accentNote.en) || !isStr(scene.accentNote.es))) { errors.push(`${w}: accentNote needs {en, es}`); }
+
   /* media + licence */
   const m = scene.media;
   if (!m || !MEDIA_PROVIDERS.includes(m.provider)) {
@@ -359,6 +364,8 @@ export function validateCinemaIndex(index, availableIds = null) {
     if (!SCENE_STATUS.includes(s.status)) { errors.push(`${w}: status must be available|planned`); }
     if (availableIds && s.status === 'available' && !availableIds.has(s.id)) { errors.push(`${w}: marked available but no validated scene file`); }
     if (availableIds && s.status !== 'available' && availableIds.has(s.id)) { errors.push(`${w}: scene file exists but marked planned`); }
+    if (s.accent !== undefined && !ACCENTS.includes(s.accent)) { errors.push(`${w}: accent must be one of ${ACCENTS.join(', ')}`); }
+    if (s.introduces !== undefined && !ACCENTS.includes(s.introduces)) { errors.push(`${w}: introduces must be one of ${ACCENTS.join(', ')}`); }
   });
   return errors;
 }

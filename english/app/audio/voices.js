@@ -46,8 +46,13 @@ export function inferVoiceProfile(voice) {
    set of voices always gives the same cast, whatever order the browser
    lists them in. characters: [{ name, voice:{ gender, age, accent, pitch? } }]
    voices: [{ name, lang, voiceURI }] (English voices only).
+   sceneAccent: the scene's main accent, used for characters that declare
+   none and preferred before "any English voice" (en-GB from B1).
+   practiceAccent: session-only choice of the learner ("practise with
+   another accent"): replaces every character's accent, keeps their gender
+   wishes so voices stay distinct. It never touches progress or scores.
    Returns { cast: Map(name -> entry), quality, voiceCount }. */
-export function castVoices(characters, voices, { singleVoice = false, preferredURI = null } = {}) {
+export function castVoices(characters, voices, { singleVoice = false, preferredURI = null, sceneAccent = null, practiceAccent = null } = {}) {
   const list = [...(voices || [])].filter((v) => v && v.voiceURI)
     .sort((a, b) => String(a.name).localeCompare(String(b.name)) || String(a.voiceURI).localeCompare(String(b.voiceURI)));
   const cast = new Map();
@@ -61,15 +66,18 @@ export function castVoices(characters, voices, { singleVoice = false, preferredU
   const accentOk = (v, accent) => !accent || normLang(v.lang) === normLang(accent);
   const english = (v) => /^en(-|$)/.test(normLang(v.lang));
 
+  const accentOf = (c) => practiceAccent || (c.voice && c.voice.accent) || sceneAccent || null;
   const pick = (c) => {
     const want = c.voice || {};
+    const accent = accentOf(c);
     const g = want.gender === 'male' || want.gender === 'female' ? want.gender : null;
     const free = list.filter((v) => !used.has(v.voiceURI));
     const genderOk = (v) => !g || profiles.get(v.voiceURI).gender === g;
     const tiers = [
-      (v) => accentOk(v, want.accent) && genderOk(v),
+      (v) => accentOk(v, accent) && genderOk(v),
       (v) => english(v) && genderOk(v),
-      (v) => accentOk(v, want.accent),
+      (v) => accentOk(v, accent),
+      (v) => accentOk(v, sceneAccent),
       () => true
     ];
     /* the voice chosen in Settings goes to the first character with no
@@ -81,12 +89,12 @@ export function castVoices(characters, voices, { singleVoice = false, preferredU
     }
     /* every voice is taken: reuse the least used one matching the wish */
     const reuse = [...list].sort((a, b) => (used.get(a.voiceURI) || 0) - (used.get(b.voiceURI) || 0));
-    return reuse.find((v) => genderOk(v) && accentOk(v, want.accent)) || reuse.find(genderOk) || reuse[0];
+    return reuse.find((v) => genderOk(v) && accentOk(v, accent)) || reuse.find(genderOk) || reuse[0];
   };
 
   for (const c of characters) {
     const want = c.voice || {};
-    const v = singleVoice ? (preferred || list.find((x) => accentOk(x, 'en-US')) || list[0]) : pick(c);
+    const v = singleVoice ? (preferred || list.find((x) => accentOk(x, practiceAccent || sceneAccent || 'en-US')) || list[0]) : pick(c);
     const n = used.get(v.voiceURI) || 0;
     used.set(v.voiceURI, n + 1);
     const prof = profiles.get(v.voiceURI);
@@ -102,6 +110,10 @@ export function castVoices(characters, voices, { singleVoice = false, preferredU
       label: `${v.name} · ${v.lang}`,
       /* 'name' = the voice name suggests the wished type; never a guarantee */
       genderMatch: g && prof.gender === g ? 'name' : 'unknown',
+      /* the accent asked for and whether the voice's language tag matches it
+         (a tag, never a guarantee of pronunciation) */
+      accent: accentOf(c),
+      accentMatch: !accentOf(c) || normLang(v.lang) === normLang(accentOf(c)),
       approx: child ? 'child-pitch' : (n > 0 && !singleVoice ? 'shared-pitch' : null),
       shared: n > 0 || singleVoice
     });

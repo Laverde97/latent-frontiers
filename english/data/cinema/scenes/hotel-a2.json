@@ -1,0 +1,97 @@
+{
+  "id": "hotel-a2",
+  "title": "Checking in at a hotel in London",
+  "level": "A2",
+  "topic": "hotel",
+  "minutes": 25,
+  "register": "neutral",
+  "accent": "en-US",
+  "accentNote": {
+    "en": "Introduction to British English: Emma, the receptionist, speaks British English; Mark, the guest, speaks American English.",
+    "es": "Introducción al inglés británico: Emma, la recepcionista, habla inglés británico; Mark, el huésped, habla inglés estadounidense."
+  },
+  "goal": {
+    "en": "Check in at a hotel, understand British words for floors, the lift and times, and ask politely to change rooms.",
+    "es": "Registrarte en un hotel, entender palabras británicas para los pisos, el ascensor y los horarios, y pedir con cortesía un cambio de habitación."
+  },
+  "media": {
+    "provider": "script",
+    "illustration": "cinema/img/hotel-a2.svg",
+    "illustrationAlt": {
+      "en": "Illustration: a hotel reception desk with a receptionist, a guest with a suitcase and a sign pointing to the lift.",
+      "es": "Ilustración: la recepción de un hotel con una recepcionista, un huésped con una maleta y un letrero que señala el ascensor."
+    }
+  },
+  "characters": [
+    {"name": "Emma", "role": {"en": "The hotel receptionist (British English).", "es": "La recepcionista del hotel (inglés británico)."}, "voice": {"gender": "female", "age": "adult", "accent": "en-GB"}},
+    {"name": "Mark", "role": {"en": "A guest from the United States (American English).", "es": "Un huésped de Estados Unidos (inglés estadounidense)."}, "voice": {"gender": "male", "age": "adult", "accent": "en-US"}}
+  ],
+  "cues": [
+    {"id": "c1", "start": 0.0, "end": 3.7, "speaker": "Emma", "text": "Good afternoon. Have you got a booking?", "es": "Buenas tardes. ¿Tiene una reserva?"},
+    {"id": "c2", "start": 3.9, "end": 8.0, "speaker": "Mark", "text": "Hi, yes. I have a reservation. Mark Taylor.", "es": "Hola, sí. Tengo una reserva. Mark Taylor."},
+    {"id": "c3", "start": 8.2, "end": 10.8, "speaker": "Emma", "text": "Lovely. Yes, two nights.", "es": "Perfecto. Sí, dos noches."},
+    {"id": "c4", "start": 11.0, "end": 15.4, "speaker": "Emma", "text": "Your room is on the first floor, room 112.", "es": "Su habitación está en la primera planta, la 112."},
+    {"id": "c5", "start": 15.6, "end": 19.3, "speaker": "Mark", "text": "The first floor? So it's right here?", "es": "¿La primera planta? ¿Entonces está aquí mismo?"},
+    {"id": "c6", "start": 19.5, "end": 26.1, "speaker": "Emma", "text": "No, this is the ground floor. In Britain, the first floor is one floor up.", "es": "No, esta es la planta baja. En Gran Bretaña, la primera planta está un piso más arriba."},
+    {"id": "c7", "start": 26.3, "end": 30.4, "speaker": "Emma", "text": "In America, you'd call it the second floor.", "es": "En Estados Unidos lo llamaría el segundo piso."},
+    {"id": "c8", "start": 30.6, "end": 34.0, "speaker": "Mark", "text": "Oh, I see. Where's the elevator?", "es": "Ah, ya entiendo. ¿Dónde está el ascensor?"},
+    {"id": "c9", "start": 34.2, "end": 38.3, "speaker": "Emma", "text": "The lift is just there, on your left.", "es": "El ascensor está justo ahí, a su izquierda."},
+    {"id": "c10", "start": 38.5, "end": 41.9, "speaker": "Emma", "text": "Breakfast is from seven till ten.", "es": "El desayuno es de siete a diez."},
+    {"id": "c11", "start": 42.1, "end": 46.5, "speaker": "Mark", "text": "Great. Is the room quiet? I'm a light sleeper.", "es": "Perfecto. ¿La habitación es tranquila? Tengo el sueño ligero."},
+    {"id": "c12", "start": 46.7, "end": 51.9, "speaker": "Emma", "text": "Hmm, it faces the main road. I can't promise it's quiet.", "es": "Mmm, da a la calle principal. No le puedo prometer que sea tranquila."},
+    {"id": "c13", "start": 52.1, "end": 55.1, "speaker": "Mark", "text": "Could I change rooms, please?", "es": "¿Podría cambiar de habitación, por favor?"},
+    {"id": "c14", "start": 55.3, "end": 60.5, "speaker": "Emma", "text": "Of course. Room 305 is at the back. It's much quieter.", "es": "Por supuesto. La 305 da a la parte de atrás. Es mucho más tranquila."},
+    {"id": "c15", "start": 60.7, "end": 63.3, "speaker": "Mark", "text": "Perfect. Thanks so much!", "es": "¡Perfecto! ¡Muchas gracias!"},
+    {"id": "c16", "start": 63.5, "end": 66.1, "speaker": "Emma", "text": "Cheers. Enjoy your stay!", "es": "Gracias. ¡Que disfrute su estancia!"}
+  ],
+  "expressions": [
+    {"id": "have-you-got", "text": "Have you got a booking", "cue": "c1", "register": "neutral", "meaning": {"en": "British for 'Do you have a reservation?'.", "es": "Forma británica de «¿Tiene una reserva?»."}, "note": {"en": "UK: 'Have you got…?' and 'booking'. US: 'Do you have…?' and 'reservation'. Mark answers in American English.", "es": "Reino Unido: «Have you got…?» y «booking». EE. UU.: «Do you have…?» y «reservation». Mark responde en inglés estadounidense."}},
+    {"id": "first-floor", "text": "the first floor is one floor up", "cue": "c6", "register": "neutral", "meaning": {"en": "In Britain the first floor is one floor above the street.", "es": "En Gran Bretaña, la «first floor» está un piso por encima de la calle."}, "note": {"en": "UK first floor = US second floor. Emma explains it in the next line.", "es": "«First floor» británica = «second floor» estadounidense. Emma lo explica en la frase siguiente."}},
+    {"id": "ground-floor", "text": "ground floor", "cue": "c6", "register": "neutral", "meaning": {"en": "British: the floor at street level (US: first floor).", "es": "Británico: la planta baja, a nivel de la calle (en EE. UU., «first floor»)."}},
+    {"id": "lift", "text": "lift", "cue": "c9", "register": "neutral", "meaning": {"en": "British for 'elevator'.", "es": "Británico de «elevator»: el ascensor."}, "note": {"en": "Mark says 'elevator' (US); Emma says 'lift' (UK).", "es": "Mark dice «elevator» (EE. UU.); Emma dice «lift» (Reino Unido)."}},
+    {"id": "till", "text": "till", "cue": "c10", "register": "informal", "meaning": {"en": "Until.", "es": "Hasta («until»)."}},
+    {"id": "light-sleeper", "text": "I'm a light sleeper", "cue": "c11", "register": "neutral", "meaning": {"en": "Noise wakes me up easily.", "es": "Tengo el sueño ligero: el ruido me despierta fácilmente."}},
+    {"id": "change-rooms", "text": "Could I change rooms", "cue": "c13", "register": "neutral", "meaning": {"en": "A polite request for a different room.", "es": "Petición cortés para cambiar de habitación."}},
+    {"id": "cheers", "text": "Cheers", "cue": "c16", "register": "informal", "meaning": {"en": "British informal 'thanks' (also 'goodbye').", "es": "En el Reino Unido, «gracias» informal (también «adiós»)."}, "note": {"en": "In the US, 'Cheers!' is mostly said when people raise their glasses.", "es": "En EE. UU., «Cheers!» se dice sobre todo al brindar."}},
+    {"id": "cant-promise", "text": "I can't promise", "cue": "c12", "register": "neutral", "meaning": {"en": "I'm not sure; I can't say yes for certain.", "es": "No puedo asegurarlo."}, "note": {"en": "Pronunciation: in standard British English 'can't' is /kɑːnt/ (long 'ah'); in American English /kænt/. The voice in your browser may not show this difference.", "es": "Pronunciación: en el británico estándar «can't» es /kɑːnt/ (a larga); en el estadounidense, /kænt/. La voz de tu navegador puede no mostrar esta diferencia."}},
+    {"id": "enjoy-your-stay", "text": "Enjoy your stay", "cue": "c16", "register": "neutral", "meaning": {"en": "Said to hotel guests: have a good time here.", "es": "Se dice a los huéspedes: «que disfrute su estancia»."}}
+  ],
+  "understand": {
+    "intro": {"en": "Watch the scene once without subtitles. Then answer. You can listen to each line again.", "es": "Mira la escena una vez sin subtítulos. Después responde. Puedes volver a escuchar cada frase."},
+    "exercises": [
+      {"id": "u1", "type": "mcq", "kind": "gist", "prompt": "What happens in the scene?", "options": ["A guest checks in and moves to a quieter room", "A guest complains about breakfast", "A guest checks out and pays"], "answer": 0},
+      {"id": "u2", "type": "mcq", "kind": "detail", "cue": "c3", "prompt": "How many nights is the booking for?", "options": ["One", "Two", "Three"], "answer": 1},
+      {"id": "u3", "type": "gap", "kind": "detail", "cue": "c7", "prompt": "Listen to lines 6 and 7. Emma explains: in America, the British 'first floor' is the ___ floor.", "accept": ["second", "2nd"]},
+      {"id": "u4", "type": "mcq", "kind": "detail", "cue": "c9", "prompt": "Where is the lift?", "options": ["On the left", "On the right", "Next to the restaurant"], "answer": 0},
+      {"id": "u5", "type": "mcq", "kind": "detail", "cue": "c10", "prompt": "'Breakfast is from seven till ten.' When is breakfast?", "options": ["From seven until ten", "From six until nine", "From seven until eleven"], "answer": 0, "explanation": {"en": "'Till' means 'until'.", "es": "«Till» significa «until» (hasta)."}},
+      {"id": "u6", "type": "mcq", "kind": "intention", "cue": "c12", "prompt": "Why does Mark ask to change rooms?", "options": ["The room faces the main road and he wants a quiet room", "The room is too small", "He wants a room on the ground floor"], "answer": 0}
+    ]
+  },
+  "repeat": {"intro": {"en": "Listen to each line, then say it with the same rhythm. Record yourself and compare.", "es": "Escucha cada frase y repítela con el mismo ritmo. Grábate y compara."}, "cues": ["c2", "c8", "c11", "c13"]},
+  "speak": {
+    "challenge": {"prompt": "You arrive at a hotel. Say you have a reservation and give your name, ask where the lift (elevator) is and when breakfast is, and politely ask to change rooms because your room is noisy.", "promptEs": "Llegas a un hotel. Di que tienes una reserva y tu nombre, pregunta dónde está el ascensor y a qué hora es el desayuno, y pide con cortesía cambiar de habitación porque la tuya es ruidosa.", "seconds": [30, 60], "prepare": ["I have a reservation. My name is …", "Where's the lift / the elevator?", "What time is breakfast?", "Could I change rooms, please? My room is very noisy."], "model": "Good evening. I have a reservation. My name is Ana López. Where's the lift, please? And what time is breakfast? Oh, and could I change rooms, please? My room faces the road and it's very noisy. Thank you so much!"},
+    "rubric": [
+      {"id": "task", "label": {"en": "I gave my name, asked about the lift and breakfast, and asked to change rooms.", "es": "Di mi nombre, pregunté por el ascensor y el desayuno, y pedí cambiar de habitación."}},
+      {"id": "polite", "label": {"en": "I used polite forms ('please', 'Could I…?', 'thank you').", "es": "Usé formas corteses («please», «Could I…?», «thank you»)."}},
+      {"id": "fluency", "label": {"en": "I spoke without long pauses (short pauses are fine).", "es": "Hablé sin pausas largas (las pausas cortas están bien)."}},
+      {"id": "clarity", "label": {"en": "A receptionist could understand me the first time ('lift' or 'elevator' are both fine).", "es": "Una recepcionista me entendería a la primera («lift» o «elevator» valen las dos)."}}
+    ]
+  },
+  "remember": {
+    "intro": {"en": "These expressions go to your spaced-repetition review.", "es": "Estas expresiones pasan a tu repaso espaciado."},
+    "items": ["have-you-got", "first-floor", "ground-floor", "lift", "till", "light-sleeper", "change-rooms", "cheers"],
+    "exercises": [
+      {"id": "r1", "type": "gap", "expr": "lift", "prompt": "British English: the ___ is on your left. (American English: the elevator)", "accept": ["lift"]},
+      {"id": "r2", "type": "mcq", "expr": "till", "prompt": "'Breakfast is from seven till ten.' Here 'till' means:", "options": ["until", "after", "before"], "answer": 0},
+      {"id": "r3", "type": "order", "expr": "change-rooms", "prompt": "Build the polite question.", "words": ["change", "Could", "rooms,", "I", "please?"], "accept": ["Could I change rooms, please?"]},
+      {"id": "r4", "type": "dictation", "expr": "ground-floor", "audio": "No, this is the ground floor.", "accept": ["no, this is the ground floor", "no this is the ground floor"], "nearMiss": [{"answers": ["no, this is the first floor", "no this is the first floor"], "feedback": {"en": "Listen again: Emma says 'ground floor', the floor at street level.", "es": "Escucha otra vez: Emma dice «ground floor», la planta a nivel de la calle."}}]}
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "author": "AI-assisted draft for Latent Frontiers",
+    "date": "2026-11-24",
+    "reviewer": null,
+    "checks": "schema, answer keys, references and 'answer is heard in its line' validated automatically; pedagogical review pending"
+  }
+}

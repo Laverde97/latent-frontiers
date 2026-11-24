@@ -105,6 +105,17 @@ english/
 - **Licencias:** `validateScene` exige, para todo proveedor que no sea `script`, `license {type, holder, url https, verifiedAt}` y `allowsSegments`, rechaza proveedores no listados y rutas `src` externas o con `..`. No se descargan ni recortan películas comerciales.
 - **Pendiente de contenido:** la reproducción de vídeos reales está implementada y probada con un fixture técnico generado en la prueba (un tono WAV, sin contenido didáctico, nunca publicado), pero **no hay todavía ningún vídeo propio o con licencia verificada**: todas las escenas publicadas están en modo guion.
 
+### Acento de escena y «Practicar con otro acento»
+
+- **Acentos en `castVoices`:**
+  - `sceneAccent`: el acento de la escena (`scene.accent`) es la reserva de los personajes sin acento, y sus voces se prefieren antes que cualquier otra voz en inglés (en-GB desde B1);
+  - `practiceAccent`: la elección del estudiante sustituye el acento de todos los personajes y mantiene sus preferencias de género, así que las voces siguen diferenciadas;
+  - cada entrada indica `accent` y `accentMatch`, que dice si la etiqueta de idioma de la voz coincide; nunca garantiza la pronunciación.
+- **Selector** (`ui/components/video.js`, panel de reparto):
+  - estado solo de sesión, por escena (`practiceAccents`), que se pierde al recargar;
+  - no escribe en el almacén: los ejercicios, la puntuación y el progreso no cambian;
+  - solo ofrece los acentos con al menos una voz en el navegador.
+
 ### Varias voces en un diálogo
 
 - **Reparto** (`audio/voices.js`, lógica pura): `castVoices(characters, voices)` asigna a cada personaje una voz en inglés del navegador.

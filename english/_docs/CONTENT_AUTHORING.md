@@ -96,6 +96,9 @@ El `accept` de una expresión se usa en el **dictado** del repaso espaciado. Sol
 | C1 | británicos e internacionales | variados, habla espontánea |
 
 - **Declaración:** cada escena nueva declara `accent` (acento principal) y cada personaje `voice.accent`.
+  - Si la escena introduce otro acento (A2), añade `accentNote {en, es}`, que se muestra en la ficha.
+  - En `data/cinema/index.json`, `accent` y, opcionalmente, `introduces` (por ejemplo `"en-GB"`) se muestran en la lista.
+  - El validador comprueba que todos estén en `ACCENTS`.
 - **Desde B1,** el reparto prioriza voces en-GB del navegador cuando existen, sin garantizar la pronunciación.
 - **Grabaciones reales,** con hablantes del acento declarado.
 - **Velocidad:**
