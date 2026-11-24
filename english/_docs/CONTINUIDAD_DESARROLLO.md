@@ -316,3 +316,24 @@ Restricciones permanentes:
   - Es un coste del entorno, no de la aplicación.
   - Para repetir muchas veces, conviene declarar la prueba en un bucle dentro de un mismo worker, o tener el repositorio en el sistema de archivos de Linux.
 - **Registros conservados** en `_tests/logs/repeat-tabs-interruptions/`: las 2 ejecuciones completas fallidas, la de 20 repeticiones, el diagnóstico instrumentado (`.jsonl`), las 40 repeticiones con la corrección y el archivo completo.
+
+**Cierre del incidente (2026-11-24):** el E2E completo tras la corrección dio **88/88 en 7,7 min**, con `repeat-tabs` › «interruptions» incluida (registro: `_tests/logs/repeat-tabs-interruptions/2026-11-24-full-e2e-after-fix.log`). **Incidente cerrado.** Al terminar no quedaban procesos de prueba; las vistas previas 8765 y 8766 siguen activas.
+
+## 11. Restaurant A1: decisiones del autor aplicadas (2026-11-24)
+
+- **c3:** «Of course. Here's your menu.» / «Claro, aquí tiene la carta.».
+- **Dictado r4:**
+  - «that's», «that’s» y «that is» son válidas;
+  - «thats» sigue siendo incorrecta, pero muestra una explicación breve del apóstrofo (campo `nearMiss`, por ejercicio, con la función pura `nearMissFeedback` en `scoring.js`);
+  - la normalización global de respuestas no cambia.
+- **Validador:** `nearMiss` solo en `gap` y `dictation`, con `feedback.en`, y sin contradecir `accept`.
+- **Pruebas:**
+  - unitarias 91/91 (2 nuevas) y base de datos 18/18;
+  - `cinema.spec.js` 13/13 (1 nueva: «thats» → explicación en inglés y español, intento fallido; «that's» → correcto en el segundo intento);
+  - no se relanzó la batería completa.
+- **Pendiente del autor en la revisión de Restaurant A1:**
+  - bill o check;
+  - «Here you are»;
+  - escucha con voces reales en :8766;
+  - confirmación final (`review.status` sigue en `draft`).
+- **Propuesta de vídeos reales autorizados:** `_docs/PROPUESTA_VIDEOS_REALES.md` (pendiente de decisión del autor).

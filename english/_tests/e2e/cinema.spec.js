@@ -226,6 +226,30 @@ test('English interface: every phase translated (no missing keys), no "null"/"un
   expect(errors).toEqual([]);
 });
 
+test('Remember dictation r4: "thats" without the apostrophe is not accepted but explained (EN + ES); then "that\'s" is correct on the 2nd try', async ({ page }) => {
+  const errors = trackErrors(page);
+  await page.addInitScript(FAKE_TTS);
+  await openLab(page, '?view=cinema&id=restaurant-a1');
+  await page.locator('.efl-stepper [data-step="remember"]').click();
+  const ex = page.locator('[data-ex="cin-r4"]');
+  await expect(ex).toBeVisible();
+  const input = ex.locator('input.efl-input');
+  await input.fill('No thats all thank you');
+  await ex.locator('.efl-check').click();
+  const fb = ex.locator('.efl-feedback');
+  await expect(fb.locator('.efl-warn')).toBeVisible();                          /* still wrong: try again */
+  await expect(fb.locator('[data-testid="ex-near-miss"] [lang="en"]')).toHaveText(/apostrophe: that's = that is/);
+  await expect(fb.locator('[data-testid="ex-near-miss"] [lang="es"]')).toContainText('apóstrofo');
+  await expect(ex).not.toHaveClass(/is-correct|is-wrong/);
+  await input.fill("No, that's all, thank you");
+  await ex.locator('.efl-check').click();
+  await expect(fb.locator('.efl-ok')).toHaveText(/segundo intento|second try/);
+  await expect(ex).toHaveClass(/is-correct/);
+  await expect(fb.locator('[data-testid="ex-near-miss"]')).toHaveCount(0);
+  await axe(page);
+  expect(errors).toEqual([]);
+});
+
 test('HTML5 video player (technical fixture): WebVTT tracks EN/ES, line navigation stops at the end of the line, speed, captions, transcript', async ({ page }) => {
   const errors = trackErrors(page);
   await page.addInitScript(FAKE_TTS);

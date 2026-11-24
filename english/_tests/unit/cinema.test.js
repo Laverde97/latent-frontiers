@@ -231,3 +231,32 @@ test('characters and voices: every speaker is cast; unknown speakers, bad voice 
   s4.cues[0].audio = 'https://cdn.example.com/c1.mp3';
   assert.ok(validateScene(s4).some((e) => /audio must be a relative path/.test(e)));
 });
+
+test('Restaurant A1 review: c3 uses the contracted form; r4 explains the missing apostrophe without accepting it (no global normalisation change)', async () => {
+  const { answersMatch, nearMissFeedback } = await import('../../app/core/scoring.js');
+  const c3 = SCENE.cues.find((c) => c.id === 'c3');
+  assert.equal(c3.text, "Of course. Here's your menu.");
+  assert.equal(c3.es, 'Claro, aquí tiene la carta.');
+  const r4 = SCENE.remember.exercises.find((e) => e.id === 'r4');
+  for (const ok of ["No, that's all, thank you.", 'No that is all thank you', 'No, that’s all, thank you']) {
+    assert.ok(answersMatch(ok, r4.accept), ok);
+    assert.equal(nearMissFeedback(ok, r4.nearMiss), null, ok);
+  }
+  for (const near of ['No thats all thank you', 'no, thats all, thank you.']) {
+    assert.equal(answersMatch(near, r4.accept), false, `${near} must stay wrong`);
+    assert.match(nearMissFeedback(near, r4.nearMiss).en, /apostrophe/);
+  }
+  assert.equal(nearMissFeedback('something else', r4.nearMiss), null);
+  /* globally, "thats" is still not "that's" */
+  assert.equal(answersMatch('thats', ["that's"]), false);
+});
+
+test('nearMiss validation: only gap/dictation, needs feedback.en, never contradicts accept', () => {
+  const bad = (patch) => { const s = clone(SCENE); Object.assign(s.remember.exercises.find((e) => e.id === 'r4'), patch); return validateScene(s); };
+  assert.ok(bad({ nearMiss: [{ answers: ["no, that's all, thank you"], feedback: { en: 'x' } }] }).some((e) => /contradiction/.test(e)));
+  assert.ok(bad({ nearMiss: [{ answers: ['no thats all'], feedback: { es: 'x' } }] }).some((e) => /feedback\.en/.test(e)));
+  assert.ok(bad({ nearMiss: [] }).some((e) => /non-empty/.test(e)));
+  const s = clone(SCENE);
+  s.remember.exercises.find((e) => e.id === 'r2').nearMiss = [{ answers: ['x'], feedback: { en: 'x' } }];
+  assert.ok(validateScene(s).some((e) => /only for gap\/dictation/.test(e)));
+});

@@ -46,6 +46,22 @@ Leyenda: ✅ cumple · ⚠️ propuesta que requiere decisión del autor · ❌ 
 | Velocidad | ✅ | 0.8× sugerida para A1 (ajustable de 0.6× a 1.2×). |
 | Prueba con voces reales del navegador | ⏳ | Pendiente de que el autor escuche la escena en su navegador (puerto 8766). Las pruebas automáticas usan voces simuladas. |
 
+## 4 bis. Segunda pasada (2026-11-24)
+
+| Criterio | Resultado | Observación |
+|---|---|---|
+| Naturalidad de c3 | ✅ | **Aprobado por el autor el 2026-11-24 y aplicado:** «Of course. Here's your menu.» / «Claro, aquí tiene la carta.». La forma contraída es la que dirá una persona real si la escena se graba. |
+| Petición de la ventana (c2) | ✅ | «Of course» la responde implícitamente; para A1 no hace falta más. |
+| Pregunta u4 («What does he want to know?») | ✅ | Usa el pronombre del personaje declarado (camarero), coherente con el reparto. |
+| Dictado r4 | ✅ | **Decisión del autor (2026-11-24):** «that's» y «that is» (también «that’s») son válidas. «thats» **no se acepta**, pero recibe una explicación breve del apóstrofo (campo `nearMiss` del ejercicio, en inglés y español). El intento cuenta como fallido y se puede volver a intentar. La normalización global de respuestas no cambia. |
+| Escena lista para grabar | ✅ | 14 intervenciones, 2 personajes, unos 50 s y un lugar fácil de recrear. Es la candidata para el primer vídeo propio (ver `../PROPUESTA_VIDEOS_REALES.md`). |
+
+**Cambios preparados por si eliges «check»** (opción (a); se aplican solo con tu confirmación):
+- c11: «Excuse me. Can I have the check, please?»;
+- expresión `the-bill`: texto «Can I have the check»; nota EN «In the UK people say 'the bill'.» y ES «En el Reino Unido se dice «the bill».»;
+- r2, opción 0: «Can I have the check, please?»;
+- reto oral: frase de preparación 4 y modelo con «check»; el enunciado en español no cambia («la cuenta»).
+
 ## 5. Decisiones pendientes del autor
 
 1. «bill» o «check» (y la variedad del inglés de la escena).

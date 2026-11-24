@@ -43,6 +43,16 @@ export function answersMatch(given, accepted) {
   return accepted.some((a) => expandContractions(normalize(a)) === g);
 }
 
+/* A known WRONG answer of one exercise with its own explanation (e.g.
+   "thats" without the apostrophe). Still wrong: it only adds feedback.
+   Per exercise, so the global normalisation above stays unchanged.
+   nearMiss: [{ answers: [...], feedback: { en, es? } }] → feedback | null */
+export function nearMissFeedback(given, nearMiss) {
+  if (!Array.isArray(nearMiss)) { return null; }
+  const hit = nearMiss.find((nm) => Array.isArray(nm.answers) && answersMatch(given, nm.answers));
+  return hit ? hit.feedback : null;
+}
+
 export function tokenize(s) {
   return expandContractions(normalize(s)).split(' ').filter(Boolean);
 }

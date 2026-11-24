@@ -87,6 +87,12 @@ Esta entrega usa la síntesis de voz del navegador (`speechSynthesis`), así que
 - **Voces pregrabadas:** el personaje declara `recorded: { license: {type, holder, url https, verifiedAt} }` y cada frase grabada lleva `cue.audio` (ruta relativa, por ejemplo `cinema/audio/<escena>/<cue>.webm`). El validador exige la licencia y que exista el archivo. Las frases sin `audio` usan la voz sintética del personaje. Solo se admiten grabaciones propias o con permiso de uso verificado; los acentos se declaran por personaje (`accent`).
 - Las revisiones pedagógicas se documentan en `_docs/reviews/<id>.md`.
 
+- **Respuestas casi correctas con explicación** (`nearMiss`, solo en `gap` y `dictation`): `"nearMiss": [{ "answers": ["no thats all thank you"], "feedback": { "en": "…", "es": "…" } }]`.
+  - La respuesta sigue siendo **incorrecta** (cuenta como intento), pero el estudiante ve la explicación específica.
+  - Se usa para errores previsibles, como el apóstrofo omitido; no sirve para ampliar lo aceptado.
+  - El validador exige `feedback.en` y rechaza que una respuesta de `nearMiss` coincida con `accept`.
+  - La normalización global de respuestas no se cambia por un caso concreto.
+
 ### Medios y licencias
 
 - **Modo guion** (`provider: "script"`): no hay vídeo. La escena se reproduce con TTS frase a frase, con `illustration` (SVG dentro de `data/`) e `illustrationAlt {en, es}`. Es el modo de todas las escenas actuales.

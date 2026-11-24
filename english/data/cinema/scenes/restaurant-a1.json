@@ -26,7 +26,7 @@
   "cues": [
     { "id": "c1", "start": 0.0, "end": 3.2, "speaker": "Waiter", "text": "Good evening! A table for one?", "es": "¡Buenas noches! ¿Una mesa para una persona?" },
     { "id": "c2", "start": 3.4, "end": 6.4, "speaker": "Laura", "text": "Yes, please. Can I sit by the window?", "es": "Sí, por favor. ¿Me puedo sentar junto a la ventana?" },
-    { "id": "c3", "start": 6.6, "end": 9.8, "speaker": "Waiter", "text": "Of course. Here is the menu.", "es": "Claro. Aquí tiene la carta." },
+    { "id": "c3", "start": 6.6, "end": 9.8, "speaker": "Waiter", "text": "Of course. Here's your menu.", "es": "Claro, aquí tiene la carta." },
     { "id": "c4", "start": 10.0, "end": 13.4, "speaker": "Waiter", "text": "Are you ready to order?", "es": "¿Está lista para pedir?" },
     { "id": "c5", "start": 13.6, "end": 17.6, "speaker": "Laura", "text": "Yes. I'd like the chicken salad, please.", "es": "Sí. Quisiera la ensalada de pollo, por favor." },
     { "id": "c6", "start": 17.8, "end": 20.6, "speaker": "Waiter", "text": "And what would you like to drink?", "es": "¿Y qué le gustaría tomar?" },
@@ -87,7 +87,8 @@
       { "id": "r1", "type": "gap", "expr": "id-like", "prompt": "Order politely: I'd ___ the soup, please.", "accept": ["like"] },
       { "id": "r2", "type": "mcq", "expr": "the-bill", "prompt": "You finished your meal and want to pay. You say:", "options": ["Can I have the bill, please?", "Can I have the menu, please?", "Enjoy your meal!"], "answer": 0 },
       { "id": "r3", "type": "order", "expr": "pay-by-card", "prompt": "Build the question.", "words": ["by", "Can", "pay", "I", "card?"], "accept": ["Can I pay by card?"] },
-      { "id": "r4", "type": "dictation", "expr": "thats-all", "audio": "No, that's all, thank you.", "accept": ["no, that's all, thank you", "no that's all thank you", "no, that is all, thank you"] }
+      { "id": "r4", "type": "dictation", "expr": "thats-all", "audio": "No, that's all, thank you.", "accept": ["no, that's all, thank you", "no that's all thank you", "no, that is all, thank you"],
+        "nearMiss": [{ "answers": ["no, thats all, thank you", "no thats all thank you"], "feedback": { "en": "Almost! Write the apostrophe: that's = that is.", "es": "¡Casi! Falta el apóstrofo: that's = that is. Sin él, «thats» no es una palabra en inglés." } }] }
     ]
   },
   "review": {

@@ -11,7 +11,7 @@
 
 import { h, add, clear, announce, nextId, pick, pct } from '../dom.js';
 import { t, getLang } from '../../i18n.js';
-import { answersMatch, compareAttempt } from '../../core/scoring.js';
+import { answersMatch, compareAttempt, nearMissFeedback } from '../../core/scoring.js';
 import { listenButtons } from './audio.js';
 import { speak, ttsSupported } from '../../audio/tts.js';
 
@@ -26,6 +26,14 @@ function explain(ex, ctx) {
   if (ex.explanation) { parts.push(h('p', { class: 'efl-small' }, pick(ex.explanation, 'en'))); }
   if (ex.explanation && ex.explanation.es && ctx.esOn()) { parts.push(h('p', { class: 'efl-es efl-small', lang: 'es' }, ex.explanation.es)); }
   return parts;
+}
+
+/* specific explanation for a known wrong answer (ex.nearMiss) */
+function nearMissNote(feedback, ctx) {
+  if (!feedback || !feedback.en) { return null; }
+  return h('div', { class: 'efl-near-miss', 'data-testid': 'ex-near-miss' },
+    h('p', { class: 'efl-small', lang: 'en' }, feedback.en),
+    feedback.es && ctx.esOn() ? h('p', { class: 'efl-es efl-small', lang: 'es' }, feedback.es) : null);
 }
 
 /* Generic shell: renders an exercise, handles attempts, calls done(). */
@@ -52,7 +60,7 @@ export function renderExercise(ex, ctx, done, { round = 0 } = {}) {
   };
 
   /* returns true when finished */
-  const judge = (correct, correctText) => {
+  const judge = (correct, correctText, near = null) => {
     if (finished) { return; }
     attempts += 1;
     clear(fb);
@@ -61,10 +69,10 @@ export function renderExercise(ex, ctx, done, { round = 0 } = {}) {
       announce(t('ex.correct'));
       finish(true);
     } else if (attempts < maxAttempts) {
-      add(fb, h('p', { class: 'efl-warn' }, '✗ ', t('ex.tryAgain')), ex.hint ? h('p', { class: 'efl-small' }, t('ex.hint'), ' ', pick(ex.hint, 'en')) : null);
+      add(fb, h('p', { class: 'efl-warn' }, '✗ ', t('ex.tryAgain')), nearMissNote(near, ctx), ex.hint ? h('p', { class: 'efl-small' }, t('ex.hint'), ' ', pick(ex.hint, 'en')) : null);
       announce(t('ex.tryAgain'));
     } else {
-      fb.append(h('p', { class: 'efl-bad' }, '✗ ', t('ex.answerWas'), ' ', h('strong', { lang: 'en' }, correctText)), ...explain(ex, ctx));
+      add(fb, h('p', { class: 'efl-bad' }, '✗ ', t('ex.answerWas'), ' ', h('strong', { lang: 'en' }, correctText)), nearMissNote(near, ctx), ...explain(ex, ctx));
       announce(`${t('ex.answerWas')} ${correctText}`);
       finish(false);
     }
@@ -106,7 +114,11 @@ export function renderExercise(ex, ctx, done, { round = 0 } = {}) {
       const id = nextId('in');
       const input = h('input', { id, type: 'text', class: 'efl-input', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', lang: 'en', 'aria-describedby': legendId });
       const check = h('button', { type: 'button', class: 'efl-btn efl-check' }, t('ex.check'));
-      const submit = () => { if (input.value.trim()) { judge(answersMatch(input.value, ex.accept), ex.accept[0]); } };
+      const submit = () => {
+        if (!input.value.trim()) { return; }
+        const ok = answersMatch(input.value, ex.accept);
+        judge(ok, ex.accept[0], ok ? null : nearMissFeedback(input.value, ex.nearMiss));
+      };
       check.addEventListener('click', submit);
       input.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); submit(); } });
       box.append(h('div', { class: 'efl-row' }, h('label', { for: id, class: 'efl-sr' }, t('ex.yourAnswer')), input, check));

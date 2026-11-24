@@ -8,6 +8,7 @@
 
 import { cueErrors } from './cues.js';
 import { ACCENTS } from '../audio/voices.js';
+import { answersMatch } from './scoring.js';
 
 export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 export const STEP_TYPES = ['vocab', 'listening', 'grammar', 'pronunciation', 'speaking', 'interaction', 'reading', 'writing', 'retrieval'];
@@ -42,6 +43,18 @@ function validateExercise(ex, where, errors) {
     if (!Array.isArray(ex.accept) || !ex.accept.length || !ex.accept.every(isStr)) { errors.push(`${where}/${ex.id}: needs accept[]`); }
   }
   if (ex.type === 'dictation' && !isStr(ex.audio)) { errors.push(`${where}/${ex.id}: dictation needs audio text`); }
+  /* nearMiss: known WRONG answers with a specific explanation */
+  if (ex.nearMiss !== undefined) {
+    if (ex.type !== 'gap' && ex.type !== 'dictation') { errors.push(`${where}/${ex.id}: nearMiss is only for gap/dictation`); }
+    else if (!Array.isArray(ex.nearMiss) || !ex.nearMiss.length) { errors.push(`${where}/${ex.id}: nearMiss must be a non-empty list`); }
+    else {
+      for (const nm of ex.nearMiss) {
+        if (!nm || !Array.isArray(nm.answers) || !nm.answers.length || !nm.answers.every(isStr)) { errors.push(`${where}/${ex.id}: nearMiss needs answers[]`); continue; }
+        if (!nm.feedback || !isStr(nm.feedback.en)) { errors.push(`${where}/${ex.id}: nearMiss needs feedback.en`); }
+        if (Array.isArray(ex.accept) && nm.answers.some((a) => answersMatch(a, ex.accept))) { errors.push(`${where}/${ex.id}: a nearMiss answer is also accepted (contradiction)`); }
+      }
+    }
+  }
   if (ex.type === 'minimalPair') {
     if (!Array.isArray(ex.pair) || ex.pair.length !== 2) { errors.push(`${where}/${ex.id}: minimalPair needs pair[2]`); }
     if (!ex.pair || !ex.pair.includes(ex.say)) { errors.push(`${where}/${ex.id}: say must be one of pair`); }
