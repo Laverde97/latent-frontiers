@@ -490,3 +490,20 @@ Restricciones permanentes:
   - `youtube.spec.js` 9/9 con API simulada;
   - comprobación real `YT_LIVE=1` de la pantalla, 1/1.
 - **Pendiente:** el autor marca y verifica los 8 fragmentos y aprueba o corrige las preguntas. Después: escena en `data/`, sin índice ni «revisada» hasta su aprobación.
+
+## 21. Primera escena audiovisual B1 en borrador (2026-11-24)
+
+- **Datos del autor:** los 8 fragmentos con tiempos (tramo 37,7–161,7 s), guardados en `_tools/pilots/work-new-colleague-b1.verified.json` (solo ids y tiempos).
+- **Escena:** `_tools/pilots/work-new-colleague-b1.scene.json`, generada con un script.
+  - Tiempos exactos, `media.clip` igual al tramo y `transcript.source: "author-verified"`.
+  - `review.status: "draft"`; fuera de `data/` y del índice público.
+- **Solo contenido verificado:**
+  - u1 se apoya en c18, c19 y c21;
+  - u3, u4 y u5 no presuponen a quién se refieren «she» o «you two»;
+  - los papeles y el objetivo se redactan solo con los fragmentos.
+- **Vista previa local:** `EFL_PREVIEW_PILOTS=work-new-colleague-b1 PORT=8766 node _tests/serve.js` añade la entrada al índice solo en memoria y sirve la escena desde `_tools`.
+- **Revisión:** `_docs/reviews/work-new-colleague-b1.md`, con la tabla de pregunta, respuesta, justificación y fragmento.
+- **Pruebas:**
+  - unitarias 109/109 y base de datos 18/18;
+  - E2E `youtube.spec.js` y `cinema.spec.js` 28/28 con API simulada, incluido el recorrido de las cinco fases del piloto.
+- **Pendiente:** aprobación del autor. Después, la escena pasa a `data/` y al índice.

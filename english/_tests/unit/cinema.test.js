@@ -480,3 +480,23 @@ test('YouTube B1 pilot draft: 5–8 questions on at most 8 quoted lines; answers
   s.media.transcript = { source: 'author-verified', verifiedBy: 'test', verifiedAt: '2026-11-24' };
   assert.deepEqual(validateScene(s), []);
 });
+
+test('YouTube B1 pilot scene: valid draft; the author-verified times are kept exactly; only verified lines; not in the public index', () => {
+  const pilots = join(dataDir, '..', '_tools', 'pilots');
+  const S = JSON.parse(readFileSync(join(pilots, 'work-new-colleague-b1.scene.json'), 'utf8'));
+  const V = JSON.parse(readFileSync(join(pilots, 'work-new-colleague-b1.verified.json'), 'utf8'));
+  assert.deepEqual(validateScene(S), []);
+  assert.equal(S.review.status, 'draft');
+  assert.equal(S.media.transcript.source, 'author-verified');
+  assert.deepEqual(S.media.clip, V.segment);
+  assert.ok(V.cues.every((c) => c.verified) && V.pending.length === 0);
+  assert.deepEqual(S.cues.map((c) => [c.id, c.start, c.end]), V.cues.map((c) => [c.id, c.start, c.end]));
+  assert.ok(S.cues.length <= 8, 'short quotes only, never the whole dialogue');
+  for (const q of S.understand.exercises) {
+    if (q.kind !== 'gist') { assert.ok(S.cues.some((c) => c.id === q.cue), q.id); }
+    if (q.type === 'gap') { assert.ok(q.accept.some((a) => S.cues.find((c) => c.id === q.cue).text.includes(a)), `${q.id}: answer in its verified line`); }
+  }
+  const gist = S.understand.exercises.find((q) => q.kind === 'gist');
+  assert.ok(!/\bnew\b/i.test(gist.options[gist.answer]), 'the gist answer relies only on verified lines');
+  assert.ok(!INDEX.scenes.some((x) => x.id === S.id), 'not in the public index');
+});

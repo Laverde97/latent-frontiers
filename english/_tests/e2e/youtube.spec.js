@@ -461,3 +461,72 @@ test('pilot review: one screen with the selected fragments (times pending), ques
   await expect(page.locator('[data-testid="times-c5"]')).toHaveText('0:32.9–0:37.4');
   expect(errors).toEqual([]);
 });
+
+/* ---- B1 pilot scene (unpublished, english/_tools/pilots/) ----------------- */
+test('B1 pilot scene (draft, local preview): five phases on the verified YouTube clip — Watch on the stretch, clip per question, original lines in Repeat, Speak, Remember; progress v3', async ({ page }) => {
+  test.setTimeout(240000);
+  const errors = trackErrors(page);
+  const S = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), '..', '..', '_tools', 'pilots', 'work-new-colleague-b1.scene.json'), 'utf8'));
+  const blocked = [];
+  await page.route(/^https:\/\/([a-z0-9-]+\.)*(youtube|youtube-nocookie|ytimg|googlevideo|doubleclick)\.com\//, (route) => {
+    if (route.request().url() === 'https://www.youtube.com/iframe_api') { return route.fulfill({ contentType: 'text/javascript', body: FAKE_YT }); }
+    blocked.push(route.request().url());
+    return route.abort();
+  });
+  await page.route('**/data/cinema/index.json', (route) => route.fulfill({ contentType: 'application/json',
+    body: JSON.stringify({ scenes: [...INDEX.scenes, { id: S.id, title: S.title, level: 'B1', topic: 'work', minutes: S.minutes, status: 'available', accent: 'en-GB', provider: 'youtube-nocookie' }] }) }));
+  await page.route(`**/data/cinema/scenes/${S.id}.json`, (route) => route.fulfill({ contentType: 'application/json', body: JSON.stringify(S) }));
+  await page.addInitScript(FAKE_TTS);
+  /* the simulated video ends where the stretch ends (official «end» parameter) */
+  await page.addInitScript((d) => { window.__ytDuration = d; window.__ytSpeed = 30; }, S.media.clip.end);
+  await openLab(page, `?view=cinema&id=${S.id}`);
+  const stage = page.locator('.efl-stage');
+  await expect(page.locator('[data-testid="scene-draft"]')).toBeVisible();
+  await expect(stage.locator('[data-testid="yt-channel"]')).toHaveText('BBC Learning English');
+
+  /* 1. Watch: the verified stretch */
+  await stage.locator('[data-testid="yt-load"]').click();
+  await expect(stage.locator('[data-testid="video-status"]')).toHaveText(/Listo|Ready/);
+  expect((await page.evaluate(() => window.__yt.created[0].playerVars))).toMatchObject({ start: 37, end: 162 });
+  await page.evaluate(() => window.__yt.player.seekTo(37.7));
+  await stage.locator('[data-testid="player-play"]').click();
+  await expect(stage).toContainText(/Paso guardado en tu progreso|Step saved/, { timeout: 30000 });
+  await stage.locator('[data-testid="next-step"]').click();
+
+  /* 2. Understand: each question replays its own verified fragment */
+  await expect(stage.locator('[data-testid="yt-clips"] li')).toHaveCount(S.understand.exercises.filter((e) => e.cue).length);
+  await expect(stage.locator('[data-testid="video-status"]')).toHaveText(/Listo|Ready/);
+  await page.evaluate(() => { window.__ytSpeed = 1; window.__yt.calls = []; });
+  await stage.locator('[data-testid="clip-c5"]').click();
+  await expect.poll(() => page.evaluate(() => window.__yt.calls.find((c) => c[0] === 'seekTo'))).toEqual(['seekTo', 37.7]);
+  await expect(stage.locator('[data-testid="clip-c5"]')).toContainText('0:37–0:45');
+  await page.evaluate(() => { window.__yt.player.pauseVideo(); window.__ytSpeed = 30; });
+  await solveExercises(page, stage, S.understand.exercises, 'cin-');
+  await stage.locator('[data-testid="next-step"]').click();
+
+  /* 3. Repeat: original lines */
+  await expect(stage.locator('.efl-repeat')).toHaveCount(S.repeat.cues.length);
+  await page.evaluate(() => { window.__yt.calls = []; });
+  await stage.locator('[data-testid="clip-c19"]').click();
+  await expect.poll(() => page.evaluate(() => window.__yt.calls.find((c) => c[0] === 'seekTo'))).toEqual(['seekTo', 126]);
+  await page.evaluate(() => window.__yt.player.pauseVideo());
+  await rateRubric(stage, 3);
+  await stage.locator('[data-testid="next-step"]').click();
+
+  /* 4. Speak, 5. Remember */
+  await expect(stage.locator('.efl-challenge__prompt')).toHaveText(S.speak.challenge.prompt);
+  await recordFor(page, stage);
+  await rateRubric(stage, 4);
+  await stage.locator('[data-testid="next-step"]').click();
+  await expect(stage.locator('[data-testid="also-useful"] .efl-expr')).toHaveCount(S.expressions.length - S.remember.items.length);
+  await solveExercises(page, stage, S.remember.exercises, 'cin-');
+  await stage.locator('[data-testid="next-step"]').click();
+  await expect(page.locator('[data-testid="scene-complete"]')).toBeVisible();
+  const st = await page.evaluate(() => JSON.parse(JSON.stringify(window.__efl.store.state)));
+  expect(st.version).toBe(3);
+  expect(st.lessons[`cinema:${S.id}`].status).toBe('completed');
+  expect(Object.keys(st.srs).filter((k) => k.startsWith(`cin:${S.id}:`)).sort()).toEqual(S.remember.items.map((x) => `cin:${S.id}:${x}`).sort());
+  await page.screenshot({ path: '_tests/results/youtube-pilot-b1-summary.png' });
+  expect(blocked).toEqual([]);
+  expect(errors).toEqual([]);
+});

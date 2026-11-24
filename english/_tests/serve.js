@@ -33,6 +33,9 @@ if (LOCAL_CONFIG) {
   }
 }
 
+const TOOLS = join(dirname(fileURLToPath(import.meta.url)), '..', '_tools');
+const PREVIEW = (process.env.EFL_PREVIEW_PILOTS || '').split(',').map((x) => x.trim()).filter((x) => /^[a-z0-9-]+$/.test(x));
+
 http.createServer(async (req, res) => {
   const url = new URL(req.url, 'http://x');
   if (LOCAL_CONFIG && url.pathname === `${PREFIX}english/app/config.js`) {
@@ -55,6 +58,31 @@ http.createServer(async (req, res) => {
     } catch { res.writeHead(404); res.end('not found'); }
     return;
   }
+  /* Local preview of unpublished pilot scenes (EFL_PREVIEW_PILOTS=id1,id2):
+     the scene comes from english/_tools/pilots/<id>.scene.json and an entry
+     is added to the cinema index IN MEMORY. The published index and data/
+     are never touched; without the variable nothing changes. */
+  if (PREVIEW.length && url.pathname === `${PREFIX}english/data/cinema/index.json`) {
+    try {
+      const index = JSON.parse(await readFile(join(root, 'english', 'data', 'cinema', 'index.json'), 'utf8'));
+      for (const id of PREVIEW) {
+        const sc = JSON.parse(await readFile(join(TOOLS, 'pilots', `${id}.scene.json`), 'utf8'));
+        index.scenes = index.scenes.filter((x) => x.id !== id).concat({ id, title: `${sc.title} (vista previa local)`, level: sc.level, topic: sc.topic, minutes: sc.minutes, status: 'available', accent: sc.accent, provider: sc.media.provider });
+      }
+      res.writeHead(200, { 'Content-Type': TYPES['.json'], 'Cache-Control': 'no-store' });
+      res.end(JSON.stringify(index));
+    } catch { res.writeHead(500); res.end('preview error'); }
+    return;
+  }
+  const pm = /^\/latent-frontiers\/english\/data\/cinema\/scenes\/([a-z0-9-]+)\.json$/.exec(url.pathname);
+  if (pm && PREVIEW.includes(pm[1])) {
+    try {
+      const body = await readFile(join(TOOLS, 'pilots', `${pm[1]}.scene.json`));
+      res.writeHead(200, { 'Content-Type': TYPES['.json'], 'Cache-Control': 'no-store' });
+      res.end(body);
+    } catch { res.writeHead(404); res.end('not found'); }
+    return;
+  }
   if (url.pathname === '/latent-frontiers') { res.writeHead(301, { Location: PREFIX }); res.end(); return; }
   if (!url.pathname.startsWith(PREFIX)) { res.writeHead(404); res.end('not under prefix'); return; }
   let p = normalize(decodeURIComponent(url.pathname.slice(PREFIX.length)));
@@ -72,4 +100,4 @@ http.createServer(async (req, res) => {
   } catch (e) {
     res.writeHead(404); res.end('not found');
   }
-}).listen(PORT, HOST, () => console.log(`serving ${root} at http://${HOST}:${PORT}${PREFIX}${LOCAL_CONFIG ? ' (local account config: english/_local/config.js)' : ''}`));
+}).listen(PORT, HOST, () => console.log(`serving ${root} at http://${HOST}:${PORT}${PREFIX}${LOCAL_CONFIG ? ' (local account config: english/_local/config.js)' : ''}${PREVIEW.length ? ` (local preview: ${PREVIEW.join(', ')})` : ''}`));
