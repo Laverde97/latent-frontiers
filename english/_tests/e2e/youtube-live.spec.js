@@ -82,8 +82,17 @@ test('real YouTube: the author timing tool loads the chosen video, stamps a time
   await page.locator('h1').click();
   await page.keyboard.press('Space');
   await expect(page.locator('[data-testid="t-1"]')).toHaveText(/^0:00\.0–/);
-  await page.locator('[data-testid="play-1"]').click();
+  /* own play button (the focus stays on the page), then «go to» */
+  await page.locator('[data-testid="playpause"]').click();
+  await expect(page.locator('[data-testid="playpause"]')).toHaveText('⏸ Pausa', { timeout: 30000 });
   await expect.poll(async () => page.locator('[data-testid="now"]').textContent(), { timeout: 30000 }).not.toBe('0:00.0');
+  await page.keyboard.press('Space');
+  await expect(page.locator('[data-testid="t-2"]')).not.toHaveText(/^—/);
+  await page.locator('[data-testid="playpause"]').click();
+  await expect(page.locator('[data-testid="playpause"]')).toHaveText('▶ Reproducir', { timeout: 30000 });
+  await page.locator('[data-testid="goto"]').fill('1:00');
+  await page.locator('[data-testid="go"]').click();
+  await expect.poll(async () => page.locator('[data-testid="now"]').textContent(), { timeout: 30000 }).toMatch(/^1:0/);
   await page.screenshot({ path: '_tests/results/youtube-live-timing-tool.png' });
   console.log(JSON.stringify({ missing, errors }));
   /* nothing of ours may be missing (404s inside YouTube's own frame are not ours) */

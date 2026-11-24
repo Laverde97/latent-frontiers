@@ -438,3 +438,13 @@ Restricciones permanentes:
   - Copia una tabla Markdown para enviarla.
 - **Pruebas:** E2E con API simulada 1/1; comprobación real `YT_LIVE=1` 1/1.
 - **Pendiente:** que el autor pegue la tabla con tiempos. Después: organizar las intervenciones, proponer el tramo y redactar la escena en borrador, sin entrada en el índice, con 5–8 preguntas para su aprobación.
+
+## 18. Marcador: marcar solo un tramo (2026-11-24)
+
+- **Funciones nuevas:**
+  - «▶ Reproducir / ⏸ Pausa» propios, con la API oficial: el foco no entra en el reproductor y Espacio siempre marca, también con el foco en un botón;
+  - «Ir a (m:ss)»;
+  - «Empezar aquí» (antes «Actual»): con un tiempo ya marcado, retrocede a 3 s antes de él;
+  - «Copiar resultado» copia solo el tramo (de la primera a la última línea con tiempo) y conserva con «?» y «Revisar: sí» las líneas sin tiempo que haya dentro.
+- **Tramo propuesto para el piloto:** intervenciones 5–24 (Denise, Anna, Paul y Rachel; sin narrador). Dentro del tramo, las dudosas son 11, 12, 14 y 20; la 17 trae «Rache» en el texto del creador.
+- **Pruebas:** E2E del marcador con API simulada 2/2; comprobación real `YT_LIVE=1` 1/1.

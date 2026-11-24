@@ -302,3 +302,42 @@ test('author timing tool (local only): parses the pasted transcript, flags doubt
   expect(net.blocked).toEqual([]);
   expect(errors).toEqual([]);
 });
+
+test('author timing tool: mark only a stretch — start here, own play/pause (Space keeps marking), go to m:ss, a skipped line inside the stretch is kept with «?»', async ({ page }) => {
+  const errors = trackErrors(page);
+  await page.route(/^https:\/\/([a-z0-9-]+\.)*(youtube|youtube-nocookie|ytimg|googlevideo|doubleclick)\.com\//, (route) => (route.request().url() === 'https://www.youtube.com/iframe_api'
+    ? route.fulfill({ contentType: 'text/javascript', body: FAKE_YT }) : route.abort()));
+  await page.goto('english/_tools/yt-timing.html');
+  await page.locator('[data-testid="src"]').fill('Alice\nLine one.\n\nBob\nLine two… err.\n\nAlice\nLine three.\n\nBob\nLine four.\n\nAlice\nLine five.');
+  await page.locator('[data-testid="parse"]').click();
+  await page.locator('[data-testid="load"]').click();
+  await expect(page.locator('[data-testid="msg"]')).toHaveText('Vídeo listo.');
+  /* go to m:ss */
+  await page.locator('[data-testid="goto"]').fill('1:05');
+  await page.locator('[data-testid="go"]').click();
+  expect(await page.evaluate(() => window.__yt.player.getCurrentTime())).toBe(65);
+  /* own play / pause; Space right after it marks (it does not pause the video) */
+  await page.locator('[data-testid="here-2"]').click();
+  await page.locator('[data-testid="playpause"]').click();
+  await expect(page.locator('[data-testid="playpause"]')).toHaveText('⏸ Pausa');
+  await page.locator('[data-testid="playpause"]').click();
+  await page.evaluate(() => window.__yt.player.seekTo(70));
+  await page.keyboard.press('Space');
+  await expect(page.locator('[data-testid="t-2"]')).toHaveText(/^1:10\.0–/);
+  /* skip line 3, mark line 4; Space with the focus on a just-clicked button still marks */
+  await page.locator('[data-testid="here-4"]').click();
+  await page.evaluate(() => window.__yt.player.seekTo(80));
+  await page.locator('[data-testid="endseg"]').focus();
+  await page.keyboard.press('Space');
+  await page.evaluate(() => window.__yt.player.seekTo(84.5));
+  await page.locator('[data-testid="endseg"]').click();
+  await page.locator('[data-testid="copy"]').click();
+  const out = await page.locator('[data-testid="out"]').inputValue();
+  expect(out).toContain('Tramo: 1:10.0–1:24.5 (14.5 s)');
+  expect(out).not.toContain('Line one.');
+  expect(out).not.toContain('Line five.');
+  expect(out).toContain('| 2 | 70.0 | ? | Bob | Line two… err. | sí |');
+  expect(out).toContain('| 3 | ? | ? | Alice | Line three. | sí |');
+  expect(out).toContain('| 4 | 80.0 | 84.5 | Bob | Line four. |  |');
+  expect(errors).toEqual([]);
+});

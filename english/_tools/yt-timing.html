@@ -41,7 +41,7 @@
 <body>
 <main>
   <h1>Marcador de tiempos · Cinema English (herramienta local del autor)</h1>
-  <p class="muted">1) Pega la transcripción publicada por el creador. 2) Carga el vídeo. 3) Reprodúcelo y pulsa <kbd>Espacio</kbd> (o «Empieza esta frase») justo cuando empiece cada intervención. 4) «Repetir» para comprobar cada línea. 5) «Copiar resultado» y pégamelo en el chat.</p>
+  <p class="muted">1) Pega la transcripción publicada por el creador y pulsa «Organizar intervenciones». 2) «Cargar el vídeo de YouTube». 3) En la primera línea de tu tramo, pulsa «Empezar aquí». 4) Usa «▶ Reproducir» de esta página (no el del vídeo: así la barra espaciadora marca en lugar de pausar) o «Ir a» para saltar a un minuto. 5) Pulsa <kbd>Espacio</kbd> justo cuando empiece cada intervención del tramo y «Fin del tramo» al acabar la última. 6) Revisa las dudosas con «▶ Repetir» y quita la duda solo si coincide con lo que oyes. 7) «Copiar resultado»: solo se copia tu tramo.</p>
 
   <section aria-labelledby="h-text">
     <h2 id="h-text" style="font-size:1rem">1. Transcripción</h2>
@@ -61,10 +61,15 @@
       <div>
         <div class="frame"><div id="mount"></div></div>
         <div class="row" style="margin-top:.5rem">
+          <button id="playpause" data-testid="playpause">▶ Reproducir</button>
           <button id="stamp" class="primary" data-testid="stamp">Empieza esta frase (Espacio)</button>
           <button id="endseg" data-testid="endseg">Fin del tramo</button>
           <button id="back2" data-testid="back2">−2 s</button>
           <span id="now" class="status" data-testid="now">0:00.0</span>
+        </div>
+        <div class="row" style="margin-top:.5rem">
+          <label>Ir a (m:ss) <input id="goto" type="text" size="6" placeholder="1:05" data-testid="goto"></label>
+          <button id="go" data-testid="go">Ir</button>
         </div>
         <div class="row" style="margin-top:.5rem">
           <button id="copy" data-testid="copy">Copiar resultado</button>
@@ -116,7 +121,8 @@
       li.querySelector('.txt').textContent = l.text;
       const tools = li.querySelector('.tools');
       const b = (label, fn, tid) => { const x = document.createElement('button'); x.type = 'button'; x.textContent = label; if (tid) { x.dataset.testid = tid; } x.addEventListener('click', (e) => { e.stopPropagation(); fn(); }); tools.append(x); };
-      b('Actual', () => { cur = i; draw(); });
+      /* start (or resume) marking here; with a time already marked, the video goes 3 s before it */
+      b('Empezar aquí', () => { cur = i; if (l.start != null && yt && ready) { yt.seekTo(Math.max(0, l.start - 3), true); } draw(); save(); }, `here-${i + 1}`);
       b('▶ Repetir', () => playLine(i), `play-${i + 1}`);
       b('−0,2', () => nudge(i, -0.2));
       b('+0,2', () => nudge(i, 0.2));
@@ -159,12 +165,18 @@
   }
 
   function result() {
-    const timed = lines.map((l, i) => ({ ...l, n: i + 1 })).filter((l) => l.start != null);
-    if (!timed.length) { return ''; }
+    /* only the marked stretch: from the first to the last line with a time;
+       a line left without a time inside it is kept, with «?», for review */
+    const all = lines.map((l, i) => ({ ...l, n: i + 1 }));
+    const first = all.findIndex((l) => l.start != null);
+    if (first < 0) { return ''; }
+    let last = all.length - 1;
+    while (all[last].start == null) { last -= 1; }
+    const timed = all.slice(first, last + 1);
     const a = timed[0].start;
     const z = timed[timed.length - 1].end;
     const head = `Vídeo: https://www.youtube.com/watch?v=${$('vid').value.trim()}\nTramo: ${fmt(a)}–${fmt(z)} (${z != null ? (z - a).toFixed(1) : '?'} s)\n\n| # | Inicio | Fin | Hablante | Texto | Revisar |\n|---|---|---|---|---|---|`;
-    return `${head}\n${timed.map((l) => `| ${l.n} | ${l.start.toFixed(1)} | ${l.end != null ? l.end.toFixed(1) : '?'} | ${l.who} | ${l.text.replace(/\|/g, '/')} | ${l.doubt ? 'sí' : ''} |`).join('\n')}`;
+    return `${head}\n${timed.map((l) => `| ${l.n} | ${l.start != null ? l.start.toFixed(1) : '?'} | ${l.end != null ? l.end.toFixed(1) : '?'} | ${l.who} | ${l.text.replace(/\|/g, '/')} | ${l.doubt || l.start == null || l.end == null ? 'sí' : ''} |`).join('\n')}`;
   }
 
   function loadApi() {
@@ -194,6 +206,7 @@
           $('now').textContent = fmt(t);
           if (stopAt != null && t >= stopAt) { stopAt = null; yt.pauseVideo(); }
         }, 100); },
+        onStateChange: (e) => { $('playpause').textContent = e.data === 1 ? '⏸ Pausa' : '▶ Reproducir'; },
         onError: (e) => { $('msg').textContent = `YouTube no permite reproducir este vídeo aquí (error ${e.data}).`; }
       }
     });
@@ -203,6 +216,14 @@
   $('parse').addEventListener('click', () => { lines = parse($('src').value); cur = 0; draw(); save(); });
   $('stamp').addEventListener('click', stamp);
   $('endseg').addEventListener('click', endSegment);
+  /* our own play / pause: the focus never goes into the YouTube frame, so the space bar keeps marking */
+  $('playpause').addEventListener('click', () => { if (!yt || !ready) { return; } if (yt.getPlayerState() === 1) { yt.pauseVideo(); } else { stopAt = null; yt.playVideo(); } $('playpause').blur(); });
+  $('go').addEventListener('click', () => {
+    const m = /^(\d{1,2}):(\d{1,2}(?:\.\d)?)$/.exec($('goto').value.trim());
+    if (!m || !yt || !ready) { $('msg').textContent = 'Escribe el minuto como m:ss (por ejemplo 1:05).'; return; }
+    yt.seekTo(Number(m[1]) * 60 + Number(m[2]), true);
+    $('go').blur();
+  });
   $('back2').addEventListener('click', () => { if (yt && ready) { yt.seekTo(Math.max(0, yt.getCurrentTime() - 2), true); } });
   $('clear').addEventListener('click', () => { lines.forEach((l) => { l.start = null; l.end = null; }); cur = 0; draw(); save(); });
   $('copy').addEventListener('click', async () => {
@@ -211,11 +232,15 @@
     if (!r) { $('msg').textContent = 'Todavía no hay tiempos marcados.'; return; }
     try { await navigator.clipboard.writeText(r); $('msg').textContent = 'Copiado: pégalo en el chat.'; } catch { $('out').select(); $('msg').textContent = 'Selecciona el texto de abajo y cópialo (Ctrl+C).'; }
   });
+  /* Space marks, wherever the focus is on this page (even on a button that
+     was just clicked), except while typing in a text field */
+  const typing = (el) => /^(TEXTAREA|INPUT|SELECT)$/.test(el.tagName);
   document.addEventListener('keydown', (e) => {
-    if (e.code !== 'Space' || /^(TEXTAREA|INPUT|SELECT|BUTTON)$/.test(e.target.tagName)) { return; }
+    if (e.code !== 'Space' || typing(e.target)) { return; }
     e.preventDefault();
-    stamp();
+    if (!e.repeat) { stamp(); }
   });
+  document.addEventListener('keyup', (e) => { if (e.code === 'Space' && !typing(e.target)) { e.preventDefault(); } });
 
   try {
     const d = JSON.parse(localStorage.getItem(KEY) || 'null');
