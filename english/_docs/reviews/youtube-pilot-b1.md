@@ -9,7 +9,7 @@
 | Antes del consentimiento | No hubo ninguna petición a YouTube ni a Google |
 | Inserción | El iframe se cargó desde `www.youtube-nocookie.com/embed/i5KWMkGsPOk`, con `autoplay=0` y `cc_load_policy=1` |
 | Reproducción y repetición de una frase | Se reprodujo de verdad: «repetir línea» saltó a 0:10 y pausó al final de la frase (0:13 visible; fin previsto 13,5 s) |
-| Subtítulos | Se mostraron los del propio vídeo; al desactivarlos, el reproductor se recreó con `cc_load_policy=0` |
+| Subtítulos | Al desactivarlos, el reproductor se recreó con `cc_load_policy=0`. **Corrección:** el texto que se ve en este vídeo parece **incrustado en la imagen** (bocadillos), no son subtítulos del reproductor: la página del vídeo no declara pistas de subtítulos. En este vídeo el interruptor no puede ocultarlo; la escena lo indicará. |
 | Errores de consola | Ninguno |
 
 **Privacidad:** aun en modo de privacidad mejorada, al cargar el vídeo el navegador contacta con `youtube-nocookie.com`, `youtube.com`, `ytimg.com`, `googlevideo.com`, `google.com`, `gstatic.com`, `googleapis.com` y `ggpht.com`. El aviso de consentimiento ya dice que YouTube (Google) recibe datos del navegador.
@@ -66,3 +66,15 @@ Los tres superan los 3 minutos previstos. La actividad puede usar solo un tramo 
 - **Créditos:** título, canal, enlace original y aviso de las Condiciones de servicio de YouTube. El uso educativo no se presenta como autorización.
 - **Subtítulos:** con licencia estándar se usan los del propio reproductor (con o sin). No se muestra nuestra propia franja de subtítulos ni la transcripción completa (`ownCaptions: false`). Las frases cortas de los ejercicios sí se citan.
 - **Si el vídeo deja de admitir inserción:** se ofrece el enlace oficial para verlo en YouTube y volver a responder. Nunca se usa voz sintética para reproducir el diálogo.
+
+
+## 5. Cómo conseguir la transcripción con tiempos (2026-11-24)
+
+- **Transcripción del creador:** está en la descripción del vídeo, con el nombre del hablante y el texto, sin tiempos. Termina en «Find the rest of the transcript on our website» (página English at Work de BBC Learning English).
+- **«Mostrar transcripción» de YouTube:** no se encontró, porque no hay pistas de subtítulos declaradas. El autor puede comprobarlo bajo la descripción.
+- **Tiempos:** `http://127.0.0.1:8766/latent-frontiers/english/_tools/yt-timing.html`
+  - es una herramienta local que no se publica;
+  - usa el reproductor oficial, con carga por clic y `youtube-nocookie`;
+  - se pega el texto, se pulsa Espacio cuando empieza cada intervención y se copia la tabla resultante.
+- **Comprobaciones:** E2E con API simulada; comprobación real con `YT_LIVE=1`, en la que el vídeo cargó, se marcó un tiempo y se reprodujo.
+  - En la comprobación real, la consola mostró dos avisos 404 que no corresponden a ninguna petición de la página. Probablemente vienen del propio iframe de YouTube, sin efecto visible.

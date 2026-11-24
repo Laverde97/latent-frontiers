@@ -264,3 +264,41 @@ test('scene list filters by topic and accent (session only)', async ({ page }) =
   await axe(page);
   expect(errors).toEqual([]);
 });
+
+test('author timing tool (local only): parses the pasted transcript, flags doubtful lines, stamps times from the official player, copies a table', async ({ page }) => {
+  const errors = trackErrors(page);
+  const net = { api: 0, blocked: [] };
+  await page.route(/^https:\/\/([a-z0-9-]+\.)*(youtube|youtube-nocookie|ytimg|googlevideo|doubleclick)\.com\//, (route) => {
+    const url = route.request().url();
+    if (url === 'https://www.youtube.com/iframe_api') { net.api += 1; return route.fulfill({ contentType: 'text/javascript', body: FAKE_YT }); }
+    net.blocked.push(url);
+    return route.abort();
+  });
+  await page.goto('english/_tools/yt-timing.html');
+  /* technical text, same layout as a YouTube description transcript */
+  await page.locator('[data-testid="src"]').fill('Intro text\n\nTRANSCRIPT\n\nAlice\nFirst technical line.\n\nBob   \nSecond line… err, with a pause.\n\nAlice: Third line.');
+  await page.locator('[data-testid="parse"]').click();
+  await expect(page.locator('#list li')).toHaveCount(3);
+  await expect(page.locator('#list li.doubt')).toHaveCount(1);
+  expect(net.api).toBe(0);
+  await page.locator('[data-testid="load"]').click();
+  await expect(page.locator('[data-testid="msg"]')).toHaveText('Vídeo listo.');
+  const at = (s) => page.evaluate((x) => window.__yt.player.seekTo(x), s);
+  await at(5);
+  await page.locator('h1').click();
+  await page.keyboard.press('Space');
+  await at(9.3);
+  await page.keyboard.press('Space');
+  await at(12);
+  await page.locator('[data-testid="endseg"]').click();
+  await expect(page.locator('[data-testid="t-1"]')).toHaveText('0:05.0–0:09.2');
+  await expect(page.locator('[data-testid="t-2"]')).toHaveText('0:09.3–0:12.0');
+  await page.locator('[data-testid="copy"]').click();
+  const out = await page.locator('[data-testid="out"]').inputValue();
+  expect(out).toContain('Tramo: 0:05.0–0:12.0 (7.0 s)');
+  expect(out).toContain('| 1 | 5.0 | 9.2 | Alice | First technical line. |  |');
+  expect(out).toContain('| 2 | 9.3 | 12.0 | Bob | Second line… err, with a pause. | sí |');
+  expect(out).not.toContain('Third line');
+  expect(net.blocked).toEqual([]);
+  expect(errors).toEqual([]);
+});

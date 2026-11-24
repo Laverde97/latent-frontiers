@@ -67,3 +67,25 @@ test('real YouTube: consent gate, official player (nocookie), real playback, lin
 
   console.log(JSON.stringify({ src1, playedMs, hosts: [...new Set(hosts)].sort(), errors }));
 });
+
+test('real YouTube: the author timing tool loads the chosen video, stamps a time and plays a line', async ({ page }) => {
+  test.setTimeout(120000);
+  const errors = trackErrors(page);
+  const missing = [];
+  page.on('response', (r) => { if (r.status() >= 400) { missing.push(`${r.status()} ${r.url()}`); } });
+  await page.goto('english/_tools/yt-timing.html');
+  await page.locator('[data-testid="src"]').fill('A\nTechnical line one.\n\nB\nTechnical line two.');
+  await page.locator('[data-testid="parse"]').click();
+  await page.locator('[data-testid="load"]').click();
+  await expect(page.locator('[data-testid="msg"]')).toHaveText('Vídeo listo.', { timeout: 30000 });
+  await expect(page.locator('iframe')).toHaveAttribute('src', /^https:\/\/www\.youtube-nocookie\.com\/embed\/i5KWMkGsPOk\?/);
+  await page.locator('h1').click();
+  await page.keyboard.press('Space');
+  await expect(page.locator('[data-testid="t-1"]')).toHaveText(/^0:00\.0–/);
+  await page.locator('[data-testid="play-1"]').click();
+  await expect.poll(async () => page.locator('[data-testid="now"]').textContent(), { timeout: 30000 }).not.toBe('0:00.0');
+  await page.screenshot({ path: '_tests/results/youtube-live-timing-tool.png' });
+  console.log(JSON.stringify({ missing, errors }));
+  /* nothing of ours may be missing (404s inside YouTube's own frame are not ours) */
+  expect(missing.filter((m) => /127\.0\.0\.1|localhost/.test(m))).toEqual([]);
+});

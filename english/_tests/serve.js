@@ -43,6 +43,17 @@ http.createServer(async (req, res) => {
       return;
     } catch { /* no local file: fall through to the empty committed config */ }
   }
+  /* author tools (english/_tools/): local server only; "_" folder, never published */
+  if (url.pathname.startsWith(`${PREFIX}english/_tools/`)) {
+    const name = url.pathname.slice(`${PREFIX}english/_tools/`.length);
+    if (!/^[a-z0-9-]+\.html$/.test(name)) { res.writeHead(404); res.end('not found'); return; }
+    try {
+      const body = await readFile(join(dirname(fileURLToPath(import.meta.url)), '..', '_tools', name));
+      res.writeHead(200, { 'Content-Type': TYPES['.html'], 'Cache-Control': 'no-store' });
+      res.end(body);
+    } catch { res.writeHead(404); res.end('not found'); }
+    return;
+  }
   if (url.pathname === '/latent-frontiers') { res.writeHead(301, { Location: PREFIX }); res.end(); return; }
   if (!url.pathname.startsWith(PREFIX)) { res.writeHead(404); res.end('not under prefix'); return; }
   let p = normalize(decodeURIComponent(url.pathname.slice(PREFIX.length)));

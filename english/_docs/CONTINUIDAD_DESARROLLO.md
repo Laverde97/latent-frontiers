@@ -425,3 +425,16 @@ Restricciones permanentes:
 - **Pendiente:**
   - la transcripción del autor;
   - después, redactar la escena en `draft` sin entrada en el índice, y las preguntas con su frase de apoyo para la revisión del autor.
+
+## 17. Piloto YouTube B1: obtener la transcripción con tiempos (2026-11-24)
+
+- **Fuente autorizada:** la transcripción que el creador publica en la descripción del vídeo, con hablantes y sin tiempos. El resto está en la página de English at Work de la BBC.
+- **YouTube** no ofrece pistas de subtítulos ni panel de transcripción para este vídeo. **Corrección:** el texto que se ve en el vídeo parece incrustado en la imagen, así que el interruptor de subtítulos no lo oculta.
+- **Marcador de tiempos:** `english/_tools/yt-timing.html`, servido solo por `_tests/serve.js` y nunca publicado.
+  - Reproductor oficial, con carga por clic y `youtube-nocookie`.
+  - Divide el texto pegado sin modificarlo y marca como dudosas las líneas con «…», «err» o «mmm».
+  - Espacio = inicio de la intervención actual.
+  - Incluye «Repetir», ajustes de ±0,2 s y «Fin del tramo».
+  - Copia una tabla Markdown para enviarla.
+- **Pruebas:** E2E con API simulada 1/1; comprobación real `YT_LIVE=1` 1/1.
+- **Pendiente:** que el autor pegue la tabla con tiempos. Después: organizar las intervenciones, proponer el tramo y redactar la escena en borrador, sin entrada en el índice, con 5–8 preguntas para su aprobación.

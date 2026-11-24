@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marcador de tiempos</title>
+<!-- Author tool, LOCAL ONLY. Served by _tests/serve.js from english/_tools/
+     (a "_" folder: Quarto never renders or publishes it).
+     Uses only the official YouTube IFrame Player API (youtube-nocookie),
+     loaded after a click. Nothing is downloaded or extracted: the author
+     pastes the creator's published transcript and taps the space bar when
+     each line starts; the tool reads getCurrentTime(). -->
+<style>
+  :root { --ink: #1a1a1a; --muted: #5b6470; --line: #d9dee5; --accent: #1f4e79; --warn: #8a4b00; --bg: #fff; --hl: #e8f0fa; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #eceff3; --muted: #a7b0bb; --line: #3a414b; --accent: #8ab4f8; --warn: #f0b36b; --bg: #15181c; --hl: #1f2a38; } }
+  body { margin: 0; padding: 16px; font: 15px/1.45 system-ui, sans-serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 72rem; margin: 0 auto; display: grid; gap: 1rem; }
+  h1 { font-size: 1.3rem; margin: 0; }
+  .muted { color: var(--muted); font-size: .9rem; }
+  textarea { width: 100%; min-height: 10rem; box-sizing: border-box; font: 13px/1.4 ui-monospace, monospace; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: .5rem; }
+  input[type=text] { font: inherit; padding: .3rem .4rem; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; }
+  button { font: inherit; padding: .4rem .7rem; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); cursor: pointer; }
+  button.primary { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+  .row { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+  .frame { aspect-ratio: 16 / 9; max-width: 48rem; background: #111; border-radius: 8px; overflow: hidden; }
+  .frame iframe, .frame > div { width: 100%; height: 100%; border: 0; display: block; }
+  .layout { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 70rem) { .layout { grid-template-columns: minmax(0, 48rem) minmax(0, 1fr); } }
+  ol { list-style: none; margin: 0; padding: 0; max-height: 34rem; overflow: auto; border: 1px solid var(--line); border-radius: 8px; }
+  li { display: grid; grid-template-columns: 2.2rem 6.5rem minmax(0, 1fr); gap: .4rem; padding: .35rem .5rem; border-bottom: 1px solid var(--line); }
+  li.current { background: var(--hl); outline: 2px solid var(--accent); outline-offset: -2px; }
+  li .who { font-weight: 600; }
+  li .t { font: 12px ui-monospace, monospace; }
+  li .tools { grid-column: 3; display: flex; flex-wrap: wrap; gap: .25rem; }
+  li .tools button { padding: .1rem .4rem; font-size: .8rem; }
+  li.doubt .txt { color: var(--warn); }
+  li.doubt .txt::after { content: "  ⚠ dudosa"; font-size: .8rem; }
+  .status { font: 13px ui-monospace, monospace; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Marcador de tiempos · Cinema English (herramienta local del autor)</h1>
+  <p class="muted">1) Pega la transcripción publicada por el creador. 2) Carga el vídeo. 3) Reprodúcelo y pulsa <kbd>Espacio</kbd> (o «Empieza esta frase») justo cuando empiece cada intervención. 4) «Repetir» para comprobar cada línea. 5) «Copiar resultado» y pégamelo en el chat.</p>
+
+  <section aria-labelledby="h-text">
+    <h2 id="h-text" style="font-size:1rem">1. Transcripción</h2>
+    <p class="muted">Formato tal como aparece en la descripción de YouTube: el nombre del hablante en una línea y su texto debajo, con una línea en blanco entre intervenciones. También vale «Hablante: texto» en una línea.</p>
+    <textarea id="src" data-testid="src" aria-label="Transcripción pegada"></textarea>
+    <div class="row"><button id="parse" data-testid="parse">Organizar intervenciones</button><span id="parsed" class="muted" aria-live="polite"></span></div>
+  </section>
+
+  <section aria-labelledby="h-video">
+    <h2 id="h-video" style="font-size:1rem">2. Vídeo y marcas</h2>
+    <div class="row">
+      <label>ID del vídeo <input id="vid" type="text" value="i5KWMkGsPOk" size="14" data-testid="vid"></label>
+      <button id="load" class="primary" data-testid="load">Cargar el vídeo de YouTube</button>
+      <span class="muted">Al cargarlo, YouTube (Google) recibe datos de tu navegador. Modo youtube-nocookie.</span>
+    </div>
+    <div class="layout">
+      <div>
+        <div class="frame"><div id="mount"></div></div>
+        <div class="row" style="margin-top:.5rem">
+          <button id="stamp" class="primary" data-testid="stamp">Empieza esta frase (Espacio)</button>
+          <button id="endseg" data-testid="endseg">Fin del tramo</button>
+          <button id="back2" data-testid="back2">−2 s</button>
+          <span id="now" class="status" data-testid="now">0:00.0</span>
+        </div>
+        <div class="row" style="margin-top:.5rem">
+          <button id="copy" data-testid="copy">Copiar resultado</button>
+          <button id="clear" data-testid="clear">Borrar tiempos</button>
+          <span id="msg" class="muted" aria-live="polite" data-testid="msg"></span>
+        </div>
+        <textarea id="out" data-testid="out" aria-label="Resultado" readonly style="margin-top:.5rem;min-height:6rem"></textarea>
+      </div>
+      <ol id="list" data-testid="list" aria-label="Intervenciones"></ol>
+    </div>
+  </section>
+</main>
+<script>
+(() => {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+  const KEY = 'efl-yt-timing-draft';
+  let lines = [];      /* {who, text, start, end, doubt} */
+  let cur = 0;
+  let yt = null, ready = false, stopAt = null, poll = 0;
+
+  const fmt = (s) => (s == null ? '—' : `${Math.floor(s / 60)}:${(s % 60).toFixed(1).padStart(4, '0')}`);
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({ src: $('src').value, lines, cur, vid: $('vid').value })); } catch { /* private mode */ } };
+
+  /* «Name\ntext…\n\nName\ntext» or «Name: text». Only splits; never edits words. */
+  function parse(raw) {
+    const out = [];
+    const body = raw.replace(/\r/g, '').replace(/^[\s\S]*?\bTRANSCRIPT\b\s*\n/, '');
+    for (const block of body.split(/\n\s*\n/)) {
+      const rows = block.split('\n').map((r) => r.trim()).filter(Boolean);
+      if (!rows.length) { continue; }
+      const one = /^([A-Z][A-Za-z .'-]{0,30}):\s+(.+)$/.exec(rows[0]);
+      if (one && rows.length === 1) { out.push({ who: one[1].trim(), text: one[2] }); continue; }
+      if (rows.length >= 2 && /^[A-Z][A-Za-z .'-]{0,30}$/.test(rows[0])) { out.push({ who: rows[0], text: rows.slice(1).join(' ') }); continue; }
+      out.push({ who: '?', text: rows.join(' '), doubt: true });   /* not recognised: kept, flagged */
+    }
+    return out.map((l) => ({ ...l, start: null, end: null, doubt: !!l.doubt || /…|\.\.\.|\b(err+|mm+|erm|um+)\b/i.test(l.text) }));
+  }
+
+  function draw() {
+    const ol = $('list');
+    ol.textContent = '';
+    lines.forEach((l, i) => {
+      const li = document.createElement('li');
+      li.className = `${i === cur ? 'current' : ''}${l.doubt ? ' doubt' : ''}`;
+      li.dataset.i = String(i);
+      li.innerHTML = `<span class="t">${i + 1}</span><span class="t" data-testid="t-${i + 1}">${fmt(l.start)}–${fmt(l.end)}</span><span><span class="who"></span> <span class="txt"></span></span><span class="tools"></span>`;
+      li.querySelector('.who').textContent = `${l.who}:`;
+      li.querySelector('.txt').textContent = l.text;
+      const tools = li.querySelector('.tools');
+      const b = (label, fn, tid) => { const x = document.createElement('button'); x.type = 'button'; x.textContent = label; if (tid) { x.dataset.testid = tid; } x.addEventListener('click', (e) => { e.stopPropagation(); fn(); }); tools.append(x); };
+      b('Actual', () => { cur = i; draw(); });
+      b('▶ Repetir', () => playLine(i), `play-${i + 1}`);
+      b('−0,2', () => nudge(i, -0.2));
+      b('+0,2', () => nudge(i, 0.2));
+      b(l.doubt ? 'Quitar duda' : 'Dudosa', () => { l.doubt = !l.doubt; draw(); save(); });
+      ol.append(li);
+    });
+    const c = ol.querySelector('li.current');
+    if (c && c.scrollIntoView) { c.scrollIntoView({ block: 'nearest' }); }
+    $('parsed').textContent = lines.length ? `${lines.length} intervenciones · ${lines.filter((l) => l.doubt).length} para revisar` : '';
+  }
+
+  function nudge(i, d) {
+    const l = lines[i];
+    if (l.start == null) { return; }
+    l.start = Math.max(0, +(l.start + d).toFixed(1));
+    if (i > 0 && lines[i - 1].start != null) { lines[i - 1].end = +(l.start - 0.1).toFixed(1); }
+    draw(); save();
+  }
+
+  function stamp() {
+    if (!yt || !ready || cur >= lines.length) { return; }
+    const t = +yt.getCurrentTime().toFixed(1);
+    lines[cur].start = t;
+    if (cur > 0 && lines[cur - 1].start != null && lines[cur - 1].start < t) { lines[cur - 1].end = +(t - 0.1).toFixed(1); }
+    cur = Math.min(cur + 1, lines.length - 1);
+    draw(); save();
+  }
+  function endSegment() {
+    if (!yt || !ready) { return; }
+    const t = +yt.getCurrentTime().toFixed(1);
+    const last = [...lines].reverse().find((l) => l.start != null && l.start < t);
+    if (last) { last.end = t; draw(); save(); }
+  }
+  function playLine(i) {
+    const l = lines[i];
+    if (!yt || !ready || l.start == null) { return; }
+    stopAt = l.end != null ? l.end : null;
+    yt.seekTo(l.start, true);
+    yt.playVideo();
+  }
+
+  function result() {
+    const timed = lines.map((l, i) => ({ ...l, n: i + 1 })).filter((l) => l.start != null);
+    if (!timed.length) { return ''; }
+    const a = timed[0].start;
+    const z = timed[timed.length - 1].end;
+    const head = `Vídeo: https://www.youtube.com/watch?v=${$('vid').value.trim()}\nTramo: ${fmt(a)}–${fmt(z)} (${z != null ? (z - a).toFixed(1) : '?'} s)\n\n| # | Inicio | Fin | Hablante | Texto | Revisar |\n|---|---|---|---|---|---|`;
+    return `${head}\n${timed.map((l) => `| ${l.n} | ${l.start.toFixed(1)} | ${l.end != null ? l.end.toFixed(1) : '?'} | ${l.who} | ${l.text.replace(/\|/g, '/')} | ${l.doubt ? 'sí' : ''} |`).join('\n')}`;
+  }
+
+  function loadApi() {
+    return new Promise((resolve, reject) => {
+      if (window.YT && window.YT.Player) { resolve(window.YT); return; }
+      window.onYouTubeIframeAPIReady = () => resolve(window.YT);
+      const s = document.createElement('script');
+      s.src = 'https://www.youtube.com/iframe_api';
+      s.onerror = () => reject(new Error('load'));
+      document.head.append(s);
+    });
+  }
+  $('load').addEventListener('click', async () => {
+    let YT;
+    try { YT = await loadApi(); } catch { $('msg').textContent = 'No se pudo cargar el reproductor de YouTube.'; return; }
+    if (yt) { yt.destroy(); }
+    const mount = document.createElement('div');
+    $('mount').replaceWith(mount);
+    mount.id = 'mount';
+    yt = new YT.Player(mount, {
+      host: 'https://www.youtube-nocookie.com', videoId: $('vid').value.trim(),
+      playerVars: { playsinline: 1, rel: 0, autoplay: 0, origin: location.origin },
+      events: {
+        onReady: () => { ready = true; $('msg').textContent = 'Vídeo listo.'; clearInterval(poll); poll = setInterval(() => {
+          if (!ready) { return; }
+          const t = yt.getCurrentTime();
+          $('now').textContent = fmt(t);
+          if (stopAt != null && t >= stopAt) { stopAt = null; yt.pauseVideo(); }
+        }, 100); },
+        onError: (e) => { $('msg').textContent = `YouTube no permite reproducir este vídeo aquí (error ${e.data}).`; }
+      }
+    });
+    $('vid').closest('.row').querySelector('.muted').textContent = 'Vídeo cargado (youtube-nocookie).';
+  });
+
+  $('parse').addEventListener('click', () => { lines = parse($('src').value); cur = 0; draw(); save(); });
+  $('stamp').addEventListener('click', stamp);
+  $('endseg').addEventListener('click', endSegment);
+  $('back2').addEventListener('click', () => { if (yt && ready) { yt.seekTo(Math.max(0, yt.getCurrentTime() - 2), true); } });
+  $('clear').addEventListener('click', () => { lines.forEach((l) => { l.start = null; l.end = null; }); cur = 0; draw(); save(); });
+  $('copy').addEventListener('click', async () => {
+    const r = result();
+    $('out').value = r;
+    if (!r) { $('msg').textContent = 'Todavía no hay tiempos marcados.'; return; }
+    try { await navigator.clipboard.writeText(r); $('msg').textContent = 'Copiado: pégalo en el chat.'; } catch { $('out').select(); $('msg').textContent = 'Selecciona el texto de abajo y cópialo (Ctrl+C).'; }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.code !== 'Space' || /^(TEXTAREA|INPUT|SELECT|BUTTON)$/.test(e.target.tagName)) { return; }
+    e.preventDefault();
+    stamp();
+  });
+
+  try {
+    const d = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if (d) { $('src').value = d.src || ''; lines = d.lines || []; cur = d.cur || 0; if (d.vid) { $('vid').value = d.vid; } draw(); }
+  } catch { /* no draft */ }
+})();
+</script>
+</body>
+</html>
