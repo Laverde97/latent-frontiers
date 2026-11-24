@@ -1,6 +1,18 @@
 # Piloto YouTube B1 (inglés británico estándar): candidatos para el autor
 
-**Estado:** propuesta. **No se ha incorporado ningún vídeo:** no existe aún el archivo de escena y el índice no lo menciona.
+**Estado:** el autor eligió el **candidato 1** (2026-11-24), con un tramo continuo de 2–3 minutos, B1 e inglés británico. Falta su transcripción: la plantilla está en `youtube-pilot-b1-transcripcion.md`. **Aún no se ha incorporado:** no existe el archivo de escena y el índice no lo menciona.
+
+**Comprobación real del reproductor (2026-11-24),** con `YT_LIVE=1`, `_tests/e2e/youtube-live.spec.js`, en Chromium y con una escena técnica de frases de relleno (no es contenido):
+
+| Comprobación | Resultado |
+|---|---|
+| Antes del consentimiento | No hubo ninguna petición a YouTube ni a Google |
+| Inserción | El iframe se cargó desde `www.youtube-nocookie.com/embed/i5KWMkGsPOk`, con `autoplay=0` y `cc_load_policy=1` |
+| Reproducción y repetición de una frase | Se reprodujo de verdad: «repetir línea» saltó a 0:10 y pausó al final de la frase (0:13 visible; fin previsto 13,5 s) |
+| Subtítulos | Se mostraron los del propio vídeo; al desactivarlos, el reproductor se recreó con `cc_load_policy=0` |
+| Errores de consola | Ninguno |
+
+**Privacidad:** aun en modo de privacidad mejorada, al cargar el vídeo el navegador contacta con `youtube-nocookie.com`, `youtube.com`, `ytimg.com`, `googlevideo.com`, `google.com`, `gstatic.com`, `googleapis.com` y `ggpht.com`. El aviso de consentimiento ya dice que YouTube (Google) recibe datos del navegador.
 
 **Qué comprobó Claude (2026-11-24):**
 - solo datos públicos, mediante el endpoint oficial oEmbed de YouTube y la página pública del vídeo;

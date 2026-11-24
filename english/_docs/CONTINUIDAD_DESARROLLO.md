@@ -416,3 +416,12 @@ Restricciones permanentes:
   - `youtube.spec.js` 5/5, con la API `YT` simulada y sin red real a YouTube;
   - `cinema.spec.js` 18/18. Ajuste: la prueba de «proveedor pendiente» usa ahora `vimeo`, porque YouTube ya se reproduce.
 - **Piloto B1 en-GB:** candidatos en `_docs/reviews/youtube-pilot-b1.md`. Ningún vídeo incorporado: falta que el autor elija uno y aporte la transcripción.
+
+## 16. Piloto YouTube B1: vídeo elegido y comprobación real (2026-11-24)
+
+- **Vídeo elegido por el autor:** candidato 1, BBC Learning English, «Working with someone new? – 36» (`i5KWMkGsPOk`), con un tramo continuo de 2–3 minutos.
+- **Plantilla de transcripción:** `_docs/reviews/youtube-pilot-b1-transcripcion.md`, con el diseño de 5–8 preguntas (idea principal, detalles, intención y expresiones británicas) basadas solo en frases verificadas por el autor.
+- **Comprobación real del reproductor:** `_tests/e2e/youtube-live.spec.js`, opcional con `YT_LIVE=1` (necesita red), resultado 1/1. Se comprobaron la carga con consentimiento, el host nocookie, la reproducción real, la pausa al final de una frase y los subtítulos con o sin. Resultados en `reviews/youtube-pilot-b1.md`.
+- **Pendiente:**
+  - la transcripción del autor;
+  - después, redactar la escena en `draft` sin entrada en el índice, y las preguntas con su frase de apoyo para la revisión del autor.
