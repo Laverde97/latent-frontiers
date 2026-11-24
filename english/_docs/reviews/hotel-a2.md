@@ -31,7 +31,7 @@ El tipo de voz se deduce del nombre que publica el navegador y no se garantiza. 
 | c8 | Mark | Oh, I see. Where's the elevator? | Ah, ya entiendo. ¿Dónde está el ascensor? | 30.6–34.0 s |
 | c9 | Emma | The lift is just there, on your left. | El ascensor está justo ahí, a su izquierda. | 34.2–38.3 s |
 | c10 | Emma | Breakfast is from seven till ten. | El desayuno es de siete a diez. | 38.5–41.9 s |
-| c11 | Mark | Great. Is the room quiet? I'm a light sleeper. | Perfecto. ¿La habitación es tranquila? Tengo el sueño ligero. | 42.1–46.5 s |
+| c11 | Mark | Great. Is the room quiet? I can't sleep when it's noisy. | Perfecto. ¿La habitación es tranquila? No puedo dormir cuando hay ruido. | 42.1–46.5 s |
 | c12 | Emma | Hmm, it faces the main road. I can't promise it's quiet. | Mmm, da a la calle principal. No le puedo prometer que sea tranquila. | 46.7–51.9 s |
 | c13 | Mark | Could I change rooms, please? | ¿Podría cambiar de habitación, por favor? | 52.1–55.1 s |
 | c14 | Emma | Of course. Room 305 is at the back. It's much quieter. | Por supuesto. La 305 da a la parte de atrás. Es mucho más tranquila. | 55.3–60.5 s |
@@ -46,7 +46,8 @@ El tipo de voz se deduce del nombre que publica el navegador y no se garantiza. 
 | Introducción al británico | ✅ | Emma (en-GB) contrasta con Mark (en-US) en el propio diálogo: «booking» / «reservation», «lift» / «elevator», «ground floor» y «first floor», «till», «Cheers». |
 | first floor (UK) = second floor (US) | ✅ | Ajuste del autor aplicado: Emma lo explica de forma explícita en c6 («In Britain, the first floor is one floor up.») y c7 («In America, you'd call it the second floor.») antes de que u3 lo evalúe. Una prueba unitaria comprueba el orden. |
 | Pronunciación británica | ✅ | Se explica en notas sin puntuar («can't» /kɑːnt/ y /kænt/), y se indica que la voz del navegador puede no mostrar la diferencia. |
-| Longitud de las frases | ✅ | La más larga (c6, 15 palabras) es la explicación clave y está dividida en dos frases; el resto tiene 11 palabras o menos. |
+| Longitud de las frases | ✅ | La más larga (c6, 15 palabras) es la explicación clave; continúa en c7. |
+| Necesidad de habitación tranquila | ✅ | Decisión del autor: c11 usa «I can't sleep when it's noisy» (más sencilla) en lugar de «I'm a light sleeper», que se reserva para una escena B1. |
 
 ## 4. Understand: qué se oye y dónde
 
@@ -63,7 +64,7 @@ Las respuestas de hueco aparecen literalmente en su frase (comprobado por una pr
 
 ## 5. Repeat, Speak y Remember
 
-- **Repeat** (con la voz de cada personaje): c2 «Hi, yes. I have a reservation. Mark Taylor.»; c8 «Oh, I see. Where's the elevator?»; c11 «Great. Is the room quiet? I'm a light sleeper.»; c13 «Could I change rooms, please?».
+- **Repeat** (con la voz de cada personaje): c2 «Hi, yes. I have a reservation. Mark Taylor.»; c8 «Oh, I see. Where's the elevator?»; c11 «Great. Is the room quiet? I can't sleep when it's noisy.»; c13 «Could I change rooms, please?».
 - **Reto oral:** Llegas a un hotel. Di que tienes una reserva y tu nombre, pregunta dónde está el ascensor y a qué hora es el desayuno, y pide con cortesía cambiar de habitación porque la tuya es ruidosa.
   - Modelo: «Good evening. I have a reservation. My name is Ana López. Where's the lift, please? And what time is breakfast? Oh, and could I change rooms, please? My room faces the road and it's very noisy. Thank you so much!»
   - Rúbrica: Di mi nombre, pregunté por el ascensor y el desayuno, y pedí cambiar de habitación.; Usé formas corteses («please», «Could I…?», «thank you»).; Hablé sin pausas largas (las pausas cortas están bien).; Una recepcionista me entendería a la primera («lift» o «elevator» valen las dos).
@@ -73,12 +74,13 @@ Las respuestas de hueco aparecen literalmente en su frase (comprobado por una pr
   - «ground floor»: Británico: la planta baja, a nivel de la calle (en EE. UU., «first floor»).
   - «lift»: Británico de «elevator»: el ascensor. *Nota:* Mark dice «elevator» (EE. UU.); Emma dice «lift» (Reino Unido).
   - «till»: Hasta («until»).
-  - «I'm a light sleeper»: Tengo el sueño ligero: el ruido me despierta fácilmente.
+  - «I can't sleep when it's noisy»: No puedo dormir cuando hay ruido.
   - «Could I change rooms»: Petición cortés para cambiar de habitación.
   - «Cheers»: En el Reino Unido, «gracias» informal (también «adiós»). *Nota:* En EE. UU., «Cheers!» se dice sobre todo al brindar.
 - **Complementarias** («También útil», sin tarjeta):
   - «I can't promise»: No puedo asegurarlo. *Nota:* Pronunciación: en el británico estándar «can't» es /kɑːnt/ (a larga); en el estadounidense, /kænt/. La voz de tu navegador puede no mostrar esta diferencia.
   - «Enjoy your stay»: Se dice a los huéspedes: «que disfrute su estancia».
+  - «Lovely»: Forma británica muy común de decir «perfecto» o «estupendo». *Nota:* Inglés británico coloquial; en EE. UU. se oiría más «Great».
 - **Ejercicios de Remember:**
   - r1 (gap): British English: the ___ is on your left. (American English: the elevator) → «lift».
   - r2 (mcq): 'Breakfast is from seven till ten.' Here 'till' means: → «until».
@@ -92,11 +94,15 @@ Las respuestas de hueco aparecen literalmente en su frase (comprobado por una pr
 - **Duración aproximada:** unos 66 s, con 16 intervenciones.
 - Personas adultas con cesión firmada de imagen y voz, sin música ni marcas de terceros. El modo guion queda como alternativa.
 
-## 7. Decisiones del autor
+## 7. Decisiones del autor aplicadas (2026-11-24)
 
-1. «Lovely» (c3) es un «perfecto» británico coloquial que hoy no se explica: ¿lo añadimos como expresión complementaria?
-2. Valorar si «I'm a light sleeper» es adecuado para A2 o pasa a complementaria.
-3. Escuchar la escena en :8766 (voces distinguibles, claridad a 0.9×, subtítulos sincronizados y, si procede, la voz en-GB).
-4. Confirmar la revisión: `review` pasa a `{"status": "reviewed", "reviewer": "<autor>", "date": "<fecha>"}`.
+1. «Lovely» (c3) añadida como expresión complementaria de inglés británico, sin tarjeta.
+2. «I'm a light sleeper» sustituida por «I can't sleep when it's noisy» (evaluada); la primera queda para B1.
+3. Se mantiene el contraste de vocabulario estadounidense y británico.
+
+**Pendiente del autor:**
+
+4. Escuchar la escena en :8766 (voces distinguibles, claridad a 0.9×, subtítulos sincronizados y, si procede, la voz en-GB).
+5. Confirmar la revisión: `review` pasa a `{"status": "reviewed", "reviewer": "<autor>", "date": "<fecha>"}`.
 
 No se encontraron errores objetivos (❌).

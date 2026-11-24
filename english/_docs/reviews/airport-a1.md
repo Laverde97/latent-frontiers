@@ -6,7 +6,7 @@ Leyenda: ✅ cumple · ⚠️ propuesta que requiere decisión del autor · ❌ 
 
 **Checking in at the airport** · A1 · acento principal `en-US`
 
-**Objetivo:** Hacer el check-in de un vuelo: mostrar el pasaporte, documentar una maleta, elegir asiento y entender la puerta y la hora de embarque.
+**Objetivo:** Hacer el check-in de un vuelo: mostrar el pasaporte, facturar una maleta, elegir asiento y entender la puerta y la hora de embarque.
 
 ## 1. Personajes y voces
 
@@ -26,17 +26,17 @@ El tipo de voz se deduce del nombre que publica el navegador y no se garantiza. 
 | c2 | Daniel | To Chicago. | A Chicago. | 3.9–6.1 s |
 | c3 | Agent | Can I see your passport, please? | ¿Me permite su pasaporte, por favor? | 6.3–9.7 s |
 | c4 | Daniel | Sure. Here you go. | Claro. Aquí tiene. | 9.9–12.5 s |
-| c5 | Agent | Thank you. Do you have any bags to check? | Gracias. ¿Tiene maletas para documentar? | 12.7–17.1 s |
+| c5 | Agent | Thank you. Do you have any bags to check? | Gracias. ¿Tiene maletas para facturar? | 12.7–17.1 s |
 | c6 | Daniel | Just one. And this is my carry-on. | Solo una. Y este es mi equipaje de mano. | 17.3–21.0 s |
 | c7 | Agent | OK. Window or aisle? | Bien. ¿Ventanilla o pasillo? | 21.2–23.8 s |
 | c8 | Daniel | An aisle seat, please. | Pasillo, por favor. | 24.0–26.6 s |
-| c9 | Agent | Here's your boarding pass. Your gate is B12. | Aquí tiene su pase de abordar. Su puerta es la B12. | 26.8–30.9 s |
+| c9 | Agent | Here's your boarding pass. Your gate is B12. | Aquí tiene su tarjeta de embarque. Su puerta es la B12. | 26.8–30.9 s |
 | c10 | Daniel | What time does boarding start? | ¿A qué hora empieza el embarque? | 31.1–34.1 s |
 | c11 | Agent | Boarding starts at ten fifteen. | El embarque empieza a las diez y cuarto. | 34.3–37.3 s |
 | c12 | Daniel | Great. Thank you! | Perfecto. ¡Gracias! | 37.5–39.8 s |
 | c13 | Agent | You're welcome. Have a nice flight! | De nada. ¡Que tenga buen vuelo! | 40.0–43.4 s |
 | c14 | Announcer | Flight 304 to Chicago is now boarding at gate B12. | El vuelo 304 a Chicago está embarcando en la puerta B12. | 43.6–48.4 s |
-| c15 | Announcer | Please have your boarding pass ready. | Por favor, tengan listo su pase de abordar. | 48.6–52.0 s |
+| c15 | Announcer | Please have your boarding pass ready. | Por favor, tengan lista su tarjeta de embarque. | 48.6–52.0 s |
 
 ## 3. Nivel, lenguaje y acento
 
@@ -45,9 +45,10 @@ El tipo de voz se deduce del nombre que publica el navegador y no se garantiza. 
 | Situación A1 (MCER: viajar, trámites sencillos) | ✅ | Facturación predecible, con preguntas cerradas y respuestas cortas («To Chicago.», «Just one.»). |
 | Longitud de las frases | ✅ | Todas tienen 9 palabras o menos, salvo el anuncio de embarque (c14), que es un anuncio público con un formato fijo. |
 | Acento | ✅ | Solo inglés estadounidense (en-US), como corresponde a A1. |
-| Vocabulario contextual | ✅ | 8 expresiones evaluadas (pasaporte, maletas para documentar, equipaje de mano, ventanilla o pasillo, pase de abordar, embarque y despedida) y 2 complementarias («Here you go» y «is now boarding»). |
+| Vocabulario contextual | ✅ | 8 expresiones evaluadas (pasaporte, maletas para facturar, equipaje de mano, ventanilla o pasillo, tarjeta de embarque, embarque y despedida) y 2 complementarias («Here you go» y «is now boarding»). |
 | Errores previsibles | ✅ | «isle» en lugar de «aisle» y «your welcome» en lugar de «you're welcome» reciben una explicación específica sin aceptarse. |
-| Variante latinoamericana de las traducciones | ⚠️ | Uso «documentar», «pase de abordar» y «embarque». Decide si prefieres «abordaje» o «embarque» y si mantienes «documentar» frente a «facturar». |
+| Traducciones | ✅ | Decisión del autor: «facturar» y «embarque» (tarjeta de embarque) como términos principales; «documentar», «pase de abordar» y «abordaje» aparecen como variantes regionales en las notas. |
+| Anuncio de embarque | ✅ | Decisión del autor: se mantiene (c14, 10 palabras; c15, 6 palabras). La puerta B12 y la hora siguen evaluándose (u4, u5). |
 
 ## 4. Understand: qué se oye y dónde
 
@@ -71,11 +72,11 @@ Las respuestas de hueco aparecen literalmente en su frase (comprobado por una pr
 - **Expresiones evaluadas** (pasan al repaso espaciado):
   - «Where are you flying»: Pregunta por tu destino: «¿a dónde vuela?».
   - «Can I see your passport»: Petición cortés para que muestres el pasaporte.
-  - «Do you have any bags to check»: ¿Tiene maletas para documentar (que viajan en la bodega del avión)? *Nota:* «Check a bag» = documentar una maleta; no es «check» = revisar.
+  - «Do you have any bags to check»: ¿Tiene maletas para facturar (que viajan en la bodega del avión)? *Nota:* «Check a bag» = facturar una maleta; no es «check» = revisar. En partes de América Latina se dice «documentar».
   - «carry-on»: El equipaje de mano que llevas contigo en la cabina.
   - «Window or aisle»: Asiento de ventanilla o de pasillo. *Nota:* «Aisle» suena como «I'll»: la s no se pronuncia.
-  - «boarding pass»: La tarjeta (o pantalla) para subir al avión: pase de abordar.
-  - «Boarding starts at»: La hora a la que empieza el embarque.
+  - «boarding pass»: El documento (en papel o en pantalla) para subir al avión: la tarjeta de embarque. *Nota:* En América Latina también se dice «pase de abordar».
+  - «Boarding starts at»: La hora a la que empieza el embarque. *Nota:* En partes de América Latina se dice «abordaje».
   - «Have a nice flight»: Despedida amable: «¡que tenga buen vuelo!».
 - **Complementarias** («También útil», sin tarjeta):
   - «Here you go»: Se dice al entregar algo; más informal que «Here you are».
@@ -93,10 +94,13 @@ Las respuestas de hueco aparecen literalmente en su frase (comprobado por una pr
 - **Duración aproximada:** unos 52 s, con 15 intervenciones.
 - Personas adultas con cesión firmada de imagen y voz, sin música ni marcas de terceros. El modo guion queda como alternativa.
 
-## 7. Decisiones del autor
+## 7. Decisiones del autor aplicadas (2026-11-24)
 
-1. «documentar» o «facturar» y «embarque» o «abordaje» en las traducciones.
-2. Confirmar que el anuncio de embarque (dos líneas de «Announcer») es adecuado en A1, o dejarlo como complementario.
+1. Traducciones principales «facturar» y «embarque»; «documentar» y «abordaje» como variantes regionales explicadas.
+2. Se mantiene el anuncio de embarque, breve y claro; la puerta B12 y la hora siguen como comprensión auditiva.
+
+**Pendiente del autor:**
+
 3. Escuchar la escena en :8766 (voces distinguibles, claridad a 0.8×, subtítulos sincronizados y, si procede, la voz en-GB).
 4. Confirmar la revisión: `review` pasa a `{"status": "reviewed", "reviewer": "<autor>", "date": "<fecha>"}`.
 

@@ -371,3 +371,37 @@ test('new scenes: complementary expressions are explained but never become revie
   }
 });
 
+
+/* ---- author decisions of 2026-11-24 on the three new scenes -------------- */
+test('airport-a1: Spanish uses «facturar» / «embarque»; «documentar», «pase de abordar» and «abordaje» only as regional notes', () => {
+  const s = NEW.find((x) => x.id === 'airport-a1');
+  assert.match(s.cues.find((c) => c.id === 'c5').es, /facturar/);
+  const main = JSON.stringify([s.goal, s.cues, s.expressions.map((x) => x.meaning)]);
+  assert.ok(!/documentar|pase de abordar|abordaje/.test(main), 'the regional variants are not the main translation');
+  const notes = s.expressions.map((x) => (x.note ? x.note.es : '')).join(' ');
+  for (const v of ['documentar', 'pase de abordar', 'abordaje']) { assert.ok(notes.includes(v), `variant explained: ${v}`); }
+  assert.ok(s.cues.some((c) => c.speaker === 'Announcer' && /gate B12/.test(c.text)));
+});
+
+test('hotel-a2: «I can\'t sleep when it\'s noisy» replaces «I\'m a light sleeper» (kept for B1); «Lovely» is complementary', () => {
+  const s = NEW.find((x) => x.id === 'hotel-a2');
+  assert.ok(!JSON.stringify(s).includes('light sleeper'));
+  const x = s.expressions.find((e) => e.id === 'cant-sleep-noisy');
+  assert.ok(s.remember.items.includes(x.id) && s.cues.find((c) => c.id === x.cue).text.includes(x.text));
+  const lovely = s.expressions.find((e) => e.id === 'lovely');
+  assert.ok(lovely && !s.remember.items.includes('lovely') && s.cues.find((c) => c.id === lovely.cue).text.includes('Lovely'));
+});
+
+test('pharmacy-a2: c10 split into two consecutive lines; lozenges complementary and never an answer', () => {
+  const s = NEW.find((x) => x.id === 'pharmacy-a2');
+  const [c10, c11] = ['c10', 'c11'].map((id) => s.cues.find((c) => c.id === id));
+  assert.match(c10.text, /read the label/);
+  assert.match(c11.text, /follow the directions on the box/);
+  assert.ok(c10.end < c11.start && s.cues.indexOf(c11) === s.cues.indexOf(c10) + 1);
+  assert.ok(!s.remember.items.includes('lozenges'));
+  for (const e of [...s.understand.exercises, ...s.remember.exercises]) {
+    const ans = e.type === 'mcq' ? e.options[e.answer] : (e.accept || []).join(' ');
+    assert.ok(!/lozenge/i.test(ans), `${e.id} does not assess lozenges`);
+  }
+  assert.match(s.cues.map((c) => c.text).join(' '), /nine fifty/);
+});

@@ -30,13 +30,14 @@ El tipo de voz se deduce del nombre que publica el navegador y no se garantiza. 
 | c7 | Pharmacist | Sure. Here in the US, we call it acetaminophen. | Claro. Aquí en Estados Unidos lo llamamos acetaminofén. | 25.6–30.0 s |
 | c8 | Sophie | Oh, I didn't know that! Do I need a prescription? | ¡Ah, no lo sabía! ¿Necesito receta? | 30.2–35.0 s |
 | c9 | Pharmacist | No, you can buy it over the counter. | No, se vende sin receta. | 35.2–39.3 s |
-| c10 | Pharmacist | Please read the label before you take it, and follow the directions on the box. | Por favor, lea la etiqueta antes de tomarlo y siga las indicaciones de la caja. | 39.5–46.1 s |
-| c11 | Pharmacist | Are you taking any other medicine? | ¿Está tomando algún otro medicamento? | 46.3–49.7 s |
-| c12 | Sophie | No, nothing else. | No, nada más. | 49.9–52.2 s |
-| c13 | Pharmacist | OK. If you don't feel better in a few days, see a doctor. | Bien. Si no se siente mejor en unos días, vaya al médico. | 52.4–58.3 s |
-| c14 | Sophie | I will. And some throat lozenges too, please. | Lo haré. Y unas pastillas para la garganta también, por favor. | 58.5–62.6 s |
-| c15 | Pharmacist | Good idea. That's nine fifty, please. | Buena idea. Son nueve con cincuenta, por favor. | 62.8–66.2 s |
-| c16 | Sophie | Here you are. Thanks for your help! | Aquí tiene. ¡Gracias por su ayuda! | 66.4–70.1 s |
+| c10 | Pharmacist | Please read the label before you take it. | Por favor, lea la etiqueta antes de tomarlo. | 39.5–42.9 s |
+| c11 | Pharmacist | And follow the directions on the box. | Y siga las indicaciones de la caja. | 43.1–46.1 s |
+| c12 | Pharmacist | Are you taking any other medicine? | ¿Está tomando algún otro medicamento? | 46.3–49.7 s |
+| c13 | Sophie | No, nothing else. | No, nada más. | 49.9–52.2 s |
+| c14 | Pharmacist | OK. If you don't feel better in a few days, see a doctor. | Bien. Si no se siente mejor en unos días, vaya al médico. | 52.4–58.3 s |
+| c15 | Sophie | I will. And some throat lozenges too, please. | Lo haré. Y unas pastillas para la garganta también, por favor. | 58.5–62.6 s |
+| c16 | Pharmacist | Good idea. That's nine fifty, please. | Buena idea. Son nueve con cincuenta, por favor. | 62.8–66.2 s |
+| c17 | Sophie | Here you are. Thanks for your help! | Aquí tiene. ¡Gracias por su ayuda! | 66.4–70.1 s |
 
 ## 3. Nivel, lenguaje y acento
 
@@ -46,8 +47,8 @@ El tipo de voz se deduce del nombre que publica el navegador y no se garantiza. 
 | Sin dosis ni frecuencias | ✅ | Ajuste del autor aplicado: el diálogo no recomienda cantidades, dosis ni frecuencias. Usa instrucciones generales de seguridad: leer la etiqueta, seguir las indicaciones de la caja, informar de otros medicamentos e ir al médico si no mejora. Una prueba unitaria rechaza expresiones de dosificación. El objetivo indica que es un diálogo didáctico, no un consejo médico. |
 | Diferencias lingüísticas | ✅ | paracetamol (UK) / acetaminophen (US), dichas en el diálogo (c6 y c7); «chemist's» (UK) como complementaria, marcada como no dicha en la escena; «I've got» (UK) frente a «I have». |
 | Acento | ✅ | Farmacéutico en-US (acento principal A2) y Sophie en-GB como introducción. |
-| Comprensión de instrucciones | ✅ | u4–u7 evalúan instrucciones generales que se oyen literalmente en c9–c13. |
-| Longitud de las frases | ⚠️ | c10 tiene 15 palabras («Please read the label before you take it, and follow the directions on the box.») y c13 tiene 13. Son instrucciones típicas de A2, pero c10 podría dividirse en dos frases («…before you take it. Follow the directions on the box.»). Se cambia solo si lo decides. |
+| Comprensión de instrucciones | ✅ | u4–u7 evalúan instrucciones generales que se oyen literalmente en c9–c14. |
+| Intervenciones cortas | ✅ | Decisión del autor: la antigua c10 (15 palabras) se divide en c10 «Please read the label before you take it.» y c11 «And follow the directions on the box.»; los tiempos posteriores no cambian. |
 
 ## 4. Understand: qué se oye y dónde
 
@@ -57,15 +58,15 @@ El tipo de voz se deduce del nombre que publica el navegador y no se garantiza. 
 | u2 | detail | What are Sophie's symptoms? | A sore throat and a cough | c2: «Hello. I've got a sore throat and a bit of a cough.» |
 | u3 | context | Listen to line 7. In the US, paracetamol is called ___. | acetaminophen | c7: «Sure. Here in the US, we call it acetaminophen.» |
 | u4 | intention | 'You can buy it over the counter.' What does the pharmacist mean? | You don't need a prescription | c9: «No, you can buy it over the counter.» |
-| u5 | detail | What should Sophie do before she takes it? | Read the label and follow the directions on the box | c10: «Please read the label before you take it, and follow the directions on the box.» |
-| u6 | detail | What does the pharmacist ask her about? | If she is taking any other medicine | c11: «Are you taking any other medicine?» |
-| u7 | detail | What should she do if she doesn't feel better in a few days? | See a doctor | c13: «OK. If you don't feel better in a few days, see a doctor.» |
+| u5 | detail | What should Sophie do before she takes it? | Read the label and follow the directions on the box | c10: «Please read the label before you take it.» |
+| u6 | detail | What does the pharmacist ask her about? | If she is taking any other medicine | c12: «Are you taking any other medicine?» |
+| u7 | detail | What should she do if she doesn't feel better in a few days? | See a doctor | c14: «OK. If you don't feel better in a few days, see a doctor.» |
 
 Las respuestas de hueco aparecen literalmente en su frase (comprobado por una prueba unitaria). Las de opción múltiple tienen un único distractor plausible que el audio descarta.
 
 ## 5. Repeat, Speak y Remember
 
-- **Repeat** (con la voz de cada personaje): c2 «Hello. I've got a sore throat and a bit of a cough.»; c6 «No, I don't think so. Have you got any paracetamol?»; c8 «Oh, I didn't know that! Do I need a prescription?»; c16 «Here you are. Thanks for your help!».
+- **Repeat** (con la voz de cada personaje): c2 «Hello. I've got a sore throat and a bit of a cough.»; c6 «No, I don't think so. Have you got any paracetamol?»; c8 «Oh, I didn't know that! Do I need a prescription?»; c17 «Here you are. Thanks for your help!».
 - **Reto oral:** Estás en una farmacia. Describe dos síntomas sencillos, di desde cuándo los tienes y pregunta si necesitas receta. Da las gracias.
   - Modelo: «Hello. I've got a headache and a runny nose. Since yesterday. Have you got anything for a cold? Do I need a prescription? OK, I'll read the label. Thanks for your help!»
   - Rúbrica: Describí dos síntomas, dije desde cuándo y pregunté por la receta.; Usé formas corteses («please», «Could I…?», «thank you»).; Hablé sin pausas largas (las pausas cortas están bien).; Un farmacéutico me entendería a la primera.
@@ -81,7 +82,7 @@ Las respuestas de hueco aparecen literalmente en su frase (comprobado por una pr
 - **Complementarias** («También útil», sin tarjeta):
   - «acetaminophen»: El nombre estadounidense del paracetamol. *Nota:* Reino Unido: paracetamol. EE. UU.: acetaminophen. El mismo medicamento con otro nombre.
   - «chemist's»: Británico de farmacia (EE. UU.: pharmacy, drugstore). *Nota:* No se dice en la escena: en su país, Sophie podría llamar a esta tienda «the chemist's».
-  - «throat lozenges»: Pastillas para chupar para la garganta.
+  - «throat lozenges»: Pastillas para chupar para la garganta. *Nota:* Vocabulario complementario: no se evalúa.
 - **Ejercicios de Remember:**
   - r1 (gap): No prescription needed: you can buy it over the ___. → «counter».
   - r2 (mcq): You don't feel better after a few days. The pharmacist says: → «See a doctor.».
@@ -92,15 +93,19 @@ Las respuestas de hueco aparecen literalmente en su frase (comprobado por una pr
 
 - **Reparto:** 2 adultos: farmacéutico con acento en-US (hombre) y turista con acento británico estándar (en-GB, mujer).
 - **Lugar y objetos:** Mostrador con estantes y cajas genéricas sin marcas reales; bata blanca; ninguna marca comercial visible.
-- **Duración aproximada:** unos 70 s, con 16 intervenciones.
+- **Duración aproximada:** unos 70 s, con 17 intervenciones.
 - Personas adultas con cesión firmada de imagen y voz, sin música ni marcas de terceros. El modo guion queda como alternativa.
 
-## 7. Decisiones del autor
+## 7. Decisiones del autor aplicadas (2026-11-24)
 
-1. Dividir o no c10 en dos frases.
-2. Confirmar el precio en dólares (c15) o eliminarlo para centrarse en la salud.
-3. Valorar si «throat lozenges» (complementaria) es útil para A2.
-4. Escuchar la escena en :8766 (voces distinguibles, claridad a 0.9×, subtítulos sincronizados y, si procede, la voz en-GB).
-5. Confirmar la revisión: `review` pasa a `{"status": "reviewed", "reviewer": "<autor>", "date": "<fecha>"}`.
+1. c10 dividida en dos intervenciones (c10 y c11).
+2. Se mantiene el precio (c16) como parte de la conversación cotidiana.
+3. «throat lozenges» como vocabulario complementario, sin evaluarse.
+4. Sin recomendaciones de dosis ni de frecuencia (comprobado por una prueba unitaria).
+
+**Pendiente del autor:**
+
+5. Escuchar la escena en :8766 (voces distinguibles, claridad a 0.9×, subtítulos sincronizados y, si procede, la voz en-GB).
+6. Confirmar la revisión: `review` pasa a `{"status": "reviewed", "reviewer": "<autor>", "date": "<fecha>"}`.
 
 No se encontraron errores objetivos (❌).

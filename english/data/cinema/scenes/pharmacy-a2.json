@@ -36,13 +36,14 @@
     {"id": "c7", "start": 25.6, "end": 30.0, "speaker": "Pharmacist", "text": "Sure. Here in the US, we call it acetaminophen.", "es": "Claro. Aquí en Estados Unidos lo llamamos acetaminofén."},
     {"id": "c8", "start": 30.2, "end": 35.0, "speaker": "Sophie", "text": "Oh, I didn't know that! Do I need a prescription?", "es": "¡Ah, no lo sabía! ¿Necesito receta?"},
     {"id": "c9", "start": 35.2, "end": 39.3, "speaker": "Pharmacist", "text": "No, you can buy it over the counter.", "es": "No, se vende sin receta."},
-    {"id": "c10", "start": 39.5, "end": 46.1, "speaker": "Pharmacist", "text": "Please read the label before you take it, and follow the directions on the box.", "es": "Por favor, lea la etiqueta antes de tomarlo y siga las indicaciones de la caja."},
-    {"id": "c11", "start": 46.3, "end": 49.7, "speaker": "Pharmacist", "text": "Are you taking any other medicine?", "es": "¿Está tomando algún otro medicamento?"},
-    {"id": "c12", "start": 49.9, "end": 52.2, "speaker": "Sophie", "text": "No, nothing else.", "es": "No, nada más."},
-    {"id": "c13", "start": 52.4, "end": 58.3, "speaker": "Pharmacist", "text": "OK. If you don't feel better in a few days, see a doctor.", "es": "Bien. Si no se siente mejor en unos días, vaya al médico."},
-    {"id": "c14", "start": 58.5, "end": 62.6, "speaker": "Sophie", "text": "I will. And some throat lozenges too, please.", "es": "Lo haré. Y unas pastillas para la garganta también, por favor."},
-    {"id": "c15", "start": 62.8, "end": 66.2, "speaker": "Pharmacist", "text": "Good idea. That's nine fifty, please.", "es": "Buena idea. Son nueve con cincuenta, por favor."},
-    {"id": "c16", "start": 66.4, "end": 70.1, "speaker": "Sophie", "text": "Here you are. Thanks for your help!", "es": "Aquí tiene. ¡Gracias por su ayuda!"}
+    {"id": "c10", "start": 39.5, "end": 42.9, "speaker": "Pharmacist", "text": "Please read the label before you take it.", "es": "Por favor, lea la etiqueta antes de tomarlo."},
+    {"id": "c11", "start": 43.1, "end": 46.1, "speaker": "Pharmacist", "text": "And follow the directions on the box.", "es": "Y siga las indicaciones de la caja."},
+    {"id": "c12", "start": 46.3, "end": 49.7, "speaker": "Pharmacist", "text": "Are you taking any other medicine?", "es": "¿Está tomando algún otro medicamento?"},
+    {"id": "c13", "start": 49.9, "end": 52.2, "speaker": "Sophie", "text": "No, nothing else.", "es": "No, nada más."},
+    {"id": "c14", "start": 52.4, "end": 58.3, "speaker": "Pharmacist", "text": "OK. If you don't feel better in a few days, see a doctor.", "es": "Bien. Si no se siente mejor en unos días, vaya al médico."},
+    {"id": "c15", "start": 58.5, "end": 62.6, "speaker": "Sophie", "text": "I will. And some throat lozenges too, please.", "es": "Lo haré. Y unas pastillas para la garganta también, por favor."},
+    {"id": "c16", "start": 62.8, "end": 66.2, "speaker": "Pharmacist", "text": "Good idea. That's nine fifty, please.", "es": "Buena idea. Son nueve con cincuenta, por favor."},
+    {"id": "c17", "start": 66.4, "end": 70.1, "speaker": "Sophie", "text": "Here you are. Thanks for your help!", "es": "Aquí tiene. ¡Gracias por su ayuda!"}
   ],
   "expressions": [
     {"id": "sore-throat", "text": "I've got a sore throat", "cue": "c2", "register": "neutral", "meaning": {"en": "My throat hurts.", "es": "Me duele la garganta."}, "note": {"en": "'I've got' is very common in British English; in American English people also say 'I have'.", "es": "«I've got» es muy común en el británico; en el estadounidense también se dice «I have»."}},
@@ -52,10 +53,10 @@
     {"id": "prescription", "text": "Do I need a prescription", "cue": "c8", "register": "neutral", "meaning": {"en": "Do I need a doctor's written order to buy it?", "es": "¿Necesito receta médica?"}},
     {"id": "over-the-counter", "text": "over the counter", "cue": "c9", "register": "neutral", "meaning": {"en": "You can buy it without a prescription.", "es": "Se puede comprar sin receta."}},
     {"id": "read-label", "text": "read the label", "cue": "c10", "register": "neutral", "meaning": {"en": "Read the information printed on the box or bottle.", "es": "Leer la información de la caja o el frasco."}},
-    {"id": "see-doctor", "text": "see a doctor", "cue": "c13", "register": "neutral", "meaning": {"en": "Go to a doctor for help.", "es": "Ir al médico."}},
+    {"id": "see-doctor", "text": "see a doctor", "cue": "c14", "register": "neutral", "meaning": {"en": "Go to a doctor for help.", "es": "Ir al médico."}},
     {"id": "acetaminophen", "text": "acetaminophen", "cue": "c7", "register": "neutral", "meaning": {"en": "The American name for paracetamol.", "es": "El nombre estadounidense del paracetamol."}, "note": {"en": "UK: paracetamol. US: acetaminophen. Same medicine, different name.", "es": "Reino Unido: paracetamol. EE. UU.: acetaminophen. El mismo medicamento con otro nombre."}},
     {"id": "chemists", "text": "chemist's", "register": "neutral", "meaning": {"en": "British for a shop that sells medicine (US: pharmacy, drugstore).", "es": "Británico de farmacia (EE. UU.: pharmacy, drugstore)."}, "note": {"en": "Not said in the scene: Sophie might call this shop 'the chemist's' at home.", "es": "No se dice en la escena: en su país, Sophie podría llamar a esta tienda «the chemist's»."}},
-    {"id": "lozenges", "text": "throat lozenges", "cue": "c14", "register": "neutral", "meaning": {"en": "Small sweets for a sore throat.", "es": "Pastillas para chupar para la garganta."}}
+    {"id": "lozenges", "text": "throat lozenges", "cue": "c15", "register": "neutral", "meaning": {"en": "Small sweets for a sore throat.", "es": "Pastillas para chupar para la garganta."}, "note": {"en": "Complementary vocabulary: it is not assessed.", "es": "Vocabulario complementario: no se evalúa."}}
   ],
   "understand": {
     "intro": {"en": "Watch the scene once without subtitles. Then answer. You can listen to each line again.", "es": "Mira la escena una vez sin subtítulos. Después responde. Puedes volver a escuchar cada frase."},
@@ -65,11 +66,11 @@
       {"id": "u3", "type": "gap", "kind": "context", "cue": "c7", "prompt": "Listen to line 7. In the US, paracetamol is called ___.", "accept": ["acetaminophen"], "nearMiss": [{"answers": ["acetaminofen", "acetominophen", "acetaminofén"], "feedback": {"en": "Almost! Check the spelling: a-ce-ta-mi-no-phen.", "es": "¡Casi! Revisa la ortografía: a-ce-ta-mi-no-phen."}}]},
       {"id": "u4", "type": "mcq", "kind": "intention", "cue": "c9", "prompt": "'You can buy it over the counter.' What does the pharmacist mean?", "options": ["You don't need a prescription", "You must see a doctor first", "It is not for sale"], "answer": 0},
       {"id": "u5", "type": "mcq", "kind": "detail", "cue": "c10", "prompt": "What should Sophie do before she takes it?", "options": ["Read the label and follow the directions on the box", "Ask a friend", "Call her hotel"], "answer": 0},
-      {"id": "u6", "type": "mcq", "kind": "detail", "cue": "c11", "prompt": "What does the pharmacist ask her about?", "options": ["If she is taking any other medicine", "If she has her passport", "If she wants a bag"], "answer": 0},
-      {"id": "u7", "type": "mcq", "kind": "detail", "cue": "c13", "prompt": "What should she do if she doesn't feel better in a few days?", "options": ["See a doctor", "Go back to the pharmacy for more", "Buy some lozenges"], "answer": 0}
+      {"id": "u6", "type": "mcq", "kind": "detail", "cue": "c12", "prompt": "What does the pharmacist ask her about?", "options": ["If she is taking any other medicine", "If she has her passport", "If she wants a bag"], "answer": 0},
+      {"id": "u7", "type": "mcq", "kind": "detail", "cue": "c14", "prompt": "What should she do if she doesn't feel better in a few days?", "options": ["See a doctor", "Go back to the pharmacy for more", "Buy some lozenges"], "answer": 0}
     ]
   },
-  "repeat": {"intro": {"en": "Listen to each line, then say it with the same rhythm. Record yourself and compare.", "es": "Escucha cada frase y repítela con el mismo ritmo. Grábate y compara."}, "cues": ["c2", "c6", "c8", "c16"]},
+  "repeat": {"intro": {"en": "Listen to each line, then say it with the same rhythm. Record yourself and compare.", "es": "Escucha cada frase y repítela con el mismo ritmo. Grábate y compara."}, "cues": ["c2", "c6", "c8", "c17"]},
   "speak": {
     "challenge": {"prompt": "You are at a pharmacy. Describe two simple symptoms, say since when you have them, and ask if you need a prescription. Say thank you.", "promptEs": "Estás en una farmacia. Describe dos síntomas sencillos, di desde cuándo los tienes y pregunta si necesitas receta. Da las gracias.", "seconds": [30, 60], "prepare": ["I've got a … and a …", "Since …", "Have you got anything for a cold?", "Do I need a prescription?", "Thanks for your help!"], "model": "Hello. I've got a headache and a runny nose. Since yesterday. Have you got anything for a cold? Do I need a prescription? OK, I'll read the label. Thanks for your help!"},
     "rubric": [

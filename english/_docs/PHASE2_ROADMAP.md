@@ -46,6 +46,7 @@ review: { status, reviewer, date }
 | **C1** | Acentos británicos e internacionales | Lenguaje espontáneo, expresiones idiomáticas, solapamientos y conversaciones complejas. |
 
 - **Declaración:** cada escena declara su acento principal (`accent`), y cada personaje el suyo (`voice.accent`).
+- **Reservado para B1** (decisión del autor, 2026-11-24): «I'm a light sleeper», retirada de hotel-a2 y sustituida por «I can't sleep when it's noisy».
 - **Escenas A1 actuales:** no se modifican; ya declaran en-US por personaje. El acento de escena se añadirá con las próximas escenas.
 - **Síntesis de voz:** a partir de B1, el reparto prioriza voces en-GB cuando el navegador las tiene. La interfaz nunca afirma que la pronunciación esté garantizada, porque depende de las voces instaladas.
 - **Velocidad:** la dificultad viene del habla natural (contracciones, enlaces entre palabras, ritmo), no de acelerar una voz. El ajuste de velocidad sirve para bajar el ritmo y no se usa como sustituto de la autenticidad.

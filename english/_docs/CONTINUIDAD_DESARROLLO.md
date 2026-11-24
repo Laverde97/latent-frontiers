@@ -385,3 +385,15 @@ Restricciones permanentes:
   - unitarias 101/101 y base de datos 18/18;
   - `cinema.spec.js` 18/18: las 5 fases de cada escena nueva con voces diferenciadas y orden del diálogo, más el selector de acento sin cambios en el progreso.
 - **Restaurant A1:** sin cambios de contenido; sigue en `draft` hasta la comprobación de escucha del autor.
+
+## 14. Decisiones del autor sobre airport-a1, hotel-a2 y pharmacy-a2 (2026-11-24)
+
+| Escena | Cambio aplicado |
+|---|---|
+| airport-a1 | Traducciones principales «facturar» y «embarque» (tarjeta de embarque). «documentar», «pase de abordar» y «abordaje» pasan a notas de variantes regionales. Se mantienen el anuncio de embarque, la puerta B12 y la hora. |
+| hotel-a2 | c11 «I can't sleep when it's noisy» (evaluada, `cant-sleep-noisy`) sustituye a «I'm a light sleeper», reservada para B1. «Lovely» (c3) como expresión complementaria. |
+| pharmacy-a2 | La antigua c10 se divide en c10 y c11; las siguientes se renumeran (c12–c17) sin cambiar los tiempos. Se mantiene el precio. «throat lozenges» es complementaria y no se evalúa. Sin dosis ni frecuencias. |
+
+- Las revisiones `_docs/reviews/{airport-a1,hotel-a2,pharmacy-a2}.md` muestran estas decisiones como aplicadas; solo queda pendiente la escucha del autor.
+- Las cuatro escenas siguen en `draft`. Las E2E usan voces simuladas: no verifican las voces reales del navegador.
+- Pruebas unitarias nuevas para cada decisión.
