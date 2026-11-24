@@ -165,3 +165,23 @@ Requisitos para implementarlo sin comprometer la seguridad:
 5. El modo local guionizado sigue siendo el predeterminado y gratuito.
 
 Mientras no exista esa infraestructura, la interfaz dice explícitamente que el modo IA no está disponible.
+
+### Reproductor de YouTube (`app/ui/components/youtube.js`)
+
+- **Uso:** `scenePlayer` lo usa para `youtube-nocookie`.
+- **Privacidad:**
+  - No se pide nada a YouTube hasta que el estudiante pulsa «Cargar el vídeo de YouTube».
+  - El consentimiento es de sesión: se guarda en una variable del módulo, nunca en el progreso ni en localStorage.
+  - Usa el host `youtube-nocookie.com`.
+- **Carga:** `iframe_api` oficial, una sola vez, con tiempo límite.
+- **Controles,** fuera del reproductor:
+  - reproducir y pausar;
+  - línea anterior, repetir y siguiente (`seekTo` y pausa en `cue.end`, con sondeo cada 100 ms);
+  - velocidad, solo con las que ofrece el vídeo;
+  - subtítulos con o sin, que recrean el reproductor con `cc_load_policy`.
+- **Errores** 100, 101 o 150, o la API no carga: enlace oficial y «vuelve a responder», sin modo guion.
+- **Fases:**
+  - Understand muestra botones de fragmento por pregunta;
+  - Repeat añade «Ver la frase en el vídeo»;
+  - el progreso v3 no cambia.
+- **Pruebas:** `_tests/e2e/youtube.spec.js` simula la API `YT` y falla si sale cualquier petición real a YouTube.

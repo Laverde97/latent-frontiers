@@ -333,6 +333,10 @@
 .efl-scene__art img { display: block; width: 100%; max-width: 40rem; height: auto; border-radius: var(--efl-radius); border: 1px solid var(--lf-line, #E2E8F0); }
 .efl-video-frame { background: #111; border-radius: var(--efl-radius); overflow: hidden; max-width: 48rem; }
 .efl-video { display: block; width: 100%; height: auto; min-height: 8rem; }
+.efl-yt__frame { aspect-ratio: 16 / 9; }
+.efl-yt__frame iframe, .efl-yt__frame > div { display: block; width: 100%; height: 100%; border: 0; }
+.efl-yt__line { display: grid; gap: .25rem; }
+.efl-yt__consent { max-width: 48rem; }
 .efl-captions {
   max-width: 48rem; min-height: 3.2rem; margin: 0.4rem 0; padding: 0.45rem 0.8rem;
   background: #1b1b1f; color: #fff; border-radius: 8px; text-align: center; font-size: 1.05rem; line-height: 1.35;

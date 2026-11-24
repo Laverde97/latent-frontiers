@@ -9,8 +9,10 @@
                        pause, speed, previous / next / repeat line and an
                        interactive transcript. Only own or licensed media:
                        the validator requires a complete, verified licence.
-     youtube-nocookie  accepted by the schema, NOT played in this release
-     vimeo             (no third-party iframe is loaded): the scene falls
+     youtube-nocookie  official YouTube IFrame player, loaded only after
+                       the learner agrees (youtube.js). Never script mode.
+     vimeo             accepted by the schema, NOT played in this release
+                       (no third-party iframe is loaded): the scene falls
                        back to script mode and says so.
    Captions mode (en | en-es | off) is shared by both players and kept for
    the page session only (it is not progress, so it is never stored).
@@ -23,6 +25,7 @@ import { cuesToLines, cuesToVTT, cueAt, cueAtOrBefore } from '../../core/cues.js
 import { PLAYABLE_PROVIDERS } from '../../core/content.js';
 import { getEnglishVoices, ttsSupported } from '../../audio/tts.js';
 import { castVoices, LEVEL_RATE, ACCENTS } from '../../audio/voices.js';
+import { youtubePlayer } from './youtube.js';
 
 export const CAPTION_MODES = ['en', 'en-es', 'off'];
 let captionMode = 'en';
@@ -226,6 +229,7 @@ function illustration(scene, lang) {
 export function scenePlayer(scene, ctx, opts = {}) {
   const provider = scene.media && scene.media.provider;
   if (provider === 'self') { return videoPlayer(scene, ctx, opts); }
+  if (provider === 'youtube-nocookie') { return youtubePlayer(scene, ctx, { ...opts, captionStrip }); }
   const wrap = h('div', { class: 'efl-scene-player' });
   if (!PLAYABLE_PROVIDERS.includes(provider)) {
     wrap.append(h('p', { class: 'efl-notice efl-notice--warn', role: 'note', 'data-testid': 'provider-pending' }, t('cin.providerPending', { provider: String(provider) })));

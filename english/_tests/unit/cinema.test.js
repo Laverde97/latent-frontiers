@@ -100,7 +100,10 @@ test('licences: any audiovisual provider needs a complete, verified licence; unk
   assert.ok(validateScene(own).some((e) => /relative src/.test(e)));
 
   const yt = clone(SCENE);
-  yt.media = { provider: 'youtube-nocookie', videoId: 'abcDEF12345', allowsSegments: false, license: { type: 'Standard YouTube', holder: 'Owner', url: 'https://example.org', verifiedAt: '2026-11-23' } };
+  yt.media = { provider: 'youtube-nocookie', videoId: 'abcDEF12345', allowsSegments: false, license: { type: 'youtube-standard', holder: 'Owner', url: 'https://example.org', verifiedAt: '2026-11-23' },
+    /* playable since the YouTube module: these fields are required too (see the YouTube tests below) */
+    url: 'https://www.youtube.com/watch?v=abcDEF12345', channel: { name: 'Owner', url: 'https://www.youtube.com/@owner' }, embeddable: { checkedAt: '2026-11-24' },
+    ownCaptions: false, transcript: { source: 'author-verified', verifiedBy: 'tests', verifiedAt: '2026-11-24' } };
   assert.deepEqual(validateScene(yt), []);
   yt.media.videoId = '';
   assert.ok(validateScene(yt).some((e) => /videoId/.test(e)));
@@ -404,4 +407,53 @@ test('pharmacy-a2: c10 split into two consecutive lines; lozenges complementary 
     assert.ok(!/lozenge/i.test(ans), `${e.id} does not assess lozenges`);
   }
   assert.match(s.cues.map((c) => c.text).join(' '), /nine fifty/);
+});
+
+/* ---- YouTube scenes (official IFrame player) ----------------------------- */
+const ytScene = (over = {}) => {
+  const s = JSON.parse(JSON.stringify(SCENE));
+  s.id = 'yt-fixture';
+  s.media = {
+    provider: 'youtube-nocookie', videoId: 'FIXTUREvid1', url: 'https://www.youtube.com/watch?v=FIXTUREvid1',
+    channel: { name: 'Fixture Channel', url: 'https://www.youtube.com/@fixture' }, embeddable: { checkedAt: '2026-11-24' },
+    allowsSegments: true, ownCaptions: false,
+    transcript: { source: 'author-verified', verifiedBy: 'tests', verifiedAt: '2026-11-24' },
+    license: { type: 'youtube-standard', holder: 'Fixture Channel', url: 'https://www.youtube.com/watch?v=FIXTUREvid1', verifiedAt: '2026-11-24' },
+    ...over
+  };
+  return s;
+};
+
+test('YouTube scenes: playable; url, channel, embedding check and author-verified transcript are required', async () => {
+  const { PLAYABLE_PROVIDERS } = await import('../../app/core/content.js');
+  assert.ok(PLAYABLE_PROVIDERS.includes('youtube-nocookie'));
+  assert.deepEqual(validateScene(ytScene()), []);
+  const has = (s, re) => validateScene(s).some((e) => re.test(e));
+  assert.ok(has(ytScene({ url: 'https://www.youtube.com/watch?v=OTHERvid22' }), /media\.url/));
+  assert.ok(has(ytScene({ channel: { name: 'X', url: 'http://x' } }), /media\.channel/));
+  assert.ok(has(ytScene({ embeddable: undefined }), /embeddable/));
+  assert.ok(has(ytScene({ transcript: undefined }), /author-verified/));
+  assert.ok(has(ytScene({ transcript: { source: 'auto-captions', verifiedBy: 'x', verifiedAt: '2026-11-24' } }), /author-verified/));
+  assert.ok(has(ytScene({ ownCaptions: undefined }), /ownCaptions must be/));
+  assert.deepEqual(validateScene(ytScene({ clip: { start: 0, end: 120 } })), []);
+  assert.ok(has(ytScene({ clip: { start: 10, end: 20 } }), /media\.clip/), 'every cue inside the clip');
+});
+
+test('YouTube scenes: no own captions under the standard licence; every non-gist question points to the line that supports it', () => {
+  assert.ok(validateScene(ytScene({ ownCaptions: true })).some((e) => /ownCaptions needs an open licence/.test(e)));
+  const cc = ytScene({ ownCaptions: true });
+  cc.media.license = { ...cc.media.license, type: 'CC-BY-4.0', attribution: { title: 'T', author: 'A', source: 'https://www.youtube.com/watch?v=FIXTUREvid1', licenseUrl: 'https://creativecommons.org/licenses/by/4.0/' } };
+  assert.deepEqual(validateScene(cc), []);
+  const s = ytScene();
+  delete s.understand.exercises.find((e) => e.kind !== 'gist').cue;
+  assert.ok(validateScene(s).some((e) => /must point to the line/.test(e)));
+});
+
+test('YouTube scenes: the licences page lists them; the index accepts a provider', async () => {
+  const { collectAttributions } = await import('../../app/core/content.js');
+  const rows = collectAttributions([ytScene()]);
+  assert.deepEqual(rows.map((r) => [r.kind, r.type, r.holder]), [['video', 'youtube-standard', 'Fixture Channel']]);
+  const idx = { scenes: [{ id: 'yt-fixture', title: 'T', level: 'B1', topic: 'travel', status: 'planned', provider: 'youtube-nocookie' }] };
+  assert.deepEqual(validateCinemaIndex(idx), []);
+  assert.ok(validateCinemaIndex({ scenes: [{ ...idx.scenes[0], provider: 'dailymotion' }] }).some((e) => /provider/.test(e)));
 });

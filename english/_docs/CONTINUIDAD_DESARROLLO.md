@@ -397,3 +397,22 @@ Restricciones permanentes:
 - Las revisiones `_docs/reviews/{airport-a1,hotel-a2,pharmacy-a2}.md` muestran estas decisiones como aplicadas; solo queda pendiente la escucha del autor.
 - Las cuatro escenas siguen en `draft`. Las E2E usan voces simuladas: no verifican las voces reales del navegador.
 - Pruebas unitarias nuevas para cada decisión.
+
+## 15. Módulo de vídeos de YouTube (2026-11-24)
+
+- **Implementado:**
+  - `youtube-nocookie` reproducible con el IFrame Player API oficial;
+  - carga solo tras el consentimiento de sesión;
+  - créditos (título, canal, enlace) y aviso de condiciones;
+  - repetición de frases mediante `seekTo`/pausa;
+  - subtítulos del reproductor con o sin (`cc_load_policy`);
+  - enlace oficial si no se puede insertar, sin modo guion;
+  - fragmentos por pregunta en Understand y «Ver la frase en el vídeo» en Repeat;
+  - filtros de la lista por tema y acento, solo de sesión;
+  - `media.clip` para usar un tramo con `start` y `end`.
+- **Validación:** `url` coherente con el vídeo, `channel`, `embeddable.checkedAt`, `transcript` verificada por el autor, `ownCaptions` prohibido con licencia estándar, `cue` obligatoria en las preguntas que no son de idea general.
+- **Pruebas:**
+  - unitarias 107/107 y base de datos 18/18;
+  - `youtube.spec.js` 5/5, con la API `YT` simulada y sin red real a YouTube;
+  - `cinema.spec.js` 18/18. Ajuste: la prueba de «proveedor pendiente» usa ahora `vimeo`, porque YouTube ya se reproduce.
+- **Piloto B1 en-GB:** candidatos en `_docs/reviews/youtube-pilot-b1.md`. Ningún vídeo incorporado: falta que el autor elija uno y aporte la transcripción.

@@ -151,3 +151,32 @@ Pasos para incorporar un vídeo real **con derechos de uso verificados**:
 4. Cambia `media` a `self` y ejecuta `npm run validate` y `cinema.spec.js`.
 
 **Nunca** se descargan, recortan ni redistribuyen fragmentos de películas o series sin autorización. Mientras no haya un vídeo autorizado, la escena sigue en modo guion: es una versión completa de la experiencia, no un error.
+
+### Escenas con vídeo de YouTube (`media.provider: "youtube-nocookie"`)
+
+**Campos obligatorios** (los comprueba el validador):
+
+| Campo | Contenido |
+|---|---|
+| `videoId` | El identificador del vídeo |
+| `url` | Exactamente `https://www.youtube.com/watch?v=<videoId>` |
+| `channel` | `{name, url https}` |
+| `embeddable` | `{checkedAt}`: fecha en que se comprobó que admite inserción |
+| `license` | `{type: "youtube-standard" \| "CC-BY-4.0"…, holder, url, verifiedAt}` (CC exige `attribution`) |
+| `transcript` | `{source: "author-verified", verifiedBy, verifiedAt}`: las `cues` vienen de ver el vídeo, nunca del título ni de la descripción |
+| `ownCaptions` | `false` con licencia estándar: se usan los subtítulos del reproductor. `true` solo con licencia abierta o permiso del titular |
+| `allowsSegments` | Repetición de frases mediante la API: `seekTo` y pausa al final |
+
+**Campos opcionales:**
+- `videoTitle`;
+- `clip {start, end}`: tramo de un vídeo más largo, con los parámetros oficiales `start` y `end`. Debe contener todas las `cues`.
+
+**Reglas:**
+- Las `cues` usan los tiempos del vídeo original.
+- Toda pregunta de Understand, salvo las de idea general, lleva `cue`: la frase y el intervalo que sustenta la respuesta.
+- La escena se mantiene en `planned` hasta que el autor revise las preguntas y respuestas.
+- **Nunca:**
+  - descargar, recortar ni alterar el vídeo;
+  - tapar el reproductor;
+  - presentar un aviso educativo como autorización.
+- **Proceso del piloto:** `_docs/reviews/youtube-pilot-b1.md`.

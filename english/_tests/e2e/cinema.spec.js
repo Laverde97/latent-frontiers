@@ -328,7 +328,7 @@ test('video that cannot be loaded falls back to script mode and says so; YouTube
   await expect(stage.locator('[data-testid="captions"] .efl-captions__en')).not.toHaveText('');
 
   await page.unrouteAll({ behavior: 'ignoreErrors' });
-  await withFixtureScene(page, { provider: 'youtube-nocookie', videoId: 'abcDEF12345', allowsSegments: false, license: SELF_MEDIA.license });
+  await withFixtureScene(page, { provider: 'vimeo', videoId: 'abcDEF12345', allowsSegments: false, license: SELF_MEDIA.license });
   await openLab(page, '?view=cinema&id=fixture-self');
   await expect(stage.locator('[data-testid="provider-pending"]')).toBeVisible();
   await expect(page.locator('iframe')).toHaveCount(0);

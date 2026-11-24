@@ -15,6 +15,7 @@
 | Modelo de cesión de imagen y voz | ⏳ Pendiente: redactarlo y que lo revise un profesional. |
 | Quién graba (personas adultas, hablantes en-US) y cuándo | ⏳ Pendiente de decisión del autor. |
 | Publicar la página de licencias | ⏳ Cuando exista el primer vídeo, por decisión del autor. |
+| Vídeos de YouTube (módulo) | ✅ Implementado y probado con una API simulada. Piloto B1 en-GB: candidatos en `reviews/youtube-pilot-b1.md`, pendiente de la elección y la transcripción del autor. |
 
 ## 1. Principios
 
@@ -33,7 +34,7 @@
 | 2 | **Encargo** a hablantes nativos o fluidos (actores, profesores, estudiantes adultos) | Variedad de acentos (US, UK, IN, AU…) y de edades adultas | Contrato con cesión o licencia explícita para alojar, mostrar, fragmentar y subtitular. Pago. |
 | 3 | **Licencias abiertas** (CC BY, CC BY-SA o CC0), por ejemplo en Wikimedia Commons o Internet Archive | Material ya existente y a veces auténtico (entrevistas, conversaciones) | **Verificar cada archivo:** que la licencia figure en la página de origen; que quien lo publica sea el titular; que las personas consintieran; que no haya música de terceros. **Evitar ND** (sin obras derivadas), porque cortar y subtitular puede ser adaptación. **NC** solo mientras el laboratorio no sea comercial. **BY-SA** obliga a compartir con la misma licencia los subtítulos derivados. Las licencias no se presuponen por la plataforma. |
 | 4 | **Dominio público** (por ejemplo, algunas obras del gobierno federal de EE. UU.) | Sin coste | Verificar archivo por archivo: suelen incluir material de terceros (agencias, música) que no es de dominio público. |
-| 5 | **Inserción autorizada** (`youtube-nocookie` o `vimeo`) | No hay que alojar el vídeo | Requiere permiso escrito del titular para repetir fragmentos y subtitular. Hoy el reproductor no lo admite: la escena pasa a modo guion. |
+| 5 | **Inserción autorizada** (`youtube-nocookie` o `vimeo`) | No hay que alojar el vídeo | YouTube: **implementado** con el reproductor oficial (IFrame Player API), carga con consentimiento y modo `youtube-nocookie`; repetición de frases solo mediante la API, sin descargar ni modificar; subtítulos propios solo con licencia abierta o permiso del titular. Vimeo: no implementado (pasa a modo guion). |
 
 **Recomendación:** empezar con producción propia (1). Es la única vía que garantiza a la vez autenticidad controlada, permiso para segmentar y subtítulos exactos. Las fuentes 3 y 4 sirven como complemento, solo tras verificar cada archivo con la lista de la sección 6.
 

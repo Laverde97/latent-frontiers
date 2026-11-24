@@ -23,7 +23,9 @@ export const EXERCISE_TYPES = ['mcq', 'gap', 'dictation', 'minimalPair', 'order'
    downloaded or cut: only own or properly licensed media. */
 export const MEDIA_PROVIDERS = ['script', 'self', 'youtube-nocookie', 'vimeo'];
 /* providers the player can actually play in this release */
-export const PLAYABLE_PROVIDERS = ['script', 'self'];
+export const PLAYABLE_PROVIDERS = ['script', 'self', 'youtube-nocookie'];
+/* standard YouTube licence: embedding through the official player only */
+export const YOUTUBE_STANDARD = 'youtube-standard';
 export const SCENE_REVIEW = ['draft', 'reviewed'];
 export const SCENE_STATUS = ['available', 'planned'];
 export const SCENE_PHASES = ['watch', 'understand', 'repeat', 'speak', 'remember'];
@@ -218,6 +220,33 @@ export function collectAttributions(scenes) {
 }
 const pickLicense = (L) => ({ type: L.type, holder: L.holder, url: L.url, verifiedAt: L.verifiedAt, attribution: L.attribution || null });
 
+/* A YouTube scene is embedded with the official IFrame player only. Its
+   questions rest on a transcript the author verified by watching the video
+   (the cues), never on the title or the description. */
+function youtubeErrors(scene, w, errors) {
+  const m = scene.media;
+  if (m.url !== `https://www.youtube.com/watch?v=${m.videoId}`) { errors.push(`${w}: media.url must be https://www.youtube.com/watch?v=<videoId>`); }
+  if (!m.channel || !isStr(m.channel.name) || !isHttps(m.channel.url)) { errors.push(`${w}: media.channel needs {name, url https}`); }
+  if (!m.embeddable || !isDate(m.embeddable.checkedAt)) { errors.push(`${w}: media.embeddable.checkedAt (date the embedding was checked) required`); }
+  const tr = m.transcript;
+  if (!tr || tr.source !== 'author-verified' || !isStr(tr.verifiedBy) || !isDate(tr.verifiedAt)) {
+    errors.push(`${w}: media.transcript {source: "author-verified", verifiedBy, verifiedAt} required: the cues must come from watching the video`);
+  }
+  if (m.clip !== undefined) {
+    const cues = Array.isArray(scene.cues) ? scene.cues : [];
+    const ok = m.clip && m.clip.start >= 0 && m.clip.end > m.clip.start && cues.every((c) => c && c.start >= m.clip.start && c.end <= m.clip.end);
+    if (!ok) { errors.push(`${w}: media.clip {start, end} must contain every cue (times of the original video)`); }
+  }
+  if (typeof m.ownCaptions !== 'boolean') { errors.push(`${w}: media.ownCaptions must be true or false`); }
+  if (m.ownCaptions === true && m.license && m.license.type === YOUTUBE_STANDARD) {
+    errors.push(`${w}: ownCaptions needs an open licence or the holder's permission (standard YouTube licence: use the player's captions)`);
+  }
+  const exs = (scene.understand && scene.understand.exercises) || [];
+  for (const e of exs) {
+    if (e && e.kind !== 'gist' && !isStr(e.cue)) { errors.push(`${w}: ${e.id}: YouTube questions must point to the line (cue) that supports the answer`); }
+  }
+}
+
 export function validateScene(scene, { vocabIds = null } = {}) {
   const errors = [];
   if (!scene || typeof scene !== 'object') { return ['scene is not an object']; }
@@ -251,6 +280,7 @@ export function validateScene(scene, { vocabIds = null } = {}) {
     if (typeof m.allowsSegments !== 'boolean') { errors.push(`${w}: media.allowsSegments must be true or false`); }
     if (m.provider === 'self' && !isSafePath(m.src)) { errors.push(`${w}: self media needs a relative src inside the site`); }
     if (m.provider !== 'self' && !/^[A-Za-z0-9_-]{6,20}$/.test(m.videoId || '')) { errors.push(`${w}: ${m.provider} needs a videoId`); }
+    if (m.provider === 'youtube-nocookie') { youtubeErrors(scene, w, errors); }
   }
   if (m && m.captions !== undefined && !isSafePath(m.captions)) { errors.push(`${w}: media.captions must be a relative path`); }
   if (m && m.illustration !== undefined && !isSafePath(m.illustration)) { errors.push(`${w}: media.illustration must be a relative path`); }
@@ -366,6 +396,7 @@ export function validateCinemaIndex(index, availableIds = null) {
     if (availableIds && s.status !== 'available' && availableIds.has(s.id)) { errors.push(`${w}: scene file exists but marked planned`); }
     if (s.accent !== undefined && !ACCENTS.includes(s.accent)) { errors.push(`${w}: accent must be one of ${ACCENTS.join(', ')}`); }
     if (s.introduces !== undefined && !ACCENTS.includes(s.introduces)) { errors.push(`${w}: introduces must be one of ${ACCENTS.join(', ')}`); }
+    if (s.provider !== undefined && !MEDIA_PROVIDERS.includes(s.provider)) { errors.push(`${w}: provider must be one of ${MEDIA_PROVIDERS.join(', ')}`); }
   });
   return errors;
 }

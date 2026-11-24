@@ -18,6 +18,7 @@ import { listenButtons, repeatCard } from '../components/audio.js';
 import { exerciseSet, attemptHistory } from '../components/exercises.js';
 import { rubricForm, speakingChallenge, SHADOW_RUBRIC } from '../components/tasks.js';
 import { scenePlayer, sceneCast, dataURL, accentName } from '../components/video.js';
+import { clipButton } from '../components/youtube.js';
 import { recordActivity, completeLesson, ensureLesson } from '../../core/store.js';
 import { newCard, review, qualityFromAttempt, reviewOnRepeat } from '../../core/srs.js';
 import { LEVELS, SCENE_PHASES, sceneLessonId, sceneCardId } from '../../core/content.js';
@@ -39,20 +40,43 @@ export async function renderCinema(ctx, params) {
 }
 
 /* ---- scene list ----------------------------------------------------------- */
+/* list filters (topic, accent): page session only, never stored */
+const listFilter = { topic: '', accent: '' };
+
+function filterSelect(key, values, label, render) {
+  const id = `cin-filter-${key}`;
+  const sel = h('select', { id, class: 'efl-select', 'data-testid': `filter-${key}` },
+    h('option', { value: '' }, t('cin.filterAll')),
+    values.map((v) => h('option', { value: v, selected: listFilter[key] === v }, key === 'accent' ? accentName(v) : t(`cin.topic.${v}`))));
+  sel.addEventListener('change', () => { listFilter[key] = sel.value; render(); });
+  return h('span', { class: 'efl-field-inline' }, h('label', { for: id }, label), sel);
+}
+
 function renderSceneList(ctx) {
   const st = ctx.store.state;
-  const scenes = ctx.data.cinemaIndex.scenes;
+  const all = ctx.data.cinemaIndex.scenes;
   const root = h('div', { class: 'efl-cinema' });
+  const levels = h('div', { 'data-testid': 'scene-levels' });
+  const topics = [...new Set(all.map((s) => s.topic))].sort();
+  const accents = [...new Set(all.map((s) => s.accent).filter(Boolean))].sort();
   root.append(h('h2', { class: 'efl-h2', tabindex: '-1' }, t('nav.cinema')),
     h('p', { class: 'efl-lead', lang: 'en' }, t('cin.tagline')),
     h('p', null, t('cin.intro')),
     h('p', { class: 'efl-small efl-muted' }, t('cin.flow')),
-    h('p', { class: 'efl-notice', role: 'note', 'data-testid': 'cinema-media-note' }, t('cin.mediaNote')));
+    h('p', { class: 'efl-notice', role: 'note', 'data-testid': 'cinema-media-note' }, t('cin.mediaNote')),
+    h('div', { class: 'efl-row efl-row--wrap', role: 'group', 'aria-label': t('cin.filters') },
+      filterSelect('topic', topics, t('cin.filterTopic'), () => drawLevels()),
+      filterSelect('accent', accents, t('cin.accent'), () => drawLevels())),
+    levels);
+  const drawLevels = () => {
+  clear(levels);
+  const scenes = all.filter((s) => (!listFilter.topic || s.topic === listFilter.topic) && (!listFilter.accent || s.accent === listFilter.accent));
+  if (!scenes.length) { levels.append(h('p', { 'data-testid': 'no-scenes' }, t('cin.noScenes'))); }
   for (const level of LEVELS) {
     const list = scenes.filter((s) => s.level === level);
     if (!list.length) { continue; }
     const id = `cin-lv-${level}`;
-    root.append(h('section', { class: 'efl-card efl-card--wide', 'aria-labelledby': id, 'data-level': level },
+    levels.append(h('section', { class: 'efl-card efl-card--wide', 'aria-labelledby': id, 'data-level': level },
       h('h3', { class: 'efl-h3', id }, t('cin.level', { level })),
       h('ul', { class: 'efl-scenes' }, list.map((s) => {
         const available = s.status === 'available';
@@ -60,6 +84,7 @@ function renderSceneList(ctx) {
         return h('li', { class: `efl-scene-card${available ? '' : ' is-planned'}`, 'data-testid': `scene-${s.id}` },
           h('p', { class: 'efl-scene-card__title', lang: 'en' }, s.title),
           h('p', { class: 'efl-small efl-muted' }, `${s.level} · ${t(`cin.topic.${s.topic}`)} · ${t('lesson.minutes', { n: s.minutes })}`),
+          s.provider === 'youtube-nocookie' ? h('p', { class: 'efl-small', 'data-testid': `provider-${s.id}` }, t('cin.yt.badge')) : null,
           s.accent ? h('p', { class: 'efl-small', 'data-testid': `accent-${s.id}` }, t('cin.accentLabel', { accent: accentName(s.accent) }),
             s.introduces ? ` · ${t('cin.accentIntro', { accent: accentName(s.introduces) })}` : '') : null,
           available
@@ -69,6 +94,8 @@ function renderSceneList(ctx) {
             p.status === 'new' ? t('cin.start') : (p.status === 'in_progress' ? t('dash.continue') : t('cin.again'))) : null);
       }))));
   }
+  };
+  drawLevels();
   return root;
 }
 
@@ -216,17 +243,27 @@ async function renderScene(ctx, id) {
       case 'understand': {
         player = scenePlayer(scene, ctx, { cast });
         const exs = scene.understand.exercises.map((e) => ({ ...e, id: `cin-${e.id}` }));
-        add(box, h('details', { class: 'efl-model' }, h('summary', null, t('cin.listenAgain')), player),
+        const yt = scene.media.provider === 'youtube-nocookie';
+        /* YouTube: each detail question links to the clip that supports its answer */
+        const clips = yt ? h('ul', { class: 'efl-plain', 'data-testid': 'yt-clips' }, scene.understand.exercises.filter((e) => e.cue).map((e) =>
+          h('li', null, clipButton(scene, e.cue, player, t('cin.yt.clipFor', { n: scene.understand.exercises.indexOf(e) + 1 }))))) : null;
+        add(box, h('details', { class: 'efl-model', open: yt ? true : null }, h('summary', null, t('cin.listenAgain')), player, clips),
           h('h4', null, t('lesson.comprehension')),
           exerciseSet(exs, ctx, (r) => onDone({ score: r.score, max: r.max, source: 'auto', detail: { results: r.results.map((x) => ({ id: x.id, correct: x.correct })) } }), { history: entry('understand') }));
         break;
       }
       case 'repeat': {
         const lines = scene.repeat.cues.map((cid) => scene.cues.find((c) => c.id === cid));
-        add(box, h('h4', null, t('lesson.listenRepeat')), h('div', { class: 'efl-repeat-list' },
-          lines.map((c) => repeatCard({ text: c.text, es: c.es, speaker: c.speaker, onAsr: (r) => ctx.store.update((s) => {
+        const yt = scene.media.provider === 'youtube-nocookie';
+        /* YouTube: the original line plays in the official player; the
+           synthetic voice of each card stays as a model */
+        if (yt) { player = scenePlayer(scene, ctx, { cast }); }
+        const withClip = (c, card) => (yt ? h('div', { class: 'efl-yt__line' }, clipButton(scene, c.id, player, t('cin.yt.playLine')), card) : card);
+        add(box, yt ? h('div', { class: 'efl-yt__repeat' }, player, h('p', { class: 'efl-small efl-muted' }, t('cin.yt.repeatNote'))) : null,
+          h('h4', null, t('lesson.listenRepeat')), h('div', { class: 'efl-repeat-list' },
+          lines.map((c) => withClip(c, repeatCard({ text: c.text, es: c.es, speaker: c.speaker, onAsr: (r) => ctx.store.update((s) => {
             recordActivity(s, lessonId, `repeat-asr-${c.id}`, { score: r.matched, max: r.total, source: 'asr', skill: 'speaking' });
-          }) }, ctx, { key: `cinema/${scene.id}/${c.id}`, tips: ctx.data.tips, attempt: { lessonId, activityId: `repeat-rec-${c.id}` }, voice: () => cast.voiceFor(c.speaker), clip: c.audio ? dataURL(c.audio) : null }))),
+          }) }, ctx, { key: `cinema/${scene.id}/${c.id}`, tips: ctx.data.tips, attempt: { lessonId, activityId: `repeat-rec-${c.id}` }, voice: () => cast.voiceFor(c.speaker), clip: c.audio ? dataURL(c.audio) : null })))),
         rubricForm(SHADOW_RUBRIC, ctx, (r) => onDone({ score: r.score, max: r.max, source: 'self', detail: { ratings: r.ratings } }), { title: t('sp.shadowRubric'), history: entry('repeat') }));
         break;
       }
