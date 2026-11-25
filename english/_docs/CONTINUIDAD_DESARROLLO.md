@@ -542,3 +542,17 @@ Restricciones permanentes:
 - **Pruebas:**
   - unitarias 120/120 y base de datos 18/18;
   - `assessment.spec.js` 5/5.
+
+## 24. Assessment Center: aprobación provisional y propuesta A2 (2026-11-25)
+
+- **Aprobación provisional del autor:**
+  - las 40 preguntas del diagnóstico y el examen A1, con sus correcciones;
+  - umbrales experimentales que se mantienen: 3/4, 60 % y 2,5/4;
+  - todo resultado se presenta como orientativo, no como certificación ni acreditación de un nivel MCER;
+  - registrada en `_docs/reviews/assessment-center-a1.md`, sección 0.
+- **«She live»:** ga3 y gb3 tienen `nearMiss` («live» y «play» sin -s) y `explanation` con la regla de la tercera persona. La calificación no cambia.
+- **Observaciones conservadas:** C1 Listening (ironía con TTS), «a pinch of salt» y la lectura B1. Se revisarán antes de B1 y C1.
+- **Propuesta A2:** `_docs/ASSESSMENT_CENTER_A2.md`, sin implementar. Esperando la prueba personal del autor en :8766.
+- **Pruebas:**
+  - unitarias 121/121 y base de datos 18/18;
+  - `assessment.spec.js` 6/6.

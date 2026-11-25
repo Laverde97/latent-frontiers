@@ -1,8 +1,8 @@
 # English Assessment Center: diseño pedagógico (piloto)
 
-**Estado:** piloto local, en borrador (2026-11-24). Incluye el catálogo externo verificado, el diagnóstico adaptativo A1–C1 y el examen propio A1. A2, B1, B2 y C1 están preparados en la arquitectura (`exams/index.json`, `planned`), pero no tienen contenido.
+**Estado:** piloto local (2026-11-24), **aprobado provisionalmente por el autor el 2026-11-25** (diagnóstico y examen A1; `_docs/reviews/assessment-center-a1.md`, sección 0). Incluye el catálogo externo verificado, el diagnóstico adaptativo A1–C1 y el examen propio A1. A2, B1, B2 y C1 están preparados en la arquitectura (`exams/index.json`, `planned`), pero no tienen contenido.
 
-Todo resultado es **orientativo**: no es una certificación ni un nivel oficial, y no tiene validación psicométrica.
+Todo resultado es **orientativo**: no es una certificación ni un nivel oficial, y no tiene validación psicométrica. Los umbrales (3/4, 60 % y 2,5/4) son **experimentales** y no acreditan por sí solos el dominio de un nivel MCER.
 
 ## Dónde está
 

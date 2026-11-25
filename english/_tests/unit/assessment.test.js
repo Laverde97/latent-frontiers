@@ -171,3 +171,15 @@ test('pedagogical review corrections: no ambiguous distractors left', () => {
   assert.ok(!opts('a2a-v').includes('make a'), '«make lunch» is also correct');
   assert.ok(!A1.sections.find((s) => s.id === 'grammar').forms.some((f) => f.items.some((i) => (i.options || []).includes('the a'))));
 });
+
+test('«she live»: both A1 forms explain the missing third-person -s without changing the score', () => {
+  const g = A1.sections.find((s) => s.id === 'grammar');
+  for (const [form, id, wrong, right] of [['A', 'ga3', 'live', 'lives'], ['B', 'gb3', 'play', 'plays']]) {
+    const it = g.forms.find((f) => f.id === form).items.find((i) => i.id === id);
+    assert.deepEqual(it.accept, [right], 'only the correct form is accepted');
+    assert.ok(it.nearMiss.some((nm) => nm.answers.includes(wrong) && nm.feedback.es && nm.feedback.en.includes(right)));
+    assert.ok(it.explanation.en.includes('-s') && it.explanation.es);
+  }
+  /* thresholds stay experimental and unchanged */
+  assert.deepEqual(A1.passRule, { autoMin: 0.6, selfMin: 2.5 });
+});

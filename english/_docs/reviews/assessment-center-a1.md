@@ -1,8 +1,25 @@
 # Validación pedagógica: English Assessment Center (diagnóstico y examen A1)
 
-**Estado:** revisión asistida (2026-11-24), preparada por Claude para que el autor la apruebe o la corrija. Diagnóstico y examen A1 siguen en `draft`.
+**Estado:** revisión asistida (2026-11-24), preparada por Claude. **Aprobada provisionalmente por el autor el 2026-11-25** (véase la sección 0). En los datos, el diagnóstico y el examen A1 siguen en `draft` hasta la prueba personal del autor y un piloto con estudiantes.
 
 Leyenda: ✅ adecuada o corregida · ⚠️ observación para que decida el autor.
+
+
+## 0. Aprobación provisional del autor (2026-11-25)
+
+- **Aprobado provisionalmente:** las 40 preguntas del diagnóstico adaptativo A1–C1 y el examen propio A1, con las correcciones de esta revisión.
+- **Umbrales que se mantienen, experimentales:**
+  - diagnóstico: 3 de 4 respuestas correctas por bloque;
+  - examen A1: 60 % mínimo en cada parte objetiva;
+  - Writing y Speaking: media autoevaluada de 2,5/4.
+- **Cómo se presentan:** siempre como orientativos. No equivalen a una certificación oficial ni acreditan por sí solos el dominio de un nivel MCER.
+- **Fuentes:** las calificaciones automáticas y las autoevaluaciones de Writing y Speaking siguen separadas, sin medias mezcladas.
+- **Añadido tras la aprobación:** la explicación del error «she live» frente a «she lives» (y su equivalente «he play» en la forma B), sin cambiar la calificación.
+- **Observaciones que se conservan** y se revisarán antes de implementar los exámenes B1 y C1:
+  - c1a-l: la ironía depende de la entonación y la voz sintética puede aplanarla;
+  - c1b-l: «with a pinch of salt» quizá sea algo fácil para C1;
+  - b1a-r: es la lectura más exigente del nivel B1.
+- **Condición para ampliar:** el autor probará personalmente el diagnóstico y el examen A1 en :8766 antes de que se amplíen los demás niveles. La propuesta concreta de A2 está en `_docs/ASSESSMENT_CENTER_A2.md` y no está implementada.
 
 ## 1. Alcance del diagnóstico (lo que el resultado NO significa)
 
@@ -169,12 +186,12 @@ _Instrucciones:_ Grábate (opcional, solo se guarda en este dispositivo) y való
 | Listening | Las instrucciones decían «puedes escucharlo dos veces», pero la interfaz no limita las reproducciones: ambigüedad. | ✅ **Corregido:** «puedes repetirlo (en los exámenes oficiales suele sonar dos veces)». |
 | Listening | la1/lb1 (deletreo de nombres) dependen de cómo la voz sintética lee las letras sueltas. | ⚠️ Comprobar la escucha en tu navegador. |
 | Grammar | ga5/gb5 (a/an): el distractor «the a» era imposible y demasiado fácil. | ✅ **Corregido:** «some». |
-| Grammar | ga3/gb3 (tercera persona en hueco): solo se acepta la forma correcta; sin respuestas casi correctas. | ⚠️ Se podría añadir una explicación para «live» sin -s (nearMiss). |
+| Grammar | ga3/gb3 (tercera persona en hueco): solo se acepta la forma correcta; sin respuestas casi correctas. | ✅ Añadida (2026-11-25): «live» y «play» sin -s muestran una explicación específica (`nearMiss`) y, al resolver, la regla de la tercera persona. La puntuación no cambia. |
 | Vocabulary | Campos semánticos A1 (casa, familia, comida, días, trabajo, ropa); fácil pero adecuado. | ✅ |
 | Writing | Las instrucciones decían 25–40 palabras y la comprobación acepta hasta 50. | ✅ **Corregido:** «unas 25–40 palabras; las comprobaciones aceptan de 25 a 50». |
 | Writing | «includesAny» comprueba solo palabras clave, no el contenido: es de forma, no de calidad. Se explica en pantalla. | ✅ |
 | Speaking | Autoevaluación con 4 criterios; la grabación es opcional y local; no hay reconocimiento de voz. | ✅ |
-| Decisión | 60 % en cada parte automática (4 de 6, contando medio punto por el segundo intento) y 2,5/4 de media autoevaluada. Umbrales pedagógicos, no calibrados. | ⚠️ Confirmar los umbrales. |
+| Decisión | 60 % en cada parte automática (4 de 6, contando medio punto por el segundo intento) y 2,5/4 de media autoevaluada. Umbrales pedagógicos, no calibrados. | ✅ Confirmados por el autor como experimentales y orientativos (2026-11-25). |
 
 ## 4. Explicación de resultados (nuevo en pantalla)
 

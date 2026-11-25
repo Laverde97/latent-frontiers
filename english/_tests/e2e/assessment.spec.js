@@ -206,3 +206,17 @@ test('external tests: the official site opens in a new tab; a self-reported resu
   expect(st.assessments['center:ext:efset-50'].declared).toEqual({ level: 'B1', score: '52/100', verified: false });
   expect(errors).toEqual([]);
 });
+
+test('A1 grammar: «she live» shows the third-person -s explanation, then the right answer still counts', async ({ page }) => {
+  await page.addInitScript(FAKE_TTS);
+  await openLab(page, '?view=assess');
+  const ex = page.locator('[data-testid="ac-exams"]');
+  await ex.locator('[data-testid="ac-exam-start-a1"]').click();
+  const box = ex.locator('[data-testid="ac-sec-grammar"] fieldset[data-ex="ace-a1-A-ga3"]');
+  await box.locator('input.efl-input').fill('live');
+  await box.locator('button.efl-check').click();
+  await expect(box.locator('[data-testid="ex-near-miss"]')).toContainText(/she lives/);
+  await box.locator('input.efl-input').fill('lives');
+  await box.locator('button.efl-check').click();
+  await expect(box).toContainText(/-s/);
+});
