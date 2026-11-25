@@ -22,6 +22,7 @@ import { runWritingChecks, countWords } from '../../core/scoring.js';
 import { awardBadge, SKILLS, assessmentMean } from '../../core/store.js';
 import { sourceLabel } from './lesson.js';
 import { placement } from '../../core/placement.js';
+import { renderCenter } from './assessment-center.js';
 
 export async function renderAssess(ctx) {
   const st = ctx.store.state;
@@ -30,6 +31,9 @@ export async function renderAssess(ctx) {
     h('p', null, t('as.intro')),
     h('ul', { class: 'efl-plain efl-small' }, ['auto', 'asr', 'self', 'pending'].map((s) => h('li', null, h('strong', null, t(`src.${s}`)), ' — ', t(`src.${s}.desc`)))),
     h('p', { class: 'efl-notice', role: 'note' }, t('as.notCert')));
+
+  /* English Assessment Center: diagnostic A1–C1, own exams, external tests */
+  root.append(await renderCenter(ctx));
 
   /* diagnostic */
   const diagSec = h('section', { class: 'efl-card efl-card--wide', 'aria-labelledby': 'as-diag' }, h('h3', { class: 'efl-h3', id: 'as-diag' }, t('diag.title')));

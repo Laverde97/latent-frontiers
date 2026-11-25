@@ -1,0 +1,968 @@
+{
+ "id": "a1",
+ "level": "A1",
+ "title": "A1 English exam (Assessment Center)",
+ "accent": "en-US",
+ "note": "Original items. Indicative result, not a certification or an official level.",
+ "passRule": {
+  "autoMin": 0.6,
+  "selfMin": 2.5
+ },
+ "review": {
+  "status": "draft"
+ },
+ "sections": [
+  {
+   "id": "reading",
+   "skill": "reading",
+   "title": {
+    "en": "Reading",
+    "es": "Comprensión lectora"
+   },
+   "intro": {
+    "en": "Read the short texts and answer.",
+    "es": "Lee los textos breves y responde."
+   },
+   "forms": [
+    {
+     "id": "A",
+     "passages": [
+      {
+       "id": "note",
+       "text": "Hi Sam, I'm at the supermarket. There is no milk at home, so I'm buying some. I'm back at 6 o'clock. Can you make dinner? Thanks! Lucy",
+       "items": [
+        {
+         "id": "ra1",
+         "type": "mcq",
+         "prompt": "Where is Lucy?",
+         "options": [
+          "At the supermarket",
+          "At home",
+          "At work"
+         ],
+         "answer": 0
+        },
+        {
+         "id": "ra2",
+         "type": "mcq",
+         "prompt": "What is Lucy buying?",
+         "options": [
+          "Milk",
+          "Bread",
+          "Eggs"
+         ],
+         "answer": 0
+        },
+        {
+         "id": "ra3",
+         "type": "gap",
+         "prompt": "Lucy is back at ___ o'clock.",
+         "accept": [
+          "6",
+          "six"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "notice",
+       "text": "CITY POOL. Open Monday to Saturday, 7 am – 9 pm. Closed on Sunday. Children under 8: free. Adults: £4.",
+       "items": [
+        {
+         "id": "ra4",
+         "type": "mcq",
+         "prompt": "When is the pool closed?",
+         "options": [
+          "On Sunday",
+          "On Monday",
+          "On Saturday"
+         ],
+         "answer": 0
+        },
+        {
+         "id": "ra5",
+         "type": "mcq",
+         "prompt": "How much is a ticket for an adult?",
+         "options": [
+          "£4",
+          "Free",
+          "£8"
+         ],
+         "answer": 0
+        },
+        {
+         "id": "ra6",
+         "type": "mcq",
+         "prompt": "Who can swim for free?",
+         "options": [
+          "Children under 8",
+          "Adults",
+          "Everyone on Monday"
+         ],
+         "answer": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "passages": [
+      {
+       "id": "note",
+       "text": "Hello Dan, I'm at the doctor's. I have a headache. My appointment is at 4 o'clock. Please feed the cat. See you later! Mia",
+       "items": [
+        {
+         "id": "rb1",
+         "type": "mcq",
+         "prompt": "Where is Mia?",
+         "options": [
+          "At the doctor's",
+          "At school",
+          "At the park"
+         ],
+         "answer": 0
+        },
+        {
+         "id": "rb2",
+         "type": "mcq",
+         "prompt": "What is wrong with Mia?",
+         "options": [
+          "She has a headache",
+          "She is hungry",
+          "She is tired"
+         ],
+         "answer": 0
+        },
+        {
+         "id": "rb3",
+         "type": "gap",
+         "prompt": "Mia's appointment is at ___ o'clock.",
+         "accept": [
+          "4",
+          "four"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "notice",
+       "text": "TOWN LIBRARY. Open Tuesday to Sunday, 10 am – 6 pm. Closed on Monday. Students: free. Visitors: £2 for the computer room.",
+       "items": [
+        {
+         "id": "rb4",
+         "type": "mcq",
+         "prompt": "When is the library closed?",
+         "options": [
+          "On Monday",
+          "On Tuesday",
+          "On Sunday"
+         ],
+         "answer": 0
+        },
+        {
+         "id": "rb5",
+         "type": "mcq",
+         "prompt": "How much is the computer room for visitors?",
+         "options": [
+          "£2",
+          "Free",
+          "£6"
+         ],
+         "answer": 0
+        },
+        {
+         "id": "rb6",
+         "type": "mcq",
+         "prompt": "Who uses the library for free?",
+         "options": [
+          "Students",
+          "Visitors",
+          "Everyone on Sunday"
+         ],
+         "answer": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "skill": "listening",
+   "title": {
+    "en": "Listening",
+    "es": "Comprensión auditiva"
+   },
+   "intro": {
+    "en": "Listen to each short message (you can listen twice) and answer. American English.",
+    "es": "Escucha cada mensaje breve (puedes escucharlo dos veces) y responde. Inglés estadounidense."
+   },
+   "forms": [
+    {
+     "id": "A",
+     "items": [
+      {
+       "id": "la1",
+       "type": "mcq",
+       "prompt": "What is the woman's name?",
+       "options": [
+        "Anna",
+        "Hannah",
+        "Emma"
+       ],
+       "answer": 0,
+       "audio": "Hi, I'm Anna. A, double N, A.",
+       "accent": "en-US"
+      },
+      {
+       "id": "la2",
+       "type": "mcq",
+       "prompt": "Where is the man from?",
+       "options": [
+        "Mexico",
+        "Spain",
+        "Canada"
+       ],
+       "answer": 0,
+       "audio": "I'm Carlos. I'm from Mexico, but I live in Chicago.",
+       "accent": "en-US"
+      },
+      {
+       "id": "la3",
+       "type": "mcq",
+       "prompt": "What time is the class?",
+       "options": [
+        "At ten thirty",
+        "At two thirty",
+        "At ten"
+       ],
+       "answer": 0,
+       "audio": "The English class is at ten thirty in room five.",
+       "accent": "en-US"
+      },
+      {
+       "id": "la4",
+       "type": "mcq",
+       "prompt": "What does the woman want?",
+       "options": [
+        "A coffee",
+        "A tea",
+        "Some water"
+       ],
+       "answer": 0,
+       "audio": "Can I have a coffee with milk, please?",
+       "accent": "en-US"
+      },
+      {
+       "id": "la5",
+       "type": "mcq",
+       "prompt": "How much is the sandwich?",
+       "options": [
+        "Five dollars",
+        "Fifteen dollars",
+        "Fifty cents"
+       ],
+       "answer": 0,
+       "audio": "The chicken sandwich is five dollars.",
+       "accent": "en-US"
+      },
+      {
+       "id": "la6",
+       "type": "mcq",
+       "prompt": "What is the weather like?",
+       "options": [
+        "It's sunny and warm",
+        "It's cold and rainy",
+        "It's snowing"
+       ],
+       "answer": 0,
+       "audio": "It's a beautiful day today. It's sunny and warm.",
+       "accent": "en-US"
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "items": [
+      {
+       "id": "lb1",
+       "type": "mcq",
+       "prompt": "What is the man's name?",
+       "options": [
+        "Peter",
+        "Patrick",
+        "Paul"
+       ],
+       "answer": 0,
+       "audio": "Hello, I'm Peter. P, E, T, E, R.",
+       "accent": "en-US"
+      },
+      {
+       "id": "lb2",
+       "type": "mcq",
+       "prompt": "Where is the woman from?",
+       "options": [
+        "Brazil",
+        "Portugal",
+        "Chile"
+       ],
+       "answer": 0,
+       "audio": "My name's Julia. I'm from Brazil, and I work in New York.",
+       "accent": "en-US"
+      },
+      {
+       "id": "lb3",
+       "type": "mcq",
+       "prompt": "What time is the meeting?",
+       "options": [
+        "At nine fifteen",
+        "At nine fifty",
+        "At five fifteen"
+       ],
+       "answer": 0,
+       "audio": "The meeting is at nine fifteen in the big room.",
+       "accent": "en-US"
+      },
+      {
+       "id": "lb4",
+       "type": "mcq",
+       "prompt": "What does the man want?",
+       "options": [
+        "An orange juice",
+        "A coffee",
+        "A milkshake"
+       ],
+       "answer": 0,
+       "audio": "Can I have an orange juice, please?",
+       "accent": "en-US"
+      },
+      {
+       "id": "lb5",
+       "type": "mcq",
+       "prompt": "How much is the ticket?",
+       "options": [
+        "Three dollars",
+        "Thirteen dollars",
+        "Thirty dollars"
+       ],
+       "answer": 0,
+       "audio": "A bus ticket is three dollars.",
+       "accent": "en-US"
+      },
+      {
+       "id": "lb6",
+       "type": "mcq",
+       "prompt": "What is the weather like?",
+       "options": [
+        "It's cold and windy",
+        "It's hot and sunny",
+        "It's foggy"
+       ],
+       "answer": 0,
+       "audio": "Take a jacket. It's cold and windy today.",
+       "accent": "en-US"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "skill": "grammar",
+   "title": {
+    "en": "Grammar",
+    "es": "Gramática"
+   },
+   "intro": {
+    "en": "Choose or write the correct word.",
+    "es": "Elige o escribe la palabra correcta."
+   },
+   "forms": [
+    {
+     "id": "A",
+     "items": [
+      {
+       "id": "ga1",
+       "type": "mcq",
+       "prompt": "I ___ a student.",
+       "options": [
+        "am",
+        "is",
+        "are"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "ga2",
+       "type": "mcq",
+       "prompt": "___ you like coffee?",
+       "options": [
+        "Do",
+        "Does",
+        "Are"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "ga3",
+       "type": "gap",
+       "prompt": "She ___ (live) in London.",
+       "accept": [
+        "lives"
+       ]
+      },
+      {
+       "id": "ga4",
+       "type": "mcq",
+       "prompt": "There ___ two books on the table.",
+       "options": [
+        "are",
+        "is",
+        "be"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "ga5",
+       "type": "mcq",
+       "prompt": "This is ___ umbrella.",
+       "options": [
+        "an",
+        "a",
+        "the a"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "ga6",
+       "type": "mcq",
+       "prompt": "My brother ___ like fish.",
+       "options": [
+        "doesn't",
+        "don't",
+        "isn't"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "items": [
+      {
+       "id": "gb1",
+       "type": "mcq",
+       "prompt": "We ___ from Colombia.",
+       "options": [
+        "are",
+        "is",
+        "am"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "gb2",
+       "type": "mcq",
+       "prompt": "___ he work in a bank?",
+       "options": [
+        "Does",
+        "Do",
+        "Is"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "gb3",
+       "type": "gap",
+       "prompt": "He ___ (play) football on Saturdays.",
+       "accept": [
+        "plays"
+       ]
+      },
+      {
+       "id": "gb4",
+       "type": "mcq",
+       "prompt": "There ___ a cat in the garden.",
+       "options": [
+        "is",
+        "are",
+        "be"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "gb5",
+       "type": "mcq",
+       "prompt": "I have ___ orange.",
+       "options": [
+        "an",
+        "a",
+        "the a"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "gb6",
+       "type": "mcq",
+       "prompt": "They ___ have a car.",
+       "options": [
+        "don't",
+        "doesn't",
+        "aren't"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "skill": "vocabulary",
+   "title": {
+    "en": "Vocabulary",
+    "es": "Vocabulario"
+   },
+   "intro": {
+    "en": "Choose the best word.",
+    "es": "Elige la mejor palabra."
+   },
+   "forms": [
+    {
+     "id": "A",
+     "items": [
+      {
+       "id": "va1",
+       "type": "mcq",
+       "prompt": "You sleep in a ___.",
+       "options": [
+        "bed",
+        "kitchen",
+        "car"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "va2",
+       "type": "mcq",
+       "prompt": "My mother's brother is my ___.",
+       "options": [
+        "uncle",
+        "cousin",
+        "son"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "va3",
+       "type": "mcq",
+       "prompt": "Which one is a fruit?",
+       "options": [
+        "An apple",
+        "A potato",
+        "A cheese"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "va4",
+       "type": "gap",
+       "prompt": "Monday, Tuesday, ___, Thursday.",
+       "accept": [
+        "Wednesday"
+       ]
+      },
+      {
+       "id": "va5",
+       "type": "mcq",
+       "prompt": "A doctor works in a ___.",
+       "options": [
+        "hospital",
+        "restaurant",
+        "shop"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "va6",
+       "type": "mcq",
+       "prompt": "It's very cold. Put on your ___.",
+       "options": [
+        "coat",
+        "sunglasses",
+        "shorts"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "items": [
+      {
+       "id": "vb1",
+       "type": "mcq",
+       "prompt": "You cook in the ___.",
+       "options": [
+        "kitchen",
+        "bedroom",
+        "garden"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "vb2",
+       "type": "mcq",
+       "prompt": "My father's sister is my ___.",
+       "options": [
+        "aunt",
+        "niece",
+        "daughter"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "vb3",
+       "type": "mcq",
+       "prompt": "Which one is a vegetable?",
+       "options": [
+        "A carrot",
+        "A banana",
+        "A cake"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "vb4",
+       "type": "gap",
+       "prompt": "January, February, ___, April.",
+       "accept": [
+        "March"
+       ]
+      },
+      {
+       "id": "vb5",
+       "type": "mcq",
+       "prompt": "A teacher works in a ___.",
+       "options": [
+        "school",
+        "bank",
+        "garage"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "vb6",
+       "type": "mcq",
+       "prompt": "It's raining. Take your ___.",
+       "options": [
+        "umbrella",
+        "swimsuit",
+        "sunhat"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "skill": "writing",
+   "title": {
+    "en": "Writing",
+    "es": "Expresión escrita"
+   },
+   "intro": {
+    "en": "Write a short message (25–40 words). The automatic checks only look at form; then rate your text honestly with the rubric.",
+    "es": "Escribe un mensaje breve (25–40 palabras). Las comprobaciones automáticas solo miran la forma; después valora tu texto con sinceridad con la rúbrica."
+   },
+   "forms": [
+    {
+     "id": "A",
+     "prompt": "Write an email to a new friend. Say your name, where you are from, what you do and what you like doing at the weekend.",
+     "promptEs": "Escribe un correo a un amigo nuevo. Di tu nombre, de dónde eres, a qué te dedicas y qué te gusta hacer el fin de semana.",
+     "checks": [
+      {
+       "id": "min",
+       "type": "minWords",
+       "n": 25,
+       "label": {
+        "en": "At least 25 words",
+        "es": "Al menos 25 palabras"
+       }
+      },
+      {
+       "id": "max",
+       "type": "maxWords",
+       "n": 50,
+       "label": {
+        "en": "No more than 50 words",
+        "es": "No más de 50 palabras"
+       }
+      },
+      {
+       "id": "capI",
+       "type": "capitalI",
+       "label": {
+        "en": "Capital I",
+        "es": "I mayúscula"
+       }
+      },
+      {
+       "id": "caps",
+       "type": "sentenceCase",
+       "label": {
+        "en": "Sentences start with a capital letter",
+        "es": "Las frases empiezan con mayúscula"
+       }
+      },
+      {
+       "id": "topic",
+       "type": "includesAny",
+       "patterns": [
+        "weekend",
+        "like",
+        "from"
+       ],
+       "label": {
+        "en": "You answer the task (key words)",
+        "es": "Respondes a la tarea (palabras clave)"
+       }
+      }
+     ],
+     "rubric": [
+      {
+       "id": "task",
+       "label": {
+        "en": "I included all the information the task asks for.",
+        "es": "Incluí toda la información que pide la tarea."
+       }
+      },
+      {
+       "id": "organisation",
+       "label": {
+        "en": "My sentences are in a clear order (greeting, message, goodbye).",
+        "es": "Mis frases siguen un orden claro (saludo, mensaje, despedida)."
+       }
+      },
+      {
+       "id": "vocabulary",
+       "label": {
+        "en": "I used simple everyday words correctly.",
+        "es": "Usé correctamente palabras cotidianas sencillas."
+       }
+      },
+      {
+       "id": "grammar",
+       "label": {
+        "en": "My basic sentences are correct (I am, I have, I like…).",
+        "es": "Mis frases básicas son correctas (I am, I have, I like…)."
+       }
+      }
+     ],
+     "model": "Hi Alex, my name is Laura. I am from Bogotá, in Colombia. I am a nurse and I work in a big hospital. At the weekend I like cooking and walking in the park with my dog. Write soon! Laura"
+    },
+    {
+     "id": "B",
+     "prompt": "Write a message to a classmate. Say your name, describe your home and say what you do in the evening.",
+     "promptEs": "Escribe un mensaje a un compañero de clase. Di tu nombre, describe tu casa y di qué haces por la tarde-noche.",
+     "checks": [
+      {
+       "id": "min",
+       "type": "minWords",
+       "n": 25,
+       "label": {
+        "en": "At least 25 words",
+        "es": "Al menos 25 palabras"
+       }
+      },
+      {
+       "id": "max",
+       "type": "maxWords",
+       "n": 50,
+       "label": {
+        "en": "No more than 50 words",
+        "es": "No más de 50 palabras"
+       }
+      },
+      {
+       "id": "capI",
+       "type": "capitalI",
+       "label": {
+        "en": "Capital I",
+        "es": "I mayúscula"
+       }
+      },
+      {
+       "id": "caps",
+       "type": "sentenceCase",
+       "label": {
+        "en": "Sentences start with a capital letter",
+        "es": "Las frases empiezan con mayúscula"
+       }
+      },
+      {
+       "id": "topic",
+       "type": "includesAny",
+       "patterns": [
+        "house",
+        "flat",
+        "apartment",
+        "home",
+        "evening"
+       ],
+       "label": {
+        "en": "You answer the task (key words)",
+        "es": "Respondes a la tarea (palabras clave)"
+       }
+      }
+     ],
+     "rubric": [
+      {
+       "id": "task",
+       "label": {
+        "en": "I included all the information the task asks for.",
+        "es": "Incluí toda la información que pide la tarea."
+       }
+      },
+      {
+       "id": "organisation",
+       "label": {
+        "en": "My sentences are in a clear order (greeting, message, goodbye).",
+        "es": "Mis frases siguen un orden claro (saludo, mensaje, despedida)."
+       }
+      },
+      {
+       "id": "vocabulary",
+       "label": {
+        "en": "I used simple everyday words correctly.",
+        "es": "Usé correctamente palabras cotidianas sencillas."
+       }
+      },
+      {
+       "id": "grammar",
+       "label": {
+        "en": "My basic sentences are correct (I am, I have, I like…).",
+        "es": "Mis frases básicas son correctas (I am, I have, I like…)."
+       }
+      }
+     ],
+     "model": "Hi Ben, I'm Diego. I live in a small apartment with my sister. It has two bedrooms and a nice kitchen. In the evening I cook dinner, watch TV and read a book. See you on Monday! Diego"
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "skill": "speaking",
+   "title": {
+    "en": "Speaking",
+    "es": "Expresión oral"
+   },
+   "intro": {
+    "en": "Record yourself (optional, saved only on this device) and rate yourself with the rubric. No speech recognition is used.",
+    "es": "Grábate (opcional, solo se guarda en este dispositivo) y valórate con la rúbrica. No se usa reconocimiento de voz."
+   },
+   "forms": [
+    {
+     "id": "A",
+     "challenge": {
+      "prompt": "Introduce yourself: your name, where you are from, your family and one thing you like.",
+      "promptEs": "Preséntate: tu nombre, de dónde eres, tu familia y algo que te gusta.",
+      "seconds": [
+       30,
+       60
+      ],
+      "prepare": [
+       "My name is …",
+       "I'm from …",
+       "I have …",
+       "I like …"
+      ],
+      "model": "Hello! My name is Sofia. I'm from Lima, in Peru. I have a brother and a sister. I like music and I play the guitar."
+     },
+     "rubric": [
+      {
+       "id": "task",
+       "label": {
+        "en": "I talked about every point in the task.",
+        "es": "Hablé de todos los puntos de la tarea."
+       }
+      },
+      {
+       "id": "fluency",
+       "label": {
+        "en": "I spoke without very long pauses.",
+        "es": "Hablé sin pausas muy largas."
+       }
+      },
+      {
+       "id": "range",
+       "label": {
+        "en": "I used simple words and phrases about myself correctly.",
+        "es": "Usé correctamente palabras y frases sencillas sobre mí."
+       }
+      },
+      {
+       "id": "intelligibility",
+       "label": {
+        "en": "A listener could understand me (accent is fine).",
+        "es": "Alguien podría entenderme (el acento no se penaliza)."
+       }
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "challenge": {
+      "prompt": "Talk about your day: when you get up, what you do and what you eat.",
+      "promptEs": "Habla de tu día: a qué hora te levantas, qué haces y qué comes.",
+      "seconds": [
+       30,
+       60
+      ],
+      "prepare": [
+       "I get up at …",
+       "I go to …",
+       "I eat …",
+       "In the evening I …"
+      ],
+      "model": "I get up at seven o'clock. I have coffee and bread for breakfast. I go to work by bus. In the evening I cook dinner and watch TV."
+     },
+     "rubric": [
+      {
+       "id": "task",
+       "label": {
+        "en": "I talked about every point in the task.",
+        "es": "Hablé de todos los puntos de la tarea."
+       }
+      },
+      {
+       "id": "fluency",
+       "label": {
+        "en": "I spoke without very long pauses.",
+        "es": "Hablé sin pausas muy largas."
+       }
+      },
+      {
+       "id": "range",
+       "label": {
+        "en": "I used simple words and phrases about myself correctly.",
+        "es": "Usé correctamente palabras y frases sencillas sobre mí."
+       }
+      },
+      {
+       "id": "intelligibility",
+       "label": {
+        "en": "A listener could understand me (accent is fine).",
+        "es": "Alguien podría entenderme (el acento no se penaliza)."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

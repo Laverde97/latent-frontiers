@@ -19,6 +19,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { validateLesson, validateCurriculum, validateScene, validateCinemaIndex, EXERCISE_TYPES } from '../app/core/content.js';
 import { runWritingChecks, answersMatch } from '../app/core/scoring.js';
+import { validateExam, validateDiagnosticBank, validateExternalCatalog } from '../app/core/assessment.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', 'data');
 const read = (p) => JSON.parse(readFileSync(join(root, p), 'utf8'));
@@ -161,10 +162,31 @@ for (const f of sceneFiles) {
 }
 validateCinemaIndex(read('cinema/index.json'), sceneIds).forEach(err);
 
+/* English Assessment Center: diagnostic bank, own exams, external catalogue */
+validateDiagnosticBank(read('assessment/diagnostic-bank.json')).forEach(err);
+validateExternalCatalog(read('assessment/external.json')).forEach(err);
+const examIndex = read('assessment/exams/index.json');
+let examCount = 0;
+for (const e of examIndex.exams) {
+  const has = existsSync(join(root, 'assessment', 'exams', `${e.id}.json`));
+  if (e.status === 'available' && !has) { err(`exam ${e.id}: available but no file`); }
+  if (e.status !== 'available' && has) { err(`exam ${e.id}: file exists but marked ${e.status}`); }
+  if (has) {
+    const X = read(`assessment/exams/${e.id}.json`);
+    validateExam(X).forEach(err);
+    if (X.level !== e.level) { err(`exam ${e.id}: level differs from the index`); }
+    /* every writing model passes its own automatic checks */
+    for (const f of X.sections.find((s) => s.skill === 'writing').forms) {
+      runWritingChecks(f.model, f.checks).filter((c) => !c.pass).forEach((c) => err(`exam ${e.id}/writing/${f.id}: model fails check ${c.id}`));
+    }
+    examCount += 1;
+  }
+}
+
 const availableCount = cur.weeks.flatMap((w) => w.lessons).filter((l) => l.status === 'available').length;
 if (errors.length) {
   console.error(`✗ ${errors.length} content error(s):`);
   errors.forEach((e) => console.error(`  - ${e}`));
   process.exit(1);
 }
-console.log(`✓ content valid: ${cur.weeks.length} weeks, 130 core lessons in manifest, ${availableCount} available + ${[...lessonIds].filter((i) => i.endsWith('-review')).length} integrative session(s), ${exerciseCount} auto-checked exercises, ${vocabIds.size} vocabulary items, ${dialogueIds.size} dialogues, ${sceneIds.size} Cinema English scene(s) with ${sceneExercises} exercises.`);
+console.log(`✓ content valid: ${cur.weeks.length} weeks, 130 core lessons in manifest, ${availableCount} available + ${[...lessonIds].filter((i) => i.endsWith('-review')).length} integrative session(s), ${exerciseCount} auto-checked exercises, ${vocabIds.size} vocabulary items, ${dialogueIds.size} dialogues, ${sceneIds.size} Cinema English scene(s) with ${sceneExercises} exercises, ${examCount} own exam(s), ${read('assessment/diagnostic-bank.json').items.length} diagnostic items, ${read('assessment/external.json').tests.length} external tests.`);

@@ -507,3 +507,17 @@ Restricciones permanentes:
   - unitarias 109/109 y base de datos 18/18;
   - E2E `youtube.spec.js` y `cinema.spec.js` 28/28 con API simulada, incluido el recorrido de las cinco fases del piloto.
 - **Pendiente:** aprobación del autor. Después, la escena pasa a `data/` y al índice.
+
+## 22. English Assessment Center: piloto (2026-11-24)
+
+- **Diseño completo:** `_docs/ASSESSMENT_CENTER.md`.
+- **Catálogo externo verificado:** 7 pruebas gratuitas oficiales de Cambridge English, British Council y EF SET.
+- **Diagnóstico adaptativo A1–C1:** 40 ítems originales.
+- **Examen propio A1:** 6 partes con 2 formas equivalentes.
+- **Panel:** nivel estimado, competencias por fuente, evolución, recomendaciones y resultados externos declarados.
+- **Datos:** solo en `state.assessments`, sin migración; el progreso de lecciones no cambia. `mergeAssessment` une `history`.
+- **Accesibilidad:** contraste del `caption` de `.efl-table` corregido.
+- **Pruebas:**
+  - unitarias 118/118 y base de datos 18/18;
+  - E2E `assessment.spec.js` (5), con `lessons`, `audit`, `no-null-text`, `site` y `practice-time`: 39/39.
+- **Pendiente:** aprobación del autor antes de ampliar a A2–C1.

@@ -222,6 +222,7 @@
 .efl-table { width: 100%; border-collapse: collapse; margin: 0.6rem 0; font-size: 0.93rem; }
 .efl-table th, .efl-table td { border-bottom: 1px solid var(--lf-line, #E2E8F0); padding: 0.45rem 0.5rem; text-align: left; vertical-align: top; }
 .efl-table thead th { color: var(--lf-muted, #6B7280); font-weight: 600; }
+.efl-table caption { caption-side: top; text-align: left; color: var(--lf-ink, #1A1A1A); font-weight: 600; padding: 0.2rem 0; }
 @media (max-width: 575.98px) { .efl-table { display: block; overflow-x: auto; } }
 
 /* vocabulary */

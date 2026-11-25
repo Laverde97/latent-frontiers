@@ -32,7 +32,7 @@ export const SCENE_PHASES = ['watch', 'understand', 'repeat', 'speak', 'remember
 
 const isStr = (x) => typeof x === 'string' && x.trim().length > 0;
 
-function validateExercise(ex, where, errors) {
+export function validateExercise(ex, where, errors) {
   if (!isStr(ex.id)) { errors.push(`${where}: exercise without id`); }
   if (!EXERCISE_TYPES.includes(ex.type)) { errors.push(`${where}/${ex.id}: unknown exercise type ${ex.type}`); return; }
   if (!isStr(ex.prompt) && ex.type !== 'dictation' && ex.type !== 'minimalPair') { errors.push(`${where}/${ex.id}: missing prompt`); }

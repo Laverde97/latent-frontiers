@@ -73,6 +73,12 @@ function mergeAssessment(a, b) {
   if (first) { out.first = first; }
   if (best) { out.best = best; }
   if (a.counts || b.counts) { out.counts = mergeCounts(a.counts, b.counts); out.attempts = sumCounts(out.counts); }
+  /* Assessment Center: attempt history from both sides, by id, oldest first (max 50) */
+  if (a.history || b.history) {
+    const byId = new Map();
+    for (const e of [...(a.history || []), ...(b.history || [])]) { if (e && e.id && !byId.has(e.id)) { byId.set(e.id, e); } }
+    out.history = [...byId.values()].sort((x, y) => t(x.at) - t(y.at)).slice(-50);
+  }
   return out;
 }
 

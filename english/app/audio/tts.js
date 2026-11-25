@@ -175,3 +175,13 @@ export class SegmentPlayer {
     if (notify) { this.onState('paused'); }
   }
 }
+
+/* A voice for an accent tag (en-GB…), chosen from the voices the browser has
+   already listed; with none for that accent, only the language is passed and
+   the browser picks. The pronunciation is never guaranteed. */
+export function voiceForAccent(accent) {
+  if (!ttsSupported() || !accent) { return null; }
+  const norm = (l) => String(l || '').replace('_', '-').toLowerCase();
+  const v = window.speechSynthesis.getVoices().find((x) => norm(x.lang) === accent.toLowerCase());
+  return v ? { voiceURI: v.voiceURI, lang: v.lang } : { lang: accent };
+}

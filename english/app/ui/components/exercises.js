@@ -13,7 +13,7 @@ import { h, add, clear, announce, nextId, pick, pct } from '../dom.js';
 import { t, getLang } from '../../i18n.js';
 import { answersMatch, compareAttempt, nearMissFeedback } from '../../core/scoring.js';
 import { listenButtons } from './audio.js';
-import { speak, ttsSupported } from '../../audio/tts.js';
+import { speak, ttsSupported, voiceForAccent } from '../../audio/tts.js';
 
 const MAX_ATTEMPTS = 2;
 
@@ -80,7 +80,7 @@ export function renderExercise(ex, ctx, done, { round = 0 } = {}) {
 
   switch (ex.type) {
     case 'mcq': {
-      if (ex.audio) { box.append(h('div', { class: 'efl-ex__audio' }, listenButtons(ex.audio, ctx, { hideText: true }))); }
+      if (ex.audio) { box.append(h('div', { class: 'efl-ex__audio' }, listenButtons(ex.audio, ctx, { hideText: true, voice: ex.accent ? () => voiceForAccent(ex.accent) : null }))); }
       const opts = h('div', { class: 'efl-opts', role: 'group', 'aria-labelledby': legendId });
       /* options are shuffled (deterministically) so the key is never
          simply "the first one"; 2-option yes/no items keep their order */
@@ -106,10 +106,10 @@ export function renderExercise(ex, ctx, done, { round = 0 } = {}) {
     case 'dictation': {
       if (ex.type === 'dictation') {
         box.append(h('div', { class: 'efl-ex__audio' }, ttsSupported()
-          ? listenButtons(ex.audio, ctx, { hideText: true })
+          ? listenButtons(ex.audio, ctx, { hideText: true, voice: ex.accent ? () => voiceForAccent(ex.accent) : null })
           : h('p', { class: 'efl-notice efl-notice--warn' }, t('ex.dictationNoTts'), ' ', h('q', { lang: 'en' }, ex.audio))));
       } else if (ex.audio) {
-        box.append(h('div', { class: 'efl-ex__audio' }, listenButtons(ex.audio, ctx, { hideText: true })));
+        box.append(h('div', { class: 'efl-ex__audio' }, listenButtons(ex.audio, ctx, { hideText: true, voice: ex.accent ? () => voiceForAccent(ex.accent) : null })));
       }
       const id = nextId('in');
       const input = h('input', { id, type: 'text', class: 'efl-input', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', lang: 'en', 'aria-describedby': legendId });
