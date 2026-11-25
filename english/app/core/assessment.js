@@ -23,6 +23,8 @@ export const EXAM_SKILLS = ['reading', 'listening', 'grammar', 'vocabulary', 'wr
 export const DIAG_SKILLS = ['grammar', 'vocabulary', 'reading', 'listening'];
 const AUTO_SECTIONS = ['reading', 'listening', 'grammar', 'vocabulary'];
 const RESULT_KINDS = ['indicative', 'free-certificate', 'paid-certificate'];
+export const REGISTRATION = ['none', 'optional', 'free-account', 'app', 'not-stated'];
+export const CERTIFICATE = ['none', 'free', 'paid'];
 const OFFICIAL_HOSTS = /^https:\/\/(www\.)?(cambridgeenglish\.org|writeandimprove\.com|learnenglish\.britishcouncil\.org|englishscore\.com|efset\.org)\//;
 
 const isStr = (x) => typeof x === 'string' && x.trim().length > 0;
@@ -234,6 +236,11 @@ export function validateExternalCatalog(cat) {
     for (const k of ['duration', 'mode', 'resultNote', 'access', 'levelsNote']) { if (!isBi(x[k])) { errors.push(`${w}: ${k} {en, es}`); } }
     if (typeof x.free !== 'boolean') { errors.push(`${w}: free true|false`); }
     if (!RESULT_KINDS.includes(x.result)) { errors.push(`${w}: result ${RESULT_KINDS.join('|')}`); }
+    /* explicit, verified access facts (or «not-stated») */
+    if (!REGISTRATION.includes(x.registration)) { errors.push(`${w}: registration ${REGISTRATION.join('|')}`); }
+    if (!CERTIFICATE.includes(x.certificate)) { errors.push(`${w}: certificate ${CERTIFICATE.join('|')}`); }
+    if (!isBi(x.restrictions)) { errors.push(`${w}: restrictions {en, es}`); }
+    if ((x.certificate === 'paid') !== (x.result === 'paid-certificate')) { errors.push(`${w}: certificate and result disagree about cost`); }
   }
   return errors;
 }

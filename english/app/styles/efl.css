@@ -299,6 +299,8 @@
 .efl-radio label { font-size: 0.9rem; cursor: pointer; }
 .efl-checklist { list-style: none; padding: 0; }
 .efl-model summary { cursor: pointer; color: var(--lf-blue, #1D4E89); min-height: 32px; }
+.efl-ac-explain > summary { cursor: pointer; color: var(--lf-blue, #1D4E89); font-weight: 600; min-height: 32px; }
+.efl-ac-explain { margin-top: 0.6rem; }
 .efl-challenge__prompt { font-size: 1.08rem; font-weight: 600; color: var(--lf-navy, #0B1E3D); }
 
 /* progress chart (14 days) */

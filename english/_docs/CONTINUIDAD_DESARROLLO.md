@@ -521,3 +521,24 @@ Restricciones permanentes:
   - unitarias 118/118 y base de datos 18/18;
   - E2E `assessment.spec.js` (5), con `lessons`, `audit`, `no-null-text`, `site` y `practice-time`: 39/39.
 - **Pendiente:** aprobación del autor antes de ampliar a A2–C1.
+
+## 23. Assessment Center: validación pedagógica (2026-11-24)
+
+- **Revisión:** `_docs/reviews/assessment-center-a1.md`.
+  - Las 40 preguntas del diagnóstico, con nivel, competencia, respuesta, descriptor y observación.
+  - El examen A1 completo, con las dos versiones de cada parte.
+  - Las observaciones del examen.
+  - Los datos de acceso de los exámenes externos.
+- **Correcciones:**
+  - **Diagnóstico:** a2a-v ambigua, b1b-g demasiado fácil y tres distractores (b2a-g ambiguo; b2b-v y c1b-v triviales).
+  - **Examen A1:**
+    - distractor «the a» → «some»;
+    - instrucciones de Listening (no hay límite de reproducciones);
+    - instrucciones de Writing alineadas con las comprobaciones (25–50).
+- **En pantalla:** «Qué significa este resultado» en el diagnóstico, en el examen y en el panel. Indica qué se evaluó, qué no, el nivel estimado, las limitaciones (4 preguntas por nivel no demuestran el dominio de un nivel; azar ≈ 1 de cada 9; sin validación psicométrica) y qué practicar.
+- **Catálogo:** campos explícitos `registration`, `certificate` y `restrictions`, validados para que el coste del certificado sea coherente con el tipo de resultado.
+- **Accesibilidad:** contraste del `summary` corregido.
+- **Propuesta A2–C1:** `_docs/ASSESSMENT_CENTER_ROADMAP.md`. No implementada.
+- **Pruebas:**
+  - unitarias 120/120 y base de datos 18/18;
+  - `assessment.spec.js` 5/5.

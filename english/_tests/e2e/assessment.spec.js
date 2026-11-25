@@ -65,6 +65,10 @@ test('Assessment Center: indicative notice, panel, diagnostic, exams, external c
     await expect(a).toHaveAttribute('rel', /noopener/);
   }
   await expect(c.locator('[data-testid="ac-ext-result-bc-englishscore"]')).toContainText(/certificado de pago|paid certificate/);
+  await expect(c.locator('[data-testid="ac-ext-cert-bc-englishscore"]')).toContainText(/Certificado de pago|Paid certificate/);
+  await expect(c.locator('[data-testid="ac-ext-reg-bc-learnenglish-level-test"]')).toContainText(/cuenta gratuita|Free account/);
+  await expect(c.locator('[data-testid="ac-ext-reg-cambridge-general"]')).toContainText(/No requiere registro|No registration/);
+  for (const x of EXT.tests) { await expect(c.locator(`[data-testid="ac-ext-free-${x.id}"]`)).toHaveText(/Sí|Yes/); }
   await c.locator('[data-testid="ac-ext-level"]').selectOption('C1');
   await expect(c.locator('[data-testid^="ac-ext-open-"]')).toHaveCount(EXT.tests.filter((x) => x.levels.includes('C1')).length);
   /* the existing placement diagnostic and weekly assessments are still there */
@@ -93,6 +97,13 @@ test('adaptive diagnostic: a strong learner goes B1 → B2 → C1 («C1 or above
   const before = await state(page);
   expect(await runDiag(page, 'C1')).toEqual(['B1', 'B2', 'C1']);
   await expect(page.locator('[data-testid="ac-diag-result"]')).toContainText(/C1 o superior|C1 or above/);
+  /* what was and was not assessed, limits, what to practise */
+  const ex = page.locator('[data-testid="ac-diag-result"] [data-testid="ac-explain"]');
+  await expect(ex.locator('[data-testid="ac-explain-evaluated"]')).not.toContainText('Speaking');
+  await expect(ex.locator('[data-testid="ac-explain-not"]')).toContainText(/expresión oral|speaking/);
+  await expect(ex).toContainText(/no demuestra el dominio global|does not prove overall mastery/);
+  await expect(ex).toContainText(/1 de cada 9|1 time in 9/);
+  await expect(page.locator('[data-testid="ac-explain-panel"]')).toHaveCount(1);
   await expect(page.locator('[data-testid="ac-estimate"]')).toContainText(/C1 o superior|C1 or above/);
   await page.screenshot({ path: '_tests/results/assessment-diagnostic-result.png' });
 
@@ -149,6 +160,9 @@ test('A1 exam: six parts, automatic and self-rated scores apart, transparent dec
   await expect(res.locator('[data-testid="ac-exam-decision"]')).toContainText(/A1 alcanzado \(orientativo\)|A1 reached \(indicative\)/);
   await expect(res).toContainText(/autoevaluada|self-assessed|self/i);
   await expect(res).toContainText(/no es una certificación|not a certificate/);
+  await expect(res.locator('[data-testid="ac-explain-evaluated"]')).toContainText(/Writing \(automática \+ autoevaluada\)|Writing \(automatic \+ self/);
+  await expect(res.locator('[data-testid="ac-explain-not"]')).toContainText(/interacción|interaction/);
+  await expect(res.locator('[data-testid="ac-explain-lessons"]')).toContainText(/Lección|Lesson|Cinema English/);
   await res.screenshot({ path: '_tests/results/assessment-a1-result.png' });
   await expect(page.locator('[data-testid="ac-skills"] tbody tr')).toHaveCount(7);   /* 6 skills, writing in two parts */
   let st = await state(page);

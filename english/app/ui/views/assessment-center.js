@@ -57,6 +57,7 @@ function resultsPanel(ctx, examIndex, external) {
   out.push(h('p', { 'data-testid': 'ac-estimate' }, diag
     ? [h('strong', null, t('ac.estimate', { level: t(`ac.label.${diag.label}`) })), ` · ${t(`ac.conf.${diag.confidence}`)} · ${day(diag.at)}`]
     : t('ac.noEstimate')));
+  if (diag) { out.push(diagExplanation(ctx, diag, { open: false, testid: 'ac-explain-panel' })); }
 
   const rows = [];
   for (const e of examIndex.exams) {
@@ -175,7 +176,8 @@ function runDiagnostic(ctx, bank, slot, onDone) {
       h('p', { class: 'efl-big' }, t('ac.estimate', { level: t(`ac.label.${res.label}`) })),
       h('p', null, t(`ac.conf.${res.confidence}`)),
       h('ul', { class: 'efl-small' }, res.path.map((p, i) => h('li', null, t('ac.pathLine', { n: i + 1, level: p.level, c: p.correct, total: p.total, r: p.pass ? t('ac.pass') : t('ac.fail') })))),
-      h('p', { class: 'efl-small efl-warn' }, t('ac.diagLimits'))));
+      h('p', { class: 'efl-small efl-warn' }, t('ac.diagLimits')),
+      diagExplanation(ctx, { level: res.level, label: res.label, bySkill: diagnosticBySkill(answers) })));
     announce(t('ac.saved'));
     onDone();
   };
@@ -272,7 +274,14 @@ function examResult(ctx, exam, sc, mean) {
         h('td', null, skillName(skill), x.part ? ` (${t(`ac.part.${x.part}`)})` : ''), h('td', null, x.ratio == null ? '—' : `${pct(x.ratio)} (${x.score}/${x.max})`), h('td', null, t(`src.${x.source}`))))))),
     h('p', { class: 'efl-small' }, t('ac.strengths'), ': ', strengths.map(skillName).join(', ') || '—', ' · ', t('ac.gaps'), ': ', gaps.map(skillName).join(', ') || '—'),
     recList(ctx, gaps, exam.level),
-    h('p', { class: 'efl-small efl-warn' }, t('ac.examLimits')));
+    h('p', { class: 'efl-small efl-warn' }, t('ac.examLimits')),
+    explanation(ctx, {
+      evaluated: Object.entries(sc.bySkill).map(([k, es]) => `${skillName(k)} (${[...new Set(es.map((x) => t(`src.${x.source}`)))].join(' + ')})`),
+      notEvaluated: ['interaction', 'pronunciation', 'extended'],
+      estimate: sc.reached ? t('ac.reached', { level: exam.level }) : t('ac.notYet', { level: exam.level }),
+      limits: [t('ac.limitExamSelf'), t('ac.limitExamSize'), t('ac.limitNoPsycho')],
+      gaps, level: exam.level
+    }));
 }
 
 /* ---- external tests ---------------------------------------------------------- */
@@ -296,7 +305,10 @@ function externalCard(ctx, cat, onSaved) {
           h('dt', null, t('ac.extSkills')), h('dd', null, x.skills.map(skillName).join(', ')),
           h('dt', null, t('ac.extDuration')), h('dd', null, pick(x.duration, lang)),
           h('dt', null, t('ac.extMode')), h('dd', null, pick(x.mode, lang)),
-          h('dt', null, t('ac.extFree')), h('dd', null, x.free ? t('ac.yes') : t('ac.no')),
+          h('dt', null, t('ac.extFree')), h('dd', { 'data-testid': `ac-ext-free-${x.id}` }, x.free ? t('ac.yes') : t('ac.no')),
+          h('dt', null, t('ac.extRegistration')), h('dd', { 'data-testid': `ac-ext-reg-${x.id}` }, t(`ac.reg.${x.registration}`)),
+          h('dt', null, t('ac.extCertificate')), h('dd', { 'data-testid': `ac-ext-cert-${x.id}` }, t(`ac.cert.${x.certificate}`)),
+          h('dt', null, t('ac.extRestrictions')), h('dd', null, pick(x.restrictions, lang)),
           h('dt', null, t('ac.extResult')), h('dd', { 'data-testid': `ac-ext-result-${x.id}` }, t(`ac.result.${x.result}`), ' — ', pick(x.resultNote, lang)),
           h('dt', null, t('ac.extAccess')), h('dd', null, pick(x.access, lang))),
         h('div', { class: 'efl-row efl-row--wrap' },
@@ -337,4 +349,39 @@ function reportForm(ctx, x, onSaved) {
     h('p', null, h('label', { for: `${id}-level` }, t('ac.repLevel')), ' ', lvl),
     h('p', null, h('label', { for: `${id}-score` }, t('ac.repScore')), ' ', score),
     h('p', null, h('label', { for: `${id}-date` }, t('ac.repDate')), ' ', date), save, msg);
+}
+
+/* ---- «what this result means» ----------------------------------------------- */
+function explanation(ctx, { evaluated, notEvaluated, estimate, limits, gaps, level }, { open = true, testid = 'ac-explain' } = {}) {
+  const lv = CEFR.includes(level) ? level : 'A1';
+  return h('details', { class: 'efl-ac-explain', 'data-testid': testid, open: open ? true : null },
+    h('summary', null, t('ac.explainTitle')),
+    h('dl', { class: 'efl-dl efl-small' },
+      h('dt', null, t('ac.explainEvaluated')), h('dd', { 'data-testid': `${testid}-evaluated` }, evaluated.join(', ')),
+      h('dt', null, t('ac.explainNotEvaluated')), h('dd', { 'data-testid': `${testid}-not` }, notEvaluated.map((k) => t(`ac.notEval.${k}`)).join(', ')),
+      h('dt', null, t('ac.explainEstimate')), h('dd', null, estimate),
+      h('dt', null, t('ac.explainLimits')), h('dd', null, h('ul', { class: 'efl-plain' }, limits.map((x) => h('li', null, x)))),
+      h('dt', null, t('ac.explainLessons')), h('dd', { 'data-testid': `${testid}-lessons` }, gaps.length ? (recList(ctx, gaps, lv) || nextSteps(ctx, lv)) : nextSteps(ctx, lv))));
+}
+
+/* the next lesson not completed at that level and Cinema scenes of that level */
+function nextSteps(ctx, level) {
+  const done = new Set(Object.entries(ctx.store.state.lessons).filter(([, l]) => l.status === 'completed').map(([id]) => id));
+  const lesson = ctx.data.curriculum.lessons.find((l) => l.level === level && l.status === 'available' && !done.has(l.id));
+  const scenes = ctx.data.cinemaIndex.scenes.filter((x) => x.level === level && x.status === 'available').slice(0, 2);
+  if (!lesson && !scenes.length) { return t('ac.noLessonsYet', { level }); }
+  return h('ul', { class: 'efl-plain' },
+    lesson ? h('li', null, h('button', { type: 'button', class: 'efl-linkbtn', onclick: () => ctx.go('lesson', { id: lesson.id }) }, `${t('ac.lesson')}: ${lesson.title}`)) : null,
+    scenes.map((x) => h('li', null, h('button', { type: 'button', class: 'efl-linkbtn', onclick: () => ctx.go('cinema', { id: x.id }) }, `Cinema English: ${x.title}`))));
+}
+
+function diagExplanation(ctx, diag, opts = {}) {
+  const { gaps } = strengthsAndGaps(diag.bySkill || {});
+  return explanation(ctx, {
+    evaluated: Object.keys(diag.bySkill || {}).map((k) => `${skillName(k)} (${t('src.auto')})`),
+    notEvaluated: ['speaking', 'writing', 'interaction', 'pronunciation'],
+    estimate: `${t('ac.estimate', { level: t(`ac.label.${diag.label}`) })} · ${diag.confidence ? t(`ac.conf.${diag.confidence}`) : ''}`,
+    limits: [t('ac.limitDiagItems'), t('ac.limitDiagGuess'), t('ac.limitNoPsycho')],
+    gaps, level: diag.level
+  }, opts);
 }

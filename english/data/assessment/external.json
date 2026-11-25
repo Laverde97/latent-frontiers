@@ -39,7 +39,13 @@
         "es": "No requiere cuenta."
       },
       "url": "https://www.cambridgeenglish.org/test-your-english/general-english/",
-      "source": "https://www.cambridgeenglish.org/test-your-english/"
+      "source": "https://www.cambridgeenglish.org/test-your-english/",
+      "registration": "none",
+      "certificate": "none",
+      "restrictions": {
+        "en": "Says it is not an official exam and the score is only a guide.",
+        "es": "Indica que no es un examen oficial y que la puntuación es solo una guía."
+      }
     },
     {
       "id": "cambridge-write-improve",
@@ -78,7 +84,13 @@
         "es": "Se puede usar sin registrarse; un perfil gratuito guarda tu trabajo."
       },
       "url": "https://writeandimprove.com/",
-      "source": "https://writeandimprove.com/"
+      "source": "https://writeandimprove.com/",
+      "registration": "optional",
+      "certificate": "none",
+      "restrictions": {
+        "en": "Writing only. Paid add-ons (IELTS / B2 First Test Zone, Class View) are not included here.",
+        "es": "Solo escritura. Los complementos de pago (Test Zone IELTS / B2 First, Class View) no se incluyen aquí."
+      }
     },
     {
       "id": "bc-learnenglish-level-test",
@@ -118,7 +130,13 @@
         "es": "Requiere una cuenta gratuita de LearnEnglish («Please log in or register to access the level test»)."
       },
       "url": "https://learnenglish.britishcouncil.org/english-levels/online-english-level-test",
-      "source": "https://learnenglish.britishcouncil.org/english-levels/online-english-level-test"
+      "source": "https://learnenglish.britishcouncil.org/english-levels/online-english-level-test",
+      "registration": "free-account",
+      "certificate": "none",
+      "restrictions": {
+        "en": "Only for users logged in to LearnEnglish (free account). Age limits were not verified on the test page.",
+        "es": "Solo para usuarios con sesión iniciada en LearnEnglish (cuenta gratuita). Los límites de edad no se verificaron en la página del test."
+      }
     },
     {
       "id": "bc-englishscore",
@@ -162,7 +180,13 @@
         "es": "Descargar la app; cuenta en la app."
       },
       "url": "https://www.englishscore.com/",
-      "source": "https://www.englishscore.com/"
+      "source": "https://www.englishscore.com/",
+      "registration": "app",
+      "certificate": "paid",
+      "restrictions": {
+        "en": "Mobile app only (iOS and Android). The tests are free; the certificate is paid (from US$24.99).",
+        "es": "Solo app móvil (iOS y Android). Las pruebas son gratuitas; el certificado es de pago (desde US$24,99)."
+      }
     },
     {
       "id": "efset-50",
@@ -202,7 +226,13 @@
         "es": "no indicado en la página oficial"
       },
       "url": "https://www.efset.org/ef-set-50/",
-      "source": "https://www.efset.org/ef-set-50/"
+      "source": "https://www.efset.org/ef-set-50/",
+      "registration": "not-stated",
+      "certificate": "free",
+      "restrictions": {
+        "en": "If a school or employer gives you a custom link, you must use it for them to receive your score.",
+        "es": "Si un centro o empresa te da un enlace propio, debes usarlo para que reciban tu resultado."
+      }
     },
     {
       "id": "efset-4-skill",
@@ -244,7 +274,13 @@
         "es": "no indicado en la página oficial"
       },
       "url": "https://www.efset.org/4-skill/",
-      "source": "https://www.efset.org/4-skill/"
+      "source": "https://www.efset.org/4-skill/",
+      "registration": "not-stated",
+      "certificate": "free",
+      "restrictions": {
+        "en": "If a school or employer gives you a custom link, you must use it for them to receive your score.",
+        "es": "Si un centro o empresa te da un enlace propio, debes usarlo para que reciban tu resultado."
+      }
     },
     {
       "id": "efset-quick-check",
@@ -284,7 +320,13 @@
         "es": "no indicado en la página oficial"
       },
       "url": "https://www.efset.org/quick-check/",
-      "source": "https://www.efset.org/quick-check/"
+      "source": "https://www.efset.org/quick-check/",
+      "registration": "not-stated",
+      "certificate": "none",
+      "restrictions": {
+        "en": "None stated on the official page consulted.",
+        "es": "Ninguna indicada en la página oficial consultada."
+      }
     }
   ]
 }

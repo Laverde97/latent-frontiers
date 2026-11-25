@@ -152,3 +152,22 @@ test('results live in state.assessments only (lessons and evidence untouched); h
   assert.deepEqual(mergeStates(m, m).assessments['center:exam:a1'].history.map((x) => x.id), ['x1', 'x2', 'x3']);
   assert.equal(withHistory({ history: Array.from({ length: 60 }, (_, i) => ({ id: String(i) })) }, { id: 'new' }).length, 50);
 });
+
+test('external catalogue: explicit registration, certificate and verified restrictions for every test', () => {
+  const by = Object.fromEntries(EXT.tests.map((x) => [x.id, x]));
+  assert.equal(by['cambridge-general'].registration, 'none');
+  assert.equal(by['bc-learnenglish-level-test'].registration, 'free-account');
+  assert.equal(by['bc-englishscore'].registration, 'app');
+  assert.equal(by['bc-englishscore'].certificate, 'paid');
+  assert.equal(by['efset-50'].certificate, 'free');
+  assert.ok(EXT.tests.every((x) => x.free === true && x.restrictions.es && x.restrictions.en));
+  const bad = { ...EXT, tests: [{ ...by['bc-englishscore'], certificate: 'free' }] };
+  assert.ok(validateExternalCatalog(bad).some((e) => /disagree about cost/.test(e)));
+});
+
+test('pedagogical review corrections: no ambiguous distractors left', () => {
+  const opts = (id) => BANK.items.find((i) => i.id === id).options;
+  assert.ok(!opts('b2a-g').includes('already started'), 'past simple is also acceptable there');
+  assert.ok(!opts('a2a-v').includes('make a'), '«make lunch» is also correct');
+  assert.ok(!A1.sections.find((s) => s.id === 'grammar').forms.some((f) => f.items.some((i) => (i.options || []).includes('the a'))));
+});
