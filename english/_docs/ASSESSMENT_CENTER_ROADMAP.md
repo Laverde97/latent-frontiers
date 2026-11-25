@@ -38,7 +38,7 @@
 ## Implementación gradual
 
 1. **Validación de A1 y del diagnóstico,** por parte del autor (`_docs/reviews/assessment-center-a1.md`), y piloto con 5–10 estudiantes para revisar los umbrales y los distractores.
-2. **A2:** contenido escrito y audio sintético en en-US, con un personaje en-GB. Revisión pedagógica y pruebas, igual que en A1. Propuesta concreta en `ASSESSMENT_CENTER_A2.md`.
+2. **A2:** contenido escrito y audio sintético en en-US, con un personaje en-GB. Revisión pedagógica y pruebas, igual que en A1. Propuesta concreta en `ASSESSMENT_CENTER_A2.md`: **diseño aprobado provisionalmente por el autor (2026-11-25)**. El borrador local se hará después de su prueba de A1 en :8766. B1–C1 no se implementan todavía.
 3. **B1:** primeras grabaciones en-GB, o vídeo con permiso, para Listening. Revisión y pruebas.
 4. **B2 y C1:** solo con audio grabado o con permiso y revisión de un especialista. Ampliar también el banco del diagnóstico: más ítems por nivel y bloques de 6, para reducir el efecto del azar.
 5. **En cada nivel:**

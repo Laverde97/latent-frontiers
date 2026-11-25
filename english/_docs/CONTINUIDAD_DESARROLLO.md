@@ -556,3 +556,16 @@ Restricciones permanentes:
 - **Pruebas:**
   - unitarias 121/121 y base de datos 18/18;
   - `assessment.spec.js` 6/6.
+
+## 25. Assessment Center: diseño A2 aprobado provisionalmente (2026-11-25)
+
+- **Aprobado por el autor:** el commit `4fd0e7a`, con las correcciones del examen A1, y el diseño pedagógico de A2 (`_docs/ASSESSMENT_CENTER_A2.md`, sección «Decisiones del autor»).
+- **Decisiones sobre A2:**
+  - **Listening:** 4 audios en-US y 2 en-GB (Emma), con voces diferenciadas. No se garantiza una pronunciación británica del navegador.
+  - **Vocabulario:** las variantes GB y US correctas se aceptan las dos.
+  - **Writing:** 50–80 palabras recomendadas; se aceptan hasta 90 sin penalización, explicado en las instrucciones y en las comprobaciones.
+  - **Evaluación:** umbrales experimentales y orientativos; formas A y B; seis partes; preguntas originales con retroalimentación.
+- **Siguiente etapa:**
+  - el autor prueba el diagnóstico y el A1 en :8766;
+  - después, el borrador de A2, visible solo en desarrollo local.
+  - B1, B2 y C1 no se implementan todavía.

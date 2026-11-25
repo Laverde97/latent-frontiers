@@ -1,6 +1,6 @@
 # English Assessment Center: propuesta concreta del examen A2
 
-**Estado:** propuesta (2026-11-25). **No implementada.** Se empezará cuando el autor haya probado personalmente el diagnóstico y el examen A1 en :8766 y apruebe esta propuesta.
+**Estado:** diseño pedagógico **aprobado provisionalmente por el autor (2026-11-25)**. **No implementado.** El borrador de A2, visible solo en desarrollo local, se preparará después de que el autor pruebe personalmente el diagnóstico y el examen A1 en :8766. B1, B2 y C1 no se implementan todavía.
 
 ## Base
 
@@ -84,8 +84,23 @@
    - E2E: recorrido A2 (forma A y repetición con forma B), escucha en-GB con TTS simulado y axe.
 5. **Publicación:** pasa a `available` solo con tu aprobación.
 
-## Decisiones pendientes del autor
+## Decisiones del autor (2026-11-25)
 
-- ¿Te sirve el reparto 4 en-US y 2 en-GB en Listening, o prefieres 3 y 3?
-- ¿Te parecen bien Emma como personaje británico y los temas de los ítems de muestra?
-- ¿Mantienes 50–80 palabras en Writing (con hasta 90 en las comprobaciones)?
+- **Listening:**
+  - 4 audios en en-US y 2 en en-GB: introducción gradual al inglés británico en A2. Desde B1, el inglés británico estándar será el acento prioritario.
+  - **Voces diferenciadas y lo más naturales posible.** Cada personaje recibe una voz distinta cuando el navegador ofrece varias (`castVoices`, `app/audio/voices.js`); si solo hay una, se diferencian con tono y velocidad.
+  - Nunca se afirma que el navegador garantiza una pronunciación británica concreta: la voz es sintética y depende del dispositivo, y se declara así.
+- **Personajes y contenidos:**
+  - Emma es el personaje británico recurrente.
+  - Temas: viajes, compras, salud, tiempo libre y situaciones cotidianas.
+  - Dificultad alineada con los descriptores MCER de A2.
+  - **Variantes británicas y estadounidenses:** se enseñan las diferencias útiles. Cuando las dos son correctas (p. ej., *flat/apartment* o *holiday/vacation* en un hueco), **ambas se aceptan** (`accept`) y la explicación indica cuál es más británica o más estadounidense. Se penaliza solo cuando la pregunta pide expresamente la variante británica.
+- **Writing:**
+  - Extensión recomendada: 50–80 palabras. **Se aceptan hasta 90 sin penalización automática** (`maxWords` 90).
+  - Instrucción: «50–80 palabras recomendadas; las comprobaciones aceptan hasta 90 sin penalización».
+  - Etiqueta de la comprobación: «No más de 90 palabras (recomendado: 50–80)».
+  - Comprobaciones automáticas y rúbrica autoevaluada, siempre separadas.
+- **Evaluación:**
+  - Mismos umbrales experimentales que A1 (60 % y 2,5/4), con resultado orientativo.
+  - Formas A y B equivalentes, seis partes, preguntas originales y retroalimentación pedagógica (`nearMiss` y `explanation`) para los errores frecuentes.
+- **Próxima etapa:** borrador local de A2 tras la prueba de A1 por el autor (pasos 1–5 de la sección anterior). No se publica ni pasa a `available` sin su aprobación.
