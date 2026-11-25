@@ -1,6 +1,6 @@
 # Continuidad del desarrollo — English Fluency Lab
 
-Última actualización: 2026-11-23. Este archivo resume el estado del proyecto para retomar el trabajo sin reconstruir el contexto.
+Última actualización: 2026-11-25 (desarrollo en pausa). Este archivo resume el estado del proyecto para retomar el trabajo sin reconstruir el contexto. **Para retomar, empieza por la sección 26**: estado al pausar y siguientes pasos. Las secciones 6 y anteriores son históricas.
 
 ## 1. Estado de ramas, PR y publicación
 
@@ -10,7 +10,7 @@
 | PR #12 `feat/english-fluency-lab` → `main` | **Borrador**, abierto, sin fusionar | `42bc304` |
 | PR #13 `feat/efl-phase2-accounts` → `feat/english-fluency-lab` | **Borrador**, abierto, sin fusionar | `47015b5` |
 | `feat/efl-activity-repeat` (desde `47015b5`) | **Solo local, sin push** | `81144ef` + `11ba8eb` |
-| `feat/efl-cinema-english` (desde `11ba8eb`) | **Solo local, sin push** | Cinema English, Etapa 2 (ver sección 8) |
+| `feat/efl-cinema-english` (desde `11ba8eb`) | **Solo local, sin push** | Cinema English, YouTube y English Assessment Center (secciones 8–26); último commit en la sección 26 |
 | GitHub Pages | No publicado | — |
 
 Reglas vigentes:
@@ -167,7 +167,7 @@ Diseño base en `PHASE2_ROADMAP.md` (Etapa 2). Flujo: **Watch → Understand →
    - se empieza con **1 escena piloto** (restaurante) en modo guion.
 9. **Calidad:** validador de contenido (`content.js`) para escenas y licencias, i18n ES/EN, accesibilidad (axe, teclado y subtítulos) y pruebas unitarias y E2E con datos simulados.
 
-## 6. Primeros pasos para la próxima sesión
+## 6. Primeros pasos para la próxima sesión (histórico, 2026-11-23: ya realizados; véase la sección 26)
 
 1. **Comprobar el estado.** `git status` limpio, `git log -1` y `gh pr view 12/13` (ambos en borrador).
 2. **Separar las vistas previas (sección 4):**
@@ -569,3 +569,73 @@ Restricciones permanentes:
   - el autor prueba el diagnóstico y el A1 en :8766;
   - después, el borrador de A2, visible solo en desarrollo local.
   - B1, B2 y C1 no se implementan todavía.
+
+## 26. Estado al pausar el desarrollo y siguientes pasos (2026-11-25)
+
+El desarrollo queda **en pausa** por decisión del autor.
+- Todo está en commits locales de `feat/efl-cinema-english`, **sin push**.
+- `main` no tiene cambios. Los PR #12 y #13 siguen en borrador, sin fusionar.
+- No se publicó GitHub Pages ni se modificó Supabase real.
+
+### Estado por módulo
+
+| Módulo | Estado |
+|---|---|
+| Etapa 1 (cuentas y sincronización) | Aceptada funcionalmente (sección 2). Sigue vigente el riesgo v2/v3 con la cuenta real (sección 4). |
+| «Repetir actividad» (progreso v3) | Implementado en `feat/efl-activity-repeat` (sección 3), base de esta rama. Sin push. |
+| Cinema English | 4 escenas en `data/cinema/scenes/` (restaurant-a1, airport-a1, hotel-a2 y pharmacy-a2), todas con `review.status = draft`. Pendientes de la escucha del autor (secciones 11–14). |
+| Módulo de YouTube | API IFrame oficial, `youtube-nocookie`, carga solo con consentimiento (sección 15). |
+| Piloto audiovisual B1 (BBC, «Working with someone new? – 36») | Escena en borrador **solo en `_tools/pilots/`**: fuera de `data/` y del índice público, sin marcar como revisada. Vista previa local con `EFL_PREVIEW_PILOTS=work-new-colleague-b1`. La transcripción de la BBC sigue siendo una referencia privada. Pendiente de la aprobación del autor (sección 21). |
+| English Assessment Center | **Implementados y aprobados provisionalmente:** el diagnóstico adaptativo A1–C1 (40 ítems) y el examen propio A1 (seis partes, formas A y B, explicación de «she live»). Umbrales experimentales: 3/4, 60 % y 2,5/4. Resultados orientativos, con fuentes automática y autoevaluada separadas. Catálogo externo verificado el 2026-11-24 (secciones 22–24). |
+| Examen A2 | **Diseño aprobado provisionalmente, no implementado** (`_docs/ASSESSMENT_CENTER_A2.md`, sección 25). |
+| B1, B2 y C1 (exámenes propios) | No implementados. Propuesta en `_docs/ASSESSMENT_CENTER_ROADMAP.md`. |
+
+### Incidencia pendiente: el audio no se oye en el portátil del autor
+
+- **Síntomas:** los audios de Listening (voz del navegador, `speechSynthesis`) no se escuchan en el portátil del autor. YouTube también muestra un error de procesamiento de audio.
+- **Causa desconocida:** puede ser Windows (salida o controlador de audio), el navegador o la plataforma. No se ha investigado todavía.
+- **Las pruebas no lo detectan:** usan TTS y YouTube simulados, así que no prueban el audio real.
+- **Primeras comprobaciones propuestas**, sin código nuevo:
+  1. ¿Suena otro audio en Windows, por ejemplo un vídeo de YouTube fuera de la app?
+  2. ¿Hay salida de audio por defecto y no está silenciada la pestaña?
+  3. Probar en otro navegador (Edge o Chrome).
+  4. En la consola del navegador, ver si `speechSynthesis.getVoices()` devuelve voces.
+  5. Revisar si hay un error visible en la consola al pulsar «Escuchar».
+- **Hasta resolverla:** la prueba personal del Listening del diagnóstico y del A1 puede quedar incompleta. Hay que anotarlo y no darla por validada.
+
+### Siguientes pasos para retomar, en orden y sin repetir investigaciones
+
+1. **Comprobar el estado:** `git status` limpio, `git log -1` y la rama `feat/efl-cinema-english`. No hacer push.
+2. **Levantar las vistas previas,** si no están activas:
+   - 8766 (desarrollo, datos simulados): `PORT=8766 EFL_PREVIEW_PILOTS=work-new-colleague-b1 node _tests/serve.js`, tras `quarto render` desde la raíz del repositorio;
+   - 8765 (validación) en `../lf-validacion`.
+3. **Diagnosticar la incidencia de audio** con las comprobaciones de arriba, junto con el autor.
+4. **Prueba funcional del autor** del diagnóstico y del examen A1 en `http://127.0.0.1:8766/latent-frontiers/english/?view=assess`. Pasos en la sección 24 y en el informe de esa sesión: acertar y fallar, forma B al repetir, «live» en ga3 y borrar los datos del sitio para empezar de cero.
+5. **Solo después de esa prueba:** el borrador de A2 visible solo en local, siguiendo los pasos 1–5 de `_docs/ASSESSMENT_CENTER_A2.md`:
+   - `mkexam-a2.py` y `exams/a2.json` en `draft`;
+   - una variable de vista previa local;
+   - la revisión `_docs/reviews/assessment-center-a2.md`;
+   - pruebas relacionadas.
+6. **Pendientes del autor, sin orden fijo:**
+   - la escucha de las 4 escenas de Cinema;
+   - la aprobación del piloto B1 de YouTube;
+   - la planificación de la primera escena B1 en-GB de Cinema;
+   - un piloto con estudiantes para revisar los umbrales.
+7. **No hacer:**
+   - B1, B2 ni C1 del Assessment Center;
+   - publicar escenas en borrador o el piloto B1;
+   - push, PR, Pages o Supabase real;
+   - baterías extensas de pruebas sin necesidad.
+
+### Referencias rápidas
+
+- **Diseño y revisión:**
+  - `_docs/ASSESSMENT_CENTER.md`;
+  - `_docs/reviews/assessment-center-a1.md`, con la aprobación en su sección 0;
+  - `_docs/ASSESSMENT_CENTER_A2.md`;
+  - `_docs/ASSESSMENT_CENTER_ROADMAP.md`.
+- **Generadores de datos:** los scripts `mkdiag.py`, `mkexam-a1.py`, `mkexternal.py` y `mkacreview.py` estaban en el directorio temporal de la sesión, que puede borrarse. La fuente de verdad son los JSON de `data/assessment/`.
+- **Últimas pruebas** (2026-11-25):
+  - unitarias 121/121 y base de datos 18/18;
+  - `assessment.spec.js` 6/6;
+  - validación de contenido OK.
