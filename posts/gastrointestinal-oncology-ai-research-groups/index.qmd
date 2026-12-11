@@ -1,0 +1,251 @@
+---
+title: "Inteligencia artificial en oncología gastrointestinal: grupos de investigación referentes en Europa y América Latina"
+subtitle: "Qué demuestra cada uno, qué falta por demostrar y qué tan estable es el orden."
+description: "Selección regional y reproducible de grupos que investigan IA en endoscopia digestiva y colonoscopia."
+author: "Juan Sebastián Laverde Chunza"
+date: "2026-12-11"
+draft: false
+lang: es
+categories: [Inteligencia Artificial, Imagen Médica, Oncología, Investigación]
+image: images/cover.svg
+image-alt: "Barras de dos colores que representan los grupos puntuados en Europa y América Latina"
+reading-time-display: "14 minutos"
+engine: markdown
+bibliography: references.bib
+lightbox: true
+canonical-url: true
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="es" href="https://laverde97.github.io/latent-frontiers/posts/gastrointestinal-oncology-ai-research-groups/">
+      <link rel="alternate" hreflang="en" href="https://laverde97.github.io/latent-frontiers/posts/gastrointestinal-oncology-ai-research-groups/en/">
+      <style>#refs a { overflow-wrap: anywhere; }</style>
+---
+
+**Español** · [English](en/index.qmd){hreflang="en"}
+
+Cuando busco dónde se investiga la detección de lesiones digestivas con inteligencia artificial, la pregunta útil es qué ha demostrado cada equipo, con qué diseño y en qué pacientes. Este artículo reúne cinco equipos de Europa y cinco de América Latina, con la evidencia pública que respalda cada selección.
+
+::: {.callout-important}
+## Cómo leer esta selección
+
+- Es una selección editorial por región, **no un ranking mundial**.
+- En Europa las diferencias entre puestos son menores que un error plausible de puntuación. El orden no debe leerse como superioridad.
+- La búsqueda, la extracción de datos y la puntuación se hicieron con inteligencia artificial (Claude), que fue el único evaluador; no hubo un segundo evaluador humano y ningún especialista ha revisado la selección ni las puntuaciones. Los identificadores se contrastaron con PubMed y Crossref; los resultados citados provienen de resúmenes, no de textos completos.
+- Corte de la información: 11 de diciembre de 2026.
+:::
+
+## Primero, qué se sabe sobre la detección asistida
+
+La aplicación más estudiada es la detección asistida por computador (CADe) en colonoscopia: el sistema marca en pantalla una zona sospechosa mientras el endoscopista explora. Su desenlace habitual es la tasa de detección de adenomas (ADR), el porcentaje de colonoscopias en las que se encuentra al menos un adenoma.
+
+Un metaanálisis de 21 ensayos aleatorizados con 18.232 pacientes encontró una ADR de 44,0 % con CADe y 35,9 % sin él, con evidencia de certeza baja [@hassan2023]. Traducido a 100 colonoscopias, son unos 8 pacientes más con al menos un adenoma detectado. El mismo análisis encontró 0,52 frente a 0,34 pólipos no neoplásicos resecados por colonoscopia, es decir, unas 18 resecciones innecesarias adicionales por cada 100 exámenes, y no encontró aumento en la detección de adenomas avanzados. En estudios no aleatorizados, la ventaja fue menor y no concluyente: razón de riesgos de 1,11 (IC del 95 %: 0,97 a 1,28), con certeza muy baja [@patel2024].
+
+Por eso un equipo no se evalúa solo por la exactitud de su modelo. Importa si probó el sistema con endoscopistas y pacientes, y qué midió.
+
+## Cómo se hizo la selección
+
+Las reglas y la rúbrica se escribieron antes de buscar. Un equipo era elegible si tenía al menos dos publicaciones revisadas por pares sobre IA en endoscopia o colonoscopia con autoría principal o de correspondencia, una de ellas de 2022 o posterior, y una afiliación verificable. Quedaron fuera los trabajos solo de radiología, histopatología u oncología molecular.
+
+Cada equipo recibió de 0 a 5 puntos en siete criterios, con estos pesos:
+
+::: {.table-responsive}
+| Criterio | Peso | Qué se premia con 5 |
+|---|---:|---|
+| Relevancia directa | 25 % | Línea central y sostenida, con varias tareas |
+| Publicaciones | 20 % | Autoría principal repetida en revistas líderes |
+| Validación clínica | 20 % | Ensayo aleatorizado o evaluación prospectiva multicéntrica propia |
+| Actividad reciente | 10 % | Ocho o más trabajos desde 2023 |
+| Innovación | 10 % | Métodos o bancos de prueba nuevos |
+| Colaboración | 10 % | Internacional y clínico-ingenieril |
+| Ciencia abierta | 5 % | Datos y código públicos, reutilizados |
+:::
+
+La puntuación va de 0 a 100: $20 \times \sum_i w_i s_i$, donde $w_i$ es el peso y $s_i$ la nota. Cuando no se encontró evidencia para un criterio, quedó como «sin dato», no como cero; se calculan además los límites con 0 y con 5. La validación clínica premia **haber hecho** la evaluación, aunque el resultado haya sido negativo.
+
+![De las entradas examinadas a la selección. Las «no puntuadas» incluyen equipos no elegibles y cuatro europeos que solo se revisaron de forma preliminar.](images/flow-es.svg){#fig-flow fig-alt="Europa: 14 entradas examinadas, 10 puntuadas y 5 seleccionadas. América Latina: 16 examinadas, 7 puntuadas y 5 seleccionadas."}
+
+## El resultado, con su incertidumbre
+
+![Equipos puntuados. El color distingue los seleccionados; el gris, los puntuados que quedaron fuera.](images/map-es.svg){#fig-map fig-alt="Mapa de Europa con diez equipos en Alemania, Bélgica, Portugal, Países Bajos, Reino Unido, Italia, Noruega y España, y mapa de América Latina con siete en Colombia, Ecuador, Brasil y México."}
+
+![Puntuación ponderada. En Europa, los primeros ocho equipos caben en seis puntos.](images/scores-es.svg){#fig-scores fig-alt="Europa: Würzburg 94, Leuven 92, Augsburg-Regensburg 92, Porto 92, Amsterdam-Eindhoven 91, UCL 90, Humanitas 88, Oslo 88, Vigo-Ourense 81, SimulaMet 76. América Latina: CIM@LAB 75, IECED 59, HC-FMUSP 55, Recogna 54, Santa Casa Bagé 53, BIVL2ab 52, CV-inside 47."}
+
+El orden se recalculó de tres maneras: con once ponderaciones fijas (la base, pesos iguales, énfasis clínico, énfasis tecnológico y siete en las que se omite un criterio), con 10.000 ponderaciones al azar y sumando a cada nota −1, 0 o +1 al azar, también 10.000 veces. Las dos primeras estaban previstas. La tercera se añadió **después** de ver las puntuaciones, porque estaban demasiado juntas; ese error de un punto es un supuesto, no una medición. Para dar escala: un punto en relevancia mueve el total 5 puntos.
+
+![Estabilidad del puesto. Las columnas de la derecha indican con qué frecuencia el equipo queda entre los cinco primeros de su región con pesos al azar y con el error supuesto de un punto.](images/sensitivity-es.svg){#fig-sens fig-alt="Los puestos europeos varían ampliamente entre ponderaciones. En América Latina, CIM@LAB es primero en todas e IECED casi siempre queda entre los cinco."}
+
+La lectura es esta:
+
+- **América Latina tiene un primero claro** (CIM@LAB) y un segundo bastante firme (IECED). Del tercero al séptimo, menos de ocho puntos separan a los equipos y el orden es frágil. El quinto puesto depende además de un dato que falta.
+- **En Europa no hay un orden robusto.** Quién parece más estable depende de la prueba: con pesos al azar son Augsburg (89 % en el top 5) y Amsterdam (83 %), frente a 64 % de Würzburg; con el error supuesto de un punto, Würzburg (82 %). Además, a Augsburg y Porto les falta el dato de ciencia abierta: si esa nota fuera 2 o menos, quedarían por detrás de UCL. Humanitas y Oslo, autores de estudios muy influyentes, quedan fuera por pocos puntos, sobre todo porque la rúbrica premia desarrollar tecnología propia.
+- La rúbrica tiene **efecto techo**: casi todos los europeos sacan 5 en relevancia y actividad, así que el 35 % del peso no los distingue.
+
+## Europa: los cinco seleccionados
+
+### 1. InExEn, Hospital Universitario de Würzburg (Alemania)
+
+**Pregunta que investiga:** ¿qué hace un sistema de apoyo en la consulta real, más allá de detectar pólipos en un video?
+
+Comparó varias configuraciones de CADe en 101 videos. La sensibilidad **por fotograma** fue de 50,6 % a 67,9 %, y sin embargo tres detectaron los 93 pólipos y dos perdieron uno [@troya2024]. Es un buen ejemplo de por qué la métrica cambia la conclusión: un sistema puede fallar en muchos fotogramas y aun así señalar cada lesión en algún momento. Lo que falta saber es si la señal llega a tiempo.
+
+En un ensayo aleatorizado en cinco consultas privadas, con 914 pacientes analizados, su sistema EndoMind obtuvo una ADR de 34,5 % frente a 32,9 %: sin diferencia significativa [@maas2026]. También midió el tamaño de pólipos con un error mediano de 7,7 % frente a 22,1 % de la estimación visual, en 29 pólipos de práctica habitual [@sudarevic2023].
+
+**Límite:** la validación es sobre todo alemana. No se verificó una ubicación pública de sus datos.
+
+### 2. Endoscopia de KU Leuven (Bélgica)
+
+**Pregunta:** ¿qué aporta CADe cuando ya hay un buen endoscopista mirando?
+
+Un diseño ingenioso: el endoscopista no veía las marcas y un segundo observador sí. En 946 pacientes, la sensibilidad para pólipos fue de 94,6 % con CADe y 96,0 % para los endoscopistas; mostrar las detecciones sumó 1,1 puntos de ADR, a cambio de 6,6 minutos más por procedimiento y más pólipos no neoplásicos [@sinonquel2024]. El equipo trabaja además en puntuar la actividad de la colitis ulcerosa a partir de la imagen [@bossuyt2020].
+
+**Límite:** en esta revisión no se encontraron datos ni código públicos.
+
+### 3. Augsburg y OTH Regensburg (Alemania)
+
+**Pregunta:** ¿ayuda la IA a quien no es experto en esófago de Barrett?
+
+Con 96 videos y 22 endoscopistas, la sensibilidad de los no expertos para neoplasia pasó de 69,8 % sin IA a 78,0 % con ella [@meinikheim2024]. Es un ensayo de **lectura de videos**, no de pacientes: cada video se evaluó con y sin IA, en un orden asignado al azar. El mismo equipo identifica vasos, tejidos e instrumentos en imágenes de procedimientos del tercer espacio (coeficiente Dice medio de 76 % en conjunto) y, en videoclips, detectó el 85 % de los vasos con 0,75 falsos positivos por minuto [@scheppach2022].
+
+**Límite:** Alanna Ebigbo, que dirigía el grupo de IA en Augsburg, pasó a Bochum en febrero de 2025; conviene confirmar quién lidera la línea antes de escribirles. Varios de sus investigadores firman además un artículo retractado en 2024 (véase Recogna).
+
+### 4. Hospital São João y Facultad de Medicina de Porto (Portugal)
+
+**Pregunta:** ¿puede la IA leer videos de cápsula endoscópica, que son muy largos, sin perder lesiones?
+
+En un estudio prospectivo en 7 centros de 4 países, la sensibilidad para lesiones de intestino delgado fue de 97,5 % con lectura asistida frente a 78,2 % con la convencional [@mascarenhas2026]. En enfermedad de Crohn el intercambio es visible: sensibilidad de 90,2 % frente a 69,6 %, pero especificidad de 84,4 % frente a 99,4 % [@mascarenhascrohn2026]. Con la prevalencia del estudio, cerca de 36 de cada 100 pacientes tenían lesiones: la lectura asistida encontraría unos 32 en lugar de 25, y generaría unas 10 falsas alarmas en lugar de casi ninguna. Si eso es un buen trato depende de lo que cueste cada error.
+
+**Límite:** no se localizaron datos ni código públicos, y no se revisaron declaraciones de conflicto de interés.
+
+### 5. Amsterdam UMC y TU Eindhoven, consorcio BONS-AI (Países Bajos)
+
+**Pregunta:** ¿cómo se construye un detector que resista la imagen imperfecta de la práctica real?
+
+Su sistema para neoplasia temprana en Barrett elevó la sensibilidad de los endoscopistas de 74 % a 88 % en imágenes y de 67 % a 79 % en video [@fockens2023], tras un trabajo previo de 2020 [@degroof2020]. Estudió cómo cae el rendimiento al degradar la imagen [@jaspers2024] y su versión mejorada subió la sensibilidad de 87 % a 96 % en un conjunto de videos, con especificidad similar [@jong2025]. También publicó GastroNet-5M, unos cinco millones de imágenes para preentrenar modelos fundacionales [@jong2026].
+
+**Límite:** no se encontraron resultados de un ensayo con pacientes; por eso su nota clínica es 3.
+
+## Europa: puntuados que quedaron cerca
+
+No son «peores»: la diferencia está dentro del margen de error.
+
+- **University College London.** En videos enriquecidos con lesiones sutiles, su algoritmo detectó 79,5 % de los pólipos frente a 37,2 % de endoscopistas independientes [@ahmad2022]; publicó además un conjunto de prueba para caracterización [@kader2023]. Falta validación prospectiva en pacientes.
+- **Humanitas (Milán).** Autor de ensayos de referencia: ADR de 54,8 % frente a 40,4 % con CADe [@repici2020]; en colonoscopias consecutivas, la tasa de adenomas perdidos bajó de 32,4 % a 15,5 % [@wallace2022]; y el diagnóstico óptico asistido para dejar pólipos in situ no fue inferior a resecar todo **en ADR** (44,7 % frente a 46,5 %; no mide cáncer ni seguridad a largo plazo) [@rondonotti2025]. Evalúa sobre todo sistemas comerciales.
+- **Grupo de efectividad clínica, Universidad de Oslo.** El diagnóstico asistido (CADx) no mejoró significativamente la sensibilidad para pólipos neoplásicos pequeños (90,4 % frente a 88,4 %) [@barua2022]. Un estudio observacional con su autoría final vio que la ADR **sin** IA cayó de 28,4 % a 22,4 % tras introducirla en cuatro centros polacos [@budzyn2025] (el estudio tiene una corrección publicada que no se pudo consultar). Sugiere un posible desentrenamiento, pero no lo demuestra.
+- **Vigo y Ourense.** Dos ensayos poblacionales no hallaron mejora significativa de la ADR: 58,8 % frente a 57,4 % en vigilancia [@surveillance2026] y 60,8 % frente a 57,7 % en un programa de tamizaje (pacientes con prueba inmunoquímica positiva o en vigilancia) [@fit2026]. Su sistema PolyDeep tampoco redujo significativamente las lesiones perdidas [@polydeep2025].
+- **SimulaMet (Oslo).** Creó HyperKvasir, con 110.079 imágenes y 374 videos [@borgli2020]. Es muy influyente como infraestructura; no se encontró validación clínica propia.
+
+## América Latina: los cinco seleccionados
+
+La búsqueda quedó limitada: el índice OpenAlex no respondió, de modo que las conferencias de ingeniería están subrepresentadas y los conteos son mínimos.
+
+### 1. CIM@LAB, Universidad Nacional de Colombia (Bogotá)
+
+**Pregunta:** ¿puede el video auditar la calidad del examen gástrico, no solo buscar lesiones?
+
+Publicó GastroHUN, un conjunto abierto con 8.834 imágenes de 387 pacientes y 22 regiones del estómago, con código y modelos [@bravo2025]. También reconstruye superficie y profundidad a partir de video monocular: estimó profundidad del colon entrenando con datos sintéticos [@ruano2024] y estudió la distensibilidad gástrica en 160 pacientes, 60 con *Helicobacter pylori* [@cimalab2026].
+
+**Límite:** no se encontró evaluación prospectiva; su nota clínica es 1. Es el primero por línea sostenida, métodos y apertura, no por impacto clínico demostrado.
+
+### 2. Instituto Ecuatoriano de Enfermedades Digestivas, IECED (Guayaquil)
+
+**Pregunta:** ¿puede una red reconocer neoplasia en la vía biliar durante una colangioscopia?
+
+En 170 videos de pacientes nuevos, su red neuronal tuvo sensibilidad de 90,5 % y especificidad de 68,2 % [@robles2023]. Es decir, detecta nueve de cada diez neoplasias, pero marca como sospechosas cerca de tres de cada diez lesiones benignas. También reconoce anatomía en ultrasonido endoscópico [@robles2024].
+
+**Límite:** pocas publicaciones originales y sin código ni datos públicos localizados.
+
+### 3. HC-FMUSP e ICESP (São Paulo, Brasil)
+
+**Pregunta:** ¿cambia la detección asistida según el momento de la jornada en que se hace la colonoscopia?
+
+Un análisis secundario de un ensayo aleatorizado de un solo centro, con 1.009 pacientes, no encontró que el orden del procedimiento modificara el efecto de la IA: la detección osciló entre 45,7 % y 49,5 % con IA y entre 44,4 % y 50,5 % sin ella [@safatle2026].
+
+**Límites:** solo se localizó ese análisis secundario, no el resultado principal del ensayo; evalúa sistemas existentes. En la primera puntuación quedó con 4 en validación clínica; la revisión independiente señaló que la rúbrica exige 5 por haber dirigido un ensayo, y esa corrección lo hizo entrar entre los cinco.
+
+### 4. Grupo Recogna, UNESP (Bauru, Brasil)
+
+**Pregunta:** ¿cómo entrenar con pocos casos de esófago de Barrett?
+
+Ha probado aumento de datos con redes generativas [@souza2020] y arquitecturas híbridas de convoluciones y transformadores [@transconv2025], en colaboración con clínicos e ingenieros alemanes.
+
+**Límites:** evaluación retrospectiva y código solo a petición. Además, un artículo de 2019, firmado por investigadores de Recogna y de Augsburg-Regensburg, fue **retractado** en 2024: la editorial señaló un manejo editorial y una revisión por pares comprometidos en un número especial, y dejó de confiar en sus conclusiones; João Papa manifestó su desacuerdo [@retraction2024].
+
+### 5. Santa Casa de Bagé y Porto Alegre (Brasil)
+
+**Pregunta:** ¿mejora la detección un sistema comercial en la colonoscopia latinoamericana?
+
+Es el único de los equipos puntuados con dos ensayos aleatorizados y sus resultados principales publicados. Ninguno mostró una diferencia significativa: ADR de 53,1 % frente a 46,7 % con imagen de color realzado [@santos2026] y de 50,8 % frente a 45,9 % con luz blanca [@santos2025]. Los dos van en la misma dirección, con valores de p que no permiten afirmar un efecto.
+
+**Límite:** no desarrolla tecnología propia, no se recuperaron registros de los ensayos y falta el dato de ciencia abierta.
+
+### Fuera de los cinco
+
+**BIVL2ab**, de la Universidad Industrial de Santander (Bucaramanga), propone traducir luz blanca a imagen de banda estrecha para caracterizar pólipos [@ruiz2024] (artículo con una corrección publicada que no se pudo consultar) y modelos que segmentan y clasifican a la vez [@uis2026]; usa conjuntos públicos pequeños y no se verificó coautoría clínica. Quedó a un punto del quinto puesto, y sin dato en ciencia abierta ambos podrían intercambiarse. **CV-inside**, del Tecnológico de Monterrey, trabaja en adaptación de dominio y robustez [@martinez2023], con publicaciones verificadas solo en conferencias.
+
+## Comparación
+
+![Notas por criterio. Dos equipos con puntuación parecida pueden tener perfiles opuestos.](images/heatmap-es.svg){#fig-heat fig-alt="Matriz de 17 equipos por siete criterios, con notas de 0 a 5. Los europeos concentran notas altas; las latinoamericanas son más variables, con validación clínica baja salvo Santa Casa Bagé y HC-FMUSP."}
+
+![Diseño de los estudios revisados.](images/designs-es.svg){#fig-designs fig-alt="Los estudios aleatorizados se concentran en Humanitas y Vigo-Ourense; los métodos y datos, en SimulaMet y los equipos de ingeniería latinoamericanos."}
+
+![Áreas anatómicas y clínicas cubiertas.](images/areas-es.svg){#fig-areas fig-alt="Predominan el colon (detección y caracterización) y el esófago; el estómago aparece en CIM@LAB, Porto y SimulaMet."}
+
+Se ven dos perfiles que rara vez coinciden. Unos equipos prueban sistemas con pacientes; otros construyen métodos y datos. En el estómago hay estudios revisados de CIM@LAB, Porto y SimulaMet, y solo en CIM@LAB es el foco principal de la muestra.
+
+No dibujo una red de colaboración: tendría que construirla a partir de una muestra de publicaciones y sugeriría vínculos o ausencias no comprobados.
+
+## Para quien busca un doctorado
+
+La afinidad temática describe de qué publica un equipo. **No significa que haya vacante ni que alguien esté disponible para supervisar.**
+
+![Afinidad temática según las publicaciones revisadas.](images/doctoral-es.svg){#fig-doctoral fig-alt="Los modelos fundacionales aparecen en Amsterdam-Eindhoven y CV-inside, y la autosupervisión solo en Amsterdam-Eindhoven; generalización de dominio en Würzburg, Amsterdam, Vigo, BIVL2ab y CV-inside."}
+
+### Convocatorias abiertas el 11 de diciembre de 2026
+
+La red doctoral europea [CAPTURE](https://capture-dn.eu/vacant-positions/), sobre cápsula endoscópica, tiene cuatro posiciones abiertas. Sus anfitriones **no son** los equipos seleccionados arriba.
+
+::: {.table-responsive}
+| Posición | Institución | Cierre | Orientación |
+|---|---|---|---|
+| [DC9](https://capture-dn.eu/dc9/) | Instituto de Sistemas y Robótica, Coimbra | 10-01-2027 | Localizar cápsula y lesiones |
+| [DC10](https://capture-dn.eu/dc10/) | Instituto de Sistemas y Robótica, Coimbra | 10-01-2027 | Reconstrucción 3D |
+| [DC2](https://capture-dn.eu/dc2/) | Innlandet / NTNU, Noruega | 31-01-2027 | Clínica (enfermedad de Crohn) |
+| [DC5](https://euraxess.ec.europa.eu/jobs/479681) | Universidad de Granada | 31-01-2027 | Óptica de la cápsula |
+:::
+
+El anuncio de DC5 indica: contrato de 36 meses, unos 2.890 € brutos mensuales de subsidio de vida (con coeficiente por país) más unos 530 € de movilidad, inglés excelente y, como requisito principal, una maestría en ingeniería óptica, fotónica u óptica biomédica (o equivalente que dé acceso al doctorado). Las redes Marie Curie exigen no tener doctorado y no haber residido en el país anfitrión más de 12 de los 36 meses anteriores. No se verificaron las condiciones de las otras tres.
+
+### Vías de ingreso
+
+- **UIS, Doctorado en Ciencias de la Computación:** inscripción hasta el [15 de enero de 2027](https://posgrados.uis.edu.co/en/phds/phd-in-computer-science/index.html) (pago hasta el 18 de diciembre de 2026). Se imparte en español. La página menciona subsidios de matrícula y créditos condonables; no se encontró una beca anunciada.
+- **Würzburg:** su [página de empleo](https://www.ukw.de/en/inexen/career/) invita a enviar candidaturas espontáneas.
+- **Cerradas al corte:** la convocatoria 2027-1 de la Universidad Nacional, la del Tecnológico de Monterrey y el programa de doctorado 2026/2027 de Humanitas.
+
+No se encontraron vacantes en las búsquedas sobre Amsterdam y Leuven, ni se confirmó la próxima convocatoria de Porto. Para Augsburg, IECED, HC-FMUSP, Recogna y Santa Casa no se revisaron vías de ingreso. Nada de esto demuestra que no existan.
+
+## Preguntas que quedan abiertas
+
+De la revisión salen tres huecos como posibles puntos de partida para un doctorado:
+
+1. **Del fotograma al paciente.** Informar sensibilidad por lesión, tiempo hasta la primera alerta y falsas alarmas por procedimiento, no solo métricas por fotograma.
+2. **Cambio de hospital.** Evaluar con un protocolo fijo en centros que no participaron en el entrenamiento, incluidos centros latinoamericanos.
+3. **Estómago y vía digestiva alta.** Existe un conjunto abierto colombiano [@bravo2025]; falta saber cómo se comporta un modelo entrenado con él en otras poblaciones.
+
+## Limitaciones
+
+- Un único evaluador, una IA, sin medida de acuerdo entre evaluadores.
+- Los conteos latinoamericanos fueron manuales y no están detallados publicación por publicación.
+- Muestra de hasta ocho publicaciones por equipo; resultados tomados de resúmenes. No se revisaron conflictos de interés.
+- La búsqueda favorece lo indexado en PubMed y lo documentado en inglés.
+- Mainz y Newcastle no se examinaron; cuatro equipos europeos solo se revisaron de forma preliminar.
+- Los conteos de publicaciones pueden incluir homónimos.
+- La posición en la lista de autores es un indicador imperfecto de liderazgo.
+
+## Reproducibilidad
+
+El [paquete de reproducibilidad](https://github.com/Laverde97/latent-frontiers/tree/main/posts/gastrointestinal-oncology-ai-research-groups/_research) contiene el protocolo con su rúbrica, la evidencia recopilada, los datos (equipos, publicaciones, puntuaciones con su justificación, sensibilidad, oportunidades y consultas) y los programas que generan las tablas de resultados, la bibliografía y las figuras. Solo requieren Python. El mapa usa contornos de [Natural Earth](https://www.naturalearthdata.com/), de dominio público.
+
+## Referencias
+
+::: {#refs}
+:::
