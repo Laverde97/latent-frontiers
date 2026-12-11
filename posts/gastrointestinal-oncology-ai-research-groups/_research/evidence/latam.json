@@ -1,0 +1,1015 @@
+{
+ "region": "Latin America",
+ "search_date": "2026-12-11",
+ "notes": [
+  "OpenAlex search could not be run, so computer-science venues are under-covered; per-group counts are lower bounds.",
+  "lat/lon are city centroids from the Open-Meteo geocoding API, not building locations.",
+  "No open doctoral vacancy tied to any group was verified. No doctoral route was checked for IECED, Bagé, USP or UNESP."
+ ],
+ "queries": [
+  {
+   "source": "PubMed E-utilities",
+   "query": "(\"artificial intelligence\"[tiab] OR \"deep learning\"[tiab] OR \"machine learning\"[tiab] OR \"neural network\"[tiab] OR \"neural networks\"[tiab] OR \"computer-aided\"[tiab] OR \"computer vision\"[tiab] OR \"Artificial Intelligence\"[mh]) AND (endoscop*[tiab] OR colonoscop*[tiab] OR gastroscop*[tiab] OR \"capsule endoscopy\"[tiab] OR polyp*[tiab] OR \"Endoscopy, Gastrointestinal\"[mh]) AND (\"Brazil\"[ad] OR \"Mexico\"[ad] OR \"Colombia\"[ad] OR \"Chile\"[ad] OR \"Argentina\"[ad] OR \"Peru\"[ad] OR \"Ecuador\"[ad] OR \"Cuba\"[ad] OR \"Uruguay\"[ad] OR \"Venezuela\"[ad] OR \"Costa Rica\"[ad] OR \"Panama\"[ad] OR \"Bolivia\"[ad] OR \"Paraguay\"[ad] OR \"Guatemala\"[ad] OR \"Dominican Republic\"[ad] OR \"Puerto Rico\"[ad] OR \"Brasil\"[ad] OR \"México\"[ad]) AND 2019:2026[dp]",
+   "hits": 196
+  },
+  {
+   "source": "PubMed E-utilities",
+   "query": "per-candidate author queries (see counts.how_counted)",
+   "hits": null
+  },
+  {
+   "source": "Europe PMC (non-MEDLINE)",
+   "query": "AI terms AND endoscopy/colonoscopy/polyp in title AND Latin American AFF, 2019-2026, NOT SRC:MED",
+   "hits": 2
+  },
+  {
+   "source": "Crossref",
+   "query": "query.author + query.bibliographic for Martinez, Romero, Ruano, Ochoa-Ruiz, Papa, Souza, Raposo, Sierra-Franco, Robles-Medranda, Viscaino, Silva",
+   "hits": null
+  },
+  {
+   "source": "OpenAlex",
+   "query": "title_and_abstract.search for 9 colonoscopy/polyp/endoscopy terms with Latin American countries; NOT COMPLETED (HTTP 429, keyless daily budget exhausted)",
+   "hits": null
+  },
+  {
+   "source": "DBLP",
+   "query": "author+topic queries; NOT COMPLETED (non-JSON responses)",
+   "hits": null
+  },
+  {
+   "source": "Semantic Scholar",
+   "query": "abstract lookup by DOI",
+   "hits": null
+  },
+  {
+   "source": "ClinicalTrials.gov API",
+   "query": "NCT07066046; NCT05147389",
+   "hits": null
+  },
+  {
+   "source": "WebSearch/WebFetch",
+   "query": "official lab pages, Portuguese/Spanish polyp-detection searches, doctoral programmes",
+   "hits": null
+  }
+ ],
+ "candidates": [
+  {
+   "id": "la-ieced",
+   "group_name": "IECED digestive endoscopy research team (Robles-Medranda)",
+   "institution": "Instituto Ecuatoriano de Enfermedades Digestivas (IECED)",
+   "city": "Guayaquil",
+   "country": "Ecuador",
+   "lat": -2.19616,
+   "lon": -79.88621,
+   "senior_investigators": [
+    "Carlos Robles-Medranda"
+   ],
+   "official_urls": [
+    {
+     "url": "http://www.ieced.com.ec/",
+     "what_it_confirms": "IECED in Guayaquil; Carlos Robles Medranda is Director General; states AI development and use in cholangioscopy and EUS (AIWorks-Cholangioscopy, AIWorks-EUS)",
+     "accessed": "2026-12-11"
+    }
+   ],
+   "publications": [
+    {
+     "pmid": "36781156",
+     "doi": "10.1055/a-2034-3803",
+     "title": "Artificial intelligence for diagnosing neoplasia on digital cholangioscopy: development and multicenter validation of a convolutional neural network model",
+     "first_author": "Robles-Medranda C",
+     "year": 2023,
+     "journal": "Endoscopy",
+     "group_role": "first",
+     "design": "external_validation",
+     "finding": "CNN analysed 170 videos from new patients with 90.5% sensitivity and 68.2% specificity for neoplasia.",
+     "limitation": "Diagnostic validation on videos, not a randomised trial of clinical outcomes; registered as an observational study (NCT05147389).",
+     "url": "https://doi.org/10.1055/a-2034-3803"
+    },
+    {
+     "pmid": "37827432",
+     "doi": "10.1016/j.gie.2023.10.028",
+     "title": "Development of convolutional neural network models that recognize normal anatomic structures during real-time radial-array and linear-array EUS (with videos)",
+     "first_author": "Robles-Medranda C",
+     "year": 2024,
+     "journal": "Gastrointestinal Endoscopy",
+     "group_role": "first",
+     "design": "prospective_clinical",
+     "finding": "Improved CNNs reached mean average precision of 88.7% (linear) and 83.5% (radial) for normal anatomic structures.",
+     "limitation": "Normal anatomy only; comparison with two expert endosonographers.",
+     "url": "https://doi.org/10.1016/j.gie.2023.10.028"
+    },
+    {
+     "pmid": "39398445",
+     "doi": "10.1055/a-2404-5699",
+     "title": "Cholangioscopy-based convoluted neuronal network vs. confocal laser endomicroscopy in identification of neoplastic biliary strictures",
+     "first_author": "Robles-Medranda C",
+     "year": 2024,
+     "journal": "Endoscopy International Open",
+     "group_role": "first",
+     "design": "retrospective",
+     "finding": "In 90 patients the offline AI model had AUC 0.79 versus 0.74 for direct cholangioscopic visualisation (P=0.763).",
+     "limitation": "Retrospective, 86 of 90 lesions neoplastic.",
+     "url": "https://doi.org/10.1055/a-2404-5699"
+    },
+    {
+     "pmid": "37719954",
+     "doi": "10.1016/j.vgie.2023.06.003",
+     "title": "Usefulness of artificial intelligence-assisted digital single-operator cholangioscopy as a second-opinion consultation tool during interhospital assessment of an indeterminate biliary stricture: a case report",
+     "first_author": "Ricaurte-Ciro J",
+     "year": 2023,
+     "journal": "VideoGIE",
+     "group_role": "last",
+     "design": "retrospective",
+     "finding": "Case report of the CNN used as a second-opinion tool between two hospitals.",
+     "limitation": "Single case; weak evidence.",
+     "url": "https://doi.org/10.1016/j.vgie.2023.06.003"
+    }
+   ],
+   "counts": {
+    "ai_endoscopy_pubs_since_2019": 4,
+    "since_2023": 4,
+    "how_counted": "PubMed: Robles-Medranda C[au] AND (AI[tiab] OR \"neural\"[tiab] OR \"intelligence\"[tiab] OR \"convoluted\"[tiab]) returned 7; counted the 4 endoscopy items (incl. 1 case report), excluding 1 histology and 2 reviews. Conference abstracts seen in Crossref (2021-2025) not counted. Lower bound."
+   },
+   "tasks_and_organs": [
+    "biliary tract: neoplasia diagnosis on digital cholangioscopy",
+    "upper GI/pancreatobiliary EUS: anatomic structure recognition"
+   ],
+   "innovation_evidence": "Develops its own CNN models for cholangioscopy and EUS (PMID 36781156, 37827432).",
+   "collaboration_evidence": "36781156 is a multicentre study with co-authors outside IECED; 39398445 and 37827432 have a last author in Bucharest, Romania.",
+   "open_science_evidence": "Trial registration https://clinicaltrials.gov/study/NCT05147389 (IECED-11032021). No public code or dataset was located.",
+   "missing_evidence": [
+    "public code/data (not found, not exhaustively checked)",
+    "conflict-of-interest statements not reviewed from full text",
+    "any randomised trial"
+   ],
+   "recommendation": "include",
+   "reason": "At least three original first-author AI-endoscopy studies (2023-2024) with IECED affiliation on PubMed; Endoscopy and GIE."
+  },
+  {
+   "id": "la-unal-cimalab",
+   "group_name": "CIM@LAB (Computer Imaging and Medical Applications Laboratory)",
+   "institution": "Universidad Nacional de Colombia",
+   "city": "Bogotá",
+   "country": "Colombia",
+   "lat": 4.60971,
+   "lon": -74.08175,
+   "senior_investigators": [
+    "Eduardo Romero",
+    "Martín Gómez"
+   ],
+   "official_urls": [
+    {
+     "url": "https://cimalab.unal.edu.co/",
+     "what_it_confirms": "Official lab domain, seen in web search results only; direct fetch failed with a TLS certificate error, so page content is unverified",
+     "accessed": "2026-12-11"
+    },
+    {
+     "url": "https://github.com/Cimalab-unal/GastroHUN",
+     "what_it_confirms": "Lab repository: code, model checkpoints and dataset description for GastroHUN",
+     "accessed": "2026-12-11"
+    }
+   ],
+   "publications": [
+    {
+     "pmid": "41801777",
+     "doi": "10.1109/TMI.2026.3672198",
+     "title": "Spatio-Temporal Characterization of Gastric Distensibility in Upper Endoscopy Identifies the Presence of Helicobacter pylori",
+     "first_author": "Ruano-Balseca J",
+     "year": 2026,
+     "journal": "IEEE Transactions on Medical Imaging",
+     "group_role": "first",
+     "design": "methods",
+     "finding": "3D surface reconstruction from endoscopy video in 160 patients (60 H. pylori positive) showed significant differences in distensibility features.",
+     "limitation": "PubMed record has no affiliations; group assignment rests on authorship; no external validation reported in the abstract.",
+     "url": "https://doi.org/10.1109/TMI.2026.3672198"
+    },
+    {
+     "pmid": "39824869",
+     "doi": "10.1038/s41597-025-04401-5",
+     "title": "GastroHUN an Endoscopy Dataset of Complete Systematic Screening Protocol for the Stomach",
+     "first_author": "Bravo D",
+     "year": 2025,
+     "journal": "Scientific Data",
+     "group_role": "first",
+     "design": "dataset_benchmark",
+     "finding": "Open dataset of 8,834 images from 387 patients and 4,729 labelled sequences covering 22 stomach landmarks.",
+     "limitation": "Dataset and baselines only; single hospital setting, no clinical evaluation.",
+     "url": "https://doi.org/10.1038/s41597-025-04401-5"
+    },
+    {
+     "pmid": "38714018",
+     "doi": "10.1016/j.compmedimag.2024.102390",
+     "title": "Leveraging a realistic synthetic database to learn Shape-from-Shading for estimating the colon depth in colonoscopy images",
+     "first_author": "Ruano J",
+     "year": 2024,
+     "journal": "Computerized Medical Imaging and Graphics",
+     "group_role": "first",
+     "design": "methods",
+     "finding": "Depth network reached 95.65% threshold accuracy and 0.451 cm mean RMSE on synthetic data.",
+     "limitation": "Quantitative evaluation only on synthetic data.",
+     "url": "https://doi.org/10.1016/j.compmedimag.2024.102390"
+    },
+    {
+     "pmid": "35613973",
+     "doi": "10.1016/j.ultrasmedbio.2022.04.006",
+     "title": "Robust Descriptor of Pancreatic Tissue for Automatic Detection of Pancreatic Cancer in Endoscopic Ultrasonography",
+     "first_author": "Ruano J",
+     "year": 2022,
+     "journal": "Ultrasound in Medicine & Biology",
+     "group_role": "first",
+     "design": "retrospective",
+     "finding": "Accuracy 92.1%, sensitivity 96.3% for pancreatic cancer in 55 participants.",
+     "limitation": "Small single dataset with repeated random splits, no external test.",
+     "url": "https://doi.org/10.1016/j.ultrasmedbio.2022.04.006"
+    },
+    {
+     "pmid": null,
+     "doi": "10.1109/isbi56570.2024.10635358",
+     "title": "Estimating Polyp Size From a Single Colonoscopy Image Using a Shape-From-Shading Model",
+     "first_author": "Ruano J",
+     "year": 2024,
+     "journal": "IEEE ISBI 2024",
+     "group_role": "first",
+     "design": "methods",
+     "finding": "Mean absolute size error 2.16 mm on 2,802 synthetic images and 2.06 mm on 100 real images.",
+     "limitation": "Conference paper; small real-image test set.",
+     "url": "https://doi.org/10.1109/isbi56570.2024.10635358"
+    },
+    {
+     "pmid": null,
+     "doi": "10.1109/isbi56570.2024.10635276",
+     "title": "Predicting Metaplasia in Upper Gastrointestinal Images from White Light Endoscopy",
+     "first_author": "Jaramillo M",
+     "year": 2024,
+     "journal": "IEEE ISBI 2024",
+     "group_role": "first",
+     "design": "methods",
+     "finding": "Title-level evidence only: metaplasia prediction from white-light images (abstract not retrieved).",
+     "limitation": "Abstract not retrieved.",
+     "url": "https://doi.org/10.1109/isbi56570.2024.10635276"
+    },
+    {
+     "pmid": null,
+     "doi": "10.1007/978-3-032-05141-7_4",
+     "title": "Automated Auditing of Upper Endoscopy Procedure Times: A Temporal Multiclass Analysis",
+     "first_author": "Bravo D",
+     "year": 2025,
+     "journal": "MICCAI 2025 volume (Springer LNCS)",
+     "group_role": "first",
+     "design": "methods",
+     "finding": "Title-level evidence only: temporal analysis for auditing upper-endoscopy procedure times (abstract not retrieved).",
+     "limitation": "Abstract not retrieved.",
+     "url": "https://doi.org/10.1007/978-3-032-05141-7_4"
+    }
+   ],
+   "counts": {
+    "ai_endoscopy_pubs_since_2019": 12,
+    "since_2023": 6,
+    "how_counted": "Manual, Crossref author+bibliographic queries (Romero; Ruano; Bravo) plus PubMed (Romero E OR Bravo D OR Ruano J)[au] AND Colombia[ad]; counted DOI items on AI/automated analysis of GI endoscopy/colonoscopy/EUS, excluding GIE meeting abstracts and one 2021 item in J Auton Intell. Lower bound."
+   },
+   "tasks_and_organs": [
+    "stomach: anatomical landmarks, procedure audit, H. pylori, metaplasia",
+    "colon: depth estimation, polyp detection and size",
+    "pancreas: EUS cancer detection"
+   ],
+   "innovation_evidence": "New methods (shape-from-shading depth from synthetic data, spatio-temporal gastric surface characterisation) and a public benchmark.",
+   "collaboration_evidence": "Clinical-engineering authorship with the gastroenterology unit of Hospital Universitario Nacional; co-author from ENSTA Paris (38714018).",
+   "open_science_evidence": "Code and models https://github.com/Cimalab-unal/GastroHUN ; data DOI https://doi.org/10.6084/m9.figshare.27308133 (as stated in the Scientific Data article). Reuse by others not checked.",
+   "missing_evidence": [
+    "prospective clinical evaluation or trial (none found)",
+    "external reuse of the dataset not checked",
+    "lab website content (certificate error)"
+   ],
+   "recommendation": "include",
+   "reason": "Sustained, multi-task GI endoscopy programme with several lead-author journal papers including IEEE TMI and an open dataset."
+  },
+  {
+   "id": "la-uis-bivl2ab",
+   "group_name": "BIVL2ab (Biomedical Imaging, Vision and Learning Laboratory)",
+   "institution": "Universidad Industrial de Santander (UIS)",
+   "city": "Bucaramanga",
+   "country": "Colombia",
+   "lat": 7.125,
+   "lon": -73.11895,
+   "senior_investigators": [
+    "Fabio Martínez Carrillo"
+   ],
+   "official_urls": [
+    {
+     "url": "https://posgrados.uis.edu.co/en/phds/phd-in-computer-science/index.html",
+     "what_it_confirms": "UIS lists BIVL2ab among research groups of the PhD in Computer Science",
+     "accessed": "2026-12-11"
+    }
+   ],
+   "publications": [
+    {
+     "pmid": "38277922",
+     "doi": "10.1016/j.compbiomed.2024.108008",
+     "title": "A non-aligned translation with a neoplastic classifier regularization to include vascular NBI patterns in standard colonoscopies",
+     "first_author": "Sierra-Jerez F",
+     "year": 2024,
+     "journal": "Computers in Biology and Medicine",
+     "group_role": "last",
+     "design": "methods",
+     "finding": "Enhanced white-light sequences classified adenoma vs hyperplastic with F1 reported as 0.86 on a public set of 76 sequences.",
+     "limitation": "Small public dataset; an erratum/corrigendum was published (2026).",
+     "url": "https://doi.org/10.1016/j.compbiomed.2024.108008"
+    },
+    {
+     "pmid": "41380181",
+     "doi": "10.1088/2057-1976/ae2b78",
+     "title": "A multi-task cross-attention strategy to segment and classify polyps",
+     "first_author": "Sierra-Jerez F",
+     "year": 2026,
+     "journal": "Biomedical Physics & Engineering Express",
+     "group_role": "last",
+     "design": "external_validation",
+     "finding": "Average IoU 83.5% and recall 94% on BKAI-IGH (1,200 images), with additional external dataset validation.",
+     "limitation": "Public retrospective images only.",
+     "url": "https://doi.org/10.1088/2057-1976/ae2b78"
+    },
+    {
+     "pmid": "36085968",
+     "doi": "10.1109/EMBC48229.2022.9871752",
+     "title": "A Non-Aligned Deep Representation to Enhance Standard Colonoscopy Observations from Vascular Narrow Band Polyp Patterns",
+     "first_author": "Sierra-Jerez F",
+     "year": 2022,
+     "journal": "IEEE EMBC (annual conference)",
+     "group_role": "last",
+     "design": "methods",
+     "finding": "Gain of 22.34% over descriptors from raw white-light frames (76 sequences).",
+     "limitation": "Conference paper, small dataset.",
+     "url": "https://doi.org/10.1109/EMBC48229.2022.9871752"
+    },
+    {
+     "pmid": "36085632",
+     "doi": "10.1109/EMBC48229.2022.9871158",
+     "title": "Weakly Supervised Polyp Segmentation from an Attention Receptive Field Mechanism",
+     "first_author": "Ruiz L",
+     "year": 2022,
+     "journal": "IEEE EMBC (annual conference)",
+     "group_role": "last",
+     "design": "methods",
+     "finding": "95.1% precision on CVC-ColonDB.",
+     "limitation": "Conference paper, public still images.",
+     "url": "https://doi.org/10.1109/EMBC48229.2022.9871158"
+    },
+    {
+     "pmid": "33018493",
+     "doi": "10.1109/EMBC44109.2020.9176534",
+     "title": "An online deep convolutional polyp lesion prediction over Narrow Band Imaging (NBI)",
+     "first_author": "Sierra F",
+     "year": 2020,
+     "journal": "IEEE EMBC (annual conference)",
+     "group_role": "last",
+     "design": "methods",
+     "finding": "Average accuracy 90.79% for hyperplastic/adenoma/serrated over 76 videos.",
+     "limitation": "Small dataset, no external test.",
+     "url": "https://doi.org/10.1109/EMBC44109.2020.9176534"
+    }
+   ],
+   "counts": {
+    "ai_endoscopy_pubs_since_2019": 6,
+    "since_2023": 2,
+    "how_counted": "Manual: Crossref (author Fabio Martinez; Lina Ruiz) and PubMed \"Martínez F[au] AND BIVL2ab[ad]\"; five listed items plus STSIVA 2019 (10.1109/stsiva.2019.8730270). Lower bound."
+   },
+   "tasks_and_organs": [
+    "colon: polyp segmentation and histology/malignancy classification, NBI-like enhancement"
+   ],
+   "innovation_evidence": "Own deep-learning methods (unpaired OC-to-NBI translation, weakly supervised and cross-attention models).",
+   "collaboration_evidence": "Retrieved author lists are from a single laboratory; no clinical co-authors verified.",
+   "open_science_evidence": "None located (public third-party datasets are used).",
+   "missing_evidence": [
+    "code release",
+    "clinical collaborator",
+    "prospective evaluation",
+    "lab website (https://bivl2ab.uis.edu.co/ returned HTTP 502)"
+   ],
+   "recommendation": "include",
+   "reason": "Meets eligibility: last-author journal papers 2024 and 2026 with explicit BIVL2ab/UIS affiliation; evidence is technical only."
+  },
+  {
+   "id": "la-santacasa-bage",
+   "group_name": "Santa Casa Bagé colonoscopy research team (Santos / Pereira-Lima)",
+   "institution": "Santa Casa de Caridade Hospital, Bagé (with Santa Casa Hospital, Porto Alegre)",
+   "city": "Bagé",
+   "country": "Brazil",
+   "lat": -31.33139,
+   "lon": -54.10694,
+   "senior_investigators": [
+    "Carlos Eduardo Oliveira dos Santos",
+    "Júlio Carlos Pereira-Lima"
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41943654/",
+     "what_it_confirms": "Affiliations of first author (Santa Casa de Caridade, Bagé; PUCRS) and last author (Santa Casa, Porto Alegre); no official institutional research page was found",
+     "accessed": "2026-12-11"
+    }
+   ],
+   "publications": [
+    {
+     "pmid": "41943654",
+     "doi": "10.5946/ce.2025.276",
+     "title": "Linked color imaging versus artificial intelligence-assisted linked color imaging for neoplasia detection in the colorectum: a randomized trial in Brazil",
+     "first_author": "Santos CEOD",
+     "year": 2026,
+     "journal": "Clinical Endoscopy",
+     "group_role": "first",
+     "design": "rct",
+     "finding": "622 patients: ADR 46.7% (LCI) vs 53.1% (LCI+AI), p=0.13 (no significant difference).",
+     "limitation": "Evaluates a system not developed by the group; no significant effect.",
+     "url": "https://doi.org/10.5946/ce.2025.276"
+    },
+    {
+     "pmid": "41530068",
+     "doi": null,
+     "title": "White light imaging versus artificial intelligence-assisted white light imaging for colorectal neoplasia detection: a randomised trial",
+     "first_author": "Dos Santos CEO",
+     "year": 2025,
+     "journal": "Revista de Gastroenterologia del Peru",
+     "group_role": "first",
+     "design": "rct",
+     "finding": "711 patients: ADR 45.9% vs 50.8%, p=0.20 (no significant difference).",
+     "limitation": "Regional journal, no DOI in PubMed; commercial/external AI.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41530068/"
+    },
+    {
+     "pmid": "37203122",
+     "doi": "10.4103/sjg.sjg_316_22",
+     "title": "Performance of artificial intelligence in the characterization of colorectal lesions",
+     "first_author": "Dos Santos CEO",
+     "year": 2023,
+     "journal": "Saudi Journal of Gastroenterology",
+     "group_role": "first",
+     "design": "prospective_clinical",
+     "finding": "CAD EYE characterisation: 81.8% accuracy, 76.3% sensitivity, 96.7% specificity on 110 lesions in 52 patients.",
+     "limitation": "Small study (52 patients) of a commercial system.",
+     "url": "https://doi.org/10.4103/sjg.sjg_316_22"
+    }
+   ],
+   "counts": {
+    "ai_endoscopy_pubs_since_2019": 3,
+    "since_2023": 3,
+    "how_counted": "PubMed: (Dos Santos CEO[au] OR Santos CEOD[au] OR Santos CEO[au]) AND Brazil[ad] AND (\"artificial intelligence\"[tiab] OR \"deep learning\"[tiab] OR \"machine learning\"[tiab] OR \"neural network\"[tiab] OR \"neural networks\"[tiab] OR \"convolutional\"[tiab] OR \"computer-aided\"[tiab] OR \"computer-assisted\"[tiab] OR \"computer vision\"[tiab] OR \"automatic\"[tiab]) AND (endoscop*[tiab] OR colonoscop*[tiab] OR gastroscop*[tiab] OR polyp*[tiab] OR cholangioscop*[tiab]) AND 2019:2026[dp]"
+   },
+   "tasks_and_organs": [
+    "colorectum: computer-aided detection and characterisation of lesions"
+   ],
+   "innovation_evidence": "Applies commercial/existing AI systems (CAD EYE named in 37203122).",
+   "collaboration_evidence": "International co-authors on the randomised trials (author lists include Yoshida N; Leggett C and Sharma P; their affiliations were not retrieved).",
+   "open_science_evidence": "None located; no trial registration number was retrieved.",
+   "missing_evidence": [
+    "trial registrations",
+    "official institutional page",
+    "whether the two trials share patients"
+   ],
+   "recommendation": "include",
+   "reason": "Three first-author AI colonoscopy studies 2023-2026, two randomised trials. Small clinical team rather than a named laboratory."
+  },
+  {
+   "id": "la-hcfmusp-colonoscopy",
+   "group_name": "HC-FMUSP / ICESP colonoscopy team (Safatle-Ribeiro)",
+   "institution": "Hospital das Clínicas, Faculdade de Medicina da Universidade de São Paulo; Instituto do Câncer do Estado de São Paulo",
+   "city": "São Paulo",
+   "country": "Brazil",
+   "lat": -23.5475,
+   "lon": -46.63611,
+   "senior_investigators": [
+    "Adriana Vaz Safatle-Ribeiro"
+   ],
+   "official_urls": [
+    {
+     "url": "https://clinicaltrials.gov/study/NCT07066046",
+     "what_it_confirms": "Registered randomised trial of AI-assisted colonoscopy, sponsor ICESP, responsible investigator A. V. Safatle Ribeiro; status Completed (2026-10-24)",
+     "accessed": "2026-12-11"
+    }
+   ],
+   "publications": [
+    {
+     "pmid": "43090610",
+     "doi": "10.3390/life16111786",
+     "title": "Colorectal Lesion Detection According to Daily Procedure Order with and Without Artificial Intelligence: An Exploratory Secondary Analysis of a Randomized Trial",
+     "first_author": "Facanali Junior MR",
+     "year": 2026,
+     "journal": "Life (Basel)",
+     "group_role": "last",
+     "design": "rct",
+     "finding": "1,009 patients; detection 45.7-49.5% with AI and 44.4-50.5% without across procedure-order groups, no interaction (p=0.965).",
+     "limitation": "Exploratory secondary analysis; not the primary trial result.",
+     "url": "https://doi.org/10.3390/life16111786"
+    },
+    {
+     "pmid": "40929467",
+     "doi": "10.1590/0102-67202025000029e1898",
+     "title": "Artificial intelligence-assisted colonoscopy for colorectal lesion detection: a case-control study on diagnostic accuracy and histopathological agreement",
+     "first_author": "Facanali Junior MR",
+     "year": 2025,
+     "journal": "Arquivos Brasileiros de Cirurgia Digestiva",
+     "group_role": "last",
+     "design": "prospective_clinical",
+     "finding": "146 patients: ADR 60% with AI vs 50% without (p>0.05); kappa 0.692 vs histopathology.",
+     "limitation": "Small matched case-control; abstract does not state whether data collection was prospective.",
+     "url": "https://doi.org/10.1590/0102-67202025000029e1898"
+    },
+    {
+     "pmid": "38505881",
+     "doi": "10.1615/CritRevOncog.2023050075",
+     "title": "Machine Learning-Based Prediction of Responsiveness to Neoadjuvant Chemoradiotheapy in Locally Advanced Rectal Cancer Patients from Endomicroscopy",
+     "first_author": "Sabino AU",
+     "year": 2024,
+     "journal": "Critical Reviews in Oncogenesis",
+     "group_role": "coauthor",
+     "design": "retrospective",
+     "finding": "ML analysis of endomicroscopy videos from 47 rectal cancer patients to predict chemoradiotherapy response.",
+     "limitation": "Very small, imbalanced (10 responders); led by a computational team with Safatle-Ribeiro as co-author.",
+     "url": "https://doi.org/10.1615/CritRevOncog.2023050075"
+    }
+   ],
+   "counts": {
+    "ai_endoscopy_pubs_since_2019": 3,
+    "since_2023": 3,
+    "how_counted": "PubMed: Safatle-Ribeiro AV[au] AND (\"artificial intelligence\"[tiab] OR \"deep learning\"[tiab] OR \"machine learning\"[tiab] OR \"neural network\"[tiab] OR \"neural networks\"[tiab] OR \"convolutional\"[tiab] OR \"computer-aided\"[tiab] OR \"computer-assisted\"[tiab] OR \"computer vision\"[tiab] OR \"automatic\"[tiab]) AND (endoscop*[tiab] OR colonoscop*[tiab] OR gastroscop*[tiab] OR polyp*[tiab] OR cholangioscop*[tiab]) AND 2019:2026[dp] returned 5; excluded 1 review and 1 case report."
+   },
+   "tasks_and_organs": [
+    "colorectum: AI-assisted detection and characterisation",
+    "rectum: endomicroscopy response prediction"
+   ],
+   "innovation_evidence": "Mainly evaluates existing AI-assisted colonoscopy systems.",
+   "collaboration_evidence": "38505881 joins clinical and computational authors within USP/ICESP.",
+   "open_science_evidence": "Registered trial https://clinicaltrials.gov/study/NCT07066046",
+   "missing_evidence": [
+    "primary results of NCT07066046 (no publication found)",
+    "public data or code"
+   ],
+   "recommendation": "include",
+   "reason": "Two last-author AI colonoscopy papers (2025, 2026) with USP affiliation and a completed registered RCT; evidence base is thin and recent."
+  },
+  {
+   "id": "la-tec-cvinside",
+   "group_name": "CV-inside lab",
+   "institution": "Tecnológico de Monterrey",
+   "city": "Guadalajara",
+   "country": "Mexico",
+   "lat": 20.67738,
+   "lon": -103.34749,
+   "senior_investigators": [
+    "Gilberto Ochoa-Ruiz"
+   ],
+   "official_urls": [
+    {
+     "url": "https://beton-ochoa.github.io",
+     "what_it_confirms": "Personal/lab homepage of Ochoa-Ruiz: CV-inside lab at Tec Guadalajara, list of endoscopy publications (not an institutional page)",
+     "accessed": "2026-12-11"
+    }
+   ],
+   "publications": [
+    {
+     "pmid": null,
+     "doi": "10.1109/cvprw59228.2023.00034",
+     "title": "SUPRA: Superpixel Guided Loss for Improved Multi-modal Segmentation in Endoscopy",
+     "first_author": "Martinez-Garcia-Peña R",
+     "year": 2023,
+     "journal": "IEEE/CVF CVPR Workshops",
+     "group_role": "first",
+     "design": "methods",
+     "finding": "More than 20% relative IoU improvement in the target modality on EndoUDA Barrett images.",
+     "limitation": "Workshop paper; single public dataset.",
+     "url": "https://doi.org/10.1109/cvprw59228.2023.00034"
+    },
+    {
+     "pmid": null,
+     "doi": "10.1109/cbms61543.2024.00070",
+     "title": "Domain Generalization for Endoscopic Image Segmentation by Disentangling Style-Content Information and SuperPixel Consistency",
+     "first_author": "Teevno MA",
+     "year": 2024,
+     "journal": "IEEE CBMS",
+     "group_role": "first",
+     "design": "methods",
+     "finding": "Improvements of 8-18% over baseline and three methods on a polyp dataset.",
+     "limitation": "Conference paper; public datasets only.",
+     "url": "https://doi.org/10.1109/cbms61543.2024.00070"
+    },
+    {
+     "pmid": null,
+     "doi": "10.1109/cbms61543.2024.00022",
+     "title": "A deep learning-based image pre-processing pipeline for enhanced 3D colon surface reconstruction robust to endoscopic illumination artifacts",
+     "first_author": "Espinosa R",
+     "year": 2024,
+     "journal": "IEEE CBMS",
+     "group_role": "coauthor",
+     "design": "methods",
+     "finding": "Exposure correction reduced average pose error in colonoscopy 3D reconstruction (value not given in abstract).",
+     "limitation": "First author affiliated elsewhere; no number in abstract.",
+     "url": "https://doi.org/10.1109/cbms61543.2024.00022"
+    },
+    {
+     "pmid": null,
+     "doi": "10.1007/978-3-031-73748-0_9",
+     "title": "EndoDepth: A Benchmark for Assessing Robustness in Endoscopic Depth Prediction",
+     "first_author": "Reyes-Amezcua I",
+     "year": 2024,
+     "journal": "Data Engineering in Medical Imaging (MICCAI workshop, Springer)",
+     "group_role": "coauthor",
+     "design": "dataset_benchmark",
+     "finding": "Introduces a robustness benchmark, the mDERS metric and the SCARED-C dataset.",
+     "limitation": "Author affiliations not retrieved; no download link on the arXiv page.",
+     "url": "https://doi.org/10.1007/978-3-031-73748-0_9"
+    },
+    {
+     "pmid": null,
+     "doi": "10.1007/978-3-031-98694-9_14",
+     "title": "PolypDINO: Adapting DINOv2 for Domain Generalized Polyp Segmentation",
+     "first_author": "Ali M",
+     "year": 2025,
+     "journal": "Medical Image Understanding and Analysis (Springer)",
+     "group_role": "coauthor",
+     "design": "methods",
+     "finding": "Title-level evidence only: DINOv2 adaptation for polyp segmentation (abstract not retrieved).",
+     "limitation": "Abstract and affiliations not retrieved.",
+     "url": "https://doi.org/10.1007/978-3-031-98694-9_14"
+    }
+   ],
+   "counts": {
+    "ai_endoscopy_pubs_since_2019": 5,
+    "since_2023": 5,
+    "how_counted": "Manual: Crossref (author Ochoa-Ruiz) and homepage list; counted DOI-verified GI endoscopy items only; kidney-stone ureteroscopy and surgical-instrument work excluded. Lower bound."
+   },
+   "tasks_and_organs": [
+    "colon and oesophagus: polyp and Barrett segmentation, domain generalisation",
+    "endoscopic depth estimation and 3D reconstruction"
+   ],
+   "innovation_evidence": "New losses, foundation-model (DINOv2) adaptation and a robustness benchmark.",
+   "collaboration_evidence": "Co-authors at University of Leeds (Sharib Ali) and Université de Lorraine/CNRS (Christian Daul).",
+   "open_science_evidence": "EndoDepth benchmark described at https://arxiv.org/abs/2409.19930 ; no code/data link located.",
+   "missing_evidence": [
+    "peer-reviewed journal article on GI endoscopy (none verified)",
+    "corresponding author for the papers",
+    "clinical co-authors",
+    "code repositories not searched"
+   ],
+   "recommendation": "include",
+   "reason": "Two first-author peer-reviewed GI endoscopy papers with Tec affiliation (2023, 2024); conference/workshop level only, and part of their endoscopy work is urology (not counted)."
+  },
+  {
+   "id": "la-unesp-recogna",
+   "group_name": "Recogna research group (Papa), Barrett oesophagus line",
+   "institution": "São Paulo State University (UNESP)",
+   "city": "Bauru",
+   "country": "Brazil",
+   "lat": -22.31472,
+   "lon": -49.06056,
+   "senior_investigators": [
+    "João Paulo Papa"
+   ],
+   "official_urls": [
+    {
+     "url": "http://www.recogna.tech/",
+     "what_it_confirms": "Page title only: \"Recogna | Biometric & Pattern Recognition Research Group\"",
+     "accessed": "2026-12-11"
+    },
+    {
+     "url": "https://link.springer.com/article/10.1007/s00521-025-11299-y",
+     "what_it_confirms": "Papa affiliated with the Department of Computing, UNESP Bauru",
+     "accessed": "2026-12-11"
+    }
+   ],
+   "publications": [
+    {
+     "pmid": null,
+     "doi": "10.1007/s00521-025-11299-y",
+     "title": "TransConv: a lightweight architecture based on transformers and convolutional neural networks for adenocarcinoma and Barrett’s esophagus identification",
+     "first_author": "Souza LA",
+     "year": 2025,
+     "journal": "Neural Computing and Applications",
+     "group_role": "last",
+     "design": "methods",
+     "finding": "Balanced accuracy about 85% and 86% on one public and one private dataset.",
+     "limitation": "Corresponding author is at UFES, not UNESP; data not public.",
+     "url": "https://doi.org/10.1007/s00521-025-11299-y"
+    },
+    {
+     "pmid": "38848031",
+     "doi": "10.1007/s11517-024-03142-8",
+     "title": "Layer-selective deep representation to improve esophageal cancer classification",
+     "first_author": "Souza LA",
+     "year": 2024,
+     "journal": "Medical & Biological Engineering & Computing",
+     "group_role": "coauthor",
+     "design": "methods",
+     "finding": "Layer-wise analysis of ResNet-50 for Barrett and adenocarcinoma classification.",
+     "limitation": "Led from UFES/OTH Regensburg; no headline number in retrieved abstract.",
+     "url": "https://doi.org/10.1007/s11517-024-03142-8"
+    },
+    {
+     "pmid": "33059236",
+     "doi": "10.1016/j.compbiomed.2020.104029",
+     "title": "Assisting Barrett's esophagus identification using endoscopic data augmentation based on Generative Adversarial Networks",
+     "first_author": "de Souza LA",
+     "year": 2020,
+     "journal": "Computers in Biology and Medicine",
+     "group_role": "corresponding",
+     "design": "methods",
+     "finding": "90% patch-level and 85% image-level accuracy with GAN augmentation.",
+     "limitation": "Small datasets, internal evaluation.",
+     "url": "https://doi.org/10.1016/j.compbiomed.2020.104029"
+    },
+    {
+     "pmid": null,
+     "doi": "10.1016/j.jvcir.2019.01.043",
+     "title": "Barrett's esophagus analysis using infinity Restricted Boltzmann Machines",
+     "first_author": "Passos LA",
+     "year": 2019,
+     "journal": "Journal of Visual Communication and Image Representation",
+     "group_role": "last",
+     "design": "methods",
+     "finding": "Infinity RBMs gave competitive identification of Barrett oesophagus (no number in abstract).",
+     "limitation": "Internal evaluation only.",
+     "url": "https://doi.org/10.1016/j.jvcir.2019.01.043"
+    }
+   ],
+   "counts": {
+    "ai_endoscopy_pubs_since_2019": 8,
+    "since_2023": 3,
+    "how_counted": "Manual: PubMed Papa JP[au] AND (\"artificial intelligence\"[tiab] OR \"deep learning\"[tiab] OR \"machine learning\"[tiab] OR \"neural network\"[tiab] OR \"neural networks\"[tiab] OR \"convolutional\"[tiab] OR \"computer-aided\"[tiab] OR \"computer-assisted\"[tiab] OR \"computer vision\"[tiab] OR \"automatic\"[tiab]) AND (endoscop*[tiab] OR colonoscop*[tiab] OR gastroscop*[tiab] OR polyp*[tiab] OR cholangioscop*[tiab]) AND 2019:2026[dp] (5, incl. 1 review) plus Crossref/PubMed items by Souza LA with Papa; counted originals on endoscopy (including co-authored Regensburg-led Gut 2019/2022 and Endoscopy 2021). Lower bound."
+   },
+   "tasks_and_organs": [
+    "oesophagus: Barrett and adenocarcinoma identification"
+   ],
+   "innovation_evidence": "Own architectures (hybrid ViT-CNN, GAN augmentation, iRBM).",
+   "collaboration_evidence": "Long-standing co-authorship with OTH Regensburg and clinician co-authors (Ebigbo, Messmann; their affiliations were not retrieved) and UFES.",
+   "open_science_evidence": "TransConv states code on request at github.com/luisouza/TCM and data on request (https://link.springer.com/article/10.1007/s00521-025-11299-y).",
+   "missing_evidence": [
+    "clinical validation led by the group",
+    "official page confirming an endoscopy research line",
+    "note: a 2019 Neural Computing and Applications paper by Souza and Papa on Barrett (10.1007/s00521-018-03982-0) was retracted in 2024 (10.1007/s00521-024-10343-7)"
+   ],
+   "recommendation": "include",
+   "reason": "Meets the minimum (Papa last/corresponding on 2020 and 2025 papers) but the endoscopy line is small, largely Regensburg-led, and the retraction should be disclosed if used."
+  },
+  {
+   "id": "la-hcfmusp-endoscopy-unit",
+   "group_name": "GI Endoscopy Unit HC-FMUSP (E. G. H. de Moura)",
+   "institution": "University of São Paulo",
+   "city": "São Paulo",
+   "country": "Brazil",
+   "lat": null,
+   "lon": null,
+   "senior_investigators": [],
+   "official_urls": [],
+   "publications": [],
+   "counts": {
+    "ai_endoscopy_pubs_since_2019": null,
+    "since_2023": null,
+    "how_counted": null
+   },
+   "tasks_and_organs": [],
+   "innovation_evidence": null,
+   "collaboration_evidence": null,
+   "open_science_evidence": null,
+   "missing_evidence": [],
+   "recommendation": "exclude",
+   "reason": "AI work found is mostly middle authorship in studies led from Portugal/Spain (e.g. PMID 40874973, 39324610, 42394883); the lead-author item retrieved is a systematic review/meta-analysis (PMID 37663113). Fewer than 2 original lead-author studies found. Strong collaborator, worth a mention."
+  },
+  {
+   "id": "la-pucrio",
+   "group_name": "PUC-Rio computer vision team (Raposo)",
+   "institution": "Pontifical Catholic University of Rio de Janeiro",
+   "city": "Rio de Janeiro",
+   "country": "Brazil",
+   "lat": null,
+   "lon": null,
+   "senior_investigators": [],
+   "official_urls": [],
+   "publications": [],
+   "counts": {
+    "ai_endoscopy_pubs_since_2019": null,
+    "since_2023": null,
+    "how_counted": null
+   },
+   "tasks_and_organs": [],
+   "innovation_evidence": null,
+   "collaboration_evidence": null,
+   "open_science_evidence": null,
+   "missing_evidence": [],
+   "recommendation": "exclude",
+   "reason": "Polyp papers 2019 (10.1109/cbms.2019.00047) and 2021 (PMID 33461694) only; none from 2022 onwards found."
+  },
+  {
+   "id": "la-utfsm",
+   "group_name": "Auat Cheein group",
+   "institution": "Universidad Técnica Federico Santa María",
+   "city": "Valparaíso",
+   "country": "Chile",
+   "lat": null,
+   "lon": null,
+   "senior_investigators": [],
+   "official_urls": [],
+   "publications": [],
+   "counts": {
+    "ai_endoscopy_pubs_since_2019": null,
+    "since_2023": null,
+    "how_counted": null
+   },
+   "tasks_and_organs": [],
+   "innovation_evidence": null,
+   "collaboration_evidence": null,
+   "open_science_evidence": null,
+   "missing_evidence": [],
+   "recommendation": "exclude",
+   "reason": "One original polyp paper (PMID 31946053, 2019) and a 2021 review (PMID 34720530); no 2022+ item found."
+  },
+  {
+   "id": "la-ipn-cic",
+   "group_name": "Center for Computing Research (Rodríguez)",
+   "institution": "Instituto Politécnico Nacional",
+   "city": "Mexico City",
+   "country": "Mexico",
+   "lat": null,
+   "lon": null,
+   "senior_investigators": [],
+   "official_urls": [],
+   "publications": [],
+   "counts": {
+    "ai_endoscopy_pubs_since_2019": null,
+    "since_2023": null,
+    "how_counted": null
+   },
+   "tasks_and_organs": [],
+   "innovation_evidence": null,
+   "collaboration_evidence": null,
+   "open_science_evidence": null,
+   "missing_evidence": [],
+   "recommendation": "exclude",
+   "reason": "Only one endoscopy paper (PMID 42321239, 2026, public Kvasir-v2 dataset); the other 2026 paper is on drug off-targets."
+  },
+  {
+   "id": "la-moinhos",
+   "group_name": "Endoscopy Unit, Hospital Moinhos de Vento",
+   "institution": "Hospital Moinhos de Vento",
+   "city": "Porto Alegre",
+   "country": "Brazil",
+   "lat": null,
+   "lon": null,
+   "senior_investigators": [],
+   "official_urls": [],
+   "publications": [],
+   "counts": {
+    "ai_endoscopy_pubs_since_2019": null,
+    "since_2023": null,
+    "how_counted": null
+   },
+   "tasks_and_organs": [],
+   "innovation_evidence": null,
+   "collaboration_evidence": null,
+   "open_science_evidence": null,
+   "missing_evidence": [],
+   "recommendation": "exclude",
+   "reason": "Single AI colonoscopy study retrieved (PMID 41379182)."
+  },
+  {
+   "id": "la-loayza",
+   "group_name": "Gastroenterology Service, Hospital Nacional Arzobispo Loayza",
+   "institution": "Hospital Nacional Arzobispo Loayza",
+   "city": "Lima",
+   "country": "Peru",
+   "lat": null,
+   "lon": null,
+   "senior_investigators": [],
+   "official_urls": [],
+   "publications": [],
+   "counts": {
+    "ai_endoscopy_pubs_since_2019": null,
+    "since_2023": null,
+    "how_counted": null
+   },
+   "tasks_and_organs": [],
+   "innovation_evidence": null,
+   "collaboration_evidence": null,
+   "open_science_evidence": null,
+   "missing_evidence": [],
+   "recommendation": "exclude",
+   "reason": "Single AI adenoma-detection study retrieved (PMID 42309857)."
+  },
+  {
+   "id": "la-uaz",
+   "group_name": "Zacatecas CNN team",
+   "institution": "Universidad Autónoma de Zacatecas",
+   "city": "Zacatecas",
+   "country": "Mexico",
+   "lat": null,
+   "lon": null,
+   "senior_investigators": [],
+   "official_urls": [],
+   "publications": [],
+   "counts": {
+    "ai_endoscopy_pubs_since_2019": null,
+    "since_2023": null,
+    "how_counted": null
+   },
+   "tasks_and_organs": [],
+   "innovation_evidence": null,
+   "collaboration_evidence": null,
+   "open_science_evidence": null,
+   "missing_evidence": [],
+   "recommendation": "exclude",
+   "reason": "Single paper retrieved (PMID 36945355, 2023)."
+  },
+  {
+   "id": "la-ufba",
+   "group_name": "UFBA Vitória da Conquista team",
+   "institution": "Federal University of Bahia",
+   "city": "Vitória da Conquista",
+   "country": "Brazil",
+   "lat": null,
+   "lon": null,
+   "senior_investigators": [],
+   "official_urls": [],
+   "publications": [],
+   "counts": {
+    "ai_endoscopy_pubs_since_2019": null,
+    "since_2023": null,
+    "how_counted": null
+   },
+   "tasks_and_organs": [],
+   "innovation_evidence": null,
+   "collaboration_evidence": null,
+   "open_science_evidence": null,
+   "missing_evidence": [],
+   "recommendation": "exclude",
+   "reason": "Single paper retrieved (PMID 35719896, 2022)."
+  },
+  {
+   "id": "la-br-other-polyp",
+   "group_name": "Other Brazilian polyp-detection work (UFMA thesis; UFG conference/journal items)",
+   "institution": "UFMA; UFG",
+   "city": null,
+   "country": "Brazil",
+   "lat": null,
+   "lon": null,
+   "senior_investigators": [],
+   "official_urls": [],
+   "publications": [],
+   "counts": {
+    "ai_endoscopy_pubs_since_2019": null,
+    "since_2023": null,
+    "how_counted": null
+   },
+   "tasks_and_organs": [],
+   "innovation_evidence": null,
+   "collaboration_evidence": null,
+   "open_science_evidence": null,
+   "missing_evidence": [],
+   "recommendation": "exclude",
+   "reason": "Seen only as web-search results (theses, regional conferences); two peer-reviewed DOI publications by a stable team were not verified. Not screened in depth."
+  }
+ ],
+ "doctoral_opportunities": [
+  {
+   "group_id": "la-uis-bivl2ab",
+   "type": "programme_route",
+   "title": "PhD in Computer Science, UIS (BIVL2ab listed as a research group)",
+   "status_evidence": "Programme page shows an application window for first semester 2027; this is a programme intake, not a funded vacancy.",
+   "deadline": "2027-01-15 (application; payment by 2026-12-18)",
+   "funding": "Page mentions tuition subsidies and condonable loans; no scholarship described",
+   "salary": null,
+   "tuition": "1 SMMLV tuition plus 1 SMMLV academic fee per semester (about COP 1,750,905 each, 2026 values)",
+   "english": null,
+   "other_language": "Taught in Spanish",
+   "international_eligibility": "Passport accepted; foreign degrees need apostille, translation and Colombian Ministry of Education validation",
+   "url": "https://posgrados.uis.edu.co/en/phds/phd-in-computer-science/index.html",
+   "accessed": "2026-12-11"
+  },
+  {
+   "group_id": "la-unal-cimalab",
+   "type": "programme_route",
+   "title": "Doctorado en Ingeniería de Sistemas y Computación, UNAL Bogotá",
+   "status_evidence": "Page shows call 2027-1 with all dates already passed (registration closed 2026-10-19). No CIM@LAB-specific vacancy found.",
+   "deadline": "2026-10-19 (2027-1, closed)",
+   "funding": null,
+   "salary": null,
+   "tuition": "About COP 12,006,580 per semester (page figure, 2027)",
+   "english": "Not required for admission; proficiency required before the qualifying exam",
+   "other_language": "Interview and oral presentation in Spanish",
+   "international_eligibility": "Foreign applicants accepted; foreign degrees apostilled/legalised",
+   "url": "https://ingenieria.bogota.unal.edu.co/en/programas-academicos/doctorado-en-ingenieria-de-sistemas-y-computacion/",
+   "accessed": "2026-12-11"
+  },
+  {
+   "group_id": "la-tec-cvinside",
+   "type": "programme_route",
+   "title": "PhD in Computer Science, Tecnológico de Monterrey",
+   "status_evidence": "Official programme page shows application deadline 2026-10-16 (passed). The lab homepage says bachelor/master/PhD positions exist in projects, undated, so not treated as an open vacancy.",
+   "deadline": "2026-10-16 (closed)",
+   "funding": null,
+   "salary": null,
+   "tuition": null,
+   "english": "CEFR B2 certification",
+   "other_language": null,
+   "international_eligibility": null,
+   "url": "https://maestriasydiplomados.tec.mx/posgrados/doctorado-en-ciencias-computacionales?locale=en",
+   "accessed": "2026-12-11"
+  }
+ ]
+}
