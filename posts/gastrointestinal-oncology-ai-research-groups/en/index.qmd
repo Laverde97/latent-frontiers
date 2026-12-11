@@ -1,0 +1,251 @@
+---
+title: "Artificial Intelligence in Gastrointestinal Oncology: Leading Research Groups in Europe and Latin America"
+subtitle: "What each one has shown, what remains to be shown, and how stable the order is."
+description: "A reproducible regional selection of groups researching AI in gastrointestinal endoscopy and colonoscopy."
+author: "Juan Sebastián Laverde Chunza"
+date: "2026-12-11"
+draft: false
+lang: en
+categories: [Artificial Intelligence, Medical Imaging, Oncology, Research]
+image: ../images/cover.svg
+image-alt: "Bars in two colours representing the scored groups in Europe and Latin America"
+reading-time-display: "14 minutes"
+engine: markdown
+bibliography: ../references.bib
+lightbox: true
+canonical-url: true
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="es" href="https://laverde97.github.io/latent-frontiers/posts/gastrointestinal-oncology-ai-research-groups/">
+      <link rel="alternate" hreflang="en" href="https://laverde97.github.io/latent-frontiers/posts/gastrointestinal-oncology-ai-research-groups/en/">
+      <style>#refs a { overflow-wrap: anywhere; }</style>
+---
+
+[Español](../index.qmd){hreflang="es"} · **English**
+
+When I look for where gastrointestinal lesion detection with artificial intelligence is studied, the useful question is what each team has shown, with which design and in which patients. This article brings together five teams in Europe and five in Latin America, with the public evidence behind each choice.
+
+::: {.callout-important}
+## How to read this selection
+
+- It is an editorial selection by region, **not a global ranking**.
+- In Europe the gaps between places are smaller than a plausible scoring error. The order should not be read as superiority.
+- Searching, data extraction and scoring were done by artificial intelligence (Claude), which was the only rater; there was no second human rater and no specialist has reviewed the selection or the scores. Identifiers were checked against PubMed and Crossref; the findings cited come from abstracts, not full texts.
+- Information cut-off: 11 December 2026.
+:::
+
+## First, what is known about assisted detection
+
+The most studied application is computer-aided detection (CADe) in colonoscopy: the system marks a suspicious area on screen while the endoscopist examines. Its usual outcome is the adenoma detection rate (ADR), the percentage of colonoscopies in which at least one adenoma is found.
+
+A meta-analysis of 21 randomised trials with 18,232 patients found an ADR of 44.0% with CADe and 35.9% without it, with low-certainty evidence [@hassan2023]. Per 100 colonoscopies, that is about 8 more patients with at least one adenoma detected. The same analysis found 0.52 versus 0.34 non-neoplastic polyps removed per colonoscopy, which is about 18 extra unnecessary resections per 100 examinations, and it found no increase in the detection of advanced adenomas. In nonrandomised studies the advantage was smaller and inconclusive: a risk ratio of 1.11 (95% CI 0.97 to 1.28), with very low certainty [@patel2024].
+
+That is why a team is not judged only by its model's accuracy. It matters whether it tested the system with endoscopists and patients, and what it measured.
+
+## How the selection was made
+
+Rules and rubric were written before searching. A team was eligible with at least two peer-reviewed publications on AI in endoscopy or colonoscopy with lead or corresponding authorship, one of them from 2022 or later, and a verifiable affiliation. Work only in radiology, histopathology or molecular oncology was left out.
+
+Each team received 0 to 5 points on seven criteria, with these weights:
+
+::: {.table-responsive}
+| Criterion | Weight | What earns a 5 |
+|---|---:|---|
+| Direct relevance | 25% | A central, sustained line covering several tasks |
+| Publications | 20% | Repeated lead authorship in leading journals |
+| Clinical validation | 20% | Its own randomised trial or prospective multicentre evaluation |
+| Recent activity | 10% | Eight or more papers since 2023 |
+| Innovation | 10% | New methods or benchmarks |
+| Collaboration | 10% | International and clinical–engineering |
+| Open science | 5% | Public, reused data and code |
+:::
+
+The score runs from 0 to 100: $20 \times \sum_i w_i s_i$, where $w_i$ is the weight and $s_i$ the mark. Where no evidence was found for a criterion it stayed as "no data", not zero; bounds with 0 and with 5 are also computed. Clinical validation rewards **having carried out** the evaluation, even when the result was negative.
+
+![From screened entries to the selection. "Not scored" includes ineligible teams and four European ones that were only screened.](../images/flow-en.svg){#fig-flow fig-alt="Europe: 14 entries screened, 10 scored and 5 selected. Latin America: 16 screened, 7 scored and 5 selected."}
+
+## The result, with its uncertainty
+
+![Scored teams. Colour marks the selected ones; grey, those scored but left out.](../images/map-en.svg){#fig-map fig-alt="Map of Europe with ten teams in Germany, Belgium, Portugal, the Netherlands, the United Kingdom, Italy, Norway and Spain, and a map of Latin America with seven in Colombia, Ecuador, Brazil and Mexico."}
+
+![Weighted score. In Europe the first eight teams fit within six points.](../images/scores-en.svg){#fig-scores fig-alt="Europe: Würzburg 94, Leuven 92, Augsburg-Regensburg 92, Porto 92, Amsterdam-Eindhoven 91, UCL 90, Humanitas 88, Oslo 88, Vigo-Ourense 81, SimulaMet 76. Latin America: CIM@LAB 75, IECED 59, HC-FMUSP 55, Recogna 54, Santa Casa Bagé 53, BIVL2ab 52, CV-inside 47."}
+
+The order was recomputed in three ways: with eleven fixed weightings (the base one, equal weights, clinical emphasis, technology emphasis and seven that each drop one criterion), with 10,000 random weightings, and by adding −1, 0 or +1 at random to every mark, also 10,000 times. The first two were planned. The third was added **after** seeing the scores, because they were too close together; that one-point error is an assumption, not a measurement. For scale: one point on relevance moves the total by 5 points.
+
+![Rank stability. The right-hand columns show how often a team lands in its region's top five under random weights and under the assumed one-point error.](../images/sensitivity-en.svg){#fig-sens fig-alt="European ranks vary widely across weightings. In Latin America, CIM@LAB is first in all of them and IECED almost always stays in the top five."}
+
+The reading is this:
+
+- **Latin America has a clear first** (CIM@LAB) and a fairly firm second (IECED). From third to seventh, less than eight points separate the teams and the order is fragile. Fifth place also depends on a missing item of data.
+- **Europe has no robust order.** Which team looks most stable depends on the test: under random weights it is Augsburg (89% in the top 5) and Amsterdam (83%), against 64% for Würzburg; under the assumed one-point error, Würzburg (82%). Augsburg and Porto also lack the open-science item: if that mark were 2 or less, they would fall behind UCL. Humanitas and Oslo, authors of very influential studies, miss out by a few points, mainly because the rubric rewards building one's own technology.
+- The rubric has a **ceiling effect**: almost every European team scores 5 on relevance and activity, so 35% of the weight does not separate them.
+
+## Europe: the five selected
+
+### 1. InExEn, University Hospital Würzburg (Germany)
+
+**Question under study:** what does a support system do in real practice, beyond detecting polyps in a video?
+
+It compared several CADe configurations on 101 videos. **Per-frame** sensitivity ranged from 50.6% to 67.9%, yet three of them detected all 93 polyps and two missed one [@troya2024]. This is a good example of why the metric changes the conclusion: a system can fail on many frames and still flag every lesion at some point. What remains unknown is whether the signal arrives in time.
+
+In a randomised trial in five private practices, with 914 patients analysed, its EndoMind system gave an ADR of 34.5% versus 32.9%: no significant difference [@maas2026]. It also measured polyp size with a median error of 7.7% versus 22.1% for visual estimation, in 29 polyps from routine practice [@sudarevic2023].
+
+**Limitation:** validation is mostly German. No public location for its data was verified.
+
+### 2. KU Leuven endoscopy (Belgium)
+
+**Question:** what does CADe add when a good endoscopist is already looking?
+
+An ingenious design: the endoscopist did not see the marks and a second observer did. In 946 patients, polyp sensitivity was 94.6% for CADe and 96.0% for endoscopists; revealing the detections added 1.1 points of ADR, at the cost of 6.6 more minutes per procedure and more non-neoplastic polyps [@sinonquel2024]. The team also works on scoring ulcerative colitis activity from the image [@bossuyt2020].
+
+**Limitation:** no public data or code was found in this review.
+
+### 3. Augsburg and OTH Regensburg (Germany)
+
+**Question:** does AI help clinicians who are not experts in Barrett's oesophagus?
+
+With 96 videos and 22 endoscopists, non-experts' sensitivity for neoplasia went from 69.8% without AI to 78.0% with it [@meinikheim2024]. This is a **video reading** trial, not a patient trial: every video was assessed with and without AI, in a randomly assigned order. The same team identifies vessels, tissue and instruments in images of third-space procedures (a pooled mean Dice score of 76%) and, on video clips, detected 85% of vessels with 0.75 false positives per minute [@scheppach2022].
+
+**Limitation:** Alanna Ebigbo, who led the AI group in Augsburg, moved to Bochum in February 2025; check who leads the line before writing to them. Several of its researchers also co-authored an article retracted in 2024 (see Recogna).
+
+### 4. São João Hospital and Porto Faculty of Medicine (Portugal)
+
+**Question:** can AI read capsule endoscopy videos, which are very long, without missing lesions?
+
+In a prospective study across 7 centres in 4 countries, sensitivity for small-bowel lesions was 97.5% with assisted reading versus 78.2% with conventional reading [@mascarenhas2026]. In Crohn's disease the trade-off shows: sensitivity of 90.2% versus 69.6%, but specificity of 84.4% versus 99.4% [@mascarenhascrohn2026]. At the study's prevalence, about 36 of every 100 patients had lesions: assisted reading would find about 32 instead of 25, and raise about 10 false alarms instead of almost none. Whether that is a good deal depends on what each error costs.
+
+**Limitation:** no public data or code was located, and conflict-of-interest statements were not reviewed.
+
+### 5. Amsterdam UMC and TU Eindhoven, BONS-AI consortium (Netherlands)
+
+**Question:** how do you build a detector that withstands the imperfect images of real practice?
+
+Its system for early Barrett's neoplasia raised endoscopists' sensitivity from 74% to 88% on images and from 67% to 79% on video [@fockens2023], following earlier work from 2020 [@degroof2020]. It studied how performance falls as images degrade [@jaspers2024], and its improved version raised sensitivity from 87% to 96% on one video set, with similar specificity [@jong2025]. It also published GastroNet-5M, about five million images for pretraining foundation models [@jong2026].
+
+**Limitation:** no results from a patient trial were found; hence its clinical mark of 3.
+
+## Europe: scored teams that came close
+
+They are not "worse": the difference is within the margin of error.
+
+- **University College London.** On videos enriched with subtle lesions, its algorithm detected 79.5% of polyps versus 37.2% for independent endoscopists [@ahmad2022]; it also published a test set for characterisation [@kader2023]. Prospective validation in patients is missing.
+- **Humanitas (Milan).** Author of landmark trials: ADR of 54.8% versus 40.4% with CADe [@repici2020]; in back-to-back colonoscopies the adenoma miss rate fell from 32.4% to 15.5% [@wallace2022]; and assisted optical diagnosis to leave polyps in situ was non-inferior to removing everything **in ADR** (44.7% versus 46.5%; this does not measure cancer or long-term safety) [@rondonotti2025]. It mostly evaluates commercial systems.
+- **Clinical effectiveness group, University of Oslo.** Assisted diagnosis (CADx) did not significantly improve sensitivity for small neoplastic polyps (90.4% versus 88.4%) [@barua2022]. An observational study with its senior authorship saw ADR **without** AI fall from 28.4% to 22.4% after AI was introduced at four Polish centres [@budzyn2025] (the study has a published correction that could not be accessed). It suggests possible deskilling but does not prove it.
+- **Vigo and Ourense.** Two population-based trials found no significant improvement in ADR: 58.8% versus 57.4% in surveillance [@surveillance2026] and 60.8% versus 57.7% in a screening programme (patients with a positive immunochemical test or under surveillance) [@fit2026]. Its PolyDeep system did not significantly reduce missed lesions either [@polydeep2025].
+- **SimulaMet (Oslo).** It created HyperKvasir, with 110,079 images and 374 videos [@borgli2020]. Very influential as infrastructure; no clinical validation of its own was found.
+
+## Latin America: the five selected
+
+The search was limited: the OpenAlex index did not respond, so engineering conferences are under-represented and counts are minimums.
+
+### 1. CIM@LAB, Universidad Nacional de Colombia (Bogotá)
+
+**Question:** can video audit the quality of a stomach examination, not only look for lesions?
+
+It published GastroHUN, an open dataset with 8,834 images from 387 patients and 22 stomach regions, with code and models [@bravo2025]. It also reconstructs surface and depth from monocular video: it estimated colon depth by training on synthetic data [@ruano2024] and studied gastric distensibility in 160 patients, 60 with *Helicobacter pylori* [@cimalab2026].
+
+**Limitation:** no prospective evaluation was found; its clinical mark is 1. It ranks first for a sustained line, methods and openness, not for demonstrated clinical impact.
+
+### 2. Ecuadorian Institute of Digestive Diseases, IECED (Guayaquil)
+
+**Question:** can a network recognise bile duct neoplasia during cholangioscopy?
+
+On 170 videos from new patients, its neural network had a sensitivity of 90.5% and a specificity of 68.2% [@robles2023]. In other words, it detects nine of every ten neoplasms but flags about three of every ten benign lesions as suspicious. It also recognises anatomy in endoscopic ultrasound [@robles2024].
+
+**Limitation:** few original publications and no public code or data located.
+
+### 3. HC-FMUSP and ICESP (São Paulo, Brazil)
+
+**Question:** does assisted detection change with the time of day at which the colonoscopy is done?
+
+A secondary analysis of a single-centre randomised trial, with 1,009 patients, did not find that procedure order modified the effect of AI: detection ranged from 45.7% to 49.5% with AI and from 44.4% to 50.5% without it [@safatle2026].
+
+**Limitations:** only that secondary analysis was located, not the trial's primary result; it evaluates existing systems. In the first scoring it had a 4 for clinical validation; independent review pointed out that the rubric requires a 5 for having led a trial, and that correction brought it into the five.
+
+### 4. Recogna group, UNESP (Bauru, Brazil)
+
+**Question:** how do you train with few cases of Barrett's oesophagus?
+
+It has tried data augmentation with generative networks [@souza2020] and hybrid convolution–transformer architectures [@transconv2025], working with German clinicians and engineers.
+
+**Limitations:** retrospective evaluation and code only on request. In addition, a 2019 article signed by researchers from Recogna and Augsburg-Regensburg was **retracted** in 2024: the publisher reported compromised editorial handling and peer review in a guest-edited issue and no longer had confidence in its conclusions; João Papa disagreed [@retraction2024].
+
+### 5. Santa Casa of Bagé and Porto Alegre (Brazil)
+
+**Question:** does a commercial system improve detection in Latin American colonoscopy?
+
+It is the only scored team with two randomised trials whose primary results are published. Neither showed a significant difference: ADR of 53.1% versus 46.7% with colour-enhanced imaging [@santos2026] and 50.8% versus 45.9% with white light [@santos2025]. Both point the same way, with p values that do not support claiming an effect.
+
+**Limitation:** it does not develop its own technology, no trial registrations were retrieved and its open-science item is missing.
+
+### Outside the five
+
+**BIVL2ab**, at Universidad Industrial de Santander (Bucaramanga), proposes translating white light into narrow-band images to characterise polyps [@ruiz2024] (an article with a published correction that could not be accessed) and models that segment and classify at once [@uis2026]; it uses small public datasets and no clinical co-authorship was verified. It came one point short of fifth place, and with open-science data missing the two could swap. **CV-inside**, at Tecnológico de Monterrey, works on domain adaptation and robustness [@martinez2023], with publications verified only at conferences.
+
+## Comparison
+
+![Marks by criterion. Two teams with similar scores can have opposite profiles.](../images/heatmap-en.svg){#fig-heat fig-alt="Matrix of 17 teams by seven criteria, marked 0 to 5. European teams concentrate high marks; Latin American ones vary more, with low clinical validation except Santa Casa Bagé and HC-FMUSP."}
+
+![Design of the reviewed studies.](../images/designs-en.svg){#fig-designs fig-alt="Randomised studies concentrate in Humanitas and Vigo-Ourense; methods and data in SimulaMet and the Latin American engineering teams."}
+
+![Anatomical and clinical areas covered.](../images/areas-en.svg){#fig-areas fig-alt="The colon (detection and characterisation) and the oesophagus dominate; the stomach appears in CIM@LAB, Porto and SimulaMet."}
+
+Two profiles show up that rarely coincide. Some teams test systems with patients; others build methods and data. The reviewed studies cover the stomach in CIM@LAB, Porto and SimulaMet, and only in CIM@LAB is it the main focus of the sample.
+
+I do not draw a collaboration network: it would have to be built from a sample of publications and would suggest links, or absences, that were not checked.
+
+## For anyone looking for a PhD
+
+Topic alignment describes what a team publishes on. **It does not mean there is a vacancy or that anyone is available to supervise.**
+
+![Topic alignment according to the reviewed publications.](../images/doctoral-en.svg){#fig-doctoral fig-alt="Foundation models appear in Amsterdam-Eindhoven and CV-inside, and self-supervision only in Amsterdam-Eindhoven; domain generalisation in Würzburg, Amsterdam, Vigo, BIVL2ab and CV-inside."}
+
+### Calls open on 11 December 2026
+
+The European doctoral network [CAPTURE](https://capture-dn.eu/vacant-positions/), on capsule endoscopy, has four open positions. Their hosts **are not** the teams selected above.
+
+::: {.table-responsive}
+| Position | Institution | Deadline | Focus |
+|---|---|---|---|
+| [DC9](https://capture-dn.eu/dc9/) | Institute of Systems and Robotics, Coimbra | 10 Jan 2027 | Locating capsule and lesions |
+| [DC10](https://capture-dn.eu/dc10/) | Institute of Systems and Robotics, Coimbra | 10 Jan 2027 | 3D reconstruction |
+| [DC2](https://capture-dn.eu/dc2/) | Innlandet / NTNU, Norway | 31 Jan 2027 | Clinical (Crohn's disease) |
+| [DC5](https://euraxess.ec.europa.eu/jobs/479681) | University of Granada | 31 Jan 2027 | Capsule optics |
+:::
+
+The DC5 advert states: a 36-month contract, about €2,890 gross per month living allowance (with a country coefficient) plus about €530 mobility allowance, excellent English and, as the main requirement, a master's degree in optical engineering, photonics or biomedical optics (or equivalent granting access to a PhD). Marie Curie networks require applicants not to hold a doctorate and not to have resided in the host country for more than 12 of the previous 36 months. The terms of the other three were not checked.
+
+### Routes of entry
+
+- **UIS, PhD in Computer Science:** applications until [15 January 2027](https://posgrados.uis.edu.co/en/phds/phd-in-computer-science/index.html) (payment by 18 December 2026). Taught in Spanish. The page mentions tuition subsidies and forgivable loans; no advertised scholarship was found.
+- **Würzburg:** its [careers page](https://www.ukw.de/en/inexen/career/) invites unsolicited applications.
+- **Closed at the cut-off:** the 2027-1 call at Universidad Nacional, the Tecnológico de Monterrey call and the 2026/2027 PhD programme at Humanitas.
+
+Searches on Amsterdam and Leuven found no vacancy, and Porto's next call was not confirmed. Routes of entry were not checked for Augsburg, IECED, HC-FMUSP, Recogna or Santa Casa. None of this proves that none exist.
+
+## Questions still open
+
+The review leaves three gaps as possible starting points for a PhD:
+
+1. **From frame to patient.** Report per-lesion sensitivity, time to first alert and false alarms per procedure, not only per-frame metrics.
+2. **Change of hospital.** Evaluate with a fixed protocol at centres that took no part in training, including Latin American ones.
+3. **Stomach and upper tract.** An open Colombian dataset exists [@bravo2025]; what is unknown is how a model trained on it behaves in other populations.
+
+## Limitations
+
+- A single rater, an AI, with no measure of inter-rater agreement.
+- Latin American counts were taken manually and are not itemised publication by publication.
+- A sample of at most eight publications per team; findings taken from abstracts. Conflicts of interest were not reviewed.
+- The search favours what is indexed in PubMed and documented in English.
+- Mainz and Newcastle were not examined; four European teams were only screened.
+- Publication counts may include namesakes.
+- Position in the author list is an imperfect indicator of leadership.
+
+## Reproducibility
+
+The [reproducibility package](https://github.com/Laverde97/latent-frontiers/tree/main/posts/gastrointestinal-oncology-ai-research-groups/_research) holds the protocol with its rubric, the collected evidence, the data (teams, publications, marks with their justification, sensitivity, opportunities and queries) and the programs that generate the result tables, bibliography and figures. They need only Python. The map uses outlines from [Natural Earth](https://www.naturalearthdata.com/), in the public domain.
+
+## References
+
+::: {#refs}
+:::
