@@ -1,0 +1,4695 @@
+{
+ "region": "uk",
+ "search_date": "2026-12-18",
+ "queries": [
+  {
+   "source": "pubmed",
+   "query": "(author) AND cancer terms AND (deep learning OR machine learning OR AI OR radiomics) AND 2021:2026[dp], run per PI (Rajpoot, Rakha, Peet, Aboagye, Gilbert, Crispin-Ortuzar, Barrett, Price, Messiou, Blackledge, Booth, Goh, Cook, Astley, McWilliam, Scarsbrook, Treanor, Orsi, Verrill, Rittscher, Khurram, Harrison, Harris-Birtill, Caie, Nailon, Nabi, Le Quesne, Spezi, Palombo, McGarry, Salto-Tellez, Maxwell, Makhlouf, Bankhead, McKenna, Philip, Nath, de Vries, Wyatt, Obara, Pham, Zhang YD, Lei, Arasaradnam, Carneiro, Thavanesan, Punwani, Alexander, Hu, Barratt, Giganti, Panagiotaki, Markowetz, Rockall, Yang G, Liu X, Coupland, Tugwell-Allsup)",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "pubmed",
+   "query": "affiliation discovery: (institution[Affiliation]) AND (deep learning OR machine learning OR AI OR radiomics) AND (cancer terms) AND (imaging terms) AND 2021:2026[dp] for ~38 UK institutions incl. Swansea, Cardiff, Bangor, Aberdeen, Dundee, Glasgow, Edinburgh, St Andrews, QUB, Ulster, Strathclyde, Heriot-Watt, Oxford, Cambridge, Imperial, KCL, Leeds, Manchester, Nottingham, Birmingham, Sheffield, Southampton, Newcastle, QMUL, Exeter, Bristol, Liverpool, Leicester, Surrey, Royal Marsden, ICR",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "web",
+   "query": "official profile and group page searches for each shortlisted PI (domain-restricted web searches)",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "web",
+   "query": "doctoral training: CDT Smart Medical Imaging, Oxford Healthcare Data Science CDT, CRUK Cambridge Centre studentships, ICR PhDs, CRUK Manchester, AIMLAC, QUB cancer studentships, Warwick TIA doctoral studies",
+   "date": "2026-12-18"
+  }
+ ],
+ "notes": [
+  "OpenAlex and Gateway to Research were not used (OpenAlex shared anonymous daily budget; PubMed sufficient). All publication fields come from PubMed XML (efetch); findings are verbatim sentences from PubMed abstracts (source_level=abstract), not full text.",
+  "year = journal-issue year if present, else e-publication year.",
+  "group_role 'first'/'last' is computed from PubMed author order; 'corresponding' not verified. 'unverified' = PI not first/last in the PubMed list.",
+  "Coordinates are approximate campus/hospital locations.",
+  "PI ORCIDs were taken from the ORCID identifier of that author in the PubMed record when present, otherwise null.",
+  "Entries where official profile pages returned HTTP 403 to automated fetch but were returned by web search are labelled as such in what_it_confirms."
+ ],
+ "candidates": [
+  {
+   "id": "uk-warwick-tia",
+   "group_name": "Tissue Image Analytics (TIA) Centre",
+   "group_name_is_official": true,
+   "institution": "University of Warwick",
+   "faculty_department": "Department of Computer Science (cross-faculty centre)",
+   "research_centre": "TIA Centre",
+   "affiliated_hospitals": [
+    "University Hospitals Coventry and Warwickshire (UHCW)"
+   ],
+   "city": "Coventry",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 52.3793,
+   "lon": -1.5615,
+   "official_urls": [
+    {
+     "url": "https://warwick.ac.uk/tia",
+     "what_it_confirms": "Page fetched: 'Tissue Image Analytics Centre - University of Warwick'",
+     "accessed": "2026-12-18"
+    },
+    {
+     "url": "https://warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/",
+     "what_it_confirms": "Nasir Rajpoot: Professor of Computational Pathology, Department of Computer Science (fetched)",
+     "accessed": "2026-12-18"
+    },
+    {
+     "url": "https://warwick.ac.uk/fac/cross_fac/tia/doctoralstudies",
+     "what_it_confirms": "TIA Centre doctoral studies page (fetched, 200)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Nasir Rajpoot",
+     "role": "Professor of Computational Pathology, Dept of Computer Science (page)",
+     "profile_url": "https://warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/",
+     "orcid": null,
+     "affiliation_verified_by": "https://warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/"
+    },
+    {
+     "name": "Fayyaz Minhas",
+     "role": "Listed as potential PhD supervisor in TIA open call (per web search snippet, PDF not read)",
+     "profile_url": "https://warwick.ac.uk/fac/cross_fac/tia/doctoralstudies",
+     "orcid": null,
+     "affiliation_verified_by": "10.1016/j.media.2025.103491"
+    },
+    {
+     "name": "Shan E Ahmed Raza",
+     "role": "Listed as potential supervisor (search snippet); last author on 10.1002/path.6498",
+     "profile_url": "https://warwick.ac.uk/fac/cross_fac/tia/doctoralstudies",
+     "orcid": null,
+     "affiliation_verified_by": "10.1002/path.6498"
+    }
+   ],
+   "modalities": [
+    "digital pathology (H&E WSI)"
+   ],
+   "cancers": [
+    "colorectal",
+    "oral (OED/OSCC)",
+    "lung adenocarcinoma",
+    "cervical",
+    "breast"
+   ],
+   "tasks": [
+    "biomarker prediction (MSI, CMS)",
+    "prognosis",
+    "malignant transformation",
+    "WSI retrieval",
+    "federated tumour detection"
+   ],
+   "methods": [
+    "weakly supervised deep learning",
+    "multiple instance learning",
+    "kernel methods on WSI embeddings",
+    "federated learning"
+   ],
+   "publications": [
+    {
+     "doi": "10.1002/path.6498",
+     "pmid": "41240064",
+     "title": "Novel growth pattern-specific digital marker of TILs improves stratification of lung adenocarcinoma patients.",
+     "first_author": "AlRubaian A",
+     "last_author": "Raza SEA",
+     "year": 2026,
+     "venue": "The Journal of pathology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E histology",
+     "cancer": "lung adenocarcinoma",
+     "finding": "Our findings revealed that GPS-TILs offers strong prognostic value for overall survival (p < 0.0001, C-index = 0.59), outperforming conventional TIL-based measures and morphology-based stratification approaches.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41240064/"
+    },
+    {
+     "doi": "10.1038/s41698-024-00778-5",
+     "pmid": "39799271",
+     "title": "Deep learning for predicting prognostic consensus molecular subtypes in cervical cancer from histology images.",
+     "first_author": "Wang R",
+     "last_author": "Rajpoot N",
+     "year": 2025,
+     "venue": "NPJ precision oncology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E histology",
+     "cancer": "cervical",
+     "finding": "Analysing three CSCC cohorts (n = 545), we show our Digital-CMS scores significantly stratify patients by both disease-specific (TCGA p = 0.0022, Oslo p = 0.0495) and disease-free (TCGA p = 0.0495, Oslo p = 0.0282) survival.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39799271/"
+    },
+    {
+     "doi": "10.1016/j.media.2025.103491",
+     "pmid": "39938344",
+     "title": "HistoKernel: Whole slide image level Maximum Mean Discrepancy kernels for pan-cancer predictive modelling.",
+     "first_author": "Keller P",
+     "last_author": "Minhas FUAA",
+     "year": 2025,
+     "venue": "Medical image analysis",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI (pan-cancer)",
+     "cancer": "pan-cancer",
+     "finding": "Our analysis over large pan-cancer datasets shows that HistoKernel achieves performance that typically matches or exceeds existing state-of-the-art methods across diverse tasks, including WSI retrieval (n = 9324), drug sensitivity regression (n = 551), point mutation classification (n = 3419), and survival analysis (n = 2291).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39938344/"
+    },
+    {
+     "doi": "10.1038/s43856-025-00873-z",
+     "pmid": "40394272",
+     "title": "Development and validation of an artificial intelligence-based pipeline for predicting oral epithelial dysplasia malignant transformation.",
+     "first_author": "Shephard AJ",
+     "last_author": "Rajpoot NM",
+     "year": 2025,
+     "venue": "Communications medicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E histology",
+     "cancer": "oral epithelial dysplasia",
+     "finding": "Model testing yielded an F1-score of 0.96 for classification of dysplastic vs non-dysplastic slides, and an AUROC of 0.73 for malignancy prediction, gaining comparable results to clinical grading systems.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40394272/"
+    },
+    {
+     "doi": "10.1038/s41416-024-02916-z",
+     "pmid": "39616233",
+     "title": "A novel AI-based score for assessing the prognostic value of intra-epithelial lymphocytes in oral epithelial dysplasia.",
+     "first_author": "Shephard AJ",
+     "last_author": "Rajpoot NM",
+     "year": 2025,
+     "venue": "British journal of cancer",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E histology",
+     "cancer": "oral epithelial dysplasia",
+     "finding": "Our IEL scores demonstrated significant prognostic value (C-index = 0.67, p < 0.001) and were shown to improve both the binary/WHO grading systems in multivariate analyses (p < 0.001).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39616233/"
+    },
+    {
+     "doi": "10.1038/s41698-024-00624-8",
+     "pmid": "38942998",
+     "title": "A fully automated and explainable algorithm for predicting malignant transformation in oral epithelial dysplasia.",
+     "first_author": "Shephard AJ",
+     "last_author": "Rajpoot NM",
+     "year": 2024,
+     "venue": "NPJ precision oncology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E histology",
+     "cancer": "oral epithelial dysplasia",
+     "finding": "On external validation, the proposed OMTscore achieved an AUROC = 0.75 (Recall = 0.92) in predicting OED progression, outperforming other grading systems (Binary: AUROC = 0.72, Recall = 0.85).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38942998/"
+    },
+    {
+     "doi": "10.1002/path.6094",
+     "pmid": "37294162",
+     "title": "A digital score of peri-epithelial lymphocytic activity predicts malignant transformation in oral epithelial dysplasia.",
+     "first_author": "Bashir RMS",
+     "last_author": "Rajpoot NM",
+     "year": 2023,
+     "venue": "The Journal of pathology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E histology",
+     "cancer": "oral epithelial dysplasia",
+     "finding": "Stratified five-fold cross-validation achieved an average area under the receiver-operator characteristic curve (AUROC) of 0.78 for predicting malignant transformation in OED.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37294162/"
+    },
+    {
+     "doi": "10.1016/S2589-7500(21)00180-1",
+     "pmid": "34686474",
+     "title": "Development and validation of a weakly supervised deep learning framework to predict the status of molecular pathways and key mutations in colorectal cancer from routine histology images: a retrospective study.",
+     "first_author": "Bilal M",
+     "last_author": "Rajpoot NM",
+     "year": 2021,
+     "venue": "The Lancet. Digital health",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E histology",
+     "cancer": "colorectal",
+     "finding": "Our iterative draw and rank sampling method yielded mean AUROCs for the prediction of hypermutation (0·81 [SD 0·03] vs 0·71), microsatellite instability (0·86 [0·04] vs 0·74), chromosomal instability (0·83 [0·02] vs 0·73), BRAFmut (0·79 [0·01] vs 0·66), and TP53mut (0·73 [0·02] vs 0·64) in the TCGA-CRC-DX cohort that were higher than those from previously published methods, and an AUROC for KRASmut that was similar to previously reported methods (0·60 [SD 0·04] vs 0·60).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34686474/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1002/path.6498"
+   },
+   "criterion_evidence": {
+    "C1": "8 selected, but PubMed shows >=10 further group-led digital-pathology AI papers 2021-2026 (e.g. 37715855, 39579453, 40311463)",
+    "C2": "Own models: weakly supervised, kernel, federated, growth-pattern TIL marker",
+    "C3": "Lancet Digit Health, MedIA, J Pathol, Br J Cancer, Commun Med",
+    "C4": "Weak supervision, HistoKernel (pan-cancer WSI kernels)",
+    "C5": "External validation in several papers (see findings)",
+    "C6": "Oral dysplasia and CRC prognostic scores with clinical co-authors; PathLAKE links (not verified here)",
+    "C7": "TIA Centre doctoral studies page and open call for 2026/27 intake (search snippet; PDF not read); GSK-supported studentship listed on jobs.ac.uk (not verified) | URLs: Warwick TIA doctoral studies <https://warwick.ac.uk/fac/cross_fac/tia/doctoralstudies>",
+    "C8": "International collaborators: Pendiente de verificación"
+   },
+   "flags": [
+    "Related lab: Predictive Systems in Biomedicine (Minhas) is within TIA; counted once",
+    "PathLAKE is a consortium, not counted separately"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-nottingham-breast-pathology",
+   "group_name": "Nottingham Breast Research and Digital Pathology Research Group",
+   "group_name_is_official": false,
+   "institution": "University of Nottingham",
+   "faculty_department": "School of Medicine, Academic Unit for Translational Medical Sciences",
+   "research_centre": "Nottingham Breast Pathology Research Group",
+   "affiliated_hospitals": [
+    "Nottingham University Hospitals NHS Trust"
+   ],
+   "city": "Nottingham",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 52.9387,
+   "lon": -1.196,
+   "official_urls": [
+    {
+     "url": "https://www.nottingham.ac.uk/research/groups/pathology/nottingham-breast-pathology.aspx",
+     "what_it_confirms": "Page fetched: Nottingham Breast Pathology Research Group; name Rakha on page",
+     "accessed": "2026-12-18"
+    },
+    {
+     "url": "https://www.nottingham.ac.uk/research/groups/pathology/index.aspx",
+     "what_it_confirms": "Pathology Research Group page (fetched, Rakha named)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Emad A Rakha",
+     "role": "Professor of Breast Pathology (per web-search summary of Nottingham profile; profile URL itself returned 404 on my fetch)",
+     "profile_url": "https://www.nottingham.ac.uk/research/groups/pathology/nottingham-breast-pathology.aspx",
+     "orcid": "0000-0002-5009-5525",
+     "affiliation_verified_by": "10.1016/j.jpi.2026.100646"
+    }
+   ],
+   "modalities": [
+    "digital pathology (H&E WSI)"
+   ],
+   "cancers": [
+    "breast"
+   ],
+   "tasks": [
+    "intra-tumour heterogeneity",
+    "morphometric prognostic signature",
+    "image-information analysis"
+   ],
+   "methods": [
+    "deep learning on WSI"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.jpi.2026.100646",
+     "pmid": "41847157",
+     "title": "Structure over color: Diagnostic information in H&E images resides primarily in grayscale.",
+     "first_author": "Dalton L",
+     "last_author": "Rakha EA",
+     "year": 2026,
+     "venue": "Journal of pathology informatics",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E images",
+     "cancer": "breast",
+     "finding": "Grayscale, CBF, and XCC images demonstrated minimal loss of image fidelity (MS-SSIM > 0.95), whereas color-only images showed markedly reduced fidelity (MS-SSIM ≈ 0.15).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41847157/"
+    },
+    {
+     "doi": "10.1002/cam4.70852",
+     "pmid": "40243160",
+     "title": "Characterisation of HER2-Driven Morphometric Signature in Breast Cancer and Prediction of Risk of Recurrence.",
+     "first_author": "Atallah NM",
+     "last_author": "Rakha E",
+     "year": 2025,
+     "venue": "Cancer medicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E histology",
+     "cancer": "breast",
+     "finding": "The clinico-morphometric prognostic index demonstrated an 87% accuracy in predicting recurrence risk.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40243160/"
+    },
+    {
+     "doi": "10.3390/cancers16223849",
+     "pmid": "39594804",
+     "title": "Characterization of Breast Cancer Intra-Tumor Heterogeneity Using Artificial Intelligence.",
+     "first_author": "Lashen AG",
+     "last_author": "Rakha EA",
+     "year": 2024,
+     "venue": "Cancers",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "breast (luminal)",
+     "finding": "A large cohort (n = 2561) of early-stage luminal BC was evaluated using whole slide images (WSIs) of hematoxylin and eosin-stained slides of excision specimens.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39594804/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1016/j.jpi.2026.100646"
+   },
+   "criterion_evidence": {
+    "C1": "Only 3 AI-imaging papers retrieved by my filter; most Rakha output is non-AI breast pathology/biomarkers",
+    "C2": "Unclear; some own models",
+    "C3": "Cancers, Cancer Med, J Pathol Inform",
+    "C4": "Pendiente de verificación",
+    "C5": "Pendiente de verificación",
+    "C6": "Strong clinical pathology setting (UK breast pathology QA co-chair per search summary)",
+    "C7": "Pendiente de verificación",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "AI-imaging volume low relative to total output; confirm with full publication list",
+    "Rakha profile URL 404 on direct fetch"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-birmingham-peet-paediatric-neuro-onc",
+   "group_name": "Peet group, paediatric brain tumour MRI/MRS machine learning",
+   "group_name_is_official": false,
+   "institution": "University of Birmingham",
+   "faculty_department": "Institute of Cancer and Genomic Sciences",
+   "research_centre": null,
+   "affiliated_hospitals": [
+    "Birmingham Children's Hospital"
+   ],
+   "city": "Birmingham",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 52.4508,
+   "lon": -1.9305,
+   "official_urls": [
+    {
+     "url": "https://www.birmingham.ac.uk/staff/profiles/cancer-genomic/peet-andrew",
+     "what_it_confirms": "Page fetched: Professor Andrew Peet, Department of Cancer and Genomic Sciences",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Andrew C Peet",
+     "role": "Professor (page title)",
+     "profile_url": "https://www.birmingham.ac.uk/staff/profiles/cancer-genomic/peet-andrew",
+     "orcid": "0000-0002-4846-5152",
+     "affiliation_verified_by": "10.1002/nbm.70103"
+    }
+   ],
+   "modalities": [
+    "MRI",
+    "1H-MRS",
+    "diffusion MRI"
+   ],
+   "cancers": [
+    "paediatric brain tumours",
+    "medulloblastoma"
+   ],
+   "tasks": [
+    "classification",
+    "molecular group prediction",
+    "survival"
+   ],
+   "methods": [
+    "machine learning on MRS metabolite profiles",
+    "noise suppression"
+   ],
+   "publications": [
+    {
+     "doi": "10.1002/nbm.70103",
+     "pmid": "40702777",
+     "title": "Accurate Paediatric Brain Tumour Classification Through Improved Quantitative Analysis of 1H MR Imaging and Spectroscopy.",
+     "first_author": "Zhao T",
+     "last_author": "Peet AC",
+     "year": 2025,
+     "venue": "NMR in biomedicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI / 1H-MRS",
+     "cancer": "paediatric brain tumours",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40702777/"
+    },
+    {
+     "doi": "10.1002/nbm.5129",
+     "pmid": "38494431",
+     "title": "Noise suppression of proton magnetic resonance spectroscopy improves paediatric brain tumour classification.",
+     "first_author": "Zhao T",
+     "last_author": "Peet AC",
+     "year": 2024,
+     "venue": "NMR in biomedicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI / 1H-MRS",
+     "cancer": "paediatric brain tumours",
+     "finding": "Post-noise-suppression 1H-MRS showed significantly elevated signal-to-noise ratios (P < .05, Wilcoxon signed-rank test), stable full width at half-maximum (P > .05, Wilcoxon signed-rank test), and significantly higher classification accuracy (P < .05, Wilcoxon signed-rank test).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38494431/"
+    },
+    {
+     "doi": "10.1002/nbm.5101",
+     "pmid": "38303627",
+     "title": "Characterisation of paediatric brain tumours by their MRS metabolite profiles.",
+     "first_author": "Gill SK",
+     "last_author": "Peet AC",
+     "year": 2024,
+     "venue": "NMR in biomedicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI / 1H-MRS",
+     "cancer": "paediatric brain tumours",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38303627/"
+    },
+    {
+     "doi": "10.1016/j.ebiom.2023.104958",
+     "pmid": "38184938",
+     "title": "Metabolite profiles of medulloblastoma for rapid and non-invasive detection of molecular disease groups.",
+     "first_author": "Kohe S",
+     "last_author": "Peet AC",
+     "year": 2024,
+     "venue": "EBioMedicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI / 1H-MRS",
+     "cancer": "paediatric brain tumours",
+     "finding": "Group-specific metabolite profiles were identified; tumours clustered with good concordance to their reference molecular group (93%).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38184938/"
+    },
+    {
+     "doi": "10.1002/nbm.4673",
+     "pmid": "35088473",
+     "title": "Metabolite selection for machine learning in childhood brain tumour classification.",
+     "first_author": "Zhao D",
+     "last_author": "Peet AC",
+     "year": 2022,
+     "venue": "NMR in biomedicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI / 1H-MRS",
+     "cancer": "paediatric brain tumours",
+     "finding": "Metabolites identified as crucial in tumour classification include myo-inositol (P < 0.05, AUC=0.81±0.01 ), total lipids and macromolecules at 0.9 ppm (P < 0.05, AUC=0.78±0.01 ) and total creatine (P < 0.05, AUC=0.77±0.01 ) for the 1.5 T cohort, and glycine (P < 0.05, AUC=0.79±0.01 ), total N-acetylaspartate (P < 0.05, AUC=0.79±0.01 ) and total choline (P < 0.05, AUC=0.75±0.01 ) for the 3 T cohort.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35088473/"
+    },
+    {
+     "doi": "10.1038/s41598-021-96189-8",
+     "pmid": "34556677",
+     "title": "Combining multi-site magnetic resonance imaging with machine learning predicts survival in pediatric brain tumors.",
+     "first_author": "Grist JT",
+     "last_author": "Peet AC",
+     "year": 2021,
+     "venue": "Scientific reports",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI / 1H-MRS",
+     "cancer": "paediatric brain tumours",
+     "finding": "Survival analysis showed that a combination of diffusion and perfusion imaging were able to determine two novel sub-groups of brain tumors with different survival characteristics (p < 0.01), which were subsequently classified with high accuracy (98%) by a neural network.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34556677/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1002/nbm.70103"
+   },
+   "criterion_evidence": {
+    "C1": "6 group-led original papers 2021-2025",
+    "C2": "Own ML pipelines on MRS/MRI",
+    "C3": "NMR Biomed, EBioMedicine, Sci Rep",
+    "C4": "Moderate",
+    "C5": "Multi-site data in some papers; see findings",
+    "C6": "Hospital-linked paediatric neuro-oncology",
+    "C7": "Pendiente de verificación",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "MRS-based; imaging modality is spectroscopy"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-imperial-cancer-imaging-aboagye",
+   "group_name": "Cancer Imaging group (Comprehensive Cancer Imaging Centre), Imperial College London",
+   "group_name_is_official": true,
+   "institution": "Imperial College London",
+   "faculty_department": "Department of Surgery and Cancer, Faculty of Medicine",
+   "research_centre": "CRUK-EPSRC-MRC-NIHR Comprehensive Cancer Imaging Centre",
+   "affiliated_hospitals": [
+    "Hammersmith Hospital",
+    "Imperial College Healthcare NHS Trust"
+   ],
+   "city": "London",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 51.5167,
+   "lon": -0.2266,
+   "official_urls": [
+    {
+     "url": "https://profiles.imperial.ac.uk/eric.aboagye",
+     "what_it_confirms": "Page fetched: Eric Aboagye profile, Imperial",
+     "accessed": "2026-12-18"
+    },
+    {
+     "url": "https://www.imperial.ac.uk/department-surgery-cancer/research/cancer/groups/cancer-imaging-/",
+     "what_it_confirms": "Cancer Imaging group page (fetched; names Aboagye)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Eric O Aboagye",
+     "role": "Professor of Cancer Pharmacology & Molecular Imaging; Director of the Comprehensive Cancer Imaging Centre (per web-search summary of Imperial pages)",
+     "profile_url": "https://profiles.imperial.ac.uk/eric.aboagye",
+     "orcid": "0000-0003-2276-6771",
+     "affiliation_verified_by": "10.1007/s00259-025-07659-4"
+    }
+   ],
+   "modalities": [
+    "CT",
+    "PET",
+    "MRI"
+   ],
+   "cancers": [
+    "lung (NSCLC)",
+    "ovarian"
+   ],
+   "tasks": [
+    "radiomics prognostication",
+    "radiogenomics",
+    "EGFR/PD-L1 prediction"
+   ],
+   "methods": [
+    "radiomics + machine learning",
+    "deep representation learning",
+    "end-to-end segmentation"
+   ],
+   "publications": [
+    {
+     "doi": "10.1007/s00259-025-07659-4",
+     "pmid": "41381759",
+     "title": "An explainable imaging-clinical biomarker for non-small cell lung cancer prognostication based on normalised hotspot to centroid distance and [18F]FDG PET/CT radiomics.",
+     "first_author": "Chen M",
+     "last_author": "Aboagye EO",
+     "year": 2026,
+     "venue": "European journal of nuclear medicine and molecular imaging",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "NSCLC",
+     "finding": "NHOC and RPV demonstrated independent prognostic value (hazard ratio (HR) [95% confidence interval]: 2.52 [1.60-3.98] and 2.68 [2.13-3.38], respectively). nLCEV achieved an area under the receiver operating characteristic curve of 0.76 [0.60-0.92] and stratified patients into high- and low-risk groups across all validation cohorts with significant HR: KCL 3.27 [1.31, 8.16], Marsden 2.21 [1.02, 4.78], Mount Vernon 2.60 [1.42, 4.76], and Nottingham 4.14 [1.44, 11.90] (all p < 0.05).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41381759/"
+    },
+    {
+     "doi": "10.1038/s41598-026-42948-4",
+     "pmid": "41792401",
+     "title": "A radio-genomics biomarker for precision epidermal growth factor receptor mutation targeting therapy in non-small cell lung cancer.",
+     "first_author": "Chen M",
+     "last_author": "Aboagye EO",
+     "year": 2026,
+     "venue": "Scientific reports",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "NSCLC",
+     "finding": "EGFR-RPV predicted exclusive EGFR mutation with accuracies of 0.77 (95% CI 0.66–0.88) and 0.71 (95% CI 0.54–0.89) in internal and external testing, respectively, and stratified patient prognosis (hazard ratio 2.15, 95% CI 1.50–3.08).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41792401/"
+    },
+    {
+     "doi": "10.1016/j.landig.2025.100955",
+     "pmid": "41735102",
+     "title": "End-to-end integrative segmentation and radiomics prognostic models for risk stratification of high-grade serous ovarian cancer: a retrospective multicohort study.",
+     "first_author": "Linton-Reid K",
+     "last_author": "Aboagye EO",
+     "year": 2026,
+     "venue": "The Lancet. Digital health",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT (radiomics; modality per paper to verify)",
+     "cancer": "high-grade serous ovarian",
+     "finding": "The top-performing radiomics model of overall survival achieved a concordance index (C-index) of 0·66 (SE 0·06) for the Hammersmith Hospital validation cohort, 0·72 (0·05) for the TCIA test set, and 0·60 (0·01) for the KEM test set.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41735102/"
+    },
+    {
+     "doi": "10.1038/s41698-024-00502-3",
+     "pmid": "38310164",
+     "title": "Deep representation learning of tissue metabolome and computed tomography annotates NSCLC classification and prognosis.",
+     "first_author": "Boubnovski Martell M",
+     "last_author": "Aboagye EO",
+     "year": 2024,
+     "venue": "NPJ precision oncology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT + tissue metabolomics",
+     "cancer": "NSCLC",
+     "finding": "This study develops a deep learning-based framework -- tissue-metabolomic-radiomic-CT (TMR-CT) by combining 48 paired CT images and tumor/normal tissue metabolite intensities to generate ten image embeddings to infer metabolite-derived representation from CT alone.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38310164/"
+    },
+    {
+     "doi": "10.1016/j.jtho.2023.01.089",
+     "pmid": "36773776",
+     "title": "A Novel Radiogenomics Biomarker for Predicting Treatment Response and Pneumotoxicity From Programmed Cell Death Protein or Ligand-1 Inhibition Immunotherapy in NSCLC.",
+     "first_author": "Chen M",
+     "last_author": "Aboagye EO",
+     "year": 2023,
+     "venue": "Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "NSCLC",
+     "finding": "LCI-RPV predicted PD-L1 positivity in both NSCLC testing cohorts (area under the curve [AUC] = 0.70, 95% confidence interval [CI]: 0.57-0.84 and AUC = 0.70, 95% CI: 0.46-0.94).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36773776/"
+    },
+    {
+     "doi": "10.1016/j.xcrm.2023.101092",
+     "pmid": "37348499",
+     "title": "Tumor and local lymphoid tissue interaction determines prognosis in high-grade serous ovarian cancer.",
+     "first_author": "Lu H",
+     "last_author": "Aboagye EO",
+     "year": 2023,
+     "venue": "Cell reports. Medicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT / histology (verify)",
+     "cancer": "high-grade serous ovarian",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37348499/"
+    },
+    {
+     "doi": "10.1038/s41698-022-00322-3",
+     "pmid": "36302938",
+     "title": "Gross tumour volume radiomics for prognostication of recurrence & death following radical radiotherapy for NSCLC.",
+     "first_author": "Hindocha S",
+     "last_author": "Aboagye EO",
+     "year": 2022,
+     "venue": "NPJ precision oncology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT/RT planning scans",
+     "cancer": "lung cancer",
+     "finding": "Respective validation and test set AUCs (with 95% confidence intervals) for the radiomic-only models were: (1) OS: 0.712 (0.592-0.832) and 0.685 (0.585-0.784), (2) RFS: 0.825 (0.733-0.916) and 0.750 (0.665-0.835), (3) Recurrence: 0.678 (0.554-0.801) and 0.673 (0.577-0.77).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36302938/"
+    },
+    {
+     "doi": "10.1016/j.ebiom.2022.103911",
+     "pmid": "35248997",
+     "title": "A comparison of machine learning methods for predicting recurrence and death after curative-intent radiotherapy for non-small cell lung cancer: Development and validation of multivariable clinical prediction models.",
+     "first_author": "Hindocha S",
+     "last_author": "Aboagye EO",
+     "year": 2022,
+     "venue": "EBioMedicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "NSCLC",
+     "finding": "The respective validation and test set AUCs were as follows: 1) RFS: 0·682 (0·575-0·788) and 0·681 (0·597-0·766), 2) Recurrence: 0·687 (0·582-0·793) and 0·722 (0·635-0·81), and 3) OS: 0·759 (0·663-0·855) and 0·717 (0·634-0·8).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35248997/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1007/s00259-025-07659-4"
+   },
+   "criterion_evidence": {
+    "C1": "14+ led papers 2021-2026 in PubMed (incl. reviews)",
+    "C2": "Own radiomic prognostic vectors and deep models",
+    "C3": "Lancet Digit Health, Eur J Nucl Med, npj Precis Oncol, EBioMedicine",
+    "C4": "Radiogenomics, deep representation learning",
+    "C5": "Validation cohorts reported (TCIA, other hospital) per abstracts",
+    "C6": "Hospital co-authors, clinical oncology cohorts",
+    "C7": "Imperial/KCL EPSRC CDT in Smart Medical Imaging (see c7) | URLs: EPSRC CDT Smart Medical Imaging (KCL+Imperial) - listed in web search; direct URL not verified <https://www.kcl.ac.uk/news/new-epsrc-cdt-in-smart-medical-imaging-opens-recruitment-for-2019-student-cohort>",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "Same department as Rockall group; PIs and projects distinct"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-imperial-rockall-gynae-imaging",
+   "group_name": "Rockall group, gynaecological cancer imaging and radiomics",
+   "group_name_is_official": false,
+   "institution": "Imperial College London",
+   "faculty_department": "Department of Surgery and Cancer",
+   "research_centre": null,
+   "affiliated_hospitals": [
+    "Imperial College Healthcare NHS Trust"
+   ],
+   "city": "London",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 51.5167,
+   "lon": -0.2266,
+   "official_urls": [
+    {
+     "url": "https://profiles.imperial.ac.uk/a.rockall",
+     "what_it_confirms": "Page fetched: Andrea Rockall profile, Imperial",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Andrea G Rockall",
+     "role": "Imperial profile (page title only; role text not read)",
+     "profile_url": "https://profiles.imperial.ac.uk/a.rockall",
+     "orcid": "0000-0001-8270-5597",
+     "affiliation_verified_by": "10.1007/s00330-024-11267-5"
+    }
+   ],
+   "modalities": [
+    "CT",
+    "whole-body MRI",
+    "MRI"
+   ],
+   "cancers": [
+    "ovarian (HGSOC)",
+    "endometrial",
+    "myeloma/whole-body"
+   ],
+   "tasks": [
+    "radiomic prognosis",
+    "ML reading support"
+   ],
+   "methods": [
+    "radiomics",
+    "machine learning"
+   ],
+   "publications": [
+    {
+     "doi": "10.1007/s00330-024-11267-5",
+     "pmid": "39661150",
+     "title": "CT-based radiomic prognostic vector (RPV) predicts survival and stromal histology in high-grade serous ovarian cancer: an external validation study.",
+     "first_author": "Wengert GJ",
+     "last_author": "Rockall AG",
+     "year": 2025,
+     "venue": "European radiology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "ovarian HGSOC",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39661150/"
+    },
+    {
+     "doi": "10.1097/RLI.0000000000000996",
+     "pmid": "37358356",
+     "title": "Development and Evaluation of Machine Learning in Whole-Body Magnetic Resonance Imaging for Detecting Metastases in Patients With Lung or Colon Cancer: A Diagnostic Test Accuracy Study.",
+     "first_author": "Rockall AG",
+     "last_author": "Glocker B",
+     "year": 2023,
+     "venue": "Investigative radiology",
+     "type": "original",
+     "group_role": "first",
+     "modality": "whole-body MRI",
+     "cancer": "metastatic disease (ML-assisted reading)",
+     "finding": "Among a total 562 reads by experienced radiologists over 2 reading rounds, per-patient specificity was 86.2% (ML) and 87.7% (non-ML) (-1.5% difference; 95% confidence interval [CI], -6.4%, 3.5%; P = 0.39).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37358356/"
+    },
+    {
+     "doi": "10.1002/jmri.28544",
+     "pmid": "36484309",
+     "title": "An Integrated Clinical-MR Radiomics Model to Estimate Survival Time in Patients With Endometrial Cancer.",
+     "first_author": "Li X",
+     "last_author": "Rockall AG",
+     "year": 2023,
+     "venue": "Journal of magnetic resonance imaging : JMRI",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "endometrial",
+     "finding": "The CI was 0.797 for the clinical model (includes clinical variables only) and 0.818 for the integrated model using training and validation datasets, the associated mean AUC value was 0.805 and 0.853.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36484309/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1007/s00330-024-11267-5"
+   },
+   "criterion_evidence": {
+    "C1": "3 original + reviews",
+    "C2": "Radiomic vectors",
+    "C3": "Eur Radiol, Invest Radiol, JMRI",
+    "C4": "Moderate",
+    "C5": "Multi-reader study in 37358356",
+    "C6": "Radiology department",
+    "C7": "As Imperial",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "Cancer type of 36484309 to confirm from full text"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-cambridge-gilbert-breast-ai",
+   "group_name": "Gilbert group, breast screening AI evaluation (Department of Radiology)",
+   "group_name_is_official": false,
+   "institution": "University of Cambridge",
+   "faculty_department": "Department of Radiology, School of Clinical Medicine",
+   "research_centre": "CRUK Cambridge Centre",
+   "affiliated_hospitals": [
+    "Addenbrooke's Hospital (Cambridge University Hospitals)"
+   ],
+   "city": "Cambridge",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 52.1755,
+   "lon": 0.1405,
+   "official_urls": [
+    {
+     "url": "https://www.medschl.cam.ac.uk/fiona-gilbert",
+     "what_it_confirms": "Page fetched: Fiona Gilbert profile (Professor of Radiology per search summary)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Fiona J Gilbert",
+     "role": "Professor of Radiology; Head of Department of Radiology; EDITH trial co-lead (per web-search summary)",
+     "profile_url": "https://www.medschl.cam.ac.uk/fiona-gilbert",
+     "orcid": "0000-0002-0124-9962",
+     "affiliation_verified_by": "10.1148/radiol.250391"
+    }
+   ],
+   "modalities": [
+    "mammography",
+    "breast MRI"
+   ],
+   "cancers": [
+    "breast"
+   ],
+   "tasks": [
+    "AI detection in screening",
+    "triage",
+    "interval cancer detection",
+    "risk prediction"
+   ],
+   "methods": [
+    "commercial and academic deep learning algorithms evaluated retrospectively"
+   ],
+   "publications": [
+    {
+     "doi": "10.1007/s00330-026-12997-4",
+     "pmid": "43084061",
+     "title": "Independent evaluation of eight deep learning breast cancer detection algorithms as a second reader and for triage in a UK breast screening cohort.",
+     "first_author": "Rothwell J",
+     "last_author": "Gilbert FJ",
+     "year": 2026,
+     "venue": "European radiology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "AUCs ranged 0.82-0.91; one algorithm was inferior to all others (p < 0.001).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43084061/"
+    },
+    {
+     "doi": "10.1148/radiol.250391",
+     "pmid": "41147910",
+     "title": "Evaluation of a Mammography-based Deep Learning Model for Breast Cancer Risk Prediction in a Triennial Screening Program.",
+     "first_author": "Rothwell JWD",
+     "last_author": "Gilbert FJ",
+     "year": 2025,
+     "venue": "Radiology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "Overall AUCs were 0.72 (95% CI: 0.65, 0.78), 0.67 (95% CI: 0.64, 0.70), and 0.67 (95% CI: 0.65, 0.70) for 1-, 2-, and 3-year IC predictions, respectively.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41147910/"
+    },
+    {
+     "doi": "10.1148/radiol.233147",
+     "pmid": "39560480",
+     "title": "Deep Learning Algorithms for Breast Cancer Detection in a UK Screening Cohort: As Stand-alone Readers and Combined with Human Readers.",
+     "first_author": "Hickman SE",
+     "last_author": "Gilbert FJ",
+     "year": 2024,
+     "venue": "Radiology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "Two of three stand-alone DL algorithms achieved noninferior sensitivity (DL-1: 64.8%, P < .001; DL-2: 56.7%, P = .03; DL-3: 58.9%, P < .001) compared with the single first reader (62.8%), and specificity was noninferior for DL-1 (92.8%; P < .001) and DL-2 (96.8%; P < .001) and superior for DL-3 (97.9%; P < .001) compared with the single first reader (96.5%).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39560480/"
+    },
+    {
+     "doi": "10.1148/radiol.232303",
+     "pmid": "39189901",
+     "title": "Accuracy of an Artificial Intelligence System for Interval Breast Cancer Detection at Screening Mammography.",
+     "first_author": "Nanaa M",
+     "last_author": "Gilbert FJ",
+     "year": 2024,
+     "venue": "Radiology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "At the 96% specificity threshold, the AI algorithm flagged 121 of 514 (23.5%) ICs and correctly localized the IC in 93 of 121 (76.9%) cases, with 48 FP heatmaps on the mammograms for ICs (rate, 0.093 per case) and 74 FP heatmaps on normal mammograms (rate, 0.048 per case).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39189901/"
+    },
+    {
+     "doi": "10.1148/radiol.231173",
+     "pmid": "37987665",
+     "title": "Mammography Breast Cancer Screening Triage Using Deep Learning: A UK Retrospective Study.",
+     "first_author": "Hickman SE",
+     "last_author": "Gilbert FJ",
+     "year": 2023,
+     "venue": "Radiology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "Two algorithm thresholds were set: in scenario A, 99.0% sensitivity for rule-out triage to a lone reader, and in scenario B, approximately 1.0% additional recall providing a rule-in triage for further assessment.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37987665/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1007/s00330-026-12997-4"
+   },
+   "criterion_evidence": {
+    "C1": "13 led papers 2021-2026 (some non-AI)",
+    "C2": "Mostly independent evaluation of algorithms (own model in 37987665/41147910 to verify)",
+    "C3": "Radiology, Eur Radiol",
+    "C4": "Evaluation-centred",
+    "C5": "Large UK screening cohorts, non-inferiority designs",
+    "C6": "Strong: EDITH trial (per search)",
+    "C7": "CRUK Cambridge Centre MRes+PhD route | URLs: CRUK Cambridge Centre MRes + PhD studentships 2027 <https://crukcambridgecentre.org.uk/node/1030>",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "Group evaluates third-party/commercial AI more than developing new architectures"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-cambridge-crispin-ortuzar",
+   "group_name": "Crispin-Ortuzar group, multimodal AI for cancer (Department of Oncology)",
+   "group_name_is_official": false,
+   "institution": "University of Cambridge",
+   "faculty_department": "Department of Oncology (Early Cancer Institute)",
+   "research_centre": "CRUK Cambridge Centre; Mark Foundation Institute for Integrated Cancer Medicine",
+   "affiliated_hospitals": [
+    "Addenbrooke's Hospital"
+   ],
+   "city": "Cambridge",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 52.1755,
+   "lon": 0.1405,
+   "official_urls": [
+    {
+     "url": "https://www.oncology.cam.ac.uk/directory/m-crispin",
+     "what_it_confirms": "Page fetched: Mireia Crispin Ortuzar, Department of Oncology (Assistant Professor and Group Leader per search summary)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Mireia Crispin-Ortuzar",
+     "role": "Assistant Professor and Group Leader (per search summary of departmental directory)",
+     "profile_url": "https://www.oncology.cam.ac.uk/directory/m-crispin",
+     "orcid": "0000-0002-4351-3709",
+     "affiliation_verified_by": "10.1038/s41467-026-76372-z"
+    }
+   ],
+   "modalities": [
+    "CT",
+    "digital pathology (WSI)",
+    "multimodal"
+   ],
+   "cancers": [
+    "ovarian (HGSOC)",
+    "multiple (6 cancer types in SMMILe)"
+   ],
+   "tasks": [
+    "treatment-response prediction",
+    "spatial quantification MIL",
+    "pathology question answering"
+   ],
+   "methods": [
+    "multiple-instance learning",
+    "radiogenomics",
+    "multimodal/LLM-based VQA"
+   ],
+   "publications": [
+    {
+     "doi": "10.1038/s41467-026-76372-z",
+     "pmid": "42754557",
+     "title": "ALPaCA: Adapting Llama for Pathology Context Analysis to enable slide-level question answering.",
+     "first_author": "Gao Z",
+     "last_author": "Crispin-Ortuzar M",
+     "year": 2026,
+     "venue": "Nature communications",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "pan-cancer / pathology VQA",
+     "finding": "ALPaCA exceeds 90% accuracy on internal close-ended benchmarks and maintains 77-82% accuracy on independent external cohorts.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42754557/"
+    },
+    {
+     "doi": "10.1038/s43018-025-01060-8",
+     "pmid": "41258398",
+     "title": "SMMILe enables accurate spatial quantification in digital pathology using multiple-instance learning.",
+     "first_author": "Gao Z",
+     "last_author": "Crispin-Ortuzar M",
+     "year": 2025,
+     "venue": "Nature cancer",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "6 cancer types",
+     "finding": "We then introduce a superpatch-based measurable multiple-instance learning method, SMMILe, and evaluate it across 6 cancer types, 3 highly diverse classification tasks and 8 datasets involving 3,850 whole-slide images.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41258398/"
+    },
+    {
+     "doi": "10.1007/s11548-025-03484-0",
+     "pmid": "40900399",
+     "title": "Multi-task deep learning for automatic image segmentation and treatment response assessment in metastatic ovarian cancer.",
+     "first_author": "Drury B",
+     "last_author": "Crispin-Ortuzar M",
+     "year": 2025,
+     "venue": "International journal of computer assisted radiology and surgery",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "ovarian",
+     "finding": "It achieves an AUC of 0.78 (95% CI [0.70-0.91]) in an independent cohort of 98 scans of 49 ovarian cancer patients from a different institution.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40900399/"
+    },
+    {
+     "doi": "10.1038/s41467-023-41820-7",
+     "pmid": "37875466",
+     "title": "Integrated radiogenomics models predict response to neoadjuvant chemotherapy in high grade serous ovarian cancer.",
+     "first_author": "Crispin-Ortuzar M",
+     "last_author": "Brenton JD",
+     "year": 2023,
+     "venue": "Nature communications",
+     "type": "original",
+     "group_role": "first",
+     "modality": "CT + omics",
+     "cancer": "high-grade serous ovarian",
+     "finding": "In the external cohort the integrated radiomics model reduces the prediction error by 8% with respect to the clinical model, achieving an AUC of 0.78 for RECIST 1.1 classification compared to 0.47 for the clinical model.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37875466/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1038/s41467-026-76372-z"
+   },
+   "criterion_evidence": {
+    "C1": "4 original imaging-AI papers 2023-2026 (+CoxKAN, non-imaging)",
+    "C2": "Own methods (SMMILe, ALPaCA)",
+    "C3": "Nat Cancer, Nat Commun",
+    "C4": "MIL, multimodal, LLM-VQA",
+    "C5": "External cohorts reported (e.g. 98 scans/49 patients)",
+    "C6": "Ovarian programme co-lead",
+    "C7": "CRUK Cambridge Centre route | URLs: CRUK Cambridge Centre MRes + PhD studentships 2027 <https://crukcambridgecentre.org.uk/node/1030>",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-cambridge-barrett-prostate-mri",
+   "group_name": "Barrett group, prostate MRI and AI (Department of Radiology)",
+   "group_name_is_official": false,
+   "institution": "University of Cambridge",
+   "faculty_department": "Department of Radiology",
+   "research_centre": null,
+   "affiliated_hospitals": [
+    "Addenbrooke's Hospital"
+   ],
+   "city": "Cambridge",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 52.1755,
+   "lon": 0.1405,
+   "official_urls": [
+    {
+     "url": "https://www.medschl.cam.ac.uk/department-radiology",
+     "what_it_confirms": "Department of Radiology page (returned by web search, not fetched); Barrett listed as Dr in Prostate cancer imaging (search summary)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Tristan Barrett",
+     "role": "Dr (search summary); radiologist, Department of Radiology, Addenbrooke's",
+     "profile_url": "https://www.medschl.cam.ac.uk/department-radiology",
+     "orcid": "0000-0002-1180-1474",
+     "affiliation_verified_by": "10.1016/j.ejrad.2023.111017"
+    }
+   ],
+   "modalities": [
+    "prostate MRI"
+   ],
+   "cancers": [
+    "prostate"
+   ],
+   "tasks": [
+    "active surveillance progression prediction (delta-radiomics)",
+    "DL reconstruction"
+   ],
+   "methods": [
+    "radiomics",
+    "deep learning reconstruction"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.ejrad.2023.111017",
+     "pmid": "37541181",
+     "title": "Assessment of deep learning-based reconstruction on T2-weighted and diffusion-weighted prostate MRI image quality.",
+     "first_author": "Lee KL",
+     "last_author": "Barrett T",
+     "year": 2023,
+     "venue": "European journal of radiology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "prostate MRI (T2W/DWI)",
+     "cancer": "prostate",
+     "finding": "DLR allowed the acquisition time to be reduced by 33% for T2WI(Fast) and 49% for DWI(Fast) compared to SoC, without affecting image quality, whilst T2WI(HR) with DLR allowed for a 73% increase in spatial resolution in the phase encode direction compared to SoC.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37541181/"
+    },
+    {
+     "doi": "10.1007/s00330-021-08151-x",
+     "pmid": "34255161",
+     "title": "Comparative performance of MRI-derived PRECISE scores and delta-radiomics models for the prediction of prostate cancer progression in patients on active surveillance.",
+     "first_author": "Sushentsev N",
+     "last_author": "Barrett T",
+     "year": 2022,
+     "venue": "European radiology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "prostate MRI",
+     "cancer": "prostate",
+     "finding": "PRECISE scores had the highest specificity (94.7%) and positive predictive value (90.9%), whilst RF had the highest sensitivity (92.6%) and negative predictive value (92.6%) for predicting disease progression.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34255161/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": false,
+    "evidence": null
+   },
+   "criterion_evidence": {
+    "C1": "2 AI-related original papers retrieved (others non-AI)",
+    "C2": "Limited",
+    "C3": "Eur Radiol, Eur J Radiol",
+    "C4": "Moderate",
+    "C5": "Pendiente de verificación",
+    "C6": "Clinical radiology",
+    "C7": "Cambridge route",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "Borderline volume",
+    "No 2024+ AI-imaging paper among the listed publications (PI may have later non-AI or unlisted work); recent activity not demonstrated here"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-cambridge-markowetz-computational-oncology",
+   "group_name": "Markowetz group, computational oncology / histopathology",
+   "group_name_is_official": false,
+   "institution": "University of Cambridge",
+   "faculty_department": "Cancer Research UK Cambridge Institute",
+   "research_centre": "CRUK Cambridge Institute",
+   "affiliated_hospitals": [],
+   "city": "Cambridge",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 52.1755,
+   "lon": 0.1405,
+   "official_urls": [
+    {
+     "url": "https://www.cruk.cam.ac.uk/research-groups/markowetz-group",
+     "what_it_confirms": "Page fetched: Markowetz Group, CRUK Cambridge Institute",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Florian Markowetz",
+     "role": "Group leader (page title)",
+     "profile_url": "https://www.cruk.cam.ac.uk/research-groups/markowetz-group",
+     "orcid": "0000-0002-2784-5308",
+     "affiliation_verified_by": "10.1186/s13058-024-01950-2"
+    }
+   ],
+   "modalities": [
+    "digital pathology (WSI, IHC)"
+   ],
+   "cancers": [
+    "Barrett's oesophagus / oesophageal adenocarcinoma",
+    "breast"
+   ],
+   "tasks": [
+    "triage-driven diagnosis",
+    "vessel segmentation",
+    "toolbox"
+   ],
+   "methods": [
+    "deep learning on WSI"
+   ],
+   "publications": [
+    {
+     "doi": "10.1186/s13058-024-01950-2",
+     "pmid": "39905431",
+     "title": "Quantifying the tumour vasculature environment from CD-31 immunohistochemistry images of breast cancer using deep learning based semantic segmentation.",
+     "first_author": "Whitmarsh T",
+     "last_author": "Markowetz F",
+     "year": 2025,
+     "venue": "Breast cancer research : BCR",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CD31 IHC",
+     "cancer": "breast",
+     "finding": "Using two-way cross-validation, we show that vessels were accurately segmented, with Dice scores of 0.875 and 0.856, and were accurately identified, with F1 scores of 0.777 and 0.748.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39905431/"
+    },
+    {
+     "doi": "10.1371/journal.pone.0289499",
+     "pmid": "37549131",
+     "title": "SliDL: A toolbox for processing whole-slide images in deep learning.",
+     "first_author": "Berman AG",
+     "last_author": "Markowetz F",
+     "year": 2023,
+     "venue": "PloS one",
+     "type": "original",
+     "group_role": "last",
+     "modality": "WSI",
+     "cancer": "pan-histology toolbox",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37549131/"
+    },
+    {
+     "doi": "10.1038/s41591-021-01287-9",
+     "pmid": "33859411",
+     "title": "Triage-driven diagnosis of Barrett's esophagus for early detection of esophageal adenocarcinoma using deep learning.",
+     "first_author": "Gehrung M",
+     "last_author": "Markowetz F",
+     "year": 2021,
+     "venue": "Nature medicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E (cytosponge)",
+     "cancer": "Barrett's oesophagus",
+     "finding": "We trained and independently validated the framework on data from two clinical trials, analyzing a combined total of 4,662 pathology slides from 2,331 patients.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33859411/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1186/s13058-024-01950-2"
+   },
+   "criterion_evidence": {
+    "C1": "3 papers",
+    "C2": "Own pipelines",
+    "C3": "Nat Med (2021), PLoS One, Breast Cancer Res",
+    "C4": "Moderate",
+    "C5": "Two clinical trials, independent validation (33859411)",
+    "C6": "BEST3 trial-linked",
+    "C7": "CRUK CI studentships | URLs: CRUK Cambridge Centre studentships <https://crukcambridgecentre.org.uk/node/1030>",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "Group is broader computational oncology"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-icr-messiou-blackledge",
+   "group_name": "Radiotherapy and Imaging / Royal Marsden whole-body MRI AI (Messiou, Blackledge)",
+   "group_name_is_official": false,
+   "institution": "The Institute of Cancer Research, London",
+   "faculty_department": "Division of Radiotherapy and Imaging",
+   "research_centre": "NIHR Royal Marsden/ICR BRC",
+   "affiliated_hospitals": [
+    "The Royal Marsden NHS Foundation Trust"
+   ],
+   "city": "London / Sutton",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 51.3433,
+   "lon": -0.1869,
+   "official_urls": [
+    {
+     "url": "https://www.icr.ac.uk/about-us/icr-news/detail/new-ai-models-set-to-revolutionise-medical-imaging-and-transform-cancer-care",
+     "what_it_confirms": "ICR news page returned by web search (direct fetch 403)",
+     "accessed": "2026-12-18"
+    },
+    {
+     "url": "https://www.icr.ac.uk/our-research/research-divisions/radiotherapy-and-imaging",
+     "what_it_confirms": "Division page returned by search (not fetched)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Christina Messiou",
+     "role": "Pendiente de verificación (ICR profile fetch blocked 403); last author in 2026 Blood Advances paper with Royal Marsden affiliation",
+     "profile_url": "https://www.icr.ac.uk/about-us/icr-news/detail/new-ai-models-set-to-revolutionise-medical-imaging-and-transform-cancer-care",
+     "orcid": "0000-0002-0557-9379",
+     "affiliation_verified_by": "10.1182/bloodadvances.2026020852"
+    },
+    {
+     "name": "Matthew D Blackledge",
+     "role": "Pendiente de verificación; last author at The Institute of Cancer Research (2025)",
+     "profile_url": "https://www.icr.ac.uk/about-us/icr-news/detail/new-ai-models-set-to-revolutionise-medical-imaging-and-transform-cancer-care",
+     "orcid": "0000-0001-8117-9003",
+     "affiliation_verified_by": "10.1016/j.cmpb.2025.109043"
+    }
+   ],
+   "modalities": [
+    "whole-body MRI (DWI)",
+    "CT"
+   ],
+   "cancers": [
+    "multiple myeloma",
+    "prostate bone metastases",
+    "soft tissue sarcoma"
+   ],
+   "tasks": [
+    "segmentation",
+    "radiomics classification",
+    "body composition",
+    "repeatability"
+   ],
+   "methods": [
+    "deep learning segmentation",
+    "CycleGAN",
+    "radiomics"
+   ],
+   "publications": [
+    {
+     "doi": "10.1182/bloodadvances.2026020852",
+     "pmid": "42418394",
+     "title": "AI-derived whole-body MRI metrics in patients with multiple myeloma reveal unique insights into body composition and outcomes.",
+     "first_author": "Basty N",
+     "last_author": "Messiou C",
+     "year": 2026,
+     "venue": "Blood advances",
+     "type": "original",
+     "group_role": "last",
+     "modality": "whole-body MRI",
+     "cancer": "multiple myeloma",
+     "finding": "We have also shown that greater reserves of ASM (hazard ratio [HR], 0.60; 95% confidence interval [CI], 0.40-0.89) and abdominal subcutaneous adipose tissue (HR, 0.67; 95% CI, 0.46-0.98) at baseline are associated with better progression-free survival.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42418394/"
+    },
+    {
+     "doi": "10.1016/j.cmpb.2025.109043",
+     "pmid": "40929938",
+     "title": "A weakly-supervised deep learning model for fast localisation and delineation of the skeleton, internal organs, and spinal canal on whole-body diffusion-weighted MRI (WB-DWI).",
+     "first_author": "Candito A",
+     "last_author": "Blackledge MD",
+     "year": 2025,
+     "venue": "Computer methods and programs in biomedicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "whole-body diffusion-weighted MRI",
+     "cancer": "not specified in title (organ/skeleton delineation)",
+     "finding": "Relative median ADC differences between automated and manual full-body delineations were below 10 %.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40929938/"
+    },
+    {
+     "doi": "10.1016/j.adro.2025.101745",
+     "pmid": "40166000",
+     "title": "Domain-Adaptive and Per-Fraction Guided Deep Learning Framework for Magnetic Resonance Imaging-Based Segmentation of Organs at Risk in Gynecologic Cancers.",
+     "first_author": "Kalantar R",
+     "last_author": "Blackledge MD",
+     "year": 2025,
+     "venue": "Advances in radiation oncology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI (MR-guided radiotherapy)",
+     "cancer": "gynecologic cancers",
+     "finding": "Two radiation oncologists reported contour acceptance rates of 100% and 98% for treatment planning after adaptation.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40166000/"
+    },
+    {
+     "doi": "10.3390/cancers16091647",
+     "pmid": "38730599",
+     "title": "Inter- and Intra-Patient Repeatability of Radiomic Features from Multiparametric Whole-Body MRI in Patients with Metastatic Prostate Cancer.",
+     "first_author": "Donners R",
+     "last_author": "Blackledge MD",
+     "year": 2024,
+     "venue": "Cancers",
+     "type": "original",
+     "group_role": "last",
+     "modality": "whole-body DWI/Dixon MRI",
+     "cancer": "mCRPC bone disease",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38730599/"
+    },
+    {
+     "doi": "10.3390/bioengineering11020130",
+     "pmid": "38391616",
+     "title": "Deep Learning for Delineation of the Spinal Canal in Whole-Body Diffusion-Weighted Imaging: Normalising Inter- and Intra-Patient Intensity Signal in Multi-Centre Datasets.",
+     "first_author": "Candito A",
+     "last_author": "Blackledge MD",
+     "year": 2024,
+     "venue": "Bioengineering (Basel, Switzerland)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "whole-body diffusion-weighted MRI",
+     "cancer": "not specified in title",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38391616/"
+    },
+    {
+     "doi": "10.1016/S1470-2045(23)00462-X",
+     "pmid": "37922931",
+     "title": "A CT-based radiomics classification model for the prediction of histological type and tumour grade in retroperitoneal sarcoma (RADSARC-R): a retrospective multicohort analysis.",
+     "first_author": "Arthur A",
+     "last_author": "Messiou C",
+     "year": 2023,
+     "venue": "The Lancet. Oncology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "retroperitoneal sarcoma",
+     "finding": "The highest performing model for the prediction of histological type had an area under the receiver operator curve (AUROC) of 0·928 on validation, based on a feature set of radiomics and approximate radiomic volume fraction.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37922931/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1182/bloodadvances.2026020852"
+   },
+   "criterion_evidence": {
+    "C1": "10+ led papers (Blackledge) + Messiou, 2021-2026",
+    "C2": "Own segmentation/GAN pipelines",
+    "C3": "Lancet Oncol (37922931), Blood Adv, Sci Rep",
+    "C4": "Moderate-high (GAN, weak supervision)",
+    "C5": "Repeatability and external validation papers",
+    "C6": "Royal Marsden clinical setting; Mint Medical licence (ICR news, search summary)",
+    "C7": "ICR PhD programme (see c7) | URLs: ICR PhDs (URL returned by web search; direct fetch 403) <https://icr.ac.uk/phds>",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "ICR profile pages blocked (403): PI roles unverified on official page",
+    "Modality/cancer for some papers to confirm from full text"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-kcl-booth-neuro-onc-ai",
+   "group_name": "Booth group, neuro-oncology imaging AI",
+   "group_name_is_official": false,
+   "institution": "King's College London",
+   "faculty_department": "School of Biomedical Engineering & Imaging Sciences",
+   "research_centre": null,
+   "affiliated_hospitals": [
+    "King's College Hospital NHS Foundation Trust"
+   ],
+   "city": "London",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 51.4994,
+   "lon": -0.118,
+   "official_urls": [
+    {
+     "url": "https://www.kcl.ac.uk/people/thomas-booth",
+     "what_it_confirms": "Page fetched: Thomas Booth, King's College London",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Thomas C Booth",
+     "role": "Profile page exists (role text not read)",
+     "profile_url": "https://www.kcl.ac.uk/people/thomas-booth",
+     "orcid": "0000-0003-0984-3998",
+     "affiliation_verified_by": "10.1093/neuonc/noag259"
+    }
+   ],
+   "modalities": [
+    "MRI"
+   ],
+   "cancers": [
+    "glioblastoma / glioma"
+   ],
+   "tasks": [
+    "progression vs pseudoprogression",
+    "survival prediction",
+    "systematic reviews"
+   ],
+   "methods": [
+    "machine learning on MRI",
+    "meta-analysis"
+   ],
+   "publications": [
+    {
+     "doi": "10.1093/neuonc/noag259",
+     "pmid": "42898007",
+     "title": "MRI-Based Machine Learning to Differentiate True Progression from Pseudoprogression in Glioblastoma: An Updated Systematic Review and Meta-Analysis.",
+     "first_author": "Zhang X",
+     "last_author": "Booth TC",
+     "year": 2026,
+     "venue": "Neuro-oncology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "glioma",
+     "finding": "Pooled sensitivity was 0.78 (95% confidence interval [CI], 0.63-0.88), specificity was 0.75 (95% CI, 0.63-0.84), and summary area under the receiver operating characteristic curve (AUC) was 0.81 (bootstrap 95% CI, 0.69-0.91).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42898007/"
+    },
+    {
+     "doi": "10.1093/neuonc/noae017",
+     "pmid": "38285679",
+     "title": "Glioblastoma and radiotherapy: A multicenter AI study for Survival Predictions from MRI (GRASP study).",
+     "first_author": "Chelliah A",
+     "last_author": "Booth TC",
+     "year": 2024,
+     "venue": "Neuro-oncology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "glioblastoma",
+     "finding": "The imaging model outperformed the nonimaging model in all test sets (area under the receiver-operating characteristic curve, AUC P = .038) and performed similarly to a combined imaging/nonimaging model (P > .05).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38285679/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1093/neuonc/noag259"
+   },
+   "criterion_evidence": {
+    "C1": "2 original/meta-analysis papers + several reviews",
+    "C2": "Limited; multicentre AI study",
+    "C3": "Neuro-Oncology",
+    "C4": "Moderate",
+    "C5": "Multicentre; pooled analysis",
+    "C6": "Neuroradiology",
+    "C7": "KCL/Imperial Smart Medical Imaging CDT | URLs: KCL Imaging CDT page (search result) <https://www.kcl.ac.uk/study/postgraduate-research/areas/imaging-cdt>",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "Many Booth papers are reviews or non-oncology AI triage"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-kcl-goh-cancer-imaging",
+   "group_name": "Department of Cancer Imaging (Goh), King's College London",
+   "group_name_is_official": false,
+   "institution": "King's College London",
+   "faculty_department": "School of Biomedical Engineering & Imaging Sciences",
+   "research_centre": null,
+   "affiliated_hospitals": [
+    "Guy's and St Thomas' NHS Foundation Trust"
+   ],
+   "city": "London",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 51.4994,
+   "lon": -0.118,
+   "official_urls": [
+    {
+     "url": "https://www.kcl.ac.uk/people/vicky-goh",
+     "what_it_confirms": "Page fetched: Vicky Goh, King's College London",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Vicky Goh",
+     "role": "Profile page exists (role text not read)",
+     "profile_url": "https://www.kcl.ac.uk/people/vicky-goh",
+     "orcid": "0000-0002-2321-8091",
+     "affiliation_verified_by": "10.1148/radiol.241962"
+    }
+   ],
+   "modalities": [
+    "CT"
+   ],
+   "cancers": [
+    "lung (NSCLC)"
+   ],
+   "tasks": [
+    "independent testing of PD-L1 CT models",
+    "weakly supervised tumour segmentation"
+   ],
+   "methods": [
+    "weakly supervised segmentation",
+    "external testing of published models"
+   ],
+   "publications": [
+    {
+     "doi": "10.1148/radiol.241962",
+     "pmid": "41914868",
+     "title": "Independent Testing of Published CT Models for PD-L1 Status in Non-Small Cell Lung Cancer.",
+     "first_author": "O'Shea R",
+     "last_author": "Goh V",
+     "year": 2026,
+     "venue": "Radiology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "NSCLC",
+     "finding": "CT model discrimination of PD-L1 tumor proportion score (TPS) at clinical thresholds of at least 1% (TPS≥1%) and at least 50% (TPS≥50%) was tested in an external test set of patients with stage IIB-IIIB NSCLC from 35 institutions studied between February 2009 and October 2018 using area under the receiver operating characteristic curve (AUC) analysis.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41914868/"
+    },
+    {
+     "doi": "10.1186/s13244-023-01542-2",
+     "pmid": "37980637",
+     "title": "Weakly supervised segmentation models as explainable radiological classifiers for lung tumour detection on CT images.",
+     "first_author": "O'Shea R",
+     "last_author": "Goh V",
+     "year": 2023,
+     "venue": "Insights into imaging",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "lung cancer",
+     "finding": "Despite the absence of voxel-level labels in training, WSUnet's voxel-level predictions localised tumours precisely in both validation (precision: 0.77, 95% CI: [0.76-0.80]; dice: 0.43, 95% CI: [0.39-0.46]), and external testing (precision: 0.78, 95% CI: [0.76-0.81]; dice: 0.33, 95% CI: [0.32-0.35]).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37980637/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1148/radiol.241962"
+   },
+   "criterion_evidence": {
+    "C1": "2 original papers retrieved",
+    "C2": "WSUnet own model",
+    "C3": "Radiology, Insights Imaging",
+    "C4": "Moderate",
+    "C5": "External test of published models (35 institutions)",
+    "C6": "Radiology",
+    "C7": "KCL CDT",
+    "C8": "Multi-institution (35 institutions)"
+   },
+   "flags": [
+    "Cook papers retrieved are language-model text extraction from PET reports, excluded"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-manchester-astley-breast-density",
+   "group_name": "Astley group, mammographic density deep learning (PROCAS)",
+   "group_name_is_official": false,
+   "institution": "University of Manchester",
+   "faculty_department": "Division of Informatics, Imaging and Data Sciences / School of Health Sciences",
+   "research_centre": "NIHR Manchester Biomedical Research Centre",
+   "affiliated_hospitals": [
+    "Wythenshawe Hospital / Manchester University NHS FT (Pendiente de verificación)"
+   ],
+   "city": "Manchester",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 53.4668,
+   "lon": -2.2339,
+   "official_urls": [
+    {
+     "url": "https://research.manchester.ac.uk/en/persons/susan-astley-theodossiadis/",
+     "what_it_confirms": "Research Explorer profile (returned by search; direct fetch 403)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Susan M Astley",
+     "role": "Pendiente de verificación (profile fetch 403)",
+     "profile_url": "https://research.manchester.ac.uk/en/persons/susan-astley-theodossiadis/",
+     "orcid": "0000-0002-2989-2765",
+     "affiliation_verified_by": "10.1088/2057-1976/ae39e2"
+    }
+   ],
+   "modalities": [
+    "mammography (standard and low dose)"
+   ],
+   "cancers": [
+    "breast (risk)"
+   ],
+   "tasks": [
+    "density prediction as risk biomarker"
+   ],
+   "methods": [
+    "deep transfer learning",
+    "uncertainty estimation",
+    "ordinal vs classification heads"
+   ],
+   "publications": [
+    {
+     "doi": "10.1093/bjr/tqag090",
+     "pmid": "42049900",
+     "title": "Deep learning models to predict mammographic density jointly on standard dose and low dose images.",
+     "first_author": "Squires S",
+     "last_author": "Astley SM",
+     "year": 2026,
+     "venue": "The British journal of radiology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast (density/risk)",
+     "finding": "The root mean squared errors (RMSE) between model predictions and density scores on standard and simulated low dose images were 8.26 (8.16-8.36) and 8.27 (8.17-8.38) respectively.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42049900/"
+    },
+    {
+     "doi": "10.1088/2057-1976/ae39e2",
+     "pmid": "41554181",
+     "title": "Model uncertainty estimates for deep learning mammographic density prediction using ordinal and classification approaches.",
+     "first_author": "Squires S",
+     "last_author": "Astley SM",
+     "year": 2026,
+     "venue": "Biomedical physics & engineering express",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast (density/risk)",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41554181/"
+    },
+    {
+     "doi": "10.1088/2057-1976/ae029b",
+     "pmid": "40902628",
+     "title": "Mammographic density assessed using deep learning in women at high risk of developing breast cancer: the effect of weight change on density.",
+     "first_author": "Squires S",
+     "last_author": "Astley SM",
+     "year": 2025,
+     "venue": "Biomedical physics & engineering express",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast (density/risk)",
+     "finding": "We investigated an artificial intelligence-based density method, reporting density changes in 46 women enrolled in a weight-loss study in a family history breast cancer clinic, using a volumetric density method as a comparison.Methods:We analysed data from women who had weight recorded and mammograms taken at the start and end of the 12-month weight intervention study.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40902628/"
+    },
+    {
+     "doi": "10.1117/1.JMI.11.4.044506",
+     "pmid": "39114539",
+     "title": "Capability and reliability of deep learning models to make density predictions on low-dose mammograms.",
+     "first_author": "Squires S",
+     "last_author": "Astley SM",
+     "year": 2024,
+     "venue": "Journal of medical imaging (Bellingham, Wash.)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast (density/risk)",
+     "finding": "The correlation between density predictions on low- and standard-dose images of breasts with the largest breast area is 0.985 (0.949 to 0.995), whereas that with the smallest is 0.882 (0.697 to 0.961).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39114539/"
+    },
+    {
+     "doi": "10.1088/2057-1976/ad470b",
+     "pmid": "38701765",
+     "title": "Breast density prediction from low and standard dose mammograms using deep learning: effect of image resolution and model training approach on prediction quality.",
+     "first_author": "Squires S",
+     "last_author": "Astley SM",
+     "year": 2024,
+     "venue": "Biomedical physics & engineering express",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast (density/risk)",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38701765/"
+    },
+    {
+     "doi": "10.1088/2057-1976/accaea",
+     "pmid": "37023727",
+     "title": "The effect of variable labels on deep learning models trained to predict breast density.",
+     "first_author": "Squires S",
+     "last_author": "Astley SM",
+     "year": 2023,
+     "venue": "Biomedical physics & engineering express",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast (density/risk)",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37023727/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1093/bjr/tqag090"
+   },
+   "criterion_evidence": {
+    "C1": "6+ papers on a single line",
+    "C2": "Own DL models",
+    "C3": "Biomed Phys Eng Express, J Med Imaging, Br J Radiol",
+    "C4": "Moderate",
+    "C5": "PROCAS cohort >150,000 images",
+    "C6": "Clinical trial for risk in young women (per search summary)",
+    "C7": "Pendiente de verificación | URLs: CRUK Manchester Institute PhD programme <https://www.cruk.manchester.ac.uk/education/>",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "Density is a risk marker, not direct detection/diagnosis",
+    "Venues mainly mid-tier"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-manchester-mcwilliam-radiotherapy-imaging",
+   "group_name": "McWilliam group, image-based outcome modelling in radiotherapy",
+   "group_name_is_official": false,
+   "institution": "University of Manchester",
+   "faculty_department": "Division of Cancer Sciences",
+   "research_centre": null,
+   "affiliated_hospitals": [
+    "The Christie NHS Foundation Trust"
+   ],
+   "city": "Manchester",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 53.4276,
+   "lon": -2.228,
+   "official_urls": [],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Alan McWilliam",
+     "role": "Affiliation from papers only (Division of Cancer Sciences; Christie)",
+     "profile_url": null,
+     "orcid": "0000-0002-7344-2868",
+     "affiliation_verified_by": "10.1016/j.phro.2025.100882"
+    }
+   ],
+   "modalities": [
+    "CT",
+    "4DCT"
+   ],
+   "cancers": [
+    "prostate",
+    "lung"
+   ],
+   "tasks": [
+    "auto-segmentation body composition",
+    "radiomics stability"
+   ],
+   "methods": [
+    "deep learning auto-segmentation",
+    "radiomics"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.phro.2025.100882",
+     "pmid": "41476866",
+     "title": "Assessing body composition using auto-segmentations of muscle and subcutaneous adipose tissue in prostate cancer patients receiving magnetic resonance-guided radiotherapy.",
+     "first_author": "Rankin AG",
+     "last_author": "McWilliam A",
+     "year": 2025,
+     "venue": "Physics and imaging in radiation oncology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI (MR-guided radiotherapy)",
+     "cancer": "prostate",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41476866/"
+    },
+    {
+     "doi": "10.1002/acm2.70254",
+     "pmid": "41022673",
+     "title": "The suitability of radiomics extracted from 4DCT motion-compensated reconstruction.",
+     "first_author": "Sargeant CAH",
+     "last_author": "McWilliam A",
+     "year": 2025,
+     "venue": "Journal of applied clinical medical physics",
+     "type": "original",
+     "group_role": "last",
+     "modality": "4DCT",
+     "cancer": "not specified in title",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41022673/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1016/j.phro.2025.100882"
+   },
+   "criterion_evidence": {
+    "C1": "2 retained papers",
+    "C2": "Limited",
+    "C3": "Phys Imaging Radiat Oncol, J Appl Clin Med Phys",
+    "C4": "Low-moderate",
+    "C5": "Pendiente de verificación",
+    "C6": "Christie",
+    "C7": "Pendiente de verificación",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "Mostly radiotherapy toxicity modelling, not diagnostic imaging; borderline",
+    "No official page fetched"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-leeds-scarsbrook-radiology",
+   "group_name": "Scarsbrook group, cancer imaging, radiomics and PET (Leeds)",
+   "group_name_is_official": false,
+   "institution": "University of Leeds",
+   "faculty_department": "Leeds Institute of Medical Research, Division of Radiology, Anaesthesia and Surgery",
+   "research_centre": null,
+   "affiliated_hospitals": [
+    "Leeds Teaching Hospitals NHS Trust (St James's)"
+   ],
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 53.8071,
+   "lon": -1.5206,
+   "official_urls": [
+    {
+     "url": "https://medicinehealth.leeds.ac.uk/medicine/staff/3052/professor-andy-scarsbrook",
+     "what_it_confirms": "Page fetched: Professor Andy Scarsbrook, School of Medicine, Leeds",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Andrew Scarsbrook",
+     "role": "Professor of Radiology; Head of Division (per web-search summary)",
+     "profile_url": "https://medicinehealth.leeds.ac.uk/medicine/staff/3052/professor-andy-scarsbrook",
+     "orcid": "0000-0002-4243-032X",
+     "affiliation_verified_by": "10.1007/s00259-026-08154-0"
+    }
+   ],
+   "modalities": [
+    "MRI",
+    "PET/CT",
+    "CT"
+   ],
+   "cancers": [
+    "ovarian masses",
+    "prostate (PSMA PET)",
+    "brain metastases",
+    "head and neck"
+   ],
+   "tasks": [
+    "radiomics survival",
+    "AI-assisted diagnosis framework",
+    "bone metastasis probability"
+   ],
+   "methods": [
+    "radiomics",
+    "machine learning",
+    "AI-assisted frameworks"
+   ],
+   "publications": [
+    {
+     "doi": "10.1007/s00259-026-08154-0",
+     "pmid": "42678521",
+     "title": "Comparative analysis of PSMA-RADS Version 2.0 versus bone uptake metastatic probability (BUMP) score for characterising focal bone uptake on [18F]PSMA-1007 PET/CT in prostate cancer - a multicentre evaluation.",
+     "first_author": "Cairns J",
+     "last_author": "Scarsbrook A",
+     "year": 2026,
+     "venue": "European journal of nuclear medicine and molecular imaging",
+     "type": "original",
+     "group_role": "last",
+     "modality": "PSMA PET",
+     "cancer": "prostate",
+     "finding": "BUMP achieved an AUROC of 0.812 (95% CI: 0.636-0.931), the optimal threshold was 0.134 yielding an F1 score of 0.800.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42678521/"
+    },
+    {
+     "doi": "10.1007/s11547-025-02037-4",
+     "pmid": "40601075",
+     "title": "Combining MRI radiomics, hypoxia gene signature score and clinical variables for prediction of biochemical recurrence-free survival after radiotherapy in prostate cancer.",
+     "first_author": "Zhong J",
+     "last_author": "Scarsbrook A",
+     "year": 2025,
+     "venue": "La Radiologia medica",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "prostate",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40601075/"
+    },
+    {
+     "doi": "10.3390/jpm15020076",
+     "pmid": "39997351",
+     "title": "A Methodological Framework for AI-Assisted Diagnosis of Ovarian Masses Using CT and MR Imaging.",
+     "first_author": "Adusumilli P",
+     "last_author": "Scarsbrook AF",
+     "year": 2025,
+     "venue": "Journal of personalized medicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT/MRI",
+     "cancer": "ovarian masses",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39997351/"
+    },
+    {
+     "doi": "10.3390/curroncol31100474",
+     "pmid": "39451778",
+     "title": "Can Patient Characteristics and Pre-Treatment MRI Features Predict Survival After Stereotactic Ablative Radiotherapy (SABR) Treatment in Hepatocellular Carcinoma (HCC): Preliminary Assessment.",
+     "first_author": "Gravell R",
+     "last_author": "Scarsbrook A",
+     "year": 2024,
+     "venue": "Current oncology (Toronto, Ont.)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "hepatocellular carcinoma",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39451778/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1007/s00259-026-08154-0"
+   },
+   "criterion_evidence": {
+    "C1": "15 led papers (incl. reviews/non-AI)",
+    "C2": "Moderate",
+    "C3": "Eur J Nucl Med, Radiol Med",
+    "C4": "Moderate",
+    "C5": "Small cohorts in some (e.g. 41 patients)",
+    "C6": "Radiology clinical lead",
+    "C7": "UKRI CDT AI for Medical Diagnosis and Care (Leeds); Scarsbrook listed as supervisor | URLs: UKRI CDT in AI for Medical Diagnosis and Care, Leeds <https://ai-medical.leeds.ac.uk/>",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-leeds-npic-treanor",
+   "group_name": "Leeds pathology imaging (Treanor), National Pathology Imaging Co-operative",
+   "group_name_is_official": false,
+   "institution": "Leeds Teaching Hospitals NHS Trust / University of Leeds",
+   "faculty_department": "Department of Histopathology; NPIC",
+   "research_centre": "NPIC (consortium; counted under coordinating PI)",
+   "affiliated_hospitals": [
+    "Leeds Teaching Hospitals NHS Trust"
+   ],
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 53.8071,
+   "lon": -1.5206,
+   "official_urls": [
+    {
+     "url": "https://www.npic.ac.uk",
+     "what_it_confirms": "NPIC homepage fetched; names Treanor and Leeds",
+     "accessed": "2026-12-18"
+    },
+    {
+     "url": "https://npic.ac.uk/about/",
+     "what_it_confirms": "NPIC about page returned by search; Treanor as founder/director (search summary)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Darren Treanor",
+     "role": "NPIC programme director; Leeds consultant pathologist (per search summary; title varies across sources)",
+     "profile_url": "https://www.npic.ac.uk",
+     "orcid": "0000-0002-4579-484X",
+     "affiliation_verified_by": "10.1002/2056-4538.70075"
+    }
+   ],
+   "modalities": [
+    "digital pathology (H&E WSI)"
+   ],
+   "cancers": [
+    "melanoma",
+    "colorectal"
+   ],
+   "tasks": [
+    "melanoma segmentation, prognostic biomarkers",
+    "attention-guided sampling",
+    "human-AI interaction"
+   ],
+   "methods": [
+    "CNN segmentation",
+    "attention-guided sampling"
+   ],
+   "publications": [
+    {
+     "doi": "10.1002/2056-4538.70075",
+     "pmid": "41778962",
+     "title": "AI-derived prognostic biomarkers from melanoma whole slide image segmentation: an initial discovery and assessment.",
+     "first_author": "Clarke EL",
+     "last_author": "Treanor D",
+     "year": 2026,
+     "venue": "The journal of pathology. Clinical research",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "melanoma",
+     "finding": "Five objective histomorphological parameters of tumour size and shape that are independently associated with overall and melanoma-specific survival were created from the CNN: tumour area(log) (HR 1.48 CI 1.30-1.68, p < 0.001), tumour perimeter(log) (HR 1.86 CI 1.48-2.32, p < 0.001), major axis length(log) (HR 1.88 CI 1.42-2.48, p < 0.001), Nodularity Index(log) (HR 1.77 CI 1.28-2.43, p < 0.001) and digital Breslow thickness(log) (HR 2.04, CI 1.63-2.54, p < 0.001).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41778962/"
+    },
+    {
+     "doi": "10.5858/arpa.2024-0094-OA",
+     "pmid": "39663822",
+     "title": "The Development and Evaluation of a Convolutional Neural Network for Cutaneous Melanoma Detection in Whole Slide Images.",
+     "first_author": "Clarke EL",
+     "last_author": "Treanor D",
+     "year": 2025,
+     "venue": "Archives of pathology & laboratory medicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "cutaneous melanoma",
+     "finding": "The convolutional neural network located conventional cutaneous invasive melanoma tissue with an average per-pixel sensitivity and specificity of 97.59% and 99.86%, respectively, across the 5 test sets.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39663822/"
+    },
+    {
+     "doi": "10.1016/j.jpi.2022.100110",
+     "pmid": "36268074",
+     "title": "Attention-guided sampling for colorectal cancer analysis with digital pathology.",
+     "first_author": "Broad A",
+     "last_author": "Treanor D",
+     "year": 2022,
+     "venue": "Journal of pathology informatics",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "colorectal",
+     "finding": "Benchmarking tests informed the adoption of VGG19 as the main CNN architecture, with 79% classification accuracy.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36268074/"
+    },
+    {
+     "doi": "10.1111/his.14356",
+     "pmid": "33590577",
+     "title": "The human-in-the-loop: an evaluation of pathologists' interaction with artificial intelligence in clinical practice.",
+     "first_author": "Bodén ACS",
+     "last_author": "Treanor D",
+     "year": 2021,
+     "venue": "Histopathology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "colorectal/pathology workflow (verify)",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33590577/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1002/2056-4538.70075"
+   },
+   "criterion_evidence": {
+    "C1": "5 led papers",
+    "C2": "Own CNN models",
+    "C3": "Arch Pathol Lab Med, J Pathol Clin Res, J Pathol Inform",
+    "C4": "Moderate",
+    "C5": "Pendiente de verificación",
+    "C6": "Strong: NHS digital pathology network",
+    "C7": "Leeds AI CDT (generic) | URLs: UKRI CDT in AI for Medical Diagnosis and Care, Leeds <https://ai-medical.leeds.ac.uk/>",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "NPIC is a consortium; only one entry counted",
+    "Treanor also Guest Professor at Linköping (search summary); UK affiliation on 2026 paper (NPIC, Leeds)"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-leeds-orsi-gynae-pathology-ai",
+   "group_name": "Women's Health Research Group (Orsi), gynaecological digital pathology AI",
+   "group_name_is_official": true,
+   "institution": "University of Leeds",
+   "faculty_department": "Leeds Institute of Medical Research",
+   "research_centre": "Women's Health Research Group",
+   "affiliated_hospitals": [
+    "Leeds Teaching Hospitals NHS Trust"
+   ],
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 53.8067,
+   "lon": -1.555,
+   "official_urls": [
+    {
+     "url": "https://medicinehealth.leeds.ac.uk/medicine/staff/662/dr-nic-orsi",
+     "what_it_confirms": "Dr Nic Orsi staff page returned by search (not fetched); research interests digital pathology",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Nicolas M Orsi",
+     "role": "Dr; academic histopathologist (per search summary)",
+     "profile_url": "https://medicinehealth.leeds.ac.uk/medicine/staff/662/dr-nic-orsi",
+     "orcid": "0000-0003-0890-0399",
+     "affiliation_verified_by": "10.3390/cancers17111789"
+    }
+   ],
+   "modalities": [
+    "digital pathology (H&E WSI)"
+   ],
+   "cancers": [
+    "breast",
+    "ovarian",
+    "endometrial"
+   ],
+   "tasks": [
+    "molecular marker subtyping (ER/PR/HER2)",
+    "metastasis detection"
+   ],
+   "methods": [
+    "deep learning",
+    "multiple instance learning"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.clbc.2025.06.005",
+     "pmid": "40645910",
+     "title": "A Deep-Learning Solution Identifies HER2 Negative Cases and Provides ER and PR Results From H&E-Stained Breast Cancer Specimens: A Blind Validation Study.",
+     "first_author": "Walsh E",
+     "last_author": "Orsi NM",
+     "year": 2025,
+     "venue": "Clinical breast cancer",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "breast",
+     "finding": "Following blind validation, concordance for ER and PR status across the cohorts was 90%-93% and 86%-91%, respectively.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40645910/"
+    },
+    {
+     "doi": "10.3390/cancers17111789",
+     "pmid": "40507270",
+     "title": "Multiple Instance Learning for the Detection of Lymph Node and Omental Metastases in Carcinoma of the Ovaries, Fallopian Tubes and Peritoneum.",
+     "first_author": "Allen KE",
+     "last_author": "Orsi NM",
+     "year": 2025,
+     "venue": "Cancers",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "ovarian/gynae lymph node and omental metastases",
+     "finding": "Results: Ensembled classification from hold-out testing reached an AUROC of 0.998 (0.985-1.0) and a balanced accuracy of 100% (100.0-100.0%) in the lymph node set, and an AUROC of 0.963 (0.911-0.999) and a balanced accuracy of 98.0% (94.8-100.0%) in the omentum set.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40507270/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1016/j.clbc.2025.06.005"
+   },
+   "criterion_evidence": {
+    "C1": "2 original + reviews/protocol",
+    "C2": "Own and commercial-partner (4D Path) models",
+    "C3": "Clin Breast Cancer, Cancers",
+    "C4": "Moderate",
+    "C5": "Blind validation",
+    "C6": "4D Path validation, FDA Breakthrough designation (search summary)",
+    "C7": "Leeds AI CDT: Orsi supervises ovarian AI PhD (search summary) | URLs: UKRI CDT in AI for Medical Diagnosis and Care, Leeds <https://ai-medical.leeds.ac.uk/>",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "Industry-funded (4D Path) per search summary"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-oxford-verrill-pathology-ai",
+   "group_name": "Verrill Pathology Group, digital pathology and AI",
+   "group_name_is_official": true,
+   "institution": "University of Oxford",
+   "faculty_department": "Nuffield Department of Surgical Sciences",
+   "research_centre": "Oxford Centre for PathLAKE; CRUK Oxford Centre Digital Pathology Working Group",
+   "affiliated_hospitals": [
+    "Oxford University Hospitals NHS Foundation Trust (John Radcliffe)"
+   ],
+   "city": "Oxford",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 51.7634,
+   "lon": -1.2194,
+   "official_urls": [
+    {
+     "url": "https://www.nds.ox.ac.uk/team/clare-verrill",
+     "what_it_confirms": "Profile URL returned by search (fetch 403): Professor of Cellular Pathology and AI; leads Verrill Pathology Group",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Clare Verrill",
+     "role": "Professor of Cellular Pathology and Artificial Intelligence (per search summary)",
+     "profile_url": "https://www.nds.ox.ac.uk/team/clare-verrill",
+     "orcid": "0000-0002-4905-8233",
+     "affiliation_verified_by": "10.1038/s41746-026-02592-8"
+    }
+   ],
+   "modalities": [
+    "digital pathology (H&E, IHC)"
+   ],
+   "cancers": [
+    "prostate",
+    "multiple"
+   ],
+   "tasks": [
+    "AI-assisted prostate biopsy reporting",
+    "slide quality control",
+    "IHC request prediction"
+   ],
+   "methods": [
+    "commercial and in-house AI",
+    "quality-assessment CNN"
+   ],
+   "publications": [
+    {
+     "doi": "10.1038/s41746-026-02592-8",
+     "pmid": "42174106",
+     "title": "An evaluation of artificial intelligence assisted prostate biopsy reporting in the Articulate Pro study.",
+     "first_author": "Browning L",
+     "last_author": "Verrill C",
+     "year": 2026,
+     "venue": "NPJ digital medicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E biopsies",
+     "cancer": "prostate",
+     "finding": "Of 1613 cases, 1049 were reported with AI-assistance.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42174106/"
+    },
+    {
+     "doi": "10.3390/diagnostics14100990",
+     "pmid": "38786288",
+     "title": "Artificial Intelligence-Based Quality Assessment of Histopathology Whole-Slide Images within a Clinical Workflow: Assessment of 'PathProfiler' in a Diagnostic Pathology Setting.",
+     "first_author": "Browning L",
+     "last_author": "Verrill C",
+     "year": 2024,
+     "venue": "Diagnostics (Basel, Switzerland)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "prostate biopsies",
+     "finding": "PathProfiler was developed and trained on prostate tissue and, of the prostate biopsy WSI, representing 46% of the WSI analysed, 4.5% were flagged as potentially being of suboptimal quality for diagnosis.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38786288/"
+    },
+    {
+     "doi": "10.3390/diagnostics13132144",
+     "pmid": "37443538",
+     "title": "Department Wide Validation in Digital Pathology-Experience from an Academic Teaching Hospital Using the UK Royal College of Pathologists' Guidance.",
+     "first_author": "Kelleher M",
+     "last_author": "Verrill C",
+     "year": 2023,
+     "venue": "Diagnostics (Basel, Switzerland)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "multiple specialities",
+     "finding": "twenty histopathologists completed Stage 1 of the validation process and subsequently completed Stage 2 validation, prospectively reporting a total of 3777 cases covering eight specialities.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37443538/"
+    },
+    {
+     "doi": "10.1038/s41379-021-00826-6",
+     "pmid": "34017063",
+     "title": "Artificial intelligence for advance requesting of immunohistochemistry in diagnostically uncertain prostate biopsies.",
+     "first_author": "Chatrian A",
+     "last_author": "Verrill C",
+     "year": 2021,
+     "venue": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E / IHC",
+     "cancer": "prostate",
+     "finding": "The tool attained 99% accuracy and 0.99 Area Under the Curve (AUC) on the test data.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34017063/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1038/s41746-026-02592-8"
+   },
+   "criterion_evidence": {
+    "C1": "9 led papers (several non-AI/reviews)",
+    "C2": "Mix of in-house tools and third-party evaluation",
+    "C3": "npj Digit Med, Mod Pathol",
+    "C4": "Moderate",
+    "C5": "Multi-trust NHS evaluation (>1000 biopsies per Oxford news via search)",
+    "C6": "Very strong: NHS deployment, Articulate Pro",
+    "C7": "Oxford CDT in Healthcare Data Science (generic) | URLs: Oxford EPSRC CDT in Healthcare Data Science <https://www.ox.ac.uk/admissions/graduate/courses/cdt-healthcare-data-science>",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "PathLAKE is a consortium; Oxford centre only"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-oxford-rittscher-computational-pathology",
+   "group_name": "Rittscher group, Big Data Institute / IBME",
+   "group_name_is_official": false,
+   "institution": "University of Oxford",
+   "faculty_department": "Institute of Biomedical Engineering (Dept of Engineering Science) and Nuffield Department of Medicine",
+   "research_centre": "Big Data Institute",
+   "affiliated_hospitals": [],
+   "city": "Oxford",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 51.7548,
+   "lon": -1.2544,
+   "official_urls": [
+    {
+     "url": "https://ibme.ox.ac.uk/person/jens-rittscher/",
+     "what_it_confirms": "Page fetched: Jens Rittscher, IBME",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Jens Rittscher",
+     "role": "Professor of Engineering Science; group based in BDI (per search summary)",
+     "profile_url": "https://ibme.ox.ac.uk/person/jens-rittscher/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1016/j.media.2024.103437"
+    }
+   ],
+   "modalities": [
+    "digital pathology (WSI, multiplex)",
+    "endoscopy"
+   ],
+   "cancers": [
+    "colorectal / gastro-oesophageal (endoscopy)",
+    "pan-cancer morpho-molecular"
+   ],
+   "tasks": [
+    "morpho-molecular subtyping",
+    "slide quality",
+    "endoscopy artefact/disease detection"
+   ],
+   "methods": [
+    "multiple instance learning",
+    "self-interactive learning",
+    "graph neural networks"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.media.2024.103437",
+     "pmid": "39798526",
+     "title": "Self-interactive learning: Fusion and evolution of multi-scale histomorphology features for molecular traits prediction in computational pathology.",
+     "first_author": "Hu Y",
+     "last_author": "Rittscher J",
+     "year": 2025,
+     "venue": "Medical image analysis",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "pan-cancer",
+     "finding": "Extensive evaluation results show that Inter-MIL is a robust framework for cancer morpho-molecular subtyping with superior performance compared to several recently proposed methods, in small dataset scenarios where the number of available training slides is less than 100.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39798526/"
+    },
+    {
+     "doi": "10.1038/s41598-022-08351-5",
+     "pmid": "35322056",
+     "title": "Automated quality assessment of large digitised histology cohorts by artificial intelligence.",
+     "first_author": "Haghighat M",
+     "last_author": "Rittscher J",
+     "year": 2022,
+     "venue": "Scientific reports",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "not specified in title (verify)",
+     "finding": "Our model, designated as PathProfiler, indicates comparable predicted usability of images from the cohorts assessed (86-90% of WSIs predicted to be usable), and perhaps more significantly is able to predict WSIs that could benefit from an intervention such as re-scanning or re-staining for quality improvement.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35322056/"
+    },
+    {
+     "doi": "10.1109/EMBC48229.2022.9871251",
+     "pmid": "36085678",
+     "title": "A Graph Based Neural Network Approach to Immune Profiling of Multiplexed Tissue Samples.",
+     "first_author": "Martin NG",
+     "last_author": "Rittscher J",
+     "year": 2022,
+     "venue": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "multiplexed tissue imaging",
+     "cancer": "not specified in title",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36085678/"
+    },
+    {
+     "doi": "10.1016/j.media.2021.102002",
+     "pmid": "33657508",
+     "title": "Deep learning for detection and segmentation of artefact and disease instances in gastrointestinal endoscopy.",
+     "first_author": "Ali S",
+     "last_author": "Rittscher J",
+     "year": 2021,
+     "venue": "Medical image analysis",
+     "type": "original",
+     "group_role": "last",
+     "modality": "gastrointestinal endoscopy",
+     "cancer": "oesophageal / GI disease",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33657508/"
+    },
+    {
+     "doi": "10.1016/j.media.2020.101900",
+     "pmid": "33246229",
+     "title": "A deep learning framework for quality assessment and restoration in video endoscopy.",
+     "first_author": "Ali S",
+     "last_author": "Rittscher J",
+     "year": 2021,
+     "venue": "Medical image analysis",
+     "type": "original",
+     "group_role": "last",
+     "modality": "video endoscopy",
+     "cancer": "GI (quality assessment)",
+     "finding": "The detector yields the highest mean average precision (mAP) of 45.7 and 34.7, respectively for 25% and 50% IoU thresholds, and the lowest computational time of 88 ms allowing for near real-time processing.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33246229/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1016/j.media.2024.103437"
+   },
+   "criterion_evidence": {
+    "C1": "5-7 led papers",
+    "C2": "Own models",
+    "C3": "Med Image Anal x3, Sci Rep, EMBC",
+    "C4": "MIL, GNN",
+    "C5": "Pendiente de verificación",
+    "C6": "Hospital collaborators",
+    "C7": "Oxford Healthcare Data Science CDT (Rittscher co-director per search summary; may be outdated) | URLs: Oxford EPSRC CDT in Healthcare Data Science <https://www.ox.ac.uk/admissions/graduate/courses/cdt-healthcare-data-science>",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "33246229/33657508 are endoscopy artefact/disease detection; oncology specificity limited",
+    "36030620 (ureteroscopy) excluded as not cancer"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-sheffield-khurram-neopath",
+   "group_name": "NEOPATH Research Group, AI in oral and head and neck pathology",
+   "group_name_is_official": true,
+   "institution": "University of Sheffield",
+   "faculty_department": "School of Clinical Dentistry",
+   "research_centre": null,
+   "affiliated_hospitals": [
+    "Sheffield Teaching Hospitals NHS Foundation Trust"
+   ],
+   "city": "Sheffield",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 53.3811,
+   "lon": -1.4881,
+   "official_urls": [
+    {
+     "url": "https://sheffield.ac.uk/dentalschool/our-people/academic-staff/ali-khurram",
+     "what_it_confirms": "Page fetched: Professor Ali Khurram; Dean, Professor of Pathology (per search summary), leads NEOPATH",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Syed Ali Khurram",
+     "role": "Dean of School of Clinical Dentistry; Professor of Pathology (search summary)",
+     "profile_url": "https://sheffield.ac.uk/dentalschool/our-people/academic-staff/ali-khurram",
+     "orcid": "0000-0002-0378-9380",
+     "affiliation_verified_by": "10.1016/j.isci.2026.118165"
+    }
+   ],
+   "modalities": [
+    "digital pathology (H&E)"
+   ],
+   "cancers": [
+    "oral epithelial dysplasia / oral cancer",
+    "salivary gland tumours",
+    "head and neck"
+   ],
+   "tasks": [
+    "malignant transformation",
+    "grading",
+    "multimodal analysis"
+   ],
+   "methods": [
+    "deep learning foundation features (UNI)",
+    "multimodal integration"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.isci.2026.118165",
+     "pmid": "43041844",
+     "title": "When artificial intelligence falls short: Multimodal analysis improves head and neck lymphoma classification.",
+     "first_author": "de Souza LL",
+     "last_author": "Khurram SA",
+     "year": 2026,
+     "venue": "iScience",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E + clinical (multimodal)",
+     "cancer": "head and neck",
+     "finding": "The UNI-based model showed limited generalization (accuracy of 0.66, F1 score of 0.65, and Area Under the Receiver Operating Characteristic curve (AUROC) of 0.66), whereas multimodal integration substantially improved internal performance (accuracy of 0.91, F1 score of 0.91, and AUROC of 0.87) and maintained performance across two external cohorts (accuracy of 0.84 and 0.79 and AUROC of 0.84 and 0.80).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43041844/"
+    },
+    {
+     "doi": "10.1038/s41598-025-15249-5",
+     "pmid": "40783435",
+     "title": "Exploring the feasibility of AI-based analysis of histopathological variability in salivary gland tumours.",
+     "first_author": "Alsanie I",
+     "last_author": "Khurram SA",
+     "year": 2025,
+     "venue": "Scientific reports",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E",
+     "cancer": "salivary gland tumours",
+     "finding": "External validation on an independent cohort demonstrated good accuracy, with an F1 score of 0.87 for both the benign vs. malignant and grading classifiers.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40783435/"
+    },
+    {
+     "doi": "10.1038/s41416-023-02438-0",
+     "pmid": "37758836",
+     "title": "Development and validation of a multivariable model for prediction of malignant transformation and recurrence of oral epithelial dysplasia.",
+     "first_author": "Mahmood H",
+     "last_author": "Khurram SA",
+     "year": 2023,
+     "venue": "British journal of cancer",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E (AI-derived features + clinical)",
+     "cancer": "oral epithelial dysplasia",
+     "finding": "The developed model demonstrated superior predictive potential for malignant transformation (AUROC 0.77) and OED recurrence (AUROC 0.74) as compared with conventional WHO grading (AUROC 0.68 and 0.71, respectively).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37758836/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1016/j.isci.2026.118165"
+   },
+   "criterion_evidence": {
+    "C1": "3 led original papers",
+    "C2": "Own/with Warwick TIA",
+    "C3": "Br J Cancer, Sci Rep, iScience",
+    "C4": "Moderate",
+    "C5": "External validation (40783435 F1 0.87)",
+    "C6": "Clinical pathology; Dean role",
+    "C7": "Pendiente de verificación",
+    "C8": "COST action position paper (review) suggests European links"
+   },
+   "flags": [
+    "Close collaboration with Warwick TIA (shared papers); keep independent only if PIs/projects differ"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-st-andrews-digital-pathology",
+   "group_name": "St Andrews computational pathology (Harrison, Harris-Birtill)",
+   "group_name_is_official": false,
+   "institution": "University of St Andrews",
+   "faculty_department": "School of Medicine; School of Computer Science",
+   "research_centre": null,
+   "affiliated_hospitals": [
+    "NHS Fife / NHS Tayside (Pendiente de verificación)"
+   ],
+   "city": "St Andrews",
+   "country": "United Kingdom",
+   "nation": "Scotland",
+   "lat": 56.3417,
+   "lon": -2.7957,
+   "official_urls": [
+    {
+     "url": "https://research-portal.st-andrews.ac.uk/en/publications/leveraging-foundation-models-for-enhanced-detection-of-colorectal/",
+     "what_it_confirms": "St Andrews research portal item (search result): MIUA 2024 paper by Myles, Um, Harrison, Harris-Birtill",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "David J Harrison",
+     "role": "School of Medicine, University of St Andrews (last author on 2025-2026 papers)",
+     "profile_url": "https://research-portal.st-andrews.ac.uk/en/publications/leveraging-foundation-models-for-enhanced-detection-of-colorectal/",
+     "orcid": "0000-0001-9041-9988",
+     "affiliation_verified_by": "10.1093/gigascience/giaf086"
+    },
+    {
+     "name": "David Harris-Birtill",
+     "role": "School of Computer Science, University of St Andrews (last author 2022-2024)",
+     "profile_url": "https://research-portal.st-andrews.ac.uk/en/publications/generative-deep-learning-in-digital-pathology-workflows/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1371/journal.pdig.0000381"
+    }
+   ],
+   "modalities": [
+    "digital pathology (H&E, multiplex IF)",
+    "mammography"
+   ],
+   "cancers": [
+    "colorectal",
+    "endometrial",
+    "cervical",
+    "breast"
+   ],
+   "tasks": [
+    "malignancy detection",
+    "datasets for benchmarking",
+    "biomarker prediction"
+   ],
+   "methods": [
+    "weakly supervised learning",
+    "foundation-model features",
+    "deep learning classification"
+   ],
+   "publications": [
+    {
+     "doi": "10.1093/gigascience/giaf147",
+     "pmid": "41348968",
+     "title": "Endometrial whole-slide images dataset for detection of malignancy in endometrial biopsies.",
+     "first_author": "Mohammadi M",
+     "last_author": "Harrison DJ",
+     "year": 2025,
+     "venue": "GigaScience",
+     "type": "dataset",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "endometrial",
+     "finding": "We introduce a newly constructed, large-scale dataset of endometrial biopsy specimens, comprising 2,909 whole-slide images in iSyntax format, each accompanied by a corresponding annotation file in JSON format.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41348968/"
+    },
+    {
+     "doi": "10.1093/gigascience/giaf086",
+     "pmid": "41128428",
+     "title": "SurGen: 1020 H&E-stained whole-slide images with survival and genetic markers.",
+     "first_author": "Myles C",
+     "last_author": "Harrison DJ",
+     "year": 2025,
+     "venue": "GigaScience",
+     "type": "dataset",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "colorectal",
+     "finding": "We present SurGen, a dataset comprising 1,020 H&E-stained whole-slide images (WSIs) from 843 colorectal cancer cases.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41128428/"
+    },
+    {
+     "doi": "10.1371/journal.pdig.0000381",
+     "pmid": "38648217",
+     "title": "Automated reporting of cervical biopsies using artificial intelligence.",
+     "first_author": "Mohammadi M",
+     "last_author": "Harris-Birtill D",
+     "year": 2024,
+     "venue": "PLOS digital health",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "cervical",
+     "finding": "On the independent test set of 811 WSIs, we achieved 93.4% malignant sensitivity for classifying slides.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38648217/"
+    },
+    {
+     "doi": "10.1371/journal.pone.0280841",
+     "pmid": "37235566",
+     "title": "A divide and conquer approach to maximise deep learning mammography classification accuracies.",
+     "first_author": "Jaamour A",
+     "last_author": "Harris-Birtill D",
+     "year": 2023,
+     "venue": "PloS one",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "Multiple techniques are found to provide accuracy gains relative to a general baseline (VGG19 model using uncropped 512 × 512 pixels input images with a dropout rate of 0.2 and a learning rate of 1 × 10-3) on the Curated Breast Imaging Subset of DDSM (CBIS-DDSM) dataset.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37235566/"
+    },
+    {
+     "doi": "10.1371/journal.pone.0282577",
+     "pmid": "36888621",
+     "title": "Detection of malignancy in whole slide images of endometrial cancer biopsies using artificial intelligence.",
+     "first_author": "Fell C",
+     "last_author": "Harris-Birtill D",
+     "year": 2023,
+     "venue": "PloS one",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "endometrial",
+     "finding": "The final model was able to accurately classify 90% of all slides correctly and 97% of slides in the malignant class; this accuracy is good enough to allow prioritisation of pathologists' workload.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36888621/"
+    },
+    {
+     "doi": "10.3390/cancers14235957",
+     "pmid": "36497439",
+     "title": "Lymphocyte Classification from Hoechst Stained Slides with Deep Learning.",
+     "first_author": "Cooper J",
+     "last_author": "Harrison DJ",
+     "year": 2022,
+     "venue": "Cancers",
+     "type": "original",
+     "group_role": "last",
+     "modality": "Hoechst-stained fluorescence slides",
+     "cancer": "not specified in title",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36497439/"
+    },
+    {
+     "doi": "10.1177/15353702221126560",
+     "pmid": "36281799",
+     "title": "Weakly supervised learning and interpretability for endometrial whole slide image diagnosis.",
+     "first_author": "Mohammadi M",
+     "last_author": "Harris-Birtill D",
+     "year": 2022,
+     "venue": "Experimental biology and medicine (Maywood, N.J.)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "endometrial",
+     "finding": "In this work, we apply a weakly supervised learning algorithm to a real-world dataset of this type for the first time, with over 85% validation accuracy and over 87% test accuracy.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36281799/"
+    },
+    {
+     "doi": "10.3390/cancers14215387",
+     "pmid": "36358805",
+     "title": "Use of High-Plex Data Reveals Novel Insights into the Tumour Microenvironment of Clear Cell Renal Cell Carcinoma.",
+     "first_author": "De Filippis R",
+     "last_author": "Harrison DJ",
+     "year": 2022,
+     "venue": "Cancers",
+     "type": "original",
+     "group_role": "last",
+     "modality": "high-plex tissue imaging",
+     "cancer": "clear cell renal cell carcinoma",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36358805/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1093/gigascience/giaf147"
+   },
+   "criterion_evidence": {
+    "C1": "6+ group-led papers",
+    "C2": "Own models plus datasets",
+    "C3": "GigaScience, PLOS Digit Health, PLoS One, Cancers",
+    "C4": "Public datasets (SurGen: 1,020 WSIs)",
+    "C5": "Independent test sets (811 WSIs cervical)",
+    "C6": "NHS pathology collaboration",
+    "C7": "Pendiente de verificación",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "Caie is separate (2 papers 2021), not counted",
+    "dataset papers marked type dataset"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-edinburgh-nailon-radiomics",
+   "group_name": "Radiotherapy Physics, Radiomics and Cancer Informatics Group (Nailon)",
+   "group_name_is_official": true,
+   "institution": "NHS Lothian / University of Edinburgh (visiting)",
+   "faculty_department": "Department of Oncology Physics, Edinburgh Cancer Centre",
+   "research_centre": "Edinburgh Cancer Research Centre",
+   "affiliated_hospitals": [
+    "Western General Hospital, Edinburgh Cancer Centre"
+   ],
+   "city": "Edinburgh",
+   "country": "United Kingdom",
+   "nation": "Scotland",
+   "lat": 55.962,
+   "lon": -3.234,
+   "official_urls": [
+    {
+     "url": "https://www.oncphys.ed.ac.uk/public_html/WordPress/people/",
+     "what_it_confirms": "Page fetched: Department of Oncology Physics people page names Nailon",
+     "accessed": "2026-12-18"
+    },
+    {
+     "url": "https://www.research.ed.ac.uk/en/persons/bill-nailon-2/",
+     "what_it_confirms": "Research Explorer profile returned by search (fetch 403)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "William H Nailon",
+     "role": "Clinical scientist and Professor, Dept of Oncology Physics; project lead of the Radiotherapy Physics, Radiomics and Cancer Informatics Group (search summary)",
+     "profile_url": "https://www.oncphys.ed.ac.uk/public_html/WordPress/people/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1016/j.phro.2025.100850"
+    }
+   ],
+   "modalities": [
+    "CT/CBCT image-guidance scans"
+   ],
+   "cancers": [
+    "prostate",
+    "head and neck"
+   ],
+   "tasks": [
+    "toxicity prediction from radiomics",
+    "adaptive re-planning timing"
+   ],
+   "methods": [
+    "radiomics",
+    "machine learning"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.phro.2025.100850",
+     "pmid": "41141224",
+     "title": "Identifying the optimal time point for adaptive re-planning in prostate cancer radiotherapy to minimise rectal toxicity using normal tissue imaging biomarkers.",
+     "first_author": "Yang Z",
+     "last_author": "Nailon WH",
+     "year": 2025,
+     "venue": "Physics and imaging in radiation oncology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT/CBCT radiomics",
+     "cancer": "prostate / head and neck",
+     "finding": "In both groups, week 1 provided the highest standalone predictive performance (test AUC = 0.766 for 74 Gy; 0.734 for 60 Gy).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41141224/"
+    },
+    {
+     "doi": "10.1016/j.radonc.2023.109593",
+     "pmid": "36870609",
+     "title": "Machine-learning with region-level radiomic and dosimetric features for predicting radiotherapy-induced rectal toxicities in prostate cancer patients.",
+     "first_author": "Yang Z",
+     "last_author": "Nailon WH",
+     "year": 2023,
+     "venue": "Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT/CBCT radiomics",
+     "cancer": "prostate / head and neck",
+     "finding": "The test set area under the curve (AUC) values were 0.549, 0.741 and 0.669 for proctitis, haemorrhage and GI toxicity prediction using radiomic combined with dosimetric features.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36870609/"
+    },
+    {
+     "doi": "10.1080/0284186X.2023.2179895",
+     "pmid": "36802351",
+     "title": "Sub-regional analysis of the parotid glands: model development for predicting late xerostomia with radiomics features in head and neck cancer patients.",
+     "first_author": "Berger T",
+     "last_author": "Nailon WH",
+     "year": 2023,
+     "venue": "Acta oncologica (Stockholm, Sweden)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT/CBCT radiomics",
+     "cancer": "prostate / head and neck",
+     "finding": "Models combining dose to the parotid and xerostomia scores at baseline yielded an AUCtest of 0.63 and 0.61 for xerostomia prediction at 6 and 12 months after radiotherapy while models based on radiomics features extracted from the whole parotid yielded a maximum AUCtest of 0.67 and 0.75, respectively.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36802351/"
+    },
+    {
+     "doi": "10.1016/j.phro.2022.12.001",
+     "pmid": "36660107",
+     "title": "Assessing the generalisability of radiomics features previously identified as predictive of radiation-induced sticky saliva and xerostomia.",
+     "first_author": "Berger T",
+     "last_author": "Nailon WH",
+     "year": 2023,
+     "venue": "Physics and imaging in radiation oncology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT/CBCT radiomics",
+     "cancer": "prostate / head and neck",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36660107/"
+    },
+    {
+     "doi": "10.1016/j.phro.2022.10.004",
+     "pmid": "36386445",
+     "title": "Predicting radiotherapy-induced xerostomia in head and neck cancer patients using day-to-day kinetics of radiomics features.",
+     "first_author": "Berger T",
+     "last_author": "Nailon WH",
+     "year": 2022,
+     "venue": "Physics and imaging in radiation oncology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT/CBCT radiomics",
+     "cancer": "prostate / head and neck",
+     "finding": "The selected models using radiomics-based features extracted at or before mid-treatment outperformed the dose-based models with an AUCtrain/AUCtest of 0.70/0.69, 0.76/0.74, 0.86/0.86 at 6, 12 and 24 months, respectively.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36386445/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1016/j.phro.2025.100850"
+   },
+   "criterion_evidence": {
+    "C1": "6 led papers 2022-2026",
+    "C2": "Own ML models",
+    "C3": "Radiother Oncol, Acta Oncol, Phys Imaging Radiat Oncol",
+    "C4": "Moderate",
+    "C5": "Test sets, AUCs modest (e.g. 0.549-0.741)",
+    "C6": "Clinical department",
+    "C7": "Department page lists contact for PhD opportunities (search summary); Edinburgh UKRI CDT Biomedical AI exists | URLs: UKRI CDT in Biomedical AI, Edinburgh <https://web.inf.ed.ac.uk/cdt/biomedical-ai>",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "Task is toxicity prediction after radiotherapy, not detection/diagnosis; borderline fit",
+    "Affiliation primarily NHS Lothian"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-dundee-nabi-imaging",
+   "group_name": "Nabi group, Division of Imaging Science and Technology, radiomics",
+   "group_name_is_official": false,
+   "institution": "University of Dundee",
+   "faculty_department": "School of Medicine, Division of Imaging Sciences and Technology",
+   "research_centre": "Centre for Medical Engineering and Technology",
+   "affiliated_hospitals": [
+    "NHS Tayside / Ninewells Hospital"
+   ],
+   "city": "Dundee",
+   "country": "United Kingdom",
+   "nation": "Scotland",
+   "lat": 56.4574,
+   "lon": -2.9823,
+   "official_urls": [
+    {
+     "url": "https://www.dundee.ac.uk/people/ghulam-nabi",
+     "what_it_confirms": "Staff page returned by search (fetch 403): Clinical Professor, Head of Division",
+     "accessed": "2026-12-18"
+    },
+    {
+     "url": "https://www.dundee.ac.uk/medicine/research/imaging",
+     "what_it_confirms": "Division of Imaging Science and Technology page returned by search (fetch 403)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Ghulam Nabi",
+     "role": "Clinical Professor; Head of Division (search summary)",
+     "profile_url": "https://www.dundee.ac.uk/people/ghulam-nabi",
+     "orcid": "0000-0001-9406-5195",
+     "affiliation_verified_by": "10.3390/diagnostics16071099"
+    }
+   ],
+   "modalities": [
+    "CT",
+    "MRI",
+    "CT urogram"
+   ],
+   "cancers": [
+    "renal",
+    "upper tract urothelial",
+    "prostate"
+   ],
+   "tasks": [
+    "grade/stage prediction (virtual biopsy)",
+    "survival",
+    "radiogenomics"
+   ],
+   "methods": [
+    "radiomics + machine learning"
+   ],
+   "publications": [
+    {
+     "doi": "10.3390/diagnostics16071099",
+     "pmid": "41975810",
+     "title": "Peritumoral Fat Radiomics for Dual Prediction of TNM Stage and Histological Grade in Clear Cell Renal Cell Carcinoma: Discovery of Target-Specific Optimal Imaging Distances.",
+     "first_author": "Al Mopti A",
+     "last_author": "Nabi G",
+     "year": 2026,
+     "venue": "Diagnostics (Basel, Switzerland)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT (verify)",
+     "cancer": "clear cell renal cell carcinoma",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41975810/"
+    },
+    {
+     "doi": "10.3390/cancers17071220",
+     "pmid": "40227801",
+     "title": "Evaluating the Predictive Capability of Radiomics Features of Perirenal Fat in Enhanced CT Images for Staging and Grading of UTUC Tumours Using Machine Learning.",
+     "first_author": "Al Mopti A",
+     "last_author": "Nabi G",
+     "year": 2025,
+     "venue": "Cancers",
+     "type": "original",
+     "group_role": "last",
+     "modality": "enhanced CT",
+     "cancer": "upper tract urothelial carcinoma",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40227801/"
+    },
+    {
+     "doi": "10.3390/cancers16223772",
+     "pmid": "39594727",
+     "title": "Perirenal Fat CT Radiomics-Based Survival Model for Upper Tract Urothelial Carcinoma: Integrating Texture Features with Clinical Predictors.",
+     "first_author": "Al Mopti A",
+     "last_author": "Nabi G",
+     "year": 2024,
+     "venue": "Cancers",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "upper tract urothelial",
+     "finding": "Results: The combined model demonstrated superior performance (C-index: 0.784, 95% CI: 0.707-0.861) compared to the radiomics (0.759, 95% CI: 0.678-0.840) and clinical (0.653, 95% CI: 0.547-0.759) models.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39594727/"
+    },
+    {
+     "doi": "10.3390/cancers16183119",
+     "pmid": "39335090",
+     "title": "Radiomics-Based Computed Tomography Urogram Approach for the Prediction of Survival and Recurrence in Upper Urinary Tract Urothelial Carcinoma.",
+     "first_author": "Alqahtani A",
+     "last_author": "Nabi G",
+     "year": 2024,
+     "venue": "Cancers",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT urogram",
+     "cancer": "upper tract urothelial",
+     "finding": "The combined model achieved a superior predictive accuracy (C-index: 0.73) and higher recurrence prediction (C-index: 0.84).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39335090/"
+    },
+    {
+     "doi": "10.1097/JS9.0000000000001483",
+     "pmid": "38704622",
+     "title": "Radiomics-based machine learning approach for the prediction of grade and stage in upper urinary tract urothelial carcinoma: a step towards virtual biopsy.",
+     "first_author": "Alqahtani A",
+     "last_author": "Nabi G",
+     "year": 2024,
+     "venue": "International journal of surgery (London, England)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT urogram",
+     "cancer": "upper tract urothelial",
+     "finding": "The multilayer panel showed 84% sensitivity and 93% specificity while predicting UTUC grades.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38704622/"
+    },
+    {
+     "doi": "10.3390/ijms25105379",
+     "pmid": "38791417",
+     "title": "Radiogenomics Map-Based Molecular and Imaging Phenotypical Characterization in Localised Prostate Cancer Using Pre-Biopsy Biparametric MR Imaging.",
+     "first_author": "Ogbonnaya CN",
+     "last_author": "Nabi G",
+     "year": 2024,
+     "venue": "International journal of molecular sciences",
+     "type": "original",
+     "group_role": "last",
+     "modality": "biparametric MRI",
+     "cancer": "prostate",
+     "finding": "Incorporating radiomics and genomics into a prediction model significantly improved the prediction of prostate cancer grade (clinically significant prostate cancer), yielding an AUC of 0.95.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38791417/"
+    },
+    {
+     "doi": "10.3390/cancers16081454",
+     "pmid": "38672536",
+     "title": "Radiomics Machine Learning Analysis of Clear Cell Renal Cell Carcinoma for Tumour Grade Prediction Based on Intra-Tumoural Sub-Region Heterogeneity.",
+     "first_author": "Alhussaini AJ",
+     "last_author": "Nabi G",
+     "year": 2024,
+     "venue": "Cancers",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "clear cell renal cell carcinoma",
+     "finding": "For cohort 1, the 50% tumour core and 25% tumour periphery exhibited the best performance, with an average AUC of 77.9% and 78.6%, respectively.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38672536/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.3390/diagnostics16071099"
+   },
+   "criterion_evidence": {
+    "C1": "11 led papers 2024-2026",
+    "C2": "Own radiomics ML models",
+    "C3": "Mostly MDPI (Cancers, IJMS, Diagnostics) plus Int J Surg",
+    "C4": "Radiomics of perirenal fat; radiogenomics",
+    "C5": "Cohort 1/cohort 2 validation reported",
+    "C6": "Surgeon-led, NHS Tayside",
+    "C7": "Pendiente de verificación",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "Venues mostly MDPI",
+    "Small cohorts in places"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-glasgow-le-quesne-lung-pathology-ai",
+   "group_name": "Le Quesne group, lung and mesothelioma pathology AI",
+   "group_name_is_official": false,
+   "institution": "University of Glasgow",
+   "faculty_department": "School of Cancer Sciences",
+   "research_centre": "CRUK Scotland Institute",
+   "affiliated_hospitals": [
+    "NHS Greater Glasgow and Clyde (Pendiente de verificación)"
+   ],
+   "city": "Glasgow",
+   "country": "United Kingdom",
+   "nation": "Scotland",
+   "lat": 55.904,
+   "lon": -4.317,
+   "official_urls": [
+    {
+     "url": "https://www.gla.ac.uk/schools/cancersciences/staff/johnlequesne/",
+     "what_it_confirms": "Page fetched: Professor John Le Quesne, School of Cancer Sciences",
+     "accessed": "2026-12-18"
+    },
+    {
+     "url": "https://www.gla.ac.uk/postgraduate/research/cancer/",
+     "what_it_confirms": "Glasgow cancer postgraduate research page (fetched)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "John Le Quesne",
+     "role": "Professor in Molecular Pathology (search summary of staff page)",
+     "profile_url": "https://www.gla.ac.uk/schools/cancersciences/staff/johnlequesne/",
+     "orcid": "0000-0003-3552-7446",
+     "affiliation_verified_by": "10.1038/s41467-025-63846-9"
+    }
+   ],
+   "modalities": [
+    "digital pathology (H&E, multiplex IF)"
+   ],
+   "cancers": [
+    "mesothelioma",
+    "lung adenocarcinoma"
+   ],
+   "tasks": [
+    "self-supervised histomorphological atlas",
+    "cell phenotyping"
+   ],
+   "methods": [
+    "self-supervised learning",
+    "pixel classifier"
+   ],
+   "publications": [
+    {
+     "doi": "10.1038/s41467-025-63846-9",
+     "pmid": "41057342",
+     "title": "A histomorphological atlas of resected mesothelioma discovered by self-supervised learning from 3446 whole-slide images.",
+     "first_author": "Seyedshahi F",
+     "last_author": "Le Quesne J",
+     "year": 2025,
+     "venue": "Nature communications",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "mesothelioma",
+     "finding": "These patterns generate highly interpretable predictions, achieving state-of-the-art performance with 0.65 concordance index (c-index) for outcomes and 88% AUC in subtyping.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41057342/"
+    },
+    {
+     "doi": "10.1371/journal.pone.0317865",
+     "pmid": "41335594",
+     "title": "PixlMap: A generalisable pixel classifier for cellular phenotyping in multiplex immunofluorescence images.",
+     "first_author": "Baird RL",
+     "last_author": "Le Quesne J",
+     "year": 2025,
+     "venue": "PloS one",
+     "type": "original",
+     "group_role": "last",
+     "modality": "multiplex immunofluorescence",
+     "cancer": "(cell phenotyping; cancer to verify)",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41335594/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1038/s41467-025-63846-9"
+   },
+   "criterion_evidence": {
+    "C1": "2 original + reviews",
+    "C2": "Self-supervised models",
+    "C3": "Nat Commun, PLoS One",
+    "C4": "High (SSL atlas, 3,446 WSIs)",
+    "C5": "Pendiente de verificación",
+    "C6": "Pathologist-led",
+    "C7": "Glasgow cancer PhD page; project on AI spatial analysis of lung cancer slides co-supervised (search summary) | URLs: Glasgow cancer PGR opportunities <https://www.gla.ac.uk/postgraduate/research/cancer/>",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "Related Glasgow AI PIs (e.g. Yuan K) not examined"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-aberdeen-breast-screening-ai",
+   "group_name": "Aberdeen breast screening AI evaluation and PET radiomics (Staff, de Vries, Lip; Nath, Philip)",
+   "group_name_is_official": false,
+   "institution": "University of Aberdeen",
+   "faculty_department": "Aberdeen Centre for Health Data Science; Institute of Applied Health Sciences",
+   "research_centre": null,
+   "affiliated_hospitals": [
+    "NHS Grampian"
+   ],
+   "city": "Aberdeen",
+   "country": "United Kingdom",
+   "nation": "Scotland",
+   "lat": 57.165,
+   "lon": -2.101,
+   "official_urls": [
+    {
+     "url": "https://www.abdn.ac.uk/people/r.staff",
+     "what_it_confirms": "Page fetched: Dr Roger Staff, University of Aberdeen",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Roger Staff",
+     "role": "Head of imaging physics NHS Grampian; University profile (search summary)",
+     "profile_url": "https://www.abdn.ac.uk/people/r.staff",
+     "orcid": null,
+     "affiliation_verified_by": "10.1148/ryai.220146"
+    },
+    {
+     "name": "Catherine F de Vries",
+     "role": "First author; 2026 paper affiliation lists Glasgow Lab for Data Science & AI (possible move)",
+     "profile_url": "10.1038/s43018-026-01126-1",
+     "orcid": "0000-0002-9616-4231",
+     "affiliation_verified_by": "10.1038/s43018-026-01126-1"
+    },
+    {
+     "name": "Mintu Nath",
+     "role": "Last author, Institute of Applied Health Sciences",
+     "profile_url": "10.3390/cancers16122195",
+     "orcid": "0000-0002-0753-0464",
+     "affiliation_verified_by": "10.3390/cancers16122195"
+    }
+   ],
+   "modalities": [
+    "mammography",
+    "PET"
+   ],
+   "cancers": [
+    "breast",
+    "(PET radiomics: cancer to verify)"
+   ],
+   "tasks": [
+    "AI evaluation in screening",
+    "prognostic radiomic models"
+   ],
+   "methods": [
+    "third-party AI algorithm evaluation",
+    "radiomics survival models"
+   ],
+   "publications": [
+    {
+     "doi": "10.1038/s43018-026-01126-1",
+     "pmid": "41807817",
+     "title": "Prospective evaluation of artificial intelligence integration into breast cancer screening in multiple workflow settings: the GEMINI study.",
+     "first_author": "de Vries CF",
+     "last_author": "Anderson LA",
+     "year": 2026,
+     "venue": "Nature cancer",
+     "type": "original",
+     "group_role": "first",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "Other workflow variations significantly improved all measured metrics (superiority in cancer detection rate, recall rate, positive predictive value (PPV), sensitivity and specificity) with up to 36% workload savings.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41807817/"
+    },
+    {
+     "doi": "10.3390/cancers16122195",
+     "pmid": "38927901",
+     "title": "Development and Validation of Prognostic Models Using Radiomic Features from Pre-Treatment Positron Emission Tomography (PET) Images in Head and Neck Squamous Cell Carcinoma (HNSCC) Patients.",
+     "first_author": "Philip MM",
+     "last_author": "Nath M",
+     "year": 2024,
+     "venue": "Cancers",
+     "type": "original",
+     "group_role": "last",
+     "modality": "PET",
+     "cancer": "head and neck squamous cell carcinoma",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38927901/"
+    },
+    {
+     "doi": "10.1088/1361-6560/ad37ea",
+     "pmid": "38530298",
+     "title": "Comparison of semi-automatic and manual segmentation methods for tumor delineation on head and neck squamous cell carcinoma (HNSCC) positron emission tomography (PET) images.",
+     "first_author": "Philip MM",
+     "last_author": "Nath M",
+     "year": 2024,
+     "venue": "Physics in medicine and biology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "PET",
+     "cancer": "head and neck squamous cell carcinoma",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38530298/"
+    },
+    {
+     "doi": "10.1148/ryai.220146",
+     "pmid": "37293340",
+     "title": "Impact of Different Mammography Systems on Artificial Intelligence Performance in Breast Cancer Screening.",
+     "first_author": "de Vries CF",
+     "last_author": "iCAIRD Radiology Collaboration",
+     "year": 2023,
+     "venue": "Radiology. Artificial intelligence",
+     "type": "original",
+     "group_role": "first",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "Using software-specific thresholds, the AI algorithm would have recalled 277 of 303 (91.4%) screen-detected cancers and 47 of 138 (34.1%) interval cancers.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37293340/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1038/s43018-026-01126-1"
+   },
+   "criterion_evidence": {
+    "C1": "4 papers",
+    "C2": "Mostly evaluation of commercial AI (Mia)",
+    "C3": "Nat Cancer 2026, Radiology AI, Cancers",
+    "C4": "Low-moderate",
+    "C5": "Prospective evaluation (41807817), ~220,000 mammograms study per Aberdeen news",
+    "C6": "Strong clinical NHS Grampian",
+    "C7": "Aberdeen PGR general page | URLs: Aberdeen postgraduate research <https://www.abdn.ac.uk/study/postgraduate-research/>",
+    "C8": "iCAIRD collaboration (collective author)"
+   },
+   "flags": [
+    "Two sub-themes combined for lack of separate PIs",
+    "de Vries affiliation shift: verify",
+    "Primarily evaluation of vendor AI"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-cardiff-spezi-radiomics",
+   "group_name": "Life Imaging and Data Analytics team (Spezi), Cardiff",
+   "group_name_is_official": false,
+   "institution": "Cardiff University",
+   "faculty_department": "School of Engineering",
+   "research_centre": "Medical Engineering Research Group",
+   "affiliated_hospitals": [
+    "Velindre Cancer Centre"
+   ],
+   "city": "Cardiff",
+   "country": "United Kingdom",
+   "nation": "Wales",
+   "lat": 51.4868,
+   "lon": -3.179,
+   "official_urls": [
+    {
+     "url": "https://www.cardiff.ac.uk/people/view/364473-spezi-emiliano",
+     "what_it_confirms": "Page fetched (200); name not in static HTML. Search summary: Professor of Healthcare Engineering, leads Life Imaging and Data Analytics team",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Emiliano Spezi",
+     "role": "Professor of Healthcare Engineering (search summary)",
+     "profile_url": "https://www.cardiff.ac.uk/people/view/364473-spezi-emiliano",
+     "orcid": "0000-0002-1452-8813",
+     "affiliation_verified_by": "10.3390/cancers18121888"
+    }
+   ],
+   "modalities": [
+    "MRI",
+    "PET"
+   ],
+   "cancers": [
+    "glioblastoma",
+    "oropharyngeal"
+   ],
+   "tasks": [
+    "radiomic survival models",
+    "feature selection",
+    "radiomic stability"
+   ],
+   "methods": [
+    "interpretable machine learning",
+    "swarm-intelligence feature selection"
+   ],
+   "publications": [
+    {
+     "doi": "10.3390/cancers18121888",
+     "pmid": "42352423",
+     "title": "A Novel Swarm Intelligence-Driven Feature Selection for Interpretable Machine Learning in Multiparametric MRI-Based GBM Overall Survival Analysis.",
+     "first_author": "Duman A",
+     "last_author": "Spezi E",
+     "year": 2026,
+     "venue": "Cancers",
+     "type": "original",
+     "group_role": "last",
+     "modality": "multiparametric MRI",
+     "cancer": "glioblastoma",
+     "finding": "The model's performance in the holdout test dataset was evaluated by a C-index of 0.71 (95% CI: 0.63-0.80), exhibiting statistically significant risk stratification (p = 3 × 10-4).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42352423/"
+    },
+    {
+     "doi": "10.3390/cancers16193351",
+     "pmid": "39409970",
+     "title": "Reproducible and Interpretable Machine Learning-Based Radiomic Analysis for Overall Survival Prediction in Glioblastoma Multiforme.",
+     "first_author": "Duman A",
+     "last_author": "Spezi E",
+     "year": 2024,
+     "venue": "Cancers",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "glioblastoma",
+     "finding": "Furthermore, the trained model exhibited the highest iAUC at 11 months (0.81) in the literature.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39409970/"
+    },
+    {
+     "doi": "10.3390/cancers15235620",
+     "pmid": "38067324",
+     "title": "RFS+: A Clinically Adaptable and Computationally Efficient Strategy for Enhanced Brain Tumor Segmentation.",
+     "first_author": "Duman A",
+     "last_author": "Spezi E",
+     "year": 2023,
+     "venue": "Cancers",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "glioblastoma",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38067324/"
+    },
+    {
+     "doi": "10.3389/fnume.2023.1078536",
+     "pmid": "39380957",
+     "title": "A heterogeneous phantom study for investigating the stability of PET images radiomic features with varying reconstruction settings.",
+     "first_author": "Alsyed E",
+     "last_author": "Spezi E",
+     "year": 2023,
+     "venue": "Frontiers in nuclear medicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "PET phantom",
+     "cancer": "(phantom, radiomic stability)",
+     "finding": "Forty three out of seventy eight radiomic features were found to be stable (COV ≤ 5%) against all reconstruction settings.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39380957/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.3390/cancers18121888"
+   },
+   "criterion_evidence": {
+    "C1": "5 led papers",
+    "C2": "Own pipelines (RFS+)",
+    "C3": "Cancers (MDPI), Front Nucl Med",
+    "C4": "Moderate",
+    "C5": "Reproducibility emphasis; C-index 0.71 (95% CI 0.63-0.80) in 42352423",
+    "C6": "Velindre honorary",
+    "C7": "UKRI AIMLAC CDT (Welsh universities) - generic | URLs: UKRI AIMLAC CDT (Cardiff page; returned by search) <https://cardiff.ac.uk/study/postgraduate/funding/research-councils/ukri-cdt-in-artificial-intelligence,-machine-learning-and-advanced-computing-aimlac>",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "Venues mostly MDPI",
+    "Only Welsh candidate with sufficient output found; Swansea and Bangor searched, nothing eligible"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-qub-precision-medicine-centre-pmc",
+   "group_name": "Precision Medicine Centre of Excellence (digital pathology and AI)",
+   "group_name_is_official": true,
+   "institution": "Queen's University Belfast",
+   "faculty_department": "Patrick G Johnston Centre for Cancer Research",
+   "research_centre": "Precision Medicine Centre of Excellence (PMC)",
+   "affiliated_hospitals": [
+    "Belfast Health and Social Care Trust (Pendiente de verificación)"
+   ],
+   "city": "Belfast",
+   "country": "United Kingdom",
+   "nation": "Northern Ireland",
+   "lat": 54.5843,
+   "lon": -5.934,
+   "official_urls": [
+    {
+     "url": "https://www.qub.ac.uk/research-centres/PMC/PMCStaff/",
+     "what_it_confirms": "PMC staff page returned by search (fetch 403)",
+     "accessed": "2026-12-18"
+    },
+    {
+     "url": "https://www.qub.ac.uk/research-centres/PMC/TissueHybridizationandDigitalPathology/",
+     "what_it_confirms": "PMC Tissue Hybridization and Digital Pathology page (search; fetch 403): Salto-Tellez lead",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Manuel Salto-Tellez",
+     "role": "Chair of Molecular Pathology QUB; director PMC (search summary). Also ICR/Royal Marsden Integrated Pathology (dual affiliation)",
+     "profile_url": "https://www.qub.ac.uk/News/find-an-expert/ProfessorManuelSaltoTellez.html",
+     "orcid": "0000-0001-8586-282X",
+     "affiliation_verified_by": "10.1038/s41598-025-28365-z"
+    },
+    {
+     "name": "Perry Maxwell",
+     "role": "Last author on 2021-2022 ICOS AI papers, PMC",
+     "profile_url": "10.3390/cancers14163910",
+     "orcid": null,
+     "affiliation_verified_by": "10.3390/cancers14163910"
+    }
+   ],
+   "modalities": [
+    "digital pathology (IHC, H&E)"
+   ],
+   "cancers": [
+    "lung",
+    "colorectal",
+    "multiple (13 solid tumours for CD3)"
+   ],
+   "tasks": [
+    "PD-L1 TPS quantification",
+    "T-cell quantification",
+    "ICOS segmentation"
+   ],
+   "methods": [
+    "deep learning segmentation/quantification",
+    "validation pre-regulatory"
+   ],
+   "publications": [
+    {
+     "doi": "10.1038/s41598-025-28365-z",
+     "pmid": "41315839",
+     "title": "AI driven pre-regulatory validation of PD-L1 analysis in lung cancer.",
+     "first_author": "Makhlouf Y",
+     "last_author": "Salto-Tellez M",
+     "year": 2025,
+     "venue": "Scientific reports",
+     "type": "original",
+     "group_role": "last",
+     "modality": "IHC",
+     "cancer": "lung (PD-L1)",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41315839/"
+    },
+    {
+     "doi": "10.1016/j.csbj.2023.11.048",
+     "pmid": "38146436",
+     "title": "True-T - Improving T-cell response quantification with holistic artificial intelligence based prediction in immunohistochemistry images.",
+     "first_author": "Makhlouf Y",
+     "last_author": "Salto-Tellez M",
+     "year": 2024,
+     "venue": "Computational and structural biotechnology journal",
+     "type": "original",
+     "group_role": "last",
+     "modality": "IHC",
+     "cancer": "multiple solid tumours (CD3)",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38146436/"
+    },
+    {
+     "doi": "10.3390/cancers14163910",
+     "pmid": "36010903",
+     "title": "ICOSeg: Real-Time ICOS Protein Expression Segmentation from Immunohistochemistry Slides Using a Lightweight Conv-Transformer Network.",
+     "first_author": "Singh VK",
+     "last_author": "Maxwell P",
+     "year": 2022,
+     "venue": "Cancers",
+     "type": "original",
+     "group_role": "last",
+     "modality": "IHC",
+     "cancer": "colorectal (ICOS)",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36010903/"
+    },
+    {
+     "doi": "10.3390/cancers13153825",
+     "pmid": "34359723",
+     "title": "A Means of Assessing Deep Learning-Based Detection of ICOS Protein Expression in Colon Cancer.",
+     "first_author": "Sarker MMK",
+     "last_author": "Maxwell P",
+     "year": 2021,
+     "venue": "Cancers",
+     "type": "original",
+     "group_role": "last",
+     "modality": "IHC",
+     "cancer": "colorectal (ICOS)",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34359723/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1038/s41598-025-28365-z"
+   },
+   "criterion_evidence": {
+    "C1": "4 original + reviews (QuPath impact, translation)",
+    "C2": "Own tools",
+    "C3": "Sci Rep, CSBJ, Cancers, Diagnostics (mid-tier)",
+    "C4": "Moderate; QuPath heritage (Bankhead/Edinburgh, Belfast Digital Pathology programme per search)",
+    "C5": "Validation papers; 13-tumour generalisation",
+    "C6": "Strong: PMC clinical diagnostics, PathLAKE partner",
+    "C7": "QUB Patrick G Johnston Centre studentships page | URLs: QUB cancer centre studentships (search result) <https://www.qub.ac.uk/schools/mdbs/Study/PostgraduateResearch/CurrentOpportunities/PatrickGJohnstonCentreforCancerResearch>",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "Salto-Tellez holds also ICR/Royal Marsden post: verify primary affiliation",
+    "PathLAKE consortium not counted",
+    "Most Northern Ireland output found; Ulster University searched, nothing eligible"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-ucl-giganti-prostate-mri-ai",
+   "group_name": "UCL prostate MRI and AI evaluation (Giganti, Division of Surgery and Interventional Science)",
+   "group_name_is_official": false,
+   "institution": "University College London",
+   "faculty_department": "Division of Surgery & Interventional Science; Department of Radiology",
+   "research_centre": "UCL Centre for Medical Imaging",
+   "affiliated_hospitals": [
+    "University College London Hospitals"
+   ],
+   "city": "London",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 51.5246,
+   "lon": -0.134,
+   "official_urls": [
+    {
+     "url": "https://discovery.ucl.ac.uk/view/people/FGIGA51.html",
+     "what_it_confirms": "UCL Discovery listing for Giganti returned by search (not fetched)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Francesco Giganti",
+     "role": "Associate Professor of Radiology UCL (per UCL short-course page via search summary)",
+     "profile_url": "https://discovery.ucl.ac.uk/view/people/FGIGA51.html",
+     "orcid": "0000-0001-5218-6431",
+     "affiliation_verified_by": "10.1007/s00330-026-12888-8"
+    }
+   ],
+   "modalities": [
+    "prostate mpMRI"
+   ],
+   "cancers": [
+    "prostate"
+   ],
+   "tasks": [
+    "AI cancer detection validation",
+    "AI risk classification vs PI-RADS"
+   ],
+   "methods": [
+    "evaluation of AI software (external multicentre validation)"
+   ],
+   "publications": [
+    {
+     "doi": "10.1007/s00330-026-12888-8",
+     "pmid": "42800842",
+     "title": "Multicentre evaluation of artificial intelligence risk classification for detection of clinically significant prostate cancer on biparametric MRI.",
+     "first_author": "Guenzel K",
+     "last_author": "Giganti F",
+     "year": 2026,
+     "venue": "European radiology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "prostate MRI",
+     "cancer": "prostate",
+     "finding": "AI sensitivity was non-inferior to PI-RADS at the patient level (97.6% vs 92.6%; p < 0.001) but not at the lesion level (78.8% vs 88.8%; p = 0.98).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42800842/"
+    },
+    {
+     "doi": "10.1007/s00330-024-11323-0",
+     "pmid": "40016318",
+     "title": "AI-powered prostate cancer detection: a multi-centre, multi-scanner validation study.",
+     "first_author": "Giganti F",
+     "last_author": "Sala E",
+     "year": 2025,
+     "venue": "European radiology",
+     "type": "original",
+     "group_role": "first",
+     "modality": "prostate MRI",
+     "cancer": "prostate",
+     "finding": "Evaluated per patient, Pi was non-inferior to radiologists (considering a 10% performance difference as acceptable), with an area under the curve (AUC) of 0.91 vs. 0.95.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40016318/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1007/s00330-026-12888-8"
+   },
+   "criterion_evidence": {
+    "C1": "9 led papers (incl. non-AI/reviews)",
+    "C2": "Evaluation of third-party AI",
+    "C3": "Eur Radiol",
+    "C4": "Low-moderate",
+    "C5": "Multicentre multi-scanner validation",
+    "C6": "Strong clinical",
+    "C7": "UCL i4health CDT (generic) | URLs: UCL i4health CDT <https://www.ucl.ac.uk/i4health/>",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "Evaluation of AI products, not methods development"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-ucl-verdict-mri-hawkes",
+   "group_name": "VERDICT-MRI microstructure imaging and deep learning (Panagiotaki, Alexander)",
+   "group_name_is_official": false,
+   "institution": "University College London",
+   "faculty_department": "UCL Hawkes Institute / Centre for Medical Image Computing",
+   "research_centre": "UCL Hawkes Institute",
+   "affiliated_hospitals": [
+    "UCLH"
+   ],
+   "city": "London",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 51.5246,
+   "lon": -0.134,
+   "official_urls": [
+    {
+     "url": "https://www.ucl.ac.uk/engineering/case-studies/2025/nov/new-way-using-mri-data-could-reduce-invasive-prostate-cancer-biopsies-half",
+     "what_it_confirms": "UCL news on VERDICT-MRI (search result, not fetched)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Eleftheria Panagiotaki",
+     "role": "Last author on 2026 npj Imaging paper, UCL Hawkes Institute",
+     "profile_url": "10.1038/s44303-025-00135-6",
+     "orcid": null,
+     "affiliation_verified_by": "10.1038/s44303-025-00135-6"
+    }
+   ],
+   "modalities": [
+    "diffusion MRI (VERDICT)"
+   ],
+   "cancers": [
+    "renal tumours",
+    "prostate"
+   ],
+   "tasks": [
+    "tumour subtyping",
+    "lesion characterisation"
+   ],
+   "methods": [
+    "deep learning fitting of VERDICT"
+   ],
+   "publications": [
+    {
+     "doi": "10.1038/s44303-025-00135-6",
+     "pmid": "41495369",
+     "title": "Dual deep learning approach for non-invasive renal tumour subtyping with VERDICT-MRI.",
+     "first_author": "Sen S",
+     "last_author": "Panagiotaki E",
+     "year": 2026,
+     "venue": "Npj imaging",
+     "type": "original",
+     "group_role": "last",
+     "modality": "diffusion MRI (VERDICT)",
+     "cancer": "renal tumours",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41495369/"
+    },
+    {
+     "doi": "10.3390/diagnostics12071631",
+     "pmid": "35885536",
+     "title": "Differentiating False Positive Lesions from Clinically Significant Cancer and Normal Prostate Tissue Using VERDICT MRI and Other Diffusion Models.",
+     "first_author": "Sen S",
+     "last_author": "Panagiotaki E",
+     "year": 2022,
+     "venue": "Diagnostics (Basel, Switzerland)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "VERDICT MRI",
+     "cancer": "prostate",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35885536/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1038/s44303-025-00135-6"
+   },
+   "criterion_evidence": {
+    "C1": "2 papers retrieved",
+    "C2": "Own DL+biophysical models",
+    "C3": "npj Imaging, Diagnostics",
+    "C4": "Moderate-high",
+    "C5": "Small cohorts (14 patients renal)",
+    "C6": "Trials at UCLH; multicentre study (search)",
+    "C7": "UCL i4health CDT | URLs: UCL i4health CDT <https://www.ucl.ac.uk/i4health/>",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "Small cohorts"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-ucl-endoscopy-lovat-stoyanov",
+   "group_name": "UCL Hawkes Institute / Surgery & Interventional Science GI endoscopy AI team (Lovat, Stoyanov, Haidry)",
+   "group_name_is_official": false,
+   "institution": "University College London and UCLH",
+   "faculty_department": "Surgery & Interventional Science; UCL Hawkes Institute",
+   "research_centre": "UCL Hawkes Institute",
+   "affiliated_hospitals": [
+    "UCLH"
+   ],
+   "city": "London",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 51.5242,
+   "lon": -0.133,
+   "official_urls": [
+    {
+     "url": "https://www.ucl.ac.uk/engineering/case-studies/2026/jan/odin-visions-ai-powered-endoscopy-looks-drive-new-era-early-cancer-detection",
+     "what_it_confirms": "Reused from europe.json (accessed 2026-12-11 by earlier work): UCL spin-out Odin Vision; Stoyanov named",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Laurence B Lovat",
+     "role": "Reused from europe.json; not re-verified here",
+     "profile_url": "https://www.ucl.ac.uk/hawkes-institute",
+     "orcid": null,
+     "affiliation_verified_by": "10.1016/j.gie.2022.11.020"
+    },
+    {
+     "name": "Danail Stoyanov",
+     "role": "Reused from europe.json; not re-verified here",
+     "profile_url": "https://www.ucl.ac.uk/hawkes-institute",
+     "orcid": null,
+     "affiliation_verified_by": "10.1016/j.media.2022.102625"
+    }
+   ],
+   "modalities": [
+    "endoscopy (white-light, i-scan, IPCL)"
+   ],
+   "cancers": [
+    "Barrett's oesophagus",
+    "oesophageal squamous",
+    "colorectal polyps"
+   ],
+   "tasks": [
+    "detection",
+    "characterisation",
+    "polyp video detection"
+   ],
+   "methods": [
+    "CNN",
+    "hybrid 2D/3D CNN"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.gie.2022.11.020",
+     "pmid": "36460087",
+     "title": "Computer-aided characterization of early cancer in Barrett's esophagus on i-scan magnification imaging: a multicenter international study.",
+     "first_author": "Hussein M",
+     "last_author": "Haidry R",
+     "year": 2023,
+     "venue": "Gastrointestinal endoscopy",
+     "type": "original",
+     "group_role": "last",
+     "modality": "endoscopy (i-scan)",
+     "cancer": "Barrett's",
+     "finding": "On 350 high-quality still images, the network achieved a sensitivity of 94%, specificity of 86%, and area under the receiver operator curve (AUROC) of 96%.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36460087/"
+    },
+    {
+     "doi": "10.1111/den.14500",
+     "pmid": "36527309",
+     "title": "Polyp characterization using deep learning and a publicly accessible polyp video database.",
+     "first_author": "Kader R",
+     "last_author": "Lovat LB",
+     "year": 2023,
+     "venue": "Digestive endoscopy : official journal of the Japan Gastroenterological Endoscopy Society",
+     "type": "original",
+     "group_role": "last",
+     "modality": "colonoscopy video",
+     "cancer": "colorectal polyps",
+     "finding": "Sensitivity for diminutive polyps was 89.9% and 87.5%; specificity 90.5% and 88.2%.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36527309/"
+    },
+    {
+     "doi": "10.1016/j.media.2022.102625",
+     "pmid": "36209637",
+     "title": "Polyp detection on video colonoscopy using a hybrid 2D/3D CNN.",
+     "first_author": "González-Bueno Puyal J",
+     "last_author": "Stoyanov D",
+     "year": 2022,
+     "venue": "Medical image analysis",
+     "type": "original",
+     "group_role": "last",
+     "modality": "colonoscopy video",
+     "cancer": "colorectal polyps",
+     "finding": "The proposed architecture is validated on videos from 46 patients and on the publicly available SUN polyp database.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36209637/"
+    },
+    {
+     "doi": "10.1002/ueg2.12233",
+     "pmid": "35521666",
+     "title": "A new artificial intelligence system successfully detects and localises early neoplasia in Barrett's esophagus by using convolutional neural networks.",
+     "first_author": "Hussein M",
+     "last_author": "Haidry R",
+     "year": 2022,
+     "venue": "United European gastroenterology journal",
+     "type": "original",
+     "group_role": "last",
+     "modality": "endoscopy",
+     "cancer": "Barrett's",
+     "finding": "The indirectly supervised CNN achieved a per image sensitivity in the test set of 91%, specificity 79%, area under receiver operator curve of 93% to detect dysplasia.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35521666/"
+    },
+    {
+     "doi": "10.1016/j.gie.2021.01.043",
+     "pmid": "33549586",
+     "title": "A clinically interpretable convolutional neural network for the real-time prediction of early squamous cell cancer of the esophagus: comparing diagnostic performance with a panel of expert European and Asian endoscopists.",
+     "first_author": "Everson MA",
+     "last_author": "Haidry RJ",
+     "year": 2021,
+     "venue": "Gastrointestinal endoscopy",
+     "type": "original",
+     "group_role": "last",
+     "modality": "endoscopy (IPCL)",
+     "cancer": "oesophageal squamous",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33549586/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": false,
+    "evidence": null
+   },
+   "criterion_evidence": {
+    "C1": "Reused entry (europe.json); 5 papers here",
+    "C2": "Own CNNs, spin-out Odin Vision",
+    "C3": "Gastrointest Endosc, Med Image Anal, UEG J, Dig Endosc",
+    "C4": "Hybrid 2D/3D CNN",
+    "C5": "Multicentre in 36460087; small test sets elsewhere",
+    "C6": "Strong (UCLH, Olympus acquisition per UCL)",
+    "C7": "UCL i4health CDT | URLs: UCL i4health CDT <https://www.ucl.ac.uk/i4health/>",
+    "C8": "Multicentre international (36460087)"
+   },
+   "flags": [
+    "Entry duplicated from europe.json (eu-ucl): count once across regions",
+    "Region assignment: UK, to avoid double counting in Europe",
+    "No 2024+ AI-imaging paper among the listed publications (PI may have later non-AI or unlisted work); recent activity not demonstrated here"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-warwick-uhcw-capsule-endoscopy",
+   "group_name": "Colon capsule endoscopy AI (Arasaradnam, Lei; CESCAIL)",
+   "group_name_is_official": false,
+   "institution": "University of Warwick / University Hospitals Coventry and Warwickshire",
+   "faculty_department": "Warwick Medical School; Institute of Precision Diagnostics and Translational Medicine",
+   "research_centre": null,
+   "affiliated_hospitals": [
+    "UHCW NHS Trust"
+   ],
+   "city": "Coventry",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 52.429,
+   "lon": -1.493,
+   "official_urls": [
+    {
+     "url": "https://warwick.ac.uk/fac/sci/med/staff/arasaradnam/",
+     "what_it_confirms": "Page fetched: WMS Staff Profile, Ramesh Arasaradnam",
+     "accessed": "2026-12-18"
+    },
+    {
+     "url": "https://www.uhcw.nhs.uk/news/uhcw-nhs-trust-launches-the-cescail-project/",
+     "what_it_confirms": "CESCAIL project news (search result)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Ramesh P Arasaradnam",
+     "role": "Consultant gastroenterologist UHCW; Warwick Medical School (search summary)",
+     "profile_url": "https://warwick.ac.uk/fac/sci/med/staff/arasaradnam/",
+     "orcid": "0000-0002-2231-3062",
+     "affiliation_verified_by": "10.1016/j.landig.2026.101091"
+    },
+    {
+     "name": "Ivan I Lei",
+     "role": "Warwick Medical School thesis 2025; first author of Lancet Digit Health 2026",
+     "profile_url": "10.1016/j.landig.2026.101091",
+     "orcid": "0000-0001-8574-2000",
+     "affiliation_verified_by": "10.1016/j.landig.2026.101091"
+    }
+   ],
+   "modalities": [
+    "colon capsule endoscopy"
+   ],
+   "cancers": [
+    "colorectal (polyps, cancer)"
+   ],
+   "tasks": [
+    "AI-assisted reading",
+    "bowel preparation scoring"
+   ],
+   "methods": [
+    "computer-aided detection (third-party AI)"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.landig.2026.101091",
+     "pmid": "43167147",
+     "title": "Diagnostic accuracy of computer-aided detection-assisted reading versus clinician reading for polyp detection in colon capsule endoscopy (CESCAIL): a multicentre, paired, non-inferiority diagnostic accuracy study.",
+     "first_author": "Lei II",
+     "last_author": "CESCAIL study group",
+     "year": 2026,
+     "venue": "The Lancet. Digital health",
+     "type": "original",
+     "group_role": "first",
+     "modality": "colon capsule endoscopy",
+     "cancer": "colorectal",
+     "finding": "Diagnostic accuracy for identifying patients requiring colonoscopy versus no follow-up was 0·91 (95% CI 0·89-0·93) for standard reading and 0·96 (0·95-0·98) for AI-assisted reading.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43167147/"
+    },
+    {
+     "doi": "10.3390/cancers17172840",
+     "pmid": "40940936",
+     "title": "Inter- and Intraobserver Variability in Bowel Preparation Scoring for Colon Capsule Endoscopy: Impact of AI-Assisted Assessment Feasibility Study.",
+     "first_author": "Lei II",
+     "last_author": "Arasaradnam RP",
+     "year": 2025,
+     "venue": "Cancers",
+     "type": "original",
+     "group_role": "last",
+     "modality": "colon capsule endoscopy",
+     "cancer": "colorectal",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40940936/"
+    },
+    {
+     "doi": "10.1111/codi.16575",
+     "pmid": "37272471",
+     "title": "Study of capsule endoscopy delivery at scale through enhanced artificial intelligence-enabled analysis (the CESCAIL study).",
+     "first_author": "Lei II",
+     "last_author": "Arasaradnam RP",
+     "year": 2023,
+     "venue": "Colorectal disease : the official journal of the Association of Coloproctology of Great Britain and Ireland",
+     "type": "original",
+     "group_role": "last",
+     "modality": "colon capsule endoscopy",
+     "cancer": "colorectal",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37272471/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1016/j.landig.2026.101091"
+   },
+   "criterion_evidence": {
+    "C1": "3 papers",
+    "C2": "Mostly evaluation of AI from Barcelona partner",
+    "C3": "Lancet Digit Health 2026",
+    "C4": "Low",
+    "C5": "Multicentre CESCAIL",
+    "C6": "Strong: NIHR AI Award trial",
+    "C7": "Pendiente de verificación",
+    "C8": "CESCAIL partners Corporate Health International and University of Barcelona (search summary)"
+   },
+   "flags": [
+    "Clinical evaluation of vendor AI rather than method development",
+    "Lancet Digit Health paper has CESCAIL study group as last author"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-liverpool-loorg-ocular-melanoma",
+   "group_name": "Liverpool Ocular Oncology Research Group (LOORG)",
+   "group_name_is_official": true,
+   "institution": "University of Liverpool",
+   "faculty_department": "Department of Eye and Vision Science",
+   "research_centre": "LOORG",
+   "affiliated_hospitals": [
+    "Liverpool University Hospitals NHS Foundation Trust"
+   ],
+   "city": "Liverpool",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 53.4084,
+   "lon": -2.968,
+   "official_urls": [
+    {
+     "url": "https://www.liverpool.ac.uk/people/sarah-coupland",
+     "what_it_confirms": "Staff page returned by search: George Holt Chair in Pathology",
+     "accessed": "2026-12-18"
+    },
+    {
+     "url": "https://www.liverpool.ac.uk/life-course-and-medical-sciences/about/eye-and-vision-sciences/loorg/",
+     "what_it_confirms": "LOORG page returned by search",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Sarah E Coupland",
+     "role": "George Holt Chair in Pathology (search summary)",
+     "profile_url": "https://www.liverpool.ac.uk/people/sarah-coupland",
+     "orcid": "0000-0002-1464-2069",
+     "affiliation_verified_by": "10.1167/iovs.67.11.47"
+    }
+   ],
+   "modalities": [
+    "digital pathology / cytology",
+    "histology"
+   ],
+   "cancers": [
+    "uveal melanoma"
+   ],
+   "tasks": [
+    "nevus vs melanoma",
+    "cytology classification"
+   ],
+   "methods": [
+    "self-supervised learning",
+    "multiple instance learning"
+   ],
+   "publications": [
+    {
+     "doi": "10.3390/diagnostics16234141",
+     "pmid": "43174536",
+     "title": "Intelligent System for the Differential Diagnosis of Nevi and Uveal Melanomas Based on Digital Morphometry: A Pilot Study.",
+     "first_author": "Moskalenko R",
+     "last_author": "Coupland SE",
+     "year": 2026,
+     "venue": "Diagnostics (Basel, Switzerland)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "histopathology",
+     "cancer": "uveal melanoma vs nevi",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43174536/"
+    },
+    {
+     "doi": "10.1167/iovs.67.11.47",
+     "pmid": "42782244",
+     "title": "Deep Learning Classification of Uveal Melanoma and Metastatic Carcinoma on Cytology Specimens: A Single-Center Experience.",
+     "first_author": "Jackson M",
+     "last_author": "Coupland SE",
+     "year": 2026,
+     "venue": "Investigative ophthalmology & visual science",
+     "type": "original",
+     "group_role": "last",
+     "modality": "cytology slides",
+     "cancer": "uveal melanoma",
+     "finding": "Double-tier feature distillation-MIL with mask-out tiles and a fine-tuned Swin-Tiny/4 back-bone showed the highest patient-level area under the curve (AUC) of all models (AUC, 0.96; 95% confidence interval, 0.83-1.00), while DenseNet121 had the highest patient-level accuracy (0.84).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42782244/"
+    },
+    {
+     "doi": "10.1016/j.xops.2024.100647",
+     "pmid": "39802204",
+     "title": "Differentiating Choroidal Melanomas and Nevi Using a Self-Supervised Deep Learning Model Applied to Clinical Fundoscopy Images.",
+     "first_author": "Jackson M",
+     "last_author": "Coupland SE",
+     "year": 2025,
+     "venue": "Ophthalmology science",
+     "type": "original",
+     "group_role": "last",
+     "modality": "fundoscopy (ophthalmic photographs)",
+     "cancer": "choroidal melanoma",
+     "finding": "For the binary classification task, the model achieved an accuracy of 0.83 and an AUROC of 0.90 demonstrating good performance for UM versus nevi differentiation.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39802204/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.3390/diagnostics16234141"
+   },
+   "criterion_evidence": {
+    "C1": "3 original + review",
+    "C2": "Own models",
+    "C3": "Ophthalmol Sci, IOVS, Diagnostics",
+    "C4": "Moderate",
+    "C5": "Small cohorts (CI 0.83-1.00)",
+    "C6": "Ocular oncology service",
+    "C7": "Pendiente de verificación",
+    "C8": "EYE-CAN-AID bioresource (search summary)"
+   },
+   "flags": [
+    "Narrow cancer type"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-newcastle-obara-lung-ct",
+   "group_name": "Obara group, uncertainty-aware lung CT classification (Newcastle Computing)",
+   "group_name_is_official": false,
+   "institution": "Newcastle University",
+   "faculty_department": "School of Computing",
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "city": "Newcastle upon Tyne",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 54.9783,
+   "lon": -1.613,
+   "official_urls": [
+    {
+     "url": "https://www.ncl.ac.uk/computing/people/profile/boguslawobara.html",
+     "what_it_confirms": "Profile returned by search: Professor of Image Informatics; currently Dean of Business, Partnerships & Place",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Boguslaw Obara",
+     "role": "Professor of Image Informatics (now also Dean role, per search summary)",
+     "profile_url": "https://www.ncl.ac.uk/computing/people/profile/boguslawobara.html",
+     "orcid": null,
+     "affiliation_verified_by": "10.1016/j.compbiomed.2025.109825"
+    }
+   ],
+   "modalities": [
+    "CT (LIDC-IDRI)"
+   ],
+   "cancers": [
+    "lung"
+   ],
+   "tasks": [
+    "nodule classification with uncertainty"
+   ],
+   "methods": [
+    "uncertainty quantification",
+    "multi-model ensembles"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.compbiomed.2025.109825",
+     "pmid": "39978099",
+     "title": "C-UQ: Conflict-based uncertainty quantification-A case study in lung cancer classification.",
+     "first_author": "Zahari R",
+     "last_author": "Obara B",
+     "year": 2025,
+     "venue": "Computers in biology and medicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "lung",
+     "finding": "Evaluations on the LIDC-IDRI dataset and additional 3D biomedical datasets show that the proposed method achieved high accuracy (0.957) and URecall (0.819) for lung classification.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39978099/"
+    },
+    {
+     "doi": "10.1109/JBHI.2024.3446040",
+     "pmid": "39163183",
+     "title": "Mitigating Diagnostic Errors in Lung Cancer Classification: A Multi-Eyes Principle to Uncertainty Quantification.",
+     "first_author": "Zahari R",
+     "last_author": "Obara B",
+     "year": 2024,
+     "venue": "IEEE journal of biomedical and health informatics",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "lung",
+     "finding": "This results in accuracy and F1 score improvements, even with the best performing model, addressing overconfidence in single-model systems.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39163183/"
+    },
+    {
+     "doi": "10.1016/j.compbiomed.2024.108324",
+     "pmid": "38508053",
+     "title": "Uncertainty-aware image classification on 3D CT lung.",
+     "first_author": "Zahari R",
+     "last_author": "Obara B",
+     "year": 2024,
+     "venue": "Computers in biology and medicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "lung",
+     "finding": "Finally, we show that using a threshold for data referral can greatly improve the performance further, increasing the accuracy up to 0.959.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38508053/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1016/j.compbiomed.2025.109825"
+   },
+   "criterion_evidence": {
+    "C1": "3 papers",
+    "C2": "Own UQ methods",
+    "C3": "Comput Biol Med, IEEE JBHI",
+    "C4": "UQ methods",
+    "C5": "Public dataset only",
+    "C6": "No clinical co-authors verified",
+    "C7": "Pendiente de verificación",
+    "C8": "Pendiente de verificación"
+   },
+   "flags": [
+    "Public datasets; clinical link unverified"
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "uk-surrey-carneiro-breast-ai",
+   "group_name": "Carneiro group (CVSSP), breast lesion detection and survival",
+   "group_name_is_official": false,
+   "institution": "University of Surrey",
+   "faculty_department": "Centre for Vision, Speech and Signal Processing",
+   "research_centre": "CVSSP",
+   "affiliated_hospitals": [],
+   "city": "Guildford",
+   "country": "United Kingdom",
+   "nation": "England",
+   "lat": 51.243,
+   "lon": -0.59,
+   "official_urls": [
+    {
+     "url": "https://www.surrey.ac.uk/people/gustavo-carneiro",
+     "what_it_confirms": "Profile returned by search: Professor of AI and Machine Learning, CVSSP",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Gustavo Carneiro",
+     "role": "Professor of AI and Machine Learning (search summary)",
+     "profile_url": "https://www.surrey.ac.uk/people/gustavo-carneiro",
+     "orcid": null,
+     "affiliation_verified_by": "10.1016/j.media.2024.103192"
+    }
+   ],
+   "modalities": [
+    "mammography",
+    "preclinical imaging"
+   ],
+   "cancers": [
+    "breast"
+   ],
+   "tasks": [
+    "lesion detection with incomplete annotations",
+    "tumour localisation"
+   ],
+   "methods": [
+    "weakly supervised detection"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.media.2024.103192",
+     "pmid": "38810516",
+     "title": "BRAIxDet: Learning to detect malignant breast lesion with incomplete annotations.",
+     "first_author": "Chen Y",
+     "last_author": "Carneiro G",
+     "year": 2024,
+     "venue": "Medical image analysis",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38810516/"
+    },
+    {
+     "doi": "10.1016/j.compmedimag.2024.102395",
+     "pmid": "38729092",
+     "title": "Weakly-supervised preclinical tumor localization associated with survival prediction from lung cancer screening Chest X-ray images.",
+     "first_author": "Hermoza R",
+     "last_author": "Carneiro G",
+     "year": 2024,
+     "venue": "Computerized medical imaging and graphics : the official journal of the Computerized Medical Imaging Society",
+     "type": "original",
+     "group_role": "last",
+     "modality": "preclinical imaging",
+     "cancer": "(preclinical tumour)",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38729092/"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1016/j.media.2024.103192"
+   },
+   "criterion_evidence": {
+    "C1": "2 papers retrieved with UK affiliation (many earlier outputs at Adelaide)",
+    "C2": "Own methods",
+    "C3": "Med Image Anal, CMIG",
+    "C4": "High",
+    "C5": "Pendiente de verificación",
+    "C6": "BRAIx collaboration (Australia)",
+    "C7": "Pendiente de verificación",
+    "C8": "Surrey-Adelaide Partnership (search summary)"
+   },
+   "flags": [
+    "Moved from Adelaide c.2022; UK output limited"
+   ],
+   "exclusion_reason": null
+  }
+ ]
+}

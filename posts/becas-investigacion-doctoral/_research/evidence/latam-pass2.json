@@ -1,0 +1,2314 @@
+{
+ "region": "latam",
+ "search_date": "2026-12-18",
+ "queries": [
+  {
+   "source": "crossref",
+   "query": "query.bibliographic=<30 cancer-imaging AI topics> x query.affiliation=<Brazil|Mexico|Colombia|Chile|Argentina|Uruguay/Peru/Ecuador/Costa Rica>, from 2021, journal+proceedings, first/last author affiliation regex filter (Latin America); title keyword filters",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "crossref",
+   "query": "query.affiliation=<68 Latin-American universities/cancer hospitals> x 2 cancer-imaging AI topic queries, first/last-author affiliation filter",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "crossref",
+   "query": "per-author query.author=<name> + cancer/imaging terms, from 2021, first/last author family+given-initial match: Backes, Cruz-Roa, Hae Yong Kim, Traina, Paiva, A. C. Silva, Braz Júnior, F. A. González, W. Pereira, T. I. Ren, H. Fernandes, Arbeláez, Schiabel, Conci, Ochoa-Domínguez, J. Almeida, M. Ribeiro, Falcão, Veras, C. Torres, J. Márquez, Santiago, Allende, Chabert, A. Pastor, Quintero-Rincón, Musé, Á. Gómez, Orjuela-Cañón, Rebouças, Azevedo-Marques, R. Torres, M. Nascimento, L. Oliveira, E. Nascimento, M. Fernandes, W. P. dos Santos, Zanchettin, D. Dantas, Avina-Cervantes, Murillo-Ortiz",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "semanticscholar",
+   "query": "POST /graph/v1/paper/batch ids=DOI:<...> fields=title,year,venue,externalIds,abstract (abstracts and PMIDs for every listed DOI); author search endpoint used for disambiguation (not useful: entities split)",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "dblp",
+   "query": "dblp.org/search/publ/api",
+   "date": "2026-12-18",
+   "result": "blocked by an anti-bot challenge (HTML returned instead of JSON); not used"
+  },
+  {
+   "source": "web",
+   "query": "WebSearch for faculty pages of Aristófanes Corrêa Silva (UFMA), Wellington Pinheiro dos Santos (UFPE), André Backes (UFSCar)",
+   "date": "2026-12-18",
+   "result": "no official current faculty page retrieved; only dated bios (UFMA journal author bios; UFPE 2017-2018 course documents); Backes not found"
+  }
+ ],
+ "notes": [
+  "Second pass for Latin America focused on computer-science venues under-indexed by PubMed (IEEE/ACM/Springer proceedings, SIBGRAPI, ISBI, CBMS, VISAPP).",
+  "Crossref author affiliations are often absent (Springer chapters, SBC proceedings); in those cases authorship position is from the Crossref author list and affiliation rests on the PI's other papers.",
+  "Semantic Scholar search was intermittently rate-limited (HTTP 429); batch endpoint worked. OpenAlex not used. Official faculty pages were not retrievable; senior investigators' current affiliations remain 'Pendiente de verificación' on institutional pages.",
+  "Not found or below bar: UNICAMP MICLab (Rittner: lung lobes/DTI, no cancer), UFMG/UFC/UFRGS/UFSC/UFPR (no qualifying cancer-imaging papers retrieved by Crossref queries; not proof of absence), Uruguay (Musé: veterinary), Argentina sinc(i)/Ferrante (none), Costa Rica/Peru/Ecuador (none beyond pass 1), Uniandes Arbeláez (2021 BrainLes MICCAI paper plus SAMA/CanDLE; only 1-2 imaging-cancer items retrieved)."
+ ],
+ "candidates": [
+  {
+   "id": "la-ufscar-backes",
+   "group_name": "Image analysis and machine learning group of André R. Backes (informal name; no official lab name found)",
+   "group_name_is_official": false,
+   "institution": "Universidade Federal de São Carlos (UFSCar)",
+   "faculty_department": "Department of Computing (as on paper affiliation lines)",
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "city": "São Carlos",
+   "country": "Brazil",
+   "lat": -22.0087,
+   "lon": -47.8909,
+   "official_urls": [],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "André Ricardo Backes",
+     "role": "Last author on all listed papers",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "https://doi.org/10.5220/0014183500004084"
+    }
+   ],
+   "modalities": [
+    "histopathology/WSI",
+    "infrared thermography",
+    "MRI"
+   ],
+   "cancers": [
+    "breast",
+    "colorectal",
+    "prostate",
+    "brain",
+    "leukemia"
+   ],
+   "tasks": [
+    "classification",
+    "federated learning",
+    "test-time augmentation"
+   ],
+   "methods": [
+    "CNN",
+    "handcrafted+learned feature ensembles",
+    "randomized neural networks",
+    "federated learning"
+   ],
+   "publications": [
+    {
+     "doi": "10.5220/0014183500004084",
+     "pmid": null,
+     "title": "Breast Cancer Detection Using Multi-View Infrared Images and CNN Models",
+     "first_author": "Resende G",
+     "last_author": "Backes A",
+     "year": 2026,
+     "venue": "Proceedings of the 21st International Conference on Computer Vision Theory and Applications",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "infrared thermography",
+     "cancer": "breast",
+     "finding": "We compared DenseNet121, ResNet50, and EfficientNetB0 architectures using the DMR-IR dataset. Our findings indicate that multi-view image inputs significantly improve model performance, with DenseNet121 achieving an F1-score of 94.74% and 100% sensitivity, highlighting its potential for supporting early detection strategies and reinforcing the viability of thermography combined with deep learning as an adjunct tool in breast cancer screening.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.5220/0014183500004084",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.5220/0014391000004084",
+     "pmid": null,
+     "title": "Exploiting Test-Time Augmentation in Federated Learning for Brain Tumor MRI Classification",
+     "first_author": "Melo T",
+     "last_author": "Backes A",
+     "year": 2026,
+     "venue": "Proceedings of the 21st International Conference on Computer Vision Theory and Applications",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "brain",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.5220/0014391000004084",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.5220/0014495300004084",
+     "pmid": null,
+     "title": "Generalizable Hyperparameter Optimization for Federated Learning on Non-IID Cancer Images",
+     "first_author": "Ribeiro E",
+     "last_author": "Backes A",
+     "year": 2026,
+     "venue": "Proceedings of the 21st International Conference on Computer Vision Theory and Applications",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "multiple (federated, cancer images)",
+     "cancer": null,
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.5220/0014495300004084",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.22456/2175-2745.150755",
+     "pmid": null,
+     "title": "Cross-Validation Deep Learning for Breast Cancer Detection Using DMR-IR Infrared Images",
+     "first_author": "Melo R",
+     "last_author": "Backes A",
+     "year": 2026,
+     "venue": "Revista de Informática Teórica e Aplicada",
+     "type": "original",
+     "group_role": "last",
+     "modality": "infrared thermography",
+     "cancer": "breast",
+     "finding": "This paper assessed five pre-trained Convolutional Neural Networks (CNNs) for breast cancer detection using DMR-IR thermal images, employing a 5-fold cross-validation. Among the tested models, ResNet50 achieved the best overall performance, with the highest average accuracy (92.79%), precision (95.00%), specificity (98.67%), sensitivity (72.00%), and F1-score (79.43%).",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.22456/2175-2745.150755",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.22456/2175-2745.150622",
+     "pmid": null,
+     "title": "Ensemble of Handcrafted and Learned Features using a Lightweight CNN for Colorectal Cancer Classification",
+     "first_author": "Ferreira Rodrigues Moreira L",
+     "last_author": "Backes A",
+     "year": 2026,
+     "venue": "Revista de Informática Teórica e Aplicada",
+     "type": "original",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": "colorectal",
+     "finding": "Our ensemble obtained 99.63% accuracy, surpassing state of the art methods and deeper CNNs, and 99.63% F1 score, showing a good balance between precision and recall.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.22456/2175-2745.150622",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.5220/0013359200003912",
+     "pmid": null,
+     "title": "Breast Cancer Image Classification Using Deep Learning and Test-Time Augmentation",
+     "first_author": "Mari J",
+     "last_author": "Backes A",
+     "year": 2025,
+     "venue": "Proceedings of the 20th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (el resumen no contiene cifras)",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.5220/0013359200003912",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.5220/0013302400003912",
+     "pmid": null,
+     "title": "Deep Learning for Image Analysis and Diagnosis Aid of Prostate Cancer",
+     "first_author": "Gomes da Silva M",
+     "last_author": "Backes A",
+     "year": 2025,
+     "venue": "Proceedings of the 20th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": "prostate",
+     "finding": "Using PANDA dataset and Mask R-CNN, our approach achieved an accuracy of 91.3%.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.5220/0013302400003912",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.5220/0012507200003660",
+     "pmid": null,
+     "title": "Colorectal Image Classification Using Randomized Neural Network Descriptors",
+     "first_author": "Sá Junior J",
+     "last_author": "Backes A",
+     "year": 2024,
+     "venue": "Proceedings of the 19th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": "colorectal",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.5220/0012507200003660",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.5220/0012507100003660",
+     "pmid": null,
+     "title": "Optimization and Learning Rate Influence on Breast Cancer Image Classification",
+     "first_author": "Barbosa G",
+     "last_author": "Backes A",
+     "year": 2024,
+     "venue": "Proceedings of the 19th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.5220/0012507100003660",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.5220/0014183500004084"
+   },
+   "criterion_evidence": {
+    "C1": "9 listed publications by group members as first/last author (2 journal originals, 7 conference/proceedings chapters, 0 dataset); 9 from 2024+; found via Crossref author queries + Semantic Scholar; not an exhaustive count. Modalities: histopathology/WSI, infrared thermography, MRI; cancers: breast, colorectal, prostate, brain, leukemia.",
+    "C2": "Method terms from titles/abstracts: CNN, handcrafted+learned feature ensembles, randomized neural networks, federated learning. Own vs off-the-shelf models must be judged from full text.",
+    "C3": "Venues: Proceedings of the 19th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications; Proceedings of the 20th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications; Proceedings of the 21st International Conference on Computer Vision Theory and Applications; Revista de Informática Teórica e Aplicada.",
+    "C4": "Pendiente de verificación (full text not read).",
+    "C5": "Pendiente de verificación (full text not read).",
+    "C6": "Pendiente de verificación (clinical co-authors not checked).",
+    "C7": "Pendiente de verificación (no doctoral call checked).",
+    "C8": "Pendiente de verificación."
+   },
+   "flags": [
+    "Backes is also listed as senior investigator in first-pass la-ufu-facom (UFU); his papers here carry a UFSCar Department of Computing affiliation (2024-2026). DOI 10.1007/s10278-025-01633-0 is already in la-ufu-facom and was removed here. Treat the group as UFSCar-based and confirm his current post on UFSCar/Lattes.",
+    "Most recent Backes papers in the CBMS/VISAPP/Revista de Informática Teórica e Aplicada lists (e.g., SBCAS 2026 leukemia papers 10.5753/sbcas.2026.20537, 10.5753/sbcas.2026.20574; skin 10.22456/2175-2745.143463) were seen in Crossref but not entered (not verified in detail).",
+    "Official institutional pages for senior investigators were not verified (web search returned no usable faculty page); affiliation verified from the Crossref affiliation line of the most recent listed paper where present.",
+    "Findings are abstract sentences with numbers from Semantic Scholar; 'Pendiente de verificación' where no abstract was available."
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "la-ufma-nca",
+   "group_name": "Núcleo de Computação Aplicada (NCA) / Applied Computing Group",
+   "group_name_is_official": true,
+   "institution": "Universidade Federal do Maranhão (UFMA)",
+   "faculty_department": "Pendiente de verificación",
+   "research_centre": "NCA",
+   "affiliated_hospitals": [],
+   "city": "São Luís",
+   "country": "Brazil",
+   "lat": -2.5307,
+   "lon": -44.3068,
+   "official_urls": [],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Anselmo Cardoso de Paiva",
+     "role": "Last author (coordinator of NCA per a UFMA journal author bio found by web search; page not verified)",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "https://doi.org/10.5753/sbcas.2026.20610"
+    },
+    {
+     "name": "Aristófanes Corrêa Silva",
+     "role": "Last author",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "https://doi.org/10.5753/sbcas.2026.20610"
+    },
+    {
+     "name": "Geraldo Braz Júnior",
+     "role": "Last author",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "https://doi.org/10.5753/sbcas.2026.20610"
+    }
+   ],
+   "modalities": [
+    "endoscopy",
+    "capsule endoscopy",
+    "CT",
+    "ultrasound",
+    "histopathology/WSI"
+   ],
+   "cancers": [
+    "colorectal (polyps)",
+    "kidney",
+    "pancreatic",
+    "breast",
+    "penile"
+   ],
+   "tasks": [
+    "detection",
+    "segmentation",
+    "classification"
+   ],
+   "methods": [
+    "U-Net/TransUNet",
+    "Vision Transformer / Swin Transformer",
+    "semi-supervised learning",
+    "multiple instance learning",
+    "domain adaptation"
+   ],
+   "publications": [
+    {
+     "doi": "10.5753/sbcas.2026.20610",
+     "pmid": null,
+     "title": "Classification of Lesions in Capsule Endoscopy Images using Swin Transformer and Semi-Supervised Learning",
+     "first_author": "Oliveira A",
+     "last_author": "Paiva A",
+     "year": 2026,
+     "venue": "Anais do XXVI Simpósio Brasileiro de Computação Aplicada à Saúde (SBCAS 2026)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "capsule endoscopy",
+     "cancer": "gastrointestinal lesions",
+     "finding": "Experiments performed on the Kvasir-Capsule array with six classes of luminal findings demonstrated that Transformer-based architectures consistently outperform traditional CNN models such as ResNet-50, MobileNetV3, and EfficientNetV2. The Swin Transformer model achieved 98% accuracy and an F1-score in the binary step and 86% in multiclass classification, representing a gain of 4 percentage points compared to purely supervised training.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.5753/sbcas.2026.20610",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1002/ima.70488",
+     "pmid": null,
+     "title": "Optimization of Breast Cancer Classification in Ultrasound Imaging: A Vision Transformer Model With Image Enhancement",
+     "first_author": "Ribeiro N",
+     "last_author": "Silva A",
+     "year": 2026,
+     "venue": "International Journal of Imaging Systems and Technology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "ultrasound",
+     "cancer": "breast",
+     "finding": "The model was evaluated on two public datasets that contain the three classes, BUSI and BUS‐UCLM, using stratified 5‐fold cross‐validation with out‐of‐fold predictions and, on BUS‐UCLM, patient‐level splitting to prevent data leakage. On BUSI, the model achieved an F1‐score of 98.05%, a sensitivity of 96.91%, and an AUC of 0.985 for the normal versus abnormal task, and 93.65%, 94.76%, and 0.981 for the benign versus malignant task.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1002/ima.70488",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.5220/0014431800004084",
+     "pmid": null,
+     "title": "Adversarial Domain Adaptation for Penile Cancer Diagnosis in Histopathological Images",
+     "first_author": "Santos R",
+     "last_author": "Braz Júnior G",
+     "year": 2026,
+     "venue": "Proceedings of the 21st International Conference on Computer Vision Theory and Applications",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": "penile",
+     "finding": "Leveraging a source dataset (LC25000) and transfer learning via DenseNet-201, the model undergoes supervised pre-training followed by adversarial domain adaptation to align latent feature distributions across domains. A 10-fold cross-validation scheme was employed to ensure statistical robustness, and data augmentation was tailored to each domain to enhance generalization.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.5220/0014431800004084",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.5753/sbcas.2026.21658",
+     "pmid": null,
+     "title": "Multiple Instance Learning for Histopathological Grading of Penile Cancer",
+     "first_author": "Santos R",
+     "last_author": "Braz Júnior G",
+     "year": 2026,
+     "venue": "Anais do XXVI Simpósio Brasileiro de Computação Aplicada à Saúde (SBCAS 2026)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": "penile",
+     "finding": "The best configuration achieved over 81.5% accuracy and 80.2% F1-score in histopathological grade classification, establishing a strong baseline for future research in computer-assisted diagnosis of penile cancer.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.5753/sbcas.2026.21658",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.5220/0013292200003929",
+     "pmid": null,
+     "title": "Pancreatic Mass Segmentation Using TransUNet Network",
+     "first_author": "Faray de Paiva F",
+     "last_author": "C. de Paiva A",
+     "year": 2025,
+     "venue": "Proceedings of the 27th International Conference on Enterprise Information Systems",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "pancreatic",
+     "finding": "Among the experiments presented herein, one used image pre-processing techniques and achieved an average Dice score of 42.60±1.97%. The second experiment, a crop was applied to the mass region, reaching an average Dice score of 79.67±2.31%.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.5220/0013292200003929",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1007/978-3-031-79035-5_7",
+     "pmid": null,
+     "title": "AnisotropicBreast-ViT: Breast Cancer Classification in Ultrasound Images Using Anisotropic Filtering and Vision Transformer",
+     "first_author": "Diniz J",
+     "last_author": "Silva A",
+     "year": 2025,
+     "venue": "Lecture Notes in Computer Science",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "ultrasound",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.1007/978-3-031-79035-5_7",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1109/tla.2024.10620387",
+     "pmid": null,
+     "title": "CPP-UNet: Combined Pyramid Pooling Modules in the U-Net Network for Kidney, Tumor and Cyst Segmentation",
+     "first_author": "Matos C",
+     "last_author": "Paiva A",
+     "year": 2024,
+     "venue": "IEEE Latin America Transactions",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "kidney",
+     "finding": "Our proposed method yielded promising outcomes in the Kidney and Kidney Tumor Segmentation challenge (KiTS21 and KiTS23) datasets, exhibiting Dice indices of 93.51% and 92.84% for Kidneys and Masses, 90.33% and 92.08% for Renal Masses, and 85.69% and 88.17% for Tumors, respectively.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/tla.2024.10620387",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1109/access.2023.3297097",
+     "pmid": null,
+     "title": "A Two-Stage Method for Polyp Detection in Colonoscopy Images Based on Saliency Object Extraction and Transformers",
+     "first_author": "Lima A",
+     "last_author": "de Paiva A",
+     "year": 2023,
+     "venue": "IEEE Access",
+     "type": "original",
+     "group_role": "last",
+     "modality": "endoscopy",
+     "cancer": "colorectal (polyps)",
+     "finding": "However, approximately 28% of polyps are lost during this examination, mainly because of limitations in diagnostic techniques and image analysis methods. The best results obtained for the polyp detection task were satisfactory, reaching 91% Average Precision in the CVC-ClinicDB dataset, 92% Average Precision in the Kvasir-SEG dataset, and 84% Average Precision in the CVC-ColonDB dataset.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/access.2023.3297097",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.5753/sbcas.2026.20610"
+   },
+   "criterion_evidence": {
+    "C1": "8 listed publications by group members as first/last author (3 journal originals, 5 conference/proceedings chapters, 0 dataset); 7 from 2024+; found via Crossref author queries + Semantic Scholar; not an exhaustive count. Modalities: endoscopy, capsule endoscopy, CT, ultrasound, histopathology/WSI; cancers: colorectal (polyps), kidney, pancreatic, breast, penile.",
+    "C2": "Method terms from titles/abstracts: U-Net/TransUNet, Vision Transformer / Swin Transformer, semi-supervised learning, multiple instance learning, domain adaptation. Own vs off-the-shelf models must be judged from full text.",
+    "C3": "Venues: Anais do XXVI Simpósio Brasileiro de Computação Aplicada à Saúde (SBCAS 2026); IEEE Access; IEEE Latin America Transactions; International Journal of Imaging Systems and Technology; Lecture Notes in Computer Science; Proceedings of the 21st International Conference on Computer Vision Theory and Applications; Proceedings of the 27th International Conference on Enterprise Information Systems.",
+    "C4": "Pendiente de verificación (full text not read).",
+    "C5": "Pendiente de verificación (full text not read).",
+    "C6": "Pendiente de verificación (clinical co-authors not checked).",
+    "C7": "Pendiente de verificación (no doctoral call checked).",
+    "C8": "Pendiente de verificación."
+   },
+   "flags": [
+    "Strong candidate: 8 listed papers, 2023-2026, three independent senior authors in one lab. Aristófanes Silva Crossref records mix other authors with the same surname; only papers whose Crossref author record shows the NCA/UFMA affiliation or whose co-authored profile matches (Silva A.C., ending in medical imaging topics) were kept.",
+    "Clinical co-authors not checked.",
+    "Official institutional pages for senior investigators were not verified (web search returned no usable faculty page); affiliation verified from the Crossref affiliation line of the most recent listed paper where present.",
+    "Findings are abstract sentences with numbers from Semantic Scholar; 'Pendiente de verificación' where no abstract was available."
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "la-uff-visuallab",
+   "group_name": "Visual Lab, Institute of Computing (breast thermography/mammography)",
+   "group_name_is_official": true,
+   "institution": "Universidade Federal Fluminense (UFF)",
+   "faculty_department": "Instituto de Computação",
+   "research_centre": "Visual Lab",
+   "affiliated_hospitals": [],
+   "city": "Niterói",
+   "country": "Brazil",
+   "lat": -22.8832,
+   "lon": -43.1034,
+   "official_urls": [],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Aura Conci",
+     "role": "Last author on all listed papers",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "https://doi.org/10.1007/978-3-032-28472-3_22"
+    }
+   ],
+   "modalities": [
+    "infrared thermography",
+    "mammography"
+   ],
+   "cancers": [
+    "breast"
+   ],
+   "tasks": [
+    "classification",
+    "segmentation",
+    "dataset (LAMIS-DMDB, DMR-IR dynamic protocol)"
+   ],
+   "methods": [
+    "3D-CNN",
+    "video transformers",
+    "radiomics",
+    "GAN augmentation"
+   ],
+   "publications": [
+    {
+     "doi": "10.1007/978-3-032-28472-3_22",
+     "pmid": null,
+     "title": "Towards a Segmentation of the Pectoral Muscle and Masses Present in Mammograms by Combining Modern and Traditional Techniques",
+     "first_author": "Falconi L",
+     "last_author": "Conci A",
+     "year": 2026,
+     "venue": "Communications in Computer and Information Science",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.1007/978-3-032-28472-3_22",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1007/978-3-032-10990-3_1",
+     "pmid": null,
+     "title": "Video Transformers for Dynamic Breast Infrared Imaging Classification",
+     "first_author": "Falconi L",
+     "last_author": "Conci A",
+     "year": 2025,
+     "venue": "Lecture Notes in Computer Science",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "infrared thermography",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.1007/978-3-032-10990-3_1",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1016/j.bspc.2023.105823",
+     "pmid": null,
+     "title": "LAMIS-DMDB: A new full field digital mammography database for breast cancer AI-CAD researches",
+     "first_author": "Imane O",
+     "last_author": "Conci A",
+     "year": 2024,
+     "venue": "Biomedical Signal Processing and Control",
+     "type": "dataset",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.1016/j.bspc.2023.105823",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1007/978-3-031-76584-1_6",
+     "pmid": null,
+     "title": "3D-CNN for Breast Cancer Detection on Angular IR Images",
+     "first_author": "de Freitas Oliveira Baffa M",
+     "last_author": "Conci A",
+     "year": 2024,
+     "venue": "Lecture Notes in Computer Science",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "infrared thermography",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.1007/978-3-031-76584-1_6",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1007/978-3-031-76584-1_5",
+     "pmid": null,
+     "title": "About the Validity of Using DCGANs for Data Augmentation in Breast Thermography Segmentation",
+     "first_author": "Silva C",
+     "last_author": "Conci A",
+     "year": 2024,
+     "venue": "Lecture Notes in Computer Science",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "infrared thermography",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.1007/978-3-031-76584-1_5",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1007/978-3-031-44511-8_4",
+     "pmid": null,
+     "title": "3D Convolutional Neural Networks for Dynamic Breast Infrared Imaging Classification",
+     "first_author": "de Freitas Oliveira Baffa M",
+     "last_author": "Conci A",
+     "year": 2023,
+     "venue": "Lecture Notes in Computer Science",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "infrared thermography",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.1007/978-3-031-44511-8_4",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1007/978-3-031-19660-7_2",
+     "pmid": null,
+     "title": "Radiomics for Breast IR-Imaging Classification",
+     "first_author": "Baffa M",
+     "last_author": "Conci A",
+     "year": 2022,
+     "venue": "Lecture Notes in Computer Science",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "infrared thermography",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.1007/978-3-031-19660-7_2",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1016/j.compbiomed.2021.104553",
+     "pmid": "34246159",
+     "title": "A hybrid methodology for breast screening and cancer diagnosis using thermography",
+     "first_author": "Resmini R",
+     "last_author": "Conci A",
+     "year": 2021,
+     "venue": "Computers in Biology and Medicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "infrared thermography",
+     "cancer": "breast",
+     "finding": "The K-Star classifier achieved accuracy of 99% in the screening phase using DIT images. The Support Vector Machines (SVM) classifier applied on SIT images yielded accuracy of 95% in the diagnosis of cancer.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1016/j.compbiomed.2021.104553",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.3390/s21144802",
+     "pmid": "34300541",
+     "title": "Combining Genetic Algorithms and SVM for Breast Cancer Diagnosis Using Infrared Thermography",
+     "first_author": "Resmini R",
+     "last_author": "Conci A",
+     "year": 2021,
+     "venue": "Sensors",
+     "type": "original",
+     "group_role": "last",
+     "modality": "infrared thermography",
+     "cancer": "breast",
+     "finding": "Our evaluation demonstrates that the approach presents a significant contribution to the early diagnosis of breast cancer, presenting results with 94.79% Area Under the Receiver Operating Characteristic Curve and 97.18% of Accuracy.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.3390/s21144802",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1007/978-3-032-28472-3_22"
+   },
+   "criterion_evidence": {
+    "C1": "9 listed publications by group members as first/last author (2 journal originals, 6 conference/proceedings chapters, 1 dataset); 5 from 2024+; found via Crossref author queries + Semantic Scholar; not an exhaustive count. Modalities: infrared thermography, mammography; cancers: breast.",
+    "C2": "Method terms from titles/abstracts: 3D-CNN, video transformers, radiomics, GAN augmentation. Own vs off-the-shelf models must be judged from full text.",
+    "C3": "Venues: Biomedical Signal Processing and Control; Communications in Computer and Information Science; Computers in Biology and Medicine; Lecture Notes in Computer Science; Sensors.",
+    "C4": "Pendiente de verificación (full text not read).",
+    "C5": "Pendiente de verificación (full text not read).",
+    "C6": "Pendiente de verificación (clinical co-authors not checked).",
+    "C7": "Pendiente de verificación (no doctoral call checked).",
+    "C8": "Pendiente de verificación."
+   },
+   "flags": [
+    "Official lab name taken from the affiliation line of the Sensors 2021 paper (Visual Lab, Institute of Computing, Fluminense Federal University). Current affiliation of Conci not checked on an institutional page.",
+    "Pre-2021 DMR-IR database work is widely cited but not listed.",
+    "Official institutional pages for senior investigators were not verified (web search returned no usable faculty page); affiliation verified from the Crossref affiliation line of the most recent listed paper where present.",
+    "Findings are abstract sentences with numbers from Semantic Scholar; 'Pendiente de verificación' where no abstract was available."
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "la-ufpe-wpsantos",
+   "group_name": "Biomedical Computing Laboratory (per book bio; name unverified)",
+   "group_name_is_official": false,
+   "institution": "Universidade Federal de Pernambuco (UFPE)",
+   "faculty_department": "Biomedical Engineering (per UFPE documents 2017-2018, web search); current post not verified",
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "city": "Recife",
+   "country": "Brazil",
+   "lat": -8.0476,
+   "lon": -34.877,
+   "official_urls": [],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Wellington Pinheiro dos Santos",
+     "role": "Last author on all listed papers",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "https://doi.org/10.1007/978-3-032-15990-8_9"
+    }
+   ],
+   "modalities": [
+    "infrared thermography",
+    "mammography",
+    "histopathology/WSI"
+   ],
+   "cancers": [
+    "breast"
+   ],
+   "tasks": [
+    "classification",
+    "feature selection"
+   ],
+   "methods": [
+    "deep wavelet neural networks",
+    "SVM",
+    "dialectical optimization feature selection",
+    "transfer learning"
+   ],
+   "publications": [
+    {
+     "doi": "10.1007/978-3-032-15990-8_9",
+     "pmid": null,
+     "title": "DWNNet-Therm: A Deep Wavelet Neural Network Architecture Dedicated to Multiclass Classification in Breast Thermography",
+     "first_author": "Éboli H",
+     "last_author": "dos Santos W",
+     "year": 2026,
+     "venue": "Lecture Notes in Computer Science",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "infrared thermography",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.1007/978-3-032-15990-8_9",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1109/icaibd69640.2026.11637336",
+     "pmid": null,
+     "title": "Breast Cancer Classification from Histopathological Images Using Supervised and Unsupervised Machine Learning",
+     "first_author": "Galdino S",
+     "last_author": "dos Santos W",
+     "year": 2026,
+     "venue": "2026 9th International Conference on Artificial Intelligence and Big Data (ICAIBD)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (el resumen no contiene cifras)",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/icaibd69640.2026.11637336",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1007/s42600-024-00359-2",
+     "pmid": null,
+     "title": "Detection and classification of breast lesions in thermographic images by deep transfer learning hybrid architectures",
+     "first_author": "da Silva A",
+     "last_author": "dos Santos W",
+     "year": 2024,
+     "venue": "Research on Biomedical Engineering",
+     "type": "original",
+     "group_role": "last",
+     "modality": "infrared thermography",
+     "cancer": "breast",
+     "finding": "For complete feature vectors, the highest accuracy achieved was 79.92% with the Inception V3 CNN combined with SVM using a 3rd-degree polynomial kernel. The best sensitivity and specificity values were achieved by the Inception V3 CNN combined with SVM using an RBF kernel with γ = 0.25, yielding sensitivity of 100% and specificity of 99.49%.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1007/s42600-024-00359-2",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1007/s12553-022-00705-3",
+     "pmid": null,
+     "title": "Combining deep-wavelet neural networks and support-vector machines to classify breast lesions in thermography images",
+     "first_author": "de Santana M",
+     "last_author": "dos Santos W",
+     "year": 2022,
+     "venue": "Health and Technology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "The results showed that it is possible to detect and classify injuries with an average accuracy of 99% and an average kappa of 0.99, employing a 5-layer deep-wavelet network and a linear kernel support vector machine as the final classifier.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1007/s12553-022-00705-3",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1007/s42600-022-00238-8",
+     "pmid": null,
+     "title": "A deep-wavelet neural network to detect and classify lesions in mammographic images",
+     "first_author": "de Santana M",
+     "last_author": "dos Santos W",
+     "year": 2022,
+     "venue": "Research on Biomedical Engineering",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "The results showed that it is possible to detect and classify injuries with an average accuracy of 94% and an average kappa of 0.91, employing a 6-layer deep-wavelet network and a two-degree polynomial kernel support vector machine as the final classifier.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1007/s42600-022-00238-8",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1007/s42600-021-00158-z",
+     "pmid": null,
+     "title": "Feature selection based on dialectics to support breast cancer diagnosis using thermographic images",
+     "first_author": "Pereira J",
+     "last_author": "dos Santos W",
+     "year": 2021,
+     "venue": "Research on Biomedical Engineering",
+     "type": "original",
+     "group_role": "last",
+     "modality": "infrared thermography",
+     "cancer": "breast",
+     "finding": "Through the proposed attribute selection technique, it was possible to simplify the classifier architectures, reducing the dimensionality of the attribute vectors by about 50% with a low impact on the classification’s correct rates, with a reduction of around 3.72%. The proposed method is a promising technique for reducing attributes, with significant accuracy values being obtained using only 84 of the 168 attributes originally extracted.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1007/s42600-021-00158-z",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1007/978-3-032-15990-8_9"
+   },
+   "criterion_evidence": {
+    "C1": "6 listed publications by group members as first/last author (4 journal originals, 2 conference/proceedings chapters, 0 dataset); 3 from 2024+; found via Crossref author queries + Semantic Scholar; not an exhaustive count. Modalities: infrared thermography, mammography, histopathology/WSI; cancers: breast.",
+    "C2": "Method terms from titles/abstracts: deep wavelet neural networks, SVM, dialectical optimization feature selection, transfer learning. Own vs off-the-shelf models must be judged from full text.",
+    "C3": "Venues: 2026 9th International Conference on Artificial Intelligence and Big Data (ICAIBD); Health and Technology; Lecture Notes in Computer Science; Research on Biomedical Engineering.",
+    "C4": "Pendiente de verificación (full text not read).",
+    "C5": "Pendiente de verificación (full text not read).",
+    "C6": "Pendiente de verificación (clinical co-authors not checked).",
+    "C7": "Pendiente de verificación (no doctoral call checked).",
+    "C8": "Pendiente de verificación."
+   },
+   "flags": [
+    "Pass 1 found no PubMed papers for this author; Crossref shows a sustained breast thermography/mammography line.",
+    "Several 2021-2022 entries are book chapters (IGI Global anthologies, not entered) or republications.",
+    "Wellington Pinheiro dos Santos name variants in Crossref ('dos Santos W.P.') may collide with other authors; all listed papers show UFPE/Pernambuco affiliations in Crossref or his known profile.",
+    "Official institutional pages for senior investigators were not verified (web search returned no usable faculty page); affiliation verified from the Crossref affiliation line of the most recent listed paper where present.",
+    "Findings are abstract sentences with numbers from Semantic Scholar; 'Pendiente de verificación' where no abstract was available."
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "la-ufpe-cin-ren",
+   "group_name": "Centro de Informática (CIn), UFPE — Tsang Ing Ren group (informal)",
+   "group_name_is_official": false,
+   "institution": "Universidade Federal de Pernambuco (UFPE)",
+   "faculty_department": "Centro de Informática",
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "city": "Recife",
+   "country": "Brazil",
+   "lat": -8.0476,
+   "lon": -34.877,
+   "official_urls": [],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Tsang Ing Ren",
+     "role": "Last author on all listed papers",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "https://doi.org/10.1109/isbi61048.2026.11515673"
+    }
+   ],
+   "modalities": [
+    "dermoscopy/clinical photography",
+    "mammography"
+   ],
+   "cancers": [
+    "skin",
+    "breast"
+   ],
+   "tasks": [
+    "classification",
+    "domain adaptation",
+    "diffusion-based augmentation",
+    "benchmarking"
+   ],
+   "methods": [
+    "CNN-transformer ensembles",
+    "latent diffusion",
+    "contrastive meta-learning"
+   ],
+   "publications": [
+    {
+     "doi": "10.1109/isbi61048.2026.11515673",
+     "pmid": null,
+     "title": "Contrastive Meta-Domain Adaptation for Robust Skin Lesion Classification Across Clinical and Acquisition Conditions",
+     "first_author": "Mota R",
+     "last_author": "Ing Ren T",
+     "year": 2026,
+     "venue": "2026 IEEE 23rd International Symposium on Biomedical Imaging (ISBI)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "dermoscopy/clinical photography",
+     "cancer": "skin",
+     "finding": "Pendiente de verificación (el resumen no contiene cifras)",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/isbi61048.2026.11515673",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1109/isbi61048.2026.11515461",
+     "pmid": null,
+     "title": "DERMAE: Improving Skin Lesion Classification Through Conditioned Latent Diffusion and MAE Distillation",
+     "first_author": "Filho F",
+     "last_author": "Ren T",
+     "year": 2026,
+     "venue": "2026 IEEE 23rd International Symposium on Biomedical Imaging (ISBI)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "dermoscopy/clinical photography",
+     "cancer": "skin",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.1109/isbi61048.2026.11515461",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.5753/eniac.2026.31356",
+     "pmid": null,
+     "title": "Diversity-Driven CNN–Transformer Ensemble for Robust Single-View Mammography Screening",
+     "first_author": "Oliveira R",
+     "last_author": "Ren T",
+     "year": 2026,
+     "venue": "Anais do XXIII Encontro Nacional de Inteligência Artificial e Computacional (ENIAC 2026)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "The ensemble achieved an AUC of 0.8529, Recall of 0.8250, Precision of 0.8049, and F1-score of 0.8148, improving the sensitivity–precision balance over individual backbones.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.5753/eniac.2026.31356",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1007/978-3-032-38470-6_7",
+     "pmid": null,
+     "title": "Bridging Research and Practice: A Systematic Evaluation of Generalist and Dermatology-Specific Models in Clinical Skin Lesion Classification",
+     "first_author": "dos Santos E",
+     "last_author": "Ing Ren T",
+     "year": 2026,
+     "venue": "Lecture Notes in Computer Science",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "dermoscopy/clinical photography",
+     "cancer": "skin",
+     "finding": "Pendiente de verificación (el resumen no contiene cifras)",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1007/978-3-032-38470-6_7",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1109/isbi61048.2026.11515673"
+   },
+   "criterion_evidence": {
+    "C1": "4 listed publications by group members as first/last author (0 journal originals, 4 conference/proceedings chapters, 0 dataset); 4 from 2024+; found via Crossref author queries + Semantic Scholar; not an exhaustive count. Modalities: dermoscopy/clinical photography, mammography; cancers: skin, breast.",
+    "C2": "Method terms from titles/abstracts: CNN-transformer ensembles, latent diffusion, contrastive meta-learning. Own vs off-the-shelf models must be judged from full text.",
+    "C3": "Venues: 2026 IEEE 23rd International Symposium on Biomedical Imaging (ISBI); Anais do XXIII Encontro Nacional de Inteligência Artificial e Computacional (ENIAC 2026); Lecture Notes in Computer Science.",
+    "C4": "Pendiente de verificación (full text not read).",
+    "C5": "Pendiente de verificación (full text not read).",
+    "C6": "Pendiente de verificación (clinical co-authors not checked).",
+    "C7": "Pendiente de verificación (no doctoral call checked).",
+    "C8": "Pendiente de verificación."
+   },
+   "flags": [
+    "Only 4 papers (all 2026) found: below the bar of 5. Earlier work (Clinical Breast Cancer 2022, MRI axillary node CNN, first author Ren) found in Crossref but group affiliation not verified; not entered.",
+    "ISBI 2026 conference papers.",
+    "Official institutional pages for senior investigators were not verified (web search returned no usable faculty page); affiliation verified from the Crossref affiliation line of the most recent listed paper where present.",
+    "Findings are abstract sentences with numbers from Semantic Scholar; 'Pendiente de verificación' where no abstract was available."
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "la-usp-eesc-schiabel",
+   "group_name": "Image processing laboratory of Prof. Homero Schiabel (mammography CADx)",
+   "group_name_is_official": false,
+   "institution": "Universidade de São Paulo (USP), São Carlos School of Engineering (EESC)",
+   "faculty_department": "Department of Electrical and Computer Engineering (per paper affiliation, truncated)",
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "city": "São Carlos",
+   "country": "Brazil",
+   "lat": -22.0087,
+   "lon": -47.8909,
+   "official_urls": [],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Homero Schiabel",
+     "role": "First or last author",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "https://doi.org/10.1007/978-3-032-34456-4_4"
+    }
+   ],
+   "modalities": [
+    "mammography"
+   ],
+   "cancers": [
+    "breast"
+   ],
+   "tasks": [
+    "CADx for nodule classification",
+    "observer study"
+   ],
+   "methods": [
+    "classical ML CADx scheme"
+   ],
+   "publications": [
+    {
+     "doi": "10.1007/978-3-032-34456-4_4",
+     "pmid": null,
+     "title": "Evaluating a CADx-Based Approach to Breast Nodule Classification: Comparative Analysis Using Real and Phantom Images and Its Impact on Radiologists’ Performance",
+     "first_author": "Schiabel H",
+     "last_author": "Verçosa L",
+     "year": 2026,
+     "venue": "Communications in Computer and Information Science",
+     "type": "conference",
+     "group_role": "first",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.1007/978-3-032-34456-4_4",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.5220/0013104700003911",
+     "pmid": null,
+     "title": "Assessing the Influence of a CADx Scheme on Radiologists' Analysis of Breast Nodules in Digital Mammography Using Specialized Feedback Software",
+     "first_author": "Schiabel H",
+     "last_author": "Palotti J",
+     "year": 2025,
+     "venue": "Proceedings of the 18th International Joint Conference on Biomedical Engineering Systems and Technologies",
+     "type": "conference",
+     "group_role": "first",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (el resumen no contiene cifras)",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.5220/0013104700003911",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1007/978-3-031-94934-0_41",
+     "pmid": null,
+     "title": "Assessment of a CADx Module for Breast Nodule Classification in Digital Mammography",
+     "first_author": "Cardoso F",
+     "last_author": "Schiabel H",
+     "year": 2025,
+     "venue": "IFMBE Proceedings",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.1007/978-3-031-94934-0_41",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.34119/bjhrv6n3-429",
+     "pmid": null,
+     "title": "Real time mass classification for mammographic images: a Driven CADx scheme",
+     "first_author": "Schiabel H",
+     "last_author": "Cardoso F",
+     "year": 2023,
+     "venue": "Brazilian Journal of Health Review",
+     "type": "original",
+     "group_role": "first",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "Remarkably, similar rates were observed for sensitivity, specificity and accuracy across these two sets (83%, 67% and 72%, respectively). Results showed that the Driven CADx scheme positively influenced the final diagnoses made by 3 radiologists, consistently increasing accuracy rates.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.34119/bjhrv6n3-429",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1007/978-3-032-34456-4_4"
+   },
+   "criterion_evidence": {
+    "C1": "4 listed publications by group members as first/last author (1 journal originals, 3 conference/proceedings chapters, 0 dataset); 3 from 2024+; found via Crossref author queries + Semantic Scholar; not an exhaustive count. Modalities: mammography; cancers: breast.",
+    "C2": "Method terms from titles/abstracts: classical ML CADx scheme. Own vs off-the-shelf models must be judged from full text.",
+    "C3": "Venues: Brazilian Journal of Health Review; Communications in Computer and Information Science; IFMBE Proceedings; Proceedings of the 18th International Joint Conference on Biomedical Engineering Systems and Technologies.",
+    "C4": "Pendiente de verificación (full text not read).",
+    "C5": "Pendiente de verificación (full text not read).",
+    "C6": "Pendiente de verificación (clinical co-authors not checked).",
+    "C7": "Pendiente de verificación (no doctoral call checked).",
+    "C8": "Pendiente de verificación."
+   },
+   "flags": [
+    "Only 4 papers; several are outside indexed medical-imaging journals. Group name unverified.",
+    "10.34119/bjhrv6n3-429 is from a regional journal; evaluate quality manually.",
+    "Official institutional pages for senior investigators were not verified (web search returned no usable faculty page); affiliation verified from the Crossref affiliation line of the most recent listed paper where present.",
+    "Findings are abstract sentences with numbers from Semantic Scholar; 'Pendiente de verificación' where no abstract was available."
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "la-usp-icmc-traina",
+   "group_name": "GBdI — Databases and Images Group, ICMC-USP (name from general knowledge; not verified on a page)",
+   "group_name_is_official": false,
+   "institution": "Universidade de São Paulo (USP), Institute of Mathematics and Computer Sciences (ICMC)",
+   "faculty_department": "ICMC",
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "city": "São Carlos",
+   "country": "Brazil",
+   "lat": -22.0087,
+   "lon": -47.8909,
+   "official_urls": [],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Agma J. M. Traina",
+     "role": "Last author on all listed papers",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "https://doi.org/10.1109/cbms69103.2026.00218"
+    }
+   ],
+   "modalities": [
+    "histopathology/WSI",
+    "CT"
+   ],
+   "cancers": [
+    "lung",
+    "breast"
+   ],
+   "tasks": [
+    "classification",
+    "radiomics",
+    "hard-sample mining",
+    "knowledge distillation"
+   ],
+   "methods": [
+    "radiomics",
+    "CNN",
+    "knowledge distillation"
+   ],
+   "publications": [
+    {
+     "doi": "10.1109/cbms69103.2026.00218",
+     "pmid": null,
+     "title": "Knowledge Distillation with Hybrid Soft–Label Losses for Imbalanced Lung Nodule Classification",
+     "first_author": "Favoreto G",
+     "last_author": "Traina A",
+     "year": 2026,
+     "venue": "2026 IEEE 39th International Symposium on Computer-Based Medical Systems (CBMS)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "lung",
+     "finding": "Five teacher models (ResNet-50, DenseNet-121, ViT-Small, Swin-Transformer, MaxViT-Tiny) and two lightweight students (EfficientNet-B0, MobileNetV2) were evaluated across three temperatures $(\\tau)$ in 120 experiments, reducing the students' parameters by 42-97% relative to their respective teachers. On the test set, MobileNetV2 achieved the highest gain (+4% AUC) with traditional loss and MSE at $\\tau=10$, while EfficientNet-B0 improved by +2.0% with traditional loss, MSE, and Focal loss combination at $\\tau=10$.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/cbms69103.2026.00218",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.5753/sbbd.2026.249481",
+     "pmid": null,
+     "title": "Hard Sample Mining to Identify Challenging Samples for Breast Cancer Tumor Classification",
+     "first_author": "S. Uchida M",
+     "last_author": "Traina A",
+     "year": 2026,
+     "venue": "Anais do XLI Simpósio Brasileiro de Banco de Dados (SBBD 2026)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "imaging (modality to verify)",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (el resumen no contiene cifras)",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.5753/sbbd.2026.249481",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1109/isbi56570.2024.10635328",
+     "pmid": null,
+     "title": "RadPleura: A Radiomics-Based Framework for Lung Pleura Classification in Histology Images from Interstitial Lung Diseases",
+     "first_author": "Linares O",
+     "last_author": "Traina A",
+     "year": 2024,
+     "venue": "2024 IEEE International Symposium on Biomedical Imaging (ISBI)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": "lung pleura",
+     "finding": "Our experiments are promising, producing F-scores of 92% (SVM) and 91% (GBD).",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/isbi56570.2024.10635328",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1109/cbms69103.2026.00218"
+   },
+   "criterion_evidence": {
+    "C1": "3 listed publications by group members as first/last author (0 journal originals, 3 conference/proceedings chapters, 0 dataset); 3 from 2024+; found via Crossref author queries + Semantic Scholar; not an exhaustive count. Modalities: histopathology/WSI, CT; cancers: lung, breast.",
+    "C2": "Method terms from titles/abstracts: radiomics, CNN, knowledge distillation. Own vs off-the-shelf models must be judged from full text.",
+    "C3": "Venues: 2024 IEEE International Symposium on Biomedical Imaging (ISBI); 2026 IEEE 39th International Symposium on Computer-Based Medical Systems (CBMS); Anais do XLI Simpósio Brasileiro de Banco de Dados (SBBD 2026).",
+    "C4": "Pendiente de verificación (full text not read).",
+    "C5": "Pendiente de verificación (full text not read).",
+    "C6": "Pendiente de verificación (clinical co-authors not checked).",
+    "C7": "Pendiente de verificación (no doctoral call checked).",
+    "C8": "Pendiente de verificación."
+   },
+   "flags": [
+    "Only 3 oncology-imaging papers found (many other Traina papers concern COVID, fractures, or clinical oncology outside imaging); below the bar. RadPleura first author affiliated with UNICAMP AI Lab; pleura histology disease type (e.g., mesothelioma) not verified.",
+    "Some Crossref 'Traina' matches are clinicians (Memorial Sloan Kettering) and were excluded.",
+    "Official institutional pages for senior investigators were not verified (web search returned no usable faculty page); affiliation verified from the Crossref affiliation line of the most recent listed paper where present.",
+    "Findings are abstract sentences with numbers from Semantic Scholar; 'Pendiente de verificación' where no abstract was available."
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "la-unillanos-cruzroa",
+   "group_name": "GITECX & AdaLab",
+   "group_name_is_official": true,
+   "institution": "Universidad de los Llanos",
+   "faculty_department": "Pendiente de verificación",
+   "research_centre": "GITECX & AdaLab",
+   "affiliated_hospitals": [],
+   "city": "Villavicencio",
+   "country": "Colombia",
+   "lat": 4.142,
+   "lon": -73.6266,
+   "official_urls": [],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Angel Cruz-Roa",
+     "role": "Last author on all listed papers",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "https://doi.org/10.1109/sipaim67325.2025.11283363"
+    }
+   ],
+   "modalities": [
+    "histopathology/WSI"
+   ],
+   "cancers": [
+    "breast"
+   ],
+   "tasks": [
+    "segmentation",
+    "super-resolution",
+    "representation learning",
+    "multimodal language-model captioning/VQA"
+   ],
+   "methods": [
+    "U-Net",
+    "variational autoencoders",
+    "multimodal language models"
+   ],
+   "publications": [
+    {
+     "doi": "10.1109/sipaim67325.2025.11283363",
+     "pmid": null,
+     "title": "Exploration Of Microscopy Image Super-Resolution Approach For Histopathology Using Deep Learning",
+     "first_author": "Useche J",
+     "last_author": "Cruz-Roa A",
+     "year": 2025,
+     "venue": "2025 21st International Symposium on Biomedical Image Processing and Analysis (SIPAIM)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": null,
+     "finding": "A dataset of 100 whole-slide images from The Cancer Genome Atlas was processed into 570,000 2048×2048 patches, with low-resolution versions created at ×2, ×4, ×8, and ×16 via bicubic downsampling. ESRGAN+KimiaNet preserved diagnostically relevant features best, reaching PSNR 32.20 dB and SSIM 0.921 at ×2, surpassing EDSR in perceptual quality while keeping inference under 100 ms and VRAM under 200 MB.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/sipaim67325.2025.11283363",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1109/sipaim67325.2025.11283435",
+     "pmid": null,
+     "title": "Semantic Segmentation of Tissue in Histopathological Breast Cancer Images Using a U-Net",
+     "first_author": "Albarracin J",
+     "last_author": "Cruz-Roa A",
+     "year": 2025,
+     "venue": "2025 21st International Symposium on Biomedical Image Processing and Analysis (SIPAIM)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": "breast",
+     "finding": "Using a public dataset of breast cancer histopathology images from the Breast Cancer Semantic Segmentation (BCSS) challenge, the research evaluates the performance of U-Net with input sizes of 256x256 and 512x512 pixels, employing KimiaNet as a backbone pre-trained on histological images. The evaluation is based on key metrics such as Dice Coefficient, Jaccard Index (IoU), and Accuracy, revealing a robust performance with an overall Dice of up to 0.8286 and an Accuracy above 0.89, highlighting U-Net’s ability to segment complex histological structures on virtual histopathology slides.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/sipaim67325.2025.11283435",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1007/978-3-031-96255-4_17",
+     "pmid": null,
+     "title": "Exploring a Multimodal Language Model for Auto-Captioning and Visual Question Answering in Histopathology Images",
+     "first_author": "Sánchez J",
+     "last_author": "Cruz-Roa A",
+     "year": 2025,
+     "venue": "Lecture Notes in Computer Science",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": null,
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.1007/978-3-031-96255-4_17",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1109/sipaim56729.2023.10373477",
+     "pmid": null,
+     "title": "A comparative analysis between two convolutional networks architectures for semantic segmentation of histopathology breast cancer images",
+     "first_author": "Albarracin J",
+     "last_author": "Cruz-Roa A",
+     "year": 2023,
+     "venue": "2023 19th International Symposium on Medical Information Processing and Analysis (SIPAIM)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": "breast",
+     "finding": "The experimental results show that the best model was U-Net, under a binary cross entropy training, which achieves a performance among tissue classes (tumor and stroma) for semantic segmentation in terms of average accuracy of 0.8162, a Dice score of 0.6785 and Jaccard index of 0.5140. In contrast, FCN achieves an average accuracy of 0.7556, a Dice score of 0.6625 and a Jaccard index of 0.4956.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/sipaim56729.2023.10373477",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1109/isbi53787.2023.10230823",
+     "pmid": null,
+     "title": "Ensemble of Unsupervised Learned Image Representations Based On Variational Autoencoders for Lung Adenocarcinoma Subtype Differentiation",
+     "first_author": "Cano F",
+     "last_author": "Cruz-Roa A",
+     "year": 2023,
+     "venue": "2023 IEEE 20th International Symposium on Biomedical Imaging (ISBI)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": null,
+     "finding": "Lung adenocarcinoma is a type of non-small cell lung cancer that accounts for about 40% of all lung cancers, which is divided into different molecular and histological subtypes associated with particular prognosis and treatment. This representation was used to train a Random Forest classifier of three lung adenocarcinoma histology subtypes (lepidic, papillary and solid), and a 2D-visually interpretable projection from the learned embedded representation.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/isbi53787.2023.10230823",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1109/sipaim67325.2025.11283363"
+   },
+   "criterion_evidence": {
+    "C1": "5 listed publications by group members as first/last author (0 journal originals, 5 conference/proceedings chapters, 0 dataset); 3 from 2024+; found via Crossref author queries + Semantic Scholar; not an exhaustive count. Modalities: histopathology/WSI; cancers: breast.",
+    "C2": "Method terms from titles/abstracts: U-Net, variational autoencoders, multimodal language models. Own vs off-the-shelf models must be judged from full text.",
+    "C3": "Venues: 2023 19th International Symposium on Medical Information Processing and Analysis (SIPAIM); 2023 IEEE 20th International Symposium on Biomedical Imaging (ISBI); 2025 21st International Symposium on Biomedical Image Processing and Analysis (SIPAIM); Lecture Notes in Computer Science.",
+    "C4": "Pendiente de verificación (full text not read).",
+    "C5": "Pendiente de verificación (full text not read).",
+    "C6": "Pendiente de verificación (clinical co-authors not checked).",
+    "C7": "Pendiente de verificación (no doctoral call checked).",
+    "C8": "Pendiente de verificación."
+   },
+   "flags": [
+    "Cruz-Roa's 2023 ISBI paper carries a Universidad Nacional de Colombia, Cim@lab affiliation; affiliation moved to Universidad de los Llanos by 2023-2025.",
+    "Cancer type of three papers not retrieved. Early breast histopathology deep learning work (2014-2017) predates the window.",
+    "Official institutional pages for senior investigators were not verified (web search returned no usable faculty page); affiliation verified from the Crossref affiliation line of the most recent listed paper where present.",
+    "Findings are abstract sentences with numbers from Semantic Scholar; 'Pendiente de verificación' where no abstract was available."
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "la-ufs-dantas",
+   "group_name": "Image processing and machine learning (informal)",
+   "group_name_is_official": false,
+   "institution": "Universidade Federal de Sergipe (UFS)",
+   "faculty_department": "Departamento de Computação",
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "city": "São Cristóvão",
+   "country": "Brazil",
+   "lat": -11.0136,
+   "lon": -37.206,
+   "official_urls": [],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Daniel Oliveira Dantas",
+     "role": "Last author on all listed papers",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "https://doi.org/10.5220/0014478100004084"
+    }
+   ],
+   "modalities": [
+    "microscopy (blood smear)"
+   ],
+   "cancers": [
+    "leukemia"
+   ],
+   "tasks": [
+    "classification"
+   ],
+   "methods": [
+    "CNN",
+    "lightweight ensembles",
+    "Swin Transformer",
+    "data augmentation"
+   ],
+   "publications": [
+    {
+     "doi": "10.5220/0014478100004084",
+     "pmid": null,
+     "title": "Classification of Normal versus Leukemic Cells with Swin Transformer and Balanced Data Augmentation",
+     "first_author": "Braga D",
+     "last_author": "Dantas D",
+     "year": 2026,
+     "venue": "Proceedings of the 21st International Conference on Computer Vision Theory and Applications",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "microscopy (blood smear)",
+     "cancer": "leukemia",
+     "finding": "Experiments conducted on the C-NMC 2019 dataset employed transfer learning and fine-tuning to achieve optimal performance. The proposed approach achieved an F1-score of 99.44%, outperforming previously reported CNN-based and handcrafted feature methods.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.5220/0014478100004084",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.3390/computers11080125",
+     "pmid": null,
+     "title": "Interpretable Lightweight Ensemble Classification of Normal versus Leukemic Cells",
+     "first_author": "de Sant’Anna Y",
+     "last_author": "Dantas D",
+     "year": 2022,
+     "venue": "Computers",
+     "type": "original",
+     "group_role": "last",
+     "modality": "microscopy (blood smear)",
+     "cancer": "leukemia",
+     "finding": "Pendiente de verificación (el resumen no contiene cifras)",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.3390/computers11080125",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1109/iscc53001.2021.9631499",
+     "pmid": null,
+     "title": "Lightweight Classification of Normal Versus Leukemic Cells Using Feature Extraction",
+     "first_author": "De Sant' Anna Y",
+     "last_author": "Dantas D",
+     "year": 2021,
+     "venue": "2021 IEEE Symposium on Computers and Communications (ISCC)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "microscopy (blood smear)",
+     "cancer": "leukemia",
+     "finding": "Pendiente de verificación (el resumen no contiene cifras)",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/iscc53001.2021.9631499",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.5220/0010257406850692",
+     "pmid": null,
+     "title": "Classification of Normal versus Leukemic Cells with Data Augmentation and Convolutional Neural Networks",
+     "first_author": "Maurício de Oliveira J",
+     "last_author": "Dantas D",
+     "year": 2021,
+     "venue": "Proceedings of the 16th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "microscopy (blood smear)",
+     "cancer": "leukemia",
+     "finding": "The tested architectures were VGG16, VGG19 and Xception. The proposed method achieved an F1-score of 92.60%, the highest one when compared to other participants’ published results and eighth position when compared to the weighted F1-score provided by the competition leaderboard.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.5220/0010257406850692",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.5220/0014478100004084"
+   },
+   "criterion_evidence": {
+    "C1": "4 listed publications by group members as first/last author (1 journal originals, 3 conference/proceedings chapters, 0 dataset); 1 from 2024+; found via Crossref author queries + Semantic Scholar; not an exhaustive count. Modalities: microscopy (blood smear); cancers: leukemia.",
+    "C2": "Method terms from titles/abstracts: CNN, lightweight ensembles, Swin Transformer, data augmentation. Own vs off-the-shelf models must be judged from full text.",
+    "C3": "Venues: 2021 IEEE Symposium on Computers and Communications (ISCC); Computers; Proceedings of the 16th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications; Proceedings of the 21st International Conference on Computer Vision Theory and Applications.",
+    "C4": "Pendiente de verificación (full text not read).",
+    "C5": "Pendiente de verificación (full text not read).",
+    "C6": "Pendiente de verificación (clinical co-authors not checked).",
+    "C7": "Pendiente de verificación (no doctoral call checked).",
+    "C8": "Pendiente de verificación."
+   },
+   "flags": [
+    "4 papers on the same leukemia cell dataset family (ALL-IDB type; dataset not verified); narrow scope.",
+    "Official institutional pages for senior investigators were not verified (web search returned no usable faculty page); affiliation verified from the Crossref affiliation line of the most recent listed paper where present.",
+    "Findings are abstract sentences with numbers from Semantic Scholar; 'Pendiente de verificación' where no abstract was available."
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "la-ug-avina",
+   "group_name": "Telematics and Digital Signal Processing Research Groups (CAs)",
+   "group_name_is_official": true,
+   "institution": "Universidad de Guanajuato",
+   "faculty_department": "Engineering Division (Campus Irapuato-Salamanca; per affiliation, truncated)",
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "city": "Salamanca",
+   "country": "Mexico",
+   "lat": 20.5719,
+   "lon": -101.195,
+   "official_urls": [],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Juan Gabriel Avina-Cervantes",
+     "role": "Last author on listed papers",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "https://doi.org/10.3390/technologies14010034"
+    }
+   ],
+   "modalities": [
+    "MRI"
+   ],
+   "cancers": [
+    "brain"
+   ],
+   "tasks": [
+    "segmentation"
+   ],
+   "methods": [
+    "lightweight U-Net",
+    "ConvNeXt"
+   ],
+   "publications": [
+    {
+     "doi": "10.3390/technologies14010034",
+     "pmid": null,
+     "title": "Multi-Scale ConvNeXt for Robust Brain Tumor Segmentation in Multimodal MRI",
+     "first_author": "Lopez-Ramirez J",
+     "last_author": "Avina-Cervantes J",
+     "year": 2026,
+     "venue": "Technologies",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "brain",
+     "finding": "Magnetic resonance images drawn from the BraTS 2021, 2023, and 2024 datasets serve as case studies for evaluating brain tumor segmentation performance. On BraTS 2021, the model achieves a Dice similarity coefficient (DSC) of 0.8956 and a mean intersection over union (IoU) of 0.8122, with a sensitivity of 0.8761, a specificity of 0.9964, and an accuracy of 0.9878.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.3390/technologies14010034",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.3390/technologies12100183",
+     "pmid": null,
+     "title": "Brain Tumor Segmentation from Optimal MRI Slices Using a Lightweight U-Net",
+     "first_author": "Hernandez-Gutierrez F",
+     "last_author": "Avina-Cervantes J",
+     "year": 2024,
+     "venue": "Technologies",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "brain",
+     "finding": "However, known deep learning-based works usually directly feed the 3D volume into the model, which causes excessive computational complexity. This enhancement involves an automatic slice selection from the MRI T2 modality volumetric images containing the most relevant tumor information and implementing an adaptive learning rate to avoid local minima.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.3390/technologies12100183",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.3390/technologies14010034"
+   },
+   "criterion_evidence": {
+    "C1": "2 listed publications by group members as first/last author (2 journal originals, 0 conference/proceedings chapters, 0 dataset); 2 from 2024+; found via Crossref author queries + Semantic Scholar; not an exhaustive count. Modalities: MRI; cancers: brain.",
+    "C2": "Method terms from titles/abstracts: lightweight U-Net, ConvNeXt. Own vs off-the-shelf models must be judged from full text.",
+    "C3": "Venues: Technologies.",
+    "C4": "Pendiente de verificación (full text not read).",
+    "C5": "Pendiente de verificación (full text not read).",
+    "C6": "Pendiente de verificación (clinical co-authors not checked).",
+    "C7": "Pendiente de verificación (no doctoral call checked).",
+    "C8": "Pendiente de verificación."
+   },
+   "flags": [
+    "Only 2 papers found; below the bar. City approximate.",
+    "Official institutional pages for senior investigators were not verified (web search returned no usable faculty page); affiliation verified from the Crossref affiliation line of the most recent listed paper where present.",
+    "Findings are abstract sentences with numbers from Semantic Scholar; 'Pendiente de verificación' where no abstract was available."
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "la-imss-ug-murillo",
+   "group_name": "Mammo-MX (IMSS Guanajuato + Universidad de Guanajuato collaboration)",
+   "group_name_is_official": false,
+   "institution": "Instituto Mexicano del Seguro Social (IMSS), Unidad de Investigación en Epidemiología Clínica, OOAD Guanajuato; Universidad de Guanajuato",
+   "faculty_department": "Pendiente de verificación",
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "city": "Guanajuato",
+   "country": "Mexico",
+   "lat": 21.019,
+   "lon": -101.2574,
+   "official_urls": [],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Blanca Murillo-Ortiz",
+     "role": "First or last author",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "https://doi.org/10.3390/diagnostics16040517"
+    },
+    {
+     "name": "Luis Carlos Padierna",
+     "role": "First author of ACDSA 2026 paper",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "https://doi.org/10.3390/diagnostics16040517"
+    }
+   ],
+   "modalities": [
+    "mammography",
+    "electrical impedance mammography"
+   ],
+   "cancers": [
+    "breast"
+   ],
+   "tasks": [
+    "dataset",
+    "classification",
+    "evaluation of commercial AI-CAD"
+   ],
+   "methods": [
+    "classical ML classifiers",
+    "image fusion",
+    "commercial AI-CAD evaluation"
+   ],
+   "publications": [
+    {
+     "doi": "10.3390/diagnostics16040517",
+     "pmid": "41750667",
+     "title": "Evaluation of the Diagnostic Accuracy of Comercially Available AI-CAD Solution in Mammography Screening in Mexican Women (Mammo-MX Database)",
+     "first_author": "Murillo-Ortiz B",
+     "last_author": "Espejo-Fonseca A",
+     "year": 2026,
+     "venue": "Diagnostics",
+     "type": "dataset",
+     "group_role": "first",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "Methods: A total of 9560 mammographic images from 2390 Mexican women (age: 54.14 ± 8.72 years) were labeled according to ACR (American College of Radiology) density (A-D) and BI-RADS 1, 2, and 3 (low risk), and BI-RADS 4 and 5 (high risk). Results: The classification of MLO and CC projections had a mean sensitivity of 0.81 (95% CI: 0.797–0.829), a specificity of 0.70 (95% CI: 0.686–0.722), and an accuracy of 0.71 (95% CI: 0.698–0.734) in differentiating between low and high risk.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.3390/diagnostics16040517",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1109/acdsa67686.2026.11467893",
+     "pmid": null,
+     "title": "Comparative Evaluation of Classical Machine Learning Classifiers on Mammo-MX: A Dataset for Breast Cancer Diagnosis in Mexican Women",
+     "first_author": "Padierna L",
+     "last_author": "Murillo-Ortiz B",
+     "year": 2026,
+     "venue": "2026 International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "Feature extraction from mammogram images was conducted using three pretrained convolutional neural networks: VGG-19, ResNet-50, and Inception V3. The performance metrics-accuracy, precision, sensitivity, and specificity-reached a maximum value of 0.72.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/acdsa67686.2026.11467893",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1088/2632-2153/ae275c",
+     "pmid": null,
+     "title": "Mammo-MX: an x-ray mammography dataset for computer-aided diagnosis of breast cancer",
+     "first_author": "Olivia Murillo-Ortiz B",
+     "last_author": "Rivera Rivera S",
+     "year": 2025,
+     "venue": "Machine Learning: Science and Technology",
+     "type": "dataset",
+     "group_role": "first",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "Breast cancer has been the leading cause of cancer-related deaths among Mexican women since 2006, underscoring the need for improved diagnostic tools and accessible datasets for artificial intelligence (AI). The dataset was acquired between 2023-2024 at the Jalisco Breast Clinic using a HOLOGIC® Selenia Dimensions full-field digital mammography system, ensuring high-quality imaging.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1088/2632-2153/ae275c",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1007/978-3-032-09044-7_21",
+     "pmid": null,
+     "title": "Electrical Impedance Mammography Image Fusion Using the Gaussian Pyramid Method for Binary Classification",
+     "first_author": "Alvarado Godinez J",
+     "last_author": "Murillo-Ortiz B",
+     "year": 2025,
+     "venue": "Lecture Notes in Computer Science",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "electrical impedance mammography",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.1007/978-3-032-09044-7_21",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.3390/app15147735",
+     "pmid": null,
+     "title": "Information Merging for Improving Automatic Classification of Electrical Impedance Mammography Images",
+     "first_author": "Alvarado-Godinez J",
+     "last_author": "Murillo-Ortiz B",
+     "year": 2025,
+     "venue": "Applied Sciences",
+     "type": "original",
+     "group_role": "last",
+     "modality": "electrical impedance mammography",
+     "cancer": "breast",
+     "finding": "According to the obtained results, the best performance was achieved using Wavelet–PCA fusion in combination with XGBoost as a classifier, yielding an accuracy rate of 89.5% and an F1-score of 81.5%.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.3390/app15147735",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.3390/diagnostics16040517"
+   },
+   "criterion_evidence": {
+    "C1": "5 listed publications by group members as first/last author (1 journal originals, 2 conference/proceedings chapters, 2 dataset); 5 from 2024+; found via Crossref author queries + Semantic Scholar; not an exhaustive count. Modalities: mammography, electrical impedance mammography; cancers: breast.",
+    "C2": "Method terms from titles/abstracts: classical ML classifiers, image fusion, commercial AI-CAD evaluation. Own vs off-the-shelf models must be judged from full text.",
+    "C3": "Venues: 2026 International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA); Applied Sciences; Diagnostics; Lecture Notes in Computer Science; Machine Learning: Science and Technology.",
+    "C4": "Pendiente de verificación (full text not read).",
+    "C5": "Pendiente de verificación (full text not read).",
+    "C6": "Pendiente de verificación (clinical co-authors not checked).",
+    "C7": "Pendiente de verificación (no doctoral call checked).",
+    "C8": "Pendiente de verificación."
+   },
+   "flags": [
+    "Includes a diagnostic-accuracy evaluation of a commercial AI-CAD (not new model development).",
+    "Mammo-MX last author (Rivera Rivera S.) affiliation absent from Crossref; Murillo-Ortiz first author. City approximate.",
+    "Official institutional pages for senior investigators were not verified (web search returned no usable faculty page); affiliation verified from the Crossref affiliation line of the most recent listed paper where present.",
+    "Findings are abstract sentences with numbers from Semantic Scholar; 'Pendiente de verificación' where no abstract was available."
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "la-unicamp-lids-falcao",
+   "group_name": "Laboratory of Image Data Science (LIDS)",
+   "group_name_is_official": true,
+   "institution": "Universidade Estadual de Campinas (UNICAMP)",
+   "faculty_department": "Institute of Computing",
+   "research_centre": "LIDS",
+   "affiliated_hospitals": [],
+   "city": "Campinas",
+   "country": "Brazil",
+   "lat": -22.9056,
+   "lon": -47.0608,
+   "official_urls": [],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Alexandre X. Falcão",
+     "role": "Last author on listed papers",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "https://doi.org/10.1109/embc53108.2024.10781962"
+    }
+   ],
+   "modalities": [
+    "MRI"
+   ],
+   "cancers": [
+    "brain"
+   ],
+   "tasks": [
+    "segmentation",
+    "interactive model design"
+   ],
+   "methods": [
+    "user-assisted neural network design"
+   ],
+   "publications": [
+    {
+     "doi": "10.1109/embc53108.2024.10781962",
+     "pmid": "40038984",
+     "title": "Interactive Image Selection and Training for Brain Tumor Segmentation Network",
+     "first_author": "Cerqueira M",
+     "last_author": "Falcão A",
+     "year": 2024,
+     "venue": "2024 46th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "brain",
+     "finding": "Pendiente de verificación (el resumen no contiene cifras)",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/embc53108.2024.10781962",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1117/12.2669770",
+     "pmid": null,
+     "title": "Building brain tumor segmentation networks with user-assisted filter estimation and selection",
+     "first_author": "Cerqueira M",
+     "last_author": "Falcão A",
+     "year": 2023,
+     "venue": "18th International Symposium on Medical Information Processing and Analysis",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "brain",
+     "finding": "For evaluation, we build a simple U-shaped encoder-decoder network, named sU-Net, for glioblastoma segmentation using T1Gd and FLAIR MRI scans, varying the encoder’s training method, using FLIM, MS-FLIM, and backpropagation algorithm.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1117/12.2669770",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.5753/sibgrapi.est.2023.27455",
+     "pmid": null,
+     "title": "User-Assisted Design of a Neural Network for Brain Tumor Segmentation",
+     "first_author": "Cerqueira M",
+     "last_author": "Falcão A",
+     "year": 2023,
+     "venue": "Anais Estendidos da XXXVI Conference on Graphics, Patterns and Images (SIBRAPI Estendido 2023)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "brain",
+     "finding": "Pendiente de verificación (el resumen no contiene cifras)",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.5753/sibgrapi.est.2023.27455",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1109/embc53108.2024.10781962"
+   },
+   "criterion_evidence": {
+    "C1": "3 listed publications by group members as first/last author (0 journal originals, 3 conference/proceedings chapters, 0 dataset); 1 from 2024+; found via Crossref author queries + Semantic Scholar; not an exhaustive count. Modalities: MRI; cancers: brain.",
+    "C2": "Method terms from titles/abstracts: user-assisted neural network design. Own vs off-the-shelf models must be judged from full text.",
+    "C3": "Venues: 18th International Symposium on Medical Information Processing and Analysis; 2024 46th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC); Anais Estendidos da XXXVI Conference on Graphics, Patterns and Images (SIBRAPI Estendido 2023).",
+    "C4": "Pendiente de verificación (full text not read).",
+    "C5": "Pendiente de verificación (full text not read).",
+    "C6": "Pendiente de verificación (clinical co-authors not checked).",
+    "C7": "Pendiente de verificación (no doctoral call checked).",
+    "C8": "Pendiente de verificación."
+   },
+   "flags": [
+    "Only 3 brain tumor papers found; this is NOT the MICLab (Rittner) group. MICLab Crossref search returned lobe segmentation and DTI, not cancer.",
+    "Official institutional pages for senior investigators were not verified (web search returned no usable faculty page); affiliation verified from the Crossref affiliation line of the most recent listed paper where present.",
+    "Findings are abstract sentences with numbers from Semantic Scholar; 'Pendiente de verificación' where no abstract was available."
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "la-usp-poli-kim",
+   "group_name": "Polytechnic School mammography AI (informal)",
+   "group_name_is_official": false,
+   "institution": "Universidade de São Paulo (USP), Escola Politécnica",
+   "faculty_department": "Department of Electronic Systems Engineering",
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "city": "São Paulo",
+   "country": "Brazil",
+   "lat": -23.5558,
+   "lon": -46.7298,
+   "official_urls": [],
+   "github": null,
+   "senior_investigators": [
+    {
+     "name": "Hae Yong Kim",
+     "role": "Last author",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "https://doi.org/10.1002/ima.70436"
+    }
+   ],
+   "modalities": [
+    "mammography"
+   ],
+   "cancers": [
+    "breast"
+   ],
+   "tasks": [
+    "classification",
+    "multi-view"
+   ],
+   "methods": [
+    "EfficientNet end-to-end",
+    "transfer learning"
+   ],
+   "publications": [
+    {
+     "doi": "10.1002/ima.70436",
+     "pmid": null,
+     "title": "A Comprehensive Study of Transfer Learning, Resolution Reduction, and Multi‐View Classification for Breast Cancer Detection in Mammograms",
+     "first_author": "Petrini D",
+     "last_author": "Kim H",
+     "year": 2026,
+     "venue": "International Journal of Imaging Systems and Technology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "In this study, we close that gap through a systematic empirical investigation organized around five interrelated questions: (1) the role of patch classifiers, (2) the transferability of natural‐image‐trained backbones, (3) the advantages of “learn‐to‐resize” over conventional downscaling, (4) the contribution of multi‐view integration, and (5) the robustness of findings across varying image quality. Questions (3) and (5) are addressed here for the first time, while questions (1), (2), and (4) are re‐examined within a unified protocol that reveals dataset‐quality dependencies invisible to prior single‐dataset studies.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1002/ima.70436",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1109/access.2022.3193250",
+     "pmid": null,
+     "title": "Breast Cancer Diagnosis in Two-View Mammography Using End-to-End Trained EfficientNet-Based Convolutional Network",
+     "first_author": "Petrini D",
+     "last_author": "Kim H",
+     "year": 2022,
+     "venue": "IEEE Access",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast",
+     "finding": "To ensure statistical robustness, we test our system twice using: (a) 5-fold cross validation; and (b) the original training/test division of the dataset. Our technique reached an AUC of 0.9344 using 5-fold cross validation (accuracy, sensitivity and specificity are 85.13% at the equal error rate point of ROC).",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/access.2022.3193250",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1002/ima.70436"
+   },
+   "criterion_evidence": {
+    "C1": "2 listed publications by group members as first/last author (2 journal originals, 0 conference/proceedings chapters, 0 dataset); 1 from 2024+; found via Crossref author queries + Semantic Scholar; not an exhaustive count. Modalities: mammography; cancers: breast.",
+    "C2": "Method terms from titles/abstracts: EfficientNet end-to-end, transfer learning. Own vs off-the-shelf models must be judged from full text.",
+    "C3": "Venues: IEEE Access; International Journal of Imaging Systems and Technology.",
+    "C4": "Pendiente de verificación (full text not read).",
+    "C5": "Pendiente de verificación (full text not read).",
+    "C6": "Pendiente de verificación (clinical co-authors not checked).",
+    "C7": "Pendiente de verificación (no doctoral call checked).",
+    "C8": "Pendiente de verificación."
+   },
+   "flags": [
+    "Only 2 papers found (the surname 'Kim' collides with many Korean authors in Crossref); below the bar.",
+    "Official institutional pages for senior investigators were not verified (web search returned no usable faculty page); affiliation verified from the Crossref affiliation line of the most recent listed paper where present.",
+    "Findings are abstract sentences with numbers from Semantic Scholar; 'Pendiente de verificación' where no abstract was available."
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "la-supp-unal-mindlab",
+   "supplements": "la-unal-mindlab",
+   "group_name": "MindLab (Fabio A. González)",
+   "publications": [
+    {
+     "doi": "10.1109/isbi61048.2026.11515515",
+     "pmid": null,
+     "title": "From Binary to Continuous: Learning to Continuously Quantify Histopathological Patterns from Binary Labeled Images",
+     "first_author": "Acosta-Velasquez R",
+     "last_author": "González F",
+     "year": 2026,
+     "venue": "2026 IEEE 23rd International Symposium on Biomedical Imaging (ISBI)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": null,
+     "finding": "Pendiente de verificación (el resumen no contiene cifras)",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/isbi61048.2026.11515515",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1109/sipaim67325.2025.11283313",
+     "pmid": null,
+     "title": "Improving the performance of multimodal large language models on histopathology images classification",
+     "first_author": "Sierra-Molina J",
+     "last_author": "González F",
+     "year": 2025,
+     "venue": "2025 21st International Symposium on Biomedical Image Processing and Analysis (SIPAIM)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": "gastrointestinal",
+     "finding": "In this work, we evaluate Gemini-2.0-flash-lite on the MHIST dataset and improve its performance through five few-shot in-context learning strategies (including random-k, KNN, and KNN+distance), exploring the impact of providing contextual support images to Gemini.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/sipaim67325.2025.11283313",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1109/sipaim67325.2025.11283194",
+     "pmid": null,
+     "title": "Uncertainty Quantification for Metaplasia Detection in Gastrointestinal Histopathology Images",
+     "first_author": "Acosta-Velasquez R",
+     "last_author": "González F",
+     "year": 2025,
+     "venue": "2025 21st International Symposium on Biomedical Image Processing and Analysis (SIPAIM)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": "gastrointestinal",
+     "finding": "Pendiente de verificación (el resumen no contiene cifras)",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/sipaim67325.2025.11283194",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    }
+   ],
+   "flags": [
+    "Supplement: only publications NOT already listed in first-pass candidate la-unal-mindlab (deduplicated by DOI).",
+    "Findings are abstract sentences containing numbers from the Semantic Scholar record; Crossref first/last-author affiliations checked per paper."
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "la-supp-ufrj-peb",
+   "supplements": "la-ufrj-peb",
+   "group_name": "PEB/COPPE (Wagner Pereira)",
+   "publications": [
+    {
+     "doi": "10.1109/cce72160.2026.11735004",
+     "pmid": null,
+     "title": "Assessing Image-Adjusting Configurations for Breast Tumor Classification in Ultrasound Images Using Convolutional Neural Networks",
+     "first_author": "Gómez-Flores W",
+     "last_author": "Pereira W",
+     "year": 2026,
+     "venue": "2026 23rd International Conference on Electrical Engineering, Computing Science and Automatic Control (CCE)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "ultrasound",
+     "cancer": "breast",
+     "finding": "We use four pre-trained CNN architectures trained on RadImageNet to address two classification tasks: distinguishing benign from malignant tumors and classifying tumors into BI-RADS categories 2-5.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/cce72160.2026.11735004",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1109/gmepe/pahce69420.2026.11550338",
+     "pmid": null,
+     "title": "BI-RADS Classification of Breast Tumors in Ultrasound Using Convolutional Autoencoder-Based Feature Extractor",
+     "first_author": "Gómez-Flores W",
+     "last_author": "Pereira W",
+     "year": 2026,
+     "venue": "2026 Global Medical Engineering Physics Exchanges/ Pan American Health Care Exchanges (GMEPE/PAHCE)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "ultrasound",
+     "cancer": "breast",
+     "finding": "The experiments use a dataset consisting of 1875 BUS images, with tumors annotated according to BI-RADS categories 2-5. The results indicate that this approach outperforms four pre-trained CNNs and two CAE-based methods in BI-RADS classification, achieving a global accuracy of 0.68.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/gmepe/pahce69420.2026.11550338",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1109/cce67728.2025.11271956",
+     "pmid": null,
+     "title": "A Reconfigurable Multiview CNN for Breast Tumor Classification Using Intra- and Peritumoral Regions",
+     "first_author": "Gómez-Flores W",
+     "last_author": "Pereira W",
+     "year": 2025,
+     "venue": "2025 22nd International Conference on Electrical Engineering, Computing Science and Automatic Control (CCE)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "ultrasound",
+     "cancer": "breast",
+     "finding": "Specifically, this configuration yields a sensitivity of 0.856, a specificity of 0.906, and an area under the curve (AUC) of 0.955 for mammography. For breast ultrasound, this configuration achieves a sensitivity of 0.813, a specificity of 0.904, and an AUC of 0.933.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/cce67728.2025.11271956",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1109/gmepe/pahce65777.2025.11002817",
+     "pmid": null,
+     "title": "A Novel Curriculum Sampling Method for Hard Observations Classification in Breast Cancer Ultrasound",
+     "first_author": "Motta P",
+     "last_author": "de Albuquerque Pereira W",
+     "year": 2025,
+     "venue": "2025 Global Medical Engineering Physics Exchanges/ Pan American Health Care Exchanges (GMEPE/PAHCE)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "ultrasound",
+     "cancer": "breast",
+     "finding": "Breast cancer is the most common neoplastic disease among women, with over 2.3 million diagnoses and 685,000 deaths recorded globally in 2020. In Brazil, it is estimated that 73,610 cases will be diagnosed between 2023 and 2025, corresponding to 66.54 new cases per 100,000 women.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/gmepe/pahce65777.2025.11002817",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1007/978-3-031-94934-0_96",
+     "pmid": null,
+     "title": "Breast Lesion Classification Through Segmentation of the Upper Half of Lesions Obtained from Ultrasound Images",
+     "first_author": "Guimarães L",
+     "last_author": "Pereira W",
+     "year": 2025,
+     "venue": "IFMBE Proceedings",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "ultrasound",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.1007/978-3-031-94934-0_96",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1007/978-3-031-94934-0_63",
+     "pmid": null,
+     "title": "Hard Sample Analysis of Breast Ultrasound Dataset for Tumour Classification",
+     "first_author": "Motta P",
+     "last_author": "de Albuquerque Pereira W",
+     "year": 2025,
+     "venue": "IFMBE Proceedings",
+     "type": "dataset",
+     "group_role": "last",
+     "modality": "ultrasound",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.1007/978-3-031-94934-0_63",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1007/s42600-021-00137-4",
+     "pmid": null,
+     "title": "U-Net and SegNet performances on lesion segmentation of breast ultrasonography images",
+     "first_author": "Vianna P",
+     "last_author": "de Albuquerque Pereira W",
+     "year": 2021,
+     "venue": "Research on Biomedical Engineering",
+     "type": "original",
+     "group_role": "last",
+     "modality": "ultrasound",
+     "cancer": "breast",
+     "finding": "Using a dataset of 2054 images, obtained in partnership with the National Cancer Institute, we compared the automatic segmentation performed by the networks with a manual segmentation made by a specialist. Among the two proposed architectures, U-Net obtained better results in this task, obtaining a dice coefficient of 86.3%, and took 68.3% less training time than the SegNet, which achieved a dice score of 81.1%.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1007/s42600-021-00137-4",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    }
+   ],
+   "flags": [
+    "Supplement: only publications NOT already listed in first-pass candidate la-ufrj-peb (deduplicated by DOI).",
+    "Findings are abstract sentences containing numbers from the Semantic Scholar record; Crossref first/last-author affiliations checked per paper."
+   ],
+   "exclusion_reason": null
+  },
+  {
+   "id": "la-supp-ufu-facom",
+   "supplements": "la-ufu-facom",
+   "group_name": "UFU Faculty of Computing",
+   "publications": [
+    {
+     "doi": "10.1109/sibgrapi72550.2026.11799132",
+     "pmid": null,
+     "title": "Adaptive Evidential Knowledge Distillation for the Histopathological Classification of Oral Lesions",
+     "first_author": "de Abreu Júnior C",
+     "last_author": "Nascimento M",
+     "year": 2026,
+     "venue": "2026 39th SIBGRAPI Conference on Graphics, Patterns and Images (SIBGRAPI)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": null,
+     "finding": "The image-only EfficientNet-B0 to MobileNetV3-Small ensemble achieved the best balanced accuracy (0.9236), precision (0.9412), and specificity (0.9583). The multimodal RegNetY + MetaBlock configuration achieved a sensitivity of 1.0000, AUC of 0.9808, and the lowest Brier Score (0.0726).",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/sibgrapi72550.2026.11799132",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1109/cbms65348.2025.00032",
+     "pmid": null,
+     "title": "Infrared Breast Image Segmentation Using Deep Neural Networks on Thermographic Images",
+     "first_author": "Da Silva e Souza Pinto T",
+     "last_author": "Fernandes H",
+     "year": 2025,
+     "venue": "2025 IEEE 38th International Symposium on Computer-Based Medical Systems (CBMS)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "infrared thermography",
+     "cancer": "breast",
+     "finding": "In this work, we propose a method for segmenting infrared breast images using the DeepLabV3+ Convolutional Neural Network (CNN). Results achieved an average accuracy of 98.69%, an Intersection over Union (IoU) of 97.18%, and a precision of 98.48%, demonstrating a clear improvement over previous approaches, particularly in terms of segmentation quality, making our method a robust tool for enhancing automated breast cancer detection.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/cbms65348.2025.00032",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1016/j.bspc.2023.104978",
+     "pmid": null,
+     "title": "A stain color normalization with robust dictionary learning for breast cancer histological images processing",
+     "first_author": "Tosta T",
+     "last_author": "do Nascimento M",
+     "year": 2023,
+     "venue": "Biomedical Signal Processing and Control",
+     "type": "original",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": "breast",
+     "finding": "Pendiente de verificación (resumen no recuperado de Crossref ni Semantic Scholar)",
+     "source_level": "title-level only (Crossref metadata)",
+     "url": "https://doi.org/10.1016/j.bspc.2023.104978",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1109/sibgrapi55357.2022.9991780",
+     "pmid": null,
+     "title": "Classification of lymphomas images with polynomial strategy: An application with Ridge regularization",
+     "first_author": "Pereira D",
+     "last_author": "Do Nascimento M",
+     "year": 2022,
+     "venue": "2022 35th SIBGRAPI Conference on Graphics, Patterns and Images (SIBGRAPI)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": "lymphoma",
+     "finding": "The feature vectors were classified by applying the cross-validation technique with 10 folds. The proposed approach provided values around 0.97 of IAM and 99% of ACC for investigated groups.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/sibgrapi55357.2022.9991780",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1109/cbms55023.2022.00022",
+     "pmid": null,
+     "title": "CNN optimization using surrogate evolutionary algorithm for breast cancer detection using infrared images",
+     "first_author": "Goncalves C",
+     "last_author": "Fernandes H",
+     "year": 2022,
+     "venue": "2022 IEEE 35th International Symposium on Computer-Based Medical Systems (CBMS)",
+     "type": "conference",
+     "group_role": "last",
+     "modality": "infrared thermography",
+     "cancer": "breast",
+     "finding": "In this work we propose a random forest surrogate combined with two bio-inspired optimization algorithm, genetic algorithms (GA) and particle swarm optimization (PSO) used to find good CNN fully connected layer architecture and hyperparameters for three state of the art CNNs: VGG-16, Resnet-50 and Densenet-201. The proposed model improved F1-score from 0.92 to 1 for the Densenet using the GA and also Resnet from 0.85 of F1-score to 0.92 using the PSO.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1109/cbms55023.2022.00022",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    },
+    {
+     "doi": "10.1016/j.compbiomed.2021.105205",
+     "pmid": "35065408",
+     "title": "CNN architecture optimization using bio-inspired algorithms for breast cancer detection in infrared images",
+     "first_author": "Gonçalves C",
+     "last_author": "Fernandes H",
+     "year": 2022,
+     "venue": "Computers in Biology and Medicine",
+     "type": "original",
+     "group_role": "last",
+     "modality": "infrared thermography",
+     "cancer": "breast",
+     "finding": "In this study, we use two bio-inspired optimization techniques, genetic algorithm and particle swarm optimization to find good hyperparameters and architectures for the fully connected layers of three state of the art CNNs: VGG-16, ResNet-50 and DenseNet-201. Through use of optimization techniques, we obtained F1-score results above 0.90 for all three networks, an improvement from 0.66 of the F1-score to 0.92 of the F1-score for the VGG-16.",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1016/j.compbiomed.2021.105205",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field absent)"
+    },
+    {
+     "doi": "10.1080/21681163.2021.1902401",
+     "pmid": null,
+     "title": "Evaluation of statistical and Haralick texture features for lymphoma histological images classification",
+     "first_author": "Azevedo Tosta T",
+     "last_author": "do Nascimento M",
+     "year": 2021,
+     "venue": "Computer Methods in Biomechanics and Biomedical Engineering: Imaging & Visualization",
+     "type": "original",
+     "group_role": "last",
+     "modality": "histopathology/WSI",
+     "cancer": "lymphoma",
+     "finding": "Pendiente de verificación (el resumen no contiene cifras)",
+     "source_level": "abstract (Semantic Scholar record)",
+     "url": "https://doi.org/10.1080/21681163.2021.1902401",
+     "crossref_check": "DOI resolved in Crossref; authors/affiliations read from the Crossref record (affiliation field present)"
+    }
+   ],
+   "flags": [
+    "Supplement: only publications NOT already listed in first-pass candidate la-ufu-facom (deduplicated by DOI).",
+    "Findings are abstract sentences containing numbers from the Semantic Scholar record; Crossref first/last-author affiliations checked per paper.",
+    "PI Henrique Fernandes (UFU) papers added in addition to Nascimento's; the first pass lists only Zanchetta do Nascimento and Backes for this group (Backes now appears with UFSCar affiliation)."
+   ],
+   "exclusion_reason": null
+  }
+ ]
+}

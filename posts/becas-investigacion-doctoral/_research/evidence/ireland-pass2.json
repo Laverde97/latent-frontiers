@@ -1,0 +1,1052 @@
+{
+ "region": "ireland",
+ "search_date": "2026-12-18",
+ "notes": [
+  "Second pass (pass 2) complementing evidence/ireland.json. Sources: Crossref (affiliation and author-position filtering), Semantic Scholar Graph API, DBLP (blocked by anti-bot page), WebSearch/WebFetch. OpenAlex and PubMed not used.",
+  "source_level \"metadata\" = bibliographic record only (Crossref / Semantic Scholar) with no abstract read; \"abstract\" = abstract text read from Semantic Scholar or Crossref. No full text was read.",
+  "Entries with \"supplements\" carry only publications NOT present in ireland.json for the same id; merge them into the first-pass candidate.",
+  "Crossref affiliation metadata is incomplete (many Elsevier/Springer records have none) so group discovery by affiliation is biased towards publishers that deposit affiliations (IEEE, MDPI, IET, Wiley, Taylor and Francis); papers lacking affiliation data cannot be located by this method.",
+  "Leads checked and not substantiated: UCD/Mater radiomics (Mater-UCD imaging AI news concerns CT-to-MRI synthesis for spine and coronary angiography, not cancer); Maynooth Hamilton (Dahyot: no cancer-imaging paper found); UCC School of CS&IT (Younis/Minghim: genomic/RNA-seq, not imaging); Galway O'Halloran microwave imaging (dielectric/hardware papers, no AI); TCD CS&Stats, CURAM, Breast Check, Precision Oncology Ireland and Irish MICCAI-challenge teams: no verifiable cancer-imaging AI output found with these methods.",
+  "Maynooth International Engineering College (Fuzhou, China) papers match \"Maynooth\" but are Chinese-campus work and were discarded. Deciphex (Dublin company, toxicologic pathology with DCU) and IBM Research Ireland are industry and not counted.",
+  "ATU (Donegal) Henna group: two papers (few-shot brain tumour classification 2025; multi-graph CNN breast cancer 2022 with Cullen as last author) - kept out of candidates because the senior authors differ and one record is a preprint-level item."
+ ],
+ "queries": [
+  {
+   "source": "crossref",
+   "query": "query.bibliographic = 14 topic strings (deep learning cancer MRI; histopathology WSI; radiomics CT; mammography; lung nodule CT; dermoscopy melanoma; polyp colonoscopy; tumour segmentation CNN; PET/CT; ultrasound; prostate MRI; brain tumour; Raman spectroscopy imaging; DBT) x query.affiliation in {Ireland, Dublin, Cork Ireland, Galway, Limerick, Maynooth}, from-pub-date 2021-01-01, title filtered for cancer+ML+imaging terms and Irish affiliation on any author -> 73 records screened",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "crossref",
+   "query": "8 topic strings (deep learning cancer detection; WSI histopathology; MRI tumour segmentation; CT radiomics; mammogram; skin lesion melanoma; colonoscopy polyp; ultrasound tumour) x 12 Irish institution names (TU Dublin, Munster TU, DCU, TCD, RCSI, UCC, UCD, University of Galway, Insight, ATU, UL, Maynooth) -> 51 records screened",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "crossref",
+   "query": "query.author = Conor Ryan; Pepijn van de Ven; Brian Mac Namee; Padraig Cunningham; Michael Madden; Rozenn Dahyot; Luca Longo; Shagufta Henna; Hamail Ayaz + \"cancer imaging deep learning\" / \"tumour image segmentation classification\" (first/last-author position filter)",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "crossref",
+   "query": "query.affiliation = University of Limerick / Atlantic Technological University x 5-6 cancer-imaging topic strings",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "semanticscholar",
+   "query": "Author searches and author/papers listing (fields title,year,venue,externalIds,authors) for S. Unnikrishnan (ATU), C. Mazo, N. O'Connor, J. Dietlmeier, K. McGuinness (DCU), M. O'Halloran (Galway), I. Ganchev (UL), P. van de Ven / C. Eising / P. Denny (UL), S. Henna (ATU); paper/batch for abstracts",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "web",
+   "query": "WebSearch/WebFetch: ATU health-tech leaders / Pure ATU profile (403 or timeout on fetch), APT Centre profile of C. Mazo, DCU Faculty news July 2025 (MIDL 2025), Mater-UCD imaging AI news",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "dblp",
+   "query": "DBLP search/publ API attempted: blocked by anti-bot interstitial (not usable); DBLP record pages seen only via web-search snippets",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "semanticscholar",
+   "query": "Initial paper-search calls returned HTTP 429; resumed after pause with 3-5 s spacing",
+   "date": "2026-12-18"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "ie-atu-sligo-unnikrishnan",
+   "group_name": "Mathematical Modelling and Intelligent Systems for Health and Environment (MISHE) - AI for brain and breast tumour imaging (Unnikrishnan)",
+   "group_name_is_official": false,
+   "research_centre": "MISHE and PEM Strategic Research Centres, Atlantic Technological University (ATU)",
+   "affiliated_hospitals": [],
+   "institution": "Atlantic Technological University",
+   "faculty_department": "Department of Computing and Electronics (Sligo campus; formerly Institute of Technology Sligo)",
+   "city": "Sligo",
+   "lat": 54.2766,
+   "lon": -8.4761,
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Affiliation printed on the paper was retrieved only for AICS 2023 and IPAS 2022 (both ATU Sligo) and the bibliometric review (MISHE centre); for the other five originals Crossref has no affiliation data and the publisher pages returned HTTP 403 - same two authors (Unnikrishnan last), so linkage is probable but not read on the PDF",
+    "Venue mix: Results in Engineering, Biomed Signal Process Control, MICCAI workshop, conference proceedings; no leading medical-imaging journal",
+    "ATU is a Technological University formed in 2022 from IT Sligo, GMIT and LYIT; 2021 paper predates merger",
+    "Abstracts unavailable for 5 of 7 originals; findings left null rather than guessed",
+    "Source_level \"metadata\" = bibliographic record (Crossref / Semantic Scholar) only, no abstract read"
+   ],
+   "exclusion_reason": null,
+   "modalities": [
+    "digital breast tomosynthesis / abbreviated breast MRI",
+    "contrast-enhanced mammography",
+    "perfusion and multi-modal MRI",
+    "intraoperative hyperspectral imaging"
+   ],
+   "cancers": [
+    "breast cancer",
+    "glioblastoma",
+    "IDH-mutant astrocytoma / glioma",
+    "brain tumours"
+   ],
+   "tasks": [
+    "classification",
+    "grading",
+    "progression assessment",
+    "tissue (tumour) classification",
+    "feature selection / radiomics"
+   ],
+   "methods": [
+    "lightweight CNN with slice selection",
+    "radiomics with mutual-information feature selection and SHAP",
+    "graph neural network",
+    "3D CNN on hyperspectral data",
+    "explainable deep learning"
+   ],
+   "publications": [
+    {
+     "doi": "10.1109/AICS60730.2023.10470496",
+     "pmid": null,
+     "title": "Lightweight Deep Learning for Breast Cancer Diagnosis Based on Slice Selection Techniques",
+     "first_author": "Oladimeji OO",
+     "last_author": "Unnikrishnan S",
+     "year": 2023,
+     "venue": "Irish Conference on Artificial Intelligence and Cognitive Science (AICS 2023)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "DBT / abbreviated breast MRI (slice selection on DBT)",
+     "cancer": "breast cancer",
+     "finding": "Entropy value-based slice selection performed best with an accuracy of 91%",
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1109/AICS60730.2023.10470496"
+    },
+    {
+     "doi": "10.1109/IPAS55744.2022.10053044",
+     "pmid": null,
+     "title": "Hyperspectral Brain Tissue Classification using a Fast and Compact 3D CNN Approach",
+     "first_author": "Ayaz H",
+     "last_author": "Unnikrishnan S",
+     "year": 2022,
+     "venue": "IEEE IPAS 2022",
+     "type": "original",
+     "group_role": "last",
+     "modality": "intraoperative hyperspectral imaging (VivoHSI)",
+     "cancer": "glioblastoma",
+     "finding": "overall accuracy of 99.99% (2-layer 3D CNN, tumour vs normal tissue, blind test on 80% of data)",
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1109/IPAS55744.2022.10053044"
+    },
+    {
+     "doi": "10.1016/j.bspc.2023.105286",
+     "pmid": null,
+     "title": "A random graph-based neural network approach to assess glioblastoma progression from perfusion MRI",
+     "first_author": "Ayaz H",
+     "last_author": "Unnikrishnan S",
+     "year": 2023,
+     "venue": "Biomed Signal Process Control",
+     "type": "original",
+     "group_role": "last",
+     "modality": "perfusion MRI",
+     "cancer": "glioblastoma",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1016/j.bspc.2023.105286"
+    },
+    {
+     "doi": "10.1016/j.rineng.2024.103071",
+     "pmid": null,
+     "title": "Mutual information-based radiomic feature selection with SHAP explainability for breast cancer diagnosis",
+     "first_author": "Oladimeji OO",
+     "last_author": "Unnikrishnan S",
+     "year": 2024,
+     "venue": "Results in Engineering",
+     "type": "original",
+     "group_role": "last",
+     "modality": "breast imaging radiomics",
+     "cancer": "breast cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1016/j.rineng.2024.103071"
+    },
+    {
+     "doi": "10.1016/j.rineng.2024.103353",
+     "pmid": null,
+     "title": "An eXplainable deep learning model for multi-modal MRI grading of IDH-mutant astrocytomas",
+     "first_author": "Ayaz H",
+     "last_author": "Unnikrishnan S",
+     "year": 2024,
+     "venue": "Results in Engineering",
+     "type": "original",
+     "group_role": "last",
+     "modality": "multi-modal MRI",
+     "cancer": "IDH-mutant astrocytoma (glioma)",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1016/j.rineng.2024.103353"
+    },
+    {
+     "doi": "10.1007/978-3-031-77789-9_10",
+     "pmid": null,
+     "title": "Optimizing BI-RADS 4 Lesion Assessment Using Lightweight Convolutional Neural Network with CBAM in Contrast Enhanced Mammography",
+     "first_author": "Oladimeji OO",
+     "last_author": "Unnikrishnan S",
+     "year": 2025,
+     "venue": "Deep-Breath workshop at MICCAI 2024 (Lecture Notes in Computer Science; Crossref year 2025)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "contrast-enhanced mammography",
+     "cancer": "breast cancer (BI-RADS 4 lesions)",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1007/978-3-031-77789-9_10"
+    },
+    {
+     "doi": "10.1007/978-981-16-3880-0_29",
+     "pmid": null,
+     "title": "A Hybrid Deep Model for Brain Tumor Classification",
+     "first_author": "Ayaz H",
+     "last_author": "Unnikrishnan S",
+     "year": 2021,
+     "venue": "MICAD (Lecture Notes in Electrical Engineering)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI (brain; modality not retrieved)",
+     "cancer": "brain tumour",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1007/978-981-16-3880-0_29"
+    },
+    {
+     "doi": "10.1016/j.csbr.2024.100004",
+     "pmid": null,
+     "title": "Deep learning for breast cancer diagnosis: A bibliometric analysis and future research directions",
+     "first_author": "Oladimeji OO",
+     "last_author": "Unnikrishnan S",
+     "year": 2024,
+     "venue": "Comput Struct Biotechnol Rep",
+     "type": "review",
+     "group_role": "last",
+     "modality": "breast imaging (various)",
+     "cancer": "breast cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1016/j.csbr.2024.100004"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Saritha Unnikrishnan",
+     "role": "Lecturer in data science and machine learning, ATU Sligo; Principal Investigator in MISHE and PEM strategic research centres (per web-search summary of ATU pages; title not verified on a fetched page)",
+     "profile_url": "https://pure.atu.ie/en/persons/saritha-unnikrishnan-3/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1109/AICS60730.2023.10470496 (ATU Department of Computing and Electronics, Sligo, 2023); 10.1109/IPAS55744.2022.10053044 (ATU, 2022)"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pure.atu.ie/en/persons/saritha-unnikrishnan-3/",
+     "what_it_confirms": "ATU research-portal profile located by web search; direct fetch returned HTTP 403",
+     "accessed": "2026-12-18"
+    },
+    {
+     "url": "https://www.atu.ie/news/meet-atus-health-tech-leaders",
+     "what_it_confirms": "ATU news page located by web search (search summary: \"Building Transparent and Uncertainty-Aware AI for Cancer Diagnosis\"; TU RISE postgraduate programme; Research Ireland ARC Hub projects incl. computer-vision pre-surgical tumour volume); direct fetch timed out - not read by me",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "7 original cancer-imaging papers 2021-2025 across breast (3) and brain tumour (4) with the same senior author; central to PI profile per ATU news summary",
+    "C2": "Own lightweight CNNs, graph neural network and radiomics/SHAP pipelines on cancer data",
+    "C3": "Results in Engineering, BSPC, MICCAI-workshop and Irish AI conference; no top-tier venue seen",
+    "C4": "Slice-selection for 3D breast imaging, hyperspectral 3D CNN; XAI emphasis",
+    "C5": "Internal evaluation seen only in abstracts (accuracy 91%, 99.99%); external or prospective validation not verified",
+    "C6": "No clinical co-authors verified (author lists not fully read)",
+    "C7": "TU RISE Postgraduate Research Training Programme (ERDF) led by the PI and Research Ireland ARC Hub projects, per web-search summary of ATU page; not read on a fetched page. Also CRT-AI hosted by UCC (https://www.crt-ai.ie/)",
+    "C8": "Co-authors outside Ireland not checked"
+   },
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1016/j.rineng.2024.103071; 10.1016/j.rineng.2024.103353; 10.1007/978-3-031-77789-9_10 (2025); 2026 arXiv/other items not counted"
+   }
+  },
+  {
+   "id": "ie-dcu-oconnor-mazo-insight",
+   "group_name": "DCU School of Computing / Insight SFI Research Centre - medical image analysis (Mazo, O'Connor)",
+   "group_name_is_official": false,
+   "research_centre": "Insight SFI Research Centre for Data Analytics; SFI Centre for Research Training in Machine Learning",
+   "affiliated_hospitals": [],
+   "institution": "Dublin City University",
+   "faculty_department": "School of Computing; School of Electronic Engineering",
+   "city": "Dublin",
+   "lat": 53.3856,
+   "lon": -6.257,
+   "country": "Ireland",
+   "github": "https://github.com/juliadietlmeier/MRI_image_classification (code named in ICIP 2023 abstract; not inspected)",
+   "flags": [
+    "Two overlapping supervisory lines (O'Connor with Moreu/Adegboro/Billingsley; Mazo with Varavadekar) merged as one DCU-Insight group; committee may prefer to treat O'Connor/Dietlmeier and Mazo as separate if scientific independence is shown",
+    "3 of 6 originals are polyp segmentation on public colonoscopy datasets (cancer relevance indirect: precursor lesions)",
+    "ICIP 2023 first author is at Arizona State University; O'Connor (last) is on the paper with DCU/Insight affiliation; code repository belongs to J. Dietlmeier (DCU), who appears as senior researcher on related DCU papers",
+    "Moreu AICS 2022 paper: affiliation and abstract not retrieved (arXiv DOI; Crossref has no record)",
+    "All six are conference proceedings except Expert Systems 2022; no clinical co-authors seen",
+    "XAI-ResUNet (Ganepola..Mazo 2024) is multiple-sclerosis lesion segmentation and was excluded; MIDL 2025 ensemble paper (Dietlmeier et al.) uses a polyp dataset among general datasets and was not counted"
+   ],
+   "exclusion_reason": null,
+   "modalities": [
+    "colonoscopy images",
+    "contrast-enhanced T1 MRI",
+    "H&E whole-slide images"
+   ],
+   "cancers": [
+    "colorectal polyps",
+    "brain tumours",
+    "breast cancer"
+   ],
+   "tasks": [
+    "segmentation",
+    "classification",
+    "tumour-subtype detection",
+    "synthetic-data generation"
+   ],
+   "methods": [
+    "GAN-based image translation with joint segmentation",
+    "self/semi-supervised learning",
+    "spatial-attention CNN",
+    "transfer learning",
+    "explainable AI"
+   ],
+   "publications": [
+    {
+     "doi": "10.1111/exsy.13137",
+     "pmid": null,
+     "title": "Joint one-sided synthetic unpaired image translation and segmentation for colorectal cancer prevention",
+     "first_author": "Moreu E",
+     "last_author": "O'Connor NE",
+     "year": 2022,
+     "venue": "Expert Systems",
+     "type": "original",
+     "group_role": "last",
+     "modality": "colonoscopy images (synthetic + 5 real polyp datasets)",
+     "cancer": "colorectal polyps (cancer prevention)",
+     "finding": "Promising results are achieved on five real polyp segmentation datasets using only one real image and zero real annotations",
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1111/exsy.13137"
+    },
+    {
+     "doi": "10.48550/arXiv.2202.08680",
+     "pmid": null,
+     "title": "Synthetic Data for Unsupervised Polyp Segmentation",
+     "first_author": "Moreu E",
+     "last_author": "O'Connor NE",
+     "year": 2022,
+     "venue": "Irish Conference on Artificial Intelligence and Cognitive Science (AICS 2022) / arXiv",
+     "type": "original",
+     "group_role": "last",
+     "modality": "colonoscopy images",
+     "cancer": "colorectal polyps",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://arxiv.org/abs/2202.08680"
+    },
+    {
+     "doi": "10.1109/IJCNN54540.2023.10191896",
+     "pmid": null,
+     "title": "Self-Supervised and Semi-Supervised Polyp Segmentation using Synthetic Data",
+     "first_author": "Moreu E",
+     "last_author": "O'Connor NE",
+     "year": 2023,
+     "venue": "IEEE IJCNN 2023",
+     "type": "original",
+     "group_role": "last",
+     "modality": "colonoscopy images",
+     "cancer": "colorectal polyps (cancer prevention)",
+     "finding": "reach state-of-the-art results in the self- and semi-supervised setups",
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1109/IJCNN54540.2023.10191896"
+    },
+    {
+     "doi": "10.1109/ICIP49359.2023.10222887",
+     "pmid": null,
+     "title": "An L2-Normalized Spatial Attention Network for Accurate and Fast Classification of Brain Tumors in 2D T1-Weighted CE-MRI Images",
+     "first_author": "Billingsley G",
+     "last_author": "O'Connor NE",
+     "year": 2023,
+     "venue": "IEEE ICIP 2023",
+     "type": "original",
+     "group_role": "last",
+     "modality": "2D T1-weighted contrast-enhanced MRI",
+     "cancer": "brain tumours (meningioma, glioma, pituitary)",
+     "finding": "performance gain of 1.79 percentage points over the baseline network on the three-class dataset",
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1109/ICIP49359.2023.10222887"
+    },
+    {
+     "doi": "10.1049/icp.2024.3305",
+     "pmid": null,
+     "title": "XAIMed-Net: towards explainable brain tumour detection in 2D T1-weighted CE-MRI images using transfer learning",
+     "first_author": "Adegboro OG",
+     "last_author": "O'Connor NE",
+     "year": 2024,
+     "venue": "IET Conference Proceedings",
+     "type": "original",
+     "group_role": "last",
+     "modality": "2D T1-weighted CE-MRI",
+     "cancer": "brain tumours",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1049/icp.2024.3305"
+    },
+    {
+     "doi": "10.1109/ISBI56570.2024.10635534",
+     "pmid": null,
+     "title": "Transfer Learning Approach for Detecting Breast Cancer Tumour Subtypes in Whole-Slide Images",
+     "first_author": "Varavadekar V",
+     "last_author": "Mazo C",
+     "year": 2024,
+     "venue": "IEEE ISBI 2024",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E whole-slide images (BRACS: 547 WSI, 4539 ROI, 189 patients)",
+     "cancer": "breast cancer (tumour subtypes)",
+     "finding": "InceptionV3 emerges as the most compelling model for WSI and ROI with an average F1-score of 66% and 76% respectively",
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1109/ISBI56570.2024.10635534"
+    },
+    {
+     "doi": "10.3390/jpm12091496",
+     "pmid": null,
+     "title": "Application of Artificial Intelligence Techniques to Predict Risk of Recurrence of Breast Cancer: A Systematic Review",
+     "first_author": "Mazo C",
+     "last_author": "Mooney C",
+     "year": 2022,
+     "venue": "J Pers Med",
+     "type": "review",
+     "group_role": "first",
+     "modality": "mixed (clinical/imaging) - review",
+     "cancer": "breast cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.3390/jpm12091496"
+    },
+    {
+     "doi": "10.1016/j.artmed.2026.103460",
+     "pmid": null,
+     "title": "Artificial intelligence based techniques for brain tumor analysis: A systematic review",
+     "first_author": "Adegboro OG",
+     "last_author": "Mazo C",
+     "year": 2026,
+     "venue": "Artif Intell Med",
+     "type": "review",
+     "group_role": "last",
+     "modality": "brain MRI (review)",
+     "cancer": "brain tumours",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1016/j.artmed.2026.103460"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Noel E. O'Connor",
+     "role": "Professor, DCU (School of Electronic Engineering; Insight SFI Research Centre) - title not verified on an official page",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "10.1111/exsy.13137 (Insight + DCU School of Electronic Engineering, 2022); 10.1109/ICIP49359.2023.10222887 (Insight, DCU, 2023)"
+    },
+    {
+     "name": "Claudia Mazo",
+     "role": "Assistant professor, School of Computing, DCU, since 2022 (APT Centre profile); previously MSCA postdoctoral fellow at UCD (breast/prostate cancer AI)",
+     "profile_url": "https://aptcentre.ie/people/claudia-mazo/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1109/ISBI56570.2024.10635534 (DCU School of Computing, 2024)"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://aptcentre.ie/people/claudia-mazo/",
+     "what_it_confirms": "Mazo is assistant professor at DCU School of Computing since 2022; interests AI, e-Health, bioinformatics, medical-data science (page does not state cancer imaging explicitly)",
+     "accessed": "2026-12-18"
+    },
+    {
+     "url": "https://www.dcu.ie/engineeringandcomputing/news/2025/jul/dcu-researchers-advance-medical-image-segmentation-new-vision",
+     "what_it_confirms": "July 2025 DCU news: MIDL 2025 paper by Dietlmeier, Adegboro, Ganepola, Mazo, O'Connor (Insight and School of Computing collaboration) on vision-language ensemble segmentation; shows continuing activity, not counted as cancer-specific",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "6 original cancer-imaging papers 2022-2024 (polyp x3, brain tumour x2, breast WSI x1) plus 2 reviews; a sustained but modest line",
+    "C2": "Own architectures and training pipelines (CUT-seg, PI-CUT-Seg, L2 spatial attention); transfer-learning baselines in ISBI paper",
+    "C3": "Expert Systems, IEEE ICIP, IJCNN, ISBI (conference main tracks); no top medical-imaging journal",
+    "C4": "Synthetic data with GAN translation and semi-supervised learning; XAI",
+    "C5": "Public benchmark datasets; no external or prospective validation seen",
+    "C6": "No clinical co-authors seen",
+    "C7": "SFI/Research Ireland Centre for Research Training in Machine Learning (Adegboro, Ganepola affiliated); Insight centre; group-specific funded seats not verified",
+    "C8": "ICIP 2023 first author at Arizona State University"
+   },
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1049/icp.2024.3305; 10.1109/ISBI56570.2024.10635534; 10.1016/j.artmed.2026.103460 (review, 2026)"
+   }
+  },
+  {
+   "id": "ie-ul-ece-vandeven-eising",
+   "group_name": "UL Electronic and Computer Engineering - self-supervised segmentation of tumours and skin lesions (van de Ven, Eising, Denny)",
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "institution": "University of Limerick",
+   "faculty_department": "Department of Electronic and Computer Engineering",
+   "city": "Limerick",
+   "lat": 52.6735,
+   "lon": -8.5747,
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Only 2 original papers found; below the 5-paper confirmation bar",
+    "Public benchmark datasets (ISIC); cancer link partly indirect for PatchLoc (generic medical datasets, tumour segmentation)",
+    "Seniors' titles not verified on an official page"
+   ],
+   "exclusion_reason": "Fewer than 5 relevant publications; preselection (2 papers) met only",
+   "modalities": [
+    "dermoscopy (ISIC 2016-2018)",
+    "medical images (three datasets, tumour segmentation)"
+   ],
+   "cancers": [
+    "melanoma / skin lesions",
+    "tumours (generic)"
+   ],
+   "tasks": [
+    "segmentation"
+   ],
+   "methods": [
+    "self-supervised pretext task (PatchLoc)",
+    "VQGAN + transformer + graph refinement (TokenCutSeg)"
+   ],
+   "publications": [
+    {
+     "doi": "10.1109/ACCESS.2024.3399628",
+     "pmid": null,
+     "title": "PatchLoc: Embedded Patch Localization Pretext Task for Tumor Segmentation in Medical Images",
+     "first_author": "Cheke R",
+     "last_author": "van de Ven P",
+     "year": 2024,
+     "venue": "IEEE Access",
+     "type": "original",
+     "group_role": "last",
+     "modality": "medical images (three datasets)",
+     "cancer": "tumours",
+     "finding": "PatchLoc yields substantial improvements compared to U-Net trained from scratch and other pretext task-based approaches in a low data regime",
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1109/ACCESS.2024.3399628"
+    },
+    {
+     "doi": "10.1109/ACCESS.2025.3603401",
+     "pmid": null,
+     "title": "TokenCutSeg: Label-Efficient Skin Lesion Segmentation by Powering Supervised Refinement With Self-Learned Visual Vocabularies",
+     "first_author": "Singh A",
+     "last_author": "Denny P",
+     "year": 2025,
+     "venue": "IEEE Access",
+     "type": "original",
+     "group_role": "last",
+     "modality": "dermoscopy",
+     "cancer": "melanoma / skin lesions",
+     "finding": "mIoU scores of 86.18%, 81.37%, and 82.76% on ISIC 2016, 2017 and 2018, respectively",
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1109/ACCESS.2025.3603401"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Pepijn van de Ven",
+     "role": "Department of Electronic and Computer Engineering, University of Limerick (title not verified)",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "10.1109/ACCESS.2024.3399628"
+    },
+    {
+     "name": "Ciaran Eising / Patrick Denny",
+     "role": "UL Electronic and Computer Engineering co-authors (titles not verified)",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "10.1109/ACCESS.2025.3603401 (UL ECE)"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://doi.org/10.1109/ACCESS.2024.3399628",
+     "what_it_confirms": "UL Department of Electronic and Computer Engineering affiliation (Crossref)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "2 papers",
+    "C2": "New self-supervised methods",
+    "C3": "IEEE Access",
+    "C4": "Self-supervised, generative tokenisation",
+    "C5": "Public datasets only",
+    "C6": "None seen",
+    "C7": "Not verified",
+    "C8": "Not verified"
+   },
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1109/ACCESS.2025.3603401"
+   }
+  },
+  {
+   "id": "ie-ul-ganchev-trc",
+   "supplements": "ie-ul-ganchev-trc",
+   "group_name": "Telecommunications Research Centre (TRC) - medical image segmentation (Ganchev)",
+   "institution": "University of Limerick",
+   "flags": [
+    "Supplement only: 8 additional papers not listed in ireland.json; TRC affiliation of Ganchev read in Crossref author records for ST-Double-Net, EFAM-Net, MEFP-Net, ELCT-YOLO, ResDSda_U-Net, CACDU-Net, BGRD-TransUNet (listing), U-Net_dc",
+    "First authors are at North China University of Science and Technology (Tangshan) / Zhejiang A&F; the Irish contribution is the senior-author role; Ganchev also lists University of Plovdiv (Bulgaria) on some papers",
+    "Group continues to publish mostly public-benchmark network-architecture papers; 2025-2026 additional items (DenLsNet-C, SSD-VUPV, DFP-Net) exist but affiliation not read"
+   ],
+   "publications": [
+    {
+     "doi": "10.1109/ACCESS.2024.3445954",
+     "pmid": null,
+     "title": "ST-Double-Net: A Two-Stage Breast Tumor Classification Model Based on Swin Transformer and Weakly Supervised Target Localization",
+     "first_author": "Hao S",
+     "last_author": "Ganchev I",
+     "year": 2024,
+     "venue": "IEEE Access",
+     "type": "original",
+     "group_role": "last",
+     "modality": "breast pathology images",
+     "cancer": "breast cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1109/ACCESS.2024.3445954"
+    },
+    {
+     "doi": "10.1109/ACCESS.2024.3368170",
+     "pmid": null,
+     "title": "BGRD-TransUNet: A Novel TransUNet-Based Model for Ultrasound Breast Lesion Segmentation",
+     "first_author": "Ji Z",
+     "last_author": "Ganchev I",
+     "year": 2024,
+     "venue": "IEEE Access",
+     "type": "original",
+     "group_role": "last",
+     "modality": "breast ultrasound (two public datasets)",
+     "cancer": "breast tumour",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1109/ACCESS.2024.3368170"
+    },
+    {
+     "doi": "10.1109/ACCESS.2024.3468612",
+     "pmid": null,
+     "title": "EFAM-Net: A Multi-Class Skin Lesion Classification Model Utilizing Enhanced Feature Fusion and Attention Mechanisms",
+     "first_author": "Ji Z",
+     "last_author": "Ganchev I",
+     "year": 2024,
+     "venue": "IEEE Access",
+     "type": "original",
+     "group_role": "last",
+     "modality": "dermoscopy (ISIC 2019, HAM10000, private dataset)",
+     "cancer": "skin cancer / skin lesions",
+     "finding": "overall accuracy of 92.30%, 93.95%, and 94.31% on the ISIC 2019, HAM10000, and private dataset, respectively",
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1109/ACCESS.2024.3468612"
+    },
+    {
+     "doi": "10.1109/ACCESS.2024.3467678",
+     "pmid": null,
+     "title": "MEFP-Net: A Dual-Encoding Multi-Scale Edge Feature Perception Network for Skin Lesion Segmentation",
+     "first_author": "Hao S",
+     "last_author": "Ganchev I",
+     "year": 2024,
+     "venue": "IEEE Access",
+     "type": "original",
+     "group_role": "last",
+     "modality": "dermoscopy",
+     "cancer": "skin lesions",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1109/ACCESS.2024.3467678"
+    },
+    {
+     "doi": "10.1109/ACCESS.2023.3300895",
+     "pmid": null,
+     "title": "CACDU-Net: A Novel DoubleU-Net Based Semantic Segmentation Model for Skin Lesions Detection in Images",
+     "first_author": "Hao S",
+     "last_author": "Ganchev I",
+     "year": 2023,
+     "venue": "IEEE Access",
+     "type": "original",
+     "group_role": "last",
+     "modality": "dermoscopy",
+     "cancer": "skin lesions",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1109/ACCESS.2023.3300895"
+    },
+    {
+     "doi": "10.3390/math11102344",
+     "pmid": null,
+     "title": "ELCT-YOLO: An Efficient One-Stage Model for Automatic Lung Tumor Detection Based on CT Images",
+     "first_author": "Ji Z",
+     "last_author": "Ganchev I",
+     "year": 2023,
+     "venue": "Mathematics",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "lung tumour",
+     "finding": "the proposed ELCT-YOLO model has strong ability in expressing multi-scale information and good robustness in detecting lung tumors of various sizes",
+     "source_level": "abstract",
+     "url": "https://doi.org/10.3390/math11102344"
+    },
+    {
+     "doi": "10.1109/ACCESS.2023.3305270",
+     "pmid": null,
+     "title": "ResDSda_U-Net: A Novel U-Net-Based Residual Network for Segmentation of Pulmonary Nodules in Lung CT Images",
+     "first_author": "Ji Z",
+     "last_author": "Ganchev I",
+     "year": 2023,
+     "venue": "IEEE Access",
+     "type": "original",
+     "group_role": "last",
+     "modality": "lung CT",
+     "cancer": "pulmonary nodules (lung cancer)",
+     "finding": "86.65% for the Dice Similarity Coefficient (DSC), 76.73% for Intersection over Union (IoU), 86.30% for sensitivity, and 87.22% for precision",
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1109/ACCESS.2023.3305270"
+    },
+    {
+     "doi": "10.3390/info14070366",
+     "pmid": null,
+     "title": "U-Net_dc: A Novel U-Net-Based Model for Endometrial Cancer Cell Image Segmentation",
+     "first_author": "Ji Z",
+     "last_author": "Ganchev I",
+     "year": 2023,
+     "venue": "Information",
+     "type": "original",
+     "group_role": "last",
+     "modality": "cell microscopy images (private endometrial cancer cell set; DSB2018)",
+     "cancer": "endometrial cancer",
+     "finding": "outperforms all state-of-the-art models included in the performance comparison study, based on all evaluation metrics used",
+     "source_level": "abstract",
+     "url": "https://doi.org/10.3390/info14070366"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Ivan Ganchev",
+     "role": "Telecommunications Research Centre, University of Limerick (title not verified)",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "10.1109/ACCESS.2024.3445954"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://doi.org/10.1109/ACCESS.2024.3445954",
+     "what_it_confirms": "Ganchev, TRC, University of Limerick (Crossref author affiliation)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1109/ACCESS.2024.3445954"
+   },
+   "exclusion_reason": null
+  },
+  {
+   "id": "ie-galway-adapt-bendechache",
+   "supplements": "ie-galway-adapt-bendechache",
+   "group_name": "ADAPT Centre / School of Computer Science, University of Galway (Bendechache)",
+   "institution": "University of Galway",
+   "flags": [
+    "Supplement only: 2 additional conference papers not in ireland.json; Bendechache affiliation read in Crossref (ADAPT, University of Galway; Lero/Galway for COMPSAC)",
+    "Ranjbarzadeh listed at DCU School of Computing on the 2024 paper",
+    "A third 2024 IET paper (Muhammad..Bendechache, genitourinary cancer prediction, 10.1049/icp.2024.3275) was not counted because imaging modality is not retrieved"
+   ],
+   "publications": [
+    {
+     "doi": "10.1049/icp.2024.3274",
+     "pmid": null,
+     "title": "Comparative analysis of real-clinical MRI and BraTS datasets for brain tumor segmentation",
+     "first_author": "Ranjbarzadeh R",
+     "last_author": "Bendechache M",
+     "year": 2024,
+     "venue": "IET Conference Proceedings",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "brain tumour",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1049/icp.2024.3274"
+    },
+    {
+     "doi": "10.1109/compsac65507.2025.00211",
+     "pmid": null,
+     "title": "Lightweight Deep Learning with Virtual Reality Visualization for Offline Tumor Segmentation in Rural Environments",
+     "first_author": "Ranjbarzadeh R",
+     "last_author": "Bendechache M",
+     "year": 2025,
+     "venue": "IEEE COMPSAC 2025",
+     "type": "original",
+     "group_role": "last",
+     "modality": "medical images (tumour segmentation; modality not retrieved)",
+     "cancer": "tumour (type not retrieved)",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1109/compsac65507.2025.00211"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Malika Bendechache",
+     "role": "see first-pass entry",
+     "profile_url": "https://research.universityofgalway.ie/en/persons/malika-bendechache/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1049/icp.2024.3274"
+    }
+   ],
+   "official_urls": [],
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1109/compsac65507.2025.00211"
+   },
+   "exclusion_reason": null
+  },
+  {
+   "id": "ie-ul-bds-ryan-mammography",
+   "group_name": "Biocomputing and Developmental Systems Lab (Ryan)",
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "institution": "University of Limerick",
+   "faculty_department": "Department of Computer Science and Information Systems",
+   "city": "Limerick",
+   "lat": 52.6735,
+   "lon": -8.5747,
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "BDS Lab affiliation read on the paper record (Crossref)"
+   ],
+   "exclusion_reason": "Only 1 verified imaging paper; the 2025-2026 prostate-risk papers (Kshirsagar..Ryan) use clinical tabular data, not imaging",
+   "modalities": [
+    "mammography"
+   ],
+   "cancers": [
+    "breast cancer"
+   ],
+   "tasks": [],
+   "methods": [],
+   "publications": [
+    {
+     "doi": "10.5220/0011790800003393",
+     "pmid": null,
+     "title": "A Convolutional Neural Network Based Patch Classifier Using Mammograms",
+     "first_author": "Hasan Y",
+     "last_author": "Ryan C",
+     "year": 2023,
+     "venue": "ICAART 2023",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mammography",
+     "cancer": "breast cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.5220/0011790800003393"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Conor Ryan",
+     "role": "title not verified",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "10.5220/0011790800003393"
+    }
+   ],
+   "official_urls": [],
+   "criterion_evidence": {},
+   "recent_activity": {
+    "has_2024plus_paper": false,
+    "evidence": "10.5220/0011790800003393"
+   }
+  },
+  {
+   "id": "ie-mtu-yousaf-dermoscopy",
+   "group_name": "Department of Computer Science, Munster Technological University (Yousaf)",
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "institution": "Munster Technological University",
+   "faculty_department": "Department of Computer Science",
+   "city": "Cork",
+   "lat": 51.8985,
+   "lon": -8.4756,
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "First author at Institute of Space Technology Islamabad"
+   ],
+   "exclusion_reason": "Only 1 verified paper",
+   "modalities": [
+    "dermoscopy"
+   ],
+   "cancers": [
+    "skin lesions"
+   ],
+   "tasks": [],
+   "methods": [],
+   "publications": [
+    {
+     "doi": "10.1109/access.2025.3641868",
+     "pmid": null,
+     "title": "SynthraXCoreNet: An Interpretable, Well-Calibrated Six-CNN Ensemble for Dermoscopic Skin-Lesion Classification",
+     "first_author": "Khan MAA",
+     "last_author": "Yousaf MN",
+     "year": 2026,
+     "venue": "IEEE Access",
+     "type": "original",
+     "group_role": "last",
+     "modality": "dermoscopy",
+     "cancer": "skin lesions",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1109/access.2025.3641868"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Muhammad Nadeem Yousaf",
+     "role": "title not verified",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "10.1109/access.2025.3641868"
+    }
+   ],
+   "official_urls": [],
+   "criterion_evidence": {},
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1109/access.2025.3641868"
+   }
+  },
+  {
+   "id": "ie-ucd-cs-saadeldin-melanoma",
+   "group_name": "UCD School of Computer Science - melanoma dermoscopy (Saadeldin)",
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "institution": "University College Dublin",
+   "faculty_department": "School of Computer Science",
+   "city": "Dublin",
+   "lat": 53.3065,
+   "lon": -6.2233,
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Single conference paper"
+   ],
+   "exclusion_reason": "Only 1 paper; first author at Beijing University of Technology",
+   "modalities": [
+    "dermoscopy"
+   ],
+   "cancers": [
+    "melanoma"
+   ],
+   "tasks": [],
+   "methods": [],
+   "publications": [
+    {
+     "doi": "10.1109/eiecc64539.2024.10929611",
+     "pmid": null,
+     "title": "A Hybrid CNN-SEU-Net Approach for Improved Melanoma Detection in Dermoscopy Images",
+     "first_author": "Ahmed A",
+     "last_author": "Saadeldin M",
+     "year": 2024,
+     "venue": "EIECC 2024",
+     "type": "original",
+     "group_role": "last",
+     "modality": "dermoscopy",
+     "cancer": "melanoma",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1109/eiecc64539.2024.10929611"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Mohamed Saadeldin",
+     "role": "title not verified",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "10.1109/eiecc64539.2024.10929611"
+    }
+   ],
+   "official_urls": [],
+   "criterion_evidence": {},
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1109/eiecc64539.2024.10929611"
+   }
+  },
+  {
+   "id": "ie-nci-muntean-breast-histo",
+   "group_name": "School of Computing, National College of Ireland (Muntean)",
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "institution": "National College of Ireland",
+   "faculty_department": "School of Computing",
+   "city": "Dublin",
+   "lat": 53.3498,
+   "lon": -6.242,
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Single conference paper"
+   ],
+   "exclusion_reason": "Only 1 paper (student MSc-type work); no 2024+ output seen",
+   "modalities": [
+    "H&E histopathology"
+   ],
+   "cancers": [
+    "breast cancer"
+   ],
+   "tasks": [],
+   "methods": [],
+   "publications": [
+    {
+     "doi": "10.1145/3529399.3529426",
+     "pmid": null,
+     "title": "Breast Cancer Detection from Histopathological Images using Deep Learning and Transfer Learning",
+     "first_author": "Chowkkar M",
+     "last_author": "Muntean CH",
+     "year": 2022,
+     "venue": "ICMLT 2022",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E histopathology",
+     "cancer": "breast cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1145/3529399.3529426"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Cristina Hava Muntean",
+     "role": "title not verified",
+     "profile_url": null,
+     "orcid": null,
+     "affiliation_verified_by": "10.1145/3529399.3529426"
+    }
+   ],
+   "official_urls": [],
+   "criterion_evidence": {},
+   "recent_activity": {
+    "has_2024plus_paper": false,
+    "evidence": "10.1145/3529399.3529426"
+   }
+  }
+ ]
+}
