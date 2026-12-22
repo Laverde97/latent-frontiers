@@ -601,10 +601,8 @@ def portal(groups, tax, editorial, m, release, lang):
     page = 'index.qmd' if es else 'en/index.qmd'
     rs = editorial.get('research_status', {}).get(lang, {})
     out = f'{GENERATED}\n\n::::: {{.atlas}}\n\n'
-    out += ('```{=html}\n<div class="atlas-divider"><p class="atlas-divider__eyebrow">' + h(f'{release.get("current")} · '
-            + ('Atlas de investigación en desarrollo' if es else 'Living research atlas')) + '</p></div>\n```\n\n'
-            f'## {t["atlas_title"]} {{#atlas .atlas-divider__title}}\n\n'
-            f'<p class="atlas-divider__subtitle">{h(t["atlas_sub"])}</p>\n\n')
+    out += ('```{=html}\n<div id="atlas" class="atlas-divider"><p class="atlas-divider__eyebrow">' + h(f'{release.get("current")} · '
+            + ('Atlas de investigación en desarrollo' if es else 'Living research atlas')) + '</p></div>\n```\n\n')
     out += f'## {rs.get("title", "")} {{#research-status}}\n\n::: {{.atlas-status}}\n{rs.get("body", "")}\n:::\n'
     out += editorial.get('hub_intro', {}).get(lang, '') + '\n\n'
     # three main entry points (the three questions)
