@@ -1,0 +1,3399 @@
+{
+ "region": "ireland",
+ "search_date": "2026-12-18",
+ "queries": [
+  {
+   "source": "pubmed",
+   "query": "(Dublin[ad] OR Cork[ad] OR Galway[ad] OR Limerick[ad] OR Maynooth[ad] OR Ireland[ad]) AND (deep learning OR machine learning OR radiomics OR AI OR CNN [tiab]) AND (cancer OR tumour OR tumor OR carcinoma OR oncology [tiab]) AND (imaging OR MRI OR CT OR pathology OR mammography OR endoscopy OR ultrasound OR PET OR WSI OR dermoscopy OR Raman [tiab]) AND 2019:2026[dp] -> 225 records",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "pubmed",
+   "query": "Broader Irish-affiliation query adding Waterford/Athlone/Sligo/Tralee/Dundalk; ML terms incl. segmentation, classification, chemometric; cancer terms incl. melanoma, glioma, lymphoma, leukaemia, adenoma, polyp; imaging terms incl. histology, spectroscopy, microscopy, OCT, hyperspectral, cytology -> 435 records",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "pubmed",
+   "query": "Nine modality-specific Irish-affiliation queries 2021:2026 (mammography/DBT, dermoscopy/melanoma, lung nodule/LDCT, WSI/digital pathology, PET/SPECT, MRI/prostate/glioma, OCT/hyperspectral/fluorescence/capsule, US/CT/metastasis, cytology/leukaemia)",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "pubmed",
+   "query": "Author-targeted queries per PI (Cahill RA, Kelly ME, Bendechache M, Kerin/Lowery/Davey, Colgan/Golden, Byrne AT, Leech/Marignol, Meade/Lyng/Byrne HJ, Gallagher/Rahman/Dong/Healy/Lucey, Iacucci/Ghosh, Wolsztynski, Ganchev, Hennelly, Killeen/Kelly BS, Mooney/Mulligan/Thorat/Tegenaw, Culhane, Mazo, Courtney, Finn/Murchan)",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "openalex",
+   "query": "Attempted filter=authorships.institutions.country_code:IE searches; API returned HTTP 429 \"free daily budget used up\", so OpenAlex was NOT used",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "web",
+   "query": "PI institutional-profile searches (Cahill UCD, Bendechache Galway, Meade TU Dublin, Culhane UL, Kelly TCD, Finn TCD, Byrne RCSI); Research Ireland (merger of SFI+IRC, established 1 Aug 2024); CRT-AI and Genomics Data Science CRT",
+   "date": "2026-12-18"
+  }
+ ],
+ "notes": [
+  "Research Ireland (Taighde Eireann) was established 1 August 2024 by merging SFI and the Irish Research Council (gov.ie / researchireland.ie, search results).",
+  "ORCID IDs not verified for any investigator (null).",
+  "Several official pages returned HTTP 403 to automated fetch; those are marked 'page located by web search; direct fetch not completed'. Only the UL Culhane profile was fetched directly.",
+  "PubMed queries are not exhaustive: corresponding-author status was not checked (first/last positions used).",
+  "Country-level observation: few Irish groups reach 5 original cancer-imaging AI papers."
+ ],
+ "candidates": [
+  {
+   "group_name_is_official": true,
+   "research_centre": "UCD Centre for Precision Surgery; Digital Surgery Unit, Mater",
+   "affiliated_hospitals": [
+    "Mater Misericordiae University Hospital"
+   ],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Imaging is NIR fluorescence perfusion (endoscopy/laparoscopy), a specialised modality; modality in scope as 'fluorescence imaging'",
+    "Some abstracts not available in PubMed (39773898)",
+    "First-author team largely surgical trainees"
+   ],
+   "exclusion_reason": null,
+   "modalities": [
+    "near-infrared fluorescence endoscopy / ICG perfusion video",
+    "white-light endoscopy"
+   ],
+   "cancers": [
+    "colorectal / rectal neoplasia",
+    "colorectal liver metastases"
+   ],
+   "tasks": [
+    "real-time in situ classification of cancer vs benign polyps",
+    "perfusion quantification"
+   ],
+   "methods": [
+    "machine learning on fluorescence time-series (KNN, classifiers)",
+    "computer vision",
+    "explainable AI"
+   ],
+   "publications": [
+    {
+     "doi": "10.1038/s41598-026-35233-x",
+     "pmid": "41495165",
+     "title": "Artificial intelligence classification of rectal neoplasia by endoscopic fluorescence perfusion analysis.",
+     "first_author": "Boland PA",
+     "last_author": "Cahill RA",
+     "year": 2026,
+     "venue": "Sci Rep",
+     "type": "original",
+     "group_role": "last",
+     "modality": "NIR fluorescence endoscopy (ICG perfusion)",
+     "cancer": "rectal neoplasia (significant rectal polyps)",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41495165/"
+    },
+    {
+     "doi": "10.1097/JS9.0000000000002244",
+     "pmid": "39773898",
+     "title": "Explainable endoscopic artificial intelligence method for real-time in situ significant rectal lesion characterization: a prospective cohort study.",
+     "first_author": "Hardy NP",
+     "last_author": "Cahill RA",
+     "year": 2025,
+     "venue": "Int J Surg",
+     "type": "original",
+     "group_role": "last",
+     "modality": "endoscopic NIR/ICG fluorescence",
+     "cancer": "rectal polyps/cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39773898/"
+    },
+    {
+     "doi": "10.1007/s00464-023-09963-2",
+     "pmid": "36894810",
+     "title": "Clinical application of machine learning and computer vision to indocyanine green quantification for dynamic intraoperative tissue characterisation: how to do it.",
+     "first_author": "Hardy NP",
+     "last_author": "Cahill RA",
+     "year": 2023,
+     "venue": "Surg Endosc",
+     "type": "original",
+     "group_role": "last",
+     "modality": "ICG fluorescence video (colorectal)",
+     "cancer": "rectal lesions",
+     "finding": "excellent pathological categorisation results (AUC-ROC > 0.9, 37 rectal lesions)",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36894810/"
+    },
+    {
+     "doi": "10.1016/j.sopen.2023.03.004",
+     "pmid": "36936453",
+     "title": "Real-time administration of indocyanine green in combination with computer vision and artificial intelligence for the identification and delineation of colorectal liver metastases.",
+     "first_author": "Hardy NP",
+     "last_author": "Cahill RA",
+     "year": 2023,
+     "venue": "Surg Open Sci",
+     "type": "original",
+     "group_role": "last",
+     "modality": "ICG fluorescence imaging",
+     "cancer": "colorectal liver metastases",
+     "finding": "Microscopy confirmed statistically less CLRM fluorescence vs adjacent liver (mean ± std deviation signal/area 2.46 ± 9.56 vs 507.43 ± 160.82 respectively p < 0.001) (n = 4); ML identifies CRLMs from surrounding liver",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36936453/"
+    },
+    {
+     "doi": "10.1038/s41598-021-90089-7",
+     "pmid": "34059705",
+     "title": "Digital dynamic discrimination of primary colorectal cancer using systemic indocyanine green with near-infrared endoscopy.",
+     "first_author": "Dalli J",
+     "last_author": "Cahill RA",
+     "year": 2021,
+     "venue": "Sci Rep",
+     "type": "original",
+     "group_role": "last",
+     "modality": "NIR endoscopy with systemic ICG",
+     "cancer": "primary colorectal cancer",
+     "finding": "Software tracker quantification with KNN clustering distinguishes invasive from non-invasive neoplasia (no single quantitative metric extracted)",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34059705/"
+    },
+    {
+     "doi": "10.1371/journal.pone.0317771",
+     "pmid": "40080492",
+     "title": "A novel flexible near-infrared endoscopic device that enables real-time artificial intelligence fluorescence tissue characterization.",
+     "first_author": "Gallagher G",
+     "last_author": "Cahill RA",
+     "year": 2025,
+     "venue": "PLoS One",
+     "type": "original",
+     "group_role": "last",
+     "modality": "flexible NIR endoscope with AI fluorescence",
+     "cancer": "colorectal polyps",
+     "finding": "abstract text excerpt: '...flow regions resulted in 79% accuracy' (fragment only; verify full abstract)",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40080492/"
+    },
+    {
+     "doi": "10.1007/s00259-024-06731-9",
+     "pmid": "38858280",
+     "title": "Intraoperative near infrared functional imaging of rectal cancer using artificial intelligence methods - now and near future state of the art.",
+     "first_author": "Boland PA",
+     "last_author": "Cahill RA",
+     "year": 2024,
+     "venue": "Eur J Nucl Med Mol Imaging",
+     "type": "review",
+     "group_role": "last",
+     "modality": "intraoperative NIR functional imaging",
+     "cancer": "rectal cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38858280/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Ronan A. Cahill",
+     "role": "Professor of Surgery, UCD; Director, Centre for Precision Surgery (per search result)",
+     "profile_url": "https://www.ucd.ie/medicine/studywithus/ourstaff/professorronancahill",
+     "orcid": null,
+     "affiliation_verified_by": "10.1038/s41598-026-35233-x (2026, UCD CPS affiliation)"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://www.ucd.ie/medicine/studywithus/ourstaff/professorronancahill",
+     "what_it_confirms": "Cahill is Professor of Surgery, leads UCD Centre for Precision Surgery (page located by web search; direct fetch not completed)",
+     "accessed": "2026-12-18"
+    },
+    {
+     "url": "https://www.ucd.ie/medicine/precision%20surgery/",
+     "what_it_confirms": "Centre page (page located by web search; direct fetch not completed)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "Sustained line: ~6 original AI-on-cancer-fluorescence-imaging papers 2021-2026 plus protocol/trial papers (CLASSICA)",
+    "C2": "Own ML pipelines on ICG video; own NIR endoscope",
+    "C3": "Surgical/translational journals (Sci Rep, Int J Surg, Surg Endosc, EJNMMI); lead/senior authorship",
+    "C4": "Fluorescence-kinetics AI, explainable classifiers; not foundation models",
+    "C5": "Prospective cohort noted in Int J Surg title; CLASSICA trial NCT05793554 registered (per 41495165 abstract)",
+    "C6": "Surgeon-led, clinical trial setting (NCT04220242, NCT05793554 cited in abstract)",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Horizon Europe CLASSICA project cited in 40080492 abstract; consortium partners not verified"
+   },
+   "id": "ie-ucd-precision-surgery",
+   "group_name": "UCD Centre for Precision Surgery",
+   "institution": "University College Dublin",
+   "faculty_department": "School of Medicine (Surgery)",
+   "city": "Dublin",
+   "lat": 53.3593,
+   "lon": -6.2678,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1038/s41598-026-35233-x"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": "ADAPT Research Ireland Centre (also Lero)",
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Public benchmark datasets (BRATS) dominate",
+    "Review articles included separately typed",
+    "Previously at DCU (profile); current Galway affiliation from 2022 start date per search result"
+   ],
+   "exclusion_reason": null,
+   "modalities": [
+    "MRI (brain)",
+    "breast imaging (ultrasound/other, per dataset)",
+    "blood-smear microscopy",
+    "magnetic resonance spectroscopy"
+   ],
+   "cancers": [
+    "brain tumour / glioma",
+    "breast cancer",
+    "acute lymphoblastic leukaemia"
+   ],
+   "tasks": [
+    "tumour segmentation",
+    "classification",
+    "explainability evaluation"
+   ],
+   "methods": [
+    "attention U-Net variants",
+    "metaheuristic optimisation (chimp optimisation)",
+    "ViT-UNet hybrids",
+    "Grad-CAM/XAI",
+    "randomized neural networks"
+   ],
+   "publications": [
+    {
+     "doi": "10.1038/s41598-021-90428-8",
+     "pmid": "34035406",
+     "title": "Brain tumor segmentation based on deep learning and an attention mechanism using MRI multi-modalities brain images.",
+     "first_author": "Ranjbarzadeh R",
+     "last_author": "Bendechache M",
+     "year": 2021,
+     "venue": "Sci Rep",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI multi-modalities (BRATS 2018)",
+     "cancer": "brain tumour",
+     "finding": "mean whole tumor, enhancing tumor and tumor core dice scores of 0.9203, 0.9113 and 0.8726 respectively (BRATS 2018)",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34035406/"
+    },
+    {
+     "doi": "10.1016/j.compbiomed.2023.107723",
+     "pmid": "38000242",
+     "title": "Brain tumor segmentation based on optimized convolutional neural network and improved chimp optimization algorithm.",
+     "first_author": "Ranjbarzadeh R",
+     "last_author": "Bendechache M",
+     "year": 2024,
+     "venue": "Comput Biol Med",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI (BRATS 2018)",
+     "cancer": "brain tumour",
+     "finding": "Precision of 97.41 %, Recall of 95.78 %, and Dice Score of 97.04 % (BRATS 2018)",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38000242/"
+    },
+    {
+     "doi": "10.1038/s41598-024-84504-y",
+     "pmid": "39762417",
+     "title": "Explainable attention based breast tumor segmentation using a combination of UNet, ResNet, DenseNet, and EfficientNet models.",
+     "first_author": "Anari S",
+     "last_author": "Bendechache M",
+     "year": 2025,
+     "venue": "Sci Rep",
+     "type": "original",
+     "group_role": "last",
+     "modality": "breast imaging (public datasets)",
+     "cancer": "breast tumour",
+     "finding": "Grad-CAM interpretability; attention-based models more reliable (no numeric extracted)",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39762417/"
+    },
+    {
+     "doi": "10.3390/bioengineering11090945",
+     "pmid": "39329687",
+     "title": "EfficientUNetViT: Efficient Breast Tumor Segmentation Utilizing UNet Architecture and Pretrained Vision Transformer.",
+     "first_author": "Anari S",
+     "last_author": "Bendechache M",
+     "year": 2024,
+     "venue": "Bioengineering (Basel)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "breast imaging (public datasets)",
+     "cancer": "breast cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39329687/"
+    },
+    {
+     "doi": "10.1038/s41598-025-97297-5",
+     "pmid": "40229347",
+     "title": "ALL diagnosis: can efficiency and transparency coexist? An explainble deep learning approach.",
+     "first_author": "Muhammad D",
+     "last_author": "Bendechache M",
+     "year": 2025,
+     "venue": "Sci Rep",
+     "type": "original",
+     "group_role": "last",
+     "modality": "blood-smear microscopy",
+     "cancer": "acute lymphoblastic leukaemia",
+     "finding": "accuracies exceeding 96% on the Taleqani Hospital dataset and 95.50% on the C-NMC-19 and Multi-Cancer datasets; up to 40% faster inference",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40229347/"
+    },
+    {
+     "doi": "10.1016/j.ibneur.2026.09.007",
+     "pmid": "42866727",
+     "title": "Histopathology-correlated evaluation of magnetic resonance spectroscopy for high-grade glioma prediction: A small-scale neuro-oncology study with exploratory machine learning.",
+     "first_author": "Sulaiman N",
+     "last_author": "Bendechache M",
+     "year": 2026,
+     "venue": "IBRO Neurosci Rep",
+     "type": "original",
+     "group_role": "last",
+     "modality": "magnetic resonance spectroscopy vs histopathology",
+     "cancer": "high-grade glioma",
+     "finding": "MRS: sensitivity 87.5%, specificity 46.2%, accuracy 77.4%; best exploratory ML (Random Forest) accuracy 73.6%, AUC 0.646",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42866727/"
+    },
+    {
+     "doi": "10.1038/s41598-025-29841-2",
+     "pmid": "41286401",
+     "title": "The role of data augmentation and attention mechanisms in UNet and ConvNeXt architectures for optimizing breast tumor segmentation.",
+     "first_author": "Kamsari M",
+     "last_author": "Ranjbarzadeh R",
+     "year": 2025,
+     "venue": "Sci Rep",
+     "type": "original",
+     "group_role": "last",
+     "modality": "breast imaging",
+     "cancer": "breast tumour",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41286401/"
+    },
+    {
+     "doi": "10.1016/j.compbiomed.2022.106443",
+     "pmid": "36563539",
+     "title": "Breast tumor localization and segmentation using machine learning techniques: Overview of datasets, findings, and methods.",
+     "first_author": "Ranjbarzadeh R",
+     "last_author": "Bendechache M",
+     "year": 2023,
+     "venue": "Comput Biol Med",
+     "type": "review",
+     "group_role": "last",
+     "modality": "breast imaging",
+     "cancer": "breast tumour",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36563539/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Malika Bendechache",
+     "role": "Lecturer Above the Bar / Assistant Professor, School of Computer Science, University of Galway; SFI-funded ADAPT investigator (titles vary by source)",
+     "profile_url": "https://research.universityofgalway.ie/en/persons/malika-bendechache/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1016/j.ibneur.2026.09.007 (2026, ADAPT Galway affiliation)"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://research.universityofgalway.ie/en/persons/malika-bendechache/",
+     "what_it_confirms": "Profile at University of Galway (page located by web search; direct fetch not completed); direct fetch returned HTTP 403",
+     "accessed": "2026-12-18"
+    },
+    {
+     "url": "https://www.adaptcentre.ie/news-and-events/adapt-celebrates-innovating-women-for-international-womens-day-dr-malika-bendechache/",
+     "what_it_confirms": "ADAPT profile; ADAPT 2022 Researcher of Year for breast/brain tumour segmentation papers (page located by web search; direct fetch not completed)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "Sustained line (~7 original papers 2021-2026 on brain/breast segmentation and XAI)",
+    "C2": "Own architectures and optimisation schemes",
+    "C3": "Sci Rep, Comput Biol Med, IEEE JBHI; senior author; first authors often external collaborators (Iran)",
+    "C4": "XAI evaluation metrics, hybrid attention networks",
+    "C5": "Mostly public benchmark datasets, internal splits; limited external validation seen",
+    "C6": "Clinical co-authors on MRS paper only (histopathology comparison)",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Many first authors at non-Irish institutions (e.g. Tehran, Esfahan) - collaboration; details Pendiente de verificación"
+   },
+   "id": "ie-galway-adapt-bendechache",
+   "group_name": "Bendechache group, ADAPT / School of Computer Science (medical image analysis)",
+   "institution": "University of Galway",
+   "faculty_department": "School of Computer Science",
+   "city": "Galway",
+   "lat": 53.2786,
+   "lon": -9.062,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1016/j.compbiomed.2023.107723"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": "Trinity St James's Cancer Institute (TSJCI)",
+   "affiliated_hospitals": [
+    "St James's Hospital"
+   ],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Only 2 original research papers found; majority systematic reviews - may not meet 5-publication original-research bar",
+    "Fits 'radiomics' not deep learning"
+   ],
+   "exclusion_reason": null,
+   "modalities": [
+    "MRI",
+    "CT"
+   ],
+   "cancers": [
+    "rectal",
+    "gastric",
+    "anal",
+    "ovarian",
+    "prostate",
+    "bladder"
+   ],
+   "tasks": [
+    "recurrence prediction",
+    "treatment response",
+    "radiomics/radiogenomics reviews"
+   ],
+   "methods": [
+    "radiomics nomograms",
+    "logistic regression",
+    "systematic reviews"
+   ],
+   "publications": [
+    {
+     "doi": "10.1002/cam4.70699",
+     "pmid": "39967347",
+     "title": "Multi-Institutional MR-Derived Radiomics to Predict Post-Exenteration Disease Recurrence in Patients With T4 Rectal Cancer.",
+     "first_author": "O'Sullivan NJ",
+     "last_author": "Kelly ME",
+     "year": 2025,
+     "venue": "Cancer Med",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "T4 rectal cancer (post-exenteration)",
+     "finding": "multi-institutional retrospective analysis of 55 patients; optimism-corrected AUC of 0.75",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39967347/"
+    },
+    {
+     "doi": "10.1093/bjr/tqaf087",
+     "pmid": "40249104",
+     "title": "MRI-based radiomics nomogram to predict complete response to definitive chemoradiation in patients with anal cancer.",
+     "first_author": "Temperley HC",
+     "last_author": "Kelly ME",
+     "year": 2025,
+     "venue": "Br J Radiol",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "anal cancer (chemoradiation response)",
+     "finding": "30/45 (66.7%) complete response; combined model apparent AUC 0.87 (0.75-0.99), optimism-corrected AUC 0.85",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40249104/"
+    },
+    {
+     "doi": "10.1067/j.cpradiol.2024.07.011",
+     "pmid": "39025746",
+     "title": "Computed tomography (CT) derived radiomics to predict post-operative disease recurrence in gastric cancer; a systematic review and meta-analysis.",
+     "first_author": "O'Sullivan NJ",
+     "last_author": "Kelly ME",
+     "year": 2024,
+     "venue": "Curr Probl Diagn Radiol",
+     "type": "review",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "gastric cancer",
+     "finding": "pooled AUCs (inverse-variance) training 0.819, validation 0.789",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39025746/"
+    },
+    {
+     "doi": "10.1007/s00261-024-04330-8",
+     "pmid": "38744703",
+     "title": "Role of radiomics as a predictor of disease recurrence in ovarian cancer: a systematic review.",
+     "first_author": "O'Sullivan NJ",
+     "last_author": "Kelly ME",
+     "year": 2024,
+     "venue": "Abdom Radiol (NY)",
+     "type": "review",
+     "group_role": "last",
+     "modality": "CT/MRI",
+     "cancer": "ovarian cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38744703/"
+    },
+    {
+     "doi": "10.1177/00031348231216494",
+     "pmid": "37972216",
+     "title": "Radiomics; Contemporary Applications in the Management of Anal Cancer; A Systematic Review.",
+     "first_author": "Temperley HC",
+     "last_author": "Kelly ME",
+     "year": 2024,
+     "venue": "Am Surg",
+     "type": "review",
+     "group_role": "last",
+     "modality": "MRI/CT",
+     "cancer": "anal cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37972216/"
+    },
+    {
+     "doi": "10.1097/CU9.0000000000000235",
+     "pmid": "40313417",
+     "title": "Current role of radiomics and radiogenomics in predicting oncological outcomes in bladder cancer.",
+     "first_author": "O'Sullivan NJ",
+     "last_author": "Kelly ME",
+     "year": 2025,
+     "venue": "Curr Urol",
+     "type": "review",
+     "group_role": "last",
+     "modality": "CT/MRI",
+     "cancer": "bladder cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40313417/"
+    },
+    {
+     "doi": "10.1016/j.ejrad.2026.113291",
+     "pmid": "42858633",
+     "title": "MRI-derived radiomics for prostate cancer active surveillance: a systematic review.",
+     "first_author": "Kyle ET",
+     "last_author": "Kelly ME",
+     "year": 2026,
+     "venue": "Eur J Radiol",
+     "type": "review",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "prostate cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42858633/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Michael E. Kelly (Michael Eamon Kelly; PubMed 'Kelly ME')",
+     "role": "Professor of Surgery, St James's Hospital / TSJCI (per search result)",
+     "profile_url": "https://www.medicalindependent.ie/2025/11/10/pushing-the-boundaries-in-surgical-oncology/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1093/bjr/tqaf087 (2025); identity of 'Kelly ME' with the profiled professor not cross-checked"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://www.medicalindependent.ie/2025/11/10/pushing-the-boundaries-in-surgical-oncology/",
+     "what_it_confirms": "Prof Michael Eamon Kelly appointed Professor of Surgery at St James's / TSJCI (search snippet) (page located by web search; direct fetch not completed)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "Sustained line: 2 original radiomics papers + >=5 reviews (2023-2026)",
+    "C2": "Own radiomics nomograms with optimism correction",
+    "C3": "Mid-visibility journals (Cancer Med, Br J Radiol, Abdom Radiol, Curr Probl Diagn Radiol)",
+    "C4": "Standard radiomics",
+    "C5": "Optimism-corrected AUC; one multi-institutional; small samples (n=45, 55)",
+    "C6": "Surgeon-led clinical setting",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Multi-institutional MR study (institutions not verified)"
+   },
+   "id": "ie-tcd-kelly-radiomics",
+   "group_name": "Kelly group, Trinity St James's Cancer Institute (pelvic oncology radiomics)",
+   "institution": "Trinity College Dublin",
+   "faculty_department": "School of Medicine, Department of Surgery",
+   "city": "Dublin",
+   "lat": 53.3438,
+   "lon": -6.2546,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1002/cam4.70699"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": "FOCAS Research Institute",
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Spectroscopy-based; only 2 papers are imaging (mid-IR imaging, spatial Raman); scope fit to be decided",
+    "42189895 is preclinical PDX"
+   ],
+   "exclusion_reason": null,
+   "modalities": [
+    "Raman microspectroscopy",
+    "mid-infrared chemical (histopathological) imaging"
+   ],
+   "cancers": [
+    "breast",
+    "cervical (CIN)",
+    "oral dysplasia",
+    "colorectal PDX"
+   ],
+   "tasks": [
+    "classification",
+    "recurrence prediction",
+    "spatial biology"
+   ],
+   "methods": [
+    "deep learning (2D CNN, attention multiple-instance learning)",
+    "PLS/ensemble classifiers",
+    "explainable representations"
+   ],
+   "publications": [
+    {
+     "doi": "10.1038/s41698-024-00772-x",
+     "pmid": "39825009",
+     "title": "Prediction of post-treatment recurrence in early-stage breast cancer using deep-learning with mid-infrared chemical histopathological imaging.",
+     "first_author": "Keogan A",
+     "last_author": "Meade AD",
+     "year": 2025,
+     "venue": "NPJ Precis Oncol",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mid-infrared chemical histopathological imaging",
+     "cancer": "early-stage breast cancer",
+     "finding": "champion 2D / 2D-separable CNN models, ROC AUC approximately 0.64",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39825009/"
+    },
+    {
+     "doi": "10.1371/journal.pcbi.1013581",
+     "pmid": "42189895",
+     "title": "DREAMER-S: Deep leaRning-Enabled Attention-based Multiple-instance approaches with Explainable Representations for Spatial biology.",
+     "first_author": "Rafsanjani MR",
+     "last_author": "Meade AD",
+     "year": 2026,
+     "venue": "PLoS Comput Biol",
+     "type": "original",
+     "group_role": "last",
+     "modality": "spatial Raman imaging (PDX models)",
+     "cancer": "colorectal cancer PDX (preclinical)",
+     "finding": "F1 score of ~0.95 separating chemo-sensitive vs less responsive PDX",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42189895/"
+    },
+    {
+     "doi": "10.3390/cancers14071836",
+     "pmid": "35406608",
+     "title": "Development and Validation of a Raman Spectroscopic Classification Model for Cervical Intraepithelial Neoplasia (CIN).",
+     "first_author": "Traynor D",
+     "last_author": "Lyng FM",
+     "year": 2022,
+     "venue": "Cancers (Basel)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "Raman spectroscopy of cervical cytology",
+     "cancer": "cervical intraepithelial neoplasia",
+     "finding": "classification accuracy of 91.3% with only six blinded samples misclassified",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35406608/"
+    },
+    {
+     "doi": "10.1016/j.saa.2021.120437",
+     "pmid": "34627019",
+     "title": "Classification of cytological samples from oral potentially malignant lesions through Raman spectroscopy: A pilot study.",
+     "first_author": "Behl I",
+     "last_author": "Lyng FM",
+     "year": 2022,
+     "venue": "Spectrochim Acta A Mol Biomol Spectrosc",
+     "type": "original",
+     "group_role": "last",
+     "modality": "Raman spectroscopy of oral brush cytology",
+     "cancer": "oral dysplasia",
+     "finding": "patients vs healthy: 96% sensitivity and 95% specificity (31 healthy donors, 31 patients)",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34627019/"
+    },
+    {
+     "doi": "10.3390/cancers13092008",
+     "pmid": "33921939",
+     "title": "Raman Spectroscopy of Liquid-Based Cervical Smear Samples as a Triage to Stratify Women Who Are HPV-Positive on Screening.",
+     "first_author": "Traynor D",
+     "last_author": "Lyng FM",
+     "year": 2021,
+     "venue": "Cancers (Basel)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "Raman spectroscopy of cervical smears",
+     "cancer": "cervical (HPV persistence triage)",
+     "finding": "Sensitivity 85% and specificity 92% (individual cell spectra); 90%/100% with mean spectra",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33921939/"
+    },
+    {
+     "doi": "10.3390/cancers13040619",
+     "pmid": "33557195",
+     "title": "The Potential of Raman Spectroscopy in the Diagnosis of Dysplastic and Malignant Oral Lesions.",
+     "first_author": "Ibrahim O",
+     "last_author": "Lyng FM",
+     "year": 2021,
+     "venue": "Cancers (Basel)",
+     "type": "review",
+     "group_role": "last",
+     "modality": "Raman spectroscopy",
+     "cancer": "oral dysplasia/cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33557195/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Aidan D. Meade (per search result and paper email domain)",
+     "role": "Researcher, TU Dublin School of Physics, Clinical & Optometric Sciences (per search result)",
+     "profile_url": "https://www.raman4clinics.eu/focas-research-institute/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1038/s41698-024-00772-x (corresponding email tudublin.ie)"
+    },
+    {
+     "name": "Lyng FM (PubMed form)",
+     "role": "Senior author, TU Dublin FOCAS (title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/41643459/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1016/j.saa.2026.127529"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://www.raman4clinics.eu/focas-research-institute/",
+     "what_it_confirms": "FOCAS group does Raman/FTIR clinical applications incl. cervical, oral, breast cancer; Meade interests in spectroscopic imaging and data mining (page located by web search; direct fetch not completed); third-party page, older institutional name",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "Sustained line (>=5 originals) but mostly point/mapping Raman spectroscopy, not conventional imaging",
+    "C2": "Develops own classification/DL models on spectral data",
+    "C3": "Mid-visibility journals (Cancers, Spectrochim Acta A, npj Precis Oncol, PLoS Comput Biol)",
+    "C4": "Attention-based MIL with explainability (DREAMER-S)",
+    "C5": "Blinded validation sets in cervical study; otherwise limited",
+    "C6": "Cytology clinical samples from clinics (hospital partners not verified)",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-tudublin-focas-meade-lyng",
+   "group_name": "FOCAS Research Institute / Radiation and Environmental Science Centre - spectroscopic imaging & ML (Meade, Lyng)",
+   "institution": "Technological University Dublin",
+   "faculty_department": "School of Physics, Clinical and Optometric Sciences",
+   "city": "Dublin",
+   "lat": 53.354,
+   "lon": -6.279,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1038/s41698-024-00772-x"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": "Lambe Institute for Translational Research",
+   "affiliated_hospitals": [
+    "University Hospital Galway"
+   ],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Only ~1-3 AI original papers; review-heavy",
+    "Microwave imaging: classification step is simple statistics"
+   ],
+   "exclusion_reason": null,
+   "modalities": [
+    "breast MRI",
+    "microwave breast imaging (Wavelia)",
+    "mammography/ultrasound (reviews)"
+   ],
+   "cancers": [
+    "breast",
+    "thyroid (US review)"
+   ],
+   "tasks": [
+    "response to neoadjuvant chemotherapy",
+    "molecular-subtype radiomics (review)",
+    "tumour discrimination"
+   ],
+   "methods": [
+    "radiomics + SVM",
+    "quadratic discriminant analysis"
+   ],
+   "publications": [
+    {
+     "doi": "10.1186/s12880-022-00956-6",
+     "pmid": "36564734",
+     "title": "A radiomic model to classify response to neoadjuvant chemotherapy in breast cancer.",
+     "first_author": "McAnena P",
+     "last_author": "Lowery AJ",
+     "year": 2022,
+     "venue": "BMC Med Imaging",
+     "type": "original",
+     "group_role": "last",
+     "modality": "breast MRI",
+     "cancer": "breast cancer (NAC response)",
+     "finding": "SVM with 4 radiomic features AUC 0.75 (poor n=44, excellent n=30 response groups); adding ER status AUC 0.811",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36564734/"
+    },
+    {
+     "doi": "10.1259/bjr.20210907",
+     "pmid": "34581186",
+     "title": "The Wavelia Microwave Breast Imaging system-tumour discriminating features and their clinical usefulness.",
+     "first_author": "Moloney BM",
+     "last_author": "Kerin MJ",
+     "year": 2021,
+     "venue": "Br J Radiol",
+     "type": "original",
+     "group_role": "last",
+     "modality": "microwave breast imaging",
+     "cancer": "breast cancer vs benign",
+     "finding": "QDA separated benign from malignant lesions in 88.5% of cases (24 patients)",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34581186/"
+    },
+    {
+     "doi": "10.1093/bjs/znaf242",
+     "pmid": "41218979",
+     "title": "Diagnostic performance of the second-generation Wavelia microwave breast imaging system: a pilot clinical investigation.",
+     "first_author": "Kerin EP",
+     "last_author": "Kerin MJ",
+     "year": 2025,
+     "venue": "Br J Surg",
+     "type": "original",
+     "group_role": "last",
+     "modality": "microwave breast imaging",
+     "cancer": "breast cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41218979/"
+    },
+    {
+     "doi": "10.1016/j.ejrad.2022.110561",
+     "pmid": "36308849",
+     "title": "The accuracy of breast MRI radiomic methodologies in predicting pathological complete response to neoadjuvant chemotherapy: A systematic review and network meta-analysis.",
+     "first_author": "O'Donnell JPM",
+     "last_author": "McCarthy P",
+     "year": 2022,
+     "venue": "Eur J Radiol",
+     "type": "review",
+     "group_role": "last",
+     "modality": "breast MRI",
+     "cancer": "breast cancer (pCR)",
+     "finding": "review: pre-NAC MRI radiomics OR 0.00; during-NAC OR 0.14 (95% CI 0.02-0.26)",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36308849/"
+    },
+    {
+     "doi": "10.1016/j.ejrad.2021.109996",
+     "pmid": "34624649",
+     "title": "Radiomic differentiation of breast cancer molecular subtypes using pre-operative breast imaging - A systematic review and meta-analysis.",
+     "first_author": "Davey MG",
+     "last_author": "Kerin MJ",
+     "year": 2021,
+     "venue": "Eur J Radiol",
+     "type": "review",
+     "group_role": "last",
+     "modality": "breast imaging",
+     "cancer": "breast cancer subtypes",
+     "finding": "systematic review; 10,090 female patients",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34624649/"
+    },
+    {
+     "doi": "10.1093/bjsopen/zrab081",
+     "pmid": "34633438",
+     "title": "Is radiomic MRI a feasible alternative to OncotypeDX® recurrence score testing? A systematic review and meta-analysis.",
+     "first_author": "Davey MG",
+     "last_author": "Kerin MJ",
+     "year": 2021,
+     "venue": "BJS Open",
+     "type": "review",
+     "group_role": "last",
+     "modality": "breast MRI",
+     "cancer": "breast cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34633438/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Kerin MJ (PubMed form; full name not verified)",
+     "role": "Senior author, Lambe Institute, University of Galway (title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/41218979/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1093/bjs/znaf242"
+    },
+    {
+     "name": "Lowery AJ (PubMed form; full name not verified)",
+     "role": "Senior author, University Hospital Galway surgery (title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/36564734/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1186/s12880-022-00956-6"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41218979/",
+     "what_it_confirms": "Kerin MJ senior author, Lambe Institute, Wavelia 2nd-generation microwave imaging pilot (2025)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "Sporadic AI originals (1 radiomics ML original + microwave imaging); majority systematic reviews",
+    "C2": "Own radiomic SVM; QDA classifier",
+    "C3": "Established clinical journals (Eur J Radiol, BJS, Br J Radiol)",
+    "C4": "Standard",
+    "C5": "Retrospective, small",
+    "C6": "Surgeon/radiologist-led, device clinical investigations",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-galway-lambe-breast",
+   "group_name": "Lambe Institute for Translational Research - breast imaging analytics (Kerin, Lowery)",
+   "institution": "University of Galway",
+   "faculty_department": "School of Medicine, Discipline of Surgery",
+   "city": "Galway",
+   "lat": 53.2786,
+   "lon": -9.062,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1093/bjs/znaf242"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": "Trinity Translational Medicine Institute (TTMI)",
+   "affiliated_hospitals": [
+    "St James's Hospital"
+   ],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Below 5-publication bar (2 originals)",
+    "TCGA public data"
+   ],
+   "exclusion_reason": null,
+   "modalities": [
+    "H&E whole-slide images (TCGA)"
+   ],
+   "cancers": [
+    "lung adenocarcinoma",
+    "colorectal"
+   ],
+   "tasks": [
+    "molecular/survival prediction from WSI",
+    "batch-effect correction"
+   ],
+   "methods": [
+    "deep feature extraction",
+    "ComBat harmonization",
+    "Cox regression"
+   ],
+   "publications": [
+    {
+     "doi": "10.3390/diagnostics14050462",
+     "pmid": "38472935",
+     "title": "Surrogate Biomarker Prediction from Whole-Slide Images for Evaluating Overall Survival in Lung Adenocarcinoma.",
+     "first_author": "Murchan P",
+     "last_author": "Finn SP",
+     "year": 2024,
+     "venue": "Diagnostics (Basel)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "lung adenocarcinoma",
+     "finding": "cross-validated concordance index of up to 0.615 in TCGA-LUAD (Cox regression on predicted gene expression)",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38472935/"
+    },
+    {
+     "doi": "10.1016/j.jpi.2024.100396",
+     "pmid": "39398947",
+     "title": "Deep feature batch correction using ComBat for machine learning applications in computational pathology.",
+     "first_author": "Murchan P",
+     "last_author": "P Finn S",
+     "year": 2024,
+     "venue": "J Pathol Inform",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "colorectal (TCGA-COAD) and others",
+     "finding": "ComBat reduced tissue-source-site AUROC (CCL-ResNet50 TCGA-COAD 0.960 -> 0.506); MSI AUROC preserved (0.667 vs 0.669)",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39398947/"
+    },
+    {
+     "doi": "10.3390/diagnostics11081406",
+     "pmid": "34441338",
+     "title": "Deep Learning of Histopathological Features for the Prediction of Tumour Molecular Genetics.",
+     "first_author": "Murchan P",
+     "last_author": "Finn SP",
+     "year": 2021,
+     "venue": "Diagnostics (Basel)",
+     "type": "review",
+     "group_role": "last",
+     "modality": "histopathology WSI",
+     "cancer": "multiple cancers",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34441338/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Stephen P. Finn",
+     "role": "Associate Professor / PI, TCD and St James's (per search result)",
+     "profile_url": "https://www.tcd.ie/ttmi/research/translational-cancer-/translational-cancer-researchers/finns/",
+     "orcid": null,
+     "affiliation_verified_by": "10.3390/diagnostics14050462"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://www.tcd.ie/ttmi/research/translational-cancer-/translational-cancer-researchers/finns/",
+     "what_it_confirms": "Stephen Finn, Consultant Histopathologist and PI, digital pathology among research areas (page located by web search; direct fetch not completed)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "Occasional (2 originals + 1 review)",
+    "C2": "Applies/adapts deep feature extractors",
+    "C3": "Diagnostics, J Pathol Inform",
+    "C4": "Batch-correction methodology",
+    "C5": "Cross-validation; harmonisation evaluation",
+    "C6": "Pathologist-led",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-tcd-finn-comppath",
+   "group_name": "Finn group, Translational Oncology / computational pathology, Trinity Translational Medicine Institute",
+   "institution": "Trinity College Dublin",
+   "faculty_department": "Histopathology and Morbid Anatomy",
+   "city": "Dublin",
+   "lat": 53.3438,
+   "lon": -6.2546,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.3390/diagnostics14050462"
+   }
+  },
+  {
+   "group_name_is_official": true,
+   "research_centre": "Precision Cancer Medicine Group; National Preclinical Imaging Centre",
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Only 2 relevant originals, largely preclinical",
+    "41974756 (ML multi-modal fusion) excluded: genomic data not imaging"
+   ],
+   "exclusion_reason": null,
+   "modalities": [
+    "preclinical and clinical CT",
+    "PET (earlier work)"
+   ],
+   "cancers": [
+    "glioblastoma",
+    "colorectal cancer"
+   ],
+   "tasks": [
+    "radiomics biomarkers of response/metastasis"
+   ],
+   "methods": [
+    "CT radiomics",
+    "co-clinical pipeline"
+   ],
+   "publications": [
+    {
+     "doi": "10.1038/s41598-024-52960-1",
+     "pmid": "38302657",
+     "title": "A clinically relevant computed tomography (CT) radiomics strategy for intracranial rodent brain tumour monitoring.",
+     "first_author": "Connor K",
+     "last_author": "Byrne AT",
+     "year": 2024,
+     "venue": "Sci Rep",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT (rodent intracranial; GBM patient CT n=10)",
+     "cancer": "glioblastoma",
+     "finding": "preclinical CT-radiomic pipeline translated to GBM patient CT scans (n = 10) with similar feature trends",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38302657/"
+    },
+    {
+     "doi": "10.1016/j.ejrad.2026.113038",
+     "pmid": "42385277",
+     "title": "Co-clinical CT radiomics pipeline to establish candidate imaging biomarkers for colorectal cancer.",
+     "first_author": "Connor K",
+     "last_author": "Byrne AT",
+     "year": 2026,
+     "venue": "Eur J Radiol",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT radiomics (preclinical colorectal)",
+     "cancer": "colorectal cancer",
+     "finding": "texture-based liver radiomic features predicted metastases earlier than visual CT assessment (AUROC = 0.871)",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42385277/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Annette T. Byrne",
+     "role": "Professor, RCSI; PCM Group lead (per search results)",
+     "profile_url": "https://www.precisioncancermedicinegroup.com/the-team",
+     "orcid": null,
+     "affiliation_verified_by": "10.1016/j.ejrad.2026.113038"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://www.precisioncancermedicinegroup.com/the-team",
+     "what_it_confirms": "Group team page (Byrne leads PCM Group; directs National Preclinical Imaging Centre per search) (page located by web search; direct fetch not completed)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "Occasional (2 originals)",
+    "C2": "Own radiomics pipelines",
+    "C3": "Sci Rep, Eur J Radiol",
+    "C4": "Co-clinical preclinical-to-clinical radiomics",
+    "C5": "Preclinical models; n small",
+    "C6": "Translational preclinical",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-rcsi-byrne-pcm",
+   "group_name": "Precision Cancer Medicine Group (Byrne)",
+   "institution": "RCSI University of Medicine and Health Sciences",
+   "faculty_department": "Physiology and Medical Physics",
+   "city": "Dublin",
+   "lat": 53.339,
+   "lon": -6.2625,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1038/s41598-024-52960-1"
+   }
+  },
+  {
+   "group_name_is_official": true,
+   "research_centre": "Trinity St James's Cancer Institute",
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Below 5-publication bar",
+    "42847696 year listed by PubMed issue date as 2027 (online 2026)"
+   ],
+   "exclusion_reason": null,
+   "modalities": [
+    "MRI (T2w, UK Biobank)",
+    "CT"
+   ],
+   "cancers": [
+    "prostate",
+    "head and neck"
+   ],
+   "tasks": [
+    "hypoxia prediction",
+    "autosegmentation",
+    "radiomic feature robustness"
+   ],
+   "methods": [
+    "elastic-net regression",
+    "nnU-Net"
+   ],
+   "publications": [
+    {
+     "doi": "10.21873/anticanres.16170",
+     "pmid": "36585179",
+     "title": "Exploring Hypoxia in Prostate Cancer With T2-weighted Magnetic Resonance Imaging Radiomics and Pimonidazole Scoring.",
+     "first_author": "Leech M",
+     "last_author": "Marignol L",
+     "year": 2023,
+     "venue": "Anticancer Res",
+     "type": "original",
+     "group_role": "last",
+     "modality": "T2w MRI",
+     "cancer": "prostate cancer (hypoxia)",
+     "finding": "ONESE model average out-of-sample AUC 0.60±0.2 (repeated 10-fold CV)",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36585179/"
+    },
+    {
+     "doi": "10.1002/pros.70226",
+     "pmid": "42847696",
+     "title": "Exploratory Analysis of Peri-Prostatic Adipose Tissue Radiomics Features and Their Potential to Predict Prostate Cancer Diagnosis: Results From a UK Biobank Study.",
+     "first_author": "O'Neill A",
+     "last_author": "Leech M",
+     "year": 2027,
+     "venue": "Prostate",
+     "type": "original",
+     "group_role": "first",
+     "modality": "MRI (UK Biobank)",
+     "cancer": "prostate cancer",
+     "finding": "MR images from 31,042 non-PCa men extracted for autosegmentation (nnU-Net); radiomics of peri-prostatic adipose tissue",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42847696/"
+    },
+    {
+     "doi": "10.1016/j.ejmp.2021.01.084",
+     "pmid": "33677385",
+     "title": "Influence of inter-observer delineation variability on radiomic features of the parotid gland.",
+     "first_author": "Forde E",
+     "last_author": "Marignol L",
+     "year": 2021,
+     "venue": "Phys Med",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT (parotid delineation)",
+     "cancer": "head and neck RT (non-tumour organ)",
+     "finding": "63% of participants DSC > 0.7; 48% (n=20) and 33% (n=14) of features robust (auto vs manual)",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33677385/"
+    },
+    {
+     "doi": "10.1016/j.canlet.2020.10.033",
+     "pmid": "33160001",
+     "title": "Mini review: Personalization of the radiation therapy management of prostate cancer using MRI-based radiomics.",
+     "first_author": "Leech M",
+     "last_author": "Marignol L",
+     "year": 2021,
+     "venue": "Cancer Lett",
+     "type": "review",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "prostate cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33160001/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Michelle Leech",
+     "role": "Professor, Radiation Therapy, TCD (per search result)",
+     "profile_url": "https://www.tcd.ie/research/profiles/?profile=leechm",
+     "orcid": null,
+     "affiliation_verified_by": "10.1002/pros.70226"
+    },
+    {
+     "name": "Laure Marignol",
+     "role": "Professor, TCD",
+     "profile_url": "https://www.tcd.ie/medicine/radiation-therapy/staff/marignl/",
+     "orcid": null,
+     "affiliation_verified_by": "10.21873/anticanres.16170"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://www.tcd.ie/medicine/radiation-therapy/staff/marignl/",
+     "what_it_confirms": "Marignol profile; radiomics projects for Leech (search result) (page located by web search; direct fetch not completed)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "Occasional",
+    "C2": "Own radiomics models, nnU-Net",
+    "C3": "Anticancer Res, Prostate, Phys Med",
+    "C4": "Standard",
+    "C5": "Repeated CV only; AUC 0.60",
+    "C6": "Clinical RT department",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "UK Biobank data use"
+   },
+   "id": "ie-tcd-rt-leech-marignol",
+   "group_name": "Applied Radiation Therapy Trinity (Leech, Marignol)",
+   "institution": "Trinity College Dublin",
+   "faculty_department": "Discipline of Radiation Therapy, School of Medicine",
+   "city": "Dublin",
+   "lat": 53.3438,
+   "lon": -6.2546,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1002/pros.70226"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Only 2 papers; small cohorts"
+   ],
+   "exclusion_reason": null,
+   "modalities": [
+    "mpMRI (T2WI, ADC)"
+   ],
+   "cancers": [
+    "prostate"
+   ],
+   "tasks": [
+    "Gleason grade prediction",
+    "heterogeneity quantification"
+   ],
+   "methods": [
+    "RFE/LASSO feature selection",
+    "random forest, SVM"
+   ],
+   "publications": [
+    {
+     "doi": "10.3390/cancers14071631",
+     "pmid": "35406403",
+     "title": "Quantifying Tumor Heterogeneity from Multiparametric Magnetic Resonance Imaging of Prostate Using Texture Analysis.",
+     "first_author": "Alanezi ST",
+     "last_author": "Colgan N",
+     "year": 2022,
+     "venue": "Cancers (Basel)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "mpMRI",
+     "cancer": "prostate cancer",
+     "finding": "18 patients with mpMRI before prostatectomy; ADC skewness (6x6 px filter) ROC-AUC 0.82 (p = 0.001)",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35406403/"
+    },
+    {
+     "doi": "10.3390/cancers16112163",
+     "pmid": "38893281",
+     "title": "Differential Diagnosis of Prostate Cancer Grade to Augment Clinical Diagnosis Based on Classifier Models with Tuned Hyperparameters.",
+     "first_author": "Alanezi ST",
+     "last_author": "Colgan N",
+     "year": 2024,
+     "venue": "Cancers (Basel)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "T2WI + ADC",
+     "cancer": "prostate cancer (Gleason grade)",
+     "finding": "LASSO + RF predicted G3 with AUC 0.92",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38893281/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Colgan N (PubMed form; full name not verified)",
+     "role": "Senior author (title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/38893281/",
+     "orcid": null,
+     "affiliation_verified_by": "10.3390/cancers16112163"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38893281/",
+     "what_it_confirms": "Physics, College of Science and Engineering, Galway affiliation",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "Occasional (2)",
+    "C2": "Own classifier pipelines",
+    "C3": "Cancers (MDPI)",
+    "C4": "Standard radiomics",
+    "C5": "Small cohort, internal",
+    "C6": "Pendiente de verificación",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-galway-physics-colgan-mri",
+   "group_name": "Colgan group, MRI texture/radiomics (Physics)",
+   "institution": "University of Galway",
+   "faculty_department": "School of Natural Sciences, Physics",
+   "city": "Galway",
+   "lat": 53.2786,
+   "lon": -9.062,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.3390/cancers16112163"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Only 1 verified publication"
+   ],
+   "exclusion_reason": "Fewer than 2 verified publications",
+   "modalities": [
+    "FDG-PET"
+   ],
+   "cancers": [
+    "NSCLC"
+   ],
+   "tasks": [
+    "survival risk stratification, radiogenomics"
+   ],
+   "methods": [
+    "radiomic risk score, nomogram"
+   ],
+   "publications": [
+    {
+     "doi": "10.1007/s00432-025-06232-8",
+     "pmid": "40456948",
+     "title": "A prognostic PET radiomic model for risk stratification in non-small cell lung cancer: integrating radiogenomics and clinical features to predict survival and uncover tumor biology insights.",
+     "first_author": "Taheri P",
+     "last_author": "Golden A",
+     "year": 2025,
+     "venue": "J Cancer Res Clin Oncol",
+     "type": "original",
+     "group_role": "last",
+     "modality": "18F-FDG PET",
+     "cancer": "non-small cell lung cancer",
+     "finding": "AUCs of 0.78, 0.71, 0.73 (training, validation, testing) for 5-year survival; nomogram AUC > 0.85",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40456948/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Golden A (PubMed form; full name not verified)",
+     "role": "Senior author (first name/title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/40456948/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1007/s00432-025-06232-8"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40456948/",
+     "what_it_confirms": "Physics, Galway affiliation of last author",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "1 paper found",
+    "C2": "Own radiomic model",
+    "C3": "J Cancer Res Clin Oncol",
+    "C4": "Radiogenomic link",
+    "C5": "Train/validation/test cohorts",
+    "C6": "Pendiente de verificación",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-galway-physics-golden-pet",
+   "group_name": "Golden group, PET radiomics (Physics)",
+   "institution": "University of Galway",
+   "faculty_department": "School of Natural Sciences, Physics",
+   "city": "Galway",
+   "lat": 53.2786,
+   "lon": -9.062,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1007/s00432-025-06232-8"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": "Telecommunications Research Centre",
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Public benchmark datasets; organ/polyp/skin-lesion segmentation, cancer relevance indirect",
+    "Not verified that PI does oncology programme"
+   ],
+   "exclusion_reason": null,
+   "modalities": [
+    "CT (KiTS19)",
+    "endoscopy polyp images (Kvasir/CVC)",
+    "dermoscopy-type skin lesion datasets"
+   ],
+   "cancers": [
+    "kidney tumour",
+    "colorectal polyps",
+    "skin lesions",
+    "pancreas"
+   ],
+   "tasks": [
+    "segmentation"
+   ],
+   "methods": [
+    "U-Net variants with asymmetric convolutions/attention"
+   ],
+   "publications": [
+    {
+     "doi": "10.1007/s11517-024-03025-y",
+     "pmid": "38326677",
+     "title": "ASD-Net: a novel U-Net based asymmetric spatial-channel convolution network for precise kidney and kidney tumor image segmentation.",
+     "first_author": "Ji Z",
+     "last_author": "Ganchev I",
+     "year": 2024,
+     "venue": "Med Biol Eng Comput",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT (KiTS19)",
+     "cancer": "kidney tumour",
+     "finding": "outperforms existing networks on all metrics except recall for kidney tumour",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38326677/"
+    },
+    {
+     "doi": "10.1371/journal.pone.0308237",
+     "pmid": "39264899",
+     "title": "DLGRAFE-Net: A double loss guided residual attention and feature enhancement network for polyp segmentation.",
+     "first_author": "Liu J",
+     "last_author": "Ganchev I",
+     "year": 2024,
+     "venue": "PLoS One",
+     "type": "original",
+     "group_role": "last",
+     "modality": "endoscopy (CVC-ClinicDB, Kvasir-SEG)",
+     "cancer": "colorectal polyps",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39264899/"
+    },
+    {
+     "doi": "10.1371/journal.pone.0314000",
+     "pmid": "39585871",
+     "title": "AFCF-Net: A novel U-Net based asymmetric feature calibration and fusion network for skin lesion image segmentation.",
+     "first_author": "Ji Z",
+     "last_author": "Ganchev I",
+     "year": 2024,
+     "venue": "PLoS One",
+     "type": "original",
+     "group_role": "last",
+     "modality": "skin images (four datasets)",
+     "cancer": "skin lesions",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39585871/"
+    },
+    {
+     "doi": "10.1007/s11517-024-03052-9",
+     "pmid": "38457066",
+     "title": "ResDAC-Net: a novel pancreas segmentation model utilizing residual double asymmetric spatial kernels.",
+     "first_author": "Ji Z",
+     "last_author": "Ganchev I",
+     "year": 2024,
+     "venue": "Med Biol Eng Comput",
+     "type": "original",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "pancreas segmentation",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38457066/"
+    },
+    {
+     "doi": "10.1371/journal.pone.0324861",
+     "pmid": "40440624",
+     "title": "DEFIF-Net: A lightweight dual-encoding feature interaction fusion network for medical image segmentation.",
+     "first_author": "Ji Z",
+     "last_author": "Ganchev I",
+     "year": 2025,
+     "venue": "PLoS One",
+     "type": "original",
+     "group_role": "last",
+     "modality": "medical images (3 datasets)",
+     "cancer": "lesion segmentation (unspecified)",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40440624/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Ganchev I (PubMed form)",
+     "role": "Senior/corresponding author, TRC, University of Limerick (title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/38326677/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1007/s11517-024-03025-y"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38326677/",
+     "what_it_confirms": "Ganchev corresponding, TRC UL affiliation (2024)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "Sustained line of segmentation papers 2024-2025 (5), cancer link partly indirect",
+    "C2": "New network architectures",
+    "C3": "PLoS One, Med Biol Eng Comput",
+    "C4": "Own architectures",
+    "C5": "Public datasets, no external clinical validation seen",
+    "C6": "No clinical co-authors seen",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "First authors at Chinese universities (Tangshan, Zhejiang A&F)"
+   },
+   "id": "ie-ul-ganchev-trc",
+   "group_name": "Telecommunications Research Centre (TRC) - medical image segmentation (Ganchev)",
+   "institution": "University of Limerick",
+   "faculty_department": "Electronic and Computer Engineering (TRC)",
+   "city": "Limerick",
+   "lat": 52.6735,
+   "lon": -8.5747,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1007/s11517-024-03025-y"
+   }
+  },
+  {
+   "group_name_is_official": true,
+   "research_centre": "Limerick Digital Cancer Research Centre",
+   "affiliated_hospitals": [
+    "University Hospital Limerick"
+   ],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Core of group is computational genomics; imaging output recent and single"
+   ],
+   "exclusion_reason": "Fewer than 2 verified imaging publications",
+   "modalities": [
+    "H&E whole-slide images"
+   ],
+   "cancers": [
+    "multi-organ (perineural invasion)"
+   ],
+   "tasks": [
+    "detection",
+    "semi-supervised learning"
+   ],
+   "methods": [
+    "pseudo-labelling, human-in-the-loop"
+   ],
+   "publications": [
+    {
+     "doi": "10.1093/bioinformatics/btag461",
+     "pmid": "42635239",
+     "title": "Semi-supervised learning for automated perineural invasion detection in multi-organ H&E whole slide images.",
+     "first_author": "Alkhan A",
+     "last_author": "Culhane AC",
+     "year": 2026,
+     "venue": "Bioinformatics",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "multi-organ cancers (perineural invasion)",
+     "finding": "dataset expanded from 262 to 352 WSIs; F1 0.740 to 0.832 (12.4% relative); 55.5% reduction in false positives per slide",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42635239/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Aedin C. Culhane",
+     "role": "Professor of Biomedical Sciences (Cancer Genomics), Director LDCRC",
+     "profile_url": "https://ul.ie/research/professor-aedin-culhane",
+     "orcid": null,
+     "affiliation_verified_by": "fetched UL profile"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://ul.ie/research/professor-aedin-culhane",
+     "what_it_confirms": "Culhane: Professor of Biomedical Sciences (Cancer Genomics), Director of LDCRC(fetched)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "1 relevant imaging paper (rest genomics)",
+    "C2": "Own semi-supervised pipeline",
+    "C3": "Bioinformatics",
+    "C4": "Pseudo-labelling curation",
+    "C5": "Internal; pending",
+    "C6": "Hospital partner UHL",
+    "C7": "Pendiente de verificación",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-ul-ldcrc-culhane",
+   "group_name": "Limerick Digital Cancer Research Centre (LDCRC)",
+   "institution": "University of Limerick",
+   "faculty_department": "School of Medicine",
+   "city": "Limerick",
+   "lat": 52.6735,
+   "lon": -8.5747,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1093/bioinformatics/btag461"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Only 1 paper"
+   ],
+   "exclusion_reason": "Fewer than 2 verified publications",
+   "modalities": [
+    "MRI"
+   ],
+   "cancers": [
+    "low-grade glioma",
+    "(MS lesions)"
+   ],
+   "tasks": [
+    "segmentation"
+   ],
+   "methods": [
+    "adversarial active learning"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.compbiomed.2024.108585",
+     "pmid": "38761499",
+     "title": "Model-data-driven adversarial active learning for brain tumor segmentation.",
+     "first_author": "Ma S",
+     "last_author": "Dong R",
+     "year": 2024,
+     "venue": "Comput Biol Med",
+     "type": "original",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "low-grade glioma",
+     "finding": "needs less than 14% annotated patches in 3D brain MRI MS segmentation tasks and 20% for LGG tumour segmentation to achieve competitive results with full supervision",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38761499/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Dong R (PubMed form; email ruihai.d... in affiliation)",
+     "role": "Senior author, UCD School of Computer Science (title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/38761499/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1016/j.compbiomed.2024.108585"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38761499/",
+     "what_it_confirms": "Ruihai Dong senior/corresponding, UCD CS",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "1 paper",
+    "C2": "New active-learning method",
+    "C3": "Comput Biol Med",
+    "C4": "Active learning",
+    "C5": "Public data",
+    "C6": "None",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-ucd-cs-dong",
+   "group_name": "Dong group, UCD School of Computer Science (active learning for MRI segmentation)",
+   "institution": "University College Dublin",
+   "faculty_department": "School of Computer Science",
+   "city": "Dublin",
+   "lat": 53.3065,
+   "lon": -6.223,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1016/j.compbiomed.2024.108585"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Only 1 paper"
+   ],
+   "exclusion_reason": "Fewer than 2 verified publications",
+   "modalities": [
+    "breast ultrasound (BUSI)"
+   ],
+   "cancers": [
+    "breast"
+   ],
+   "tasks": [
+    "synthetic data generation, classification, segmentation"
+   ],
+   "methods": [
+    "latent diffusion"
+   ],
+   "publications": [
+    {
+     "doi": "10.1117/1.JMI.13.2.024002",
+     "pmid": "41868563",
+     "title": "Synthesizing breast cancer ultrasound images from healthy samples using latent diffusion models.",
+     "first_author": "Wen Y",
+     "last_author": "Healy JJ",
+     "year": 2026,
+     "venue": "J Med Imaging (Bellingham)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "breast ultrasound (BUSI)",
+     "cancer": "breast cancer",
+     "finding": "BUSI: 133 healthy, 487 benign, 210 malignant images; ResNet101 real vs synthetic AUC = 0.563; U-Net F1 0.870 to 0.896 with augmentation",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41868563/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "J. J. Healy (PubMed 'Healy JJ')",
+     "role": "Senior author (full name/title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/41868563/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1117/1.JMI.13.2.024002"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41868563/",
+     "what_it_confirms": "Healy JJ senior author, UCD EEE",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "1 paper",
+    "C2": "Own generative approach",
+    "C3": "J Med Imaging",
+    "C4": "Diffusion models",
+    "C5": "Public dataset",
+    "C6": "None",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-ucd-healy-ultrasound",
+   "group_name": "Healy group, UCD Electrical and Electronic Engineering (generative medical imaging)",
+   "institution": "University College Dublin",
+   "faculty_department": "School of Electrical and Electronic Engineering",
+   "city": "Dublin",
+   "lat": 53.3065,
+   "lon": -6.223,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1117/1.JMI.13.2.024002"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [
+    "St Vincent's University Hospital"
+   ],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Only 1 paper"
+   ],
+   "exclusion_reason": "Fewer than 2 verified publications",
+   "modalities": [
+    "68Ga-SSTR PET"
+   ],
+   "cancers": [
+    "neuroendocrine tumours"
+   ],
+   "tasks": [
+    "radiomic feature stability, grade prediction"
+   ],
+   "methods": [
+    "radiomics"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.ejmp.2025.105691",
+     "pmid": "41406568",
+     "title": "Optimising 68Ga-SSTR PET radiomic feature extraction towards improved feature stability and predictive classification models for small neuroendocrine tumours.",
+     "first_author": "McCann A",
+     "last_author": "Lucey J",
+     "year": 2026,
+     "venue": "Phys Med",
+     "type": "original",
+     "group_role": "last",
+     "modality": "68Ga-DOTA PET",
+     "cancer": "neuroendocrine tumours",
+     "finding": "five robust 68Ga radiomic features predict NET grade with optimised quantisation (Rice's rule); stable for volumes > 1.2 cm3",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41406568/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "J. Lucey (PubMed 'Lucey J')",
+     "role": "Senior author (not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/41406568/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1016/j.ejmp.2025.105691"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41406568/",
+     "what_it_confirms": "Lucey last author, UCD Physics",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "1 paper",
+    "C2": "Pipeline optimisation",
+    "C3": "Phys Med",
+    "C4": "Standard",
+    "C5": "Phantom + clinical",
+    "C6": "Hospital physicists",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-ucd-physics-lucey-pet",
+   "group_name": "Physics/Medical Physics, St Vincent's - PET radiomics (Lucey)",
+   "institution": "University College Dublin",
+   "faculty_department": "School of Physics, Centre for Physics in Health and Medicine",
+   "city": "Dublin",
+   "lat": 53.3065,
+   "lon": -6.223,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1016/j.ejmp.2025.105691"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [
+    "Cork University Hospital"
+   ],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "2 relevant papers only; latest cancer-imaging 2022 (2024 paper on mRNA prostate not imaging); recent activity requirement not met"
+   ],
+   "exclusion_reason": null,
+   "modalities": [
+    "FDG-PET"
+   ],
+   "cancers": [
+    "NSCLC",
+    "sarcoma"
+   ],
+   "tasks": [
+    "prognosis from intratumoural heterogeneity"
+   ],
+   "methods": [
+    "spatial statistical modelling, multivariate survival"
+   ],
+   "publications": [
+    {
+     "doi": "10.1117/1.JMI.9.4.045003",
+     "pmid": "35915767",
+     "title": "Spatially coherent modeling of 3D FDG-PET data for assessment of intratumoral heterogeneity and uptake gradients.",
+     "first_author": "Wolsztynski E",
+     "last_author": "Eary JF",
+     "year": 2022,
+     "venue": "J Med Imaging (Bellingham)",
+     "type": "original",
+     "group_role": "first",
+     "modality": "FDG-PET",
+     "cancer": "sarcoma",
+     "finding": "clinical cohort of 158 sarcoma patients (FDG-PET); heterogeneity/gradient summaries in multivariate survival models",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35915767/"
+    },
+    {
+     "doi": "10.1109/trpms.2019.2912433",
+     "pmid": "33134652",
+     "title": "Combining structural and textural assessments of volumetric FDG-PET uptake in NSCLC.",
+     "first_author": "Wolsztynski E",
+     "last_author": "O'Regan K",
+     "year": 2019,
+     "venue": "IEEE Trans Radiat Plasma Med Sci",
+     "type": "original",
+     "group_role": "first",
+     "modality": "FDG-PET",
+     "cancer": "NSCLC",
+     "finding": "cohort of 93 NSCLC patients; structural variables prognostic, combinable with texture",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33134652/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Eugene Wolsztynski",
+     "role": "First author; UCC Statistics (2022)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/35915767/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1117/1.JMI.9.4.045003"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35915767/",
+     "what_it_confirms": "UCC Statistics Department affiliation (2022)",
+     "accessed": "2026-12-18"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33134652/",
+     "what_it_confirms": "UCC Mathematical Sciences / CUH Radiology (2019)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "Occasional",
+    "C2": "Own statistical models",
+    "C3": "J Med Imaging, IEEE TRPMS",
+    "C4": "Spatial statistics",
+    "C5": "Statistical survival modelling",
+    "C6": "Collaboration with CUH radiology (2019 paper)",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Co-author J. F. Eary (NCI, US)"
+   },
+   "id": "ie-ucc-wolsztynski-pet",
+   "group_name": "Wolsztynski, Statistics - PET heterogeneity modelling",
+   "institution": "University College Cork",
+   "faculty_department": "School of Mathematical Sciences, Statistics",
+   "city": "Cork",
+   "lat": 51.8935,
+   "lon": -8.492,
+   "recent_activity": {
+    "has_2024plus_paper": false,
+    "evidence": null
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": "Tyndall National Institute",
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Point spectroscopy, not imaging - out of scope"
+   ],
+   "exclusion_reason": "Point-spectroscopy rather than medical imaging; weak AI-imaging fit",
+   "modalities": [
+    "diffuse reflectance spectroscopy (point probe)",
+    "autofluorescence"
+   ],
+   "cancers": [
+    "colorectal"
+   ],
+   "tasks": [
+    "tissue classification"
+   ],
+   "methods": [
+    "ML classifiers"
+   ],
+   "publications": [
+    {
+     "doi": "10.1039/d3an00261f",
+     "pmid": "37994161",
+     "title": "Diffuse reflectance spectroscopy for colorectal cancer surgical guidance: towards real-time tissue characterization and new biomarkers.",
+     "first_author": "Saito Nogueira M",
+     "last_author": "Andersson-Engels S",
+     "year": 2023,
+     "venue": "Analyst",
+     "type": "original",
+     "group_role": "first",
+     "modality": "DRS probe (spectroscopy)",
+     "cancer": "colorectal cancer",
+     "finding": "probe 1: 95.9 ± 0.7% sensitivity, 98.9 ± 0.3% specificity, 90.2 ± 0.4% accuracy, 95.5 ± 0.3% AUC",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37994161/"
+    },
+    {
+     "doi": "10.1117/1.JBO.30.5.057001",
+     "pmid": "40337175",
+     "title": "Toward handheld optically guided biopsy combining diffuse reflectance spectroscopy and autofluorescence.",
+     "first_author": "de Roode LM",
+     "last_author": "Burke R",
+     "year": 2025,
+     "venue": "J Biomed Opt",
+     "type": "original",
+     "group_role": "last",
+     "modality": "DRS + autofluorescence (spectroscopy)",
+     "cancer": "tumour vs healthy tissue",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40337175/"
+    },
+    {
+     "doi": "10.3390/cancers14225715",
+     "pmid": "36428806",
+     "title": "Insights into Biochemical Sources and Diffuse Reflectance Spectral Features for Colorectal Cancer Detection and Localization.",
+     "first_author": "Saito Nogueira M",
+     "last_author": "O'Riordain M",
+     "year": 2022,
+     "venue": "Cancers (Basel)",
+     "type": "original",
+     "group_role": "first",
+     "modality": "diffuse reflectance spectroscopy",
+     "cancer": "colorectal cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36428806/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Andersson-Engels S (PubMed form; full name not verified)",
+     "role": "Senior author, Tyndall (title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/37994161/",
+     "orcid": null,
+     "affiliation_verified_by": "PMID 37994161 (Tyndall affiliation)"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37994161/",
+     "what_it_confirms": "Tyndall affiliation of Saito Nogueira / Andersson-Engels",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "Spectroscopy not imaging",
+    "C2": "ML on spectra",
+    "C3": "Pendiente",
+    "C4": "Pendiente",
+    "C5": "Pendiente",
+    "C6": "Surgical guidance",
+    "C7": "Pendiente",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-ucc-tyndall-drs",
+   "group_name": "Biophotonics@Tyndall - diffuse reflectance spectroscopy for colorectal cancer",
+   "institution": "Tyndall National Institute, University College Cork",
+   "faculty_department": "Biophotonics",
+   "city": "Cork",
+   "lat": 51.8935,
+   "lon": -8.492,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1117/1.JBO.30.5.057001"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "1 relevant paper (2021)"
+   ],
+   "exclusion_reason": "Fewer than 2 verified publications; no 2024+ relevant output",
+   "modalities": [
+    "Raman micro-spectroscopy",
+    "quantitative phase imaging"
+   ],
+   "cancers": [
+    "cervical epithelial cells (cancer cytology)"
+   ],
+   "tasks": [
+    "cell classification"
+   ],
+   "methods": [
+    "ML classification"
+   ],
+   "publications": [
+    {
+     "doi": "10.3390/cancers13194767",
+     "pmid": "34638253",
+     "title": "Automated Raman Micro-Spectroscopy of Epithelial Cell Nuclei for High-Throughput Classification.",
+     "first_author": "O'Dwyer K",
+     "last_author": "Hennelly BM",
+     "year": 2021,
+     "venue": "Cancers (Basel)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "Raman micro-spectroscopy of nuclei",
+     "cancer": "epithelial cells (cancer)",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34638253/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Hennelly BM (PubMed form; full name not verified)",
+     "role": "Senior author (title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/34638253/",
+     "orcid": null,
+     "affiliation_verified_by": "10.3390/cancers13194767"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34638253/",
+     "what_it_confirms": "Maynooth Electronic Engineering affiliation",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "1 paper",
+    "C2": "",
+    "C3": "",
+    "C4": "",
+    "C5": "",
+    "C6": "None",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-maynooth-hennelly",
+   "group_name": "Hennelly group, Department of Electronic Engineering (Raman cytology)",
+   "institution": "Maynooth University",
+   "faculty_department": "Department of Electronic Engineering",
+   "city": "Maynooth",
+   "lat": 53.3813,
+   "lon": -6.5918,
+   "recent_activity": {
+    "has_2024plus_paper": false,
+    "evidence": null
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [
+    "Mater Misericordiae University Hospital"
+   ],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Only 1 paper"
+   ],
+   "exclusion_reason": "Fewer than 2 verified publications",
+   "modalities": [
+    "H&E WSI"
+   ],
+   "cancers": [
+    "colorectal"
+   ],
+   "tasks": [
+    "case prioritisation"
+   ],
+   "methods": [
+    "deep learning"
+   ],
+   "publications": [
+    {
+     "doi": "10.1111/his.15331",
+     "pmid": "39360579",
+     "title": "A deep learning approach to case prioritisation of colorectal biopsies.",
+     "first_author": "White CD",
+     "last_author": "Mulligan N",
+     "year": 2025,
+     "venue": "Histopathology",
+     "type": "original",
+     "group_role": "last",
+     "modality": "H&E WSI colorectal biopsies",
+     "cancer": "colorectal",
+     "finding": "trained on 24 983 digitised images; cohort 1 (100 single-slide cases) micro-average sensitivity 0.949, specificity 0.984, F1 0.949; multi-institutional cohort (101 cases) sensitivity 0.931, specificity 0.978",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39360579/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Mulligan N (PubMed form; full name not verified)",
+     "role": "Senior author (title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/39360579/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1111/his.15331"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39360579/",
+     "what_it_confirms": "Mater Histopathology affiliation",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "1 paper",
+    "C2": "",
+    "C3": "Histopathology",
+    "C4": "",
+    "C5": "External cohort",
+    "C6": "Pathologist-led",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-ucd-mater-pathology-mulligan",
+   "group_name": "Mater Misericordiae histopathology - colorectal biopsy AI (Mulligan)",
+   "institution": "University College Dublin / Mater Misericordiae University Hospital",
+   "faculty_department": "Histopathology",
+   "city": "Dublin",
+   "lat": 53.3593,
+   "lon": -6.2678,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1111/his.15331"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Only 1 paper; no 2024+"
+   ],
+   "exclusion_reason": "Fewer than 2 verified publications",
+   "modalities": [
+    "ultrasound"
+   ],
+   "cancers": [
+    "thyroid"
+   ],
+   "tasks": [
+    "nodule classification"
+   ],
+   "methods": [
+    "ANN, SVM"
+   ],
+   "publications": [
+    {
+     "doi": "10.3390/medicina57060527",
+     "pmid": "34074037",
+     "title": "Ultrasound Image Classification of Thyroid Nodules Using Machine Learning Techniques.",
+     "first_author": "Vadhiraj VV",
+     "last_author": "O'Keeffe DT",
+     "year": 2021,
+     "venue": "Medicina (Kaunas)",
+     "type": "original",
+     "group_role": "last",
+     "modality": "ultrasound",
+     "cancer": "thyroid nodules",
+     "finding": "99 cases (33 benign, 66 malignant); ANN accuracy 75%, SVM 96%",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34074037/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "O'Keeffe DT (PubMed form; full name not verified)",
+     "role": "Senior author (title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/34074037/",
+     "orcid": null,
+     "affiliation_verified_by": "10.3390/medicina57060527"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34074037/",
+     "what_it_confirms": "Galway affiliation",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "1 paper (2021)",
+    "C2": "",
+    "C3": "",
+    "C4": "",
+    "C5": "Internal split",
+    "C6": "Clinical",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-galway-okeeffe-thyroid-us",
+   "group_name": "O'Keeffe group, thyroid ultrasound ML",
+   "institution": "University of Galway",
+   "faculty_department": "School of Medicine",
+   "city": "Galway",
+   "lat": 53.2786,
+   "lon": -9.062,
+   "recent_activity": {
+    "has_2024plus_paper": false,
+    "evidence": null
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": "FutureNeuro Research Ireland Centre",
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "First author at Beijing institution; imaging component not verified"
+   ],
+   "exclusion_reason": "Fewer than 2 verified publications",
+   "modalities": [
+    "pathology images + multimodal data"
+   ],
+   "cancers": [
+    "breast"
+   ],
+   "tasks": [
+    "pathological staging diagnosis"
+   ],
+   "methods": [
+    "multimodal alignment (FESCA)"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.cmpb.2026.109288",
+     "pmid": "41759488",
+     "title": "A multimodal data-based model for breast cancer diagnosis.",
+     "first_author": "Wang H",
+     "last_author": "Mooney C",
+     "year": 2026,
+     "venue": "Comput Methods Programs Biomed",
+     "type": "original",
+     "group_role": "last",
+     "modality": "multimodal (pathology/other)",
+     "cancer": "breast cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41759488/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Mooney C (PubMed form; full name not verified)",
+     "role": "Senior author (title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/41759488/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1016/j.cmpb.2026.109288"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41759488/",
+     "what_it_confirms": "UCD CS / FutureNeuro affiliation",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "1 paper",
+    "C2": "",
+    "C3": "CMPB",
+    "C4": "",
+    "C5": "",
+    "C6": "None",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-ucd-mooney-multimodal-breast",
+   "group_name": "Mooney group, UCD CS / FutureNeuro (multimodal breast cancer)",
+   "institution": "University College Dublin",
+   "faculty_department": "School of Computer Science",
+   "city": "Dublin",
+   "lat": 53.3065,
+   "lon": -6.223,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1016/j.cmpb.2026.109288"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": "Insight",
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "1 paper"
+   ],
+   "exclusion_reason": "Fewer than 2 verified publications",
+   "modalities": [
+    "biopsy images"
+   ],
+   "cancers": [
+    "cervical"
+   ],
+   "tasks": [
+    "risk prediction"
+   ],
+   "methods": [
+    "CNN, Random Forest, multimodal fusion"
+   ],
+   "publications": [
+    {
+     "doi": "10.1186/s12911-025-03174-6",
+     "pmid": "40890689",
+     "title": "Developing multimodal cervical cancer risk assessment and prediction model based on LMIC hospital patient card sheets and histopathological images.",
+     "first_author": "Jemane KC",
+     "last_author": "Tegenaw GS",
+     "year": 2025,
+     "venue": "BMC Med Inform Decis Mak",
+     "type": "original",
+     "group_role": "last",
+     "modality": "biopsy images + clinical",
+     "cancer": "cervical cancer",
+     "finding": "404 biopsy images and clinical records from 499 patients; CNN 91%, RF 96%, multimodal 92% accuracy",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40890689/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Geletaw Sahle Tegenaw",
+     "role": "Corresponding/last author (title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/40890689/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1186/s12911-025-03174-6"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40890689/",
+     "what_it_confirms": "Insight DCU affiliation",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "1 paper",
+    "C2": "",
+    "C3": "BMC Med Inform Decis Mak",
+    "C4": "",
+    "C5": "",
+    "C6": "LMIC hospital data (Jimma Medical Center)",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-dcu-insight-tegenaw",
+   "group_name": "Insight Research Ireland Centre, DCU - cervical cancer multimodal model",
+   "institution": "Dublin City University",
+   "faculty_department": "Insight Research Ireland Centre for Data Analytics",
+   "city": "Dublin",
+   "lat": 53.3857,
+   "lon": -6.2575,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1186/s12911-025-03174-6"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "In vitro, not diagnostic imaging"
+   ],
+   "exclusion_reason": "In vitro preclinical microscopy; 1 paper",
+   "modalities": [
+    "microscopy of 3D cancer cell spheroids"
+   ],
+   "cancers": [
+    "in vitro cancer models"
+   ],
+   "tasks": [
+    "segmentation, viability"
+   ],
+   "methods": [
+    "U-Net, CNN regression"
+   ],
+   "publications": [
+    {
+     "doi": "10.1093/biomethods/bpaf030",
+     "pmid": "40352793",
+     "title": "A deep learning pipeline for morphological and viability assessment of 3D cancer cell spheroids.",
+     "first_author": "Mali AK",
+     "last_author": "Thorat ND",
+     "year": 2025,
+     "venue": "Biol Methods Protoc",
+     "type": "original",
+     "group_role": "last",
+     "modality": "microscopy (in vitro)",
+     "cancer": "cancer cell spheroids",
+     "finding": "U-Net spheroid detection/segmentation: 95% prediction accuracy",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40352793/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Thorat ND (PubMed form; full name not verified)",
+     "role": "Senior author (title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/40352793/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1093/biomethods/bpaf030"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40352793/",
+     "what_it_confirms": "UL Physics and Bernal affiliation",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "1 in-vitro paper",
+    "C2": "",
+    "C3": "",
+    "C4": "",
+    "C5": "",
+    "C6": "None",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-ul-thorat-bernal",
+   "group_name": "Thorat group, Bernal Institute (3D spheroid imaging DL)",
+   "institution": "University of Limerick",
+   "faculty_department": "Physics / Bernal Institute",
+   "city": "Limerick",
+   "lat": 52.6735,
+   "lon": -8.5747,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1093/biomethods/bpaf030"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [
+    "Cork University Hospital"
+   ],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Spectroscopy, not imaging"
+   ],
+   "exclusion_reason": "Point spectroscopy; 1 paper",
+   "modalities": [
+    "intraoperative fluorescence spectroscopy"
+   ],
+   "cancers": [
+    "glioma"
+   ],
+   "tasks": [
+    "IDH classification"
+   ],
+   "methods": [
+    "ML on spectra"
+   ],
+   "publications": [
+    {
+     "doi": "10.1080/02688697.2026.2746372",
+     "pmid": "42853718",
+     "title": "Intraoperative fluorescence spectroscopy for IDH classification in glioma: a feasibility study.",
+     "first_author": "Dablouk MO",
+     "last_author": "O'Sullivan MGJ",
+     "year": 2026,
+     "venue": "Br J Neurosurg",
+     "type": "original",
+     "group_role": "last",
+     "modality": "fluorescence spectroscopy (point)",
+     "cancer": "glioma",
+     "finding": "27 patients, over 8000 spectra; IDH-mutant identified with 87% accuracy",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42853718/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "M. G. J. O'Sullivan (PubMed 'O'Sullivan MGJ')",
+     "role": "Senior author (not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/42853718/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1080/02688697.2026.2746372"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42853718/",
+     "what_it_confirms": "CUH neurosurgery affiliation",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "1 paper",
+    "C2": "",
+    "C3": "Br J Neurosurg",
+    "C4": "",
+    "C5": "",
+    "C6": "Feasibility study",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-ucc-neurosurgery-fluorescence",
+   "group_name": "Cork University Hospital Neurosurgery - fluorescence spectroscopy glioma",
+   "institution": "University College Cork / Cork University Hospital",
+   "faculty_department": "Neurosurgery",
+   "city": "Cork",
+   "lat": 51.8935,
+   "lon": -8.492,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1080/02688697.2026.2746372"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Public augmented dataset; leakage caveat in abstract"
+   ],
+   "exclusion_reason": "1 paper on public benchmark",
+   "modalities": [
+    "histopathology images (LC25000)"
+   ],
+   "cancers": [
+    "lung"
+   ],
+   "tasks": [
+    "3-class classification"
+   ],
+   "methods": [
+    "EfficientNetB3 + attention"
+   ],
+   "publications": [
+    {
+     "doi": "10.1371/journal.pone.0359302",
+     "pmid": "42832554",
+     "title": "EffAtt-LungNet: An attention-guided EfficientNet framework for three-class lung histopathology classification.",
+     "first_author": "Jamil MA",
+     "last_author": "Kajla NI",
+     "year": 2026,
+     "venue": "PLoS One",
+     "type": "original",
+     "group_role": "last",
+     "modality": "histopathology (public LC25000)",
+     "cancer": "lung",
+     "finding": "99.86% accuracy image-level; abstract warns source-level independence could not be confirmed",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42832554/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "N. I. Kajla (PubMed 'Kajla NI')",
+     "role": "Last author (not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/42832554/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1371/journal.pone.0359302"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42832554/",
+     "what_it_confirms": "DkIT affiliation",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "1 paper",
+    "C2": "",
+    "C3": "PLoS One",
+    "C4": "",
+    "C5": "",
+    "C6": "None",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-dkit-lung-histopath",
+   "group_name": "Dundalk Institute of Technology - lung histopathology CNN (Jamil, Kajla)",
+   "institution": "Dundalk Institute of Technology",
+   "faculty_department": "School of Informatics and Creative Arts",
+   "city": "Dundalk",
+   "lat": 53.9937,
+   "lon": -6.404,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1371/journal.pone.0359302"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Off-the-shelf models"
+   ],
+   "exclusion_reason": "1 paper; off-the-shelf",
+   "modalities": [
+    "histology/images (public)"
+   ],
+   "cancers": [
+    "osteosarcoma"
+   ],
+   "tasks": [
+    "classification"
+   ],
+   "methods": [
+    "transfer learning"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.jor.2025.12.013",
+     "pmid": "41675170",
+     "title": "Optimized data augmentation for osteosarcoma detection in deep and lightweight networks.",
+     "first_author": "Gouda W",
+     "last_author": "Shahid A",
+     "year": 2026,
+     "venue": "J Orthop",
+     "type": "original",
+     "group_role": "last",
+     "modality": "images (public osteosarcoma set)",
+     "cancer": "osteosarcoma",
+     "finding": "NasMobileNet 95.07% accuracy, 95% sensitivity, 95% specificity, AUC 0.96",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41675170/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "A. Shahid (PubMed 'Shahid A')",
+     "role": "Last author (not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/41675170/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1016/j.jor.2025.12.013"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41675170/",
+     "what_it_confirms": "SETU affiliation",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "1 paper",
+    "C2": "",
+    "C3": "J Orthop",
+    "C4": "",
+    "C5": "",
+    "C6": "None",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": "Pendiente de verificación"
+   },
+   "id": "ie-setu-osteosarcoma",
+   "group_name": "SETU Waterford - osteosarcoma augmentation study (Gouda, Shahid)",
+   "institution": "South East Technological University",
+   "faculty_department": "School of Business",
+   "city": "Waterford",
+   "lat": 52.2461,
+   "lon": -7.1795,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1016/j.jor.2025.12.013"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": "UCD Conway Institute",
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "No original AI imaging paper found"
+   ],
+   "exclusion_reason": "Known only from reviews",
+   "modalities": [
+    "digital pathology / multiplex"
+   ],
+   "cancers": [
+    "multiple"
+   ],
+   "tasks": [
+    "reviews of AI pathology"
+   ],
+   "methods": [
+    "n/a"
+   ],
+   "publications": [
+    {
+     "doi": "10.1080/14737159.2024.2346545",
+     "pmid": "38655907",
+     "title": "Artificial intelligence in digital histopathology for predicting patient prognosis and treatment efficacy in breast cancer.",
+     "first_author": "McCaffrey C",
+     "last_author": "Rahman A",
+     "year": 2024,
+     "venue": "Expert Rev Mol Diagn",
+     "type": "review",
+     "group_role": "last",
+     "modality": "digital histopathology",
+     "cancer": "multiple",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38655907/"
+    },
+    {
+     "doi": "10.1002/path.6238",
+     "pmid": "38230434",
+     "title": "Image-based multiplex immune profiling of cancer tissues: translational implications. A report of the International Immuno-oncology Biomarker Working Group on Breast Cancer.",
+     "first_author": "Jahangir CA",
+     "last_author": "Rahman A",
+     "year": 2024,
+     "venue": "J Pathol",
+     "type": "review",
+     "group_role": "last",
+     "modality": "multiplex immune profiling",
+     "cancer": "multiple",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38230434/"
+    },
+    {
+     "doi": "10.1080/14737159.2025.2581687",
+     "pmid": "41147250",
+     "title": "Digital pathology and AI: enhancing molecular diagnostics in low- and middle-income countries.",
+     "first_author": "Rahman A",
+     "last_author": "Iqbal J",
+     "year": 2025,
+     "venue": "Expert Rev Mol Diagn",
+     "type": "review",
+     "group_role": "last",
+     "modality": "digital pathology",
+     "cancer": "multiple",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41147250/"
+    },
+    {
+     "doi": "10.1136/jclinpath-2020-207351",
+     "pmid": "34117103",
+     "title": "Future of biomarker evaluation in the realm of artificial intelligence algorithms: application in improved therapeutic stratification of patients with breast and prostate cancer.",
+     "first_author": "Fitzgerald J",
+     "last_author": "Gallagher W",
+     "year": 2021,
+     "venue": "J Clin Pathol",
+     "type": "review",
+     "group_role": "last",
+     "modality": "pathology biomarker AI",
+     "cancer": "multiple",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34117103/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Rahman A (PubMed form)",
+     "role": "Senior author, UCD Conway (title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/38655907/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1080/14737159.2024.2346545"
+    },
+    {
+     "name": "Gallagher WM (PubMed form)",
+     "role": "Senior author (title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/34117103/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1136/jclinpath-2020-207351"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38655907/",
+     "what_it_confirms": "Conway affiliation",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "Reviews only",
+    "C2": "",
+    "C3": "",
+    "C4": "",
+    "C5": "",
+    "C6": "",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": ""
+   },
+   "id": "ie-ucd-conway-gallagher-rahman",
+   "group_name": "UCD Conway Institute - tissue imaging/AI (Gallagher, Rahman)",
+   "institution": "University College Dublin",
+   "faculty_department": "School of Medicine / Biomolecular and Biomedical Science",
+   "city": "Dublin",
+   "lat": 53.3065,
+   "lon": -6.223,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1080/14737159.2024.2346545"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": "APC Microbiome Ireland",
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "IBD-focused; cancer-related items are reviews"
+   ],
+   "exclusion_reason": "Disease focus is IBD, not cancer; cancer items are reviews",
+   "modalities": [
+    "endoscopy, histology, CLE"
+   ],
+   "cancers": [
+    "inflammatory bowel disease (not cancer)"
+   ],
+   "tasks": [
+    "IBD activity"
+   ],
+   "methods": [
+    "deep learning"
+   ],
+   "publications": [
+    {
+     "doi": "10.1093/ecco-jcc/jjaf108",
+     "pmid": "40581339",
+     "title": "Endo-Histo foundational fusion model: a novel artificial intelligence for assessing histologic remission and response to therapy in ulcerative colitis clinical trial.",
+     "first_author": "Iacucci M",
+     "last_author": "Naranjo V",
+     "year": 2025,
+     "venue": "J Crohns Colitis",
+     "type": "original",
+     "group_role": "last",
+     "modality": "endoscopy + histology",
+     "cancer": "IBD (non-cancer)",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40581339/"
+    },
+    {
+     "doi": "10.1093/ecco-jcc/jjae198",
+     "pmid": "39742395",
+     "title": "Artificial intelligence-enabled histology exhibits comparable accuracy to pathologists in assessing histological remission in ulcerative colitis: a systematic review, meta-analysis, and meta-regression.",
+     "first_author": "Puga-Tejada M",
+     "last_author": "Iacucci M",
+     "year": 2025,
+     "venue": "J Crohns Colitis",
+     "type": "original",
+     "group_role": "last",
+     "modality": "histology",
+     "cancer": "ulcerative colitis (non-cancer)",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39742395/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Iacucci M (PubMed form)",
+     "role": "Senior author, UCC (title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/41857227/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1038/s41575-026-01190-z"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41857227/",
+     "what_it_confirms": "UCC APC Microbiome Ireland affiliation (2026)",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "Not oncology",
+    "C2": "",
+    "C3": "",
+    "C4": "",
+    "C5": "",
+    "C6": "",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": ""
+   },
+   "id": "ie-ucc-iacucci-endoscopy",
+   "group_name": "Iacucci group, APC Microbiome Ireland (endoscopy/histology AI)",
+   "institution": "University College Cork",
+   "faculty_department": "College of Medicine and Health",
+   "city": "Cork",
+   "lat": 51.8935,
+   "lon": -8.492,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1093/ecco-jcc/jjaf108"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Industry; not an academic group"
+   ],
+   "exclusion_reason": "Company, not an academic group; no doctoral route",
+   "modalities": [
+    "colonoscopy"
+   ],
+   "cancers": [
+    "colorectal polyps"
+   ],
+   "tasks": [
+    "dataset, polyp detection evaluation"
+   ],
+   "methods": [
+    "CADe"
+   ],
+   "publications": [
+    {
+     "doi": "10.1038/s41597-024-03359-0",
+     "pmid": "38796533",
+     "title": "REAL-Colon: A dataset for developing real-world AI applications in colonoscopy.",
+     "first_author": "Biffi C",
+     "last_author": "Cherubini A",
+     "year": 2024,
+     "venue": "Sci Data",
+     "type": "dataset",
+     "group_role": "last",
+     "modality": "colonoscopy",
+     "cancer": "colorectal polyps",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38796533/"
+    },
+    {
+     "doi": "10.3389/fonc.2024.1422942",
+     "pmid": "39148908",
+     "title": "Assessing clinical efficacy of polyp detection models using open-access datasets.",
+     "first_author": "Marchese Aizenman G",
+     "last_author": "Biffi C",
+     "year": 2024,
+     "venue": "Front Oncol",
+     "type": "original",
+     "group_role": "last",
+     "modality": "colonoscopy",
+     "cancer": "colorectal polyps",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39148908/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Cherubini A (PubMed form; full name not verified)",
+     "role": "Senior author, Cosmo IMD",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/38796533/",
+     "orcid": null,
+     "affiliation_verified_by": "PMID 38796533 (Cosmo IMD Dublin affiliation)"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38796533/",
+     "what_it_confirms": "Dublin company affiliation",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "",
+    "C2": "",
+    "C3": "",
+    "C4": "",
+    "C5": "",
+    "C6": "",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": ""
+   },
+   "id": "ie-cosmo-imd",
+   "group_name": "Cosmo Intelligent Medical Devices (Dublin) - colonoscopy AI datasets",
+   "institution": "Cosmo Intelligent Medical Devices (industry)",
+   "faculty_department": "n/a",
+   "city": "Dublin",
+   "lat": 53.3498,
+   "lon": -6.2603,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1038/s41597-024-03359-0"
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": "Insight",
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "No imaging data"
+   ],
+   "exclusion_reason": "No cancer-imaging input",
+   "modalities": [
+    "none (clinical/genomic data)"
+   ],
+   "cancers": [
+    "NSCLC"
+   ],
+   "tasks": [
+    "recurrence prediction"
+   ],
+   "methods": [
+    "ML on clinical+genomic"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.jbi.2023.104424",
+     "pmid": "37352900",
+     "title": "Synergy between imputed genetic pathway and clinical information for predicting recurrence in early stage non-small cell lung cancer.",
+     "first_author": "Timilsina M",
+     "last_author": "Nováček V",
+     "year": 2023,
+     "venue": "J Biomed Inform",
+     "type": "original",
+     "group_role": "last",
+     "modality": "clinical+genomic (no imaging)",
+     "cancer": "cancer recurrence",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37352900/"
+    },
+    {
+     "doi": null,
+     "pmid": "35308971",
+     "title": "On Predicting Recurrence in Early Stage Non-small Cell Lung Cancer.",
+     "first_author": "Mohamed SK",
+     "last_author": "Novácˇek V",
+     "year": 2021,
+     "venue": "AMIA Annu Symp Proc",
+     "type": "original",
+     "group_role": "last",
+     "modality": "clinical (no imaging)",
+     "cancer": "NSCLC",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35308971/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "Nováček V (PubMed form)",
+     "role": "Senior author (title not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/37352900/",
+     "orcid": null,
+     "affiliation_verified_by": "PMID 37352900 (Insight Galway affiliation)"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37352900/",
+     "what_it_confirms": "Insight Galway affiliation",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "No imaging",
+    "C2": "",
+    "C3": "",
+    "C4": "",
+    "C5": "",
+    "C6": "",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": ""
+   },
+   "id": "ie-galway-nuig-novacek-insight",
+   "group_name": "Nováček group, Insight/Data Science Institute (recurrence prediction)",
+   "institution": "University of Galway",
+   "faculty_department": "Data Science Institute",
+   "city": "Galway",
+   "lat": 53.2786,
+   "lon": -9.062,
+   "recent_activity": {
+    "has_2024plus_paper": false,
+    "evidence": null
+   }
+  },
+  {
+   "group_name_is_official": false,
+   "research_centre": null,
+   "affiliated_hospitals": [],
+   "country": "Ireland",
+   "github": null,
+   "flags": [
+    "Not AI diagnosis model"
+   ],
+   "exclusion_reason": "Review/skin-type estimation only; no cancer AI model",
+   "modalities": [
+    "skin images/dermoscopy"
+   ],
+   "cancers": [
+    "skin"
+   ],
+   "tasks": [
+    "dataset diversity review"
+   ],
+   "methods": [
+    "n/a"
+   ],
+   "publications": [
+    {
+     "doi": "10.1007/s13671-024-00440-0",
+     "pmid": "39184010",
+     "title": "Skin Type Diversity in Skin Lesion Datasets: A Review.",
+     "first_author": "Alipour N",
+     "last_author": "Courtney J",
+     "year": 2024,
+     "venue": "Curr Dermatol Rep",
+     "type": "review",
+     "group_role": "last",
+     "modality": "skin lesion datasets",
+     "cancer": "skin cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39184010/"
+    },
+    {
+     "doi": "10.1111/srt.70374",
+     "pmid": "42578529",
+     "title": "Limitations of ITA for Skin Type Estimation Under Uncontrolled Imaging Conditions.",
+     "first_author": "Alipour N",
+     "last_author": "Courtney J",
+     "year": 2026,
+     "venue": "Skin Res Technol",
+     "type": "original",
+     "group_role": "last",
+     "modality": "skin imaging",
+     "cancer": "skin type estimation (non-diagnostic)",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42578529/"
+    }
+   ],
+   "senior_investigators": [
+    {
+     "name": "J. Courtney (PubMed 'Courtney J')",
+     "role": "Senior author (not verified)",
+     "profile_url": "https://pubmed.ncbi.nlm.nih.gov/39184010/",
+     "orcid": null,
+     "affiliation_verified_by": "10.1007/s13671-024-00440-0"
+    }
+   ],
+   "official_urls": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39184010/",
+     "what_it_confirms": "TU Dublin EEE affiliation",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "criterion_evidence": {
+    "C1": "Review + methodology",
+    "C2": "",
+    "C3": "",
+    "C4": "",
+    "C5": "",
+    "C6": "",
+    "C7": "Research Ireland (formerly SFI) Centre for Research Training in Artificial Intelligence, hosted by UCC with DCU, Galway, TCD, UL (https://www.crt-ai.ie/); Genomics Data Science CRT led by Galway (https://genomicsdatascience.ie/our-centre/). Group-specific supervision of these PhD routes not verified.",
+    "C8": ""
+   },
+   "id": "ie-tudublin-courtney-skin",
+   "group_name": "Courtney group, TU Dublin EEE (skin imaging diversity)",
+   "institution": "Technological University Dublin",
+   "faculty_department": "School of Electrical and Electronic Engineering",
+   "city": "Dublin",
+   "lat": 53.354,
+   "lon": -6.279,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1007/s13671-024-00440-0"
+   }
+  }
+ ]
+}

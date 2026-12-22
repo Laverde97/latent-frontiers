@@ -1,0 +1,685 @@
+{
+ "region": "uk (pass 2)",
+ "search_date": "2026-12-19",
+ "queries": [
+  "PubMed E-utilities author queries (author[Au] AND 2019:2026[dp]) with first/last position parsed from efetch XML, 2026-12-19",
+  "OpenAlex works by author ID (A5066134441 Calderaro, A5004371367 Crispin-Ortuzar, A5083151857 Markowetz, A5007545621 Khurram, A5077630267 Stoyanov, A5042695837 Lovat, A5079464849 Haidry), from 2019-01-01; authorship position and type parsed",
+  "Crossref works/{doi} to verify year, type and author order of conference chapters (LNCS) and non-PubMed items",
+  "Europe PMC REST (author + keyword queries, grants list; full-text corresponding-author lookup via NCBI efetch db=pmc where open access)",
+  "Official pages fetched 2026-12-19 (HTTP 200): see affiliation_evidence per candidate"
+ ],
+ "notes": [
+  "Counting rule applied: original (non-review, non-commentary, non-preprint) peer-reviewed paper, 2019-2026, AI/statistical learning applied to oncological imaging, PI or member as first/last/corresponding author. Peer-reviewed MICCAI/ISBI/MIDL-type conference chapters counted; conference abstracts, preprints (medRxiv/arXiv/Research Square) not counted.",
+  "OpenAlex: no HTTP 429 received in this pass. Crossref returned one HTTP 429 during a rapid sequence of lookups (backed off, results for the needed DOIs had already been obtained). Europe PMC full-text XML endpoint returned an error stub for several PMCIDs; corresponding-author emails were read from NCBI PMC efetch instead.",
+  "Not done / not available: HAL (hal.science), Sheffield White Rose/Pure, Cambridge Apollo and MedUni Vienna research-portal queries were not run in this pass; Semantic Scholar was not queried. OpenAlex authorship attribution is incomplete for some 2026 papers (e.g. iScience 2026), so PubMed was used as primary roster.",
+  "Pubmed 'year' = electronic/print date shown by PubMed; some items differ by one year between epub and issue (flagged where relevant)."
+ ],
+ "candidates": [
+  {
+   "id": "uk-cambridge-crispin-ortuzar-supp2",
+   "supplements": "uk-cambridge-crispin-ortuzar",
+   "group_name": "Crispin-Ortuzar group, multimodal AI for cancer (Department of Oncology)",
+   "publications": [
+    {
+     "doi": "10.1007/978-3-031-73480-9_23",
+     "pmid": null,
+     "title": "A Self-supervised Image Registration Approach for Measuring Local Response Patterns in Metastatic Ovarian Cancer.",
+     "venue": "Biomedical Image Registration (WBIR 2024), Lecture Notes in Computer Science",
+     "year": 2024,
+     "type": "original (peer-reviewed workshop/conference chapter)",
+     "first_author": "Machado I",
+     "last_author": "Crispin-Ortuzar M",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "metastatic ovarian cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1007/978-3-031-73480-9_23"
+    },
+    {
+     "doi": "10.1109/isbi56570.2024.10635401",
+     "pmid": null,
+     "title": "Automated Small Kidney Cancer Detection in Non-Contrast Computed Tomography.",
+     "venue": "IEEE ISBI 2024",
+     "year": 2024,
+     "type": "original (conference)",
+     "first_author": "McGough W",
+     "last_author": "Crispin-Ortuzar M",
+     "group_role": "last",
+     "modality": "non-contrast CT",
+     "cancer": "kidney cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1109/isbi56570.2024.10635401"
+    },
+    {
+     "doi": "10.1007/978-3-032-05162-2_54",
+     "pmid": null,
+     "title": "Probabilistic Integration of Renal Cancer Radiology and Pathology Using Graph Neural Networks.",
+     "venue": "MICCAI 2025, Lecture Notes in Computer Science",
+     "year": 2025,
+     "type": "original (conference)",
+     "first_author": "Gao",
+     "last_author": "Crispin-Ortuzar M",
+     "group_role": "last",
+     "modality": "CT + H&E WSI",
+     "cancer": "renal cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1007/978-3-032-05162-2_54"
+    },
+    {
+     "doi": "10.1038/s44360-026-00223-w",
+     "pmid": null,
+     "title": "Deep learning for kidney cancer screening using non-contrast computed tomography.",
+     "venue": "Nature Health",
+     "year": 2026,
+     "type": "original",
+     "first_author": "McGough W",
+     "last_author": "Crispin-Ortuzar M",
+     "group_role": "last",
+     "modality": "non-contrast CT",
+     "cancer": "kidney cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1038/s44360-026-00223-w"
+    },
+    {
+     "doi": "10.1007/978-3-032-09569-5_4",
+     "pmid": null,
+     "title": "Evaluating Foundation Models with Pathological Concept Learning for Kidney Cancer.",
+     "venue": "Applications of Medical Artificial Intelligence, Lecture Notes in Computer Science",
+     "year": 2026,
+     "type": "original (conference chapter)",
+     "first_author": "Gao",
+     "last_author": "Crispin-Ortuzar M",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "kidney cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1007/978-3-032-09569-5_4"
+    }
+   ],
+   "eligibility_assessment": {
+    "n_original_qualifying": 9,
+    "qualifying_dois": [
+     "10.1038/s41467-026-76372-z",
+     "10.1038/s43018-025-01060-8",
+     "10.1007/s11548-025-03484-0",
+     "10.1038/s41467-023-41820-7",
+     "10.1007/978-3-031-73480-9_23",
+     "10.1109/isbi56570.2024.10635401",
+     "10.1007/978-3-032-05162-2_54",
+     "10.1038/s44360-026-00223-w",
+     "10.1007/978-3-032-09569-5_4"
+    ],
+    "excluded_items": [
+     {
+      "doi": "10.1038/s41698-024-00656-0",
+      "reason": "Review (Paverd, Crispin-Ortuzar last)"
+     },
+     {
+      "doi": "10.1017/pcm.2022.9",
+      "reason": "Review (McGough 2022 renal cancer CT AI)"
+     },
+     {
+      "doi": "10.1093/bioinformatics/btaf413",
+      "reason": "CoxKAN: survival analysis on tabular data, not imaging"
+     },
+     {
+      "doi": "10.1038/s41591-026-04587-0",
+      "reason": "News & Views ('A multimodal murmuration for immunotherapy')"
+     },
+     {
+      "doi": "10.1038/s41416-021-01381-2",
+      "reason": "2-author perspective-type article (Precision radiogenomics), Crispin first, Sala last; not counted"
+     },
+     {
+      "doi": "10.1200/CCI.20.00026",
+      "reason": "3D-printed biopsy moulds: computational platform, not learning-based; first author Crispin-Ortuzar, Markowetz last"
+     },
+     {
+      "doi": "10.59275/j.melba.2024-f5fc",
+      "reason": "CTARR anatomical-region identification on CT: Crispin last but not oncology-specific"
+     },
+     {
+      "doi": "10.1101/2024.09.20.24313970",
+      "reason": "AUGMENT: medRxiv preprint"
+     },
+     {
+      "doi": "10.1016/j.esmorw.2025.100590 (and 100226, 100409, 100471)",
+      "reason": "Conference abstracts in ESMO Real World Data and Digital Oncology; abstracts not counted"
+     },
+     {
+      "doi": "10.1158/1538-7445.am2025-2438",
+      "reason": "AACR conference abstract (ALPaCA precursor)"
+     },
+     {
+      "doi": "10.1038/s41467-025-58436-8 etc. (Wray 2025, Horvat-Menih 2025)",
+      "reason": "Crispin middle author"
+     },
+     {
+      "doi": "10.1016/j.media.2026.104008, 10.1109/TMI.2025.3611123",
+      "reason": "Crispin middle author (Gao Z lab collaborations)"
+     }
+    ],
+    "latest_year": 2026,
+    "affiliation_evidence": "Official directory page https://www.oncology.cam.ac.uk/directory/m-crispin (HTTP 200, 2026-12-19): Associate Professor, Department of Oncology, Research Group Leader in the Early Cancer Institute; co-lead of Ovarian Programme at CRUK Cancer Centre and Mark Foundation Institute for Integrated Cancer Medicine. Nat Commun 2026 ALPaCA (PMID 42754557) with corresponding role per OpenAlex.",
+    "verdict": "meets",
+    "justification": "Nine original peer-reviewed imaging-AI papers 2023-2026 with Crispin-Ortuzar as first or last (often corresponding) author across CT and WSI, spanning ovarian and kidney cancer: four journal papers already in uk.json (ALPaCA, SMMILe, Drury 2025, Crispin-Ortuzar 2023) plus MICCAI/WBIR/ISBI/MICCAI-2025 conference papers and Nature Health 2026. Five are 2024-2026, so recency is amply met, and several are in Nature-family journals. The counted conference chapters were verified via Crossref author order (Crispin last) but not abstracts; they rely on metadata only. Strongest of the four groups by volume. Caveat: OpenAlex lists 512 works, many from an earlier physics/ATLAS-collaboration identity mix; those were ignored."
+   },
+   "flags": [
+    "Several counted items verified by Crossref/OpenAlex metadata only (no abstract read)",
+    "First-author Gao in MICCAI 2025 / LNCS 2026 chapters appears under variant given names in Crossref: same lab lead author (Z. Gao) assumed, not verified"
+   ]
+  },
+  {
+   "id": "uk-cambridge-markowetz-computational-oncology-supp2",
+   "supplements": "uk-cambridge-markowetz-computational-oncology",
+   "group_name": "Markowetz group, computational oncology / histopathology",
+   "publications": [
+    {
+     "doi": "10.1007/978-3-030-87444-5_10",
+     "pmid": null,
+     "title": "Predictive Modelling of Highly Multiplexed Tumour Tissue Images by Graph Neural Networks.",
+     "venue": "Predictive Intelligence in Medicine (PRIME 2021, MICCAI workshop), Lecture Notes in Computer Science",
+     "year": 2021,
+     "type": "original (workshop/conference chapter)",
+     "first_author": "Martin-Gonzalez P",
+     "last_author": "Markowetz F",
+     "group_role": "last",
+     "modality": "highly multiplexed tissue imaging (IMC)",
+     "cancer": "breast tumour tissue",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1007/978-3-030-87444-5_10"
+    },
+    {
+     "doi": "10.1200/CCI.20.00075",
+     "pmid": "33570999",
+     "title": "FrenchFISH: Poisson Models for Quantifying DNA Copy Number From Fluorescence In Situ Hybridization of Tissue Sections.",
+     "venue": "JCO Clinical Cancer Informatics",
+     "year": 2021,
+     "type": "original",
+     "first_author": "Macintyre G",
+     "last_author": "Markowetz F",
+     "group_role": "last (corresponding)",
+     "modality": "FISH microscopy of tissue sections",
+     "cancer": "cancer (copy number)",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33570999/"
+    }
+   ],
+   "eligibility_assessment": {
+    "n_original_qualifying": 5,
+    "qualifying_dois": [
+     "10.1186/s13058-024-01950-2",
+     "10.1371/journal.pone.0289499",
+     "10.1038/s41591-021-01287-9",
+     "10.1007/978-3-030-87444-5_10",
+     "10.1200/CCI.20.00075"
+    ],
+    "excluded_items": [
+     {
+      "doi": "10.1200/CCI.20.00026",
+      "reason": "3D-printed biopsy moulds: not a learning method; Markowetz last, Crispin-Ortuzar first"
+     },
+     {
+      "doi": "10.1038/s41698-024-00553-6",
+      "reason": "Perspective ('All models are wrong and yours are useless'), Markowetz first"
+     },
+     {
+      "doi": "10.1101/2021.07.07.21260138",
+      "reason": "PathML: medRxiv preprint (peer-reviewed version not found in this pass)"
+     },
+     {
+      "doi": "10.48550/arxiv.2509.23906",
+      "reason": "EWC-guided diffusion replay for continual learning in medical imaging: arXiv preprint, oncology focus not shown"
+     },
+     {
+      "doi": "10.1038/s41586-022-04789-9 and ~25 PCAWG/ICGC papers 2020-2023",
+      "reason": "Genomics, not imaging; Markowetz consortium co-author"
+     },
+     {
+      "doi": "10.1038/s41586-021-04278-5 (Sammut 2022 breast therapy response)",
+      "reason": "Multi-omic, not imaging; Markowetz not first/last"
+     },
+     {
+      "doi": "10.1186/s13059-024-03204-y",
+      "reason": "scAbsolute: single-cell sequencing, not imaging"
+     },
+     {
+      "doi": "10.1186/s12859-025-06055-x",
+      "reason": "Mutational signatures model, not imaging"
+     }
+    ],
+    "latest_year": 2025,
+    "affiliation_evidence": "Official page https://www.cruk.cam.ac.uk/research-groups/markowetz-group (HTTP 200, 2026-12-19): Professor of Computational Oncology, Senior Group Leader and Associate Director of Artificial Intelligence at CRUK Cambridge Institute; Breast Cancer Res 2025 (PMID 39905431) last author.",
+    "verdict": "uncertain",
+    "justification": "Only four papers are unambiguous imaging-AI originals with Markowetz first/last: Gehrung 2021 Nat Med (Barrett's, WSI), SliDL 2023 PLoS ONE (WSI toolbox), Whitmarsh 2025 Breast Cancer Res (CD31 IHC segmentation), and a 2021 PRIME-MICCAI workshop chapter on multiplexed tissue images. A fifth, FrenchFISH 2021 (Poisson models on FISH microscopy; last/corresponding), is statistical modelling of optical-microscopy counts and only arguably 'AI applied to imaging'. Meeting 5 therefore depends on one borderline paper and one workshop chapter. Recency is met (2025), but the imaging-AI output is thin since 2021 and the group's main activity is genomics/computational oncology (dozens of PCAWG-type papers). Eligibility is uncertain and should be decided by the editor; strictly, the group meets the numeric minimum only under the permissive reading."
+   },
+   "flags": [
+    "Imaging-AI is a minority line within a broad computational-oncology group",
+    "5th paper (FrenchFISH) is borderline; PathML only as a preprint",
+    "Only one 2024+ qualifying paper (Whitmarsh 2025)"
+   ]
+  },
+  {
+   "id": "uk-sheffield-khurram-neopath-supp2",
+   "supplements": "uk-sheffield-khurram-neopath",
+   "group_name": "NEOPATH Research Group, AI in oral and head and neck pathology",
+   "publications": [
+    {
+     "doi": "10.1007/978-3-031-12053-4_27",
+     "pmid": null,
+     "title": "A Neural Architecture Search Based Framework for Segmentation of Epithelium, Nuclei and Oral Epithelial Dysplasia Grading.",
+     "venue": "Medical Image Understanding and Analysis (MIUA 2022), Lecture Notes in Computer Science",
+     "year": 2022,
+     "type": "original (conference chapter)",
+     "first_author": "Azarmehr N",
+     "last_author": "Khurram SA",
+     "group_role": "last",
+     "modality": "H&E WSI",
+     "cancer": "oral epithelial dysplasia / oral cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1007/978-3-031-12053-4_27"
+    }
+   ],
+   "eligibility_assessment": {
+    "n_original_qualifying": 4,
+    "qualifying_dois": [
+     "10.1016/j.isci.2026.118165",
+     "10.1038/s41598-025-15249-5",
+     "10.1038/s41416-023-02438-0",
+     "10.1007/978-3-031-12053-4_27"
+    ],
+    "n_original_qualifying_note": "BJC 2023 (Khurram last) is a digital quantitative H&E analysis with multivariable models (features from automated segmentation by TIA); it is the most contestable. Without it the count is 3. Three of the four are co-authored with Warwick TIA.",
+    "excluded_items": [
+     {
+      "doi": "10.1038/s41379-022-01067-x",
+      "reason": "Mahmood 2022: histological features scored manually by 3 pathologists, Cox regression; not imaging AI"
+     },
+     {
+      "doi": "10.1111/odi.70173",
+      "reason": "Oral Dis 2025/26: independent validation of manually scored 'six-point' model; not imaging AI"
+     },
+     {
+      "doi": "10.1016/j.oooo.2020.08.024",
+      "reason": "Dental periapical radiographs deep learning (Khan, Khurram last): not oncological"
+     },
+     {
+      "doi": "10.1016/j.oraloncology.2020.104885",
+      "reason": "Systematic review, Khurram last"
+     },
+     {
+      "doi": "10.1038/s41416-021-01386-x",
+      "reason": "Review, Khurram last"
+     },
+     {
+      "doi": "10.1111/jop.70002",
+      "reason": "Review, Khurram last"
+     },
+     {
+      "doi": "10.1007/s12105-026-01963-7",
+      "reason": "COST position paper (Khurram first): not original AI imaging research"
+     },
+     {
+      "doi": "10.1007/s00428-026-04527-w",
+      "reason": "Virchows 2026 multimodal AI: Khurram middle author (30/31)"
+     },
+     {
+      "doi": "10.1038/s41698-024-00624-8",
+      "reason": "TIA-led (Shephard first, Rajpoot last/corresponding): Khurram 13th of 14"
+     },
+     {
+      "doi": "10.1038/s41416-024-02916-z",
+      "reason": "TIA-led: Khurram 4th of 5, Rajpoot last/corresponding"
+     },
+     {
+      "doi": "10.1038/s43856-025-00873-z",
+      "reason": "TIA-led: Khurram 14th of 15, Rajpoot corresponding"
+     },
+     {
+      "doi": "10.1002/path.6094",
+      "reason": "TIA-led: Rajpoot corresponding"
+     },
+     {
+      "doi": "10.1002/path.5819",
+      "reason": "TIA-led: Khurram 13th of 14"
+     },
+     {
+      "doi": "10.48550/arxiv.2408.12275",
+      "reason": "arXiv preprint (salivary gland WSI classification): not peer-reviewed"
+     },
+     {
+      "doi": "10.21203/rs.3.rs-1966782/v1",
+      "reason": "Research Square preprint; peer-reviewed version is the Sci Rep 2025 paper already counted"
+     }
+    ],
+    "latest_year": 2026,
+    "affiliation_evidence": "Khurram profile https://sheffield.ac.uk/dentalschool/our-people/academic-staff/ali-khurram (HTTP 200, 2026-12-19; NEOPATH founder/lead); iScience 2026 (PMID 43041844) with corresponding e-mail [email in source]; Sci Rep 2025 corresponding [email in source].",
+    "verdict": "does not meet",
+    "justification": "Under the strict rule (original peer-reviewed imaging-AI paper with Khurram first/last/corresponding), only four items qualify: iScience 2026, Sci Rep 2025, BJC 2023 (contestable: digital quantitative features) and a MIUA 2022 chapter. Three of the four are joint with Warwick TIA. Papers where Khurram is penultimate (co-senior) in TIA-led work (npj Precis Oncol 2024, BJC 2024/25, Commun Med 2025, JPath 2023) do not count because Rajpoot is the corresponding author; counting them would give 8-9 but would confirm dependence on TIA rather than an independent lab. Recency (2024+) is met by Sci Rep 2025 and iScience 2026. Verdict: does not meet the five-paper minimum as an independent group; it could be reconsidered only if the editor accepts the penultimate-author TIA papers or merges NEOPATH into a combined Sheffield-Warwick entry.",
+    "markowetz_vs_crispin_ortuzar_distinctness": {
+     "comparison": "Markowetz vs Crispin-Ortuzar",
+     "evidence": [
+      "Different units: Markowetz = CRUK Cambridge Institute (Senior Group Leader, Associate Director AI); Crispin-Ortuzar = Department of Oncology / Early Cancer Institute, co-lead of the CRUK Cancer Centre Ovarian Programme and Mark Foundation Institute (official pages, 2026-12-19).",
+      "Shared papers 2019-2026 among the counted sets: none. Historical overlap only: JCO CCI 2020 3D-printed moulds (Crispin first, Markowetz last) and Gehrung 2021 Nat Med (Crispin 2nd of 6, Markowetz last). Crispin's independent output since 2023 has Gao/Drury/Machado/McGough as first authors and different collaborators (Sala, Brenton, Schonlieb, Schnabel).",
+      "Different topics: Markowetz = Barrett's/breast histopathology and genomics; Crispin = ovarian CT, renal CT/pathology, pathology VQA."
+     ],
+     "verdict": "distinct groups (Crispin-Ortuzar is a former Markowetz-lab trainee/collaborator with an independent group since about 2021); minor historical overlap, not a satellite relationship. They share the Cambridge institutional ecosystem, so count as two groups but one institution/city."
+    }
+   },
+   "overlap_with_warwick_tia": {
+    "tia_coauthored_papers_2019_2026": [
+     {
+      "doi": "10.1038/s41598-025-15249-5",
+      "pmid": "40783435",
+      "year": 2025,
+      "authorship": "Khurram last + corresponding; Shephard (2), Rajpoot (6)",
+      "type": "joint, Khurram-led"
+     },
+     {
+      "doi": "10.1007/978-3-031-12053-4_27",
+      "pmid": null,
+      "year": 2022,
+      "authorship": "Khurram last; Azarmehr, Shephard, Rajpoot (MIUA 2022)",
+      "type": "joint, Khurram-led; 4 of 5 authors TIA/NEOPATH-Warwick"
+     },
+     {
+      "doi": "10.1038/s41416-023-02438-0",
+      "pmid": "37758836",
+      "year": 2023,
+      "authorship": "Khurram last; Shephard, Rajpoot; corresponding = first author Mahmood (Sheffield)",
+      "type": "joint, Khurram-led"
+     },
+     {
+      "doi": "10.1038/s41598-019-49710-z",
+      "pmid": "31527658",
+      "year": 2019,
+      "authorship": "Shaban first, Rajpoot last; Khurram 2nd",
+      "type": "TIA-led"
+     },
+     {
+      "doi": "10.1109/TMI.2021.3056023",
+      "pmid": "33523807",
+      "year": 2021,
+      "authorship": "Koohbanani first, Rajpoot last; Khurram 3rd",
+      "type": "TIA-led"
+     },
+     {
+      "doi": "10.1002/path.5819",
+      "pmid": "34698394",
+      "year": 2021,
+      "authorship": "Shaban first (Raza 2nd), Rajpoot last, Khurram 13/14; CRUK/MRC funding (MRC MR/N005872/1)",
+      "type": "TIA-led"
+     },
+     {
+      "doi": "10.1038/s41379-022-01067-x",
+      "pmid": "35361889",
+      "year": 2022,
+      "authorship": "Mahmood first, Khurram last; Rajpoot middle (manual-feature study)",
+      "type": "Khurram-led, not imaging AI"
+     },
+     {
+      "doi": "10.1002/path.6094",
+      "pmid": "37294162",
+      "year": 2023,
+      "authorship": "Bashir first (Warwick), Shephard, Raza; Khurram 6/7, Rajpoot last + corresponding",
+      "type": "TIA-led"
+     },
+     {
+      "doi": "10.1016/j.modpat.2023.100320",
+      "pmid": "37652399",
+      "year": 2023,
+      "authorship": "Wang first, Khurram 2nd, Rajpoot last",
+      "type": "TIA-led"
+     },
+     {
+      "doi": "10.1038/s41698-024-00624-8",
+      "pmid": "38942998",
+      "year": 2024,
+      "authorship": "Shephard first; Minhas, Jahanifar, Raza, Bashir; Khurram 13/14, Rajpoot last + corresponding",
+      "type": "TIA-led"
+     },
+     {
+      "doi": "10.1038/s41416-024-02916-z",
+      "pmid": "39616233",
+      "year": 2024,
+      "authorship": "Shephard first, Raza; Khurram 4/5, Rajpoot last + corresponding",
+      "type": "TIA-led"
+     },
+     {
+      "doi": "10.1038/s43856-025-00873-z",
+      "pmid": "40394272",
+      "year": 2025,
+      "authorship": "Shephard first, Raza; Khurram 14/15, Rajpoot last + corresponding",
+      "type": "TIA-led"
+     },
+     {
+      "doi": "10.1111/odi.70173",
+      "pmid": "41450095",
+      "year": 2026,
+      "authorship": "Mahmood first, Khurram last; Rajpoot middle (manual six-point model validation)",
+      "type": "Khurram-led, not imaging AI"
+     },
+     {
+      "doi": "10.1038/s41416-021-01386-x",
+      "pmid": "33875821",
+      "year": 2021,
+      "authorship": "review: Mahmood, Shaban, Rajpoot, Khurram",
+      "type": "review"
+     },
+     {
+      "doi": "10.1016/j.oraloncology.2020.104885",
+      "pmid": "32674040",
+      "year": 2020,
+      "authorship": "systematic review: Mahmood, Shaban, Rajpoot ... Khurram last",
+      "type": "review"
+     }
+    ],
+    "neopath_qualifying_papers": [
+     "10.1038/s41598-025-15249-5",
+     "10.1016/j.isci.2026.118165",
+     "10.1038/s41416-023-02438-0",
+     "10.1007/978-3-031-12053-4_27"
+    ],
+    "joint_with_tia_count": 3,
+    "neopath_qualifying_total": 4,
+    "share_joint": "3 of 4 (75%) of NEOPATH's qualifying papers include Warwick TIA authors (Shephard, Rajpoot, Azarmehr); the 5th-paper threshold is not reached even when all four are counted.",
+    "khurram_led_without_tia_coauthors": {
+     "count": 1,
+     "dois": [
+      "10.1016/j.isci.2026.118165"
+     ],
+     "note": "iScience 2026 (de Souza first, Khurram last + corresponding): 28 authors, UNICAMP/Brazil, Mexico and Sheffield co-authors, no Warwick affiliations among authors. 10.1007/s00428-026-04527-w (Virchows 2026) is similar but Khurram is 30th of 31, last author Vargas (UNICAMP)."
+    },
+    "khurram_penultimate_cosenior_in_tia_led": [
+     "10.1038/s41698-024-00624-8",
+     "10.1038/s41416-024-02916-z",
+     "10.1038/s43856-025-00873-z",
+     "10.1002/path.6094"
+    ],
+    "funders": {
+     "shared_with_tia": [
+      "CRUK C63489/A29674 (acknowledged in BJC 2023, npj Precis Oncol 2024, BJC 2024, Commun Med 2025, JPath 2023, Mod Pathol 2022)",
+      "NIHR300904 (Mahmood NIHR Doctoral Training Fellowship; appears on the same papers)",
+      "University of Warwick (JPath 2023)"
+     ],
+     "neopath_specific": [
+      "LifeArc",
+      "Adenoid Cystic Carcinoma Research Foundation",
+      "King Saud University PhD studentship (Alsanie)",
+      "NIHR Academic Clinical Fellowship ACF-2017-04-012 / ACF-2020-04-011 (Hankinson/Khurram clinical training)",
+      "AstraZeneca and MRC acknowledged on BJC 2023"
+     ],
+     "note": "Funding IDs read from Europe PMC grantsList; role (PI vs co-I) of Khurram on each grant was not verified."
+    },
+    "lab_students": {
+     "institution": "School of Clinical Dentistry, University of Sheffield (separate institution from Warwick Department of Computer Science / TIA)",
+     "evidence": "Khurram profile https://sheffield.ac.uk/dentalschool/our-people/academic-staff/ali-khurram (HTTP 200, 2026-12-19): founder and lead of NEOPATH; PhD students Hanya Mahmood (NIHR DTF), Ibrahim Alsanie (King Saud Univ.), Paul Hankinson (NIHR ACF), Mariem Elsharief, Fatima Elalawy; finished students Elmusrati, Pilborough, Zubir. No dedicated NEOPATH page found (HTTP 404 at /dentalschool/research/neopath); no named computer-science/ML staff in the group."
+    },
+    "verdict": "NEOPATH is a genuine Sheffield clinical-pathology group with its own students, funders (LifeArc, ACCRF, King Saud, NIHR training posts) and a distinct clinical dataset/expertise, but its AI-imaging output is overwhelmingly co-produced with and computationally led by Warwick TIA (Rajpoot corresponding on all TIA-led papers; Shephard/Azarmehr first or second author). It has one Khurram-led AI-imaging paper without TIA authors (iScience 2026), which is a UNICAMP-led multimodal study. It should be treated as a clinical/data partner of TIA, not as an independent computational laboratory, and must not be counted as separate from TIA for diversity counts."
+   },
+   "flags": [
+    "Not independent of Warwick TIA: 3/4 qualifying papers joint",
+    "Only 1 Khurram-led AI-imaging paper without TIA authors",
+    "Funding IDs shared with TIA (CRUK C63489/A29674, NIHR300904); role of Khurram on grants not verified",
+    "No dedicated NEOPATH webpage found (404)"
+   ]
+  },
+  {
+   "id": "uk-ucl-endoscopy-lovat-stoyanov-supp2",
+   "supplements": "uk-ucl-endoscopy-lovat-stoyanov",
+   "group_name": "UCL endoscopy AI (Lovat / Stoyanov): Wellcome/EPSRC Centre for Interventional and Surgical Sciences and UCL Division of Surgery",
+   "publications": [
+    {
+     "doi": "10.1111/den.14187",
+     "pmid": "34748665",
+     "title": "Performance of artificial intelligence for detection of subtle and advanced colorectal neoplasia.",
+     "venue": "Digestive Endoscopy",
+     "year": 2021,
+     "type": "original",
+     "first_author": "Ahmad OF",
+     "last_author": "Lovat LB",
+     "group_role": "last",
+     "modality": "colonoscopy video",
+     "cancer": "colorectal neoplasia",
+     "finding": "An AI algorithm was evaluated on four video test datasets containing 173 polyps (35,114 polyp-positive frames and 634,988 polyp-negative frames) enriched with flat lesions and sessile serrated lesions, and compared with eight endoscopists.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34748665/"
+    },
+    {
+     "doi": "10.1364/BOE.473446",
+     "pmid": "36874484",
+     "title": "Spatio-temporal classification for polyp diagnosis.",
+     "venue": "Biomedical Optics Express",
+     "year": 2023,
+     "type": "original",
+     "first_author": "Gonzalez-Bueno Puyal J",
+     "last_author": "Stoyanov D",
+     "group_role": "last",
+     "modality": "colonoscopy video",
+     "cancer": "colorectal polyps (adenoma vs non-adenoma)",
+     "finding": "Two spatio-temporal methods improved performance and robustness of adenoma vs non-adenoma classification.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36874484/"
+    },
+    {
+     "doi": "10.1007/s11548-025-03338-9",
+     "pmid": "40075052",
+     "title": "NICE polyp feature classification for colonoscopy screening.",
+     "venue": "International Journal of Computer Assisted Radiology and Surgery",
+     "year": 2025,
+     "type": "original",
+     "first_author": "De Carvalho T",
+     "last_author": "Stoyanov D",
+     "group_role": "last",
+     "modality": "colonoscopy (NICE classification)",
+     "cancer": "colorectal polyps / colorectal cancer screening",
+     "finding": "A multiclass classifier independently classifies the three NICE features (colour, vessels, surface pattern).",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40075052/"
+    },
+    {
+     "doi": "10.1038/s41746-025-02270-1",
+     "pmid": "41449203",
+     "title": "A novel cloud-based artificial intelligence for real-time detection of colorectal neoplasia - a randomized controlled trial.",
+     "venue": "npj Digital Medicine",
+     "year": 2025,
+     "type": "original (RCT)",
+     "first_author": "Kader R",
+     "last_author": "Repici A",
+     "group_role": "first (UCL member; Lovat 10th of 13)",
+     "modality": "colonoscopy",
+     "cancer": "colorectal neoplasia",
+     "finding": "Parallel-group RCT of a real-time cloud-deployed CADe system trained on an enhanced dataset.",
+     "source_level": "abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41449203/"
+    }
+   ],
+   "eligibility_assessment": {
+    "n_original_qualifying": 9,
+    "qualifying_dois": [
+     "10.1016/j.gie.2022.11.020",
+     "10.1111/den.14500",
+     "10.1016/j.media.2022.102625",
+     "10.1002/ueg2.12233",
+     "10.1016/j.gie.2021.01.043",
+     "10.1111/den.14187",
+     "10.1364/BOE.473446",
+     "10.1007/s11548-025-03338-9",
+     "10.1038/s41746-025-02270-1"
+    ],
+    "n_original_qualifying_note": "Strictly Lovat- or Stoyanov-led (first/last): den.14500, media.2022.102625, den.14187, BOE.473446, 11548-025-03338-9 = 5. The other four have Haidry (UCLH/UCL consultant, last) or Kader (UCL, first; Lovat 10/13) as lead; they count only if group-member status of Haidry/Kader is accepted. The group meets the minimum either way.",
+    "excluded_items": [
+     {
+      "doi": "10.1016/j.media.2024.103195",
+      "reason": "SimCol3D challenge (2024): 3D reconstruction, not diagnostic; Stoyanov middle author"
+     },
+     {
+      "doi": "10.1055/s-0044-1782805, 10.1055/s-0044-1782808 (and GIE/Gut 2024 abstracts)",
+      "reason": "CADDIE RCT conference abstracts 2024 (Lovat last); abstracts only. The full RCT is the npj Digit Med 2025 paper, counted"
+     },
+     {
+      "doi": "10.1016/j.cgh.2024.07.039",
+      "reason": "Systematic review/meta-analysis (Kader, Lovat last)"
+     },
+     {
+      "doi": "10.1055/a-2566-9576",
+      "reason": "Editorial (Lovat first)"
+     },
+     {
+      "doi": "10.1038/s41575-022-00701-y",
+      "reason": "Review (Chadebecq, Stoyanov last)"
+     },
+     {
+      "doi": "10.1055/a-1306-7590",
+      "reason": "Delphi consensus (Ahmad, Lovat last)"
+     },
+     {
+      "doi": "10.3748/wjg.v27.i35.5908",
+      "reason": "Review (Kader, Lovat last)"
+     },
+     {
+      "doi": "10.1016/S2468-1253(18)30282-6",
+      "reason": "2018 review"
+     },
+     {
+      "doi": "10.1364/BOE.485069",
+      "reason": "Colonoscopy withdrawal-time estimation (quality metric), not tumour detection"
+     },
+     {
+      "doi": "10.1007/s11548-025-03371-8",
+      "reason": "SHADeS depth estimation: not oncology-specific"
+     },
+     {
+      "doi": "10.1111/jgh.16127",
+      "reason": "Eye-tracking study of missed polyps, not AI model"
+     },
+     {
+      "doi": "10.34133/bmef.0206",
+      "reason": "VS-FPM virtual histopathology microscopy: Lovat middle author"
+     },
+     {
+      "doi": "10.1016/j.jsurg.2023.04.010",
+      "reason": "Laparoscopic cholecystectomy: not oncology"
+     }
+    ],
+    "latest_year": 2025,
+    "recency_check": "At least one qualifying paper from 2024 onward: YES. 10.1007/s11548-025-03338-9 (NICE polyp feature classification, IJCARS 2025; De Carvalho first, Stoyanov last) satisfies the rule on a strict last-author basis; 10.1038/s41746-025-02270-1 (npj Digit Med 2025 RCT, Kader first) is a second 2025 item. Note the base file's 'most recent 2023' was incomplete.",
+    "affiliation_evidence": "NICE 2025 paper (PMID 40075052): UCL affiliations for De Carvalho and Stoyanov; Lovat (UCLH/UCL) co-author; OpenAlex Stoyanov record lists UCL, the Wellcome/EPSRC Centre and Medtronic; Lovat record lists UCLH, NIHR UCLH BRC and UCL. UCL news page https://www.ucl.ac.uk/engineering/case-studies/2026/jan/odin-visions-ai-powered-endoscopy-looks-drive-new-era-early-cancer-detection (from base file, access 2026-12-18). No UCL personal-profile page was re-fetched in this pass.",
+    "verdict": "meets",
+    "justification": "Nine original peer-reviewed GI-endoscopy AI papers 2021-2025 on colorectal neoplasia and Barrett's neoplasia, five of them strictly led (first/last) by Lovat or Stoyanov, the rest by group members Haidry and Kader. Recency is met by two 2025 papers, so the base-file concern is resolved. Caveats: (1) the work is closely tied to industry (Odin Vision, Mountney, Brandao as co-authors; Stoyanov also lists a Medtronic affiliation in OpenAlex), a conflict-of-interest and PhD-fit consideration; (2) the 2024 CADDIE RCT exists only as conference abstracts, with the full trial paper published in 2025; (3) the group is large and diffuse, since many Stoyanov papers are surgical-vision, not oncology, and were excluded."
+   },
+   "flags": [
+    "Industry ties (Odin Vision / Medtronic) to be disclosed in dossier",
+    "Lovat is last author on only 2-3 imaging-AI originals; Stoyanov carries the methodology papers",
+    "Base file counted Haidry-last papers as group output; accepted here but flagged"
+   ]
+  }
+ ]
+}

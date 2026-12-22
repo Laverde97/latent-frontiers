@@ -1,0 +1,184 @@
+{
+ "research_status": {
+  "es": {
+   "title": "Investigación en desarrollo",
+   "body": "Este atlas internacional constituye una iniciativa académica en desarrollo dedicada a explorar los avances en inteligencia artificial, aprendizaje estadístico e imágenes diagnósticas aplicadas a la oncología en Latinoamérica, Europa continental, la República de Irlanda y el Reino Unido.\n\nEl atlas se actualiza progresivamente a medida que se identifican, analizan y verifican grupos de investigación, publicaciones científicas, metodologías y oportunidades académicas internacionales."
+  },
+  "en": {
+   "title": "Research in Progress",
+   "body": "This international research atlas is an ongoing academic initiative dedicated to exploring advances in artificial intelligence, statistical learning and diagnostic medical imaging in oncology across Latin America, Continental Europe, the Republic of Ireland and the United Kingdom.\n\nThe atlas is progressively updated as research groups, scientific publications, methodologies and international academic opportunities are identified, analysed and verified."
+  }
+ },
+ "hub_intro": {
+  "es": "**Pregunta central.** ¿Cómo están avanzando los grupos de investigación de Latinoamérica, Europa continental, la República de Irlanda y el Reino Unido en el uso de la inteligencia artificial y el aprendizaje estadístico para detectar, diagnosticar, caracterizar y pronosticar el cáncer a partir de imágenes médicas?\n\nEl atlas reúne grupos de las cuatro regiones con la misma importancia. Cada grupo se evalúa con una matriz pública de ocho criterios, cuyos resultados son una **priorización editorial**, no una clasificación oficial de calidad. La evidencia (búsqueda, verificación de identificadores, extracción y revisión crítica) fue producida con asistencia de inteligencia artificial y no ha tenido un segundo evaluador humano; los datos y los scripts que permiten reproducirla están en el repositorio del sitio.",
+  "en": "**Central question.** How are research groups across Latin America, Continental Europe, the Republic of Ireland and the United Kingdom advancing artificial intelligence and statistical learning for cancer detection, diagnosis, characterization and prognosis through medical imaging?\n\nThe atlas gives the four regions equal weight. Each group is assessed with a public eight-criterion matrix whose results are an **editorial prioritisation**, not an official quality ranking. The evidence (search, identifier verification, extraction and critical review) was produced with artificial-intelligence assistance and has not had a second human rater; the data and scripts needed to reproduce it are in the site repository."
+ },
+ "region_cards": {
+  "latam": {
+   "es": "Grupos de Brasil, Colombia, México, Chile, Ecuador, Perú y Argentina; producción frecuente en revistas y congresos de computación.",
+   "en": "Groups in Brazil, Colombia, Mexico, Chile, Ecuador, Peru and Argentina; frequent output in computer-science journals and conferences."
+  },
+  "continental-europe": {
+   "es": "Grupos de doce países con amplia producción en revistas de referencia y validación multicéntrica.",
+   "en": "Groups in twelve countries with extensive output in leading journals and multicentre validation."
+  },
+  "ireland": {
+   "es": "Ecosistema más pequeño, con grupos en universidades, universidades tecnológicas y centros interdisciplinarios.",
+   "en": "A smaller ecosystem, with groups in universities, technological universities and interdisciplinary centres."
+  },
+  "uk": {
+   "es": "Grupos de Inglaterra, Escocia, Gales e Irlanda del Norte, con fuerte presencia de la patología computacional.",
+   "en": "Groups in England, Scotland, Wales and Northern Ireland, with a strong presence of computational pathology."
+  }
+ },
+ "region_status": {
+  "latam": {
+   "es": "**Estado: seleccionado provisionalmente.** {n_screened} candidatos evaluados en dos búsquedas (una tercera, centrada en países hispanohablantes, queda pendiente para una próxima versión); {n_eligible} cumplen la regla de cinco artículos y {n_selected} están seleccionados. Las selecciones marcadas con † dependen de criterios aún sin verificar.",
+   "en": "**Status: provisionally selected.** {n_screened} candidates evaluated in two searches (a third, focused on Spanish-speaking countries, is planned for a later release); {n_eligible} meet the five-paper rule and {n_selected} are selected. Selections marked † depend on criteria not yet verified."
+  },
+  "continental-europe": {
+   "es": "**Estado: seleccionado provisionalmente.** {n_screened} candidatos evaluados; {n_eligible} cumplen la regla de cinco artículos y {n_selected} están seleccionados.",
+   "en": "**Status: provisionally selected.** {n_screened} candidates evaluated; {n_eligible} meet the five-paper rule and {n_selected} are selected."
+  },
+  "ireland": {
+   "es": "**Estado: en proceso de verificación.** Se han cribado {n_screened} candidatos en tres búsquedas dirigidas (universidades, hospitales universitarios y centros interdisciplinarios). Hasta ahora {n_eligible} grupos cumplen la regla de cinco artículos verificados, por debajo de la meta de diez. El atlas no completa la cuota con grupos que no cumplen el criterio: las limitaciones de las fuentes (respuestas 429, afiliaciones incompletas en Crossref, cobertura parcial de PubMed) se documentan y no se interpretan como ausencia de actividad.",
+   "en": "**Status: verification in progress.** {n_screened} candidates have been screened in three targeted searches (universities, university hospitals and interdisciplinary centres). So far {n_eligible} groups meet the rule of five verified papers, below the target of ten. The atlas does not fill the quota with groups that do not meet the criterion: source limitations (HTTP 429 responses, incomplete Crossref affiliations, partial PubMed coverage) are documented and are not read as absence of activity."
+  },
+  "uk": {
+   "es": "**Estado: seleccionado provisionalmente.** {n_screened} candidatos evaluados en Inglaterra, Escocia, Gales e Irlanda del Norte; {n_eligible} cumplen la regla de cinco artículos y {n_selected} están seleccionados. La independencia entre grupos con muchas publicaciones compartidas está en verificación.",
+   "en": "**Status: provisionally selected.** {n_screened} candidates evaluated across England, Scotland, Wales and Northern Ireland; {n_eligible} meet the five-paper rule and {n_selected} are selected. Independence between groups with many shared papers is being verified."
+  }
+ },
+ "figures": {
+  "scores": {
+   "es": {
+    "what": "La prioridad editorial de los grupos seleccionados en cada región, de 0 a 100.",
+    "how": "Puntuación = 100 × Σ wᵢ·sᵢ/5 con pesos normalizados que suman uno. El tramo sólido es la cota inferior (criterios sin verificar = 0); el tramo rayado es lo que añade redistribuir el peso de esos criterios; el bigote llega a la cota superior (criterios sin verificar = 5).",
+    "stats": "Las diferencias de pocos puntos entre grupos vecinos no son concluyentes: en las simulaciones con errores de ±1 punto, las posiciones varían varios lugares (véase el intervalo de posición en cada página regional). Las puntuaciones solo se comparan dentro de una región.",
+    "implications": "Sirve para decidir qué grupos estudiar primero, no para juzgar la calidad científica de un grupo ni para comparar regiones.",
+    "limitations": "Los criterios C7 (financiación doctoral) y C8 (colaboración internacional) tienen muchos valores sin verificar; los puntajes son juicios de un solo evaluador asistido por IA."
+   },
+   "en": {
+    "what": "The editorial priority of the selected groups in each region, from 0 to 100.",
+    "how": "Score = 100 × Σ wᵢ·sᵢ/5 with normalised weights summing to one. The solid segment is the lower bound (unverified criteria = 0); the hatched segment is what redistributing the weight of those criteria adds; the whisker reaches the upper bound (unverified criteria = 5).",
+    "stats": "Differences of a few points between neighbouring groups are not conclusive: in simulations with ±1-point errors, ranks move by several places (see the rank interval on each regional page). Scores are only compared within a region.",
+    "implications": "It helps decide which groups to study first; it does not judge a group's scientific quality or compare regions.",
+    "limitations": "Criteria C7 (doctoral funding) and C8 (international collaboration) have many unverified values; the scores are judgements by a single AI-assisted rater."
+   }
+  },
+  "modality": {
+   "es": {
+    "what": "Qué modalidades de imagen aparecen en los artículos verificados de cada grupo seleccionado.",
+    "how": "Clasificación por palabras clave del título y el resumen de los artículos verificados con Crossref y PubMed.",
+    "stats": "Es una descripción de frecuencias en una muestra pequeña por grupo; no hay inferencia estadística ni comparación de desempeño entre modalidades.",
+    "implications": "Señala dónde se concentra el trabajo de los grupos seleccionados y qué modalidades están menos representadas en la muestra.",
+    "limitations": "Las categorías se asignan automáticamente a partir del título y el resumen de los artículos verificados del cribado (en promedio, pocos artículos por grupo), por lo que la matriz describe la muestra analizada y no toda la producción del grupo."
+   },
+   "en": {
+    "what": "Which imaging modalities appear in the verified papers of each selected group.",
+    "how": "Keyword classification of the titles and abstracts of papers verified with Crossref and PubMed.",
+    "stats": "It describes frequencies in a small sample per group; there is no statistical inference and no performance comparison across modalities.",
+    "implications": "It shows where the selected groups' work concentrates and which modalities are less represented in the sample.",
+    "limitations": "Categories are assigned automatically from the titles and abstracts of the verified screening papers (a few papers per group on average), so the matrix describes the analysed sample, not the group's whole output."
+   }
+  },
+  "cancer": {
+   "es": {
+    "what": "Qué tipos de cáncer aparecen en los artículos verificados de cada grupo seleccionado.",
+    "how": "Clasificación por palabras clave del título y el resumen de los artículos verificados.",
+    "stats": "Frecuencias descriptivas en la muestra cribada; una celda punteada indica que el tema no se detectó, no que el grupo no lo investigue.",
+    "implications": "Permite ver la cobertura por tipo de cáncer y posibles vacíos temáticos en la muestra.",
+    "limitations": "Las categorías se asignan automáticamente a partir del título y el resumen de los artículos verificados del cribado (en promedio, pocos artículos por grupo), por lo que la matriz describe la muestra analizada y no toda la producción del grupo."
+   },
+   "en": {
+    "what": "Which cancer types appear in the verified papers of each selected group.",
+    "how": "Keyword classification of the titles and abstracts of the verified papers.",
+    "stats": "Descriptive frequencies in the screened sample; a dotted cell means the topic was not detected, not that the group does not study it.",
+    "implications": "It shows coverage by cancer type and possible thematic gaps in the sample.",
+    "limitations": "Categories are assigned automatically from the titles and abstracts of the verified screening papers (a few papers per group on average), so the matrix describes the analysed sample, not the group's whole output."
+   }
+  },
+  "method": {
+   "es": {
+    "what": "Qué familias de métodos de IA y estadística aparecen en los artículos verificados de cada grupo seleccionado.",
+    "how": "Clasificación por palabras clave (por ejemplo, redes convolucionales, U-Net, transformers, aprendizaje de múltiples instancias, radiómica, análisis de supervivencia).",
+    "stats": "Frecuencias descriptivas; la presencia de un término no indica que el método se haya desarrollado en el grupo ni que esté bien validado.",
+    "implications": "Ayuda a identificar dónde un perfil estadístico (incertidumbre, calibración, supervivencia, validación) puede aportar más.",
+    "limitations": "Las categorías se asignan automáticamente a partir del título y el resumen de los artículos verificados del cribado (en promedio, pocos artículos por grupo), por lo que la matriz describe la muestra analizada y no toda la producción del grupo."
+   },
+   "en": {
+    "what": "Which families of AI and statistical methods appear in the verified papers of each selected group.",
+    "how": "Keyword classification (for example convolutional networks, U-Net, transformers, multiple-instance learning, radiomics, survival analysis).",
+    "stats": "Descriptive frequencies; the presence of a term does not mean the group developed the method or validated it well.",
+    "implications": "It helps identify where a statistical profile (uncertainty, calibration, survival, validation) can contribute most.",
+    "limitations": "Categories are assigned automatically from the titles and abstracts of the verified screening papers (a few papers per group on average), so the matrix describes the analysed sample, not the group's whole output."
+   }
+  }
+ },
+ "method": {
+  "es": "Este atlas sigue un protocolo fijado antes de puntuar (archivo `METHODOLOGY.md` del repositorio) y sus enmiendas fechadas.\n\n- **Unidad de análisis:** grupo de investigación con investigadores principales identificables.\n- **Elegibilidad (regla reproducible):** al menos cinco artículos originales revisados por pares entre 2019 y 2026, incluidos los de congresos de computación, sobre IA o aprendizaje estadístico aplicados a imágenes oncológicas; con un miembro del grupo como primer, último o autor de correspondencia; con identificador verificado en Crossref o PubMed; y al menos uno desde 2024. Los conteos de PubMed no bastan por sí solos.\n- **Puntuación:** ocho criterios valorados de 0 a 5, con pesos normalizados que suman uno. Puntuación = 100 × Σ wᵢ·sᵢ/5. C1 se calcula a partir del máximo entre el indicador de PubMed y los artículos verificados.\n- **Datos faltantes:** un criterio sin evidencia se registra como «no verificado» (NA) y nunca como 0. La puntuación principal redistribuye su peso entre los criterios observados; además se informan la cota inferior (NA = 0), la cota superior (NA = 5), la imputación por la mediana regional y la cobertura de evidencia.\n- **Sensibilidad:** 2.000 simulaciones con pesos aleatorios y 2.000 con errores de ±1 punto (semilla 20261218) para estimar la estabilidad del top 10 y un intervalo de posición del 90 %.\n- **Selección:** hasta diez grupos elegibles por región. Si una región no tiene diez grupos elegibles, se presenta la lista verificada sin completar la cuota.\n\nLa evidencia fue producida con asistencia de inteligencia artificial y no ha tenido un segundo evaluador humano. Las puntuaciones son una priorización editorial, no una clasificación oficial.",
+  "en": "This atlas follows a protocol fixed before scoring (`METHODOLOGY.md` in the repository) and its dated amendments.\n\n- **Unit of analysis:** a research group with identifiable principal investigators.\n- **Eligibility (reproducible rule):** at least five peer-reviewed original papers between 2019 and 2026, including computer-science conference papers, on AI or statistical learning applied to oncological imaging; with a group member as first, last or corresponding author; with an identifier verified in Crossref or PubMed; and at least one from 2024 onwards. PubMed counts alone are not enough.\n- **Scoring:** eight criteria rated 0 to 5, with normalised weights summing to one. Score = 100 × Σ wᵢ·sᵢ/5. C1 uses the maximum of the PubMed indicator and the verified papers.\n- **Missing data:** a criterion without evidence is recorded as \"not verified\" (NA), never as 0. The primary score redistributes its weight across the observed criteria; the lower bound (NA = 0), the upper bound (NA = 5), regional-median imputation and evidence coverage are also reported.\n- **Sensitivity:** 2,000 simulations with random weights and 2,000 with ±1-point errors (seed 20261218) estimate top-10 stability and a 90% rank interval.\n- **Selection:** up to ten eligible groups per region. If a region has fewer than ten eligible groups, the verified list is shown without filling the quota.\n\nThe evidence was produced with artificial-intelligence assistance and has not had a second human rater. Scores are an editorial prioritisation, not an official ranking."
+ },
+ "method_missing": {
+  "es": "Redistribuir el peso de los criterios sin verificar puede favorecer a los grupos con menos información, porque su puntuación se calcula solo con los criterios que sí se pudieron verificar. Para comprobarlo, la selección se recalcula con la cota inferior y con la imputación por la mediana regional. Los grupos de la tabla cambian de estado (dentro o fuera de los diez primeros) según la regla usada; su selección se considera provisional hasta verificar los criterios faltantes.",
+  "en": "Redistributing the weight of unverified criteria can favour groups with less information, because their score uses only the criteria that could be verified. To check this, the selection is recomputed with the lower bound and with regional-median imputation. The groups in the table change status (inside or outside the top ten) depending on the rule; their selection is provisional until the missing criteria are verified."
+ },
+ "funding": {
+  "es": "Fichas preliminares de programas de financiación, verificadas en páginas oficiales en la fecha indicada. Las condiciones cambian con cada convocatoria: confirme siempre en la página oficial antes de postular. La revisión completa está prevista para la versión v0.7.",
+  "en": "Preliminary entries for funding programmes, verified on official pages on the date shown. Conditions change with each call: always confirm on the official page before applying. The full review is planned for release v0.7."
+ },
+ "hub_limits": {
+  "es": "\n## Alcance y limitaciones de esta versión\n\n- Las fichas preliminares proceden del cribado y de la verificación automática de identificadores; solo los grupos marcados como «Completado» tienen análisis científico en profundidad.\n- Las afirmaciones sobre artículos distinguen entre texto completo y resumen.\n- Ninguna colaboración, convenio o disponibilidad de supervisión se presenta como formalizada; tampoco se asume ningún acuerdo entre la Universidad El Bosque y otras universidades.\n- Ningún dato clínico colombiano se plantea para uso internacional sin las autorizaciones éticas, institucionales y legales correspondientes.\n",
+  "en": "\n## Scope and limitations of this release\n\n- Preliminary profiles come from screening and automatic identifier verification; only groups marked \"Completed\" have an in-depth scientific analysis.\n- Statements about papers distinguish full text from abstract.\n- No collaboration, agreement or supervision availability is presented as formalised, and no agreement between Universidad El Bosque and other universities is assumed.\n- No Colombian clinical data are proposed for international use without the corresponding ethical, institutional and legal authorisations.\n"
+ },
+ "groups": {
+  "eu-nijmegen-diag": {
+   "es": {
+    "synthesis": "DIAG combina radiología y patología computacional a gran escala y ha liderado estudios internacionales de referencia, como PI-CAI y PANORAMA, que comparan sistemas de IA con radiólogos en conjuntos de prueba independientes. Su fortaleza metodológica son los retos abiertos con datos públicos y los estudios con lectores; sus brechas son la falta de evaluación prospectiva, la débil discriminación de los modelos pronósticos (AUROC externos de 0.57 a 0.68 en cáncer de páncreas) y la ausencia frecuente de intervalos de confianza y de calibración.",
+    "proposal": "**Título provisional:** Predicción conformal y recalibración jerárquica para la priorización de RM de próstata entre centros y escáneres.\n\n- **Problema:** los umbrales de incertidumbre de los sistemas de detección de cáncer de próstata clínicamente significativo dependen de cada institución y la reducción de carga de trabajo pierde significancia con márgenes estrictos.\n- **Pregunta:** ¿se puede garantizar una sensibilidad mínima por centro con conjuntos de predicción conformal y recalibración jerárquica bayesiana, sin reentrenar el modelo?\n- **Datos:** subconjunto público de PI-CAI (1.500 exámenes) y modelos de referencia publicados; la evaluación por centro usa solo datos públicos.\n- **Métodos:** predicción conformal condicionada por centro, modelos jerárquicos de calibración, curvas de decisión y análisis de transportabilidad.\n- **Validación:** validación cruzada dejando un centro fuera e intervalos bootstrap por paciente.\n- **Aporte esperado:** reglas de priorización con garantías de cobertura que puedan auditarse antes de un estudio prospectivo.",
+    "collaboration": "Rutas documentadas, sin acuerdo previo: los retos abiertos de DIAG (grand-challenge.org) permiten contribuir con métodos evaluados de forma independiente; las plazas doctorales de DIAG son puestos remunerados ligados a proyectos financiados y se publican como vacantes; los consorcios europeos en los que participa (por ejemplo PROMETHEUS, ProCAncer-I y PANCAIM) indican su red de colaboración. Ninguna de estas rutas está formalizada para el autor."
+   },
+   "en": {
+    "synthesis": "DIAG combines large-scale radiology and computational pathology and has led landmark international studies, such as PI-CAI and PANORAMA, that compare AI systems with radiologists on independent test sets. Its methodological strength is open challenges with public data and reader studies; its gaps are the lack of prospective evaluation, the weak discrimination of prognostic models (external AUROCs of 0.57 to 0.68 in pancreatic cancer) and the frequent absence of confidence intervals and calibration.",
+    "proposal": "**Working title:** Conformal prediction and hierarchical recalibration for prioritising prostate MRI across centres and scanners.\n\n- **Problem:** uncertainty thresholds of clinically significant prostate cancer detection systems are institution-specific, and workload reduction loses significance under strict margins.\n- **Question:** can a minimum per-centre sensitivity be guaranteed with conformal prediction sets and hierarchical Bayesian recalibration, without retraining the model?\n- **Data:** the public PI-CAI subset (1,500 examinations) and published reference models; per-centre evaluation uses public data only.\n- **Methods:** centre-conditional conformal prediction, hierarchical calibration models, decision curves and transportability analysis.\n- **Validation:** leave-one-centre-out validation and patient-level bootstrap intervals.\n- **Expected contribution:** prioritisation rules with coverage guarantees that can be audited before a prospective study.",
+    "collaboration": "Documented routes, with no prior agreement: DIAG's open challenges (grand-challenge.org) allow methods to be evaluated independently; DIAG PhD positions are salaried posts tied to funded projects and are advertised as vacancies; the European consortia it takes part in (for example PROMETHEUS, ProCAncer-I and PANCAIM) show its collaboration network. None of these routes is formalised for the author."
+   }
+  },
+  "uk-warwick-tia": {
+   "es": {
+    "synthesis": "El TIA Centre es un grupo de referencia en patología computacional, con amplia producción: desarrolla modelos para láminas completas (WSI) con validación externa en varios países y herramientas abiertas como TIAToolbox. En las seis fichas analizadas, cuatro estudios incluyen validación externa, aunque con cohortes pequeñas o combinadas. La incertidumbre se informa casi siempre como desviación estándar entre particiones, sin intervalos por caso, calibración ni curvas de decisión; además, varios autores declaran vínculos con Histofy Ltd.",
+    "proposal": "**Título provisional:** Incertidumbre a nivel de paciente y calibración para puntajes pronósticos derivados de láminas completas.\n\n- **Problema:** los puntajes pronósticos en WSI (por ejemplo, de transformación maligna o de supervivencia) se reportan con desviaciones estándar entre particiones y sin calibración, y su desempeño cae cuando cambia la prevalencia entre cohortes.\n- **Pregunta:** ¿cómo cuantificar la incertidumbre por paciente y corregir el cambio de prevalencia sin nuevos datos etiquetados?\n- **Datos:** cohortes públicas de TCGA (por ejemplo, LUAD y CESC vía GDC) y conjuntos públicos de núcleos.\n- **Métodos:** bootstrap por conglomerados de paciente, predicción conformal para supervivencia, recalibración por cambio de prevalencia y análisis de curvas de decisión.\n- **Validación:** validación cruzada dejando una cohorte fuera y comparación con los puntajes publicados.\n- **Aporte esperado:** un protocolo estadístico reutilizable para reportar modelos pronósticos de patología computacional.",
+    "collaboration": "Rutas documentadas, sin acuerdo previo: los programas doctorales de Warwick (Computer Science y Biomedical AI) y la manifestación de interés previa del TIA Centre; estudiantados financiados que se publican por convocatoria; y las herramientas abiertas del grupo, que permiten contribuir con código. Hay información contradictoria sobre la dirección actual del centro, por lo que el contacto adecuado debe confirmarse en su página oficial."
+   },
+   "en": {
+    "synthesis": "The TIA Centre is a reference group in computational pathology with extensive output: it builds whole-slide image (WSI) models with external validation in several countries and open tools such as TIAToolbox. In the six sheets analysed, four studies include external validation, although with small or pooled cohorts. Uncertainty is almost always reported as the standard deviation across folds, without per-case intervals, calibration or decision curves; several authors also declare links with Histofy Ltd.",
+    "proposal": "**Working title:** Patient-level uncertainty and calibration for prognostic scores derived from whole-slide images.\n\n- **Problem:** prognostic WSI scores (for example for malignant transformation or survival) are reported with standard deviations across folds and without calibration, and their performance drops when prevalence changes between cohorts.\n- **Question:** how can per-patient uncertainty be quantified and prevalence shift corrected without new labelled data?\n- **Data:** public TCGA cohorts (for example LUAD and CESC via GDC) and public nuclei datasets.\n- **Methods:** patient-clustered bootstrap, conformal prediction for survival, prevalence-shift recalibration and decision-curve analysis.\n- **Validation:** leave-one-cohort-out validation and comparison with published scores.\n- **Expected contribution:** a reusable statistical protocol for reporting prognostic computational-pathology models.",
+    "collaboration": "Documented routes, with no prior agreement: Warwick's doctoral programmes (Computer Science and Biomedical AI) and the TIA Centre's expression-of-interest step; funded studentships advertised per call; and the group's open tools, which accept code contributions. Sources disagree about the centre's current leadership, so the right contact must be confirmed on its official page."
+   }
+  },
+  "la-unal-cimalab": {
+   "es": {
+    "synthesis": "CIM@LAB combina patología digital, endoscopia y radiología con una fuerte orientación clínica en el Hospital Universitario Nacional y un programa de detección temprana de cáncer gástrico en Nariño financiado por MinCiencias. Ha publicado en Scientific Reports, Scientific Data, npj Precision Oncology y MICCAI, y liberó GastroHUN, un conjunto público de endoscopia. Sus brechas son la falta de evaluación prospectiva, el uso de métricas por campo de visión o imagen en lugar de por paciente y la ausencia de desenlaces clínicos en la cuantificación de metaplasia intestinal.",
+    "proposal": "**Título provisional:** De predicciones por campo de visión a estadificación OLGIM por paciente: modelos multinivel con incertidumbre.\n\n- **Problema:** los modelos de metaplasia intestinal informan métricas por campo de visión, mientras la decisión clínica (OLGIM) se toma por paciente y combina varias biopsias.\n- **Pregunta:** ¿cómo agregar predicciones locales en una estadificación por paciente con incertidumbre calibrada?\n- **Datos:** solo conjuntos ya publicados por el grupo (conjunto de láminas de metaplasia en Harvard Dataverse y GastroHUN en figshare); cualquier dato clínico adicional requeriría aprobación ética, institucional y legal.\n- **Métodos:** modelos jerárquicos bayesianos (campo de visión, biopsia, paciente), aprendizaje de múltiples instancias con calibración y acuerdo entre observadores.\n- **Validación:** partición por paciente y validación con la cohorte externa publicada.\n- **Aporte esperado:** una estimación OLGIM por paciente con intervalos creíbles, preparada para un estudio de desenlaces.",
+    "collaboration": "Rutas documentadas, sin acuerdo previo: el Doctorado en Ingeniería – Sistemas y Computación de la Universidad Nacional y las colaboraciones publicadas del grupo con Case Western Reserve, Emory y ENSTA Paris. No se asume ningún convenio entre la Universidad El Bosque y la Universidad Nacional."
+   },
+   "en": {
+    "synthesis": "CIM@LAB combines digital pathology, endoscopy and radiology with a strong clinical orientation at the Hospital Universitario Nacional and a MinCiencias-funded early gastric cancer detection programme in Nariño. It has published in Scientific Reports, Scientific Data, npj Precision Oncology and MICCAI, and released GastroHUN, a public endoscopy dataset. Its gaps are the lack of prospective evaluation, the use of field-of-view or image-level metrics instead of patient-level ones, and the absence of clinical outcomes in the quantification of intestinal metaplasia.",
+    "proposal": "**Working title:** From field-of-view predictions to patient-level OLGIM staging: multilevel models with uncertainty.\n\n- **Problem:** intestinal metaplasia models report field-of-view metrics, while the clinical decision (OLGIM) is made per patient and combines several biopsies.\n- **Question:** how can local predictions be aggregated into a per-patient staging with calibrated uncertainty?\n- **Data:** only datasets already published by the group (the metaplasia slide set on Harvard Dataverse and GastroHUN on figshare); any additional clinical data would require ethical, institutional and legal approval.\n- **Methods:** hierarchical Bayesian models (field of view, biopsy, patient), calibrated multiple-instance learning and inter-observer agreement.\n- **Validation:** patient-level splits and validation on the published external cohort.\n- **Expected contribution:** a per-patient OLGIM estimate with credible intervals, ready for an outcomes study.",
+    "collaboration": "Documented routes, with no prior agreement: the Universidad Nacional's Doctorate in Engineering – Systems and Computing and the group's published collaborations with Case Western Reserve, Emory and ENSTA Paris. No agreement between Universidad El Bosque and Universidad Nacional is assumed."
+   }
+  },
+  "ie-ucd-precision-surgery": {
+   "es": {
+    "synthesis": "El Centre for Precision Surgery de UCD aplica visión por computador y aprendizaje automático a la fluorescencia de infrarrojo cercano con verde de indocianina (ICG) durante la endoscopia y la cirugía de neoplasias rectales. Su fortaleza es la recolección prospectiva y multicéntrica de datos clínicos, liderada por cirujanos y vinculada al consorcio Horizon Europe CLASSICA. Su debilidad es estadística: solo un estudio entrena un modelo con partición por paciente, la especificidad es baja sin información clínica y no se informan intervalos de confianza por paciente.",
+    "proposal": "**Título provisional:** Modelos funcionales de curvas de perfusión con ICG para clasificar neoplasias rectales con validación por paciente.\n\n- **Problema:** los clasificadores de perfusión se han evaluado con validación cruzada por regiones de interés, lo que mezcla regiones de un mismo paciente y sobrestima el desempeño.\n- **Pregunta:** ¿cuánto aporta la dinámica de fluorescencia a la opinión del cirujano y a la RM cuando se evalúa con inferencia pareada por paciente?\n- **Datos:** el diseño requiere acceso formal a datos del grupo, con aprobación ética, institucional y legal; mientras tanto, el método puede desarrollarse con datos simulados y con el software público Fluorescence Tracker.\n- **Métodos:** análisis de datos funcionales y modelos de efectos mixtos para curvas de intensidad en el tiempo, regresión con penalización y comparación pareada de exactitud (McNemar, diferencias de AUC con bootstrap por paciente).\n- **Validación:** partición por centro y temporal, con plan de validación prospectiva.\n- **Aporte esperado:** evidencia de valor añadido sobre la práctica clínica, con incertidumbre por paciente.",
+    "collaboration": "Rutas documentadas, sin acuerdo previo: el doctorado estructurado de la School of Medicine de UCD y el Centre for Research Training in Machine Learning (estado de convocatoria pendiente de verificación); el consorcio CLASSICA y la colaboración publicada con IBM Research Europe. El grupo no muestra un estadístico de UCD en sus artículos, lo que sugiere un posible codirector de estadística o computación, que debería identificarse en páginas oficiales."
+   },
+   "en": {
+    "synthesis": "UCD's Centre for Precision Surgery applies computer vision and machine learning to near-infrared fluorescence with indocyanine green (ICG) during endoscopy and surgery for rectal neoplasia. Its strength is prospective, multicentre clinical data collection led by surgeons and linked to the Horizon Europe CLASSICA consortium. Its weakness is statistical: only one study trains a model with a patient-level split, specificity is low without clinical information, and no patient-level confidence intervals are reported.",
+    "proposal": "**Working title:** Functional models of ICG perfusion curves for classifying rectal neoplasia with patient-level validation.\n\n- **Problem:** perfusion classifiers have been evaluated with cross-validation over regions of interest, which mixes regions from the same patient and overstates performance.\n- **Question:** how much does fluorescence dynamics add to the surgeon's opinion and to MRI when assessed with paired, patient-level inference?\n- **Data:** the design requires formal access to the group's data, with ethical, institutional and legal approval; meanwhile, the method can be developed with simulated data and the public Fluorescence Tracker software.\n- **Methods:** functional data analysis and mixed-effects models of time-intensity curves, penalised regression and paired accuracy comparison (McNemar, AUC differences with patient-level bootstrap).\n- **Validation:** centre-wise and temporal splits, with a prospective validation plan.\n- **Expected contribution:** evidence of added value over clinical practice, with per-patient uncertainty.",
+    "collaboration": "Documented routes, with no prior agreement: the structured PhD of UCD's School of Medicine and the Centre for Research Training in Machine Learning (call status pending verification); the CLASSICA consortium and the published collaboration with IBM Research Europe. No UCD statistician appears on the group's papers, which suggests a possible statistics or computing co-supervisor, to be identified on official pages."
+   }
+  }
+ }
+}

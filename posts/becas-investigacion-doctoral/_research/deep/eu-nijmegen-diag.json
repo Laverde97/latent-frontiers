@@ -1,0 +1,1353 @@
+{
+ "id": "eu-nijmegen-diag",
+ "region": "continental-europe",
+ "verified_on": "2026-12-18",
+ "identification": {
+  "official_name": "Diagnostic Image Analysis Group (DIAG)",
+  "name_is_official": true,
+  "institution": "Radboud University Medical Center (Radboudumc)",
+  "faculty": "Radboudumc (part of Radboud Imaging; Departments of Medical Imaging, Pathology, Radiation Oncology, Cardiology, Neurology)",
+  "department": "Department of Medical Imaging and Department of Pathology (Computational Pathology Group)",
+  "research_centre": "DIAG; Minimally Invasive Image-Guided Intervention Center (co-working); Oncode Institute (Litjens affiliation)",
+  "city": "Nijmegen",
+  "country": "Netherlands",
+  "founded": {
+   "year": 2010,
+   "source": "https://www.diagnijmegen.nl/people/bram-van-ginneken/ (van Ginneken set up DIAG at Radboudumc in 2010)"
+  },
+  "official_url": "https://www.diagnijmegen.nl/",
+  "repositories": [
+   "https://github.com/DIAGNijmegen",
+   "https://grand-challenge.org/"
+  ],
+  "github": "https://github.com/DIAGNijmegen",
+  "publications_profile": "https://www.diagnijmegen.nl/publications/"
+ },
+ "institution_profile": {
+  "official_name": "Radboud University Nijmegen / Radboud University Medical Center (Radboudumc)",
+  "short_name": "Radboud University / Radboudumc",
+  "founded": {
+   "year": 1923,
+   "source": "https://www.ru.nl/en/about-us/history-and-identity/history-of-radboud-university (university opened 17 October 1923 as Catholic University Nijmegen; initiated by the Saint Radboud Foundation). Radboudumc founding year: Pendiente de verificación"
+  },
+  "type": "public (university and university medical centre)",
+  "website": "https://www.ru.nl/en ; https://www.radboudumc.nl/en",
+  "faculty_school": "Radboudumc (medical faculty function; DIAG sits in the Departments of Medical Imaging, Pathology, Radiation Oncology, Cardiology and Neurology) with Radboud Imaging",
+  "hospitals": [
+   {
+    "name": "Radboudumc (Nijmegen)",
+    "relation": "University medical centre where DIAG is embedded; 41 departments (38 medical, 3 scientific); 2025: 12,702 employees and 219,010 patients",
+    "source": "https://www.radboudumc.nl/en/about-radboudumc"
+   },
+   {
+    "name": "Ziekenhuisgroep Twente (Almelo)",
+    "relation": "Collaborating centre providing external test data (PI-CAI, Bosma et al.)",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10546362/"
+   },
+   {
+    "name": "St Olav's Hospital, Trondheim University Hospital",
+    "relation": "Collaborating centre (PI-CAI test data; Huisman held an NTNU professorship 2021-2024)",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11587881/"
+   }
+  ],
+  "cancer_centres": [
+   {
+    "name": "Radboudumc Center for Oncology (one of 11 patient care centres); Oncode Institute affiliation of the Computational Pathology Group",
+    "source": "https://www.radboudumc.nl/en/about-radboudumc ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13833659/"
+   }
+  ],
+  "infrastructure": [
+   {
+    "item": "grand-challenge.org platform (created by B. van Ginneken) hosting PI-CAI, PANORAMA, PANDA and reader studies",
+    "source": "https://www.diagnijmegen.nl/people/bram-van-ginneken/"
+   },
+   {
+    "item": "ASAP open-source whole-slide image viewer and public GitHub organisation DIAGNijmegen (260 public repositories, API check 2026-12-18)",
+    "source": "https://api.github.com/orgs/DIAGNijmegen"
+   },
+   {
+    "item": "Computational resources and datasets described by DIAG: database of >100,000 CT scans and the 22,000+ case international prostate MRI cohort (from vacancy pages)",
+    "source": "https://www.diagnijmegen.nl/vacancies/prometheus/"
+   }
+  ],
+  "history": "Radboud University opened on 17 October 1923 as the Catholic University Nijmegen, initiated by the Saint Radboud Foundation (university history page); it was later renamed Radboud University (renaming date not stated on the page consulted; a secondary search result gives 2004, not confirmed from an official page). Radboudumc is a semi-independent university medical centre legally separate from the university; its exact founding year and merger history were not stated on the official pages consulted (a secondary source suggests a 1999 merger of the academic hospital and the medical faculty, unverified). DIAG was set up at Radboudumc in 2010 by Bram van Ginneken, who became full professor in 2012 (DIAG profile page). The group today states about eighty PhD students, roughly half non-Dutch (DIAG PhD page) and is part of departments of imaging, pathology, radiation oncology, cardiology and neurology. The Computational Pathology Group within DIAG is co-chaired by Geert Litjens, with Jeroen van der Laak as pathology principal investigator. Radboudumc coordinates EU projects such as PANCAIM and BIGPICTURE (CORDIS).",
+  "strengths": {
+   "ai": "DIAG develops algorithms for medical image interpretation; creator of grand-challenge.org and organiser of PROMISE12, CAMELYON, PANDA, PI-CAI and PANORAMA challenges.",
+   "statistics_data_science": "Confirmatory reader-study designs with external statisticians (e.g. N. Obuchowski co-author on PI-CAI), prespecified analysis plans and registered protocols.",
+   "medical_research": "University medical centre with 176 research group leaders and 218 professors (Radboudumc 2025 facts page).",
+   "oncology": "Prostate, pancreatic, lung and skin (basal cell) oncology imaging and pathology; EU consortia PANCAIM, ProCAncer-I, PROMETHEUS, BIGPICTURE.",
+   "sources": [
+    "https://www.diagnijmegen.nl/",
+    "https://www.radboudumc.nl/en/about-radboudumc",
+    "https://cordis.europa.eu/project/id/101016851"
+   ]
+  },
+  "rankings": [
+   {
+    "system": "THE",
+    "edition": "2026",
+    "scope": "overall",
+    "position": "154 (listed as =154 by search result; ru.nl table shows 154)",
+    "url": "https://www.ru.nl/en/about-us/organisation/facts-and-figures/performance-indicators/international-rankings",
+    "accessed": "2026-12-18"
+   },
+   {
+    "system": "QS",
+    "edition": "2026",
+    "scope": "overall",
+    "position": "279 (QS 2027: 283)",
+    "url": "https://www.ru.nl/en/about-us/organisation/facts-and-figures/performance-indicators/international-rankings",
+    "accessed": "2026-12-18"
+   },
+   {
+    "system": "ARWU",
+    "edition": "2026",
+    "scope": "overall",
+    "position": "151-200 band on shanghairanking.com; the ru.nl table lists 164 for 2026 (column alignment inferred by the page extraction)",
+    "url": "https://www.shanghairanking.com/institution/radboud-university-nijmegen",
+    "accessed": "2026-12-18"
+   },
+   {
+    "system": "ARWU",
+    "edition": "2026 Global Ranking of Academic Subjects",
+    "scope": "Medical Technology / Clinical Medicine",
+    "position": "Medical Technology #24; Clinical Medicine 101-150 (single page summary, verify)",
+    "url": "https://www.shanghairanking.com/institution/radboud-university-nijmegen",
+    "accessed": "2026-12-18"
+   },
+   {
+    "system": "QS",
+    "edition": "2026",
+    "scope": "Medicine / Computer Science",
+    "position": "Pendiente de verificación (topuniversities.com returned HTTP 403)",
+    "url": "https://www.topuniversities.com/institution/radboud-university-nijmegen",
+    "accessed": "2026-12-18"
+   },
+   {
+    "system": "THE",
+    "edition": "2026",
+    "scope": "Computer Science / Clinical and Health",
+    "position": "Pendiente de verificación (timeshighereducation.com page not retrievable)",
+    "url": "https://www.timeshighereducation.com/world-university-rankings/radboud-university-nijmegen",
+    "accessed": "2026-12-18"
+   }
+  ],
+  "innovation_transfer": "Bram van Ginneken founded Thirona (2014, CT lung image analysis software) and Plain Medical (2024, AI to reduce radiologist workload) and holds Thirona stock (PI-CAI declaration of interests); Geert Litjens reports equity in Aiosyn BV (Uysal et al. 2026 competing interests); DIAG tuberculosis software CAD4TB is cited on van Ginneken's profile as the most widely used autonomous AI for medical image interpretation."
+ },
+ "researchers": [
+  {
+   "name": "Henkjan Huisman",
+   "position": "Professor and Research Group Leader, Radboud University Medical Center (DIAG)",
+   "education": "Electrical Engineering, Delft University of Technology; PhD 1998 (profile page)",
+   "specialty": "Radiology AI for prostate and pancreatic imaging; abdominal ultrasound and MRI",
+   "lines": [
+    "Prostate MRI AI and reader studies",
+    "Pancreatic cancer CT AI",
+    "Annotation-efficient and uncertainty-aware detection"
+   ],
+   "projects": [
+    "PI-CAI",
+    "PANCAIM (PI)",
+    "ProCAncer-I",
+    "PROMETHEUS",
+    "HealthyAI (ICAI lab director)"
+   ],
+   "representative_publications": [
+    "10.1016/S1470-2045(24)00220-1",
+    "10.1016/S1470-2045(25)00567-4",
+    "10.1148/ryai.230031",
+    "10.1007/s00330-025-11694-y",
+    "10.1007/s00330-025-11727-6"
+   ],
+   "profile_url": "https://www.diagnijmegen.nl/people/henkjan-huisman/",
+   "orcid": "0000-0001-6753-3221 (printed in the author metadata of Bosma et al. 2023; not on the profile page)",
+   "scholar_url": null,
+   "public_institutional_email": "[email in source]",
+   "supervision": "Profile states he is primary supervisor of 8 PhD students.",
+   "availability_statement": null,
+   "affiliation_evidence": "https://www.diagnijmegen.nl/people/ ; https://doi.org/10.1016/S1470-2045(25)00567-4 (2026, DIAG affiliation)"
+  },
+  {
+   "name": "Geert Litjens",
+   "position": "Professor (Artificial Intelligence for analysis of medical images in radiology and pathology); co-chair Computational Pathology Group",
+   "education": "Biomedical Engineering, Eindhoven University of Technology; PhD on computer-aided detection of prostate cancer at Radboudumc; postdoc at NCT Heidelberg (profile page)",
+   "specialty": "Computational pathology and oncological image analysis (prostate, pancreas, skin)",
+   "lines": [
+    "Computational pathology: Gleason grading and basal cell carcinoma",
+    "Multimodal pancreatic prognosis"
+   ],
+   "projects": [
+    "BIGPICTURE (AI work package, first half)",
+    "AISCAP",
+    "ANTONI",
+    "CHIMERA",
+    "Deep Derma",
+    "PathRad Fusion"
+   ],
+   "representative_publications": [
+    "10.1038/s41591-021-01620-2",
+    "10.1038/s41598-026-65427-2",
+    "10.1007/s00330-025-11694-y",
+    "10.1016/j.media.2023.103063",
+    "10.1016/j.modpat.2024.100563"
+   ],
+   "profile_url": "https://www.diagnijmegen.nl/people/geert-litjens/",
+   "orcid": "0000-0003-1554-1291 (printed in the PANDA paper metadata)",
+   "scholar_url": null,
+   "public_institutional_email": "[email in source]",
+   "supervision": "No supervision statement on the profile page.",
+   "availability_statement": null,
+   "affiliation_evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13833659/ (2026 paper, Radboudumc Computational Pathology Group)"
+  },
+  {
+   "name": "Jeroen van der Laak",
+   "position": "Professor in Computational Pathology; principal investigator, Department of Pathology, Radboudumc; guest professor at CMIV Linkoping",
+   "education": "MSc Computer Science and PhD, Radboud University (profile page)",
+   "specialty": "Deep-learning whole-slide image analysis and imaging biomarkers",
+   "lines": [
+    "Computational pathology"
+   ],
+   "projects": [
+    "BIGPICTURE (coordinator)",
+    "AIRAT",
+    "ALIVE",
+    "ANTONI",
+    "COMMITMENT",
+    "DIAGGRAFT",
+    "PathRad Fusion",
+    "STIC",
+    "UNIC"
+   ],
+   "representative_publications": [
+    "10.1038/s41591-021-01620-2"
+   ],
+   "profile_url": "https://www.diagnijmegen.nl/people/jeroen-van-der-laak/",
+   "orcid": "0000-0001-7982-0754 (printed in the PANDA paper metadata)",
+   "scholar_url": null,
+   "public_institutional_email": "[email in source]",
+   "supervision": "No supervision statement on the profile page.",
+   "availability_statement": null,
+   "affiliation_evidence": "https://www.diagnijmegen.nl/people/ (profile consulted 2026-12-18)"
+  },
+  {
+   "name": "Bram van Ginneken",
+   "position": "Professor; founder of DIAG (set up 2010; full professor 2012)",
+   "education": "Physics, TU Eindhoven and Utrecht University; PhD 2001 at Image Sciences Institute (university not named on the page)",
+   "specialty": "Medical image analysis; chest CT, lung cancer screening; grand-challenge.org",
+   "lines": [
+    "Lung CT and chest imaging AI",
+    "Challenge infrastructure and benchmarking"
+   ],
+   "projects": [
+    "grand-challenge.org",
+    "PI-CAI scientific coordination (co-author)"
+   ],
+   "representative_publications": [
+    "10.1016/S1470-2045(24)00220-1"
+   ],
+   "profile_url": "https://www.diagnijmegen.nl/people/bram-van-ginneken/",
+   "orcid": "0000-0003-2028-8972 (printed on profile)",
+   "scholar_url": null,
+   "public_institutional_email": "[email in source]",
+   "supervision": "No supervision statement on profile page.",
+   "availability_statement": null,
+   "affiliation_evidence": "https://www.diagnijmegen.nl/people/ ; PI-CAI 2024 author affiliation DIAG"
+  }
+ ],
+ "best_fit_supervisor": {
+  "name": "Henkjan Huisman",
+  "rationale": "Senior author of the group's confirmatory AI-vs-radiologist studies (PI-CAI, PANORAMA) with preregistered designs, non-inferiority testing and uncertainty quantification, matching a statistics/data-science doctoral profile; supervises PhD students (8 per profile); current prostate and pancreatic projects (PROMETHEUS, PANCAIM). Alternative for pathology-oriented work: Geert Litjens. No explicit statement of availability found."
+ },
+ "research_lines": [
+  {
+   "title": "AI for prostate cancer detection on MRI (PI-CAI)",
+   "problem": "Detect clinically significant prostate cancer (GGG>=2) on MRI and compare AI with radiologists.",
+   "motivation": "MRI reading suffers from low specificity, inter-reader variability and workload.",
+   "clinical_need": "Fewer unnecessary biopsies and indolent diagnoses; sustainable reading pathways.",
+   "hypothesis": "AI is non-inferior to radiologists using PI-RADS 2.1 and to routine multidisciplinary reads, then superior (prespecified, Saha et al.).",
+   "data_types": "Bi/multiparametric prostate MRI, PSA, age, prostate volume, histopathology with >=3 years follow-up; radiology reports.",
+   "statistical_methods": "Paired non-inferiority testing on AUROC and specificity at matched sensitivity; Wald CIs; Holm correction; permutation tests across restarts.",
+   "ai_architectures": "nnU-Net ensembles; report-guided semisupervised teacher-student; 15-submodel ensembles with uncertainty metrics.",
+   "validation": "Hidden multicentre test cohort (1,000 cases incl. unseen centre), 62-reader MRMC study, external test sets of 300 and 1,612 examinations.",
+   "main_results": "PI-CAI (10.1016/S1470-2045(24)00220-1): AUROC 0.91 vs 0.86 for 62 readers (400-case subset); non-inferiority to routine reads not confirmed (specificity 68.9% vs 69.0% at 96.1% sensitivity, 1,000 cases). RG-SSL (10.1148/ryai.230031): examination AUC 0.86 vs 0.78 at 100 labels (300 external examinations). Workload (10.1007/s00330-025-11727-6): up to 20% fewer scans at 0.10 specificity margin in 1 of 3 centres.",
+   "clinical_applications": "Triage, rule-out and decision support in primary prostate MRI diagnosis (all simulated or retrospective).",
+   "limitations": "Retrospective, one dominant scanner vendor, verification bias, no prospective trial.",
+   "open_questions": "Prospective impact, scanner/centre-specific calibration, longitudinal multimodal models (PROMETHEUS).",
+   "evidence": [
+    "10.1016/S1470-2045(24)00220-1",
+    "10.1148/ryai.230031",
+    "10.1007/s00330-025-11727-6"
+   ]
+  },
+  {
+   "title": "Pancreatic cancer detection and prognosis on CT",
+   "problem": "Detect PDAC on CT and predict survival.",
+   "motivation": "PDAC is diagnosed late and TNM staging is a weak prognostic tool.",
+   "clinical_need": "Earlier detection (including opportunistic CT screening) and better stratification.",
+   "hypothesis": "AI is non-inferior then superior to radiologists for PDAC detection (prespecified in PANORAMA); multimodal models improve prognosis over unimodal and TNM (stated aim).",
+   "data_types": "Portal-venous contrast-enhanced CT, clinical markers (CA19-9, CEA, ECOG, BMI), histopathology and follow-up.",
+   "statistical_methods": "AUROC with CIs, non-inferiority/superiority tests, Kaplan-Meier, log-rank, Cox.",
+   "ai_architectures": "nnU-Net segmentation; EfficientNet-B4 imaging model; neural network clinical model; logistic regression fusion.",
+   "validation": "PANORAMA sequestered 5-centre test cohort of 1,130 patients; prognosis on two external centres (252 and 109 patients).",
+   "main_results": "PANORAMA (10.1016/S1470-2045(25)00567-4, abstract only): AUROC 0.92 (0.90-0.93) on 1,130 patients; 0.92 vs 0.88 for 68 radiologists on 391 patients. Prognosis (10.1007/s00330-025-11694-y): multimodal AUROC 0.637 (development CV), 0.571 and 0.675 on external cohorts.",
+   "clinical_applications": "Opportunistic screening and risk stratification (not yet clinically deployed per sources).",
+   "limitations": "Modest prognostic discrimination; binary survival labelling; retrospective.",
+   "open_questions": "False-positive rates below 1 in 1,000 for opportunistic screening (DIAG vacancy), time-to-event modelling.",
+   "evidence": [
+    "10.1016/S1470-2045(25)00567-4",
+    "10.1007/s00330-025-11694-y"
+   ]
+  },
+  {
+   "title": "Computational pathology of prostate biopsies (Gleason grading)",
+   "problem": "Grade prostate biopsies with AI at slide, biopsy and patient level.",
+   "motivation": "Gleason grading suffers inter-observer variability and patient-level reporting is not validated for AI.",
+   "clinical_need": "Pathologist workload reduction and consistent grade-group reporting.",
+   "hypothesis": "Biopsy-level training and slide packing give better patient-level grading than voting of section-level predictions (stated in Uysal et al.).",
+   "data_types": "H&E biopsy WSIs, pathology reports, consensus uropathologist grades.",
+   "statistical_methods": "Quadratically weighted kappa, sensitivity/specificity, entropy-based heterogeneity stratification.",
+   "ai_architectures": "Weakly supervised patch CNN ensembles (PANDA), H-ViT, segmentation with rule-based aggregation.",
+   "validation": "PANDA blinded internal and two external sets (3,500 cases); consecutive 106-patient cohort (2022).",
+   "main_results": "PANDA (10.1038/s41591-021-01620-2): QWK 0.862 (US) and 0.868 (EU) external. Uysal (10.1038/s41598-026-65427-2): biopsy-level model QWK 0.87 (biopsy) and 0.79 (patient).",
+   "clinical_applications": "AI-assisted grading as a digital colleague; prescreening of benign biopsies.",
+   "limitations": "Retrospective; reference standards vary; small patient-level cohort.",
+   "open_questions": "Prospective trials and outcome linkage; 3D pathology.",
+   "evidence": [
+    "10.1038/s41591-021-01620-2",
+    "10.1038/s41598-026-65427-2"
+   ]
+  },
+  {
+   "title": "Basal cell carcinoma and other pathology weak supervision (candidate evidence only)",
+   "problem": "Detect and subtype BCC in whole-slide histopathology with weak supervision.",
+   "motivation": "Slide-level labels are cheap while pixel-level annotation is not.",
+   "clinical_need": "Dermatopathology workload reduction.",
+   "hypothesis": null,
+   "data_types": "H&E WSIs",
+   "statistical_methods": "Pendiente de verificación",
+   "ai_architectures": "CLAM and StreamingCLAM",
+   "validation": "Internal and external test sets (abstract level)",
+   "main_results": "10.1016/j.media.2023.103063 (abstract only from PubMed record in candidate evidence): AUC 0.994 (CLAM) and 0.997 (StreamingCLAM) internal, 0.983 and 0.993 external. Full text not read (publisher page returned HTTP 403).",
+   "clinical_applications": "Skin cancer slide triage (not evidenced further).",
+   "limitations": "Pendiente de verificación",
+   "open_questions": "Pendiente de verificación",
+   "evidence": [
+    "10.1016/j.media.2023.103063"
+   ]
+  }
+ ],
+ "evolution": [
+  {
+   "period": "2022",
+   "description": "Large-scale blinded external validation of prostate Gleason grading AI through the PANDA challenge, with a 10,616-biopsy public dataset.",
+   "evidence": [
+    "10.1038/s41591-021-01620-2"
+   ]
+  },
+  {
+   "period": "2023",
+   "description": "Move to annotation-efficient training for prostate MRI by exploiting radiology reports (RG-SSL) using 7,756 development examinations.",
+   "evidence": [
+    "10.1148/ryai.230031"
+   ]
+  },
+  {
+   "period": "2024",
+   "description": "From algorithm benchmarking to confirmatory AI-vs-radiologist evidence (PI-CAI, 62 readers, 1,000-case hidden test).",
+   "evidence": [
+    "10.1016/S1470-2045(24)00220-1"
+   ]
+  },
+  {
+   "period": "2025",
+   "description": "From detection to workflow and prognosis: uncertainty-based rule-out workload simulation in prostate MRI and multimodal prognosis in PDAC (PANCAIM).",
+   "evidence": [
+    "10.1007/s00330-025-11727-6",
+    "10.1007/s00330-025-11694-y"
+   ]
+  },
+  {
+   "period": "2025-2026",
+   "description": "Extension of the PI-CAI design to pancreatic cancer (PANORAMA, 68 readers) and, in pathology, from slide-level to patient-level grading; DIAG vacancies and the PROMETHEUS PhD describe multimodal and agentic prostate AI as the next step (project start 2026-10).",
+   "evidence": [
+    "10.1016/S1470-2045(25)00567-4",
+    "10.1038/s41598-026-65427-2",
+    "https://www.diagnijmegen.nl/vacancies/prometheus/"
+   ]
+  }
+ ],
+ "publications": [
+  {
+   "doi": "10.1016/S1470-2045(24)00220-1",
+   "pmid": "38876123",
+   "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11587881/",
+   "title": "Artificial intelligence and radiologists in prostate cancer detection on MRI (PI-CAI): an international, paired, non-inferiority, confirmatory study",
+   "authors_main": "Anindo Saha*, Joeran S Bosma*, Jasper J Twilt*, Bram van Ginneken, ..., Maarten de Rooij, Henkjan Huisman (*joint first authors; PI-CAI consortium)",
+   "year": 2024,
+   "venue": "The Lancet Oncology",
+   "peer_reviewed": true,
+   "type": "original",
+   "access_level": "full_text",
+   "group_link": "First author Anindo Saha (joint with J.S. Bosma and J.J. Twilt), Diagnostic Image Analysis Group, Radboud University Medical Center; last named author Henkjan Huisman and co-author Bram van Ginneken (DIAG, Radboudumc) as printed in the PMC author manuscript; corresponding author A. Saha (DIAG). Text read from the NIH author manuscript (PMC11587881), not the publisher version.",
+   "objective": "To compare an ensemble AI system (top five challenge algorithms retrained centrally) against 62 radiologists using PI-RADS 2.1 and against historical multidisciplinary routine readings for detecting Gleason grade group >=2 (clinically significant) prostate cancer on MRI, with prespecified non-inferiority (margin 0.05) then superiority hypotheses.",
+   "clinical_problem": "MRI-based prostate cancer diagnosis suffers from low specificity, inter-reader variability and rising radiologist workload; evidence on stand-alone AI efficacy at scale is limited.",
+   "design": "International, paired, non-inferiority, confirmatory diagnostic accuracy study; retrospective multicentre cohort plus a multireader multicase (MRMC) reader study; public challenge (grand-challenge.org); preregistered ClinicalTrials.gov NCT05489341.",
+   "population_dataset": "10,207 MRI examinations (9,129 patients) from four European tertiary centres (Radboudumc, Ziekenhuisgroep Twente, Prostaat Centrum Noord-Nederland, St Olav's Hospital Trondheim), 1 Jan 2012-31 Dec 2021; 9,207 cases from three centres (11 sites, Netherlands) for training/tuning, 1,000 cases from four centres (12 sites, Netherlands and Norway) for testing, including 197 cases from an unseen external centre; public annotated subset of 1,500 cases.",
+   "sample_size": {
+    "patients": 9129,
+    "images": null,
+    "lesions": null,
+    "samples": "10,207 MRI examinations total; 1,000 testing examinations; 400 testing examinations in reader study; 2,440 examinations with histologically confirmed GGG>=2 cancer",
+    "wsis": null,
+    "patches": null,
+    "other": "62 radiologists (45 centres, 20 countries); 839 individuals opted in, 293 algorithms submitted, top five ensembled"
+   },
+   "modality": "Bi- and multiparametric MRI (1.5T/3T; Siemens and Philips; 93.4% from one manufacturer)",
+   "cancer": "Prostate cancer (clinically significant, Gleason grade group >=2)",
+   "task": "Case-level detection/diagnosis and lesion localisation of csPCa; comparison with radiologists",
+   "preprocessing": "AI models used biparametric MRI (T2W, DWI/ADC) plus metadata (age, PSA, prostate volume, scanner); radiologists read multiparametric MRI (details in appendix, not read).",
+   "statistical_methods": "Prespecified statistical analysis plan reviewed by an independent biostatistician; AUROC difference (reader-study comparison) and specificity difference at matched sensitivity (comparison with routine reads); two-sided 95% Wald CIs; non-inferiority margin 0.05 then superiority; Holm correction for multiplicity in hierarchical order; post-hoc review of concordant false positives/negatives.",
+   "ai_architectures": "Deep learning models (details in appendix, not read); five top challenge models independently retrained and ensembled with equal weights.",
+   "training_strategy": "Retraining on 9,107 cases (7,607 sequestered + 1,500 public); each submitted model could be evaluated on a held-out tuning cohort of 100 cases; final single submission on a hidden 1,000-case test cohort.",
+   "validation_strategy": "Hidden testing cohort of 1,000 cases from four centres (197 from an unseen centre); reference standard = histopathology plus >=3 years (median 5, IQR 4-6) follow-up for negatives; 400-case subset read by 62 radiologists in a split-plot design.",
+   "metrics": [
+    "AUROC",
+    "sensitivity",
+    "specificity",
+    "PPV",
+    "NPV",
+    "false positives",
+    "Gleason grade group 1 detections"
+   ],
+   "quantitative_results": "Reader-study subset (400 cases): AI AUROC 0.91 (95% CI 0.87-0.94) vs pool of 62 radiologists 0.86 (0.83-0.89); lower bound of Wald CI for difference 0.02; superiority p<0.0001. At mean PI-RADS>=3 operating point of readers: AI detected 6.8% (9 of 133) more GGG>=2 cancers at same specificity 57.7% (95% CI 51.6-63.3); 50.4% (57 of 113) fewer false positives and 20.0% (8 of 40) fewer GGG1 detections at same sensitivity 89.4% (85.3-92.9); PPV 53.2% vs 68.0%, NPV 90.2% vs 93.8%. Full 1,000-case test cohort vs routine multidisciplinary reads: AI AUROC 0.93 (0.91-0.94); specificity 68.9% (65.3-72.4) vs 69.0% (65.5-72.5) at sensitivity 96.1% (94.0-98.2); non-inferiority NOT confirmed under the prespecified criterion although the lower bound of the specificity difference was -0.04 (margin -0.05).",
+   "comparison_with_clinicians": "AI superior to the pool of 62 readers (AUROC 0.91 vs 0.86, 400-case subset); not shown non-inferior to historical routine multidisciplinary readings (1,000 cases) with access to history and peer consultation. Post hoc: 14 of 400 cases (3.5%) were false positives for all readers in a block and the AI.",
+   "conclusions": "AI system was superior to radiologists using PI-RADS 2.1 on average and comparable to standard of care; potential supportive tool in primary diagnostic setting; prospective validation needed.",
+   "limitations_stated": "Retrospective curation mixing consecutive and convenience samples; online controlled reading environment for readers; biopsy planning guided by original (not study) readings; differential verification bias; no ethnicity data and 93.4% of examinations from one MRI manufacturer.",
+   "limitations_appraisal": "Reader-study comparison used readers without clinical history while routine readers had it, so the two comparators are not equivalent. Non-inferiority criterion as described required a positive point estimate of the difference in addition to the CI bound, which led to a 'not confirmed' conclusion at -0.1% specificity difference; interpret as 'comparable' rather than a failure. Single-manufacturer dominance limits scanner generalisability. Only 197 of 1,000 test cases come from an unseen centre, so external generalisation evidence is partial. Selection of biopsies by index radiology readings can inflate radiologist performance (verification bias). Appendix (architectures, power analysis) not read.",
+   "contribution": "Largest comparison to date of stand-alone AI against dozens of radiologists for csPCa on MRI, with a prespecified confirmatory design and an open benchmark.",
+   "code_availability": "Complete analysis codebase and the trained AI system reported as accessible via https://pi-cai.grand-challenge.org/ (Data sharing statement; exact repositories not enumerated in the text read).",
+   "data_availability": "De-identified annotated subset of 1,500 training cases public; full 10,207-examination dataset access routes described on https://pi-cai.grand-challenge.org/ (conditions not read in detail).",
+   "relevance_to_profile": "Exemplar of a preregistered confirmatory diagnostic-accuracy design (paired non-inferiority, MRMC, Holm correction, Wald CIs on AUROC differences); direct material for statistical work on reader-study methodology and verification bias.",
+   "possible_extensions": "Prospective impact study; paired AI-plus-radiologist reading configurations (authors' suggestion); multimodal models using longitudinal PSA/history; calibration and decision-curve analysis; handling differential verification with partial-verification estimators.",
+   "rigor": {
+    "patient_level_split": "Not explicitly reported in the main text; development and test cohorts are separate (one test centre unseen); 9,129 patients vs 10,207 examinations implies repeat examinations per patient, patient-level separation not confirmed in main text.",
+    "leakage_assessment": "Hidden test cohort evaluated remotely in an offline, fully masked setting; developers had access only to a 100-case tuning cohort.",
+    "nested_cv": "n/a (hold-out test; no cross-validation reported in main text)",
+    "external_validation": "Yes: 1,000-case test cohort from four centres incl. 197 cases from an unseen external centre; reader study on 400 of these.",
+    "temporal_validation": "Data span 2012-2021; temporal split not reported.",
+    "geographic_validation": "Netherlands and Norway test sites; readers from 20 countries.",
+    "prospective": "No (retrospective); prospective validation explicitly called for.",
+    "confidence_intervals": "Yes: 95% CIs (Wald for differences).",
+    "bootstrap": "No reportado en la publicación consultada (main text); possibly in appendix, not read.",
+    "significance_testing": "Yes: prespecified hypotheses, Holm correction, superiority p<0.0001; non-inferiority margin 0.05.",
+    "calibration": "Not reported in main text.",
+    "decision_curve": "Not reported.",
+    "class_imbalance": "2,440 of 10,207 examinations csPCa-positive (23.9%); estimated 33% prevalence in 400-case reader subset (as stated in Discussion).",
+    "interobserver_variability": "62 readers pooled; individual reader variability handled by MRMC design; details in appendix.",
+    "spectrum_bias_risk": "moderate: tertiary European centres, mix of consecutive and convenience samples, suspected-PCa population only.",
+    "selection_bias_risk": "moderate: differential verification, biopsy guided by original reads, 93.4% single manufacturer.",
+    "reproducibility": "High: open challenge, public 1,500-case set, code and trained system stated as shared.",
+    "clinical_utility": "Level 2b evidence per authors; no clinical-outcome or workflow trial.",
+    "reporting_guideline": "BIAS, STARD-AI and STROBE (cited by authors); preregistered NCT05489341"
+   },
+   "access_note": "Full text read from the NIH author manuscript (PMC11587881), not the publisher version."
+  },
+  {
+   "doi": "10.1016/S1470-2045(25)00567-4",
+   "pmid": "41275871",
+   "full_text_url": null,
+   "title": "Artificial intelligence and radiologists in pancreatic cancer detection using standard of care CT scans (PANORAMA): an international, paired, non-inferiority, confirmatory, observational study",
+   "authors_main": "Natalia Alves, Megan Schuurmans, Dawid Rutkowski, Anindo Saha, ..., John J Hermans, Henkjan Huisman; PANORAMA consortium",
+   "year": 2026,
+   "venue": "The Lancet Oncology (2026 Jan; 27(1):116-124; online Nov 2025)",
+   "peer_reviewed": true,
+   "type": "original",
+   "access_level": "abstract_only",
+   "group_link": "First author Natalia Alves, Diagnostic Image Analysis Group, Radboudumc (corresponding author per PubMed record); Megan Schuurmans and Anindo Saha (DIAG); last named author Henkjan Huisman (DIAG) before the PANORAMA consortium collective name. Affiliations from the PubMed record.",
+   "objective": "Establish an open-source benchmark and compare AI systems for PDAC detection on CT with radiologists at scale (primary endpoint: mean AUROC of AI vs radiologists).",
+   "clinical_problem": "PDAC has the worst prognosis among major cancers because of late diagnosis on contrast-enhanced CT.",
+   "design": "International, paired, non-inferiority (margin 0.05) then superiority, confirmatory observational study with multireader multicase reader study; registered on Zenodo (10.5281/zenodo.10599559).",
+   "population_dataset": "3,440 included patients (Jan 2004-Dec 2023): 2,310 patients from four tertiary centres (Netherlands, USA) for training (n=2,224) and tuning (n=86); sequestered test cohort of 1,130 patients from five tertiary centres (Netherlands, Sweden, Norway); reader study on 391 of the test patients.",
+   "sample_size": {
+    "patients": 3440,
+    "images": null,
+    "lesions": null,
+    "samples": "1,103 (32%) PDAC-positive overall; test cohort 1,130 patients (406 PDAC); reader subset 391 patients (144 PDAC)",
+    "wsis": null,
+    "patches": null,
+    "other": "68 radiologists (40 centres, 12 countries)"
+   },
+   "modality": "Contrast-enhanced CT (standard of care)",
+   "cancer": "Pancreatic ductal adenocarcinoma",
+   "task": "Patient-level PDAC detection",
+   "preprocessing": "No reportado en el resumen (texto completo no consultado)",
+   "statistical_methods": "Prespecified non-inferiority then superiority testing of AUROC (abstract); further methods No reportado en el resumen (texto completo no consultado)",
+   "ai_architectures": "No reportado en el resumen (texto completo no consultado)",
+   "training_strategy": "Training n=2,224 and tuning n=86 (abstract); details No reportado en el resumen (texto completo no consultado)",
+   "validation_strategy": "Sequestered external test cohort (1,130 patients, five centres in the Netherlands, Sweden and Norway); reference standard histopathology plus >=3 years clinical follow-up.",
+   "metrics": [
+    "AUROC"
+   ],
+   "quantitative_results": "Test cohort (1,130 patients, 406 PDAC): AI AUROC 0.92 (95% CI 0.90-0.93). Reader-study subset (391 patients, 144 PDAC): AI AUROC 0.92 (0.89-0.94) vs 68 radiologists 0.88 (0.85-0.91); non-inferior (p<0.0001) and superior (p=0.001).",
+   "comparison_with_clinicians": "AI AUROC 0.92 vs pooled 68 radiologists 0.88 on 391 patients (abstract).",
+   "conclusions": "AI demonstrated substantially improved PDAC detection on routine CT compared with radiologists on average, showing potential to detect cancer earlier.",
+   "limitations_stated": "No reportado en el resumen (texto completo no consultado)",
+   "limitations_appraisal": "Abstract-only appraisal: retrospective data, tertiary centres only, enrichment (32% PDAC prevalence) far above screening prevalence, so AUROC does not translate to positive predictive value in opportunistic screening; the DIAG vacancy for opportunistic pancreatic screening itself stresses false-positive rates below 1 in 1,000, a regime this paper does not address.",
+   "contribution": "Open benchmark and first large paired AI-vs-radiologist confirmatory study for PDAC detection on CT.",
+   "code_availability": "No reportado en el resumen (texto completo no consultado)",
+   "data_availability": "Training cohort described by DIAG as 2,238 cases for training and over 1,000 for tuning/testing (DIAG vacancy page); access terms No reportado en el resumen (texto completo no consultado)",
+   "relevance_to_profile": "Same design template as PI-CAI applied to a low-prevalence, high-lethality cancer; relevant for prevalence-adjusted metrics and screening-regime statistics.",
+   "possible_extensions": "Prevalence-adjusted PPV/false-positive-rate analysis; opportunistic screening on >100,000 CT scans (planned per DIAG vacancy); multimodal integration with clinical markers.",
+   "rigor": {
+    "patient_level_split": "No reportado en el resumen (texto completo no consultado)",
+    "leakage_assessment": "No reportado en el resumen (texto completo no consultado)",
+    "nested_cv": "No reportado en el resumen (texto completo no consultado)",
+    "external_validation": "Yes per abstract: sequestered cohort from five tertiary centres (Netherlands, Sweden, Norway).",
+    "temporal_validation": "No reportado en el resumen (texto completo no consultado)",
+    "geographic_validation": "Test centres in three European countries; training centres in the Netherlands and USA (abstract).",
+    "prospective": "No: retrospective observational (abstract).",
+    "confidence_intervals": "Yes (95% CIs in abstract).",
+    "bootstrap": "No reportado en el resumen (texto completo no consultado)",
+    "significance_testing": "Yes: prespecified non-inferiority (margin 0.05) and superiority, p values in abstract.",
+    "calibration": "No reportado en el resumen (texto completo no consultado)",
+    "decision_curve": "No reportado en el resumen (texto completo no consultado)",
+    "class_imbalance": "No reportado en el resumen (texto completo no consultado)",
+    "interobserver_variability": "No reportado en el resumen (texto completo no consultado)",
+    "spectrum_bias_risk": "high for screening transfer: 32% PDAC prevalence overall in a tertiary-centre case-control-like mix (appraisal from abstract numbers)",
+    "selection_bias_risk": "No reportado en el resumen (texto completo no consultado)",
+    "reproducibility": "No reportado en el resumen (texto completo no consultado)",
+    "clinical_utility": "Not assessed beyond diagnostic accuracy (abstract)",
+    "reporting_guideline": "No reportado en el resumen (texto completo no consultado)"
+   }
+  },
+  {
+   "doi": "10.1148/ryai.230031",
+   "pmid": "37795142",
+   "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10546362/",
+   "title": "Semisupervised Learning with Report-guided Pseudo Labels for Deep Learning-based Prostate Cancer Detection Using Biparametric MRI",
+   "authors_main": "Joeran S Bosma, Anindo Saha, M Hosseinzadeh, I Slootweg, Maarten de Rooij, Henkjan Huisman",
+   "year": 2023,
+   "venue": "Radiology: Artificial Intelligence",
+   "peer_reviewed": true,
+   "type": "original",
+   "access_level": "full_text",
+   "group_link": "First author J.S. Bosma and last author Henkjan Huisman (Diagnostic Image Analysis Group, Radboudumc); funding Health~Holland LSHM20103, ProCAncer-I (952159), PANCAIM (101016851), Siemens Healthineers. Author list order as in the PubMed record; per-author affiliations not printed in the PMC XML read.",
+   "objective": "Develop report-guided semisupervised learning (RG-SSL), in which the number of clinically significant lesions parsed from radiology reports constrains pseudo-label generation, to reduce manual annotation for csPCa detection on biparametric MRI.",
+   "clinical_problem": "Voxel-level lesion annotation is costly (about 4 minutes per lesion) so prostate MRI detection models are trained on much fewer examinations than other AI domains.",
+   "design": "Retrospective method-development study with external test set; models compared at annotation budgets of 100, 300, 1,000 and 3,050 labelled examinations.",
+   "population_dataset": "Development set: 7,756 examinations (6,380 patients) from 9,275 consecutive examinations at Radboudumc, Jan 2014-Dec 2020; 3,050 manually labelled (Jan 2016-Aug 2018, 1,315 PI-RADS>=4 lesions delineated). External test: 300 examinations (300 patients) from Ziekenhuisgroep Twente, Mar 2015-Jan 2017, all with histopathologic reference (GGG>=2 from prostatectomy in 61 patients [20.3%] or MRI-guided biopsy, upgraded by systematic biopsy).",
+   "sample_size": {
+    "patients": 6680,
+    "images": null,
+    "lesions": 1315,
+    "samples": "7,756 development + 300 test examinations",
+    "wsis": null,
+    "patches": null,
+    "other": "patients = 6,380 development + 300 external test; 1,315 manually delineated PI-RADS>=4 lesions in labelled subset"
+   },
+   "modality": "Biparametric MRI (axial T2W, calculated high-b-value DWI >=1400, ADC)",
+   "cancer": "Prostate cancer (GGG>=2)",
+   "task": "Voxel-level detection/segmentation of csPCa lesions and case-level risk stratification",
+   "preprocessing": "Rule-based NLP extraction of the number of PI-RADS>=4 lesions from reports (correct for 3,024 of 3,044 reports, 99.3%); exams without extractable PI-RADS excluded (6 of 3,050 labelled; 121 of 4,706 unlabelled).",
+   "statistical_methods": "ROC (AUC) for examination-level, FROC partial AUC for lesion-level (0-1 false positives per examination); permutation test with 1,000,000 iterations for model-group comparisons; bootstrap with 1,000,000 iterations for 95% CIs of radiologist performance; significance 0.05.",
+   "ai_architectures": "nnU-Net (self-configuring segmentation framework); teacher-student pseudo-labelling ensembles (15 models: 3 restarts x 5 folds); comparators uncertainty-aware mean teacher and cross pseudo supervision.",
+   "training_strategy": "Teacher trained on labelled subset, report-count-constrained pseudo labels for unlabelled examinations (keep top n_sig lesion candidates), student trained on both; optional second iteration; five-fold patient-level cross-validation.",
+   "validation_strategy": "Held-out external test set of 300 examinations from a different hospital; internal pseudo-label quality on labelled development set by five-fold CV.",
+   "metrics": [
+    "AUC",
+    "partial AUC (FROC 0-1 FP/exam)",
+    "lesion sensitivity at 1 FP/exam",
+    "Dice similarity coefficient",
+    "annotation burden reduction factor"
+   ],
+   "quantitative_results": "External test (300 examinations), 100 manual annotations: examination AUC RG-SSL 0.86 +/- 0.01 (SD) vs SL 0.78 +/- 0.03 vs best SSL 0.81 +/- 0.02; lesion partial AUC 0.62 +/- 0.02 vs 0.44 +/- 0.04 vs 0.48 +/- 0.09; lesion sensitivity at 1 FP/exam 67.1% +/- 2.6 vs 48.9% +/- 5.0 (P<.001). SL with 3,050 labelled examinations was matched by RG-SSL with 169 (14x fewer, examination-level) and 431 (6x fewer, lesion-level) manual annotations.",
+   "comparison_with_clinicians": "No reportado (radiologist performance bootstrap CIs reported as reference but no direct reader comparison in text consulted).",
+   "conclusions": "RG-SSL outperformed other SSL and approached SL performance at very low annotation budgets, with wide applicability to detection tasks with countable lesions.",
+   "limitations_stated": "Risk of reinforcing incorrect model predictions in pseudo labels; rule-based report parsing needs adapting to other report structures/languages; training labels are PI-RADS>=4 radiological estimates containing false positives/negatives; excluding PI-RADS 3 may bias models, subset analysis needed before deployment.",
+   "limitations_appraisal": "Single external test set of 300 patients, single reference-standard design with verification by radiology-guided biopsy; ensembles run per budget with variance across restarts, so SDs reflect training stochasticity not patient sampling uncertainty (no patient-level CIs for the AI models); development and test sets mostly Siemens at one centre; no reader comparison.",
+   "contribution": "Annotation-efficient semisupervised method exploiting routine reports; underpins the data pipeline of later DIAG prostate AI (PI-CAI baseline, workload simulation).",
+   "code_availability": "Public: https://fastmri.eu/research/bosma22a (as stated by authors); algorithm on grand-challenge.org.",
+   "data_availability": "Test and development datasets not stated as public in the text consulted.",
+   "relevance_to_profile": "Combines weak supervision with explicit statistical comparison of training regimes (permutation tests over restarts), a template for evaluating label-efficient learning.",
+   "possible_extensions": "Handling noisy report-derived labels with probabilistic models; PI-RADS 3 handling; extension to other cancers and languages with LLM-based report parsing.",
+   "rigor": {
+    "patient_level_split": "yes: five-fold CV splits randomly generated at patient level; test set is a separate hospital.",
+    "leakage_assessment": "External centre test data not used in training; earlier overlap of datasets with prior DIAG papers disclosed.",
+    "nested_cv": "Not nested; fivefold CV with restarts for training, separate external test.",
+    "external_validation": "Yes: 300 examinations from Ziekenhuisgroep Twente.",
+    "temporal_validation": "Test period 2015-2017 overlaps development years; no temporal split.",
+    "geographic_validation": "Different Dutch hospital only.",
+    "prospective": "No (retrospective).",
+    "confidence_intervals": "Bootstrap 95% CIs for radiologist metrics; model results as mean +/- SD across training runs.",
+    "bootstrap": "Yes (1,000,000 iterations) for radiologist CIs.",
+    "significance_testing": "Yes: permutation tests (1,000,000 iterations), threshold 0.05.",
+    "calibration": "Not reported.",
+    "decision_curve": "Not reported.",
+    "class_imbalance": "Handled implicitly via nnU-Net; case-level positive prevalence in test set not extracted here.",
+    "interobserver_variability": "Annotation error rate similar between NLP (0.7%) and annotators; formal interrater study not reported.",
+    "spectrum_bias_risk": "moderate: biopsied consecutive clinical patients but PI-RADS<3 not biopsied (considered negative).",
+    "selection_bias_risk": "moderate: reference standard verification guided by MRI findings (partial verification).",
+    "reproducibility": "High: code public, algorithm shared; datasets not shown as public.",
+    "clinical_utility": "Not assessed (method paper).",
+    "reporting_guideline": "none cited in text read"
+   }
+  },
+  {
+   "doi": "10.1007/s00330-025-11694-y",
+   "pmid": "40410330",
+   "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12634761/",
+   "title": "End-to-end prognostication in pancreatic cancer by multimodal deep learning: a retrospective, multicenter study",
+   "authors_main": "Megan Schuurmans, Anindo Saha, Natalia Alves, ..., Henkjan Huisman, Geert Litjens",
+   "year": 2025,
+   "venue": "European Radiology",
+   "peer_reviewed": true,
+   "type": "original",
+   "access_level": "full_text",
+   "group_link": "First author Megan Schuurmans and last author Geert Litjens (Diagnostic Image Analysis Group, Radboudumc, Nijmegen); co-authors A. Saha, H. Huisman (DIAG); funded by PANCAIM (H2020 101016851).",
+   "objective": "Predict short- vs long-term overall survival (threshold 230 days) in PDAC from baseline contrast-enhanced CT and clinical variables, comparing unimodal and multimodal models with TNM staging.",
+   "clinical_problem": "TNM staging has poor prognostic accuracy in PDAC (reported c-index 0.57-0.611); better stratification is needed to guide treatment.",
+   "design": "Retrospective multicentre prognostic study.",
+   "population_dataset": "862 PDAC patients: Radboudumc development 401 and internal validation 100 (2004-2021); UMC Groningen external 252 (2009-2023); CNIO Madrid external 109 (2009-2014).",
+   "sample_size": {
+    "patients": 862,
+    "images": null,
+    "lesions": null,
+    "samples": null,
+    "wsis": null,
+    "patches": null,
+    "other": "Short/long survivors: 98/303 (dev), 23/77 (internal val), 64/188 (Groningen), 46/63 (Madrid); 974 patients selected at centres 1-2, 753 after exclusion + 109 at centre 3"
+   },
+   "modality": "Portal-venous contrast-enhanced CT plus clinical variables (age, CA19-9, CEA, BMI, weight loss, ECOG)",
+   "cancer": "Pancreatic ductal adenocarcinoma",
+   "task": "Binary survival-class prediction (short <230 days vs long >=230 days)",
+   "preprocessing": "nnU-Net-based pancreas/duct/tumour segmentation, manually corrected; masked CT resampled to 96x192x300 at 1 mm isotropic; HU clipped to [-1000,300] and min-max normalised; clinical variables min-max normalised, CA19-9/CEA clipped at 95th percentile, median imputation from training set.",
+   "statistical_methods": "AUROC with 95% CIs (scikit-learn); Kaplan-Meier, log-rank and Cox models (lifelines) for TNM stages; survival threshold = median survival (230 days) of non-resected development patients.",
+   "ai_architectures": "Clinical: two-layer neural network; imaging: EfficientNet-B4 (MONAI) on masked CT; multimodal: logistic regression stacking the two unimodal risk scores.",
+   "training_strategy": "Five-fold cross-validation on the development set (clinical 200 epochs, imaging 500 epochs); binary cross-entropy.",
+   "validation_strategy": "Internal validation (100 patients, Radboudumc) and two external cohorts (Groningen, Madrid).",
+   "metrics": [
+    "AUROC",
+    "Kaplan-Meier curves",
+    "log-rank p"
+   ],
+   "quantitative_results": "Development cohort 5-fold CV mean AUROC: clinical 0.578 (95% CI 0.312-0.845), imaging 0.575 (0.478-0.673), multimodal 0.637 (0.500-0.774) (the abstract labels 0.637 as internal validation). External AUROC: Groningen clinical 0.554 (0.455-0.653), imaging 0.536 (0.452-0.620), multimodal 0.571 (0.453-0.689); Madrid clinical 0.638 (0.430-0.846), imaging 0.550 (0.485-0.615), multimodal 0.675 (0.593-0.757). TNM log-rank p-values per centre heterogeneous (e.g. internal validation stage IB-IV vs IA all p>0.26).",
+   "comparison_with_clinicians": "No reportado (comparison against TNM staging, not clinicians).",
+   "conclusions": "Open-source multimodal model gives improved stratification vs unimodal models and TNM staging, though ROC discrimination remains modest relative to other cancers.",
+   "limitations_stated": "Retrospective mix of consecutive and convenience samples; wide time span with varying protocols and staging systems; patients not stratified by treatment.",
+   "limitations_appraisal": "AUROCs of 0.54-0.68 with CIs spanning 0.5 in several cohorts are weak; the 'improved over TNM' claim rests on Kaplan-Meier visuals rather than a formal c-index comparison; the clinical model CI 0.312-0.845 reflects tiny validation folds; 70-90% of ECOG values missing; censoring (up to 34.7% in development) is converted to a binary label at 230 days, which discards time-to-event information and may mislabel censored patients; text notes seven clinical parameters but lists six; no calibration; treatment heterogeneity (resection 30-58%) confounds prognosis.",
+   "contribution": "First open-source multimodal CT + clinical PDAC prognostic baseline across three centres; defines honest low-performance reference for the field.",
+   "code_availability": "https://github.com/meganschuurmans/mosp (models stated as public).",
+   "data_availability": "Not stated as public in text read.",
+   "relevance_to_profile": "Prime case for survival-analysis statistics: censoring handled by dichotomisation, missing-data imputation, small validation folds and TNM comparison are all improvable with time-to-event methods (Cox/discrete-time deep survival, c-index/IBS, calibration).",
+   "possible_extensions": "Replace binary label with deep survival models and time-dependent AUC; proper missing-data handling; add histopathology and genomics (authors' suggestion); treatment-stratified analysis.",
+   "rigor": {
+    "patient_level_split": "Not explicitly stated; separate internal validation patients (100) from the same centre not used in development, plus two other centres.",
+    "leakage_assessment": "Median imputation computed from training set only per fold; threshold from development non-resected patients.",
+    "nested_cv": "No; five-fold CV on development set, with separate validation cohorts.",
+    "external_validation": "Yes: Groningen (252) and Madrid (109).",
+    "temporal_validation": "Not reported; cohorts span 2004-2023.",
+    "geographic_validation": "Yes: Netherlands and Spain.",
+    "prospective": "No (retrospective).",
+    "confidence_intervals": "Yes: 95% CIs for AUROC.",
+    "bootstrap": "No reportado en la publicación consultada",
+    "significance_testing": "Log-rank p-values for TNM stage comparisons; no formal test of AI vs TNM.",
+    "calibration": "Not reported.",
+    "decision_curve": "Not reported.",
+    "class_imbalance": "Short-survivors 23-42% across cohorts; no specific rebalancing described.",
+    "interobserver_variability": "Segmentations corrected by trained students supervised by a radiologist (23 years); interrater not reported.",
+    "spectrum_bias_risk": "moderate: all-stage PDAC with mixed treatments",
+    "selection_bias_risk": "moderate-high: exclusions (974 to 753 patients at centres 1-2), convenience samples, missing clinical data up to 90% for ECOG.",
+    "reproducibility": "Good: code and models public.",
+    "clinical_utility": "Not demonstrated; discrimination modest.",
+    "reporting_guideline": "none cited in text read (European Radiology checklist elements only)"
+   }
+  },
+  {
+   "doi": "10.1007/s00330-025-11727-6",
+   "pmid": "40481873",
+   "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12634809/",
+   "title": "Simulating workload reduction with an AI-based prostate cancer detection pathway using a prediction uncertainty metric",
+   "authors_main": "S J Fransen, J S Bosma, ... van Lohuizen, ..., D Yakar, H Huisman",
+   "year": 2025,
+   "venue": "European Radiology",
+   "peer_reviewed": true,
+   "type": "original",
+   "access_level": "full_text",
+   "group_link": "Last author Henkjan Huisman and second author Joeran S Bosma carry the affiliation 'Radboud University Medical Center, Diagnostic Image Analysis Group'; first author S.J. Fransen is affiliated with the Department of Radiology, UMC Groningen (not DIAG), so group leadership is as senior author. Funded by Health~Holland LSHM20103 and Siemens Healthineers.",
+   "objective": "Compare two ensemble-uncertainty metrics (meanUQ, varUQ) for ruling out confident AI prostate MRI predictions and simulate radiologist workload reduction.",
+   "clinical_problem": "Rising prostate MRI volume burdens radiologists; AI decision support does not reduce the number of cases to read.",
+   "design": "Retrospective multicentre simulation study on external data.",
+   "population_dataset": "1,612 patient visits (MRI exams) from UMC Groningen (A: 689 visits/625 patients), Martini Ziekenhuis (B: 723 visits/571 patients), St Olav's Trondheim (C: 200 visits/200 patients), 2014-2021; csPCa = GGG>=2; PI-RADS 1-2 considered negative without biopsy.",
+   "sample_size": {
+    "patients": 1396,
+    "images": null,
+    "lesions": null,
+    "samples": "1,612 MRI examinations (patient visits)",
+    "wsis": null,
+    "patches": null,
+    "other": "625+571+200 = 1,396 unique patients across three centres (some patients contribute several visits); AI trained on 7,756 Radboudumc exams"
+   },
+   "modality": "Biparametric MRI (T2W, high-b DWI, ADC)",
+   "cancer": "Prostate cancer (GGG>=2)",
+   "task": "Uncertainty-based rule-out pathway and workload simulation",
+   "preprocessing": "Centre crop 80x80x72 mm, resampled 0.5x0.5x3.6 mm; high-b (>=1400) DWI computed.",
+   "statistical_methods": "Youden index to set UQ thresholds; DeLong test for AUROC comparison (pROC, R 4.2.0); permutation test (10,000 permutations, patient resampling unit) for sensitivity at non-inferior specificity margins 0.05 and 0.10; significance 0.05.",
+   "ai_architectures": "Pre-trained nnU-Net csPCa detector (Bosma et al.), ensemble of 15 submodels; meanUQ = |mean prediction - 0.5|; varUQ = SD across submodels.",
+   "training_strategy": "No new training; model trained on 7,756 Radboudumc exams (five-fold, three restarts).",
+   "validation_strategy": "Fully external centres A, B, C; simulation at 10% increments of autonomous AI readings.",
+   "metrics": [
+    "AUROC",
+    "sensitivity at fixed specificity margin",
+    "workload reduction (%)"
+   ],
+   "quantitative_results": "Rule-out pathway AUROC: meanUQ 0.72 (A), 0.68 (B), 0.91 (C); varUQ 0.72, 0.78, 0.95 (differences non-significant: p=0.9, 0.08, 0.4). Certain cases: varUQ 32.5% (A), 34.2% (B), 31.0% (C). Radiologists' sensitivity/specificity: A 83%/58%, B 86%/54%, C 95%/78%. With varUQ at 0.10 specificity margin, significant workload reduction of 20% in A and 10% in B (p<0.05), non-significant in C (p=0.376 at 10%); at 0.05 margin non-significant (p=0.153 A, 0.243 B, 0.463 C).",
+   "comparison_with_clinicians": "Simulated pathway versus clinical radiologist readings (PI-RADS>=4 operating point) per centre as above.",
+   "conclusions": "varUQ-based rule-out can reduce number of scans read; performance is institute-specific, requiring institute-specific UQ thresholds.",
+   "limitations_stated": "AI trained on single-centre data; radiologist interpretations used directly/indirectly as ground truth (bias favouring radiologists) and PI-RADS>=4 operating point; exclusions of AI failures could overestimate workload reduction; generalisation caution; prospective studies and regulatory/liability aspects needed.",
+   "limitations_appraisal": "Multiple visits per patient in A and B; resampling unit is patient but clustering of visits not discussed. Workload reduction at the 0.10 specificity margin implies more biopsies (specificity falls to 44-68%), a clinical trade-off not priced. Thresholds chosen by Youden on the same test data used for evaluation (optimism risk). Rule-out cohort results vary strongly by centre (0% in C), small centre C (n=200).",
+   "contribution": "First simulation of semi-autonomous rule-out for prostate MRI with uncertainty quantification.",
+   "code_availability": "Algorithm public at https://grand-challenge.org/algorithms/bpmri-cspca-detection-report-guided-annotations/ (as printed).",
+   "data_availability": "Not stated as public in text read.",
+   "relevance_to_profile": "Uncertainty quantification, selective prediction and non-inferiority margins are core statistics topics; clear room for conformal prediction and calibrated risk thresholds.",
+   "possible_extensions": "Conformal/selective classification with coverage guarantees; recalibration under scanner drift; cost-sensitive operating points; prospective workflow trial.",
+   "rigor": {
+    "patient_level_split": "n/a (no training); resampling unit = patient in permutation tests.",
+    "leakage_assessment": "Test centres excluded from model training (stated limitation: single-centre training); thresholds tuned on test data.",
+    "nested_cv": "n/a",
+    "external_validation": "Yes: three external centres.",
+    "temporal_validation": "Not reported.",
+    "geographic_validation": "Netherlands and Norway.",
+    "prospective": "No (simulation).",
+    "confidence_intervals": "Standard deviation shading in figures; formal CIs not highlighted in the text read.",
+    "bootstrap": "Permutation test (10,000).",
+    "significance_testing": "Yes: DeLong, permutation, 0.05.",
+    "calibration": "Not reported.",
+    "decision_curve": "Not reported.",
+    "class_imbalance": "csPCa prevalence 25-27.5% across centres.",
+    "interobserver_variability": "Radiologist reads from routine clinical practice, no interrater study.",
+    "spectrum_bias_risk": "moderate",
+    "selection_bias_risk": "moderate: PI-RADS>=3 without biopsy excluded; AI failures excluded.",
+    "reproducibility": "Algorithm public; data not.",
+    "clinical_utility": "Simulation only.",
+    "reporting_guideline": "none cited in text read"
+   }
+  },
+  {
+   "doi": "10.1038/s41598-026-65427-2",
+   "pmid": "43152506",
+   "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13833659/",
+   "title": "Towards patient-level Gleason grading from AI-based analysis of individual sections",
+   "authors_main": "Nefise Uysal, Clément Grisi, Khrystyna Faryna, Jolique van Ipenburg, Geert Litjens",
+   "year": 2026,
+   "venue": "Scientific Reports",
+   "peer_reviewed": true,
+   "type": "original",
+   "access_level": "full_text",
+   "group_link": "First author Nefise Uysal and last/senior author Geert Litjens, Computational Pathology Group, Department of Pathology, Radboudumc (with Oncode Institute affiliation); C. Grisi, K. Faryna (same group); J. van Ipenburg (Pathology, Radboudumc).",
+   "objective": "Evaluate how section-level Gleason grading AI aggregates to biopsy- and patient-level ISUP grade groups using slide packing and voting strategies.",
+   "clinical_problem": "Pathologists report patient-level grade group from multiple cores and sections, but most AI is validated at section/slide level.",
+   "design": "Retrospective consecutive cohort evaluation of previously developed models.",
+   "population_dataset": "Training: public PANDA dataset (10,616 H&E biopsy WSIs, Radboudumc and Karolinska); test: consecutive Radboudumc cohort 1 Jan-31 Dec 2022 with 2,660 sections from 803 core biopsies of 106 patients.",
+   "sample_size": {
+    "patients": 106,
+    "images": null,
+    "lesions": null,
+    "samples": "803 core biopsies",
+    "wsis": null,
+    "patches": null,
+    "other": "2,660 sections in test cohort; PANDA training 10,616 WSIs; heterogeneity subgroups 37 homogeneous and 69 heterogeneous patients"
+   },
+   "modality": "H&E whole-slide images of prostate needle biopsies",
+   "cancer": "Prostate cancer",
+   "task": "Section-, biopsy- and patient-level ISUP grade group prediction",
+   "preprocessing": "WSI packing algorithm (Aswolinskiy et al.) merging sections into biopsy-level or patient-level slides; manual tissue annotation at section level.",
+   "statistical_methods": "Quadratically weighted Cohen's kappa (QWK) vs expert-pathologist reference (pathology report); entropy-based heterogeneity stratification; weighted subgroup means; no CIs reported.",
+   "ai_architectures": "Segmentation model (Gleason pattern, rule-based aggregation) and Hierarchical Vision Transformer (H-ViT) classifier at section and biopsy-level training.",
+   "training_strategy": "Models trained on PANDA (segmentation on Radboudumc subset only); biopsy-level H-ViT retrained with labels aggregated from reports.",
+   "validation_strategy": "Independent consecutive test cohort (training/test separated at patient level); PANDA test subsets for sanity check.",
+   "metrics": [
+    "Quadratic weighted kappa"
+   ],
+   "quantitative_results": "PANDA test QWK: segmentation 0.83 (Radboud)/0.52 (Karolinska); section H-ViT 0.93/0.90; biopsy H-ViT 0.90/0.87. Packed inputs on the 2022 cohort: biopsy H-ViT QWK 0.84 section, 0.87 biopsy, 0.79 patient level; section H-ViT 0.80/0.77/0.69. Voting section-to-patient: H-ViT 0.72 (majority) vs 0.49 (max); segmentation 0.60 vs 0.32. Biopsy-packed to patient voting: biopsy H-ViT 0.76 (majority), 0.74 (max).",
+   "comparison_with_clinicians": "No reportado (reference standard is pathologist report, no reader comparison).",
+   "conclusions": "Biopsy-level packing/training gives the most consistent patient-level grading; voting-based approaches are more sensitive to heterogeneity and number of cores.",
+   "limitations_stated": "Supervision-inference mismatch (biopsy-level trained, patient-level evaluated); small cohort of 106 patients with subgroup stratification reducing effective sample size; inflamed benign tissue misclassified as high grade; unusual morphological variants not covered; sampling protocol (systematic vs targeted) not modelled.",
+   "limitations_appraisal": "Single-centre, single-year test cohort; no confidence intervals or significance tests on QWK differences, so ranking of strategies (e.g. 0.76 vs 0.74) is statistically unsupported; reference standard is the routine report (single pathologist, not consensus); PANDA training data include Radboudumc slides, so partial same-institution overlap in distribution.",
+   "contribution": "Systematic study of aggregation from section to patient in AI Gleason grading, moving beyond slide-level evaluation.",
+   "code_availability": "Not stated for this paper in the text read (earlier H-ViT work cited).",
+   "data_availability": "PANDA public via Kaggle; test cohort available on reasonable request.",
+   "relevance_to_profile": "Aggregation of multiple-instance predictions with ordinal outcomes and heterogeneity is a statistical modelling problem (ordinal agreement metrics, hierarchical models, CIs by patient-level bootstrap).",
+   "possible_extensions": "Patient-level bootstrap CIs; hierarchical Bayesian aggregation; incorporate systematic vs targeted biopsy protocols; link to outcomes.",
+   "rigor": {
+    "patient_level_split": "yes: training (PANDA) and test cohort independent; no cores/sections shared across sets.",
+    "leakage_assessment": "Independent cohort; PANDA includes Radboudumc training slides.",
+    "nested_cv": "n/a",
+    "external_validation": "Temporal/consecutive cohort at one hospital (internal institution, new patients); Karolinska subset used only in PANDA test.",
+    "temporal_validation": "Yes in the sense of a later consecutive 2022 cohort.",
+    "geographic_validation": "No (single centre) for patient-level test; PANDA Karolinska test as a secondary check.",
+    "prospective": "No (retrospective).",
+    "confidence_intervals": "Not reported for QWK.",
+    "bootstrap": "Not reported.",
+    "significance_testing": "Not reported.",
+    "calibration": "Not reported.",
+    "decision_curve": "Not reported.",
+    "class_imbalance": "Core count imbalance acknowledged; grade-group distribution in Figure 3.",
+    "interobserver_variability": "Not assessed.",
+    "spectrum_bias_risk": "moderate: tertiary hospital, 106 patients",
+    "selection_bias_risk": "moderate: consecutive cohort, but one centre, one year",
+    "reproducibility": "Training data public; test cohort on request.",
+    "clinical_utility": "Not assessed.",
+    "reporting_guideline": "none cited in text read"
+   }
+  },
+  {
+   "doi": "10.1038/s41591-021-01620-2",
+   "pmid": "35027755",
+   "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8799467/",
+   "title": "Artificial intelligence for diagnosis and Gleason grading of prostate cancer: the PANDA challenge",
+   "authors_main": "Wouter Bulten*, Kimmo Kartasalo*, Po-Hsuan Cameron Chen*, ..., Pekka Ruusuvuori, Geert Litjens, Martin Eklund (*equal contribution; last three jointly supervised); PANDA challenge consortium",
+   "year": 2022,
+   "venue": "Nature Medicine",
+   "peer_reviewed": true,
+   "type": "original",
+   "access_level": "full_text",
+   "group_link": "First author Wouter Bulten (Department of Pathology, Radboud Institute for Health Sciences, Radboudumc) and joint senior author Geert Litjens (Radboudumc); co-author Jeroen van der Laak (Radboudumc, Linkoping). Included as seminal earlier paper (2022) because it defines the DIAG/computational pathology benchmark and public dataset.",
+   "objective": "Organise a preregistered global competition and blinded multinational validation of AI algorithms for prostate biopsy detection and ISUP grading.",
+   "clinical_problem": "AI Gleason grading results were restricted to single-site studies without multinational independent validation.",
+   "design": "Preregistered challenge with competition phase and fully blinded independent validation, plus reader comparison with general pathologists.",
+   "population_dataset": "12,625 biopsy WSIs from 3,500 cases at six sites: development 10,616 WSIs (Radboudumc and Karolinska Institutet; 2,113 patients), tuning 393, internal validation 545, US external validation 741 (three sites), EU external validation 330 (Karolinska University Hospital).",
+   "sample_size": {
+    "patients": null,
+    "images": null,
+    "lesions": null,
+    "samples": "3,500 cases",
+    "wsis": 12625,
+    "patches": null,
+    "other": "1,010 teams/1,290 developers from 65 countries; 15 teams validated; 13 international and 20 US pathologists"
+   },
+   "modality": "H&E whole-slide images of prostate core biopsies (four scanner models, three vendors)",
+   "cancer": "Prostate cancer",
+   "task": "Tumour detection and ISUP grade group classification (biopsy-level)",
+   "preprocessing": "Algorithm-specific; ASAP used to export slides; common patch/ensemble strategies reported.",
+   "statistical_methods": "Quadratically weighted kappa with 95% CIs, sensitivity/specificity, comparison with pathologist panels with significance testing (P<0.001 reported).",
+   "ai_architectures": "Diverse deep-learning ensembles (patch-based CNN with end-to-end ISUP training, label cleaning), 15 teams.",
+   "training_strategy": "Weak supervision with case-level ISUP labels; label denoising; ensembles.",
+   "validation_strategy": "Blinded internal validation plus US and EU external sets; reference standards from uropathologist panels.",
+   "metrics": [
+    "Quadratic weighted kappa",
+    "sensitivity",
+    "specificity"
+   ],
+   "quantitative_results": "Internal validation (545 biopsies): mean QWK 0.931 (95% CI 0.918-0.944), representative algorithm sensitivity 99.7% and specificity 92.9%. External: US QWK 0.862 (0.840-0.884) and EU 0.868 (0.835-0.900); representative-algorithm sensitivity 98.6% (US) and 97.7% (EU), specificity 75.2% (US) and 84.3% (EU). Versus 13 international general pathologists on 70 cases: algorithms 0.876 (0.797-0.927) vs pathologists 0.765 (0.645-0.852), P<0.001.",
+   "comparison_with_clinicians": "Algorithms outperformed international general pathologists on internal subset (70 cases; 0.876 vs 0.765) and had similar or higher concordance than 20 US pathologists on 237 cases (see paper).",
+   "conclusions": "Algorithms generalised across continents at pathologist-level agreement, warranting prospective trials.",
+   "limitations_stated": "Only 15 of 1,010 teams validated; biopsy-level not patient-level; only acinar adenocarcinoma; differing reference-standard panels; retrospective data and non-clinical reader setting; predominantly white populations; no outcome linkage.",
+   "limitations_appraisal": "Overdiagnosis of benign biopsies as GG1 in external sets (specificity 75.2% US); thresholds fixed from EU tuning only; reference standards of training data from routine reports.",
+   "contribution": "Largest pathology competition to date and public 10,616-biopsy dataset that underpins later DIAG work (e.g. Uysal et al. 2026).",
+   "code_availability": "https://github.com/DIAGNijmegen/panda-challenge; most algorithms free for research use.",
+   "data_availability": "Development set (10,616 biopsies) public for non-commercial research via https://panda.grand-challenge.org/.",
+   "relevance_to_profile": "Challenge-design statistics: blinded external validation, ordinal agreement, selection of finalists, ensembling and label noise.",
+   "possible_extensions": "Patient-level and outcome-linked evaluation; calibration of operating points per site; label-noise models.",
+   "rigor": {
+    "patient_level_split": "yes: all samples of a given patient used for either development or validation.",
+    "leakage_assessment": "Validation sets hidden from developers; algorithms re-run on two compute platforms.",
+    "nested_cv": "n/a",
+    "external_validation": "Yes: US (741) and EU (330) sets.",
+    "temporal_validation": "Not reported.",
+    "geographic_validation": "Yes: Netherlands, Sweden, USA.",
+    "prospective": "No (retrospective); prospective trials recommended.",
+    "confidence_intervals": "Yes: 95% CIs.",
+    "bootstrap": "Not stated in the text read.",
+    "significance_testing": "Yes: P<0.001 for algorithm vs pathologist comparison.",
+    "calibration": "Not reported.",
+    "decision_curve": "Not reported.",
+    "class_imbalance": "Grade-group breakdown given per set (Table 1; e.g. 29% non-tumour overall).",
+    "interobserver_variability": "Pairwise uropathologist agreement 0.926 (EU internal subset) and 0.907 (US).",
+    "spectrum_bias_risk": "moderate: biopsies enriched for tumour (71% tumour-containing)",
+    "selection_bias_risk": "moderate: 15 teams selected from 33 proposals.",
+    "reproducibility": "High: preregistration, public data, code.",
+    "clinical_utility": "Not assessed.",
+    "reporting_guideline": "Preregistered study design (cited by authors)"
+   }
+  }
+ ],
+ "projects": [
+  {
+   "name": "Prostate Imaging - Cancer Artificial Intelligence challenge",
+   "acronym": "PI-CAI",
+   "pi": "Henkjan Huisman (senior author); Maarten de Rooij; Bram van Ginneken (as co-conceptualisers per contributor statement)",
+   "coordinator": "Radboudumc (central coordinating centre)",
+   "participants": [
+    "Radboudumc",
+    "Ziekenhuisgroep Twente",
+    "Prostaat Centrum Noord-Nederland",
+    "St Olav's Hospital Trondheim",
+    "62 readers from 45 centres in 20 countries"
+   ],
+   "start": "2022-05",
+   "end": null,
+   "status": "active",
+   "funder": "Health~Holland (LSHM20103) and EU Horizon 2020 (ProCAncer-I)",
+   "budget": "Not published (Health~Holland amount Pendiente de verificación)",
+   "grant_id": "LSHM20103; ClinicalTrials.gov NCT05489341",
+   "objectives": "Benchmark AI vs radiologists for csPCa detection on MRI.",
+   "methods": "Open challenge on grand-challenge.org with hidden test cohort and reader study.",
+   "data": "10,207 examinations; 1,500 public.",
+   "results": "AUROC 0.91 vs 0.86 (400-case subset).",
+   "derived_publications": [
+    "10.1016/S1470-2045(24)00220-1"
+   ],
+   "software": [
+    "https://pi-cai.grand-challenge.org/"
+   ],
+   "scientific_impact": "Challenge hosted for at least 5 years from May 2022 (per paper).",
+   "clinical_impact": "None documented (retrospective).",
+   "continuation": "PROMETHEUS PhD describes a 22,000+ case international cohort from 46 cities in 22 countries.",
+   "url": "https://pi-cai.grand-challenge.org/"
+  },
+  {
+   "name": "PANORAMA - pancreatic cancer diagnosis, radiologists against AI",
+   "acronym": "PANORAMA",
+   "pi": "Pendiente de verificación",
+   "coordinator": "Radboudumc (DIAG)",
+   "participants": [
+    "Radboudumc",
+    "Karolinska University Hospital",
+    "Haukeland University Hospital Bergen",
+    "UMC Groningen",
+    "Ziekenhuisgroep Twente"
+   ],
+   "start": null,
+   "end": null,
+   "status": "finished",
+   "funder": "European Union's Horizon 2020 research and innovation programme (abstract)",
+   "budget": "Not published separately; see PANCAIM",
+   "grant_id": "Registered at Zenodo 10.5281/zenodo.10599559",
+   "objectives": "Open benchmark of AI for PDAC detection on CT vs 68 radiologists.",
+   "methods": "Challenge and MRMC study.",
+   "data": "3,440 patients.",
+   "results": "AUROC 0.92 vs 0.88 (391 patients).",
+   "derived_publications": [
+    "10.1016/S1470-2045(25)00567-4"
+   ],
+   "software": [],
+   "scientific_impact": "Lancet Oncology publication.",
+   "clinical_impact": "None documented.",
+   "continuation": "DIAG PhD vacancy (filled) on opportunistic pancreatic screening using >100,000 CTs and the PANORAMA data.",
+   "url": "https://panorama.grand-challenge.org/ (not opened; Pendiente de verificación)"
+  },
+  {
+   "name": "Pancreatic cancer AI for genomics and personalized Medicine",
+   "acronym": "PANCAIM",
+   "pi": "Henkjan Huisman (PI per DIAG profile)",
+   "coordinator": "Stichting Radboud Universitair Medisch Centrum (Netherlands)",
+   "participants": [
+    "Karolinska Institutet",
+    "Oslo University Hospital",
+    "CNIO Madrid",
+    "University of Glasgow",
+    "Collective Minds Radiology AB",
+    "Siemens Healthineers",
+    "The Hyve BV",
+    "Amires sro"
+   ],
+   "start": "2021-01",
+   "end": "2025-09",
+   "status": "finished",
+   "funder": "European Commission, Horizon 2020 (RIA, DT-TDS-04-2020)",
+   "budget": "EUR 8,236,378.75 total cost and EU contribution for the whole consortium; Radboudumc net EU contribution EUR 1,581,250.00 (CORDIS)",
+   "grant_id": "101016851",
+   "objectives": "Integrate genomics, radiomics and pathomics via two-stage explainable AI for PDAC prognosis and therapy decisions.",
+   "methods": "Two-stage AI biomarkers.",
+   "data": "Eleven European repositories of almost 6,000 patients (CORDIS).",
+   "results": "Multimodal CT+clinical prognosis model (Schuurmans et al.).",
+   "derived_publications": [
+    "10.1007/s00330-025-11694-y",
+    "10.1148/ryai.230031"
+   ],
+   "software": [
+    "https://github.com/meganschuurmans/mosp"
+   ],
+   "scientific_impact": "Funded PANORAMA-related work and prognostic model.",
+   "clinical_impact": "None documented.",
+   "continuation": "DIAG opportunistic pancreatic screening PhD.",
+   "url": "https://cordis.europa.eu/project/id/101016851"
+  },
+  {
+   "name": "An AI Platform integrating imaging data and models, supporting precision care through prostate cancer's continuum",
+   "acronym": "ProCAncer-I",
+   "pi": "Radboudumc participant (DIAG Huisman group lists ProCAncer-I as current project)",
+   "coordinator": "IDRYMA TECHNOLOGIAS KAI EREVNAS (Greece)",
+   "participants": [
+    "20 participants (CORDIS)"
+   ],
+   "start": "2020-10",
+   "end": "2025-03",
+   "status": "finished",
+   "funder": "European Commission, Horizon 2020 (RIA)",
+   "budget": "EUR 9,997,870.00 total cost and EU contribution for the whole consortium (Radboudumc share not extracted)",
+   "grant_id": "952159",
+   "objectives": "Cloud-based secure European imaging infrastructure and AI models for prostate cancer.",
+   "methods": "Federated imaging platform and AI models.",
+   "data": "Pendiente de verificación",
+   "results": "Funding acknowledged in PI-CAI and RG-SSL.",
+   "derived_publications": [
+    "10.1016/S1470-2045(24)00220-1",
+    "10.1148/ryai.230031"
+   ],
+   "software": [],
+   "scientific_impact": "Pendiente de verificación",
+   "clinical_impact": "None documented.",
+   "continuation": "PROMETHEUS.",
+   "url": "https://cordis.europa.eu/project/id/952159"
+  },
+  {
+   "name": "PROstate cancer Multimodal Explainable Transferable Holistic Expert for Universal Stratification",
+   "acronym": "PROMETHEUS",
+   "pi": "Pendiente de verificación",
+   "coordinator": "Deutsches Krebsforschungszentrum Heidelberg (DKFZ)",
+   "participants": [
+    "Heidelberg University",
+    "Erasmus MC",
+    "Umea University",
+    "Karolinska Institutet",
+    "Stichting Radboud UMC",
+    "PNO Innovation GmbH"
+   ],
+   "start": "2026-10",
+   "end": "2030-09",
+   "status": "active",
+   "funder": "European Innovation Council (HORIZON-EIC)",
+   "budget": "EUR 3,975,618.68 EU contribution for the whole consortium; Radboudumc EUR 491,843.75 (CORDIS)",
+   "grant_id": "101306686",
+   "objectives": "Multimodal agentic prostate AI integrating MRI, pathology, PSA trajectories and records.",
+   "methods": "Multimodal and agentic AI.",
+   "data": "DIAG international prostate MRI cohort (22,000+ cases).",
+   "results": "Not applicable (starts 2026-10).",
+   "derived_publications": [],
+   "software": [],
+   "scientific_impact": "Pendiente de verificación",
+   "clinical_impact": "None documented.",
+   "continuation": "PhD vacancy (closed).",
+   "url": "https://cordis.europa.eu/project/id/101306686"
+  }
+ ],
+ "datasets": [
+  {
+   "name": "PI-CAI dataset (10,207 prostate MRI examinations; 1,500 public annotated)",
+   "role": "created",
+   "publications": [
+    "10.1016/S1470-2045(24)00220-1"
+   ],
+   "url": "https://pi-cai.grand-challenge.org/",
+   "access": "1,500-case subset public; access routes to full dataset described on the site",
+   "licence": "Pendiente de verificación"
+  },
+  {
+   "name": "PANDA challenge dataset (10,616 prostate biopsy WSIs)",
+   "role": "created",
+   "publications": [
+    "10.1038/s41591-021-01620-2",
+    "10.1038/s41598-026-65427-2"
+   ],
+   "url": "https://panda.grand-challenge.org/",
+   "access": "Public for non-commercial research (per paper)",
+   "licence": "Non-commercial research use (as stated in paper); exact licence Pendiente de verificación"
+  },
+  {
+   "name": "PANORAMA CT dataset (2,238 training cases; >1,000 tuning/testing)",
+   "role": "created",
+   "publications": [
+    "10.1016/S1470-2045(25)00567-4"
+   ],
+   "url": "https://panorama.grand-challenge.org/",
+   "access": "Pendiente de verificación",
+   "licence": "Pendiente de verificación"
+  },
+  {
+   "name": "Radboudumc prostate biparametric MRI development set (7,756 examinations) and Ziekenhuisgroep Twente test set (300)",
+   "role": "used",
+   "publications": [
+    "10.1148/ryai.230031",
+    "10.1007/s00330-025-11727-6"
+   ],
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10546362/",
+   "access": "Not stated as public",
+   "licence": "Information no disponible públicamente"
+  },
+  {
+   "name": "PDAC CT cohorts (Radboudumc, UMCG, CNIO; 862 patients)",
+   "role": "used",
+   "publications": [
+    "10.1007/s00330-025-11694-y"
+   ],
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12634761/",
+   "access": "Not stated as public",
+   "licence": "Información no disponible públicamente"
+  },
+  {
+   "name": "Radboudumc consecutive 2022 prostate biopsy test cohort (106 patients; 803 cores)",
+   "role": "created",
+   "publications": [
+    "10.1038/s41598-026-65427-2"
+   ],
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13833659/",
+   "access": "On reasonable request to corresponding author",
+   "licence": "Información no disponible públicamente"
+  }
+ ],
+ "doctoral": {
+  "programmes": [
+   {
+    "official_name": "PhD at DIAG (project-based, salaried), embedded in Radboudumc Graduate School or Donders Graduate School",
+    "duration": "Typically four years (some three-year projects); AcademicTransfer posting: 36 hours/week",
+    "mode": "Employment as PhD candidate on a pre-funded predefined project; over 80% of time for research, about 10% group service, under 10% courses",
+    "admission": "Apply to a posted vacancy (motivation letter, CV, MSc thesis or work sample, two references); DIAG states emailing to 'apply to enrol' makes no sense, but CVs from strong candidates are welcome.",
+    "academic_requirements": "MSc (or equivalent) in AI, medicine, computer or data science, biomedical engineering, technical medicine or related; strong Python/PyTorch (PROMETHEUS posting). Thesis: minimum three first-author journal articles, two accepted before submission to the manuscript committee (DIAG page).",
+    "english": {
+     "ielts": "Pendiente de verificación",
+     "toefl": "Pendiente de verificación",
+     "exemptions": "Pendiente de verificación",
+     "source": "https://www.diagnijmegen.nl/doing-a-phd-at-diag (no English test requirement stated)"
+    },
+    "international_fees": "Not applicable: PhD candidates are salaried employees (no tuition fee stated). Gross monthly salary 2025 figures per DIAG: EUR 3,017 (year 1), 3,493, 3,655, 3,824; PROMETHEUS posting (AcademicTransfer, 2026): EUR 3,217-5,867 per month, +3.5% from 1 July 2026 and +3.5% from 1 May 2027.",
+    "deadlines": "Per-vacancy; PROMETHEUS PhD: DIAG page says 1 October 2026, AcademicTransfer says 30 September 2026 (closed).",
+    "contact_supervisor_first": "recommended (DIAG: send CV to a staff member; apply to specific vacancies)",
+    "proposal_required": "No own research proposal; project is predefined (DIAG page).",
+    "documents": [
+     "Motivation letter",
+     "CV",
+     "MSc thesis, publications or work sample",
+     "Contact details of two references"
+    ],
+    "apply_url": "https://www.diagnijmegen.nl/vacancies/",
+    "verified_on": "2026-12-18"
+   }
+  ],
+  "funded_positions_recent": [
+   {
+    "title": "PhD Position on Multimodal and Agentic AI Systems for Precision Prostate Cancer Care (PROMETHEUS)",
+    "funder": "European Innovation Council (HORIZON-EIC 101306686)",
+    "closing": "1 October 2026 (DIAG) / 30 September 2026 (AcademicTransfer)",
+    "url": "https://www.diagnijmegen.nl/vacancies/prometheus/",
+    "status": "closed"
+   },
+   {
+    "title": "PhD Position: AI-Based Opportunistic Screening of Pancreatic Cancer Using CT Scans",
+    "funder": "Not stated on page",
+    "closing": "Not stated on page (marked filled)",
+    "url": "https://www.diagnijmegen.nl/vacancies/ai-based-opportunistic-screening-of-pancreatic-cancer-using-ct-scans/",
+    "status": "closed"
+   },
+   {
+    "title": "PhD position on Multi-modal AI for detection and segmentation of metastatic cancer",
+    "funder": "Not stated on page",
+    "closing": "Not stated on page (marked filled)",
+    "url": "https://www.diagnijmegen.nl/vacancies/oncofuture1/",
+    "status": "closed"
+   },
+   {
+    "title": "Postdoctoral researcher position on AI for Thoracic Imaging and Precision Medicine in Radiology (postdoc, not PhD)",
+    "funder": "Not stated",
+    "closing": "Not stated",
+    "url": "https://www.diagnijmegen.nl/vacancies/postdoc_pmr/",
+    "status": "open"
+   }
+  ]
+ },
+ "gaps": [
+  {
+   "gap": "No prospective clinical evaluation of PI-CAI or PANORAMA AI systems; authors call for prospective validation.",
+   "evidence": [
+    "10.1016/S1470-2045(24)00220-1",
+    "10.1016/S1470-2045(25)00567-4"
+   ],
+   "why_it_matters": "Retrospective AUROC advantages may not translate into patient outcomes or workflow gains."
+  },
+  {
+   "gap": "Weak prognostic discrimination and binary dichotomisation of censored survival in PDAC.",
+   "evidence": [
+    "10.1007/s00330-025-11694-y"
+   ],
+   "why_it_matters": "Statistical opportunity for proper survival methods and calibration."
+  },
+  {
+   "gap": "Uncertainty thresholds are institute-specific and workload reduction is non-significant at strict margins.",
+   "evidence": [
+    "10.1007/s00330-025-11727-6"
+   ],
+   "why_it_matters": "Needs conformal or recalibration approaches under distribution shift."
+  },
+  {
+   "gap": "Patient-level pathology AI lacks confidence intervals and larger cohorts.",
+   "evidence": [
+    "10.1038/s41598-026-65427-2"
+   ],
+   "why_it_matters": "Differences between aggregation strategies cannot be statistically ranked."
+  },
+  {
+   "gap": "Lung CT, breast and BCC full-text evidence not dossiered; PANORAMA and BCC read at abstract level only.",
+   "evidence": [
+    "10.1016/S1470-2045(25)00567-4",
+    "10.1016/j.media.2023.103063"
+   ],
+   "why_it_matters": "Incomplete picture of group breadth."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.diagnijmegen.nl/people/",
+   "what": "DIAG faculty list (professors, associate and assistant professors)",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://www.diagnijmegen.nl/people/henkjan-huisman/",
+   "what": "Huisman profile: title, education, projects, email, supervisor of 8 PhDs",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://www.diagnijmegen.nl/people/geert-litjens/",
+   "what": "Litjens profile",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://www.diagnijmegen.nl/people/jeroen-van-der-laak/",
+   "what": "van der Laak profile",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://www.diagnijmegen.nl/people/bram-van-ginneken/",
+   "what": "van Ginneken profile (DIAG founded 2010, ORCID)",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://www.diagnijmegen.nl/doing-a-phd-at-diag",
+   "what": "How PhD candidates are hired at DIAG, salary, thesis rules",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://www.diagnijmegen.nl/vacancies/",
+   "what": "Open and closed vacancies",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://www.diagnijmegen.nl/vacancies/prometheus/",
+   "what": "PROMETHEUS PhD vacancy",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://www.diagnijmegen.nl/vacancies/ai-based-opportunistic-screening-of-pancreatic-cancer-using-ct-scans/",
+   "what": "Pancreatic opportunistic screening PhD vacancy",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://www.academictransfer.com/en/jobs/363733/phd-candidate-multimodal-and-agentic-ai-for-precision-prostate-cancer-care",
+   "what": "PROMETHEUS PhD posting terms and closing date",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://cordis.europa.eu/project/id/101016851",
+   "what": "PANCAIM CORDIS record",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://cordis.europa.eu/project/id/952159",
+   "what": "ProCAncer-I CORDIS record",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://cordis.europa.eu/project/id/101306686",
+   "what": "PROMETHEUS CORDIS record",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://cordis.europa.eu/project/id/945358",
+   "what": "BIGPICTURE CORDIS record (coordinator Radboudumc; total EUR 71,681,907; EU EUR 32,319,825)",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://www.ru.nl/en/about-us/organisation/facts-and-figures/performance-indicators/international-rankings",
+   "what": "Radboud University rankings table",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://www.shanghairanking.com/institution/radboud-university-nijmegen",
+   "what": "ARWU 2026 and GRAS 2026",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://www.ru.nl/en/about-us/history-and-identity/history-of-radboud-university",
+   "what": "University founding 1923",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://www.radboudumc.nl/en/about-radboudumc",
+   "what": "Radboudumc facts 2025",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://www.radboudumc.nl/en/research/graduate-school",
+   "what": "Radboudumc Graduate School",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://api.github.com/orgs/DIAGNijmegen",
+   "what": "GitHub organisation metadata",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11587881/",
+   "what": "PI-CAI full text (author manuscript)",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10546362/",
+   "what": "Bosma RG-SSL full text",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12634761/",
+   "what": "Schuurmans PDAC prognosis full text",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12634809/",
+   "what": "Fransen workload simulation full text",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13833659/",
+   "what": "Uysal patient-level Gleason full text",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8799467/",
+   "what": "PANDA full text",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41275871/",
+   "what": "PANORAMA abstract and affiliations",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://www.topuniversities.com/institution/radboud-university-nijmegen",
+   "what": "QS page (HTTP 403, subject rankings not verified)",
+   "accessed": "2026-12-18"
+  }
+ ],
+ "review": {
+  "atlas_review": {
+   "reviewer": "Claude (Opus) critical review, no second human rater",
+   "date": "2026-12-19",
+   "checks": "Unit of analysis, split, uncertainty type and authorship role checked for each sheet.",
+   "findings": [
+    "PI-CAI: AI superior to 62 radiologists in the 400-case reader study (AUROC 0.91 vs 0.86); non-inferiority against routine multidisciplinary reads was reported as not confirmed although the lower bound (-0.04) was inside the -0.05 margin, because the protocol also required a positive point estimate. The atlas reports the authors' conclusion and this nuance, without reinterpreting it.",
+    "PANORAMA is analysed from the abstract only; its 32% PDAC prevalence is far above screening prevalence, so AUROC does not translate into positive predictive value.",
+    "Pancreatic prognosis model: external AUROCs 0.57–0.68 with intervals spanning 0.5 in one centre; evidence of added value is weak.",
+    "The workload simulation (Fransen) selects thresholds on the evaluation data (optimism risk).",
+    "Gleason patient-level paper reports no confidence intervals; ranking of strategies is not statistically supported."
+   ]
+  }
+ }
+}

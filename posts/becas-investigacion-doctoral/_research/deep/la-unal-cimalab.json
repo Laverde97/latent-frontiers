@@ -1,0 +1,1199 @@
+{
+ "id": "la-unal-cimalab",
+ "region": "latam",
+ "verified_on": "2026-12-18",
+ "identification": {
+  "official_name": "CIM@LAB (Computer Imaging and Medical Applications Laboratory; Hermes spells the acronym 'Computer Imaging and Medical Application Laboratory')",
+  "name_is_official": true,
+  "institution": "Universidad Nacional de Colombia, Sede Bogotá",
+  "faculty": "Facultad de Medicina (Hermes lists dependency '2- FACULTAD DE MEDICINA', other dependency 'CENTRO DE TELEMEDICINA')",
+  "department": "Centro de Telemedicina (Hermes); the lab's contact address is Facultad de Medicina, Edificio 471, Of. 119, and Centro de Telemedicina, Carrera 30 No 45-03",
+  "research_centre": "Centro de Telemedicina, Universidad Nacional de Colombia",
+  "city": "Bogotá D.C.",
+  "country": "Colombia",
+  "founded": {
+   "year": null,
+   "source": "Founding year not published on the lab pages read (cimalab.unal.edu.co, Hermes)"
+  },
+  "official_url": "https://cimalab.unal.edu.co/ (accessible only ignoring a TLS certificate error; fetched with certificate verification disabled on 2026-12-18)",
+  "repositories": [
+   "https://github.com/Cimalab-unal/GastroHUN",
+   "https://github.com/maberyick/PhenoTIL_V1 (Barrera/Madabhushi, not CIM@LAB-owned)"
+  ],
+  "github": "https://github.com/Cimalab-unal/GastroHUN",
+  "publications_profile": "https://cimalab.unal.edu.co/research/publications/ (Journals 74, International Conferences 189, Books & Chapters 8, Colombian Journals 17, Colombian conferences 19, Patents 1, Master Thesis 39, PhD Thesis 12 as listed on 2026-12-18)",
+  "minciencias": {
+   "group_code": "COL0127129",
+   "category": "A (Hermes, 'Categoría en Minciencias: A', 'Estado en Scienti: Categorizado'; a search-result snippet for another Hermes/faculty page showed A1 - which classification call applies is not stated; current call to verify on GrupLAC)",
+   "leader": "Edgar Eduardo Romero Castro",
+   "source": "http://www.hermes.unal.edu.co/pages/Consultas/Grupo.xhtml?idGrupo=1529&opcion=1",
+   "accessed": "2026-12-18",
+   "note": "GrupLAC page on scienti.minciencias.gov.co was not fetched; code and category come from UNAL Hermes, which links to GrupLAC."
+  }
+ },
+ "institution_profile": {
+  "official_name": "Universidad Nacional de Colombia",
+  "short_name": "UNAL",
+  "founded": {
+   "year": 1867,
+   "source": "https://www.mineducacion.gov.co/1621/article-93259.html (22 September 1867, Ley 66, 'Universidad Nacional de los Estados Unidos de Colombia'); the Función Pública normative database lists the founding statute as 'Ley 1 de 1867' (numbering discrepancy not resolved)"
+  },
+  "type": "public (national)",
+  "website": "https://unal.edu.co (403 to automated fetch)",
+  "faculty_school": "Facultad de Medicina (CIM@LAB, Centro de Telemedicina) and Facultad de Ingeniería (hosts Doctorado en Ingeniería - Sistemas y Computación)",
+  "hospitals": [
+   {
+    "name": "Hospital Universitario Nacional de Colombia",
+    "relation": "Clinical partner: GastroHUN endoscopy recorded in its gastroenterology unit with ethics approval CEI-2019-06-10; external gastric cohort of 56 patients; co-authors affiliated with both UNAL and the hospital",
+    "source": "https://doi.org/10.1038/s41597-025-04401-5 ; https://doi.org/10.1038/s41598-025-32737-w"
+   }
+  ],
+  "cancer_centres": [
+   {
+    "name": "No dedicated comprehensive cancer centre of UNAL verified. UNAL offers a Doctorado en Oncología (Bogotá), listed in the 2027-1 admissions call (SNIES not read).",
+    "source": "https://admisiones.unal.edu.co/posgrado"
+   }
+  ],
+  "infrastructure": [
+   {
+    "item": "Centro de Telemedicina (Carrera 30 No 45-03, Bogotá), CIM@LAB's contact address",
+    "source": "https://cimalab.unal.edu.co/contact/"
+   },
+   {
+    "item": "Digital pathology scanning (Motic EasyScan Pro 40x) used in the IM study; web annotation software developed for the Nariño programme",
+    "source": "https://doi.org/10.1038/s41598-025-32737-w"
+   },
+   {
+    "item": "Pending: GPU cluster details not published in sources read (a Tesla T4 GPU is reported in the bone-marrow paper)",
+    "source": "https://doi.org/10.1016/j.jpi.2024.100390"
+   }
+  ],
+  "history": "The Universidad Nacional de Colombia traces its roots to the Universidad Central de la República (c. 1830), closed by federalist governments, until José María Samper presented in 1864 a bill for a Universidad Nacional de los Estados Unidos de Colombia; it was officially founded on 22 September 1867 by Ley 66 (Ministry of Education page). That year it had six faculties (Law, Medicine, Natural Sciences, Engineering, Arts and Trades, Literature and Philosophy) and annexed the Astronomical Observatory, National Museum, National Chemical Laboratory, National Library and the Hospital de la Caridad and the Military hospital (same page). The Faculty of Engineering page also states that the 1867 law incorporated the School of Engineering. A 2018 law (Ley 1914) honours the 150th anniversary (per search result, not read). Today it is a multi-campus public university (Bogotá, Medellín, Manizales, Palmira, Amazonia, Caribe, Orinoquia, De La Paz, Tumaco per the lab site menu). CIM@LAB is part of the Bogotá campus Faculty of Medicine and Centro de Telemedicina; its director Eduardo Romero also leads the Biomedical Engineering master's programme (lab profile).",
+  "strengths": {
+   "ai": "CIM@LAB (Minciencias A, COL0127129) plus MindLab (Fabio González) co-authoring on GastroHUN and the IM study; Doctorado en Ingeniería - Sistemas y Computación in Bogotá.",
+   "statistics_data_science": "UNAL has a Doctorado en Estadística (2026 call: 2026-09-01 to 2026-11-18, per admissions page); details of group links to CIM@LAB not documented.",
+   "medical_research": "Faculty of Medicine, Hospital Universitario Nacional partnership, Department of Pathology collaboration (Roa-Peña, Becerra, Arias).",
+   "oncology": "Doctorado en Oncología programme; Nariño gastric-cancer early-detection programme (MinCiencias call 920 of 2022) with CIEDYN foundation.",
+   "sources": [
+    "https://admisiones.unal.edu.co/posgrado",
+    "https://doi.org/10.1038/s41598-025-32737-w",
+    "http://www.hermes.unal.edu.co/pages/Consultas/Grupo.xhtml?idGrupo=1529&opcion=1"
+   ]
+  },
+  "rankings": [
+   {
+    "system": "ARWU",
+    "edition": "2026 (as displayed on the institution page)",
+    "scope": "overall",
+    "position": "801-900",
+    "url": "https://shanghairanking.com/institution/national-university-of-colombia",
+    "accessed": "2026-12-18",
+    "note": "Subjects shown on the page: Physics 301-400, Earth Sciences 301-400, Biological Sciences 401-500; no Medicine or Computer Science rank shown."
+   },
+   {
+    "system": "THE",
+    "edition": "World University Rankings 2027 (overall) / 2026 (subjects), as displayed",
+    "scope": "overall",
+    "position": "1601-1800",
+    "url": "https://www.timeshighereducation.com/world-university-rankings/national-university-colombia",
+    "accessed": "2026-12-18",
+    "note": "Page text as returned by a summarising fetch; verify on THE site. Subjects (2026 edition): Medical and Health 601-800, Computer Science 1001+, Engineering 1001-1250, Life Sciences 1001+."
+   },
+   {
+    "system": "QS",
+    "edition": "2026/2027",
+    "scope": "overall",
+    "position": "Pendiente de verificación",
+    "url": "https://www.topuniversities.com/universities/universidad-nacional-de-colombia",
+    "accessed": "2026-12-18",
+    "note": "QS page not readable by automated fetch; press reports gave conflicting values (e.g. 259 and 293), so none is asserted."
+   }
+  ],
+  "innovation_transfer": "Hermes lists 4 software items and 325 products on the director's lab profile; a thyroid ultrasound database (DDTI) and a virtual microscope are listed on the lab software page; a patent entry (1) appears in the lab publications list. Commercial transfer is not documented in the sources read."
+ },
+ "researchers": [
+  {
+   "name": "Eduardo Romero (Edgar Eduardo Romero Castro)",
+   "position": "Full professor attached to the Centro de Telemedicina, Facultad de Medicina; director of CIM@LAB; leads the Biomedical Engineering postgraduate programme (lab profile)",
+   "education": "MD, Universidad Nacional de Colombia (1988); MSc Electrical Engineering, Universidad de los Andes (1995); PhD Biomedical Sciences, Université Catholique de Louvain (2000) (CIM@LAB profile)",
+   "specialty": "Medical image analysis, computational pathology, endoscopy and EUS analysis, brain/cardiac imaging",
+   "lines": [
+    "Computational pathology (gastric, lung, haematology)",
+    "Upper GI endoscopy/EUS analysis",
+    "Radiology radiomics (rectal MRI, lung CT/pathology links)"
+   ],
+   "projects": [
+    "MinCiencias call 920 of 2022 Nariño gastric-cancer early detection programme (project code 110192092345 / 110192092354 as cited)",
+    "RedPat BPIN 2019000100060",
+    "SemAI Centre of Excellence proposal (project 52895)"
+   ],
+   "representative_publications": [
+    "10.1038/s41598-025-32737-w",
+    "10.1038/s41597-025-04401-5",
+    "10.1016/j.ultrasmedbio.2022.04.006",
+    "10.1016/j.jpi.2024.100390",
+    "10.1038/s41698-023-00403-x",
+    "10.1038/s41698-025-01007-3"
+   ],
+   "profile_url": "https://cimalab.unal.edu.co/profile/67b71364-a2a4-40d6-87e8-10e82796de90",
+   "orcid": null,
+   "scholar_url": null,
+   "public_institutional_email": "[email in source] (printed on the CIM@LAB profile and Hermes group page)",
+   "supervision": "Lab page lists 12 PhD theses and 39 master's theses among publications (counts as listed; supervisor attribution not itemised). Doctoral students listed on the people page include F. Cano, D. Bravo, J. Ruano Balseca, J. Tarquino, C. Alvarez Jimenez, J. Salguero, R. Moncayo.",
+   "availability_statement": null,
+   "affiliation_evidence": "https://doi.org/10.1038/s41598-025-32737-w (2026; CIM@LAB, UNAL; corresponding author [email in source])"
+  },
+  {
+   "name": "Viviana Arias",
+   "position": "Pathologist; Associate Professor, Department of Pathology, Universidad Nacional de Colombia; attached to the Centro de Telemedicina; leads the Digital Pathology research line (per CIM@LAB profile; listed as 'Profesores' on the people page)",
+   "education": "MD, Universidad Libre; Specialist in Anatomical and Clinical Pathology, Universidad Nacional de Colombia; International Certification in Dermatology 2015 (lab profile)",
+   "specialty": "Digital pathology, dermatopathology",
+   "lines": [
+    "Digital pathology"
+   ],
+   "projects": [
+    "No specific funded project verified"
+   ],
+   "representative_publications": [
+    "Co-author of lab pathology work 2013-2017 (e.g. basal cell carcinoma classifiers); no 2021+ paper by her found in the six papers read"
+   ],
+   "profile_url": "https://cimalab.unal.edu.co/profile/b4635b08-afc7-4549-a7f0-7d332c259e19",
+   "orcid": null,
+   "scholar_url": null,
+   "public_institutional_email": "[email in source] (printed on the CIM@LAB profile page)",
+   "supervision": "Información no disponible públicamente",
+   "availability_statement": null,
+   "affiliation_evidence": "https://cimalab.unal.edu.co/people/ and profile page (accessed 2026-12-18); current-year paper evidence not found"
+  },
+  {
+   "name": "Martín Gómez",
+   "position": "Gastroenterologist; UNAL Medicina Interna and Hospital Universitario Nacional de Colombia (affiliations printed on the 2025 paper). Clinical collaborator; not listed on the CIM@LAB people page",
+   "education": "Información no disponible públicamente",
+   "specialty": "Gastroenterology, endoscopy, EUS",
+   "lines": [
+    "Endoscopy and EUS clinical annotation and data"
+   ],
+   "projects": [
+    "GastroHUN dataset (coordinated dataset acquisition)",
+    "Nariño programme (call 920 of 2022)"
+   ],
+   "representative_publications": [
+    "10.1038/s41597-025-04401-5",
+    "10.1016/j.ultrasmedbio.2022.04.006",
+    "10.1016/j.compmedimag.2024.102390",
+    "10.1109/TMI.2026.3672198"
+   ],
+   "profile_url": null,
+   "orcid": null,
+   "scholar_url": null,
+   "public_institutional_email": null,
+   "supervision": "Not a CIM@LAB supervisor as documented; clinical co-author",
+   "availability_statement": null,
+   "affiliation_evidence": "https://doi.org/10.1038/s41597-025-04401-5 (2025: 'Universidad Nacional de Colombia, Medicina Interna' and 'Hospital Universitario Nacional de Colombia, Gastroeneterology')"
+  },
+  {
+   "name": "Diego Bravo",
+   "position": "Doctoral student (CIM@LAB people page), mechatronics engineer; first author of GastroHUN and MICCAI 2025 endoscopy audit paper",
+   "education": "Mechatronics Engineering, Universidad Militar Nueva Granada (2014) (lab profile)",
+   "specialty": "Endoscopy and colonoscopy deep learning",
+   "lines": [
+    "Upper endoscopy quality/anatomical classification",
+    "Colonoscopy polyp detection"
+   ],
+   "projects": [
+    "GastroHUN"
+   ],
+   "representative_publications": [
+    "10.1038/s41597-025-04401-5",
+    "10.1007/978-3-032-05141-7_4"
+   ],
+   "profile_url": "https://cimalab.unal.edu.co/profile/e36c3ef1-0962-4b3d-b955-4555796ab24a",
+   "orcid": "0000-0003-1957-1615 (printed on the Scientific Data paper)",
+   "scholar_url": null,
+   "public_institutional_email": "[email in source] (printed on the CIM@LAB profile page and the paper)",
+   "supervision": "Doctoral student; supervisor not stated",
+   "availability_statement": null,
+   "affiliation_evidence": "https://doi.org/10.1038/s41597-025-04401-5 (2025)"
+  },
+  {
+   "name": "Charlems Alvarez-Jimenez",
+   "position": "Doctoral student, Doctorate in Engineering - Systems and Computing (CIM@LAB profile); first author of the 2025 rectal MRI paper with CWRU",
+   "education": "Computer Engineer, Universidad Distrital (2010); MSc Biomedical Engineering, UNAL (2015) (lab profile)",
+   "specialty": "Radiomics, MRI (prostate, rectal, autism), radiology-pathology associations",
+   "lines": [
+    "Radiology/radiomics"
+   ],
+   "projects": [
+    "Automatic 3D segmentation of prostate MRI for radiotherapy planning (master thesis)"
+   ],
+   "representative_publications": [
+    "10.1038/s41698-025-01007-3"
+   ],
+   "profile_url": "https://cimalab.unal.edu.co/profile/dbb4f7a3-9667-44e0-95a8-d2c67b2d7567",
+   "orcid": null,
+   "scholar_url": null,
+   "public_institutional_email": "[email in source] (printed on the CIM@LAB profile page)",
+   "supervision": "Doctoral student; supervisor not stated",
+   "availability_statement": null,
+   "affiliation_evidence": "https://doi.org/10.1038/s41698-025-01007-3 (2025; affiliation 'Computer Imaging and Medical Application Laboratory, Universidad Nacional de Colombia')"
+  }
+ ],
+ "researchers_notes": "Fabio Martínez Carrillo appears on the CIM@LAB people page only under 'Colaboradores externos' (external collaborators) with an old profile (PhD student at UNAL); he leads BIVL2ab at UIS, a different group, and was not treated as a CIM@LAB member. Maria A. Zuluaga (listed under Profesores) describes herself on her profile as an external collaborator since 2013 and is not treated as a current member. Eduardo Romero's ORCID could not be verified unambiguously (ORCID public search returned several candidates), so it is null.",
+ "best_fit_supervisor": {
+  "name": "Eduardo Romero",
+  "rationale": "Only verified senior PI and group leader with a documented PhD supervision pipeline (12 PhD theses listed; several doctoral students first-authoring lab papers). His work combines gastric/EUS endoscopy, computational pathology and radiomics with clinical partners, giving a statistics/data-science doctoral candidate topics such as inter-rater agreement and label noise (IM, GastroHUN), survival modelling from WSIs (with Madabhushi) and small-sample validation. No explicit statement of availability to take students was found; doctoral admission itself requires only the programme's call (no supervisor endorsement stated in the pages read, see doctoral section)."
+ },
+ "research_lines": [
+  {
+   "title": "Computational pathology: gastric precursor lesions and prognosis from histology",
+   "problem": "Quantify intestinal metaplasia and tumour-immune architecture from H&E whole-slide images.",
+   "motivation": "Colombian regions with high gastric cancer prevalence (Nariño) and variable visual OLGIM staging.",
+   "clinical_need": "Reproducible risk stratification and prognostic markers.",
+   "hypothesis": null,
+   "data_types": "H&E WSIs (40x), TMAs, multiplex IF, RNA-seq (TCGA)",
+   "statistical_methods": "Cohen/Fleiss kappa, Spearman, penalised Cox, Kaplan-Meier, C-index",
+   "ai_architectures": "ConvNeXt/ResNet/DenseNet patch classifiers, U-Net gland segmentation, UNI2-h foundation model features; nuclei detection and clustering (PhenoTIL)",
+   "validation": "Case-level splits, external hospital cohort (56 patients), multi-institution survival cohorts (1,774 patients)",
+   "main_results": "IM classification F1 0.80/AUC 0.91 internal and F1 0.73/AUC 0.83 external (10.1038/s41598-025-32737-w); PhenoTIL OS HR 1.73-2.24 in AD chemotherapy cohorts (10.1038/s41698-023-00403-x). Lab journal list also includes nuclei segmentation preprocessing (F-score 0.830 to 0.86; 10.1016/j.jpi.2023.100315, abstract-level) and ovarian cancer data distillation (Expert Syst Appl 2024; title only).",
+   "clinical_applications": "Second-reader IM quantification; prognostic stratification (exploratory).",
+   "limitations": "Single-pathologist region labels; low pathologist agreement; small training cohorts; no outcome endpoint for IM.",
+   "open_questions": "Does model-derived IM percentage predict cancer progression? Can staging uncertainty be quantified?",
+   "evidence": [
+    "10.1038/s41598-025-32737-w",
+    "10.1038/s41698-023-00403-x"
+   ]
+  },
+  {
+   "title": "Upper GI endoscopy and EUS: landmarks, quality audit, H. pylori and pancreatic cancer",
+   "problem": "Automatic analysis of whole endoscopic procedures (gastric landmarks, coverage, distensibility; pancreatic EUS).",
+   "motivation": "Missed gastric lesions in poorly examined regions; pancreatic cancer detection by EUS.",
+   "clinical_need": "Quality control of systematic screening and second-reader tools.",
+   "hypothesis": null,
+   "data_types": "White-light endoscopy images/videos, EUS videos, synthetic endoscopy",
+   "statistical_methods": "Cohen/Fleiss kappa, bootstrap CIs, t-tests (distensibility)",
+   "ai_architectures": "ConvNeXt/ResNet/ViT, GRU/Transformer sequence models, SURF+SVM/AdaBoost (EUS), shape-from-shading networks",
+   "validation": "Patient-level splits; single-centre",
+   "main_results": "GastroHUN: 8,834 images/387 patients, ConvNeXt_Large macro F1 88.25 +/- 0.22 (10.1038/s41597-025-04401-5). EUS: accuracy 92.1%, sensitivity 96.3% in 55 participants (abstract, 10.1016/j.ultrasmedbio.2022.04.006). Gastric distensibility: 160 patients (60 H. pylori) significant differences p<0.05 (abstract, 10.1109/TMI.2026.3672198).",
+   "clinical_applications": "Photodocumentation audit, H. pylori and metaplasia hints from white-light video.",
+   "limitations": "Single hospital; small EUS cohort; limited external validation.",
+   "open_questions": "Link between landmark-coverage quality and missed neoplasia; EUS generalisation.",
+   "evidence": [
+    "10.1038/s41597-025-04401-5",
+    "10.1016/j.ultrasmedbio.2022.04.006",
+    "10.1109/TMI.2026.3672198"
+   ]
+  },
+  {
+   "title": "Colonoscopy shape-from-shading: depth and polyp size",
+   "problem": "Estimate colon depth and polyp size from single colonoscopy images.",
+   "motivation": "Polyp size drives surveillance decisions.",
+   "clinical_need": "Objective size measurement.",
+   "hypothesis": null,
+   "data_types": "Synthetic colonoscopy database, real colonoscopy images",
+   "statistical_methods": "Threshold accuracy, RMSE, MAE",
+   "ai_architectures": "Shape-from-shading CNN trained on synthetic data",
+   "validation": "Quantitative on synthetic data; qualitative expert check on real images",
+   "main_results": "Threshold accuracy 95.65% and mean RMSE 0.451 cm on synthetic data (10.1016/j.compmedimag.2024.102390, abstract); polyp size MAE 2.16 mm on 2,802 synthetic images and 2.06 mm on 100 real images (10.1109/isbi56570.2024.10635358, abstract-level).",
+   "clinical_applications": "Polyp sizing support.",
+   "limitations": "Mostly synthetic evaluation.",
+   "open_questions": "Real-image ground truth for sizes.",
+   "evidence": [
+    "10.1016/j.compmedimag.2024.102390",
+    "10.1109/isbi56570.2024.10635358"
+   ]
+  },
+  {
+   "title": "Radiology and radiomics with US collaborators",
+   "problem": "Response assessment and cross-scale associations in rectal and lung cancer imaging.",
+   "motivation": "Non-invasive response prediction.",
+   "clinical_need": "Select organ-preserving vs surgical management.",
+   "hypothesis": null,
+   "data_types": "T2w MRI, CT/pathology",
+   "statistical_methods": "mRMR, LDA/QDA/RF, Kruskal-Wallis, Wilcoxon, FDR",
+   "ai_architectures": "Radiomics with atlas-based deformation descriptors",
+   "validation": "Hold-out (n=48) and trial cohort (n=19)",
+   "main_results": "StODeO+texture hold-out AUC 0.77, sens 0.80, spec 0.67 (10.1038/s41698-025-01007-3). Earlier CIM@LAB radiomics papers (Cancers 2020) listed on the lab site (not read).",
+   "clinical_applications": "Exploratory response prediction.",
+   "limitations": "Small cohorts.",
+   "open_questions": "Larger validation.",
+   "evidence": [
+    "10.1038/s41698-025-01007-3"
+   ]
+  },
+  {
+   "title": "Haematological cytomorphology",
+   "problem": "Classify bone marrow cell subtypes with interpretable deep features.",
+   "motivation": "Cytomorphology bottleneck.",
+   "clinical_need": "Assist haematopathologists.",
+   "hypothesis": null,
+   "data_types": "Single-cell microscope images",
+   "statistical_methods": "F1, accuracy per class",
+   "ai_architectures": "Region-attention embedding + Xception/ResNet50",
+   "validation": "Image-level 80/20 split",
+   "main_results": "Validation weighted F1 0.82, unseen test 0.56 (10.1016/j.jpi.2024.100390).",
+   "clinical_applications": "Cell counting support.",
+   "limitations": "Image-level split, no external set.",
+   "open_questions": "Patient-level performance.",
+   "evidence": [
+    "10.1016/j.jpi.2024.100390"
+   ]
+  }
+ ],
+ "evolution": [
+  {
+   "period": "Before 2019",
+   "description": "Lab publication list shows work on brain MRI (Alzheimer's, autism), cardiac MRI, mammography, prostate MRI segmentation, thyroid ultrasound database, virtual microscopy and breast histology (Research page, 2026-12-18).",
+   "evidence": [
+    "https://cimalab.unal.edu.co/research/",
+    "https://cimalab.unal.edu.co/research/publications/"
+   ]
+  },
+  {
+   "period": "2017-2023",
+   "description": "Collaboration with Case Western/Emory (Madabhushi) on TIL-based prognosis and radiomic-pathomic studies in lung and rectal cancers, with first-author contributions from CIM@LAB students (Corredor 2018, Barrera 2023, Alvarez-Jimenez 2020/2025).",
+   "evidence": [
+    "10.1038/s41698-023-00403-x",
+    "10.1038/s41698-025-01007-3"
+   ]
+  },
+  {
+   "period": "2022-2026",
+   "description": "Focus shift towards GI endoscopy and EUS (pancreatic EUS 2022, GastroHUN dataset 2025, distensibility 2026, MICCAI 2025 audit) and gastric histopathology (Cano 2026), supported by MinCiencias call 920 of 2022 and Nariño programme funding.",
+   "evidence": [
+    "10.1016/j.ultrasmedbio.2022.04.006",
+    "10.1038/s41597-025-04401-5",
+    "10.1038/s41598-025-32737-w",
+    "10.1109/TMI.2026.3672198"
+   ]
+  }
+ ],
+ "publications": [
+  {
+   "doi": "10.1038/s41598-025-32737-w",
+   "pmid": "41741481",
+   "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13009521/ (PMC OA, CC BY-NC-ND; full text read via NCBI efetch PMC XML)",
+   "title": "Towards deep-learning based detection and quantification of intestinal metaplasia on digitized gastric biopsies: a multi-expert comparative study",
+   "authors_main": "Cano F, Caviedes M, Siabatto A, Villarreal J, Quijano J, Bedoya-Urresta A, Bedoya Marino C, Yepez Caicedo Y, Cruz-Roa A, González FA, Viswanath SE, Romero E",
+   "year": 2026,
+   "venue": "Scientific Reports",
+   "peer_reviewed": true,
+   "type": "original",
+   "access_level": "full_text",
+   "group_link": "Fabian Cano (first author; listed as doctoral student on cimalab.unal.edu.co/people) and Eduardo Romero (last and corresponding author, [email in source]). Affiliation printed: 'Computer Imaging and Medical Applications Laboratory-Cim@lab, Universidad Nacional de Colombia, Bogotá D.C., Colombia'.",
+   "objective": "Detect and quantify intestinal metaplasia (IM) on H&E gastric biopsy whole-slide images with CNNs, derive an IM percentage and an adapted OLGIM stage, and compare with visual estimates by three pathologists.",
+   "clinical_problem": "OLGIM/OLGA gastric cancer risk staging depends on visual estimation of IM percentage, which has marked inter-observer variability.",
+   "design": "retrospective, two cohorts (internal train/val/test split plus an independent external test cohort)",
+   "population_dataset": "Cohort 1: 149 asymptomatic volunteers aged 30-70 from a high gastric-cancer-prevalence region of Nariño, Colombia (Urkunina5000 programme, CIEDYN foundation). Cohort 2 (external test): 56 symptomatic patients without prior GCa from Hospital Universitario Nacional de Colombia. Gland-segmentation pre-training on public GlaS (165 fields of view from 16 colorectal WSIs).",
+   "sample_size": {
+    "patients": 205,
+    "images": null,
+    "lesions": null,
+    "samples": null,
+    "wsis": 205,
+    "patches": 476351,
+    "other": "Paper states 205 cases = '205 WSI' while also stating each case comprised five biopsies (USS protocol); the exact number of physical slides is therefore ambiguous. Case split: 73 train / 32 validation / 44 internal test (cohort 1) and 56 external test (cohort 2). 256x256-px fields of view at 40x: 476,351 total = 136,682 train / 59,629 val / 89,945 internal test / 190,095 external test. 2,434 glands manually annotated in 15 cases to fine-tune U-Net (test subset 730 glands)."
+   },
+   "modality": "Digitized H&E whole-slide histopathology (Motic EasyScan Pro, 40x, 0.255 um/px)",
+   "cancer": "Gastric (precursor lesion: intestinal metaplasia; OLGIM risk staging)",
+   "task": "Patch-level binary classification (IM vs control), IM percentage quantification and OLGIM staging; inter-observer agreement analysis",
+   "preprocessing": "U-Net (ResNet18 backbone) pre-trained on GlaS colorectal glands, fine-tuned on 2,434 gastric glands (Dice 0.77 +/- 0.22 on 730 test glands) to define glandular regions; grid of 256x256 fields of view labelled IM if overlapping expert-annotated regions (annotation by the most experienced pathologist, Web Annotation Data Model).",
+   "statistical_methods": "Precision, sensitivity, F1, AUC as mean +/- SD over three experimental runs; Fleiss' kappa (three pathologists), pairwise Cohen's kappa (pathologist-pathologist and pathologist-model), Spearman correlation between model and pathologist estimates.",
+   "ai_architectures": "ImageNet-pretrained ResNet50, DenseNet121, ConvNeXtTiny each with an MLP head (dropout, FC, batch norm, softmax); UNI2-h pathology foundation model as frozen feature extractor + MLP.",
+   "training_strategy": "Two-stage: 30-epoch warm-up (backbone frozen, MLP only) then 30-epoch fine-tuning with deepest 20% of layers unfrozen; learning rate and dropout tuned on three runs; online 90-degree rotations and class weights for the 9:1 non-metaplasia:metaplasia imbalance.",
+   "validation_strategy": "Case-level partition (73/32/44) of cohort 1; independent external test on cohort 2 (different clinical context, same laboratory pipeline). Test sets left aside from the beginning.",
+   "metrics": [
+    "F1",
+    "AUC",
+    "precision",
+    "sensitivity",
+    "Fleiss kappa",
+    "Cohen kappa",
+    "Spearman rho",
+    "Dice"
+   ],
+   "quantitative_results": "Best model ConvNeXtTiny, field-of-view level. Internal test: precision 0.79 +/- 0.01, sensitivity 0.80 +/- 0.01, F1 0.80 +/- 0.01, AUC 0.91 +/- 0.01. External test (56 patients): precision 0.78, sensitivity 0.69, F1 0.73 +/- 0.01, AUC 0.83 +/- 0.01. ResNet50 internal F1 0.79/AUC 0.90, external F1 0.68/AUC 0.79; DenseNet121 internal F1 0.77/AUC 0.89, external F1 0.68/AUC 0.82; UNI2-h internal F1 0.72/AUC 0.84, external F1 0.62/AUC 0.75 (sensitivity 0.51). Pathologist Fleiss' kappa 0.31 (antrum) and 0.41 (corpus); pairwise Cohen's kappa 0.20-0.48 among pathologists, 0.12-0.35 between pathologists and model. Spearman rho 0.732 +/- 0.011 (OLGIM stage) and 0.893 +/- 0.022 (IM percentage). Pathologists tended to assign higher IM percentages than the model. SDs reflect three runs, not confidence intervals on patients.",
+   "comparison_with_clinicians": "Three recently graduated pathologists estimated IM percentage blindly per biopsy; their mutual agreement (kappa 0.20-0.48) was higher than model-pathologist agreement (0.12-0.35). The model is therefore NOT shown to agree better with pathologists; the claim is greater consistency (lower variability) of the automatic estimate. No pathologist-versus-model diagnostic accuracy against a reference standard other than annotated regions is reported.",
+   "conclusions": "Deep learning can reliably detect and quantify IM with high performance and gives consistent estimates that may reduce subjectivity; further multi-centre validation and subtyping (complete/incomplete IM) needed.",
+   "limitations_stated": "Cross-sectional biopsies only; annotations include stroma and normal glands (bias); multifocal IM and five-biopsy sampling may miss lesions; complete vs incomplete IM not distinguished (no annotations); atrophy not assessed; pathologists recently graduated, which may explain low agreement.",
+   "limitations_appraisal": "Ground truth is the region annotation of a single pathologist (the most experienced) while agreement is evaluated against three others; no clinical outcome (cancer development) endpoint, so clinical value of IM percentage as risk is not tested. External cohort differs in prevalence (73% OLGIM 0) and age; external F1 drop (0.80 to 0.73) and low sensitivity (0.69) show limited transfer. Results are field-of-view level; case-level OLGIM accuracy is not reported against a reference. Only 205 cases, and a single scanner. Performance spread given as SD over three runs on one split, no patient-level bootstrap CIs. Foundation model UNI2-h was used only frozen, weakening that comparison. Training cohort of asymptomatic volunteers has a spectrum different from clinical referral practice.",
+   "contribution": "First CIM@LAB WSI study on gastric IM quantification with a multi-pathologist comparison and an external hospital cohort; releases data on Harvard Dataverse.",
+   "code_availability": "No code repository stated in the text sections read (search for GitHub returned none); 'Pendiente de verificación' whether code is released.",
+   "data_availability": "Internal and external data publicly available at Harvard Dataverse, doi 10.7910/DVN/NVUCW8 (reference 59 in the paper).",
+   "relevance_to_profile": "Strong: patient-level split, external cohort, agreement statistics (Fleiss/Cohen kappa) and a clear statistical question (reliability of a semiquantitative score) suited to a statistics-oriented PhD.",
+   "possible_extensions": "Case-level calibration of OLGIM stage with uncertainty (bootstrap/hierarchical models over patches), multi-annotator label modelling (e.g. Dawid-Skene), survival/progression endpoints with follow-up, domain adaptation to reduce external drop, IM subtype classification.",
+   "rigor": {
+    "patient_level_split": "yes (case-level split: 73/32/44 cases; external 56 cases)",
+    "leakage_assessment": "Case-level partition makes patch leakage unlikely; the gland U-Net was fine-tuned on 15 randomly selected cases from the 205 (not stated whether excluded from test) - possible minor leakage; not discussed.",
+    "nested_cv": "no (hyper-parameters tuned in three runs on validation; no nested CV)",
+    "external_validation": "yes (56 patients, Hospital Universitario Nacional)",
+    "temporal_validation": "not reported",
+    "geographic_validation": "partial (Nariño volunteers vs Bogotá hospital patients, both Colombia)",
+    "prospective": "no (retrospective)",
+    "confidence_intervals": "SD across three runs only; no CIs",
+    "bootstrap": "no",
+    "significance_testing": "Spearman correlation reported; no formal test of model vs pathologist differences",
+    "calibration": "not reported",
+    "decision_curve": "not reported",
+    "class_imbalance": "9:1 handled by class weights and rotations",
+    "interobserver_variability": "Yes, central: Fleiss' kappa 0.31/0.41, Cohen 0.20-0.48 (pathologists) and 0.12-0.35 (model-pathologist)",
+    "spectrum_bias_risk": "moderate-high: cohort 1 asymptomatic volunteers, cohort 2 symptomatic without prior GCa; no cancer cases",
+    "selection_bias_risk": "moderate: cohort sizes small; selection process for 56 patients from a larger study not detailed",
+    "reproducibility": "Data public (Harvard Dataverse); code release not confirmed",
+    "clinical_utility": "Not demonstrated; proposed as a second reader",
+    "reporting_guideline": "none cited"
+   }
+  },
+  {
+   "doi": "10.1038/s41597-025-04401-5",
+   "pmid": "39824869",
+   "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11742658/ (PMC OA, CC BY 4.0; full text read via NCBI efetch PMC XML)",
+   "title": "GastroHUN an Endoscopy Dataset of Complete Systematic Screening Protocol for the Stomach",
+   "authors_main": "Bravo D, Frias J, Vera F, Trejos J, Martínez C, Gómez M, González F, Romero E",
+   "year": 2025,
+   "venue": "Scientific Data",
+   "peer_reviewed": true,
+   "type": "original",
+   "access_level": "full_text",
+   "group_link": "Diego Bravo (first author, doctoral student; [email in source] on paper) and Eduardo Romero (last/corresponding). Affiliations printed: Universidad Nacional de Colombia; 'Computer Imaging and Medical Applications Laboratory (CIM@LAB), Bogotá'; Martín Gómez: 'Universidad Nacional de Colombia, Medicina Interna' and 'Hospital Universitario Nacional de Colombia, Gastroeneterology' [sic].",
+   "objective": "Release a public upper-GI endoscopy dataset following the complete systematic screening protocol (SSS, Kenshi Yao; 22 gastric landmarks) with multi-expert labels, and provide image and sequence classification baselines.",
+   "clinical_problem": "Missed early gastric cancer and premalignant lesions in upper endoscopy; incomplete photodocumentation/quality of stomach coverage.",
+   "design": "dataset descriptor with retrospective collection (2019-2023) and benchmark baselines",
+   "population_dataset": "Hospital Universitario Nacional de Colombia, Bogotá, single centre; procedures 2019-2023; annotated by 4 gastroenterologists (2 fellows Team A, 2 gastroenterologists Team B) in a quadruple-blind process. Ethics approval CEI-2019-06-10; informed consent; anonymised.",
+   "sample_size": {
+    "patients": 387,
+    "images": 8834,
+    "lesions": null,
+    "samples": null,
+    "wsis": null,
+    "patches": null,
+    "other": "4,729 labelled 10-second sequences from 223 patients; 237 full videoendoscopies from 233 patients (63.9 GB); 23 classes (22 landmarks + NA); total 96.86 GB. Image split by patient 70/15/15: 270/58/59 patients; images 6,165 train/1,316 val/803 test (consensus-all label setting 3,722/793/803); sequences 3,401/654/394 (159/32/32 patients). Mean age females 63.2 +/- 15.1 y (60%), males 61.3 +/- 16.4 y (40%)."
+   },
+   "modality": "White-light upper gastrointestinal endoscopy images and video (Olympus EVIS EXERA III CV-190)",
+   "cancer": "Gastric (screening/quality; dataset includes diagnoses, H. pylori and OLGA labels for 237 videos; not a tumour-labelled dataset)",
+   "task": "Anatomical landmark classification (image and temporal sequence), annotation reliability, benchmark",
+   "preprocessing": "Metadata removed, hash renamed, frames outside the body removed; images resized to 224x224 (Lanczos); sequences at 15 fps, 10 s centred on annotated frame.",
+   "statistical_methods": "Cohen's kappa (inter- and intra-rater; 905 images = 9.76% shown twice), Fleiss' kappa per patient to stratify the split by quartiles; bootstrap (100 iterations, 50% of complete-consensus samples per patient) with 95% t-based CIs for precision/recall/F1 (macro and weighted).",
+   "ai_architectures": "16 CNN/ViT models from ConvNeXt, ResNet, VGG and ViT families (ImageNet_V1 weights; best ConvNeXt_Large); sequence models: multi-layer GRU and Transformer encoder on ConvNeXt_Tiny frame embeddings (23-frame window, 1.53 s).",
+   "training_strategy": "Warm-up 10 epochs (classification layers), then fine-tuning the final 40% of feature layers for up to 100 epochs with early stopping on validation macro-F1 (patience 10); Adam, weighted cross-entropy.",
+   "validation_strategy": "Patient-level stratified split (70/15/15); test = images with complete four-expert agreement (803 images); several training-label agreement strategies (Table 4).",
+   "metrics": [
+    "macro/weighted precision",
+    "recall",
+    "F1",
+    "Cohen kappa",
+    "Fleiss kappa",
+    "bootstrap 95% CI"
+   ],
+   "quantitative_results": "Test set 803 images (complete agreement, 59 patients). ConvNeXt_Large macro precision 88.83 +/- 0.20, recall 88.54 +/- 0.23, F1 88.25 +/- 0.22; weighted F1 88.71 +/- 0.20 (mean +/- margin of error, 95% bootstrap CI). ConvNeXt_Base macro F1 87.16 +/- 0.29; ConvNeXt_Tiny 86.79 +/- 0.26; ConvNeXt_Small 86.47 +/- 0.28; ResNet152 85.28 +/- 0.27. ConvNeXt_Tiny trained on fellow-agreement labels (FG) macro F1 87.05 +/- 0.21 versus best single annotator label (G1) 84.82 +/- 0.23. Highest model-annotator kappa 0.701 (model vs G1); highest inter-annotator 0.790 (G1 vs FG1). Reduced accuracy in middle body (L3,P3,G3) and cardia/lesser curvature/posterior wall. Sequence-classification numbers not extracted.",
+   "comparison_with_clinicians": "Model-annotator Cohen's kappa 0.701 (max) vs inter-annotator kappa up to 0.790 on the full test set; model not compared on a diagnostic outcome.",
+   "conclusions": "GastroHUN is a reliable benchmark for stomach landmark recognition and video analysis; baselines show high but imperfect performance and areas of concern where lesions are most often missed.",
+   "limitations_stated": "Test restricted to complete-agreement images (misses real-world label variability); weaker performance in cardia, lesser curvature, posterior wall; future work on label disagreement; single hospital (implicitly, data from one unit).",
+   "limitations_appraisal": "Single-centre, single endoscope vendor (Olympus), no lesion/cancer ground truth for the landmark task - clinical cancer-detection relevance is indirect. Test set restricted to complete-agreement images (803 images) likely inflates metrics relative to all test-patient images. Confidence intervals come from a 100-iteration bootstrap that resamples 50% of samples per patient, so they quantify test-sampling stability, not patient-level uncertainty. Several images are video screenshots (781) while others are camera captures (8,053), a possible domain mix. Dataset-level temporal drift not assessed.",
+   "contribution": "Largest public annotated upper-endoscopy dataset from Latin America following a complete systematic protocol, with video sequences and diagnosis metadata; enables quality-audit models (later MICCAI 2025 audit paper).",
+   "code_availability": "https://github.com/Cimalab-unal/GastroHUN (code, splits, trained models)",
+   "data_availability": "figshare doi 10.6084/m9.figshare.27308133 (per the group's earlier evidence file and the Scientific Data article); CC BY 4.0 article licence",
+   "relevance_to_profile": "High for statistical work on annotator agreement, label noise and learning from multi-rater labels, and for quality/coverage metrics in endoscopy.",
+   "possible_extensions": "Multi-rater noisy-label models, uncertainty calibration, coverage/quality scoring for screening audit, linking videos with H. pylori/OLGA/metaplasia outcomes, domain generalisation to other hospitals.",
+   "rigor": {
+    "patient_level_split": "yes (stratified by patient with Fleiss kappa quartiles)",
+    "leakage_assessment": "Patient-level split and published split CSVs; video-frame screenshots and sequences share patients with images but sets are aligned across tasks",
+    "nested_cv": "no",
+    "external_validation": "no (single hospital)",
+    "temporal_validation": "no (2019-2023 pooled)",
+    "geographic_validation": "no",
+    "prospective": "no (retrospective)",
+    "confidence_intervals": "yes, 95% bootstrap CIs (100 iterations)",
+    "bootstrap": "yes (100 iterations, 50% of consensus samples per patient)",
+    "significance_testing": "no formal tests; CIs and rank distribution only",
+    "calibration": "not reported",
+    "decision_curve": "not reported",
+    "class_imbalance": "weighted cross-entropy; macro and weighted metrics reported",
+    "interobserver_variability": "Yes (4 raters; pairwise Cohen kappa, intra-rater on 905 repeated images, agreement-level labels)",
+    "spectrum_bias_risk": "moderate: referral population of one tertiary unit, includes diverse diagnoses but no tumour-labelled targets",
+    "selection_bias_risk": "moderate: retrospective selection of procedures with photodocumentation",
+    "reproducibility": "high: public data, code, splits and trained models",
+    "clinical_utility": "indirect (quality assessment and landmark localisation)",
+    "reporting_guideline": "none cited"
+   }
+  },
+  {
+   "doi": "10.1016/j.ultrasmedbio.2022.04.006",
+   "pmid": "35613973",
+   "full_text_url": null,
+   "title": "Robust Descriptor of Pancreatic Tissue for Automatic Detection of Pancreatic Cancer in Endoscopic Ultrasonography",
+   "authors_main": "Ruano J, Jaramillo M, Gómez M, Romero E",
+   "year": 2022,
+   "venue": "Ultrasound in Medicine & Biology",
+   "peer_reviewed": true,
+   "type": "original",
+   "access_level": "abstract_only",
+   "group_link": "Josué Ruano (first author; 'Ruano Balseca' on lab site, doctoral student) and Eduardo Romero (last/corresponding author, address printed on PubMed record). PubMed affiliation: 'Computer Imaging and Medical Applications Laboratory, Universidad Nacional de Colombia, Bogotá'; Martín Gómez: 'Medicina Interna, Universidad Nacional de Colombia'. Full text not accessible (paywalled; ScienceDirect returned 403).",
+   "objective": "Automatic second-reader detection of pancreatic cancer over an entire EUS procedure rather than pre-selected frames, using a robust interest-point descriptor.",
+   "clinical_problem": "Pancreatic cancer mortality of 98% and 5-year survival of 6.7% (as quoted); experienced gastroenterologists detect about 80% of early-stage cancers by EUS.",
+   "design": "retrospective, repeated random splitting (abstract-level information)",
+   "population_dataset": "55 participants (single data set; centre not stated in abstract): 18 pancreatic cancer (16,585 frames) and 37 non-cancer (49,664 frames).",
+   "sample_size": {
+    "patients": 55,
+    "images": null,
+    "lesions": null,
+    "samples": null,
+    "wsis": null,
+    "patches": null,
+    "other": "66,249 frames total (16,585 cancer + 49,664 non-cancer), from 18 PC and 37 non-PC subjects"
+   },
+   "modality": "Endoscopic ultrasonography (video frames)",
+   "cancer": "Pancreatic",
+   "task": "Frame-level binary classification (PC vs non-PC) over whole procedures",
+   "preprocessing": "No reportado en el resumen (texto completo no consultado)",
+   "statistical_methods": "Accuracy, sensitivity, specificity over 10 random splits (abstract); other statistics No reportado en el resumen (texto completo no consultado)",
+   "ai_architectures": "SURF interest points; 64 gradient features at selected locations; frame vector from statistics over 15 groups of scales; SVM and AdaBoost classifiers; deep learning used as comparison.",
+   "training_strategy": "No reportado en el resumen (texto completo no consultado)",
+   "validation_strategy": "Random splitting repeated 10 times (abstract does not say whether the split is by participant; frames from the same patient could appear in train and test if frame-level)",
+   "metrics": [
+    "accuracy",
+    "sensitivity",
+    "specificity"
+   ],
+   "quantitative_results": "Abstract: accuracy 92.1%, sensitivity 96.3%, specificity '87.8.3%' (typo in abstract; likely 87.8%); results 'stable in noisy experiments while deep learning approaches fail to maintain similar performance'. CIs: not in abstract.",
+   "comparison_with_clinicians": "No reportado en el resumen (texto completo no consultado)",
+   "conclusions": "The proposed descriptor-based approach detects PC in whole EUS procedures robustly and outperforms deep learning under noise (per abstract).",
+   "limitations_stated": "No reportado en el resumen (texto completo no consultado)",
+   "limitations_appraisal": "From abstract only and the group's earlier file: very small cohort (18 cancer patients), repeated random splitting with no stated external test set, and unclear patient-level separation (leakage risk if frames were split). Deep-learning baselines apparently trained on very small data. These points cannot be verified without the full text.",
+   "contribution": "Early CIM@LAB EUS pancreatic cancer work; the lab lists a pancreatic EUS image database on its software page (unverified link).",
+   "code_availability": "No reportado en el resumen (texto completo no consultado)",
+   "data_availability": "No reportado en el resumen (texto completo no consultado)",
+   "relevance_to_profile": "Relevant to small-sample classification and leakage/validation design in medical video; rigour must be verified in the full text.",
+   "possible_extensions": "Patient-level cross-validation with CIs, multicentre validation, calibration, comparison with endosonographers, weakly supervised localisation.",
+   "rigor": {
+    "patient_level_split": "not reported (abstract)",
+    "leakage_assessment": "No reportado en el resumen (texto completo no consultado)",
+    "nested_cv": "No reportado en el resumen (texto completo no consultado)",
+    "external_validation": "not reported in abstract (none apparent)",
+    "temporal_validation": "No reportado en el resumen (texto completo no consultado)",
+    "geographic_validation": "No reportado en el resumen (texto completo no consultado)",
+    "prospective": "No reportado en el resumen (texto completo no consultado)",
+    "confidence_intervals": "No reportado en el resumen (texto completo no consultado)",
+    "bootstrap": "No reportado en el resumen (texto completo no consultado)",
+    "significance_testing": "No reportado en el resumen (texto completo no consultado)",
+    "calibration": "No reportado en el resumen (texto completo no consultado)",
+    "decision_curve": "No reportado en el resumen (texto completo no consultado)",
+    "class_imbalance": "Frames: 16,585 vs 49,664 (abstract); handling No reportado en el resumen (texto completo no consultado)",
+    "interobserver_variability": "No reportado en el resumen (texto completo no consultado)",
+    "spectrum_bias_risk": "unclear (abstract only; non-PC group composition unknown)",
+    "selection_bias_risk": "unclear",
+    "reproducibility": "No reportado en el resumen (texto completo no consultado)",
+    "clinical_utility": "No reportado en el resumen (texto completo no consultado)",
+    "reporting_guideline": "No reportado en el resumen (texto completo no consultado)"
+   }
+  },
+  {
+   "doi": "10.1038/s41698-023-00403-x",
+   "pmid": "37264091",
+   "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10235089/ (PMC OA, CC BY 4.0; full text read via NCBI efetch PMC XML)",
+   "title": "Deep computational image analysis of immune cell niches reveals treatment-specific outcome associations in lung cancer",
+   "authors_main": "Barrera C, Corredor G, Viswanathan VS, Ding R, Toro P, Fu P, Buzzy C, Lu C, Velu P, Zens P, Berezowska S, Belete M, Balli D, Chang H, Baxi V, Syrigos K, Rimm DL, Velcheti V, Schalper K, Romero E, Madabhushi A",
+   "year": 2023,
+   "venue": "npj Precision Oncology",
+   "peer_reviewed": true,
+   "type": "original",
+   "access_level": "full_text",
+   "group_link": "Eduardo Romero is a co-author (second-to-last position; affiliation printed: 'Universidad Nacional de Colombia, Facultad de Medicina, Bogotá, Colombia'). First author Cristian Barrera (Emory, listed as a former CIM@LAB member) and corresponding/last author Anant Madabhushi (Emory/Georgia Tech lab). NOT a group-led paper: included as the group's documented survival/prognosis-from-WSI work with a US collaborator. Germán Corredor (collaborator on CIM@LAB site) is second author.",
+   "objective": "Develop PhenoTIL, a computational pathology biomarker clustering tumour-infiltrating lymphocyte (TIL) phenotypes and spatial context on H&E images, and test association with overall survival (OS) under chemotherapy and immunotherapy in NSCLC.",
+   "clinical_problem": "TIL quantity alone poorly predicts treatment-specific outcome in lung adenocarcinoma (AD) and squamous cell carcinoma (SCC).",
+   "design": "retrospective multi-cohort (seven retrospective institutional cohorts) plus blinded evaluation on a completed phase-3 trial arm (CheckMate 057, NCT01673867)",
+   "population_dataset": "8 datasets D1-D8: Yale (D1, D2 TMAs; D3 with multiplex IF), Cleveland Clinic (D4 TMAs), TCGA (D5, 850 WSIs), UPenn (D6, 21 AD on nivolumab), Univ. of Bern (D7, 93 AD), BMS CheckMate 057 (D8, 358 AD). QC with HistoQC.",
+   "sample_size": {
+    "patients": 1774,
+    "images": null,
+    "lesions": null,
+    "samples": null,
+    "wsis": null,
+    "patches": null,
+    "other": "1,774 of 2,594 available patients included (820 excluded: 562 poor image quality, 258 missing information/histology); 1,189 AD and 585 SCC. D1 71, D2 71 (training: AD 44+43, SCC 27+28), D3 79, D4 231, D5 850 TCGA WSIs, D6 21, D7 93, D8 358 (WSIs, blind validation). RNA-seq for TCGA (AD 427, SCC 423)."
+   },
+   "modality": "H&E whole-slide images and tissue microarrays; quantitative multiplex immunofluorescence (D3); RNA-seq (TCGA)",
+   "cancer": "Non-small cell lung cancer (adenocarcinoma, squamous)",
+   "task": "Prognosis: overall-survival risk stratification from cell-level TIL phenotype clusters; biological pathway association",
+   "preprocessing": "HistoQC; nuclei segmentation and lymphocyte detection (deep learning, group code repositories); morphology/texture/context features per TIL; unsupervised clustering of TIL phenotypes.",
+   "statistical_methods": "Cox proportional hazards with elastic net on cluster abundances to define risk score (median cutoff); Kaplan-Meier with Mantel-Haenszel log-rank, HR with 95% CI, concordance index; multivariable Cox with clinical covariates; Wilcoxon/Pearson for pathways; gene-set enrichment FDR<0.05.",
+   "ai_architectures": "Deep-learning nuclei/TIL detection, UMAP/clustering of cell features, elastic-net Cox (PhenoTIL; models M_AD and M_SCC).",
+   "training_strategy": "Training only on D1+D2 (AD 87, SCC 55 patients; treated with chemotherapy); frozen models applied to D3-D8.",
+   "validation_strategy": "Independent validation cohorts across institutions and treatment types; D8 evaluated blindly by BMS statisticians (images only, no clinical data).",
+   "metrics": [
+    "HR",
+    "95% CI",
+    "C-index",
+    "log-rank p"
+   ],
+   "quantitative_results": "M_AD (AD, chemotherapy): training D1+D2 HR 1.73 (95% CI 1.04-2.87, p=0.035, C-index 0.711, n=87); D3 HR 2.24 (1.03-4.88, p=0.04, C 0.705, n=58); D4 HR 1.82 (1.12-2.94, p=0.015, C 0.689, n=145); D5 p=0.02, HR stated 5.88 with CI 1.51-2.15 (internally inconsistent in the text), C 0.645, n=427; D7 HR 1.89 (1.03-3.46, p=0.037, n=93). M_SCC: training HR 6.19 (2.08-18.4, p=0.001, n=55); D3 HR 3.36 (1.08-10.5, p=0.04, n=21); D4 HR 2.34 (1.21-4.5, p=0.01, n=86); D5 HR 1.38 (1.05-1.82, p=0.07, C 0.590, n=423). Immunotherapy: D6 (21 AD, nivolumab) HR 5.83 (1.53-22.26, p=0.004/0.01 in table); D8 nivolumab arm (n=204) HR 1.27 (0.93-1.70, p=0.15, not significant). In multivariable models PhenoTIL was significant in D2 (HR 0.43, 0.23-0.79), D3 (0.54), D6 (5.83) and D7 (0.53) but NOT in D1 (p=0.489), D4 (p=0.365) or D5 (p=0.688). TIL-density and TIL-spatial models were not prognostic (p>0.05).",
+   "comparison_with_clinicians": "No reportado (manual TIL percentage by an expert pathologist compared descriptively in D6: 63.6-70% of high-risk labelled low-TIL)",
+   "conclusions": "PhenoTIL identifies immune niches associated with OS across chemotherapy and immunotherapy cohorts and may serve as a treatment-specific prognostic biomarker, with links to immune pathways.",
+   "limitations_stated": "Retrospective design; training only on chemotherapy-treated cohorts so signature is prognostic, not validated as predictive of specific therapy; M_AD not associated with OS under monotherapy or three-agent regimens.",
+   "limitations_appraisal": "Training sets tiny (87 AD, 55 SCC) and many small validation subsets with wide CIs; many subgroup tests without multiplicity control; multivariable analyses show no independent effect in three of seven cohorts; D8 immunotherapy trial result non-significant; text inconsistency in D5 HR/CI; D6 percentages differ between text (70%) and figure caption (63.6%). Cohort heterogeneity (TMA vs WSI, 20x vs 40x, stage/treatment mix) risks batch effects; median cut-off derived on training data. Dichotomisation loses information; calibration not assessed.",
+   "contribution": "Shows a CIM@LAB-linked prognostic pipeline from H&E WSIs with eight multi-institutional cohorts including a trial arm; collaboration with Case Western/Emory.",
+   "code_availability": "https://github.com/maberyick/PhenoTIL_V1 plus nucleiSegmentationHEDL and LympDetect_HE_ML_V2 (stated in paper)",
+   "data_availability": "TCGA public; institutional cohorts only on reasonable request via data-sharing agreements",
+   "relevance_to_profile": "High for survival modelling (penalised Cox, C-index, multivariable adjustment) with multi-site validation and the pitfalls of subgroup inference.",
+   "possible_extensions": "Time-dependent AUC and calibration, continuous risk scores, interaction (predictive vs prognostic) tests with randomised arms, weakly supervised WSI survival models, harmonisation across scanners.",
+   "rigor": {
+    "patient_level_split": "yes (cohort-level: train D1+D2, test other cohorts; patient is unit)",
+    "leakage_assessment": "Cohort-wise separation reduces leakage; D8 blinded",
+    "nested_cv": "no",
+    "external_validation": "yes (D3-D8, several institutions and a trial)",
+    "temporal_validation": "not reported",
+    "geographic_validation": "yes (USA, Switzerland, Greece)",
+    "prospective": "no (retrospective; CheckMate 057 is a completed trial analysed retrospectively)",
+    "confidence_intervals": "yes (HR 95% CIs; C-index SE)",
+    "bootstrap": "not reported",
+    "significance_testing": "yes (log-rank, Wilcoxon; no multiplicity correction stated for subgroups)",
+    "calibration": "not reported",
+    "decision_curve": "not reported",
+    "class_imbalance": "n/a (survival); stage/treatment imbalance noted in Table 1",
+    "interobserver_variability": "not reported",
+    "spectrum_bias_risk": "moderate: heterogeneous cohorts, TCGA early stage; trial population second-line",
+    "selection_bias_risk": "moderate-high: 31.6% of patients excluded for image quality/missing data",
+    "reproducibility": "code public; most cohorts not shareable",
+    "clinical_utility": "exploratory prognostic biomarker only",
+    "reporting_guideline": "none cited"
+   }
+  },
+  {
+   "doi": "10.1038/s41698-025-01007-3",
+   "pmid": "40596437",
+   "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12216517/ (PMC OA, CC BY 4.0; full text read via NCBI efetch PMC XML)",
+   "title": "A novel structural modeling magnitude and orientation radiomic descriptor for evaluating response to neoadjuvant therapy in rectal cancers via MRI",
+   "authors_main": "Alvarez-Jimenez C, Antunes JT, DeSilvio T, Wei Z, Ismail M, Willis JE, Steinhagen E, Purysko A, Liska D, Krishnamurthi S, Crittenden M, Gough M, Young K, Madabhushi A, Romero E, Tiwari P, Viswanath SE",
+   "year": 2025,
+   "venue": "npj Precision Oncology",
+   "peer_reviewed": true,
+   "type": "original",
+   "access_level": "full_text",
+   "group_link": "Charlems Alvarez-Jimenez is first author with dual affiliation (Case Western Reserve University, and 'Computer Imaging and Medical Application Laboratory, Universidad Nacional de Colombia, Bogotá'); she is listed as a doctoral student of Doctorado en Ingeniería - Sistemas y Computación on cimalab.unal.edu.co. Eduardo Romero is a co-author (affiliation UNAL CIM@LAB); corresponding/last author is Satish Viswanath (CWRU). Co-led with CWRU.",
+   "objective": "Introduce StODeO, a radiomic descriptor of the magnitude and orientation of rectal wall deformation relative to a healthy rectal atlas on post-treatment T2w MRI, to evaluate pathologic response to neoadjuvant chemoradiation and ICI-based therapy.",
+   "clinical_problem": "Non-invasive evaluation of response after neoadjuvant therapy in locally advanced rectal cancer to select non-operative management vs surgery.",
+   "design": "retrospective multi-institutional discovery/hold-out validation plus a small prospective-trial external cohort (NCT02688712)",
+   "population_dataset": "S1: 75 prostate-cancer patients (non-diseased rectum, atlas building; UHCMC). S2: 88 rectal cancer patients after chemoradiation (UHCMC + Cleveland Clinic; 36%=32/88 downstaged ypT0-2). S3: 19 patients from the ICI trial NCT02688712 (Providence Cancer Institute; 7/19 =36.8% responders).",
+   "sample_size": {
+    "patients": 182,
+    "images": null,
+    "lesions": null,
+    "samples": null,
+    "wsis": null,
+    "patches": null,
+    "other": "From 424 identified, 182 included: S1 75 (atlas), S2 88 (discovery 40 UHCMC; hold-out validation 48 = 21 UHCMC + 27 CCF), S3 19 external. 11 scanner models, 3 manufacturers."
+   },
+   "modality": "Axial T2-weighted pelvic MRI (3D Slicer annotation; 0.781x0.781x4.0 mm resampling)",
+   "cancer": "Rectal adenocarcinoma (locally advanced)",
+   "task": "Response prediction (ypT0-2 vs ypT3-4 downstaging; composite clinical/pathologic response in trial)",
+   "preprocessing": "Manual rectal wall annotation (and U-Net automatic annotation in 21 patients); atlas construction by rigid/affine/deformable registration; deformation vector magnitude and orientation (MRF clustering, 5 angular bins); 764 radiomic texture features (Gabor, Sobel, CoLlAGe).",
+   "statistical_methods": "mRMR feature selection; LDA (also QDA, RF); 50 runs of 3-fold CV in discovery with bootstrapped AUC; Kruskal-Wallis with multiple-comparison correction; Wilcoxon rank-sum for robustness (Bonferroni 0.004); instability score; Spearman correlation with immune cell counts (FDR).",
+   "ai_architectures": "Classical radiomics + LDA/QDA/RF (no deep network for classification); U-Net only for annotation robustness.",
+   "training_strategy": "Feature selection and classifier training in discovery cohort only; hold-out evaluation in validation cohort; external evaluation by unsupervised consensus clustering/t-SNE in S3.",
+   "validation_strategy": "Hold-out validation (n=48) and an external trial cohort (n=19); 2D and 3D feature variants compared.",
+   "metrics": [
+    "AUC",
+    "accuracy",
+    "sensitivity",
+    "specificity",
+    "F-score",
+    "precision"
+   ],
+   "quantitative_results": "Best set F_mto (StODeO magnitude+orientation+texture), LDA, 2D: discovery AUC 0.86 (SD 0.04), accuracy 0.83, sens 0.87, spec 0.79 (50x3-fold CV, n=40); hold-out validation (n=48) AUC 0.77, accuracy 0.71, sensitivity 0.80, specificity 0.67, precision 0.52, F 0.63. StODeO-only validation AUC 0.70; texture-only 0.65. 3D validation AUC 0.66. Unsupervised clustering in discovery/validation/external identified 76%, 66% and 71% of responders. No CI on validation estimates. Top-ranked descriptors included Skewness-Gabor XY with p=0.444 and Variance-CoLlAGe p=0.075, i.e., selected features were not all individually significant. cTNM and wall volume performed worse (Supplementary Table S6).",
+   "comparison_with_clinicians": "Compared with clinical staging (cTNM) and rectal wall volume, which performed significantly worse than F_mto (numbers in supplement, not read)",
+   "conclusions": "StODeO combined with texture radiomics best evaluated response to chemoradiation and ICI therapy; larger validation is needed.",
+   "limitations_stated": "Atlas built from male prostate-cancer MRIs only; limited cohort size with stringent T2w axial inclusion; annotation variability addressed by U-Net comparison.",
+   "limitations_appraisal": "Validation n=48 with a 21-patient subset from the same institution as discovery; no CIs; hold-out AUC 0.77 vs discovery 0.86 suggests optimism; 3D validation AUC only 0.66; S3 n=19 with unsupervised evaluation only (no classifier AUC); endpoint ypT0-2 is a partial surrogate; feature selection by mRMR inside CV is described but leakage checks not stated; multi-parameter search (2D/3D, three classifiers) increases selective reporting risk.",
+   "contribution": "Novel atlas-based deformation descriptor of rectal wall; first structural rectal atlas; radiology-side (MRI) work with CWRU, showing the lab's cancer-radiology collaboration.",
+   "code_availability": "On reasonable request to corresponding authors",
+   "data_availability": "Clinical data only via institutional data-sharing agreements (IRB)",
+   "relevance_to_profile": "Good for statistics: small-n validation, feature selection, resampling and multiplicity issues in radiomics.",
+   "possible_extensions": "Bootstrap CIs and calibration on hold-out; larger multi-site cohorts; harmonisation (ComBat); DL-based registration; survival/organ-preservation endpoints.",
+   "rigor": {
+    "patient_level_split": "yes (one scan per patient; discovery/validation by cohort)",
+    "leakage_assessment": "Feature selection within discovery CV; validation cohort held out; 21 validation patients share institution with discovery",
+    "nested_cv": "not stated (50 repeats of 3-fold CV with feature selection in discovery)",
+    "external_validation": "partial (CCF 27 patients; trial cohort n=19 with clustering only)",
+    "temporal_validation": "not reported",
+    "geographic_validation": "no (US sites only)",
+    "prospective": "partial: S3 from a prospective trial, analysed retrospectively",
+    "confidence_intervals": "SD across CV runs; no CIs on validation metrics",
+    "bootstrap": "yes (bootstrapped AUC per run)",
+    "significance_testing": "yes (Kruskal-Wallis, Wilcoxon, Bonferroni, FDR)",
+    "calibration": "not reported",
+    "decision_curve": "not reported",
+    "class_imbalance": "noted (36% responders); no explicit correction reported",
+    "interobserver_variability": "partly: manual vs U-Net annotations compared, no significant differences",
+    "spectrum_bias_risk": "moderate: stringent inclusion, 156 of 311 excluded for lack of axial post-therapy T2w MRI",
+    "selection_bias_risk": "high: 182 of 424 patients retained; small cohorts",
+    "reproducibility": "low-moderate: code and data on request",
+    "clinical_utility": "exploratory",
+    "reporting_guideline": "none cited"
+   }
+  },
+  {
+   "doi": "10.1016/j.jpi.2024.100390",
+   "pmid": "39712979",
+   "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11662281/ (PMC OA, CC BY-NC-ND; full text read via NCBI efetch PMC XML)",
+   "title": "Engineered feature embeddings meet deep learning: A novel strategy to improve bone marrow cell classification and model transparency",
+   "authors_main": "Tarquino J, Rodríguez J, Becerra D, Roa-Peña L, Romero E",
+   "year": 2024,
+   "venue": "Journal of Pathology Informatics",
+   "peer_reviewed": true,
+   "type": "original",
+   "access_level": "full_text",
+   "group_link": "Jonathan Tarquino (first author, doctoral student) and Eduardo Romero (last and corresponding author). Affiliation printed: 'Computer Imaging and Medical Application Laboratory, Universidad Nacional de Colombia, Bogotá'; pathologists D. Becerra and L. Roa-Peña from the UNAL Department of Pathology.",
+   "objective": "Region-attention embedding: arrange engineered shape/colour/texture/fractal features by cell region (whole cell, nucleus, cytoplasm) into a 12x12 matrix fed to CNNs to classify 21 bone marrow cell subtypes with interpretable relevance.",
+   "clinical_problem": "Manual cytomorphology of bone marrow cells for haematological diagnosis (including haematological malignancies) is a bottleneck; deep models are black boxes.",
+   "design": "benchmark on a public dataset (retrospective)",
+   "population_dataset": "Public 'Bone-Marrow-Cytomorphology_MLL_Helmholtz_Fraunhofer' (TCIA): 171,374 single-cell images from 945 patients with haematologic diseases; 21 classes; after excluding partial cells 111,855 images used.",
+   "sample_size": {
+    "patients": 945,
+    "images": 111855,
+    "lesions": null,
+    "samples": null,
+    "wsis": null,
+    "patches": null,
+    "other": "Dataset 171,374 single-cell images (250x250, 40x oil). Used 111,855: 80% (89,484) train/validation via 3 repeats of 3-fold CV and 20% (22,371) unseen test, stratified by class. Segmentation check on 407 manually segmented images."
+   },
+   "modality": "Brightfield microscopy single-cell images of bone marrow smears (May-Grünwald-Giemsa/Pappenheim)",
+   "cancer": "Haematologic malignancies (cell-subtype morphology, including blasts)",
+   "task": "21-class cell classification with interpretability",
+   "preprocessing": "Colour-space nucleus segmentation + Otsu (Dice 0.86 nucleus, 0.71 cytoplasm on 407 images); 144 engineered features (shape, colour moments, GLCM texture, fractal dimension) per region; min-max normalisation.",
+   "statistical_methods": "Accuracy, precision, recall, F1, specificity (macro and weighted; mean +/- SD across folds/repeats); Grad-CAM thresholding at 90% for feature relevance; data ablation (1,000 and 2,000 images per class).",
+   "ai_architectures": "Xception and ResNet-50 on region-attention embedding (12x12x3); SVM (linear, RBF, polynomial) and random forest baselines on feature vectors.",
+   "training_strategy": "Grid search for ML; DL trained with 3x3-fold CV on 80% split.",
+   "validation_strategy": "Stratified image-level 80/20 split; internal CV on 80%, one unseen 20% test; no independent dataset.",
+   "metrics": [
+    "weighted F1",
+    "macro F1",
+    "accuracy",
+    "precision",
+    "recall",
+    "specificity"
+   ],
+   "quantitative_results": "Validation (3x3-fold, n=89,484): Xception+embedding weighted F1 0.82 +/- 0.15, macro F1 0.69 +/- 0.25; ResNet50+embedding weighted F1 0.67, macro 0.48. Xception on raw images best F1 0.69. SVM polynomial weighted F1 0.60 (macro 0.35) in validation; on independent test weighted F1 0.60, macro 0.36. Unseen test (n=22,371) Xception+embedding weighted F1 0.56. Per class: segmented neutrophils F1 0.89; abnormal eosinophil F1 0.33 (7-8 images).",
+   "comparison_with_clinicians": "No reportado",
+   "conclusions": "Engineered region-attention embeddings improve cell-classification and give region/feature-level interpretability.",
+   "limitations_stated": "Dependence on cell-region segmentation; no independent multi-centre dataset.",
+   "limitations_appraisal": "Large gap between validation F1 0.82 and unseen-test F1 0.56 (and wide SDs 0.15-0.25); the splits are image-level and stratified by class, with 945 patients and many cells per patient, so cells from the same patient are likely in train and test (patient leakage not assessed, patient-level split not reported). Class imbalance severe (8 to 29,424 images). Comparison with literature values (e.g. 0.81 Siamese) uses different validation designs. Task is cell morphology classification rather than diagnosis, so clinical relevance to cancer detection is indirect.",
+   "contribution": "Interpretable feature-embedding approach; documents CIM@LAB's cytology/haematology pathology line.",
+   "code_availability": "Not stated in the sections read",
+   "data_availability": "Public TCIA dataset https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=101941770",
+   "relevance_to_profile": "Useful as a case study on split design, imbalance and metric choice (macro vs weighted); simple methods that can be made statistically rigorous.",
+   "possible_extensions": "Patient-grouped CV, calibration, uncertainty, hierarchical/ordinal cell lineage models, external datasets.",
+   "rigor": {
+    "patient_level_split": "no/not reported (image-level stratified split)",
+    "leakage_assessment": "Not assessed; high risk of same-patient cells across folds",
+    "nested_cv": "no",
+    "external_validation": "no",
+    "temporal_validation": "not reported",
+    "geographic_validation": "no (single public dataset, Munich)",
+    "prospective": "no",
+    "confidence_intervals": "SD across folds only",
+    "bootstrap": "no",
+    "significance_testing": "no formal tests",
+    "calibration": "not reported",
+    "decision_curve": "not reported",
+    "class_imbalance": "stratified split; macro and weighted metrics; imbalance acknowledged",
+    "interobserver_variability": "not reported",
+    "spectrum_bias_risk": "moderate: single-centre public dataset with 21 classes",
+    "selection_bias_risk": "moderate: 35% of images excluded for partial cells",
+    "reproducibility": "data public; code not stated",
+    "clinical_utility": "not demonstrated",
+    "reporting_guideline": "none cited"
+   }
+  }
+ ],
+ "projects": [
+  {
+   "name": "Program for the Early Detection of Premalignant Lesions and Gastric Cancer in urban, rural and dispersed areas in the Department of Nariño",
+   "acronym": null,
+   "pi": "Pendiente de verificación",
+   "coordinator": "Pendiente de verificación",
+   "participants": [
+    "CIM@LAB",
+    "CIEDYN foundation (Pasto)",
+    "Hospital Universitario Nacional de Colombia"
+   ],
+   "start": null,
+   "end": null,
+   "status": "active (funding acknowledged in 2024-2026 papers; current status not verified)",
+   "funder": "Ministerio de Ciencia, Tecnología e Innovación (MinCiencias), call No. 920 of 2022",
+   "budget": "Información no disponible públicamente",
+   "grant_id": "Project code 110192092345 (Cano 2026) and 110192092354 (Bravo 2025; Tarquino 2024) - the two papers print different codes, one is probably a typo",
+   "objectives": "Early detection of premalignant lesions and gastric cancer in Nariño",
+   "methods": "Endoscopy, histopathology digitisation, AI analysis",
+   "data": "GastroHUN; IM WSIs",
+   "results": "Papers acknowledging it",
+   "derived_publications": [
+    "10.1038/s41598-025-32737-w",
+    "10.1038/s41597-025-04401-5",
+    "10.1016/j.jpi.2024.100390"
+   ],
+   "software": [
+    "https://github.com/Cimalab-unal/GastroHUN"
+   ],
+   "scientific_impact": "Open dataset and IM quantification",
+   "clinical_impact": "Not documented",
+   "continuation": "Pendiente de verificación",
+   "url": "https://doi.org/10.1038/s41598-025-32737-w"
+  },
+  {
+   "name": "Implementation of a Network for Research, Technological Development and Innovation in Digital Pathology supported by Industry 4.0 technologies",
+   "acronym": "RedPat",
+   "pi": "Pendiente de verificación",
+   "coordinator": "Pendiente de verificación",
+   "participants": [
+    "Pendiente de verificación"
+   ],
+   "start": null,
+   "end": null,
+   "status": "Pendiente de verificación",
+   "funder": "Sistema General de Regalías (SGR) via OCAD FCTeI and MinCiencias",
+   "budget": "Información no disponible públicamente",
+   "grant_id": "BPIN 2019000100060",
+   "objectives": "Digital pathology network",
+   "methods": "Pendiente de verificación",
+   "data": "Pendiente de verificación",
+   "results": "Pendiente de verificación",
+   "derived_publications": [
+    "10.1038/s41598-025-32737-w"
+   ],
+   "software": [],
+   "scientific_impact": "Pendiente de verificación",
+   "clinical_impact": "Pendiente de verificación",
+   "continuation": "Pendiente de verificación",
+   "url": "https://doi.org/10.1038/s41598-025-32737-w"
+  },
+  {
+   "name": "Proposal for the strategic plan for the establishment of the Center of Excellence (Inter-Sites) in Medicine and Artificial Intelligence (SemAI)",
+   "acronym": "SemAI",
+   "pi": "Pendiente de verificación",
+   "coordinator": "Universidad Nacional de Colombia",
+   "participants": [
+    "Pendiente de verificación"
+   ],
+   "start": null,
+   "end": null,
+   "status": "proposal (as described: strategic plan proposal)",
+   "funder": "National Call for Proposals Bank for the Consolidation of Centers of Excellence 2020-2021, Universidad Nacional de Colombia",
+   "budget": "Información no disponible públicamente",
+   "grant_id": "project 52895",
+   "objectives": "Strategic plan for a Medicine and AI centre of excellence",
+   "methods": "Pendiente de verificación",
+   "data": "Pendiente de verificación",
+   "results": "Pendiente de verificación",
+   "derived_publications": [
+    "10.1038/s41598-025-32737-w"
+   ],
+   "software": [],
+   "scientific_impact": "Pendiente de verificación",
+   "clinical_impact": "Pendiente de verificación",
+   "continuation": "Pendiente de verificación",
+   "url": "https://doi.org/10.1038/s41598-025-32737-w"
+  },
+  {
+   "name": "Urkunina5000: prevalence of premalignant gastric lesions and effect of H. pylori eradication in Nariño",
+   "acronym": "Urkunina5000",
+   "pi": "Pendiente de verificación",
+   "coordinator": "CIEDYN foundation (partner)",
+   "participants": [
+    "CIEDYN"
+   ],
+   "start": null,
+   "end": null,
+   "status": "finished (data used retrospectively)",
+   "funder": "Sistema General de Regalías / Gobernación de Nariño via OCAD Pacífico (Agreement 057 of 2017) per the Data availability statement",
+   "budget": "Información no disponible públicamente",
+   "grant_id": "BPIN 20150000100064",
+   "objectives": "Endoscopic and pathological characterisation in 5000 volunteers from 55 villages",
+   "methods": "Endoscopy+pathology",
+   "data": "149 volunteers' slides used by CIM@LAB",
+   "results": "Source cohort for IM study",
+   "derived_publications": [
+    "10.1038/s41598-025-32737-w"
+   ],
+   "software": [],
+   "scientific_impact": "Data source",
+   "clinical_impact": "Not documented",
+   "continuation": "Pendiente de verificación",
+   "url": "https://doi.org/10.1038/s41598-025-32737-w"
+  },
+  {
+   "name": "International collaborations evidenced by co-authorship and by the Hermes record",
+   "acronym": null,
+   "pi": "Eduardo Romero",
+   "coordinator": null,
+   "participants": [
+    "Case Western Reserve University (Viswanath), Emory University (Madabhushi), ENSTA Paris (Manzanera)",
+    "Hermes also lists agreements with Université de Rennes and collaborations with URJC Madrid, UCL, Dundee, USC, among others"
+   ],
+   "start": null,
+   "end": null,
+   "status": "various",
+   "funder": "Not applicable",
+   "budget": null,
+   "grant_id": null,
+   "objectives": "Joint studies",
+   "methods": null,
+   "data": null,
+   "results": "10.1038/s41698-025-01007-3; 10.1038/s41698-023-00403-x; 10.1016/j.compmedimag.2024.102390",
+   "derived_publications": [
+    "10.1038/s41698-025-01007-3",
+    "10.1038/s41698-023-00403-x",
+    "10.1016/j.compmedimag.2024.102390"
+   ],
+   "software": [],
+   "scientific_impact": null,
+   "clinical_impact": null,
+   "continuation": null,
+   "url": "http://www.hermes.unal.edu.co/pages/Consultas/Grupo.xhtml?idGrupo=1529&opcion=1"
+  }
+ ],
+ "datasets": [
+  {
+   "name": "GastroHUN",
+   "role": "created",
+   "publications": [
+    "10.1038/s41597-025-04401-5",
+    "10.1007/978-3-032-05141-7_4"
+   ],
+   "url": "https://github.com/Cimalab-unal/GastroHUN",
+   "access": "figshare doi 10.6084/m9.figshare.27308133",
+   "licence": "CC BY 4.0 (article); dataset licence not separately read"
+  },
+  {
+   "name": "Intestinal metaplasia gastric biopsy WSIs (internal+external cohorts)",
+   "role": "created",
+   "publications": [
+    "10.1038/s41598-025-32737-w"
+   ],
+   "url": "https://doi.org/10.7910/DVN/NVUCW8",
+   "access": "Harvard Dataverse (public per paper)",
+   "licence": "Pendiente de verificación"
+  },
+  {
+   "name": "Pancreatic endoscopic ultrasound image database",
+   "role": "created",
+   "publications": [
+    "10.1016/j.ultrasmedbio.2022.04.006"
+   ],
+   "url": "https://cimalab.unal.edu.co/software/",
+   "access": "Listed on the lab software page ('Base de datos de ecografías endoscópicas del páncreas'); access terms not verified",
+   "licence": "Pendiente de verificación"
+  },
+  {
+   "name": "DDTI thyroid ultrasound database",
+   "role": "created",
+   "publications": [],
+   "url": "https://cimalab.unal.edu.co/software/",
+   "access": "Listed on lab pages as open access database (not verified)",
+   "licence": "Pendiente de verificación"
+  },
+  {
+   "name": "Bone-Marrow-Cytomorphology MLL Helmholtz Fraunhofer",
+   "role": "used",
+   "publications": [
+    "10.1016/j.jpi.2024.100390"
+   ],
+   "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=101941770",
+   "access": "public (TCIA)",
+   "licence": "not read"
+  },
+  {
+   "name": "TCGA lung (LUAD/LUSC) WSIs and RNA-seq",
+   "role": "used",
+   "publications": [
+    "10.1038/s41698-023-00403-x"
+   ],
+   "url": "https://portal.gdc.cancer.gov",
+   "access": "public",
+   "licence": "TCGA terms"
+  }
+ ],
+ "doctoral": {
+  "programmes": [
+   {
+    "official_name": "Doctorado en Ingeniería - Sistemas y Computación (Sede Bogotá), SNIES 52729 (programme linked to CIM@LAB in Hermes; Hermes also lists Doctorado en Ingeniería - Ingeniería Mecánica y Mecatrónica and Doctorado en Ingeniería - Área de Ingeniería Eléctrica, and Maestría en Ingeniería Biomédica)",
+    "duration": "8 semesters and 135 credits according to a search-result description of the official programme document / 2017 CNA report (the documents were not read directly by this agent: Pendiente de verificación)",
+    "mode": "Presencial, full time (from a search-result snippet of the programme page; not read directly)",
+    "admission": "Annual call through admisiones.unal.edu.co/posgrado with a written admission test; 8 places, minimum admission score 3.0 (2027-1 call, Acuerdo de Consejo de Facultad 28 de 2016-02-18). The programme page snippet states a faculty member must endorse the pre-proposal (not read directly).",
+    "academic_requirements": "Detailed requirements: 'se invita a comunicarse directamente con el programa curricular' (admissions page). Accreditation of high quality until 2026-08-05 per a search snippet (renewal status unverified).",
+    "english": {
+     "ielts": "Not required",
+     "toefl": "Not required",
+     "exemptions": "The 2027-1 admissions page states: 'El programa NO requiere demostrar suficiencia en idioma extranjero.'",
+     "source": "https://admisiones.unal.edu.co/posgrado (accessed 2026-12-18)"
+    },
+    "international_fees": "Información no disponible públicamente (inscription fee amount and tuition for foreigners not found in the pages read)",
+    "deadlines": "2027-1 call: registration and payment 2026-08-12 to 2026-11-06 (closed); admission test 2026-11-30; results published 2026-12-18. Next call dates not yet published as of 2026-12-18.",
+    "contact_supervisor_first": "recommended (not stated in the admissions page; programme snippet suggests faculty endorsement of a pre-proposal)",
+    "proposal_required": "Pre-proposal with faculty endorsement (per search snippet, unverified)",
+    "documents": [
+     "Pendiente de verificación"
+    ],
+    "apply_url": "https://admisiones.unal.edu.co/posgrado",
+    "verified_on": "2026-12-18"
+   }
+  ],
+  "funded_positions_recent": []
+ },
+ "gaps": [
+  {
+   "gap": "No prospective clinical evaluation of any CIM@LAB tool found; all evidence is retrospective.",
+   "evidence": [
+    "10.1038/s41597-025-04401-5",
+    "10.1038/s41598-025-32737-w"
+   ],
+   "why_it_matters": "Clinical utility unproven."
+  },
+  {
+   "gap": "Patient-level splitting and external validation are inconsistent: bone marrow classifier uses image-level splits; EUS study has 55 participants with random repeated splits.",
+   "evidence": [
+    "10.1016/j.jpi.2024.100390",
+    "10.1016/j.ultrasmedbio.2022.04.006"
+   ],
+   "why_it_matters": "Leakage risk and optimistic metrics; a statistics PhD could add rigorous validation."
+  },
+  {
+   "gap": "IM quantification has no outcome (progression/cancer) endpoint; agreement was against annotators only.",
+   "evidence": [
+    "10.1038/s41598-025-32737-w"
+   ],
+   "why_it_matters": "Prognostic value of the biomarker unknown."
+  },
+  {
+   "gap": "Lab-led survival/prognosis work from WSIs is mostly through US collaborators (PhenoTIL), not independent CIM@LAB cohorts; Romero is a co-author, not lead.",
+   "evidence": [
+    "10.1038/s41698-023-00403-x"
+   ],
+   "why_it_matters": "Own survival data may be limited."
+  },
+  {
+   "gap": "Uncertainty on supervision availability, doctoral fees for foreigners, GrupLAC current classification and QS/THE positions.",
+   "evidence": [],
+   "why_it_matters": "Application planning."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://cimalab.unal.edu.co/",
+   "what": "Lab home (TLS certificate error; fetched ignoring certificate verification)",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://cimalab.unal.edu.co/people/",
+   "what": "Members list",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://cimalab.unal.edu.co/research/",
+   "what": "Research lines and projects",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://cimalab.unal.edu.co/research/publications/",
+   "what": "Publication counts",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://cimalab.unal.edu.co/software/",
+   "what": "Software/datasets",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://cimalab.unal.edu.co/contact/",
+   "what": "Contact",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://cimalab.unal.edu.co/profile/67b71364-a2a4-40d6-87e8-10e82796de90",
+   "what": "Romero profile",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://cimalab.unal.edu.co/profile/b4635b08-afc7-4549-a7f0-7d332c259e19",
+   "what": "Arias profile",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://cimalab.unal.edu.co/profile/0d5daa65-c69d-4994-9ed2-d514ca07ba59",
+   "what": "Zuluaga profile",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://cimalab.unal.edu.co/profile/bf0f4872-5306-4863-8a9a-b26a68f94664",
+   "what": "Martinez Carrillo profile",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "http://www.hermes.unal.edu.co/pages/Consultas/Grupo.xhtml?idGrupo=1529&opcion=1",
+   "what": "Hermes group record: code COL0127129, category A, lines, collaborations",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://www.mineducacion.gov.co/1621/article-93259.html",
+   "what": "UNAL founding 22 Sept 1867",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://admisiones.unal.edu.co/posgrado",
+   "what": "2027-1 posgrado call: Doctorado Ing. Sistemas y Computación",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://shanghairanking.com/institution/national-university-of-colombia",
+   "what": "ARWU",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://www.timeshighereducation.com/world-university-rankings/national-university-colombia",
+   "what": "THE",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13009521/",
+   "what": "Cano 2026 full text",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11742658/",
+   "what": "GastroHUN full text",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10235089/",
+   "what": "Barrera 2023 full text",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12216517/",
+   "what": "Alvarez-Jimenez 2025 full text",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11662281/",
+   "what": "Tarquino 2024 full text",
+   "accessed": "2026-12-18"
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35613973/",
+   "what": "EUS abstract",
+   "accessed": "2026-12-18"
+  }
+ ],
+ "review": {
+  "atlas_review": {
+   "reviewer": "Claude (Opus) critical review, no second human rater",
+   "date": "2026-12-19",
+   "checks": "Unit of analysis, split, uncertainty type and authorship role checked for each sheet.",
+   "findings": [
+    "Group-led oncological imaging papers: intestinal metaplasia WSI (2026), GastroHUN (2025), EUS pancreatic cancer (2022, abstract only), rectal MRI radiomics (2025, CIM@LAB first author).",
+    "GastroHUN addresses anatomical landmark classification within a gastric-cancer screening protocol; its link to cancer detection is indirect.",
+    "PhenoTIL (2023) is a collaboration led by Case Western/Emory with Romero as a middle author; it is analysed but not counted as group-led.",
+    "Bone-marrow cell classification (2024) is haematological cytology; it is in scope only as microscopy of haematological neoplasms and has a likely patient-level leakage problem.",
+    "Metrics are mostly at field-of-view, frame or image level; patient-level performance is rarely reported."
+   ]
+  }
+ }
+}

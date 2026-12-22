@@ -1,18 +1,35 @@
 ---
-title: "Becas e investigación doctoral: cómo prepararse desde el inicio"
+title: "Atlas internacional de investigación en inteligencia artificial e imágenes diagnósticas aplicadas al cáncer"
+subtitle: "Universidades, grupos de investigación, avances científicos y oportunidades doctorales en Latinoamérica, Europa continental, Irlanda y Reino Unido."
 author: "Juan Sebastián Laverde Chunza"
 date: "2026-09-21"
+date-modified: "2026-12-19"
 lang: es
 categories:
   - Doctorado
   - Investigación
   - Becas
   - Financiación
-description: "Una reflexión sobre cómo prepararse desde el inicio del doctorado para buscar becas, identificar convocatorias y orientar una propuesta de investigación hacia oportunidades de financiación nacionales e internacionales."
-image: "images/becas-investigacion-cover.svg"
-reading-time-display: "3 minutos"
-toc: false
+  - Inteligencia Artificial
+  - Imagen Médica
+  - Oncología
+description: "Atlas internacional en desarrollo (v0.1) sobre grupos que investigan inteligencia artificial, aprendizaje estadístico e imágenes diagnósticas aplicadas al cáncer en Latinoamérica, Europa continental, Irlanda y Reino Unido, con dossieres científicos, metodología reproducible y una reflexión sobre la preparación doctoral."
+image: "images/atlas-social.png"
+image-alt: "Ilustración del atlas internacional de IA e imágenes diagnósticas en oncología"
+reading-time-display: "Reflexión: 3 minutos · Atlas: consulta por secciones"
+toc: true
+toc-depth: 2
 engine: markdown
+filters:
+  - assets/toc-unwrap.lua
+css: assets/atlas.css
+resources:
+  - assets/atlas.js
+  - descargas/*
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="es" href="https://laverde97.github.io/latent-frontiers/posts/becas-investigacion-doctoral/">
+      <link rel="alternate" hreflang="en" href="https://laverde97.github.io/latent-frontiers/posts/becas-investigacion-doctoral/en/">
 ---
 
 <style>
@@ -124,6 +141,14 @@ engine: markdown
 }
 </style>
 
+**Español** · [English](en/index.qmd){hreflang="en"}
+
+::: {.atlas-note}
+Esta página tiene dos partes. Primero, una **reflexión personal** escrita en septiembre de 2026, que se conserva sin cambios. Después, el **[atlas de investigación](#atlas)**, una guía académica independiente de esa reflexión.
+:::
+
+## Becas e investigación doctoral: cómo prepararse desde el inicio
+
 :::: {.scholarship-article}
 
 ::: {.scholarship-cover}
@@ -179,3 +204,5 @@ Si tuviera que resumir en una sola idea lo que me llevo de esta orientación, se
 Gracias de nuevo, profesor [Andrés Felipe Cardona Mendoza](https://www.linkedin.com/in/andr%C3%A9s-felipe-cardona-mendoza-b44a1b180/?locale=es). Esta orientación no solo ayuda a pensar en cómo financiar el doctorado, sino también en cómo convertir una idea de investigación en una propuesta competitiva, respaldada por evidencia y con posibilidades reales de generar impacto, en Colombia y más allá.
 
 ::::
+
+{{< include _portal-es.qmd >}}

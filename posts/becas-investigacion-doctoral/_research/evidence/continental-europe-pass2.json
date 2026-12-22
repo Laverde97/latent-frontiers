@@ -1,0 +1,278 @@
+{
+ "region": "continental-europe (pass 2)",
+ "search_date": "2026-12-19",
+ "queries": [
+  "PubMed E-utilities author queries (author[Au] AND 2019:2026[dp]) with first/last position parsed from efetch XML, 2026-12-19",
+  "OpenAlex works by author ID (A5066134441 Calderaro, A5004371367 Crispin-Ortuzar, A5083151857 Markowetz, A5007545621 Khurram, A5077630267 Stoyanov, A5042695837 Lovat, A5079464849 Haidry), from 2019-01-01; authorship position and type parsed",
+  "Crossref works/{doi} to verify year, type and author order of conference chapters (LNCS) and non-PubMed items",
+  "Europe PMC REST (author + keyword queries, grants list; full-text corresponding-author lookup via NCBI efetch db=pmc where open access)",
+  "Official pages fetched 2026-12-19 (HTTP 200): see affiliation_evidence per candidate"
+ ],
+ "notes": [
+  "Counting rule applied: original (non-review, non-commentary, non-preprint) peer-reviewed paper, 2019-2026, AI/statistical learning applied to oncological imaging, PI or member as first/last/corresponding author. Peer-reviewed MICCAI/ISBI/MIDL-type conference chapters counted; conference abstracts, preprints (medRxiv/arXiv/Research Square) not counted.",
+  "OpenAlex: no HTTP 429 received in this pass. Crossref returned one HTTP 429 during a rapid sequence of lookups (backed off, results for the needed DOIs had already been obtained). Europe PMC full-text XML endpoint returned an error stub for several PMCIDs; corresponding-author emails were read from NCBI PMC efetch instead.",
+  "Not done / not available: HAL (hal.science), Sheffield White Rose/Pure, Cambridge Apollo and MedUni Vienna research-portal queries were not run in this pass; Semantic Scholar was not queried. OpenAlex authorship attribution is incomplete for some 2026 papers (e.g. iScience 2026), so PubMed was used as primary roster.",
+  "Pubmed 'year' = electronic/print date shown by PubMed; some items differ by one year between epub and issue (flagged where relevant)."
+ ],
+ "candidates": [
+  {
+   "id": "eu-creteil-calderaro-supp2",
+   "supplements": "eu-creteil-calderaro",
+   "group_name": "Calderaro team (Pathology, Henri Mondor / Institut Mondor de Recherche Biomedicale, Inserm U955)",
+   "publications": [
+    {
+     "doi": "10.1002/hep.31207",
+     "pmid": "32108950",
+     "title": "Predicting Survival After Hepatocellular Carcinoma Resection Using Deep Learning on Histological Slides.",
+     "venue": "Hepatology",
+     "year": 2020,
+     "type": "original",
+     "first_author": "Saillard C",
+     "last_author": "Calderaro J",
+     "group_role": "last",
+     "modality": "histopathology WSI (H&E)",
+     "cancer": "hepatocellular carcinoma",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32108950/"
+    }
+   ],
+   "eligibility_assessment": {
+    "n_original_qualifying": 5,
+    "qualifying_dois": [
+     "10.1016/j.annonc.2026.02.018",
+     "10.1016/S1470-2045(23)00468-0",
+     "10.1016/j.jhep.2022.01.018",
+     "10.1038/s41467-023-43749-3",
+     "10.1002/hep.31207"
+    ],
+    "excluded_items": [
+     {
+      "doi": "10.1016/j.jhep.2022.07.019",
+      "reason": "Nestin IHC biomarker; not AI/imaging learning"
+     },
+     {
+      "doi": "10.1016/j.jhep.2022.01.014",
+      "reason": "Review (AI for prevention and clinical management of HCC), Calderaro first"
+     },
+     {
+      "doi": "10.1038/s41575-024-00919-y",
+      "reason": "Review, Calderaro first"
+     },
+     {
+      "doi": "10.1038/s41575-020-0343-3",
+      "reason": "Review, Calderaro last"
+     },
+     {
+      "doi": "10.1136/gutjnl-2020-322880",
+      "reason": "Review/overview, Calderaro first"
+     },
+     {
+      "doi": "10.1002/path.6438",
+      "reason": "Commentary/perspective ('homebrew AI'), Calderaro first"
+     },
+     {
+      "doi": "10.1016/j.jhep.2026.04.017",
+      "reason": "Review, Calderaro last"
+     },
+     {
+      "doi": "PMID 41616271 (Hepatology 2026, Ronot first)",
+      "reason": "Review (AI in liver imaging), Calderaro last; DOI as recorded by PubMed was inconsistent"
+     },
+     {
+      "doi": "10.1055/a-2730-9074",
+      "reason": "Review, Calderaro last"
+     },
+     {
+      "doi": "10.1016/j.annpat.2023.02.009",
+      "reason": "Review (French), Calderaro last"
+     },
+     {
+      "doi": "10.1016/j.annpat.2026.07.001",
+      "reason": "Short French review 'IA et pathologie computationnelle' (Cheng, Calderaro), PMID 42648954; not original research"
+     },
+     {
+      "doi": "PMID 38341402 (El Nahhas 2024, Nat Commun)",
+      "reason": "Calderaro only a middle author"
+     },
+     {
+      "doi": "PMID 38783059 (Gustav 2024)",
+      "reason": "middle author; MSI/POLE colorectal, Kather lab"
+     },
+     {
+      "doi": "PMID 32747659 (Schmauch 2020, Nat Commun)",
+      "reason": "middle author"
+     },
+     {
+      "doi": "10.1016/j.ajpath.2024.05.007",
+      "reason": "Laurent-Bellue 2024, Calderaro middle author (2/11); Guettier lab"
+     },
+     {
+      "doi": "PMID 41541502 (Beaufrere 2026, JHEP Reports)",
+      "reason": "Paradis/Beaujon group; Calderaro middle"
+     }
+    ],
+    "latest_year": 2026,
+    "affiliation_evidence": "Annals of Oncology 2026 (PMID 41791652) and Ann Pathol 2026 (PMID 42648954, 'Universite Paris-Est Creteil; Equipe Pawlotsky, Institut Mondor de Recherche Biomedicale; MINT-Hep; Departement de pathologie, hopital Henri-Mondor, AP-HP', corresponding e-mail [email in source]); IMRB news page https://imrb.inserm.fr/?p=17615 (HTTP 200, 2026-12-19). HAL not queried.",
+    "verdict": "meets",
+    "justification": "Five original, peer-reviewed deep-learning-on-WSI papers in liver cancer 2020-2026 with Calderaro as first or last author: Saillard 2020 (Hepatology, last), Zeng 2022 (J Hepatol, last), Calderaro 2023 (Nat Commun, first), Zeng 2023 (Lancet Oncol, last), Cheng 2026 (Ann Oncol, last); the 2026 paper satisfies the 2024+ recency requirement. The count sits exactly at the threshold, so it is fragile: Saillard 2020 is an Owkin-collaboration paper with Calderaro as clinical senior author, and the 2023 Nat Commun paper is a Kather-lab collaboration (Calderaro first, Kather last). A large body of other Calderaro output is reviews/commentaries and was not counted. All five are pathology (WSI); no radiology/nuclear imaging in the counted set. Eligibility on the numeric rule is satisfied, but the evidence is pathology-only and PubMed-derived; full-text verification of the corresponding-author role was not done."
+   },
+   "flags": [
+    "Exactly 5 qualifying papers: threshold-level, no margin",
+    "Two of five involve external partners as co-lead (Owkin 2020, Kather 2023)",
+    "Counted set is H&E pathology only"
+   ]
+  },
+  {
+   "id": "eu-vienna-derm-ai-supp2",
+   "supplements": "eu-vienna-derm-ai",
+   "group_name": "Applied AI Research in Dermatology (Kittler / Tschandl), Medical University of Vienna",
+   "publications": [
+    {
+     "doi": "10.1016/S1470-2045(19)30333-X",
+     "pmid": "31201137",
+     "title": "Comparison of the accuracy of human readers versus machine-learning algorithms for pigmented skin lesion classification: an open, web-based, international, diagnostic study.",
+     "venue": "The Lancet Oncology",
+     "year": 2019,
+     "type": "original",
+     "first_author": "Tschandl P",
+     "last_author": "Kittler H",
+     "group_role": "first",
+     "modality": "dermoscopy",
+     "cancer": "pigmented skin lesions / melanoma",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31201137/"
+    },
+    {
+     "doi": "10.1038/s41591-020-0942-0",
+     "pmid": "32572267",
+     "title": "Human-computer collaboration for skin cancer recognition.",
+     "venue": "Nature Medicine",
+     "year": 2020,
+     "type": "original",
+     "first_author": "Tschandl P",
+     "last_author": "Kittler H",
+     "group_role": "first",
+     "modality": "dermoscopy",
+     "cancer": "skin cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32572267/"
+    },
+    {
+     "doi": "10.1001/jamadermatol.2018.4378",
+     "pmid": "30484822",
+     "title": "Expert-Level Diagnosis of Nonpigmented Skin Cancer by Combined Convolutional Neural Networks.",
+     "venue": "JAMA Dermatology",
+     "year": 2019,
+     "type": "original",
+     "first_author": "Tschandl P",
+     "last_author": "Kittler H",
+     "group_role": "first",
+     "modality": "dermoscopy + close-up images",
+     "cancer": "nonpigmented skin cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30484822/"
+    },
+    {
+     "doi": "10.1111/jdv.19234",
+     "pmid": "37257048",
+     "title": "Automated dermatoscopic pattern discovery by clustering neural network output for human-computer interaction.",
+     "venue": "Journal of the European Academy of Dermatology and Venereology",
+     "year": 2023,
+     "type": "original (research letter)",
+     "first_author": "Talavera-Martinez L",
+     "last_author": "Tschandl P",
+     "group_role": "last",
+     "modality": "dermoscopy",
+     "cancer": "skin lesions (pigmented)",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37257048/"
+    }
+   ],
+   "eligibility_assessment": {
+    "n_original_qualifying": 7,
+    "n_original_qualifying_note": "Conservative count 7. JAMA Dermatol 10.1001/jamadermatol.2018.4378 is epub Dec 2018 / issue 2019;1 - counted by issue year in 'publications' but NOT in n if epub year governs; with it the count is 8.",
+    "qualifying_dois": [
+     "10.1016/j.jid.2025.06.1594",
+     "10.1038/s41591-023-02475-5",
+     "10.1016/S2589-7500(23)00130-9",
+     "10.5826/dpc.1203a126",
+     "10.1016/S1470-2045(19)30333-X",
+     "10.1038/s41591-020-0942-0",
+     "10.1111/jdv.19234"
+    ],
+    "excluded_items": [
+     {
+      "doi": "10.1016/j.jid.2023.10.004",
+      "reason": "Review/perspective ('AI in skin cancer diagnosis: a reality check')"
+     },
+     {
+      "doi": "10.1016/j.jid.2023.11.011",
+      "reason": "Editorial on datasets track (Daneshjou, Kittler last)"
+     },
+     {
+      "doi": "PMID 31215969 (Dick 2019, JAMA Dermatol)",
+      "reason": "Meta-analysis (not original imaging study)"
+     },
+     {
+      "doi": "10.1111/jdv.20353",
+      "reason": "Editorial, Tschandl first"
+     },
+     {
+      "doi": "10.1016/j.jid.2025.07.002",
+      "reason": "Editorial/viewpoint on AI skin disease scoring, Kittler first"
+     },
+     {
+      "doi": "10.5826/dpc.1504a7043",
+      "reason": "Editorial, Kittler first"
+     },
+     {
+      "doi": "10.1001/jamadermatol.2019.3360",
+      "reason": "Editorial/commentary, Tschandl first"
+     },
+     {
+      "doi": "10.1001/jamadermatol.2021.3128",
+      "reason": "Editorial/commentary, Tschandl first"
+     },
+     {
+      "doi": "10.1016/j.compbiomed.2018.11.010",
+      "reason": "Published 2018 (outside window)"
+     },
+     {
+      "doi": "10.1016/j.jaad.2026.03.069",
+      "reason": "Reader comparison of dermatoscopy vs close-up photography (Muller, Kittler last): AI component not verified in this pass"
+     },
+     {
+      "doi": "10.5826/dpc.16S1a7743",
+      "reason": "Automated tissue detection on WSI (Winkler 2026, Tschandl last): dermatopathology workflow, not shown to be oncology-specific"
+     },
+     {
+      "doi": "10.1111/jdv.17464",
+      "reason": "Randomised/clinical sign study, not imaging AI"
+     },
+     {
+      "doi": "10.5826/dpc.1203a117",
+      "reason": "Diagnosis-ranking algorithm on vignettes, no imaging"
+     },
+     {
+      "doi": "10.1371/journal.pcbi.1008660",
+      "reason": "Agent-based simulation, not imaging AI"
+     }
+    ],
+    "latest_year": 2026,
+    "affiliation_evidence": "Group page https://dermatologie.meduniwien.ac.at/en/applied-ai-research-in-dermatology (HTTP 200, 2026-12-19; Kittler and Tschandl listed as Principal Investigators, MedUni Vienna e-mail addresses); MILK10k, J Invest Dermatol 2025 (PMID 40701400), Tschandl first / Kittler last.",
+    "verdict": "meets",
+    "justification": "Seven original, peer-reviewed dermoscopy-AI papers 2019-2025 with Tschandl or Kittler as first or last author: Lancet Oncol 2019, Nat Med 2020, Nat Med 2023 (Barata), Lancet Digit Health 2023 (Menzies), Dermatol Pract Concept 2022 (Katsch), JEADV 2023 research letter (Talavera-Martinez) and MILK10k (J Invest Dermatol, epub 2025, listed as 2026 in the base file). The JAMA Dermatol 2018/2019 CNN paper would be an eighth if its 2019 issue date is accepted. Recency is met by MILK10k (2025 epub). The base file's claim of only 4 qualifying papers undercounts because it omitted the 2019-2020 Tschandl-first papers and the 2023 JEADV letter. Caveat: the Menzies and Barata papers are multi-centre collaborations led from Sydney and Porto/Lisbon where Kittler is senior; the PI-led Vienna core is Tschandl-first work. Two PIs share one group page, so they are counted as one group."
+   },
+   "flags": [
+    "Base file undercounted: 2019-2020 Tschandl-first Lancet Oncol / Nat Med papers were missing",
+    "MILK10k year: PubMed/epub 2025, base file 2026 (issue)",
+    "JAMA Dermatol CNN paper epub 2018: year-boundary item, excluded from conservative n"
+   ]
+  }
+ ]
+}
