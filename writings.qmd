@@ -18,6 +18,7 @@ listing:
     - "!posts/becas-investigacion-doctoral/regiones/**"
     - "!posts/becas-investigacion-doctoral/temas/**"
   type: table
+  template: _writings-listing.ejs.md
   sort: "date desc"
   sort-ui: false
   filter-ui: false
@@ -146,82 +147,6 @@ toc: false
   #listing-listing table.quarto-listing-table td:nth-child(3) { order: 3; flex: 1 1 100%; font-size: 1.05rem; }
   #listing-listing table.quarto-listing-table td:nth-child(4) { order: 4; flex: 1 1 100%; font-size: 0.85rem; }
 }
-/* Featured publication (International Research Atlas). Scoped to .lf-featured;
-   content is generated from the atlas data by build_pages.py. */
-.lf-featured {
-  display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-  margin: 1.5rem 0 2.75rem;
-  border: 1px solid var(--lf-line, #E2E8F0);
-  border-radius: 10px;
-  overflow: hidden;
-  background: #fff;
-  box-shadow: 0 1px 2px rgba(11, 30, 61, 0.05);
-}
-.lf-featured[hidden] { display: none; }
-.lf-featured__media { display: flex; align-items: center; background: linear-gradient(135deg, #0E1F44 0%, #11295A 100%); }
-.lf-featured__media img {
-  display: block; width: 100%; height: 100%; min-height: 220px;
-  object-fit: contain; object-position: center;
-}
-.lf-featured__body { padding: 1.5rem 1.75rem 1.4rem; min-width: 0; }
-.lf-featured__kicker {
-  margin: 0 0 0.5rem; font-size: 0.78rem; font-weight: 600;
-  letter-spacing: 0.08em; text-transform: uppercase; color: var(--lf-muted, #6B7280);
-}
-.lf-featured__meta {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.6rem;
-  margin: 0 0 0.75rem; font-size: 0.85rem; color: var(--lf-muted, #6B7280);
-}
-.lf-featured__badge, .lf-featured__ver {
-  display: inline-block; padding: 0.15rem 0.6rem; border-radius: 999px;
-  font-size: 0.78rem; font-weight: 600; line-height: 1.5;
-}
-.lf-featured__badge { background: #FEF3C7; color: #78350F; border: 1px solid #FCD34D; }
-.lf-featured__ver { background: var(--lf-surface, #F7F9FC); color: var(--lf-deep-blue, #12305C); border: 1px solid var(--lf-line, #E2E8F0); }
-.lf-featured__title {
-  margin: 0 0 0.5rem; font-family: var(--lf-serif, Georgia, serif);
-  font-size: 1.45rem; line-height: 1.25; border: none; padding: 0;
-}
-.lf-featured__title a { color: var(--lf-navy, #0B1E3D); text-decoration: none; }
-.lf-featured__title a:hover, .lf-featured__title a:focus-visible { color: var(--lf-blue, #1D4E89); text-decoration: underline; }
-.lf-featured__dek { margin: 0 0 1rem; color: var(--lf-body, #33333A); font-size: 0.98rem; }
-.lf-featured__stats {
-  list-style: none; margin: 0 0 1.1rem; padding: 0;
-  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.6rem;
-}
-.lf-featured__stats li {
-  display: flex; flex-direction: column; padding: 0.6rem 0.7rem;
-  background: var(--lf-surface, #F7F9FC); border: 1px solid var(--lf-line, #E2E8F0); border-radius: 8px;
-}
-.lf-featured__num { font-family: var(--lf-serif, Georgia, serif); font-size: 1.6rem; line-height: 1.1; color: var(--lf-blue, #1D4E89); font-weight: 600; }
-.lf-featured__lbl { font-size: 0.8rem; line-height: 1.3; color: var(--lf-ink, #1A1A1A); margin-top: 0.2rem; }
-.lf-featured__sub { font-size: 0.72rem; line-height: 1.3; color: var(--lf-muted, #6B7280); margin-top: 0.15rem; }
-.lf-featured__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.6rem; }
-.lf-featured__btn {
-  display: inline-block; padding: 0.45rem 0.9rem; border-radius: 6px;
-  font-size: 0.9rem; font-weight: 500; text-decoration: none; line-height: 1.3;
-  border: 1px solid var(--lf-blue, #1D4E89); color: var(--lf-blue, #1D4E89); background: #fff;
-}
-.lf-featured__btn:hover { background: var(--lf-surface, #F7F9FC); color: var(--lf-navy, #0B1E3D); border-color: var(--lf-navy, #0B1E3D); }
-.lf-featured__btn--primary { background: var(--lf-blue, #1D4E89); color: #fff; }
-.lf-featured__btn--primary:hover { background: var(--lf-navy, #0B1E3D); color: #fff; }
-.lf-featured__more { font-size: 0.9rem; color: var(--lf-blue, #1D4E89); text-decoration: none; margin-left: 0.25rem; }
-.lf-featured__more:hover { text-decoration: underline; color: var(--lf-navy, #0B1E3D); }
-.lf-featured a:focus-visible { outline: 2px solid var(--lf-sky, #4FA3D1); outline-offset: 2px; }
-.lf-featured__note { margin: 0.9rem 0 0; font-size: 0.78rem; color: var(--lf-muted, #6B7280); }
-
-@media (max-width: 991.98px) {
-  .lf-featured { grid-template-columns: minmax(0, 1fr); }
-  .lf-featured__media img { min-height: 0; height: auto; aspect-ratio: 1200 / 630; }
-  .lf-featured__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (max-width: 575.98px) {
-  .lf-featured__body { padding: 1.1rem 1rem 1rem; }
-  .lf-featured__title { font-size: 1.22rem; }
-  .lf-featured__btn { flex: 1 1 100%; text-align: center; }
-  .lf-featured__more { margin-left: 0; }
-}
 </style>
 
 ::: {.lf-writings-intro data-lang="es"}
@@ -230,5 +155,3 @@ Artículos extensos sobre inteligencia artificial, aprendizaje automático, inve
 ::: {.lf-writings-intro data-lang="en" hidden="hidden"}
 Long-form articles on artificial intelligence, machine learning, doctoral research, data science, and medicine — published here as each piece is completed. Articles are written in Spanish.
 :::
-
-{{< include posts/becas-investigacion-doctoral/_featured-writings.md >}}
