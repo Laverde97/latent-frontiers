@@ -1,7 +1,7 @@
 ---
 title: "Tissue Image Analytics (TIA) Centre"
 lang: en
-description: "Profile of Tissue Image Analytics (TIA) Centre (University of Warwick)."
+description: "Tissue Image Analytics (TIA) Centre (University of Warwick): investigations, supervisors, doctoral programmes and funding."
 engine: markdown
 toc: true
 toc-depth: 3
@@ -24,66 +24,35 @@ bibliography: ../../references.bib
 
 
 ```{=html}
-<dl class="atlas-facts"><div><dt>Institution</dt><dd>University of Warwick</dd></div><div><dt>Faculty or department</dt><dd>Department of Computer Science (cross-faculty centre)</dd></div><div><dt>Location</dt><dd>Coventry, United Kingdom (England)</dd></div><div><dt>Region</dt><dd>United Kingdom</dd></div><div><dt>Principal investigators</dt><dd>Nasir Rajpoot, Fayyaz Minhas, Shan E Ahmed Raza</dd></div><div><dt>Official page</dt><dd><a href="https://warwick.ac.uk/tia">warwick.ac.uk/tia</a> · <a href="https://warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/">warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/</a> · <a href="https://warwick.ac.uk/fac/cross_fac/tia/doctoralstudies">warwick.ac.uk/fac/cross_fac/tia/doctoralstudies</a></dd></div><div><dt>Score</dt><dd>88.4 · Lower bound: 84.0</dd></div><div><dt>Rank in region</dt><dd>1</dd></div><div><dt>Stability (top 10)</dt><dd>100 % / 100 %</dd></div><div><dt>PubMed indicator 2019–2026</dt><dd>45 (2022–2026: 36)</dd></div><div><dt>Verified identifiers</dt><dd>14 / 8</dd></div></dl>
+<dl class="atlas-facts"><div><dt>Institution</dt><dd>University of Warwick</dd></div><div><dt>Faculty or department</dt><dd>Department of Computer Science (cross-faculty centre)</dd></div><div><dt>Location</dt><dd>Coventry, United Kingdom (England)</dd></div><div><dt>Region</dt><dd>United Kingdom</dd></div><div><dt>Principal investigators</dt><dd>Nasir Rajpoot, Fayyaz Minhas, Shan E Ahmed Raza</dd></div><div><dt>Official page</dt><dd><a href="https://warwick.ac.uk/tia">warwick.ac.uk/tia</a> · <a href="https://warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/">warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/</a> · <a href="https://warwick.ac.uk/fac/cross_fac/tia/doctoralstudies">warwick.ac.uk/fac/cross_fac/tia/doctoralstudies</a></dd></div></dl>
 ```
 
 ::: {.atlas-note}
 Full profile: in-depth research reviewed.
 :::
 
-## Modalities, cancer types and methods
+**Modalities:** Digital pathology · **Cancer types:** Breast, Lung, Colorectal, Gynaecological, Head and neck / oral, Pan-cancer / multiple
 
-**Modalities**
+## 1. University overview {#s-university}
 
-```{=html}
-<ul class="atlas-tags"><li>Digital pathology</li></ul>
-```
+**University of Warwick** · Coventry, United Kingdom
 
-**Cancer types**
-
-```{=html}
-<ul class="atlas-tags"><li>Breast</li><li>Lung</li><li>Colorectal</li><li>Gynaecological</li><li>Head and neck / oral</li><li>Pan-cancer / multiple</li></ul>
-```
-
-**Methods**
-
-```{=html}
-<ul class="atlas-tags"><li>Deep learning / CNNs</li><li>MIL / weak supervision</li><li>Federated learning</li><li>Explainable AI</li><li>Survival analysis</li></ul>
-```
-
-## Critical synthesis
-
-The TIA Centre is a reference group in computational pathology with extensive output: it builds whole-slide image (WSI) models with external validation in several countries and open tools such as TIAToolbox. In the six sheets analysed, four studies include external validation, although with small or pooled cohorts. Uncertainty is almost always reported as the standard deviation across folds, without per-case intervals, calibration or decision curves; several authors also declare links with Histofy Ltd.
-
-## Identification
-
+::: {.table-wrap}
 | | |
 |---|---|
-| Official name | Tissue Image Analytics (TIA) Centre |
-| Faculty | Faculty of Science, Engineering and Medicine (the centre is cross-faculty: listed under cross_fac on the Warwick site) |
-| Department | Department of Computer Science |
-| Research centre | Tissue Image Analytics (TIA) Centre |
-| Founded | Not reported |
-| Official page | https://warwick.ac.uk/tia |
-| Repositories | https://github.com/TissueImageAnalytics, https://github.com/pkeller00/HistoKernel, https://github.com/adamshephard/OMTscoring_inference, https://github.com/ruoyussh/cervical-cms, https://github.com/Arwa-AlRubaian/GPS_TILs |
-| GitHub | https://github.com/TissueImageAnalytics (organisation URL not opened; TIAToolbox is the centre's open-source library, see https://warwick.ac.uk/tia) |
+| Founded | 1965 (Royal Charter; approved 1961) |
+| Type | Public research university (Russell Group) |
+| Faculty / department | Department of Computer Science (cross-faculty centre with Warwick Medical School links) |
+| Research institute | Tissue Image Analytics (TIA) Centre |
+| Official website | https://warwick.ac.uk/ |
+:::
 
-## University and institution: University of Warwick
+Approved by the UK government in 1961, first graduate intake 1964, Royal Charter 1965; Warwick Medical School opened 2000 and University Hospital Coventry with a university clinical sciences building opened in 2006 (existing dossier, citing Warwick and Wikipedia). The TIA lab grew under Nasir Rajpoot from 2012 into the cross-faculty TIA Centre, computational partner of the PathLAKE digital-pathology consortium announced November 2018 with UHCW and Philips.
 
-Founded: 1965 · Type: public (Russell Group member, per https://warwick.ac.uk/about/) · <https://warwick.ac.uk>
+*Some general institutional facts (founding, history) come from a secondary source (Wikipedia), not from an official page.*
 
-### History and trajectory
-
-The University of Warwick was approved by the UK government in 1961, admitted its first small graduate intake in 1964 and received its Royal Charter of Incorporation in 1965, taking its first 450 undergraduates in October of that year. Warwick Business School (1967), Law School (1968) and Warwick Manufacturing Group (1980) followed; Coventry College of Education was incorporated in 1979. The Leicester Warwick Medical School opened in 2000 and became Warwick Medical School with independent degree-awarding status in 2007; University Hospital Coventry, with a university clinical sciences building, opened in 2006. The campus lies on the edge of Coventry rather than in the town of Warwick. Computer science and computational pathology at Warwick grew around the TIA lab led since 2012 by Nasir Rajpoot, later the TIA Centre, which became the computational partner of the PathLAKE digital-pathology consortium announced in November 2018 with UHCW and Philips. The Department of Computer Science states it ranked 4th (joint with UCL) of 90 UK computer science departments in REF 2021. Sources: https://en.wikipedia.org/wiki/University_of_Warwick ; https://warwick.ac.uk/news/pressreleases/warwick_awarded_23 ; https://warwick.ac.uk/fac/sci/dcs/research/cscdt/ ; https://warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/ (accessed 2026-12-18).
-
-### Strengths
-
-- **Artificial intelligence.** Cross-faculty TIA Centre in Computer Science; Biomedical AI PhD programme; Biomedical Data Analytics division in the Department; CS co-founded Alan Turing Institute (department page).
-- **Statistics and data science.** Department of Statistics at Warwick appears in ARWU 2026 best subjects as Statistics #36 (edition of the GRAS subject list not shown on the page); Computer Science THE 2026 subject band 101-125.
-- **Medical research.** Warwick Medical School; UHCW teaching-hospital partnership; THE Medical and Health 2026 subject band 126-150.
-- **Oncology.** Warwick Cancer Research Centre (Medical School); TIA Centre oncology imaging with NHS and external clinical collaborators (Sheffield, Barts, UHCW, IARC listed as affiliates).
-
-### Rankings
+<details><summary>Rankings</summary>
+<div class="details-body">
 
 | System | Edition | Scope | Position |
 |---|---|---|---|
@@ -95,19 +64,35 @@ The University of Warwick was approved by the UK government in 1961, admitted it
 | ARWU | GRAS subject edition not shown on page | Statistics & OR (Statistics) | [36](https://www.shanghairanking.com/institution/university-of-warwick) |
 | QS | 2027 | Computer Science / Medicine | Pendiente de verificación |
 
-*Institutional positions do not measure the quality of a specific group; edition and source are given.*
+</div>
+</details>
 
-**Affiliated hospitals.** University Hospitals Coventry and Warwickshire NHS Trust (UHCW) (Teaching hospital next to the campus area; lead partner of the PathLAKE consortium; UHCW pathologists (e.g. Azam, Eldaly, Gopalakrishnan, Nimir, Tsang) are listed as TIA clinical affiliates; University Hospital Coventry opened in 2006 with a university clinical sciences building)
+## 2. Research group overview {#s-group}
 
-**Infrastructure.** TIAToolbox: open-source Python library for whole-slide image loading, pre-processing, deep-learning inference, post-processing and visualisation (v2.0.0 highlighted on the centre page); PathLAKE data lake: digitised pathology data from five NHS labs, with the computational arm led from Warwick; Spin-out Histofy Ltd (leadership by Rajpoot since February 2024); other TIA software: Cerberus, Self-Path, Stain Normalisation Toolbox; Computing hardware (GPU clusters) used by the centre: Pendiente de verificación
+::: {.table-wrap}
+| | |
+|---|---|
+| Official name | Tissue Image Analytics (TIA) Centre |
+| Established | TIA lab 2012 (Rajpoot page: founding Director since 2012); centre founding year not stated |
+| Group website | https://warwick.ac.uk/tia |
+:::
 
-**Innovation and transfer.** Histofy Ltd is a spin-out from the TIA Centre (Rajpoot leads the team since February 2024 per his page; he is CEO/CSO/director per the competing-interest statement of Wang et al. 2025, 10.1038/s41698-024-00778-5). Software and models (TIAToolbox, HoVer-Net-derived tools) are open source; PathLAKE involves Philips, Nvidia and SMEs. The MRC industry-collaborative studentship 3106619 is run with Histofy (GtR).
+Led by founding Director Nasir Rajpoot from 2012; his official profile page says he held the directorship 'since 2012 until October 2026'. LEADERSHIP CHANGE CONFIRMED on the official Warwick TIA team page (read 2026-12-22): Fayyaz Minhas is now listed as 'Director (Tissue Image Analytics Centre)', Rajpoot as Professor in Core Faculty; Minhas's own page also lists him as Director. The TIA team page lists David Snead (UHCW) as Director of PathLAKE CoE. The centre also hosts open-source TIAToolbox and the Histofy Ltd spin-out (Rajpoot).
 
-## Principal investigators
+The TIA Centre is a reference group in computational pathology with extensive output: it builds whole-slide image (WSI) models with external validation in several countries and open tools such as TIAToolbox. In the six sheets analysed, four studies include external validation, although with small or pooled cohorts. Uncertainty is almost always reported as the standard deviation across folds, without per-case intervals, calibration or decision curves; several authors also declare links with Histofy Ltd.
+
+Computational pathology centre that created widely used nuclear segmentation (HoVer-Net), open-source TIAToolbox, graph/kernel slide representations (SlideGraph+, HistoKernel) and externally validated oral epithelial dysplasia transformation models; strong UK NHS and international clinical affiliate network.
+
+**Affiliated hospitals.** University Hospitals Coventry and Warwickshire NHS Trust (UHCW)
+
+**International collaborations.** Clinical affiliates incl. Prof Ian Cree (IARC/WHO, France) and honorary fellows from Edinburgh, Birmingham, Daiichi Sankyo — https://warwick.ac.uk/fac/cross_fac/tia/people/; PathLAKE consortium (Philips, UHCW) — https://warwick.ac.uk/fac/cross_fac/pathlake/about
+
+## 3. Principal investigators and research team {#s-team}
 
 <details><summary>Nasir M. Rajpoot · Professor of Computational Pathology, Department of Computer Science; Founding Director of the TIA Centre (team page lists him as Director and Co-Director of PathLAKE CoE; his own page says directorship runs until October 2026 - current leadership after that date Pendiente de verificación)</summary>
 <div class="details-body">
 
+::: {.table-wrap}
 | | |
 |---|---|
 | Specialty | AI/ML for histological and multi-omic markers of cancer; early detection, recurrence, progression and response stratification |
@@ -116,11 +101,9 @@ The University of Warwick was approved by the UK government in 1961, admitted it
 | Projects | PathLAKE (co-director), TIA Centre projects listed on the centre page: ANTICIPATE, COBIx, HistoMaps, SAFRON (details Pendiente de verificación) |
 | Representative papers | [@bilal2021development]; [@shephard2024fully]; [@shephard2025development]; [@wang2025deep]; [@graham2019hovernet] |
 | Profile | https://warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/ |
-| ORCID | Not reported |
-| Public institutional email | [email in the official source] (printed on https://warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/az_studentship and as corresponding address in the npj Precis Oncol 2024 paper) |
 | Doctoral supervision | Listed as potential PhD supervisor on the TIA doctoral studies page; alumni list shows PhD completions 2013-2026 (e.g. Wang R 2025, AlRubaian A 2026, Dawood M 2024) - https://warwick.ac.uk/fac/cross_fac/tia/people/ |
 | Published availability | Not published |
-| Current affiliation evidence | https://warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/ ; 10.1038/s43856-025-00873-z (2025) |
+:::
 
 </div>
 </details>
@@ -128,19 +111,17 @@ The University of Warwick was approved by the UK government in 1961, admitted it
 <details><summary>Fayyaz ul Amir Afsar Minhas · Associate Professor of Intelligent Systems in Biology and Medicine, Department of Computer Science; Deputy Director of the TIA Centre (team page); PI of the PRISM lab (his page lists him as Director, TIA Centre - inconsistent with team page, Pendiente de verificación)</summary>
 <div class="details-body">
 
+::: {.table-wrap}
 | | |
 |---|---|
 | Specialty | Machine learning for biomedical data; computational pathology (graph/kernel methods, causality, domain generalisation, confounders and biases in histopathology AI) |
-| Education | Not reported |
 | Lines | Graph, kernel and causal WSI representations, Weakly supervised biomarker and prognosis prediction |
 | Projects | EPSRC EP/W02909X/1 Causal Modelling with Graph Neural Networks for Personalised Medicine in Computational Pathology (PI), MRC industry-collaborative studentship 3106619 with Histofy (Minhas lab named in abstract) |
 | Representative papers | [@keller2025histokernel]; [@lu2022slidegraph]; [@bilal2021development] |
 | Profile | https://warwick.ac.uk/fac/sci/dcs/people/fayyaz_minhas/ |
-| ORCID | Not reported |
-| Public institutional email | Not reported |
 | Doctoral supervision | TIA doctoral page lists his interests (biomedical foundation models, agentic AI, spatial/geometric learning, translational healthcare AI); EPSRC grant lead; alumni with co-supervision not extracted |
 | Published availability | "If you are prospective PhD, Masters or undergraduate student interested in working with me, please click here for details." (https://warwick.ac.uk/fac/sci/dcs/people/fayyaz_minhas/) |
-| Current affiliation evidence | https://warwick.ac.uk/fac/sci/dcs/people/fayyaz_minhas/ ; 10.1016/j.media.2025.103491 (2025) |
+:::
 
 </div>
 </details>
@@ -148,6 +129,7 @@ The University of Warwick was approved by the UK government in 1961, admitted it
 <details><summary>Shan E Ahmed Raza · Associate Professor in Computer Science, University of Warwick; member of the TIA Centre</summary>
 <div class="details-body">
 
+::: {.table-wrap}
 | | |
 |---|---|
 | Specialty | Computational pathology, spatial/multiplex imaging, tumour microenvironment, open-source reproducible AI (lead developer of TIAToolbox) |
@@ -157,10 +139,9 @@ The University of Warwick was approved by the UK government in 1961, admitted it
 | Representative papers | [@alrubaian2026novel]; [@pocock2022tiatoolbox]; [@graham2019hovernet]; [@bilal2021development] |
 | Profile | https://warwick.ac.uk/fac/sci/dcs/people/shan_raza/ |
 | ORCID | 0000-0002-1097-1738 |
-| Public institutional email | [email in the official source] |
 | Doctoral supervision | Last author of AlRubaian et al. 2026 (AlRubaian listed as PhD 2026 alumna); listed as potential supervisor on the TIA doctoral page |
 | Published availability | Not published |
-| Current affiliation evidence | https://warwick.ac.uk/fac/sci/dcs/people/shan_raza/ ; 10.1002/path.6498 (2026) |
+:::
 
 </div>
 </details>
@@ -168,6 +149,7 @@ The University of Warwick was approved by the UK government in 1961, admitted it
 <details><summary>Adam J. Shephard · Assistant Professor, Department of Computer Science, University of Warwick; member of the TIA Centre</summary>
 <div class="details-body">
 
+::: {.table-wrap}
 | | |
 |---|---|
 | Specialty | Computational pathology, early cancer detection, oral epithelial dysplasia, head and neck and breast cancer (DCIS), multimodal learning |
@@ -176,25 +158,30 @@ The University of Warwick was approved by the UK government in 1961, admitted it
 | Projects | OMTscore / ODYN oral dysplasia projects (with Sheffield, Birmingham, Belfast, Piracicaba) |
 | Representative papers | [@shephard2024fully]; [@shephard2025development]; [@shephard2025novel] |
 | Profile | https://warwick.ac.uk/fac/sci/dcs/people/adam_shephard/ |
-| ORCID | Not reported |
-| Public institutional email | [email in the official source] |
 | Doctoral supervision | Listed as potential PhD supervisor on TIA doctoral page; page states co-supervision of interdisciplinary projects |
 | Published availability | "I welcome enquiries from prospective MSc and PhD students"; "I am happy to co-supervise interdisciplinary projects" (https://warwick.ac.uk/fac/sci/dcs/people/adam_shephard/) |
-| Current affiliation evidence | https://warwick.ac.uk/fac/sci/dcs/people/adam_shephard/ ; 10.1038/s43856-025-00873-z (2025) |
+:::
 
 </div>
 </details>
 
-**Potential supervisor with the closest fit for a statistics profile:** Fayyaz ul Amir Afsar Minhas. His documented work is the most methods- and statistics-oriented in the centre: unsupervised MMD kernels for pan-cancer WSI modelling (10.1016/j.media.2025.103491), graph neural networks with causal modelling and counterfactual explanations under EPSRC EP/W02909X/1, and stated interest in confounders/biases, domain generalisation and survival prediction in histopathology AI. This matches a statistics/data-science doctoral profile in AI plus oncologic imaging. Alternatives for clinically driven projects: Shephard (oral dysplasia, explicit student-enquiry statement) or Raza (tumour microenvironment, TIAToolbox). Fit is an appraisal, not a published availability statement.
+*Fit is an editorial judgement; nobody is presented as available to supervise unless an official page says so.*
 
-*This is an editorial judgement of topical fit; it implies neither availability nor prior contact.*
+## 4. Main research areas {#s-areas}
 
-## Research lines
+- Nuclear segmentation/classification
+- Weakly supervised biomarker prediction
+- Oral epithelial dysplasia transformation
+- Tumour microenvironment markers
+- Graph/kernel WSI learning
+
+**Current priorities.** Foundation-model MIL for cervical CMS; Pan-cancer kernel modelling (HistoKernel); LUAD growth-pattern TIL markers; Histofy collaborative studentship
+
+## 5. Investigations conducted {#s-investigations}
 
 ### Nuclear segmentation/classification and open computational-pathology tools (HoVer-Net, PanNuke, Lizard, TIAToolbox)
 
 - **Scientific problem.** Reliable nucleus-level quantification across tissues in H&E images as a basis for downstream features.
-- **Motivation.** Nuclear morphology and composition underpin grading, TME and prognostic markers.
 - **Clinical need.** Scalable quantification of tens of thousands of nuclei per WSI.
 - **Data.** H&E tiles/WSIs; CoNSeP-type colorectal tiles (24,319 annotated nuclei introduced with HoVer-Net), PanNuke (pan-cancer), Lizard (colon).
 - **Statistical methods.** Instance-segmentation metrics (Dice, AJI, PQ, F1); expert verification of sampled outputs (98.3% accuracy in LUAD application).
@@ -209,9 +196,7 @@ The University of Warwick was approved by the UK government in 1961, admitted it
 ### Weakly supervised prediction of molecular status and prognosis from H&E (multiple-instance learning)
 
 - **Scientific problem.** Predict biomarkers and outcomes from slide-level labels only.
-- **Motivation.** Avoid costly pixel annotations and reduce sequencing/IHC cost.
 - **Clinical need.** Faster, cheaper MSI/CMS/mutation triage and risk stratification.
-- **Published hypothesis.** Not all tiles are equally predictive (Bilal et al.).
 - **Data.** TCGA-CRC-DX, PAIP, TCGA-CESC, Oslo-CSCC, Uganda-CSCC.
 - **Statistical methods.** AUROC/AUPRC, Kaplan-Meier, Cox, DeLong, C-index.
 - **AI architectures.** IDaRS (ResNet34), TripletMIL on UNI foundation-model features.
@@ -225,7 +210,6 @@ The University of Warwick was approved by the UK government in 1961, admitted it
 ### Oral epithelial dysplasia: malignant transformation prediction and prognostic immune markers
 
 - **Scientific problem.** Grade-independent prediction of progression of OED to oral SCC.
-- **Motivation.** Grading is subjective and weakly prognostic.
 - **Clinical need.** Objective risk scores guiding surveillance/surgery.
 - **Data.** Sheffield, Birmingham, Belfast and Piracicaba OED H&E WSIs with transformation follow-up.
 - **Statistical methods.** AUROC/AUPRC, C-index, Cox, KM; domain shift analysis.
@@ -240,9 +224,7 @@ The University of Warwick was approved by the UK government in 1961, admitted it
 ### Graph, kernel and causal slide-level representations
 
 - **Scientific problem.** Holistic modelling of WSIs with little training data and robustness to confounders.
-- **Motivation.** Capture cellular topology and spatial heterogeneity; counterfactual explanations.
 - **Clinical need.** Receptor status, drug response and survival prediction with limited labels.
-- **Published hypothesis.** Causal modelling combined with GNNs will improve robustness (grant abstract).
 - **Data.** TCGA pan-cancer, TCGA-BRCA and cell-line drug sensitivities, breast HER2 cohorts.
 - **Statistical methods.** MMD two-sample distances, kernel regression/Cox, Spearman, Wilcoxon.
 - **AI architectures.** SlideGraph+, HistoKernel (RetCCL features + MMD kernel).
@@ -256,9 +238,7 @@ The University of Warwick was approved by the UK government in 1961, admitted it
 ### Tumour microenvironment and immune-architecture prognostic markers (lung adenocarcinoma, oral, cervical)
 
 - **Scientific problem.** Quantify immune and growth-pattern context to improve prognosis.
-- **Motivation.** TIL assessment is laborious; grading subjective.
 - **Clinical need.** Objective stratification beyond grade.
-- **Published hypothesis.** Prognostic impact of TILs varies by growth pattern (AlRubaian et al.).
 - **Data.** TCGA-LUAD, OED cohorts, cervical cohorts.
 - **Statistical methods.** Cox PH, C-index, KM, permutation test.
 - **AI architectures.** HoVer-Net nuclear counts, CellOMaps + ResNet growth patterns.
@@ -269,23 +249,121 @@ The University of Warwick was approved by the UK government in 1961, admitted it
 - **Open questions.** Multicentre validation.
 - **Evidence.** [@alrubaian2026novel]; [@shephard2025novel]
 
-## Scientific evolution
+### Scientific evolution
 
+::: {.table-wrap}
 | Period | Description | Evidence |
 |---|---|---|
 | 2012-2018 | TIA lab founded under Rajpoot's direction (2012 per his page); PathLAKE consortium announced 6 November 2018 with Warwick leading the computational arm. | <https://warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/>; <https://warwick.ac.uk/news/pressreleases/warwick_awarded_23> |
 | 2019-2021 | Nuclear instance segmentation/classification (HoVer-Net, 2019) and large nucleus datasets (PanNuke 2019, Lizard 2021); weakly supervised CRC molecular prediction (2021). | [@graham2019hovernet]; [@gamper2019pannuke]; [@graham2021lizard]; [@bilal2021development] |
 | 2022-2023 | Open-source TIAToolbox released; graph-based slide representations (SlideGraph+) and EPSRC causal-GNN grant (2022-2025); oral dysplasia lymphocytic score (2023). | [@pocock2022tiatoolbox]; [@lu2022slidegraph]; <https://gtr.ukri.org/find-research-and-innovation/project/ce9e333f-90a6-4be1-81cb-9eb79fb3db1f>; [@bashir2023digital] |
 | 2024-2026 | Explainable externally validated OED transformation models (OMTscore 2024, ODYN 2025), foundation-model-based MIL for cervical CMS (2025), kernel-based pan-cancer WSI modelling (2025), LUAD growth-pattern TILs (2026); Histofy spin-out leadership from February 2024; MRC industry-collaborative studentship on a pan-cancer atlas from 2025. | [@shephard2024fully]; [@shephard2025development]; [@wang2025deep]; [@keller2025histokernel]; [@alrubaian2026novel]; <https://gtr.ukri.org/find-research-and-innovation/project/001b7315-20c0-4416-b432-deeabdcaad2c> |
+:::
 
-## Research analysed (6)
+## 6. Research projects {#s-projects}
 
-Each sheet separates the authors' claims from the atlas's critical appraisal. Figures are copied from the paper with their unit of analysis.
+<details><summary>PathLAKE (Pathology image data Lake for Analytics, Knowledge and Education) centre of excellence · finished (Warwick project page lists Innovate UK, 2018-2021 per a search-result summary; not directly verified)</summary>
+<div class="details-body">
+
+::: {.table-wrap}
+| | |
+|---|---|
+| PI | Co-directors: Nasir Rajpoot (Warwick) and David Snead (UHCW, Director of PathLAKE CoE per TIA team page) |
+| Dates | 2018-11 (announced 6 Nov 2018; page says three-year project, start/end dates not stated) – … |
+| Funder | UK Research and Innovation (Industrial Strategy Challenge Fund) |
+| Grant ID | Original 2018 GtR record not located (the retired/new GtR API search did not return it); Pendiente de verificación |
+| Documented budget | GBP 15.7m total project value with GBP 10m UKRI funding (consortium); University of Warwick was awarded GBP 2.3m (Warwick press release, 6 Nov 2018). Note: a Warwick page also describes it as a '15m' centre; QUB page states GBP 14m UKRI |
+| Objectives | Create a national centre of excellence in AI in pathology linked to five digitised NHS pathology labs. |
+| Results | Dataset and TIAToolbox-related software outputs; project-level results Pendiente de verificación |
+| Derived papers | [doi:10.1016/S2589-7500(21)00180-1 (Rajpoot declares PathLAKE membership)](https://doi.org/10.1016/S2589-7500(21)00180-1 (Rajpoot declares PathLAKE membership)) |
+| Link | https://warwick.ac.uk/fac/cross_fac/pathlake/about |
+:::
+
+</div>
+</details>
+
+<details><summary>PathLAKE Plus (call: Scaling up England&#x27;s digital pathology, imaging and AI centres of excellence) · finished</summary>
+<div class="details-body">
+
+::: {.table-wrap}
+| | |
+|---|---|
+| PI | Project manager listed in GtR: Andrew White (UHCW NHS Trust) |
+| Dates | 2021-01 – 2024-03 |
+| Funder | ISCF (Industrial Strategy Challenge Fund) |
+| Grant ID | 106232 |
+| Documented budget | GBP 13,499,997 total grant value for the whole consortium (GtR); UHCW share GBP 2,297,922; Warwick amount not listed |
+| Objectives | Not available (GtR: awaiting public project summary) |
+| Results | Información no disponible públicamente |
+| Link | https://gtr.ukri.org/find-research-and-innovation/project/a16dde06-12a0-4f10-a3fc-b8af41394c95 |
+:::
+
+</div>
+</details>
+
+<details><summary>Causal Modelling with Graph Neural Networks for Personalised Medicine in Computational Pathology · finished</summary>
+<div class="details-body">
+
+::: {.table-wrap}
+| | |
+|---|---|
+| PI | Fayyaz ul Amir Afsar Minhas |
+| Dates | 2022-07 – 2025-06 |
+| Funder | EPSRC |
+| Grant ID | EP/W02909X/1 |
+| Documented budget | GBP 376,202 (GtR total grant value, award to University of Warwick) |
+| Objectives | Develop GNN-based WSI representations integrated with causal modelling for counterfactual explanations and robustness; predict breast cancer receptor status from routine histology. |
+| Results | GtR lists no outcomes/publications for this record; related publication candidates not confirmed |
+| Link | https://gtr.ukri.org/find-research-and-innovation/project/ce9e333f-90a6-4be1-81cb-9eb79fb3db1f |
+:::
+
+</div>
+</details>
+
+<details><summary>Developing a multimodal pan-cancer computational pathology atlas (MRC industry-collaborative studentship) · active</summary>
+<div class="details-body">
+
+::: {.table-wrap}
+| | |
+|---|---|
+| PI | Not stated in GtR record (lab: Minhas lab and TIA Centre; partner Histofy Ltd) |
+| Dates | 2025-09 – 2029-09 |
+| Funder | MRC (scheme: MRC Industry Collaborative Studentship) |
+| Grant ID | 3106619 |
+| Documented budget | Amount not listed on GtR record |
+| Objectives | Machine learning tools for a digital atlas in computational pathology, with industrial and academic training. |
+| Results | Ongoing |
+| Link | https://gtr.ukri.org/find-research-and-innovation/project/001b7315-20c0-4416-b432-deeabdcaad2c |
+:::
+
+</div>
+</details>
+
+<details><summary>TIAToolbox open-source library · active</summary>
+<div class="details-body">
+
+::: {.table-wrap}
+| | |
+|---|---|
+| PI | Shan E Ahmed Raza (lead developer per his page) |
+| Funder | Not stated in sources read |
+| Objectives | Provide an end-to-end API for computational pathology (WSI reading, patch extraction, stain normalisation, inference, visualisation). |
+| Results | v2.0.0 highlighted on centre page; used in 10.1038/s41698-024-00624-8 (v1.4.0) and 10.1038/s41698-024-00778-5 |
+| Derived papers | [@pocock2022tiatoolbox] |
+| Link | https://warwick.ac.uk/tia |
+:::
+
+</div>
+</details>
+
+## 7. Detailed publication analysis {#s-papers}
+
+Sheets based on reading each paper: authors' claims are separated from the atlas's critical appraisal, and each states whether the full text or only the abstract was read.
 
 <details class="paper-sheet"><summary>Development and validation of a weakly supervised deep learning framework to predict the status of molecular pathways and key mutations in colorectal cancer from routine histology images: a retrospective study (2021)</summary>
 <div class="details-body">
 
-[@bilal2021development] · <span class="access">Full text consulted</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/34686474/) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC8609154/)
+[@bilal2021development] · <span class="access">Full text consulted</span>
 
 | | |
 |---|---|
@@ -349,7 +427,7 @@ Each sheet separates the authors' claims from the atlas's critical appraisal. Fi
 <details class="paper-sheet"><summary>A fully automated and explainable algorithm for predicting malignant transformation in oral epithelial dysplasia (2024)</summary>
 <div class="details-body">
 
-[@shephard2024fully] · <span class="access">Full text consulted — Internal cohort from Sheffield with S.A. Khurram (NEOPATH) as co-author: evidence of TIA–NEOPATH scientific overlap (see eligibility review).</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/38942998/) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11213925/)
+[@shephard2024fully] · <span class="access">Full text consulted — Internal cohort from Sheffield with S.A. Khurram (NEOPATH) as co-author: evidence of TIA–NEOPATH scientific overlap (see eligibility review).</span>
 
 | | |
 |---|---|
@@ -413,7 +491,7 @@ Each sheet separates the authors' claims from the atlas's critical appraisal. Fi
 <details class="paper-sheet"><summary>Development and validation of an artificial intelligence-based pipeline for predicting oral epithelial dysplasia malignant transformation (2025)</summary>
 <div class="details-body">
 
-[@shephard2025development] · <span class="access">Full text consulted — Internal cohort from Sheffield with S.A. Khurram (NEOPATH) as co-author: evidence of TIA–NEOPATH scientific overlap (see eligibility review).</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40394272/) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12092575/)
+[@shephard2025development] · <span class="access">Full text consulted — Internal cohort from Sheffield with S.A. Khurram (NEOPATH) as co-author: evidence of TIA–NEOPATH scientific overlap (see eligibility review).</span>
 
 | | |
 |---|---|
@@ -477,7 +555,7 @@ Each sheet separates the authors' claims from the atlas's critical appraisal. Fi
 <details class="paper-sheet"><summary>Deep learning for predicting prognostic consensus molecular subtypes in cervical cancer from histology images (2025)</summary>
 <div class="details-body">
 
-[@wang2025deep] · <span class="access">Full text consulted</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/39799271/) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11724963/)
+[@wang2025deep] · <span class="access">Full text consulted</span>
 
 | | |
 |---|---|
@@ -541,7 +619,7 @@ Each sheet separates the authors' claims from the atlas's critical appraisal. Fi
 <details class="paper-sheet"><summary>HistoKernel: Whole slide image level Maximum Mean Discrepancy kernels for pan-cancer predictive modelling (2025)</summary>
 <div class="details-body">
 
-[@keller2025histokernel] · <span class="access">Full text consulted — Full text read from the arXiv preprint of the same work; the version of record was not accessed, so published figures may differ slightly.</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/39938344/) · [Full text](https://arxiv.org/abs/2408.05195)
+[@keller2025histokernel] · <span class="access">Full text consulted — Full text read from the arXiv preprint of the same work; the version of record was not accessed, so published figures may differ slightly.</span>
 
 | | |
 |---|---|
@@ -605,7 +683,7 @@ Each sheet separates the authors' claims from the atlas's critical appraisal. Fi
 <details class="paper-sheet"><summary>Novel growth pattern-specific digital marker of TILs improves stratification of lung adenocarcinoma patients (2026)</summary>
 <div class="details-body">
 
-[@alrubaian2026novel] · <span class="access">Full text consulted</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/41240064/) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12805620/)
+[@alrubaian2026novel] · <span class="access">Full text consulted</span>
 
 | | |
 |---|---|
@@ -666,232 +744,30 @@ Each sheet separates the authors' claims from the atlas's critical appraisal. Fi
 </div>
 </details>
 
-## Research projects
+## 8. Medical imaging technologies, data and software {#s-imaging}
 
-<details><summary>PathLAKE (Pathology image data Lake for Analytics, Knowledge and Education) centre of excellence · finished (Warwick project page lists Innovate UK, 2018-2021 per a search-result summary; not directly verified)</summary>
-<div class="details-body">
+**Infrastructure.** TIAToolbox: open-source Python library for whole-slide image loading, pre-processing, deep-learning inference, post-processing and visualisation (v2.0.0 highlighted on the centre page); PathLAKE data lake: digitised pathology data from five NHS labs, with the computational arm led from Warwick; Spin-out Histofy Ltd (leadership by Rajpoot since February 2024); other TIA software: Cerberus, Self-Path, Stain Normalisation Toolbox; Computing hardware (GPU clusters) used by the centre: Pendiente de verificación; PathLAKE data lake of digitised pathology from five NHS labs (computational arm led from Warwick) — https://warwick.ac.uk/fac/cross_fac/pathlake/about; GPU/compute hardware: Pendiente de verificación
 
-| | |
+::: {.table-wrap}
+| Dataset | Access |
 |---|---|
-| PI | Co-directors: Nasir Rajpoot (Warwick) and David Snead (UHCW, Director of PathLAKE CoE per TIA team page) |
-| Coordinator | University Hospitals Coventry and Warwickshire NHS Trust (lead partner) |
-| Participants | University of Warwick (computational arm, TIA Centre), Royal Philips, Nvidia, Perspectum, Oxford Cancer Biomarkers, Glencoe Software, Sonrai, Teaching hospitals and universities in Belfast, Oxford and Nottingham |
-| Dates | 2018-11 (announced 6 Nov 2018; page says three-year project, start/end dates not stated) – ? |
-| Funder | UK Research and Innovation (Industrial Strategy Challenge Fund) |
-| Grant ID | Original 2018 GtR record not located (the retired/new GtR API search did not return it); Pendiente de verificación |
-| Documented budget | GBP 15.7m total project value with GBP 10m UKRI funding (consortium); University of Warwick was awarded GBP 2.3m (Warwick press release, 6 Nov 2018). Note: a Warwick page also describes it as a '15m' centre; QUB page states GBP 14m UKRI |
-| Objectives | Create a national centre of excellence in AI in pathology linked to five digitised NHS pathology labs. |
-| Methods | Digitised pathology data lake and AI algorithm development (computational arm at Warwick). |
-| Data | Unique resource of cancer images; focus on breast, prostate, lung and colon cancers; number of slides not stated. |
-| Results | Dataset and TIAToolbox-related software outputs; project-level results Pendiente de verificación |
-| Derived papers | [doi:10.1016/S2589-7500(21)00180-1 (Rajpoot declares PathLAKE membership)](https://doi.org/10.1016/S2589-7500(21)00180-1 (Rajpoot declares PathLAKE membership)) |
-| Software | https://warwick.ac.uk/tia |
-| Scientific impact | Not quantified. |
-| Documented clinical impact | Not documented in sources read. |
-| Link | https://warwick.ac.uk/fac/cross_fac/pathlake/about |
+| Colorectal adenocarcinoma nuclei dataset introduced with HoVer-Net (24,319 annotated nuclei; the paper's body names it CoNSeP - name not verified here) | Pendiente de verificación |
+| PanNuke | Pendiente de verificación |
+| Lizard | Pendiente de verificación |
+| [TCGA-CRC-DX / TCGA-CESC / TCGA-LUAD / pan-cancer TCGA](https://portal.gdc.cancer.gov/) | Public |
+| PAIP challenge cohort (47 slides) | Challenge dataset with institutional permission |
+| [Uganda-CSCC (CGCI-HTMCP-CC)](https://portal.gdc.cancer.gov/projects/CGCI-HTMCP-CC) | Public via GDC |
+| Oslo-CSCC (248 cases) | On reasonable request with additional ethical approvals |
+| Sheffield OED cohort; Birmingham, Belfast, Piracicaba external OED sets | Not shareable (ethics restrictions) |
+| UNI foundation model (Mass-100K pre-training) - model used, not dataset | External model |
+| MIDOG | Not evidenced in the papers read: Pendiente de verificación |
+:::
 
-</div>
-</details>
+**Software.** [https://github.com/TissueImageAnalytics](https://github.com/TissueImageAnalytics); [https://github.com/pkeller00/HistoKernel](https://github.com/pkeller00/HistoKernel); [https://github.com/adamshephard/OMTscoring_inference](https://github.com/adamshephard/OMTscoring_inference); [https://github.com/ruoyussh/cervical-cms](https://github.com/ruoyussh/cervical-cms); [https://github.com/Arwa-AlRubaian/GPS_TILs](https://github.com/Arwa-AlRubaian/GPS_TILs)
 
-<details><summary>PathLAKE Plus (call: Scaling up England&#x27;s digital pathology, imaging and AI centres of excellence) · finished</summary>
-<div class="details-body">
+## 9. Scientific contributions and clinical impact {#s-impact}
 
-| | |
-|---|---|
-| PI | Project manager listed in GtR: Andrew White (UHCW NHS Trust) |
-| Coordinator | UHCW NHS Trust (lead participant) |
-| Participants | Great Western Hospitals, Milton Keynes University Hospital, Plymouth Hospitals, Buckingham Healthcare, Oxford University Hospitals, University Hospitals of Derby and Burton, University Hospital Southampton, Cambridge University Hospitals, Nottingham University Hospitals (University of Warwick is not listed among GtR participants; its role is not stated) |
-| Dates | 2021-01 – 2024-03 |
-| Funder | ISCF (Industrial Strategy Challenge Fund) |
-| Grant ID | 106232 |
-| Documented budget | GBP 13,499,997 total grant value for the whole consortium (GtR); UHCW share GBP 2,297,922; Warwick amount not listed |
-| Objectives | Not available (GtR: awaiting public project summary) |
-| Methods | Información no disponible públicamente |
-| Data | Información no disponible públicamente |
-| Results | Información no disponible públicamente |
-| Derived papers | Not reported |
-| Software | Not reported |
-| Scientific impact | Información no disponible públicamente |
-| Documented clinical impact | Información no disponible públicamente |
-| Link | https://gtr.ukri.org/find-research-and-innovation/project/a16dde06-12a0-4f10-a3fc-b8af41394c95 |
-
-</div>
-</details>
-
-<details><summary>Causal Modelling with Graph Neural Networks for Personalised Medicine in Computational Pathology · finished</summary>
-<div class="details-body">
-
-| | |
-|---|---|
-| PI | Fayyaz ul Amir Afsar Minhas |
-| Coordinator | University of Warwick, Computer Science |
-| Participants | GSK (partner), University of Nottingham (partner), collaborations: Manchester, Leuven, Glasgow |
-| Dates | 2022-07 – 2025-06 |
-| Funder | EPSRC |
-| Grant ID | EP/W02909X/1 |
-| Documented budget | GBP 376,202 (GtR total grant value, award to University of Warwick) |
-| Objectives | Develop GNN-based WSI representations integrated with causal modelling for counterfactual explanations and robustness; predict breast cancer receptor status from routine histology. |
-| Methods | Graph neural networks, causal modelling (grant abstract). |
-| Data | Breast cancer and other computational pathology data (details Pendiente de verificación) |
-| Results | GtR lists no outcomes/publications for this record; related publication candidates not confirmed |
-| Derived papers | Not reported |
-| Software | Not reported |
-| Scientific impact | Pendiente de verificación |
-| Documented clinical impact | Información no disponible públicamente |
-| Link | https://gtr.ukri.org/find-research-and-innovation/project/ce9e333f-90a6-4be1-81cb-9eb79fb3db1f |
-
-</div>
-</details>
-
-<details><summary>Developing a multimodal pan-cancer computational pathology atlas (MRC industry-collaborative studentship) · active</summary>
-<div class="details-body">
-
-| | |
-|---|---|
-| PI | Not stated in GtR record (lab: Minhas lab and TIA Centre; partner Histofy Ltd) |
-| Coordinator | University of Warwick |
-| Participants | Histofy Limited (project partner) |
-| Dates | 2025-09 – 2029-09 |
-| Funder | MRC (scheme: MRC Industry Collaborative Studentship) |
-| Grant ID | 3106619 |
-| Documented budget | Amount not listed on GtR record |
-| Objectives | Machine learning tools for a digital atlas in computational pathology, with industrial and academic training. |
-| Methods | Not described beyond objectives |
-| Data | Información no disponible públicamente |
-| Results | Ongoing |
-| Derived papers | Not reported |
-| Software | Not reported |
-| Scientific impact | Información no disponible públicamente |
-| Documented clinical impact | Información no disponible públicamente |
-| Link | https://gtr.ukri.org/find-research-and-innovation/project/001b7315-20c0-4416-b432-deeabdcaad2c |
-
-</div>
-</details>
-
-<details><summary>TIAToolbox open-source library · active</summary>
-<div class="details-body">
-
-| | |
-|---|---|
-| PI | Shan E Ahmed Raza (lead developer per his page) |
-| Coordinator | TIA Centre |
-| Participants | Pocock J, Graham S, Vu QD, Jahanifar M, Shephard A, Bashir RMS, Bilal M and others (author list in 10.1038/s43856-022-00186-5) |
-| Dates | ? – ? |
-| Funder | Not stated in sources read |
-| Grant ID | Not reported |
-| Documented budget | Not reported |
-| Objectives | Provide an end-to-end API for computational pathology (WSI reading, patch extraction, stain normalisation, inference, visualisation). |
-| Methods | Modular Python library |
-| Data | Public pretrained models and example data |
-| Results | v2.0.0 highlighted on centre page; used in 10.1038/s41698-024-00624-8 (v1.4.0) and 10.1038/s41698-024-00778-5 |
-| Derived papers | [@pocock2022tiatoolbox] |
-| Software | https://warwick.ac.uk/tia |
-| Scientific impact | Used across the group's papers reviewed here |
-| Documented clinical impact | Research tool; no clinical deployment documented |
-| Link | https://warwick.ac.uk/tia |
-
-</div>
-</details>
-
-## Datasets
-
-| Name | Role | Access | Licence | Evidence |
-|---|---|---|---|---|
-| Colorectal adenocarcinoma nuclei dataset introduced with HoVer-Net (24,319 annotated nuclei; the paper's body names it CoNSeP - name not verified here) | created | Pendiente de verificación | Pendiente de verificación | [@graham2019hovernet] |
-| PanNuke | created | Pendiente de verificación | Pendiente de verificación | [@gamper2019pannuke] |
-| Lizard | created | Pendiente de verificación | Pendiente de verificación | [@graham2021lizard] |
-| [TCGA-CRC-DX / TCGA-CESC / TCGA-LUAD / pan-cancer TCGA](https://portal.gdc.cancer.gov/) | used | Public | NCI GDC data use terms | [@bilal2021development]; [@wang2025deep]; [@alrubaian2026novel]; [@keller2025histokernel] |
-| PAIP challenge cohort (47 slides) | used | Challenge dataset with institutional permission | Pendiente de verificación | [@bilal2021development] |
-| [Uganda-CSCC (CGCI-HTMCP-CC)](https://portal.gdc.cancer.gov/projects/CGCI-HTMCP-CC) | used | Public via GDC | Pendiente de verificación | [@wang2025deep] |
-| Oslo-CSCC (248 cases) | used | On reasonable request with additional ethical approvals | Información no disponible públicamente | [@wang2025deep] |
-| Sheffield OED cohort; Birmingham, Belfast, Piracicaba external OED sets | used | Not shareable (ethics restrictions) | Información no disponible públicamente | [@shephard2024fully]; [@shephard2025development] |
-| UNI foundation model (Mass-100K pre-training) - model used, not dataset | used | External model | Pendiente de verificación | [@wang2025deep] |
-| MIDOG | used | Not evidenced in the papers read: Pendiente de verificación | Pendiente de verificación |  |
-
-## Doctoral programmes and entry routes
-
-<details><summary>Computer Science MPhil/PhD (course code P-G5P9)</summary>
-<div class="details-body">
-
-| | |
-|---|---|
-| Duration | 3-4 years full-time; up to 7 years part-time |
-| Mode | Full-time or part-time, research degree; TIA supervisors listed |
-| Admission | 2:1 UK undergraduate degree or equivalent, preferably an MSc in a related subject; a supervisor must be identified (department does not assign supervisors) |
-| Academic requirements | 2:1 or equivalent; MSc preferable |
-| IELTS | Overall 6.5 with no component below 6.0 (Band A) |
-| TOEFL iBT | Not listed on the programme page |
-| Exemptions | Pendiente de verificación |
-| International fees | GBP 33,110 (2026-27) and GBP 34,765 (2027-28) full-time, overseas, Computer Science in Band 2 - https://warwick.ac.uk/services/finance/studentfinance/fees/pgr/ (accessed 2026-12-18) |
-| Deadlines | Courses starting September/October 2027: applicants needing a UK study visa should apply by 2 August 2027; other start times at least 3 months before the start date. Start date shown: 4 October 2027. |
-| Contact a supervisor first | yes (page: must identify and contact an academic; supervisor needed to be considered) |
-| Research proposal | Yes; send the proposal to a potential supervisor before formal application |
-| Documents | Research proposal, Two academic references, Degree certificates and transcripts, English proficiency evidence if needed |
-| Apply | https://warwick.ac.uk/study/postgraduate/apply/ |
-| Verified | 2026-12-18 |
-
-</div>
-</details>
-
-<details><summary>Biomedical AI PhD (course code P-F10D)</summary>
-<div class="details-body">
-
-| | |
-|---|---|
-| Duration | 3-4 years full-time; up to 7 years part-time |
-| Mode | Research degree; primary supervisor from Computer Science and at least one co-supervisor from outside the department |
-| Admission | First or strong upper-second class honours in Computer Science, Engineering, Mathematics, Statistics, Biomedical Sciences or related; MSc desirable; clinical/life-science applicants with quantitative skills encouraged |
-| Academic requirements | As above |
-| IELTS | Band A: overall 6.5 with minimum component 6.0 |
-| TOEFL iBT | Not mentioned on the page |
-| Exemptions | Pendiente de verificación |
-| International fees | Same Band 2 overseas fees as above (GBP 33,110 for 2026-27; GBP 34,765 for 2027-28) assuming the same band; programme page itself lists no fee |
-| Deadlines | Visa applicants for Sept/Oct 2027 start: 2 August 2027; otherwise at least 3 months before start; start 4 October 2027 |
-| Contact a supervisor first | yes (applicants may not be considered if no supervisor can be identified) |
-| Research proposal | Yes: research proposal aligned with a supervisor's interests, emailed before formal application |
-| Documents | Research proposal, Two academic references (referee e-mails required), Degree certificates and transcripts, English proficiency evidence if needed |
-| Apply | https://warwick.ac.uk/study/postgraduate/apply/ |
-| Verified | 2026-12-18 |
-
-</div>
-</details>
-
-<details><summary>TIA Centre expression of interest (pre-application, not a University application)</summary>
-<div class="details-body">
-
-| | |
-|---|---|
-| Duration | n/a |
-| Mode | Online form; may take several weeks to reply; may lead to interview |
-| Admission | CV, undergraduate transcript and postgraduate transcript required; options PhD (CS), PhD (Biomedical AI), MSc by Research, international visit; intakes 2026/27 and 2027/28; Rajpoot's page asks applicants to use the form rather than e-mail |
-| Academic requirements | Not stated on the form page |
-| IELTS | See programme pages |
-| TOEFL iBT | See programme pages |
-| Exemptions | Pendiente de verificación |
-| International fees | See programme fees |
-| Deadlines | TIA page (revised 18 Mar 2026): 'There are no live calls for applications at the moment.'; EOIs accepted at any time; 2026/27 intake only if other funding identified |
-| Contact a supervisor first | recommended (form requires preferred supervisor among Shephard, Minhas, Rajpoot, Raza or no preference) |
-| Research proposal | Not stated on the form page |
-| Documents | CV, Undergraduate transcript, Postgraduate transcript if applicable |
-| Apply | https://warwick.ac.uk/fac/cross_fac/tia/doctoralstudies/eoi/ |
-| Verified | 2026-12-18 |
-
-</div>
-</details>
-
-**Recent funded positions**
-
-| | | | |
-|---|---|---|---|
-| [Computer Science Centre for Doctoral Training and Research scholarships (full fees plus UK Research Council-rate stipend for 3.5 years; international applicants eligible)](https://warwick.ac.uk/fac/sci/dcs/research/doctoralstudies/fundingadvice/) | University of Warwick Department of Computer Science (CSCDT) | Course application 7 Dec 2026; scholarship application 10 Dec 2026; references 21 Dec 2026; supervisor nomination 5 Jan 2027 (intake year not stated on page, presumably 2027/28) | closed (application deadlines passed as of 2026-12-18; supervisor nomination and references deadlines still pending) |
-| [MRC Industry Collaborative Studentship: Developing a multimodal pan-cancer computational pathology atlas (with Histofy Ltd)](https://gtr.ukri.org/find-research-and-innovation/project/001b7315-20c0-4416-b432-deeabdcaad2c) | MRC | Started 2025-09 (already filled; GtR 3106619) | closed |
-| [TIA Centre AstraZeneca-funded PhD studentship (stipend at RCUK rate, fees Home/Overseas, compute and travel)](https://warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/az_studentship) | AstraZeneca with TIA Centre | 11 April 2022 | closed |
-| [Fully funded 3.5-year Computer Science PhD with GSK, cross-modal ML with large multimodal models in cancer (jobs.ac.uk DNJ377, from web-search summary; page returned HTTP 403, content not verified)](https://www.jobs.ac.uk/job/DNJ377) | GSK / University of Warwick (unverified) | Pendiente de verificación | Pendiente de verificación |
-| [TIA Centre open call for PhD applications 2026/27 (PDF; text not machine-readable by the tools used, so terms not verified)](https://warwick.ac.uk/fac/cross_fac/tia/opencallforphdapplications.pdf) | Pendiente de verificación | Pendiente de verificación | Pendiente de verificación |
-
-## Atlas critical review
-
-*Claude (Opus) critical review, no second human rater · 2026-12-19.* All quantitative fields compared against the dossier source notes for unit of analysis (patients vs slides vs patches), split (internal CV vs external) and uncertainty type (SD across folds/seeds vs case-level CI).
+*Atlas critical review · Claude (Opus) critical review, no second human rater · 2026-12-19.*
 
 - Uncertainty is mostly reported as SD across folds or seeds rather than case-level confidence intervals; these are not interchangeable.
 - External validation exists in 4 of 6 papers, but cohorts are small (47–105 cases) and pooled across centres without per-centre results.
@@ -899,19 +775,21 @@ Each sheet separates the authors' claims from the atlas's critical appraisal. Fi
 - Competing interests: senior authors hold roles or shares in Histofy Ltd; noted in each affected sheet.
 - HistoKernel numbers come from the arXiv preprint.
 
-## Gaps identified
+**Innovation and transfer.** Histofy Ltd is a spin-out from the TIA Centre (Rajpoot leads the team since February 2024 per his page; he is CEO/CSO/director per the competing-interest statement of Wang et al. 2025, 10.1038/s41698-024-00778-5). Software and models (TIAToolbox, HoVer-Net-derived tools) are open source; PathLAKE involves Philips, Nvidia and SMEs. The MRC industry-collaborative studentship 3106619 is run with Histofy (GtR).
+
+## 10. Open research questions {#s-open}
 
 - **Few external, prospective or multi-country validations for several models (HistoKernel TCGA only; LUAD GPS-TILs TCGA only; CRC molecular prediction externally tested on 47 slides for MSI only).** Generalisation claims need patient-level, multi-centre and prospective evidence. [@keller2025histokernel]; [@alrubaian2026novel]; [@bilal2021development]
 - **Calibration, decision-curve analysis and confidence intervals are not reported in the six papers read (SD over folds instead of case-level CIs).** Clinical utility of risk scores cannot be judged without calibrated probabilities and net-benefit analysis; a statistical-methods opportunity. [@shephard2024fully]; [@shephard2025development]; [@wang2025deep]
 - **Prior (event-rate) shift between internal and external OED cohorts (23% vs about 42% transformation) and reduced C-index externally.** Illustrates need for shift-robust and calibrated prognostic models. [@shephard2025development]
 - **Label circularity and noise: cervical CMS labels for Oslo and Uganda were inferred from methylation by a model trained on TCGA; MSI labels depend on assay accuracy.** Weak-label noise influences reported AUROC and prognostic findings. [@wang2025deep]; [@bilal2021development]
-- **Current TIA leadership after Rajpoot's stated October 2026 end date and conflicting 'Director' labels (Rajpoot page, Minhas page, team directory) are unresolved; individual supervisor capacity is not published.** Affects whom to contact and the stability of supervision. <https://warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/>; <https://warwick.ac.uk/fac/sci/dcs/people/fayyaz_minhas/>
+- **Leadership updated on 2026-12-22: the official TIA team page lists Fayyaz Minhas as Director, and Rajpoot's page states his directorship ran until October 2026 (https://warwick.ac.uk/fac/cross_fac/tia/people/, accessed 2026-12-22). Individual supervisor capacity is not published, and the doctoral page states there are no live calls at present.** Affects whom to contact and the stability of supervision. <https://warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/>; <https://warwick.ac.uk/fac/sci/dcs/people/fayyaz_minhas/>
 - **Project details for ANTICIPATE, COBIx, HistoMaps and SAFRON, PathLAKE 2018 GtR ID, QS subject rankings, MIDOG use, TOEFL requirement, and the TIA 2026/27 open-call PDF terms could not be verified.** Funding and fit decisions need these facts.
 
-## Original doctoral research proposal
+## 11. Potential PhD research topics {#s-topics}
 
 ::: {.atlas-note}
-An editorial idea derived from the documented gaps. It is not a project agreed with the group and implies no prior contact, supervision availability, funding or data access.
+Editorial ideas derived from the documented gaps. They are not projects agreed with the group and imply no prior contact, supervision availability, funding or data access.
 :::
 
 **Working title:** Patient-level uncertainty and calibration for prognostic scores derived from whole-slide images.
@@ -923,56 +801,148 @@ An editorial idea derived from the documented gaps. It is not a project agreed w
 - **Validation:** leave-one-cohort-out validation and comparison with published scores.
 - **Expected contribution:** a reusable statistical protocol for reporting prognostic computational-pathology models.
 
-## International collaboration opportunities
+## 12. Doctoral programmes {#s-programmes}
 
-Documented routes, with no prior agreement: Warwick's doctoral programmes (Computer Science and Biomedical AI) and the TIA Centre's expression-of-interest step; funded studentships advertised per call; and the group's open tools, which accept code contributions. Sources disagree about the centre's current leadership, so the right contact must be confirmed on its official page.
-
-## Sources consulted
-
-<details><summary>Sources consulted (27)</summary>
+<details><summary>Computer Science MPhil/PhD (course code P-G5P9)</summary>
 <div class="details-body">
 
-- <https://warwick.ac.uk/tia> — TIA Centre homepage: description, projects, software (2026-12-18)
-- <https://warwick.ac.uk/fac/cross_fac/tia/people/> — TIA team directory, alumni, clinical affiliates (2026-12-18)
-- <https://warwick.ac.uk/fac/cross_fac/tia/doctoralstudies> — Doctoral studies page, supervisors, no live calls (2026-12-18)
-- <https://warwick.ac.uk/fac/cross_fac/tia/doctoralstudies/eoi/> — Expression of interest process (2026-12-18)
-- <https://warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/> — Rajpoot profile (2026-12-18)
-- <https://warwick.ac.uk/fac/sci/dcs/people/fayyaz_minhas/> — Minhas profile (2026-12-18)
-- <https://warwick.ac.uk/fac/sci/dcs/people/shan_raza/> — Raza profile (2026-12-18)
-- <https://warwick.ac.uk/fac/sci/dcs/people/adam_shephard/> — Shephard profile (2026-12-18)
-- <https://warwick.ac.uk/study/postgraduate/courses/phd-computer-science/> — CS PhD programme page (2026-12-18)
-- <https://warwick.ac.uk/study/postgraduate/courses/phd-biomedical-ai/> — Biomedical AI PhD programme page (2026-12-18)
-- <https://warwick.ac.uk/services/finance/studentfinance/fees/pgr/> — PGR overseas fees (2026-12-18)
-- <https://warwick.ac.uk/fac/sci/dcs/research/doctoralstudies/fundingadvice/> — CS CDT funding and deadlines (2026-12-18)
-- <https://warwick.ac.uk/fac/sci/dcs/research/cscdt/> — CS CDT overview (2026-12-18)
-- <https://warwick.ac.uk/fac/cross_fac/pathlake/about> — PathLAKE description (2026-12-18)
-- <https://warwick.ac.uk/news/pressreleases/warwick_awarded_23> — PathLAKE funding press release 2018 (2026-12-18)
-- <https://gtr.ukri.org/api/v3/awards (queried 2026-12-18)> — UKRI Gateway to Research API records for PathLAKE Plus, EP/W02909X/1, 3106619 (2026-12-18)
-- <https://www.timeshighereducation.com/world-university-rankings/university-warwick> — THE rankings (2026-12-18)
-- <https://www.shanghairanking.com/institution/university-of-warwick> — ARWU rankings (2026-12-18)
-- <https://en.wikipedia.org/wiki/University_of_Warwick> — University history (2026-12-18)
-- <https://pmc.ncbi.nlm.nih.gov/articles/PMC8609154/> — Full text Bilal 2021 (2026-12-18)
-- <https://pmc.ncbi.nlm.nih.gov/articles/PMC11213925/> — Full text Shephard 2024 (2026-12-18)
-- <https://pmc.ncbi.nlm.nih.gov/articles/PMC12092575/> — Full text Shephard 2025 (2026-12-18)
-- <https://pmc.ncbi.nlm.nih.gov/articles/PMC11724963/> — Full text Wang 2025 (2026-12-18)
-- <https://pmc.ncbi.nlm.nih.gov/articles/PMC12805620/> — Full text AlRubaian 2026 (2026-12-18)
-- <https://arxiv.org/abs/2408.05195> — HistoKernel arXiv full text (2026-12-18)
-- <https://api.crossref.org/works/10.1016/j.media.2025.103491> — Crossref record HistoKernel (2026-12-18)
-- <https://www.ebi.ac.uk/europepmc/webservices/rest/> — Europe PMC metadata and abstracts (2026-12-18)
+::: {.table-wrap}
+| | |
+|---|---|
+| Duration | 3-4 years full-time; up to 7 years part-time |
+| Mode | Full-time or part-time, research degree; TIA supervisors listed |
+| Admission | 2:1 UK undergraduate degree or equivalent, preferably an MSc in a related subject; a supervisor must be identified (department does not assign supervisors) |
+| International fees | GBP 33,110 (2026-27) and GBP 34,765 (2027-28) full-time, overseas, Computer Science in Band 2 - https://warwick.ac.uk/services/finance/studentfinance/fees/pgr/ (accessed 2026-12-18) |
+| Deadlines | Courses starting September/October 2027: applicants needing a UK study visa should apply by 2 August 2027; other start times at least 3 months before the start date. Start date shown: 4 October 2027. |
+| Contact a supervisor first | yes (page: must identify and contact an academic; supervisor needed to be considered) |
+| Research proposal | Yes; send the proposal to a potential supervisor before formal application |
+| Verified | 2026-12-18 |
+:::
 
 </div>
 </details>
 
-## References
+<details><summary>Biomedical AI PhD (course code P-F10D)</summary>
+<div class="details-body">
+
+::: {.table-wrap}
+| | |
+|---|---|
+| Duration | 3-4 years full-time; up to 7 years part-time |
+| Mode | Research degree; primary supervisor from Computer Science and at least one co-supervisor from outside the department |
+| Admission | First or strong upper-second class honours in Computer Science, Engineering, Mathematics, Statistics, Biomedical Sciences or related; MSc desirable; clinical/life-science applicants with quantitative skills encouraged |
+| International fees | Same Band 2 overseas fees as above (GBP 33,110 for 2026-27; GBP 34,765 for 2027-28) assuming the same band; programme page itself lists no fee |
+| Deadlines | Visa applicants for Sept/Oct 2027 start: 2 August 2027; otherwise at least 3 months before start; start 4 October 2027 |
+| Contact a supervisor first | yes (applicants may not be considered if no supervisor can be identified) |
+| Research proposal | Yes: research proposal aligned with a supervisor's interests, emailed before formal application |
+| Verified | 2026-12-18 |
+:::
+
+</div>
+</details>
+
+<details><summary>TIA Centre expression of interest (pre-application, not a University application)</summary>
+<div class="details-body">
+
+::: {.table-wrap}
+| | |
+|---|---|
+| Duration | n/a |
+| Mode | Online form; may take several weeks to reply; may lead to interview |
+| Admission | CV, undergraduate transcript and postgraduate transcript required; options PhD (CS), PhD (Biomedical AI), MSc by Research, international visit; intakes 2026/27 and 2027/28; Rajpoot's page asks applicants to use the form rather than e-mail |
+| International fees | See programme fees |
+| Deadlines | TIA page (revised 18 Mar 2026): 'There are no live calls for applications at the moment.'; EOIs accepted at any time; 2026/27 intake only if other funding identified |
+| Contact a supervisor first | recommended (form requires preferred supervisor among Shephard, Minhas, Rajpoot, Raza or no preference) |
+| Research proposal | Not stated on the form page |
+| Verified | 2026-12-18 |
+:::
+
+</div>
+</details>
+
+## 13. Available scholarships and funding {#s-scholarships}
+
+Funding programmes applicable to the group, its university or its country. Always check the current call at the official link.
+
+::: {.table-wrap}
+| Opportunity | Type | Annual stipend or salary | Eligible from Colombia? | Deadline | Status |
+|---|---|---|---|---|---|
+| [Gates Cambridge Scholarship – 2027/28 (Round 2, all other eligible applicants)](https://www.gatescambridge.org/apply/timeline/) | Scholarship | Pending verification | yes | Usually 2026-12-08 or 2027-01-06 depending on course (course-specific) | <span class="opp-status opp-status--OPEN">Open for applications</span> |
+| [King's Doctoral Programme in Multi-scale Medical Imaging (EPSRC CDT in Smart Medical Imaging) – 2027 entry](https://www.imagingcdt.com/applications/) | Scholarship | 23,805 GBP (net · 2026/27) | yes | 2027-01-31 | <span class="opp-status opp-status--OPEN">Open for applications</span> |
+| [UKRI AI Centre for Doctoral Training in Biomedical Innovation (AI4BI) – September 2027 entry](https://ai4bi-cdt.ed.ac.uk/join-our-cdt/how-to-apply) | Scholarship | 21,805 GBP (net · 2026/27) | yes | 2027-01-20 13:00 UK | <span class="opp-status opp-status--OPEN">Open for applications</span> |
+| [UKRI Centre for Doctoral Training in Citizen-Centred AI (CCAI) – 2027 cohort](https://ccai-cdt.ac.uk/apply/) | Scholarship | 21,805 GBP (net · 2026/27) | conditional | 2027-01-11 17:00 GMT | <span class="opp-status opp-status--OPEN">Open for applications</span> |
+| [COLFUTURO Crédito Beca 2027 – UCL partner tuition contribution (25%)](https://colfuturo.org/programas/credito-beca/becas-y-descuentos/university-college-london) | Loan-scholarship | Pending verification | yes | 2027-03-04 | <span class="opp-status opp-status--UPCOMING_CONFIRMED">Upcoming — officially confirmed</span> |
+| [UKRI studentships: rules for international students (training grant rules, stipend and fee levels 2026/27)](https://www.ukri.org/manage-your-award/support-for-ukri-funded-students/) | Scholarship | 21,805 GBP (2026/27) | conditional | Pendiente de verificación | <span class="opp-status opp-status--RECURRING_NOT_CONFIRMED">Recurring — next call not confirmed</span> |
+| [CRUK Cambridge Centre non-clinical MRes + PhD studentships – October 2027](https://crukcambridgecentre.org.uk/node/1030) | Scholarship | 22,500 GBP (2026/27) | conditional | Passed (page says deadline 'has passed'; date not stated) | <span class="opp-status opp-status--CLOSED">Closed</span> |
+| [CRUK Manchester Institute 4-year PhD studentships – 2027/28 entry](https://www.bmh.manchester.ac.uk/study/research/funding-fees/funded-programmes/cruk-phd-studentships/) | Scholarship | 22,894 GBP (net · 2026/27) | yes | 2026-11-06 17:00 GMT | <span class="opp-status opp-status--CLOSED">Closed</span> |
+| [MRC Doctoral Training Programme (University of Manchester)](https://bmh.manchester.ac.uk/study/research/mrc-dtp) | Scholarship | Pending verification | conditional | Closed for recruitment; no 2027/28 deadline listed | <span class="opp-status opp-status--CLOSED">Closed</span> |
+| [Manchester Cancer Research Centre (CRUK Manchester Centre) PhD Training Scheme – 2027/28](https://www.bmh.manchester.ac.uk/study/research/funded-programmes/mcrc-training-scheme) | Scholarship | 21,000 GBP (2026/27) | conditional | 2026-11-23 | <span class="opp-status opp-status--CLOSED">Closed</span> |
+| [Wellcome Sanger Institute 4-year PhD Programme – 2027 intake](https://www.sanger.ac.uk/about/study/phd-programmes/4-year-phd-programme/) | Scholarship | 25,649 GBP (net · 2026/27) | yes | 2026-11-24 09:00 GMT | <span class="opp-status opp-status--CLOSED">Closed</span> |
+| [Wellcome four-year PhD programmes / studentships in science](https://wellcome.org/grant-funding/schemes/four-year-phd-programmes) | Scholarship | Pending verification | no | Pendiente de verificación | <span class="opp-status opp-status--CLOSED">Closed</span> |
+| [CRUK Convergence Science and Black Leaders in Cancer PhD Studentships 2027 (ICR/Imperial)](https://icr.ac.uk/studying-and-training/phds-for-science-graduates/phd-programmes) | Scholarship | Pending verification | no | 2027-01-04 (aggregator-only) | <span class="opp-status opp-status--ELIGIBILITY_TO_CONFIRM">Eligibility requires confirmation</span> |
+| [Clarendon Scholarships (University of Oxford) – 2027-28](https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants) | Scholarship | Pending verification | yes | Course's December/January admissions deadline (varies by course; unverified) | <span class="opp-status opp-status--ELIGIBILITY_TO_CONFIRM">Eligibility requires confirmation</span> |
+| [The Institute of Cancer Research (ICR) science PhD studentships (incl. imaging/AI projects at Royal Marsden)](https://www.icr.ac.uk/study-and-careers/phds-at-the-icr/phd-faqs-and-funding) | Scholarship | Pending verification | conditional | Pendiente de verificación | <span class="opp-status opp-status--ELIGIBILITY_TO_CONFIRM">Eligibility requires confirmation</span> |
+:::
+
+[Full opportunity directory](../topics/phd-positions.qmd)
+
+## 14. Funded PhD vacancies {#s-vacancies}
+
+*No advertised PhD posts were found for this group on the verification date. Posts appear irregularly: check the group's official pages.*
+
+## 15. International research and mobility opportunities {#s-international}
+
+Documented routes, with no prior agreement: Warwick's doctoral programmes (Computer Science and Biomedical AI) and the TIA Centre's expression-of-interest step; funded studentships advertised per call; and the group's open tools, which accept code contributions. According to the official team page (accessed 22 December 2026), Fayyaz Minhas currently directs the centre; availability to supervise is not published and must be confirmed directly.
+
+Mobility options (pathway B: research stay, co-supervision or cotutelle while keeping the current doctorate):
+
+::: {.table-wrap}
+| Opportunity | Type | Annual stipend or salary | Eligible from Colombia? | Deadline | Status |
+|---|---|---|---|---|---|
+| [Edinburgh visiting (postgraduate research) student – fee rules 2026/27](https://registryservices.ed.ac.uk/tuition-fees/find/postgraduate-research/2026-2027/visiting-student) | Tuition waiver | Pending verification | yes | Pendiente de verificación | <span class="opp-status opp-status--RECURRING_NOT_CONFIRMED">Recurring — next call not confirmed</span> |
+| [Visiting research student fee reduction/waiver policies (Imperial, Birmingham)](https://www.imperial.ac.uk/study/pg/apply/how-to-apply/visiting/) | Tuition waiver | Pending verification | conditional | Pendiente de verificación | <span class="opp-status opp-status--ELIGIBILITY_TO_CONFIRM">Eligibility requires confirmation</span> |
+:::
+
+## 16. Admission and English requirements {#s-admission}
+
+::: {.table-wrap}
+| Programme | IELTS | TOEFL | Academic requirements | Documents |
+|---|---|---|---|---|
+| Computer Science MPhil/PhD (course code P-G5P9) | Overall 6.5 with no component below 6.0 (Band A) | Not listed on the programme page | 2:1 or equivalent; MSc preferable | Research proposal, Two academic references, Degree certificates and transcripts, English proficiency evidence if needed |
+| Biomedical AI PhD (course code P-F10D) | Band A: overall 6.5 with minimum component 6.0 | Not mentioned on the page | As above | Research proposal, Two academic references (referee e-mails required), Degree certificates and transcripts, English proficiency evidence if needed |
+| TIA Centre expression of interest (pre-application, not a University application) | See programme pages | See programme pages | Not stated on the form page | CV, Undergraduate transcript, Postgraduate transcript if applicable |
+:::
+
+## 17. Official application and contact links {#s-links}
+
+- group contact page / expression of interest: <https://warwick.ac.uk/fac/cross_fac/tia/doctoralstudies>
+- graduate school / department admissions: <https://warwick.ac.uk/study/postgraduate/apply/>
+- Apply: <https://warwick.ac.uk/fac/cross_fac/tia/doctoralstudies/eoi/>
+- Official site: <https://warwick.ac.uk/tia>
+- Official site: <https://warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/>
+
+*The atlas does not publish email addresses; use the official channels.*
+
+## 18. Scientific references {#s-refs}
 
 ::: {#refs}
 :::
 
 
-## Matrix criteria
+<details><summary>Appendix: atlas selection data</summary>
+<div class="details-body">
 
+The score is an editorial prioritisation used to order the atlas work, not a quality ranking.
 
-::: {.table-wrap}
+| | |
+|---|---|
+| Score | 88.4 (Lower bound: 84.0; coverage 0.95) |
+| Rank in region | 1 |
+| Stability (top 10) | 100 % / 100 % |
+| PubMed indicator 2019–2026 | 45 |
+| Verified identifiers | 14 / 8 |
+| Papers counting toward the 5-paper rule | 8 |
+
 | Criterion | Weight | Value (0–5) |
 |---|---|---|
 | C1. Oncological diagnostic imaging research | 25 % | 5 |
@@ -983,12 +953,8 @@ Documented routes, with no prior agreement: Warwick's doctoral programmes (Compu
 | C6. Clinical and translational research | 10 % | 3 |
 | C7. Doctoral funding | 5 % | 3 |
 | C8. International collaboration | 5 % | Not verified |
-:::
 
 *Summary of the rationale:* Computational pathology across cancers; HoVer-Net lineage, GNNs, TIAToolbox; doctoral calls (snippet).
-
-<details><summary>Screening caveats</summary>
-<div class="details-body">
 
 - Related lab: Predictive Systems in Biomedicine (Minhas) is within TIA; counted once
 - PathLAKE is a consortium, not counted separately

@@ -1,0 +1,149 @@
+{
+ "region": "United Kingdom - pass 3 (Markowetz targeted) plus Ireland DTIF check",
+ "search_date": "2026-12-22",
+ "queries": [
+  {
+   "source": "openalex",
+   "query": "authors search Florian Markowetz -> A5083151857; works filter authorships.author.id + publication_year 2019-2026 (130 records, all screened by title and first/last author)",
+   "date": "2026-12-22"
+  },
+  {
+   "source": "openalex",
+   "query": "works filter raw_author_name.search:Markowetz x 9 topic strings (deep learning, image, histopathology, whole-slide, radiomics, CT, machine learning imaging, segmentation, Barrett); 69 unique records; first/last author Markowetz filter",
+   "date": "2026-12-22"
+  },
+  {
+   "source": "openalex",
+   "query": "author-id works for lab members Whitmarsh, Gehrung, Berman, Martin-Gonzalez (first-author lines checked)",
+   "date": "2026-12-22"
+  },
+  {
+   "source": "crossref",
+   "query": "DOI verification of 7 DOIs (title, first author, year); arXiv DOIs not in Crossref (DataCite), verified via OpenAlex abstract instead",
+   "date": "2026-12-22"
+  },
+  {
+   "source": "websearch+webfetch",
+   "query": "DTIF colorectal project verification; gov.ie/enterprise.gov.ie page read; ucd.ie and oireachtas.ie pages returned HTTP 403 (recorded, not retried)",
+   "date": "2026-12-22"
+  }
+ ],
+ "notes": [
+  "Markowetz qualifying verdict: no new firm qualifying paper in 2019-2026 beyond those in pass1/pass2.",
+  "No 429 occurred in this file's searches."
+ ],
+ "dtif_check": {
+  "verified_directly": {
+   "source": "Department of Enterprise press release 10 Dec 2018",
+   "url": "https://enterprise.gov.ie/en/news-and-events/department-news/2018/december/10122018a.html",
+   "call": "DTIF Call 1 (first call), announced 10 December 2018; over EUR 75m for 27 projects in total",
+   "project_title": "The Future of Colorectal Cancer Diagnosis and Treatment: Combining Tissue Responsive Probes, AI and Machine Learning to Transform Medical Care",
+   "lead_and_partners": "Led by RCSI; partners Deciphex, IBM Research, University College Dublin (per this page)",
+   "project_amount": "Not listed on this page"
+  },
+  "reported_via_search_snippets_only": {
+   "amounts": "EUR 5.7m government + EUR 2m industry (EUR 7.7m, 3 years) as quoted in UCD pages (UCD news 17 Dec 2018; UCD Precision Surgery work programme)",
+   "urls": [
+    "https://www.ucd.ie/newsandopinion/news/2018/december/17/statebets187monfivedisruptivetechprojectsatucd",
+    "https://www.ucd.ie/medicine/studywithus/specialityunits/precisionsurgery/workprogramme",
+    "https://www.oireachtas.ie/en/debates/question/2019-12-17/303/"
+   ],
+   "status": "Those three pages returned HTTP 403 to direct fetch, so amounts rest on search-engine snippets of UCD pages and are NOT directly confirmed; Enterprise Ireland funding line also seen in snippet (\"DTIF 2018\")"
+  },
+  "discrepancy": "gov.ie names RCSI as lead; UCD materials present Prof. Ronan Cahill (UCD) as project lead/coordinator of the Digital Surgery work; the UCD Centre for Precision Surgery is a partner, not necessarily the grant holder",
+  "verdict": "Existence, call round (Call 1, Dec 2018), title and consortium verified on an official gov.ie source; EUR 5.7m + EUR 2m figures plausible but unverified at source"
+ },
+ "candidates": [
+  {
+   "id": "uk-cambridge-markowetz-computational-oncology-supp3",
+   "supplements": "uk-cambridge-markowetz-computational-oncology",
+   "group_name": "CRUK Cambridge Institute - Markowetz lab (supplement, pass 3)",
+   "institution": "University of Cambridge",
+   "flags": [
+    "Only 1 new peer-reviewed item: JCO CCI 2020 3D-printed molds (image-guided biopsy computational platform; imaging co-registration/radiomic-habitat support, weakly AI - borderline, not counted as firm evidence)",
+    "PathML and the composite-biomarker paper are medRxiv preprints; the composite-biomarker work was published as eBioMedicine 2022 (10.1016/j.ebiom.2022.104160, Berman first, Fitzgerald last, Markowetz 4th of 5 author positions in OpenAlex) - Markowetz not first/last/corresponding-verifiable, so NOT counted",
+    "Harit/Markowetz arXiv 2509.23906 (EWC diffusion replay; MedMNIST+CheXpert) and 2609.28099 (Visual Tripwires) are general medical/vision ML preprints with no oncology focus: rejected",
+    "Markowetz 2024 npj Precis Oncol comment (10.1038/s41698-024-00553-6) is a perspective on clinical prediction models, not imaging: rejected",
+    "scAbsolute, scUnique, ASCAT, chromosomal-instability papers are genomic, not imaging: rejected",
+    "Qualifying total across pass1+pass2+pass3: 5 known (Gehrung 2021 Nat Med, Martin-Gonzalez 2021 MICCAI workshop chapter, FrenchFISH 2021, SliDL 2023, Whitmarsh 2025 BCR) + 1 borderline (2020 molds); 2024+ qualifying = 1 (Whitmarsh 2025). Lab output after 2021 is thin; consistent with the lab pivoting to genomics/single-cell"
+   ],
+   "publications": [
+    {
+     "doi": "10.1200/cci.20.00026",
+     "pmid": null,
+     "title": "Three-Dimensional Printed Molds for Image-Guided Surgical Biopsies: An Open Source Computational Platform",
+     "first_author": "Crispin-Ortuzar M",
+     "last_author": "Markowetz F",
+     "year": 2020,
+     "venue": "JCO Clinical Cancer Informatics",
+     "type": "original",
+     "pub_class": "original",
+     "group_role": "last",
+     "modality": "CT/MRI (image-guided biopsy planning)",
+     "cancer": "ovarian cancer (tumour spatial heterogeneity)",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1200/cci.20.00026"
+    },
+    {
+     "doi": "10.1101/2021.07.07.21260138",
+     "pmid": null,
+     "title": "PathML: A unified framework for whole-slide image analysis with deep learning",
+     "first_author": "Berman AG",
+     "last_author": "Markowetz F",
+     "year": 2021,
+     "venue": "medRxiv",
+     "type": "preprint",
+     "pub_class": "preprint",
+     "group_role": "last",
+     "modality": "H&E whole-slide images",
+     "cancer": "pan-cancer pathology",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1101/2021.07.07.21260138"
+    },
+    {
+     "doi": "10.1101/2021.08.20.21262366",
+     "pmid": null,
+     "title": "A composite biomarker for esophageal cancer risk from automated analysis of a non-endoscopic device",
+     "first_author": "Berman AG",
+     "last_author": "Markowetz F",
+     "year": 2021,
+     "venue": "medRxiv",
+     "type": "preprint",
+     "pub_class": "preprint",
+     "group_role": "last",
+     "modality": "digital pathology (Cytosponge TFF3)",
+     "cancer": "Barrett oesophagus / oesophageal adenocarcinoma",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1101/2021.08.20.21262366"
+    },
+    {
+     "doi": "10.1158/1538-7445.am2023-4321",
+     "pmid": null,
+     "title": "Abstract 4321: Clinical-grade early detection of esophageal cancer on data from a non-endoscopic device using deep learning",
+     "first_author": "Berman AG",
+     "last_author": "Markowetz F",
+     "year": 2023,
+     "venue": "Cancer Research (AACR Annual Meeting abstract)",
+     "type": "conference_abstract",
+     "pub_class": "conference_abstract",
+     "group_role": "last",
+     "modality": "digital pathology",
+     "cancer": "oesophageal cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1158/1538-7445.am2023-4321"
+    }
+   ],
+   "senior_investigators": [],
+   "official_urls": [],
+   "exclusion_reason": null,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1186/s13058-024-01950-2 (2025, already in pass 1)"
+   }
+  }
+ ]
+}

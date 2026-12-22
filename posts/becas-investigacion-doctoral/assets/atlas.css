@@ -162,3 +162,31 @@
 
 /* Long unbroken words in generated page titles (e.g. "thermography/mammography") */
 #title-block-header h1.title { overflow-wrap: anywhere; }
+
+/* ---- v0.2: doctoral-search architecture ---- */
+.atlas-main3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .8rem; margin: 1.2rem 0 1.6rem; }
+.atlas-main3__card { display: flex; flex-direction: column; gap: .35rem; padding: 1rem 1.1rem; border: 1px solid var(--at-line);
+  border-top: 4px solid var(--at-accent); border-radius: 6px; background: #fff; text-decoration: none; color: var(--at-ink); }
+.atlas-main3__card:hover, .atlas-main3__card:focus-visible { background: var(--at-surface); }
+.atlas-main3__q { font-weight: 700; font-size: 1.05rem; color: var(--at-accent); }
+.atlas-main3__d { font-size: .9rem; color: var(--at-muted); }
+.atlas-sections { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: .5rem 1.2rem; }
+.atlas-sections li { display: flex; flex-direction: column; padding: .4rem 0; border-bottom: 1px solid var(--at-line); }
+.atlas-sections li a { font-weight: 600; }
+.atlas-sections li span { font-size: .85rem; color: var(--at-muted); }
+.atlas-secnav { margin-top: 2rem; padding-top: .8rem; border-top: 1px solid var(--at-line); font-size: .88rem; }
+.atlas-cmp { margin: .8rem 0; }
+.atlas-cmp table { font-size: .9rem; margin-top: .5rem; }
+.atlas-cmp td:nth-child(n+2), .atlas-cmp th:nth-child(n+2) { text-align: right; font-variant-numeric: tabular-nums; }
+.atlas-tag-type { font-size: .75rem; padding: .05rem .45rem; border-radius: 4px; background: var(--at-surface); border: 1px solid var(--at-line); }
+.opp-status { font-size: .75rem; font-weight: 700; padding: .05rem .45rem; border-radius: 4px; background: #EEF2F7; color: #374151; }
+.opp-status--OPEN { background: #DCFCE7; color: #14532D; }
+.opp-status--UPCOMING_CONFIRMED { background: #DBEAFE; color: #1E3A8A; }
+.opp-status--RECURRING_NOT_CONFIRMED { background: #FEF9C3; color: #713F12; }
+.opp-status--CLOSED { background: #F3F4F6; color: #4B5563; }
+.opp-status--ELIGIBILITY_TO_CONFIRM { background: #FFEDD5; color: #7C2D12; }
+.opp-status--NOT_ELIGIBLE_CO { background: #FEE2E2; color: #7F1D1D; }
+.opp-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .3rem .8rem; margin: .5rem 0 .2rem; font-size: .85rem; }
+.opp-facts dt { font-weight: 600; color: var(--at-muted); font-size: .75rem; }
+.opp-facts dd { margin: 0; overflow-wrap: anywhere; }
+.atlas-dir article .opp-note { font-size: .82rem; margin-top: .3rem; }

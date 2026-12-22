@@ -30,7 +30,7 @@
    "year": 1923,
    "source": "https://www.ru.nl/en/about-us/history-and-identity/history-of-radboud-university (la universidad abrió el 17 de octubre de 1923 como Catholic University Nijmegen, por iniciativa de la Saint Radboud Foundation). Año de fundación de Radboudumc: Pendiente de verificación"
   },
-  "type": "public (university and university medical centre)",
+  "type": "pública (universidad y centro médico universitario)",
   "website": "https://www.ru.nl/en ; https://www.radboudumc.nl/en",
   "faculty_school": "Radboudumc (función de facultad de medicina; DIAG se ubica en los Departamentos de Imagen Médica, Patología, Oncología Radioterápica, Cardiología y Neurología) con Radboud Imaging",
   "hospitals": [
@@ -260,7 +260,7 @@
  },
  "research_lines": [
   {
-   "title": "AI for prostate cancer detection on MRI (PI-CAI)",
+   "title": "IA para la detección de cáncer de próstata en resonancia magnética (PI-CAI)",
    "problem": "Detectar cáncer de próstata clínicamente significativo (GGG>=2) en RM y comparar la IA con los radiólogos.",
    "motivation": "La lectura de RM adolece de baja especificidad, variabilidad entre lectores y carga de trabajo.",
    "clinical_need": "Menos biopsias innecesarias y diagnósticos indolentes; rutas de lectura sostenibles.",
@@ -280,7 +280,7 @@
    ]
   },
   {
-   "title": "Pancreatic cancer detection and prognosis on CT",
+   "title": "Detección y pronóstico del cáncer de páncreas en tomografía computarizada",
    "problem": "Detectar el PDAC en TC y predecir la supervivencia.",
    "motivation": "El PDAC se diagnostica tarde y la estadificación TNM es una herramienta pronóstica débil.",
    "clinical_need": "Detección más temprana (incluida la tamización oportunista por TC) y mejor estratificación.",
@@ -299,7 +299,7 @@
    ]
   },
   {
-   "title": "Computational pathology of prostate biopsies (Gleason grading)",
+   "title": "Patología computacional de biopsias de próstata (gradación de Gleason)",
    "problem": "Gradar biopsias de próstata con IA a nivel de lámina, de biopsia y de paciente.",
    "motivation": "La gradación de Gleason adolece de variabilidad interobservador y el reporte a nivel de paciente no está validado para la IA.",
    "clinical_need": "Reducción de la carga de trabajo de los patólogos y reporte coherente del grupo de grado.",
@@ -318,7 +318,7 @@
    ]
   },
   {
-   "title": "Basal cell carcinoma and other pathology weak supervision (candidate evidence only)",
+   "title": "Carcinoma basocelular y otras aplicaciones de supervisión débil en patología (solo evidencia candidata)",
    "problem": "Detectar y subtipificar el BCC en histopatología de lámina completa con supervisión débil.",
    "motivation": "Las etiquetas a nivel de lámina son baratas, mientras que la anotación a nivel de píxel no lo es.",
    "clinical_need": "Reducción de la carga de trabajo en dermatopatología.",

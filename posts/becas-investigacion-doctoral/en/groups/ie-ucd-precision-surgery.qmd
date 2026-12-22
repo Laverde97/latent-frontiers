@@ -1,7 +1,7 @@
 ---
 title: "UCD Centre for Precision Surgery"
 lang: en
-description: "Profile of UCD Centre for Precision Surgery (University College Dublin)."
+description: "UCD Centre for Precision Surgery (University College Dublin): investigations, supervisors, doctoral programmes and funding."
 engine: markdown
 toc: true
 toc-depth: 3
@@ -24,66 +24,33 @@ bibliography: ../../references.bib
 
 
 ```{=html}
-<dl class="atlas-facts"><div><dt>Institution</dt><dd>University College Dublin</dd></div><div><dt>Faculty or department</dt><dd>School of Medicine (Surgery)</dd></div><div><dt>Location</dt><dd>Dublin, Ireland</dd></div><div><dt>Region</dt><dd>Ireland</dd></div><div><dt>Principal investigators</dt><dd>Ronan A. Cahill</dd></div><div><dt>Official page</dt><dd><a href="https://www.ucd.ie/medicine/studywithus/ourstaff/professorronancahill">www.ucd.ie/medicine/studywithus/ourstaff/profess</a> · <a href="https://www.ucd.ie/medicine/precision%20surgery/">www.ucd.ie/medicine/precision%20surgery/</a></dd></div><div><dt>Score</dt><dd>71.6 · Lower bound: 68.0</dd></div><div><dt>Rank in region</dt><dd>1</dd></div><div><dt>Stability (top 10)</dt><dd>100 % / 100 %</dd></div><div><dt>PubMed indicator 2019–2026</dt><dd>9 (2022–2026: 8)</dd></div><div><dt>Verified identifiers</dt><dd>13 / 7</dd></div></dl>
+<dl class="atlas-facts"><div><dt>Institution</dt><dd>University College Dublin</dd></div><div><dt>Faculty or department</dt><dd>School of Medicine (Surgery)</dd></div><div><dt>Location</dt><dd>Dublin, Ireland</dd></div><div><dt>Region</dt><dd>Ireland</dd></div><div><dt>Principal investigators</dt><dd>Ronan A. Cahill</dd></div><div><dt>Official page</dt><dd><a href="https://www.ucd.ie/medicine/studywithus/ourstaff/professorronancahill">www.ucd.ie/medicine/studywithus/ourstaff/profess</a> · <a href="https://www.ucd.ie/medicine/precision%20surgery/">www.ucd.ie/medicine/precision%20surgery/</a></dd></div></dl>
 ```
 
 ::: {.atlas-note}
 Full profile: in-depth research reviewed.
 :::
 
-## Modalities, cancer types and methods
+**Modalities:** Digital pathology, Endoscopy, Optical / spectroscopic · **Cancer types:** Colorectal, Liver, biliary and pancreas
 
-**Modalities**
+## 1. University overview {#s-university}
 
-```{=html}
-<ul class="atlas-tags"><li>Digital pathology</li><li>Endoscopy</li><li>Optical / spectroscopic</li></ul>
-```
+**University College Dublin (UCD)** · Dublin, Ireland
 
-**Cancer types**
-
-```{=html}
-<ul class="atlas-tags"><li>Colorectal</li><li>Liver, biliary and pancreas</li></ul>
-```
-
-**Methods**
-
-```{=html}
-<ul class="atlas-tags"><li>Explainable AI</li><li>Multimodal</li></ul>
-```
-
-## Critical synthesis
-
-UCD's Centre for Precision Surgery applies computer vision and machine learning to near-infrared fluorescence with indocyanine green (ICG) during endoscopy and surgery for rectal neoplasia. Its strength is prospective, multicentre clinical data collection led by surgeons and linked to the Horizon Europe CLASSICA consortium. Its weakness is statistical: only one study trains a model with a patient-level split, specificity is low without clinical information, and no patient-level confidence intervals are reported.
-
-## Identification
-
+::: {.table-wrap}
 | | |
 |---|---|
-| Official name | UCD Centre for Precision Surgery (with the Digital Surgery Unit, Mater Misericordiae University Hospital) |
-| Faculty | UCD College of Health and Agricultural Sciences |
-| Department | UCD School of Medicine (Surgery and Surgical Specialties) |
-| Research centre | UCD Centre for Precision Surgery; Digital Surgery Unit, Mater |
-| Founded | 2019 |
-| Official page | https://www.ucd.ie/medicine/ourresearch/researchcentres/ucdcentreforprecisionsurgery/ (linked from the UCD people profile; direct fetch returned 403) |
-| Repositories | https://pubmed.ncbi.nlm.nih.gov/?term=Cahill+RA+indocyanine |
-| GitHub | Not reported |
+| Founded | 1854 (Pendiente de verificación on an official page) |
+| Type | public research university |
+| Faculty / department | UCD School of Medicine, College of Health and Agricultural Sciences |
+| Research institute | UCD Centre for Precision Surgery / Digital Surgery Unit, Mater |
+| Official website | https://www.ucd.ie |
+:::
 
-## University and institution: University College Dublin, National University of Ireland, Dublin (UCD)
+UCD traces its origins to the Catholic University of Ireland (1854; date not verified from an official page). The group is a clinical-academic unit in the School of Medicine, not an engineering or statistics school. Cahill was appointed Professor of Surgery at UCD and the Mater in June 2014 and Director of the Centre for Precision Surgery in 2019 (UCD people profile).
 
-Founded: 1854 · Type: public research university · <https://www.ucd.ie>
-
-### History and trajectory
-
-University College Dublin traces its origins to the Catholic University of Ireland founded in 1854 (date not verified from an official page in this session) and today is Ireland's largest university, located at Belfield, Dublin 4. The group studied here is a clinical-academic unit rather than a UCD engineering or statistics school. According to the UCD people profile, Ronan Cahill was appointed Professor of Surgery at UCD and the Mater in June 2014, became Section Head of Surgery in 2017 and in 2019 was appointed Director of the Centre for Precision Surgery and of the Digital Surgery Unit at the Mater. The centre was developed around the Government of Ireland's Disruptive Technologies Innovation Fund (DTIF) project 'The Future of Colorectal Cancer Diagnosis and Treatment' (a consortium including UCD, RCSI, IBM Research and Dechiphex) and, from May 2022, the Horizon Europe CLASSICA project, which Cahill coordinates. UCD's own medicine web pages describe the centre as an applied research and educational centre and 'the only centre of its kind in Ireland' (page read via a browser-like request before it was flagged as against the site's block; treat as secondary).
-
-### Strengths
-
-- **Artificial intelligence.** UCD hosts the SFI/Research Ireland Centre for Research Training in Machine Learning (director Brian Mac Namee, UCD School of Computer Science, listed as a collaborator on the Precision Surgery team page); this group's AI work is done with IBM Research Europe and Arctur (Slovenia), not within UCD Computer Science.
-- **Statistics and data science.** No UCD statistics partner is named on the group's papers; statistical analyses in the papers are basic (Mann-Whitney, ROI-level CV), which is an opening for a statistician but also means limited in-group methodological supervision (appraisal).
-- **Medical research.** Clinical trial infrastructure via the Mater and UCD Clinical Research Centre; multi-centre trials (NCT04220242, NCT05793554).
-- **Oncology.** Colorectal surgical oncology (rectal polyps/cancer, liver metastases).
-
-### Rankings
+<details><summary>Rankings</summary>
+<div class="details-body">
 
 | System | Edition | Scope | Position |
 |---|---|---|---|
@@ -92,19 +59,35 @@ University College Dublin traces its origins to the Catholic University of Irela
 | THE | Pendiente de verificación | overall | [Pendiente de verificación (timeshighereducation.com not fetched)](https://www.timeshighereducation.com/node/623) |
 | ARWU | Pendiente de verificación | overall | [Pendiente de verificación](https://www.shanghairanking.com/) |
 
-*Institutional positions do not measure the quality of a specific group; edition and source are given.*
+</div>
+</details>
 
-**Affiliated hospitals.** Mater Misericordiae University Hospital (MMUH), Dublin (Clinical base: Cahill is consultant colorectal surgeon and Director of the Digital Surgery Unit at MMUH; UCD clinical campus at the Mater (Catherine McAuley Education and Research Centre)); Beaumont Hospital, Dublin / University Hospital Waterford / other collaborating hospitals (Co-author affiliations on the 2026 Sci Rep paper (Beaumont, Waterford); St Vincent's University Hospital: no documented link to this group found)
+## 2. Research group overview {#s-group}
 
-**Infrastructure.** UCD Centre for Precision Surgery and Digital Surgery Unit at the Mater (Catherine McAuley Centre, Eccles Street), with clinical-trial-grade ICG-AI software testing in theatre (as stated in the 2026 paper); Commercial NIR imaging systems used in studies: Stryker PINPOINT, Medtronic Elevision, Intuitive Firefly; electromagnetic tracking (NDI Aurora) and in-house flexible NIR prototype; UCD Clinical Research Centre is the sponsor named in the 2023 CLASSICA protocol (per search result; protocol not read)
+::: {.table-wrap}
+| | |
+|---|---|
+| Official name | UCD Centre for Precision Surgery (with the Digital Surgery Unit, Mater Misericordiae University Hospital) |
+| Established | 2019 (director appointment; formal founding date PV) |
+| Group website | https://www.ucd.ie/medicine/precision%20surgery/ |
+:::
 
-**Innovation and transfer.** Documented: (a) DTIF consortium with IBM Research Ireland, RCSI and Dechiphex funded as €5.7 million government plus €2 million industry (UCD Digital Surgery Unit page, read via a browser-like request); (b) patents named in competing-interest statements: 'Process for Visual Determination of Tissue Biology' PCT/EP2018/079359 (awarded), 'Flexible Endoscopic NIR Imaging Probe' PCT/EP2023/063671, 'Visual Perfusion Computation' PCT/EP2022/076712 and 'ICG Expert Interpreter' PCT/EP 2403605.5 as printed (10.1371/journal.pone.0317771); (c) industry funding/consultancy declared by Cahill (Stryker, Intuitive, Medtronic, Johnson & Johnson/Ethicon, Diagnostic Green, Palliare, Arthrex, Astellas, Touch Surgery) (10.1038/s41598-026-35233-x); (d) software developed with MathWorks (Fluorescence Tracker App) and Arctur (CLASSICA tracking software). No spin-out company documented in sources read. Note declared conflicts of interest relevant to a PhD applicant.
+Developed around the DTIF project "The Future of Colorectal Cancer Diagnosis and Treatment" (UCD, RCSI, IBM Research, Dechiphex) and, from May 2022, the Horizon Europe CLASSICA project coordinated by Cahill. Studies progressed from 32-patient kinetic discrimination (2021) to a six-centre, four-country XGBoost study (2026).
 
-## Principal investigators
+UCD's Centre for Precision Surgery applies computer vision and machine learning to near-infrared fluorescence with indocyanine green (ICG) during endoscopy and surgery for rectal neoplasia. Its strength is prospective, multicentre clinical data collection led by surgeons and linked to the Horizon Europe CLASSICA consortium. Its weakness is statistical: only one study trains a model with a patient-level split, specificity is low without clinical information, and no patient-level confidence intervals are reported.
+
+Real-time ICG near-infrared fluorescence kinetics plus ML for characterising rectal polyps/cancer and liver metastases in theatre, with prospective multicentre testing and a flexible NIR endoscope prototype.
+
+**Affiliated hospitals.** Mater Misericordiae University Hospital (MMUH), Dublin; Beaumont Hospital, Dublin / University Hospital Waterford / other collaborating hospitals
+
+**International collaborations.** CLASSICA consortium: Amsterdam UMC, Turin, Graz, Arctur (Slovenia), IBM Research Europe – https://cordis.europa.eu/project/id/101057321
+
+## 3. Principal investigators and research team {#s-team}
 
 <details><summary>Ronan A. Cahill · Full Professor of Surgery, UCD School of Medicine; Director, UCD Centre for Precision Surgery (from 2019); Director, Digital Surgery Unit, Mater Misericordiae University Hospital; Consultant colorectal surgeon</summary>
 <div class="details-body">
 
+::: {.table-wrap}
 | | |
 |---|---|
 | Specialty | Colorectal surgery; surgical innovation; AI-assisted ICG fluorescence perfusion/tissue characterisation; clinical trials |
@@ -114,10 +97,9 @@ University College Dublin traces its origins to the Catholic University of Irela
 | Representative papers | [@boland2026artificial]; [@hardy2023clinical]; [@hardy2023realtime]; [@dalli2021digital]; [@gallagher2025novel] |
 | Profile | https://people.ucd.ie/ronan.cahill |
 | ORCID | 0000-0002-1270-4000 |
-| Public institutional email | [email in the official source] (printed on the UCD people profile https://people.ucd.ie/ronan.cahill and as corresponding-author address in the 2026 Sci Rep paper) |
 | Doctoral supervision | The profile mentions 'high degree supervision and collaborative clinical study' in AI perfusion assessment; number of PhD students supervised not published on pages read (Pendiente de verificación). |
 | Published availability | Not published |
-| Current affiliation evidence | https://people.ucd.ie/ronan.cahill; 10.1038/s41598-026-35233-x (2026, 'UCD Centre for Precision Surgery, 47 Eccles Street') |
+:::
 
 </div>
 </details>
@@ -125,6 +107,7 @@ University College Dublin traces its origins to the Catholic University of Irela
 <details><summary>Niall P. Hardy · Surgical researcher/specialist registrar (a 2024 UCD news item, found via search and not opened, describes him as Specialist Registrar in General Surgery); title in 2026 not verified</summary>
 <div class="details-body">
 
+::: {.table-wrap}
 | | |
 |---|---|
 | Specialty | Clinical-translational ICG ML; first author of the group's 2023 rectal and liver ICG-AI papers and the 2025 Int J Surg paper |
@@ -132,12 +115,8 @@ University College Dublin traces its origins to the Catholic University of Irela
 | Lines | ICG-ML tissue characterisation (rectum, liver), Explainable endoscopic AI |
 | Projects | Future of Colorectal Cancer Surgery study NCT04220242, DTIF consortium work (listed as DTIF-employed researcher in the 2021 paper's competing-interest statement) |
 | Representative papers | [@hardy2023clinical]; [@hardy2023realtime]; [@hardy2025explainable] |
-| Profile | Not reported |
-| ORCID | Not reported |
-| Public institutional email | Not reported |
-| Doctoral supervision | Not reported |
 | Published availability | Not published |
-| Current affiliation evidence | 10.1097/JS9.0000000000002244 (2025; 'UCD Centre for Precision Surgery, School of Medicine, UCD, Dublin' per PubMed). Official profile URL: Pendiente de verificación (www.ucd.ie team page blocked automated access) |
+:::
 
 </div>
 </details>
@@ -145,6 +124,7 @@ University College Dublin traces its origins to the Catholic University of Irela
 <details><summary>Jeffrey Dalli · General surgeon, surgical research fellow at the UCD Centre for Precision Surgery (per UCD web results; Pendiente de verificación on an official page)</summary>
 <div class="details-body">
 
+::: {.table-wrap}
 | | |
 |---|---|
 | Specialty | First author of the 2021 Sci Rep kinetic ICG paper; author on all later ICG-AI papers |
@@ -152,12 +132,8 @@ University College Dublin traces its origins to the Catholic University of Irela
 | Lines | Fluorescence kinetics quantification, Tracker software and clinical series |
 | Projects | Future of Colorectal Cancer Surgery study NCT04220242 |
 | Representative papers | [@dalli2021digital]; [@hardy2025explainable]; [@gallagher2025novel] |
-| Profile | Not reported |
-| ORCID | Not reported |
-| Public institutional email | Not reported |
-| Doctoral supervision | Not reported |
 | Published availability | Not published |
-| Current affiliation evidence | 10.1097/JS9.0000000000002244 and 10.1371/journal.pone.0317771 (2025, UCD affiliations as printed) |
+:::
 
 </div>
 </details>
@@ -165,6 +141,7 @@ University College Dublin traces its origins to the Catholic University of Irela
 <details><summary>Patrick A. Boland · Researcher on the CLASSICA project (competing-interest statement of the 2026 paper says his salary, and P.D. McEntee&#x27;s, is funded by the Horizon EU Project); formal title Pendiente de verificación</summary>
 <div class="details-body">
 
+::: {.table-wrap}
 | | |
 |---|---|
 | Specialty | First author of the 2026 Sci Rep rectal ICG-AI study and first author of the 2024 review (10.1007/s00259-024-06731-9, review, not counted among the originals) |
@@ -172,12 +149,8 @@ University College Dublin traces its origins to the Catholic University of Irela
 | Lines | ML classification of rectal neoplasia from fluorescence perfusion, CV heterogeneity feature |
 | Projects | CLASSICA |
 | Representative papers | [@boland2026artificial] |
-| Profile | Not reported |
-| ORCID | Not reported |
-| Public institutional email | Not reported |
-| Doctoral supervision | Not reported |
 | Published availability | Not published |
-| Current affiliation evidence | 10.1038/s41598-026-35233-x (2026, 'UCD Centre for Precision Surgery, 47 Eccles Street, Dublin 7') |
+:::
 
 </div>
 </details>
@@ -185,35 +158,36 @@ University College Dublin traces its origins to the Catholic University of Irela
 <details><summary>Pol G. MacAonghusa (Mac Aonghusa) · IBM Research Europe, Dublin (external collaborator, not a UCD member); co-author on the 2023-2026 ICG-AI papers; lead software/data-analysis role per CRediT of the 2026 paper</summary>
 <div class="details-body">
 
+::: {.table-wrap}
 | | |
 |---|---|
 | Specialty | Computational methods/AI for the group's ICG pipelines; 'creation of software used in the work, data analysis' |
 | Education | Pendiente de verificación |
 | Lines | ML/AI engineering of ICG pipelines |
-| Projects | DTIF consortium (UCD, RCSI, IBM Research Ireland, Dechiphex) |
+| Projects | DTIF consortium (UCD, RCSI, IBM Research Ireland, Deciphex) |
 | Representative papers | [@boland2026artificial]; [@hardy2023clinical]; [@gallagher2025novel] |
-| Profile | Not reported |
-| ORCID | Not reported |
-| Public institutional email | Not reported |
-| Doctoral supervision | Not reported |
 | Published availability | Not published |
-| Current affiliation evidence | 10.1371/journal.pone.0317771 (2025; 'IBM Research Europe, Dublin, Ireland' as printed on one affiliation) and 10.1097/JS9.0000000000002244 (PubMed author information: IBM Research Europe, Dublin) |
+:::
 
 </div>
 </details>
 
-**Potential supervisor with the closest fit for a statistics profile:** Ronan A. Cahill (with a co-supervisor from computer science/statistics to be identified). Topical fit only: Cahill is senior/corresponding author of all six original AI papers and coordinates CLASSICA, where a statistics/data-science candidate could work on validation methodology (patient-level and leave-one-centre-out validation, uncertainty quantification, calibration, incremental-value analysis, clustered ROI/video/patient data). The group's own papers show basic statistical reporting and the AI engineering is partly external (IBM Research Europe, Arctur), so co-supervision would need arrangement. No availability or supervision capacity is implied; no explicit availability statement was found.
+*Fit is an editorial judgement; nobody is presented as available to supervise unless an official page says so.*
 
-*This is an editorial judgement of topical fit; it implies neither availability nor prior contact.*
+## 4. Main research areas {#s-areas}
 
-## Research lines
+- ICG fluorescence kinetics + ML for rectal neoplasia
+- Liver metastases and anastomotic perfusion
+- Flexible NIR endoscope with AI
+
+**Current priorities.** Prospective CLASSICA clinical testing
+
+## 5. Investigations conducted {#s-investigations}
 
 ### ICG fluorescence-kinetics ML for in situ characterisation of rectal polyps and cancer (CLASSICA)
 
 - **Scientific problem.** Distinguish cancer from benign neoplasia inside significant (>=20 mm) rectal lesions in real time during endoscopy/TAMIS.
-- **Motivation.** Biopsy under-samples early cancers; MRI over-stages; a wrong local-excision decision compromises oncologic outcome.
 - **Clinical need.** Choose local excision vs staging and radical surgery at the index procedure; guide biopsy to the highest-yield region.
-- **Published hypothesis.** Disordered tumour vascularity yields discriminant ICG inflow/outflow kinetics exploitable digitally (stated in 10.1038/s41598-026-35233-x and 10.1038/s41598-021-90089-7).
 - **Data.** NIR (ICG) endoscopic video with synchronous white light, 5-20 min; MRI, biopsy and surgeon impression; final histopathology.
 - **Statistical methods.** Non-parametric curve comparisons (Mann-Whitney, Kruskal-Wallis); sensitivity/specificity/accuracy; repeated random patient-level hold-out; no CIs or calibration in the papers read.
 - **AI architectures.** KNN clustering (2021), AutoML/KNN ensemble (2023), XGBoost on curve features and CV-heterogeneity features (2026); explainable endoscopic AI (2025, abstract only).
@@ -227,9 +201,7 @@ University College Dublin traces its origins to the Catholic University of Irela
 ### ICG-AI for colorectal liver metastases identification and delineation
 
 - **Scientific problem.** Localise and delineate CRLM intraoperatively without antecedent ICG dosing.
-- **Motivation.** Pre-dosing up to 14 days before surgery is impractical and gives variable detection/false positives.
 - **Clinical need.** Real-time interrogation of capsular lesions in minimally invasive liver surgery, including unexpected lesions.
-- **Published hypothesis.** Different tissue types have discriminant perfusion signatures (stated in 10.1016/j.sopen.2023.03.004).
 - **Data.** NIR video from three camera systems; frozen-section fluorescence microscopy.
 - **Statistical methods.** Mann-Whitney U on curve milestones; 10-fold CV; descriptive microscopy comparison.
 - **AI architectures.** MATLAB optimisable tree; unsupervised clustering and centre-of-mass/slope heatmaps with thin-plate-spline stabilisation.
@@ -243,7 +215,6 @@ University College Dublin traces its origins to the Catholic University of Irela
 ### Flexible NIR endoscope hardware with integrated AI for colonoscopic use
 
 - **Scientific problem.** Extend NIR-ICG characterisation beyond the rectum with a colonoscope-compatible probe.
-- **Motivation.** Commercial NIR systems are rigid laparoscopes.
 - **Clinical need.** Characterise significant polyps anywhere in the colorectum.
 - **Data.** Phantom, ex vivo and extracorporeal in vivo NIR video.
 - **Statistical methods.** Jaccard overlap, CTF/Rayleigh resolution, SNR regression.
@@ -255,23 +226,85 @@ University College Dublin traces its origins to the Catholic University of Irela
 - **Open questions.** Clinical performance in polyps; chip-on-tip redesign.
 - **Evidence.** [@gallagher2025novel]
 
-## Scientific evolution
+### Scientific evolution
 
+::: {.table-wrap}
 | Period | Description | Evidence |
 |---|---|---|
 | 2021 | Exploratory kinetic discrimination of rectal cancer with systemic ICG, 32 patients, manual and automated tracking, KNN clustering; MATLAB tracker released. | [@dalli2021digital] |
 | 2023 | Methodological consolidation (dose, distance, motion, imputation; 251 ROIs, AUC 0.92) and extension to liver metastases with 2D perfusion maps. | [@hardy2023clinical]; [@hardy2023realtime] |
 | 2024-2025 | Review of intraoperative NIR AI for rectal cancer (review, not counted), an explainable prospective-cohort report (abstract only) and a flexible NIR endoscope prototype. | [@boland2024intraoperative]; [@hardy2025explainable]; [@gallagher2025novel] |
 | 2026 | Multicentre (six centres, four countries) XGBoost classification with heterogeneity features and clinical-data fusion; prospective CLASSICA testing in progress. | [@boland2026artificial] |
+:::
 
-## Research analysed (6)
+## 6. Research projects {#s-projects}
 
-Each sheet separates the authors' claims from the atlas's critical appraisal. Figures are copied from the paper with their unit of analysis.
+<details><summary>Validating AI in Classifying Cancer in Real-Time Surgery (CLASSICA) · active</summary>
+<div class="details-body">
+
+::: {.table-wrap}
+| | |
+|---|---|
+| PI | Ronan A. Cahill |
+| Dates | 2022-05 – 2027-01 |
+| Funder | European Union, Horizon Europe (HaDEA) |
+| Grant ID | 101057321; ClinicalTrials.gov NCT05793554 |
+| Documented budget | EUR 5,978,716.01 total cost; EU contribution EUR 5,978,716.00 - whole consortium (CORDIS), not UCD's share |
+| Objectives | Turn an AI research prototype into an operating-room-standard tool analysing ICG fluorescence video to distinguish cancerous from healthy tissue in real time; validate across five European centres (about 500 patients per CORDIS; 600 per the 2023 protocol as relayed by search result - discrepancy, protocol not read); address legal, liability and usability aspects. |
+| Results | Interim publications: 10.1038/s41598-026-35233-x; prospective results expected 'by the end of next year' per that paper's discussion (2026 paper, wording not date-specific). |
+| Derived papers | [@boland2026artificial]; [@gallagher2025novel] |
+| Link | https://cordis.europa.eu/project/id/101057321 |
+:::
+
+</div>
+</details>
+
+<details><summary>The Future of Colorectal Cancer Diagnosis and Treatment (Digital Surgery Unit) (DTIF) · finished</summary>
+<div class="details-body">
+
+::: {.table-wrap}
+| | |
+|---|---|
+| PI | Ronan A. Cahill (clinical lead per profile) |
+| Funder | Government of Ireland, Disruptive Technologies Innovation Fund (Enterprise Ireland) |
+| Grant ID | Pendiente de verificación |
+| Documented budget | EUR 5.7 million government funding plus EUR 2 million from industry as reported on UCD pages (read in December 2026; not re-accessible on 2026-12-22): consortium total, not the UCD share. The official government press release (Department of Enterprise, 10 Dec 2018, https://enterprise.gov.ie/en/news-and-events/department-news/2018/december/10122018a.html) confirms the call (DTIF Call 1), the title and the consortium but does not list the amount. |
+| Consortium lead | Per the official government press release the project is led by RCSI, with Deciphex, IBM Research and University College Dublin as partners; UCD pages present Ronan Cahill as lead of the digital-surgery work (https://enterprise.gov.ie/en/news-and-events/department-news/2018/december/10122018a.html). |
+| Objectives | Bio-physical models, applied mathematics, video analytics and AI with novel dyes for real-time assistive technologies in colorectal cancer surgery. |
+| Results | Funding acknowledged in the 2021 Sci Rep and 2023 Surgery Open Science papers. |
+| Derived papers | [@dalli2021digital]; [@hardy2023realtime]; [@hardy2023clinical] |
+| Link | https://people.ucd.ie/ronan.cahill |
+:::
+
+</div>
+</details>
+
+<details><summary>Future of Colorectal Cancer Surgery study (FOOCCuS1 (as spelled in the 2026 paper&#x27;s trial registration)) · Pendiente de verificación</summary>
+<div class="details-body">
+
+::: {.table-wrap}
+| | |
+|---|---|
+| PI | Pendiente de verificación |
+| Funder | Pendiente de verificación |
+| Grant ID | ClinicalTrials.gov NCT04220242; ethics ref. 1/378/2092 |
+| Objectives | Prospective video/clinical data collection of ICG perfusion in colorectal neoplasia. |
+| Results | Source of datasets for the 2021-2026 papers. |
+| Derived papers | [@dalli2021digital]; [@hardy2023clinical]; [@hardy2023realtime]; [@boland2026artificial]; [@gallagher2025novel] |
+| Link | https://clinicaltrials.gov/study/NCT04220242 |
+:::
+
+</div>
+</details>
+
+## 7. Detailed publication analysis {#s-papers}
+
+Sheets based on reading each paper: authors' claims are separated from the atlas's critical appraisal, and each states whether the full text or only the abstract was read.
 
 <details class="paper-sheet"><summary>Artificial intelligence classification of rectal neoplasia by endoscopic fluorescence perfusion analysis (2026)</summary>
 <div class="details-body">
 
-[@boland2026artificial] · <span class="access">Full text consulted — Full text read from PMC (NCBI efetch XML); supplementary file not read.</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/41495165/) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12873433/)
+[@boland2026artificial] · <span class="access">Full text consulted — Full text read from PMC (NCBI efetch XML); supplementary file not read.</span>
 
 | | |
 |---|---|
@@ -335,7 +368,7 @@ Each sheet separates the authors' claims from the atlas's critical appraisal. Fi
 <details class="paper-sheet"><summary>Explainable endoscopic artificial intelligence method for real-time in situ significant rectal lesion characterization: a prospective cohort study (2025)</summary>
 <div class="details-body">
 
-[@hardy2025explainable] · <span class="access">Analysis limited to the abstract — Only PubMed author information and Crossref metadata read; no abstract exists in either; publisher page returned 403.</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/39773898/)
+[@hardy2025explainable] · <span class="access">Analysis limited to the abstract — Only PubMed author information and Crossref metadata read; no abstract exists in either; publisher page returned 403.</span>
 
 | | |
 |---|---|
@@ -399,7 +432,7 @@ Each sheet separates the authors' claims from the atlas's critical appraisal. Fi
 <details class="paper-sheet"><summary>Clinical application of machine learning and computer vision to indocyanine green quantification for dynamic intraoperative tissue characterisation: how to do it (2023)</summary>
 <div class="details-body">
 
-[@hardy2023clinical] · <span class="access">Full text consulted — Full text read from PMC; supplementary table not read.</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/36894810/) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10338552/)
+[@hardy2023clinical] · <span class="access">Full text consulted — Full text read from PMC; supplementary table not read.</span>
 
 | | |
 |---|---|
@@ -463,7 +496,7 @@ Each sheet separates the authors' claims from the atlas's critical appraisal. Fi
 <details class="paper-sheet"><summary>Real-time administration of indocyanine green in combination with computer vision and artificial intelligence for the identification and delineation of colorectal liver metastases (2023)</summary>
 <div class="details-body">
 
-[@hardy2023realtime] · <span class="access">Full text consulted — Full text read from PMC.</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/36936453/) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10017420/)
+[@hardy2023realtime] · <span class="access">Full text consulted — Full text read from PMC.</span>
 
 | | |
 |---|---|
@@ -527,7 +560,7 @@ Each sheet separates the authors' claims from the atlas's critical appraisal. Fi
 <details class="paper-sheet"><summary>Digital dynamic discrimination of primary colorectal cancer using systemic indocyanine green with near-infrared endoscopy (2021)</summary>
 <div class="details-body">
 
-[@dalli2021digital] · <span class="access">Full text consulted — Full text read from PMC.</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/34059705/) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC8167125/)
+[@dalli2021digital] · <span class="access">Full text consulted — Full text read from PMC.</span>
 
 | | |
 |---|---|
@@ -591,7 +624,7 @@ Each sheet separates the authors' claims from the atlas's critical appraisal. Fi
 <details class="paper-sheet"><summary>A novel flexible near-infrared endoscopic device that enables real-time artificial intelligence fluorescence tissue characterization (2025)</summary>
 <div class="details-body">
 
-[@gallagher2025novel] · <span class="access">Full text consulted — Full text read from PMC; peer-review history included in the XML was not used.</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40080492/) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11906065/)
+[@gallagher2025novel] · <span class="access">Full text consulted — Full text read from PMC; peer-review history included in the XML was not used.</span>
 
 | | |
 |---|---|
@@ -652,124 +685,22 @@ Each sheet separates the authors' claims from the atlas's critical appraisal. Fi
 </div>
 </details>
 
-## Research projects
+## 8. Medical imaging technologies, data and software {#s-imaging}
 
-<details><summary>Validating AI in Classifying Cancer in Real-Time Surgery (CLASSICA) · active</summary>
-<div class="details-body">
+**Infrastructure.** UCD Centre for Precision Surgery and Digital Surgery Unit at the Mater (Catherine McAuley Centre, Eccles Street), with clinical-trial-grade ICG-AI software testing in theatre (as stated in the 2026 paper); Commercial NIR imaging systems used in studies: Stryker PINPOINT, Medtronic Elevision, Intuitive Firefly; electromagnetic tracking (NDI Aurora) and in-house flexible NIR prototype; UCD Clinical Research Centre is the sponsor named in the 2023 CLASSICA protocol (per search result; protocol not read); Commercial NIR systems used in studies (Stryker PINPOINT, Medtronic Elevision, Intuitive Firefly); NDI Aurora electromagnetic tracking; in-house flexible NIR prototype; Clinical-trial-grade ICG-AI software testing in theatre (2026 paper)
 
-| | |
+::: {.table-wrap}
+| Dataset | Access |
 |---|---|
-| PI | Ronan A. Cahill |
-| Coordinator | University College Dublin |
-| Participants | Institut de Recherche contre les Cancers de l'Appareil Digestif (FR), Stichting E.A.E.S / EAES Support BV (NL), Pintail Ltd (IE), University of Copenhagen (DK), Università degli Studi di Torino (IT), Ziekenhuis Oost-Limburg (BE, participation ended), Arctur d.o.o. (SI), Amsterdam UMC (NL), Pennsylvania State University (US, participation ended), Konvent der Barmherzigen Brüder Graz (AT), University of Illinois (US) |
-| Dates | 2022-05 – 2027-01 |
-| Funder | European Union, Horizon Europe (HaDEA) |
-| Grant ID | 101057321; ClinicalTrials.gov NCT05793554 |
-| Documented budget | EUR 5,978,716.01 total cost; EU contribution EUR 5,978,716.00 - whole consortium (CORDIS), not UCD's share |
-| Objectives | Turn an AI research prototype into an operating-room-standard tool analysing ICG fluorescence video to distinguish cancerous from healthy tissue in real time; validate across five European centres (about 500 patients per CORDIS; 600 per the 2023 protocol as relayed by search result - discrepancy, protocol not read); address legal, liability and usability aspects. |
-| Methods | Post hoc retrospective ML development then prospective diagnostic-device trial using XGBoost on fluorescence time-series features (10.1038/s41598-026-35233-x). |
-| Data | ICG NIR videos, MRI, biopsy, surgeon impression, pathology. |
-| Results | Interim publications: 10.1038/s41598-026-35233-x; prospective results expected 'by the end of next year' per that paper's discussion (2026 paper, wording not date-specific). |
-| Derived papers | [@boland2026artificial]; [@gallagher2025novel] |
-| Software | https://www.mathworks.com/matlabcentral/fileexchange (Fluorescence Tracker App; exact URL not verified) |
-| Scientific impact | Prospective validation phase of fluorescence-kinetics AI. |
-| Documented clinical impact | None documented yet (trial ongoing). |
-| Link | https://cordis.europa.eu/project/id/101057321 |
+| [Future of Colorectal Cancer Surgery ICG NIR video series (rectal and liver; 182 patients in the 2026 analysis)](https://clinicaltrials.gov/study/NCT04220242) | Not public; 'available upon reasonable request' from the corresponding author (2026 paper) |
+| [Fluorescence Tracker App (MATLAB; software, not data)](https://www.mathworks.com/matlabcentral/fileexchange) | Public on MATLAB File Exchange per the 2021 paper (exact page not verified) |
+:::
 
-</div>
-</details>
+**Software.** [https://pubmed.ncbi.nlm.nih.gov/?term=Cahill+RA+indocyanine](https://pubmed.ncbi.nlm.nih.gov/?term=Cahill+RA+indocyanine)
 
-<details><summary>The Future of Colorectal Cancer Diagnosis and Treatment (Digital Surgery Unit) (DTIF) · finished</summary>
-<div class="details-body">
+## 9. Scientific contributions and clinical impact {#s-impact}
 
-| | |
-|---|---|
-| PI | Ronan A. Cahill (clinical lead per profile) |
-| Coordinator | Pendiente de verificación |
-| Participants | UCD, Mater Misericordiae University Hospital, RCSI, IBM Research Ireland, Dechiphex |
-| Dates | ? – ? |
-| Funder | Government of Ireland, Disruptive Technologies Innovation Fund (Enterprise Ireland) |
-| Grant ID | Pendiente de verificación |
-| Documented budget | EUR 5.7 million government funding plus EUR 2 million from industry (UCD Digital Surgery page) - consortium total, not UCD share |
-| Objectives | Bio-physical models, applied mathematics, video analytics and AI with novel dyes for real-time assistive technologies in colorectal cancer surgery. |
-| Methods | As in the group papers (ICG time-series ML). |
-| Data | FOOCCuS/Future of Colorectal Cancer Surgery study videos (NCT04220242). |
-| Results | Funding acknowledged in the 2021 Sci Rep and 2023 Surgery Open Science papers. |
-| Derived papers | [@dalli2021digital]; [@hardy2023realtime]; [@hardy2023clinical] |
-| Software | Not reported |
-| Scientific impact | Foundation of the group's ICG-ML pipeline. |
-| Documented clinical impact | None documented. |
-| Link | https://people.ucd.ie/ronan.cahill |
-
-</div>
-</details>
-
-<details><summary>Future of Colorectal Cancer Surgery study (FOOCCuS1 (as spelled in the 2026 paper&#x27;s trial registration)) · Pendiente de verificación</summary>
-<div class="details-body">
-
-| | |
-|---|---|
-| PI | Pendiente de verificación |
-| Coordinator | UCD / Mater |
-| Participants | UCD, Mater |
-| Dates | ? – ? |
-| Funder | Pendiente de verificación |
-| Grant ID | ClinicalTrials.gov NCT04220242; ethics ref. 1/378/2092 |
-| Documented budget | Not reported |
-| Objectives | Prospective video/clinical data collection of ICG perfusion in colorectal neoplasia. |
-| Methods | Prospective observational imaging study. |
-| Data | ICG NIR videos. |
-| Results | Source of datasets for the 2021-2026 papers. |
-| Derived papers | [@dalli2021digital]; [@hardy2023clinical]; [@hardy2023realtime]; [@boland2026artificial]; [@gallagher2025novel] |
-| Software | Not reported |
-| Scientific impact | Data backbone. |
-| Documented clinical impact | None documented. |
-| Link | https://clinicaltrials.gov/study/NCT04220242 |
-
-</div>
-</details>
-
-## Datasets
-
-| Name | Role | Access | Licence | Evidence |
-|---|---|---|---|---|
-| [Future of Colorectal Cancer Surgery ICG NIR video series (rectal and liver; 182 patients in the 2026 analysis)](https://clinicaltrials.gov/study/NCT04220242) | created | Not public; 'available upon reasonable request' from the corresponding author (2026 paper) | Not stated | [@boland2026artificial]; [@hardy2023clinical]; [@hardy2023realtime] |
-| [Fluorescence Tracker App (MATLAB; software, not data)](https://www.mathworks.com/matlabcentral/fileexchange) | created | Public on MATLAB File Exchange per the 2021 paper (exact page not verified) | Pendiente de verificación | [@dalli2021digital] |
-
-## Doctoral programmes and entry routes
-
-<details><summary>UCD PhD (Structured PhD) in the School of Medicine, via Graduate Research - nominating Principal Investigator route</summary>
-<div class="details-body">
-
-| | |
-|---|---|
-| Duration | Maximum six years from registration (UCD general rule as relayed by search result); normal structured-PhD length (typically four years) Pendiente de verificación |
-| Mode | Full-time/part-time options not verified |
-| Admission | Per search result of the School's graduate research page: a nominating Principal Investigator proposes the candidate, supported by the Biomedical Research Degree Committee and the Head of School; application fee EUR 150 (non-refundable). |
-| Academic requirements | Degree standard not verified on an official page here; confirm with the School. |
-| IELTS | UCD research-degree minimum IELTS Academic 6.5 with no band below 6 (UCD School of Biomolecular and Biomedical Science page, found via search; School of Medicine page says candidates must meet university and school requirements and gives no separate score in the snippet; some UCD schools set higher scores) |
-| TOEFL iBT | Pendiente de verificación |
-| Exemptions | A degree taught through English may be accepted as evidence (SBBS page via search) |
-| International fees | Pendiente de verificación (UCD fee schedule not retrieved) |
-| Deadlines | 18 November for January registration; 31 March for May registration (School of Medicine graduate research page, snippet via search) |
-| Contact a supervisor first | yes (a nominating PI must propose the candidate) |
-| Research proposal | Pendiente de verificación |
-| Documents | Pendiente de verificación |
-| Apply | https://www.ucd.ie/medicine/research/graduateresearch |
-| Verified | 2026-12-19 |
-
-</div>
-</details>
-
-**Recent funded positions**
-
-| | | | |
-|---|---|---|---|
-| [SFI/Research Ireland Centre for Research Training in Machine Learning (UCD, director Brian Mac Namee) - possible funded route; no Precision Surgery project verified](http://ml-labs.ucd.ie) | Research Ireland (formerly SFI) | Pendiente de verificación | Pendiente de verificación |
-
-## Atlas critical review
-
-*Claude (Opus) critical review, no second human rater · 2026-12-19.* Unit of analysis, split, uncertainty type and authorship role checked for each sheet.
+*Atlas critical review · Claude (Opus) critical review, no second human rater · 2026-12-19.*
 
 - Only the 2026 Scientific Reports study trains a diagnostic model with a patient-level split (5 x 80/20 random hold-out across six centres); it has no external, temporal or prospective test, and its specificity is low unless clinical information is added (CV features alone: 73.8% sensitivity, 48.2% specificity).
 - The two 2023 studies use cross-validation over regions of interest without stated patient grouping; with several ROIs per lesion, their very high accuracies (AUC 0.92; 97.2% accuracy) are probably optimistic.
@@ -778,7 +709,9 @@ Each sheet separates the authors' claims from the atlas's critical appraisal. Fi
 - Strength of the group: prospective, surgeon-led data collection in a multicentre clinical setting and a Horizon Europe consortium; weakness: statistical validation and uncertainty reporting.
 - Two team and funding statements come from pages retrieved once with a browser-like request after a 403; they are labelled as secondary and need independent confirmation.
 
-## Gaps identified
+**Innovation and transfer.** Documented: (a) DTIF consortium with IBM Research Ireland, RCSI and Deciphex funded as €5.7 million government plus €2 million industry (UCD Digital Surgery Unit page, read via a browser-like request); (b) patents named in competing-interest statements: 'Process for Visual Determination of Tissue Biology' PCT/EP2018/079359 (awarded), 'Flexible Endoscopic NIR Imaging Probe' PCT/EP2023/063671, 'Visual Perfusion Computation' PCT/EP2022/076712 and 'ICG Expert Interpreter' PCT/EP 2403605.5 as printed (10.1371/journal.pone.0317771); (c) industry funding/consultancy declared by Cahill (Stryker, Intuitive, Medtronic, Johnson & Johnson/Ethicon, Diagnostic Green, Palliare, Arthrex, Astellas, Touch Surgery) (10.1038/s41598-026-35233-x); (d) software developed with MathWorks (Fluorescence Tracker App) and Arctur (CLASSICA tracking software). No spin-out company documented in sources read. Note declared conflicts of interest relevant to a PhD applicant.
+
+## 10. Open research questions {#s-open}
 
 - **No external, temporal or prospective validation yet published for the ML classifiers; the 2026 analysis uses random patient-level splits within six pooled centres.** Generalisation across centres/cameras is the key evidence needed for the CLASSICA device trial; leave-one-centre-out designs would test it. [@boland2026artificial]
 - **ML alone is poorly specific (39.8-48.2%) and its added value over surgeon opinion (79.5% accuracy) and MRI is untested with paired inference.** Statistical methods for incremental value (NRI, paired bootstrap, decision curves) are absent. [@boland2026artificial]
@@ -787,10 +720,10 @@ Each sheet separates the authors' claims from the atlas's critical appraisal. Fi
 - **Key 2025 prospective-cohort paper unreadable (no abstract in PubMed/Crossref; publisher blocked); explainability method not documented in accessible text.** Cannot assess explainable-AI claims or prospective performance. [@hardy2025explainable]
 - **Limited in-house statistical/computer-science supervision visible: AI work is done with IBM Research and Arctur; no UCD statistician on the papers.** A statistics-oriented doctoral candidate would need co-supervision (e.g., UCD Computer Science/Statistics) to be arranged; not documented. [@boland2026artificial]; [@gallagher2025novel]
 
-## Original doctoral research proposal
+## 11. Potential PhD research topics {#s-topics}
 
 ::: {.atlas-note}
-An editorial idea derived from the documented gaps. It is not a project agreed with the group and implies no prior contact, supervision availability, funding or data access.
+Editorial ideas derived from the documented gaps. They are not projects agreed with the group and imply no prior contact, supervision availability, funding or data access.
 :::
 
 **Working title:** Functional models of ICG perfusion curves for classifying rectal neoplasia with patient-level validation.
@@ -802,46 +735,96 @@ An editorial idea derived from the documented gaps. It is not a project agreed w
 - **Validation:** centre-wise and temporal splits, with a prospective validation plan.
 - **Expected contribution:** evidence of added value over clinical practice, with per-patient uncertainty.
 
-## International collaboration opportunities
+## 12. Doctoral programmes {#s-programmes}
 
-Documented routes, with no prior agreement: the structured PhD of UCD's School of Medicine and the Centre for Research Training in Machine Learning (call status pending verification); the CLASSICA consortium and the published collaboration with IBM Research Europe. No UCD statistician appears on the group's papers, which suggests a possible statistics or computing co-supervisor, to be identified on official pages.
-
-## Sources consulted
-
-<details><summary>Sources consulted (17)</summary>
+<details><summary>UCD PhD (Structured PhD) in the School of Medicine, via Graduate Research - nominating Principal Investigator route</summary>
 <div class="details-body">
 
-- <https://pmc.ncbi.nlm.nih.gov/articles/PMC12873433/> — Full text of 10.1038/s41598-026-35233-x (via NCBI efetch db=pmc) (2026-12-19)
-- <https://pmc.ncbi.nlm.nih.gov/articles/PMC10338552/> — Full text of 10.1007/s00464-023-09963-2 (2026-12-19)
-- <https://pmc.ncbi.nlm.nih.gov/articles/PMC10017420/> — Full text of 10.1016/j.sopen.2023.03.004 (2026-12-19)
-- <https://pmc.ncbi.nlm.nih.gov/articles/PMC8167125/> — Full text of 10.1038/s41598-021-90089-7 (2026-12-19)
-- <https://pmc.ncbi.nlm.nih.gov/articles/PMC11906065/> — Full text of 10.1371/journal.pone.0317771 (2026-12-19)
-- <https://pubmed.ncbi.nlm.nih.gov/39773898/> — Author information for 10.1097/JS9.0000000000002244; no abstract available (2026-12-19)
-- <https://api.crossref.org/works/10.1097/JS9.0000000000002244> — Crossref metadata (pages 2313-2316, CC BY-NC-ND licence, no abstract) (2026-12-19)
-- <https://www.ebi.ac.uk/europepmc/webservices/rest/search> — Europe PMC metadata (PMIDs, PMCIDs, affiliations) (2026-12-19)
-- <https://people.ucd.ie/ronan.cahill> — Cahill official UCD profile: titles, appointments, email, ORCID, DTIF/CLASSICA, industry relations (2026-12-19)
-- <https://cordis.europa.eu/project/id/101057321> — CLASSICA grant, dates, cost, participants (2026-12-19)
-- <https://www.ucd.ie/medicine/studywithus/specialityunits/precisionsurgery/meettheteam> — Team page (blocked by 403 for default clients; content obtained with a browser-like User-Agent before this was flagged; includes older text) (2026-12-19)
-- <https://www.ucd.ie/medicine/studywithus/specialityunits/precisionsurgery/digitalsurgery> — Digital Surgery Unit page: DTIF EUR 5.7m + EUR 2m (same access caveat) (2026-12-19)
-- <https://www.ucd.ie/medicine/precision%20surgery/> — Centre page - 403, not read (2026-12-19)
-- <https://www.ucd.ie/medicine/research/graduateresearch> — Graduate research page - 403 for direct fetch; deadlines/fee via web-search snippet only (2026-12-19)
-- <https://www.ucd.ie/sbbs/study/researchprogrammes/graduateresearchentrycriteria> — IELTS 6.5/6 minimum via search snippet only (2026-12-19)
-- <https://www.ucd.ie/newsandopinion/news/2025/june/19/universitycollegedublinrisesto118inlatestqsworlduniversityrankings> — QS 2026 rank 118 via search snippet only (2026-12-19)
-- <https://zenodo.org/records/10078294> — CLASSICA protocol (2023) - found by search, not read (2026-12-19)
+::: {.table-wrap}
+| | |
+|---|---|
+| Duration | Maximum six years from registration (UCD general rule as relayed by search result); normal structured-PhD length (typically four years) Pendiente de verificación |
+| Mode | Full-time/part-time options not verified |
+| Admission | Per search result of the School's graduate research page: a nominating Principal Investigator proposes the candidate, supported by the Biomedical Research Degree Committee and the Head of School; application fee EUR 150 (non-refundable). |
+| International fees | Pendiente de verificación (UCD fee schedule not retrieved) |
+| Deadlines | 18 November for January registration; 31 March for May registration (School of Medicine graduate research page, snippet via search) |
+| Contact a supervisor first | yes (a nominating PI must propose the candidate) |
+| Research proposal | Pendiente de verificación |
+| Verified | 2026-12-19 |
+:::
 
 </div>
 </details>
 
-## References
+## 13. Available scholarships and funding {#s-scholarships}
+
+Funding programmes applicable to the group, its university or its country. Always check the current call at the official link.
+
+::: {.table-wrap}
+| Opportunity | Type | Annual stipend or salary | Eligible from Colombia? | Deadline | Status |
+|---|---|---|---|---|---|
+| [Rinn Artificial Intelligence - national centre PhD programme (258 PhD places planned)](https://www.dcu.ie/graduatestudies/news/2026/jul/dcu-co-lead-new-eu120-million-national-research-centre-data-and-ai) | Scholarship | 25,000 EUR (2026/27) | conditional | Pendiente de verificación | <span class="opp-status opp-status--RECURRING_NOT_CONFIRMED">Recurring — next call not confirmed</span> |
+| [UCD Empower Postgraduate Scholarships (Government of Ireland) 2027](https://www.ucd.ie/spire/study/prospectivephdstudents/irishresearchcouncilpostgraduatescholarship) | Scholarship | Pending verification | Pendiente de verificación | 2027-02-03 1pm (aggregator only) | <span class="opp-status opp-status--ELIGIBILITY_TO_CONFIRM">Eligibility requires confirmation</span> |
+| [DCU Empower PhD Scholarships 2027](https://www.dcu.ie/empower-signup) | Scholarship | 25,000 EUR (2027/28) | conditional | 2027-02-04 | <span class="opp-status opp-status--OPEN">Open for applications</span> |
+| [Trinity EMPOWER Government of Ireland PhD Scholarships 2027](https://www.tcd.ie/graduatestudies/awards/empower/) | Scholarship | 25,000 EUR (2027/28) | conditional | 2027-01-29 12:00 Irish time | <span class="opp-status opp-status--OPEN">Open for applications</span> |
+| [UL Government of Ireland PhD Scholarships (Empower) 2027](https://www.ul.ie/changemakers/phd-scholarships) | Scholarship | 25,000 EUR (2027/28) | yes | 2027-02-19 17:00 Irish time | <span class="opp-status opp-status--OPEN">Open for applications</span> |
+| [University of Galway Government of Ireland Scholarships (PhD) 2027](https://www.universityofgalway.ie/galwayphd/) | Scholarship | 25,000 EUR (2027/28) | yes | 2027-02-05 17:00 Irish time (EOI to supervisor by 2027-01-08; forms to supervisor 2027-02-02) | <span class="opp-status opp-status--OPEN">Open for applications</span> |
+| [Government of Ireland International Education Scholarships (GOI-IES) 2027](https://hea.ie/goi-ies/) | Mixed | 10,000 EUR (2026/27 (per UCC page)) | conditional | Pendiente de verificación | <span class="opp-status opp-status--RECURRING_NOT_CONFIRMED">Recurring — next call not confirmed</span> |
+| [UCC Futures Scholars (Government of Ireland) 2028 call](https://www.ucc.ie/en/doctoral-institute/empower/) | Scholarship | Pending verification | conditional | Pendiente de verificación | <span class="opp-status opp-status--RECURRING_NOT_CONFIRMED">Recurring — next call not confirmed</span> |
+| [Government of Ireland Postgraduate Scholarship (GOIPG)](https://www.researchireland.ie/funding/government-ireland-postgraduate/) | Scholarship | Pending verification | Pendiente de verificación | Closed (no date on funding listing) | <span class="opp-status opp-status--CLOSED">Closed</span> |
+| [Irish Cancer Society PhD Research Scholarship Award 2026](https://www.cancer.ie/researchers-hub/open-funding-calls/phd-research-scholarship-award-2026) | Scholarship | Pending verification | Pendiente de verificación | 2026-04-07 15:00 | <span class="opp-status opp-status--CLOSED">Closed</span> |
+| [Research Ireland Empower Programme (Postgraduate Scholarship and Postdoctoral Fellowship)](https://www.researchireland.ie/funding/empower/) | Scholarship | Pending verification | conditional | 2026-11-06 | <span class="opp-status opp-status--CLOSED">Closed</span> |
+| [Research Ireland Enterprise Partnership Scheme (Postgraduate)](https://www.researchireland.ie/funding/) | Scholarship | Pending verification | Pendiente de verificación | 2025-04-10 | <span class="opp-status opp-status--CLOSED">Closed</span> |
+| [UCC Futures Scholars (Government of Ireland) 2027](https://www.ucc.ie/en/doctoral-institute/empower/ucc-futures-scholars/) | Scholarship | 25,000 EUR (2027/28) | yes | 2026-12-11 (page: 5pm; call PDF per search snippet: 16:00) | <span class="opp-status opp-status--CLOSED">Closed</span> |
+| [John & Pat Hume Doctoral Awards (Maynooth University)](https://maynoothuniversity.ie/graduate-research-academy/john-pat-hume-doctoral-awards) | Scholarship | Pending verification | Pendiente de verificación | 2027 date not found (2025-26 call closed 2025-04-17 per search snippet) | <span class="opp-status opp-status--ELIGIBILITY_TO_CONFIRM">Eligibility requires confirmation</span> |
+:::
+
+[Full opportunity directory](../topics/phd-positions.qmd)
+
+## 14. Funded PhD vacancies {#s-vacancies}
+
+*No advertised PhD posts were found for this group on the verification date. Posts appear irregularly: check the group's official pages.*
+
+## 15. International research and mobility opportunities {#s-international}
+
+Documented routes, with no prior agreement: the structured PhD of UCD's School of Medicine and the Centre for Research Training in Machine Learning (call status pending verification); the CLASSICA consortium and the published collaboration with IBM Research Europe. No UCD statistician appears on the group's papers, which suggests a possible statistics or computing co-supervisor, to be identified on official pages.
+
+## 16. Admission and English requirements {#s-admission}
+
+::: {.table-wrap}
+| Programme | IELTS | TOEFL | Academic requirements | Documents |
+|---|---|---|---|---|
+| UCD PhD (Structured PhD) in the School of Medicine, via Graduate Research - nominating Principal Investigator route | UCD research-degree minimum IELTS Academic 6.5 with no band below 6 (UCD School of Biomolecular and Biomedical Science page, found via search; School of Medicine page says candidates must meet university and school requirements and gives no separate score in the snippet; some UCD schools set higher scores) | Pendiente de verificación | Degree standard not verified on an official page here; confirm with the School. | Pendiente de verificación |
+:::
+
+## 17. Official application and contact links {#s-links}
+
+- School of Medicine graduate research: <https://www.ucd.ie/medicine/research/graduateresearch>
+- Official site: <https://www.ucd.ie/medicine/studywithus/ourstaff/professorronancahill>
+- Official site: <https://www.ucd.ie/medicine/precision%20surgery/>
+
+*The atlas does not publish email addresses; use the official channels.*
+
+## 18. Scientific references {#s-refs}
 
 ::: {#refs}
 :::
 
 
-## Matrix criteria
+<details><summary>Appendix: atlas selection data</summary>
+<div class="details-body">
 
+The score is an editorial prioritisation used to order the atlas work, not a quality ranking.
 
-::: {.table-wrap}
+| | |
+|---|---|
+| Score | 71.6 (Lower bound: 68.0; coverage 0.95) |
+| Rank in region | 1 |
+| Stability (top 10) | 100 % / 100 % |
+| PubMed indicator 2019–2026 | 9 |
+| Verified identifiers | 13 / 7 |
+| Papers counting toward the 5-paper rule | 6 |
+
 | Criterion | Weight | Value (0–5) |
 |---|---|---|
 | C1. Oncological diagnostic imaging research | 25 % | 3 |
@@ -852,12 +835,8 @@ Documented routes, with no prior agreement: the structured PhD of UCD's School o
 | C6. Clinical and translational research | 10 % | 5 |
 | C7. Doctoral funding | 5 % | Not verified |
 | C8. International collaboration | 5 % | 4 |
-:::
 
 *Summary of the rationale:* AI on intraoperative and endoscopic near-infrared fluorescence imaging of rectal neoplasia; surgeon-led with prospective cohorts and registered trials; Horizon Europe CLASSICA consortium.
-
-<details><summary>Screening caveats</summary>
-<div class="details-body">
 
 - Imaging is NIR fluorescence perfusion (endoscopy/laparoscopy), a specialised modality; modality in scope as 'fluorescence imaging'
 - Some abstracts not available in PubMed (39773898)

@@ -1,17 +1,23 @@
 /* Atlas directory: filter and search over an embedded JSON list. No dependencies.
-   Markup: <div class="atlas-directory" data-lang="es|en"> with
+   Markup: <div class="atlas-directory" data-atlas-lang="es|en"> (not data-lang: the site lang-toggle hides [data-lang] blocks) with
    <script type="application/json" class="atlas-data">[...]</script> inside. */
 (function () {
   'use strict';
   var L = {
     es: { all: 'Todos', search: 'Buscar', region: 'Región', country: 'País', institution: 'Institución',
           cancer: 'Tipo de cáncer', modality: 'Modalidad', method: 'Metodología', funding: 'Financiación doctoral',
-          status: 'Estado', count: function (n, t) { return n + ' de ' + t + ' grupos'; },
-          none: 'Ningún grupo coincide con los filtros.' },
+          status: 'Estado', university: 'Universidad', group: 'Grupo', topic: 'Tema', type: 'Tipo de financiación',
+          funded: 'Totalmente financiada', salaried: 'Contrato con salario', colombia: 'Elegible desde Colombia',
+          deadline: 'Cierre', english: 'Requisito de inglés', pathway: 'Ruta', kind: 'Clase',
+          count: function (n, t, noun) { return n + ' de ' + t + ' ' + (noun || 'grupos'); },
+          none: 'Ningún elemento coincide con los filtros.' },
     en: { all: 'All', search: 'Search', region: 'Region', country: 'Country', institution: 'Institution',
           cancer: 'Cancer type', modality: 'Modality', method: 'Method', funding: 'Doctoral funding',
-          status: 'Status', count: function (n, t) { return n + ' of ' + t + ' groups'; },
-          none: 'No group matches the filters.' }
+          status: 'Status', university: 'University', group: 'Group', topic: 'Topic', type: 'Funding type',
+          funded: 'Fully funded', salaried: 'Salaried contract', colombia: 'Eligible from Colombia',
+          deadline: 'Deadline', english: 'English requirement', pathway: 'Pathway', kind: 'Kind',
+          count: function (n, t, noun) { return n + ' of ' + t + ' ' + (noun || 'groups'); },
+          none: 'Nothing matches the filters.' }
   };
   var FIELDS = ['region', 'country', 'institution', 'cancer', 'modality', 'method', 'funding', 'status'];
 
@@ -24,7 +30,7 @@
   function values(item, f) { var v = item[f]; return Array.isArray(v) ? v : (v ? [v] : []); }
 
   function init(root) {
-    var lang = root.getAttribute('data-lang') === 'en' ? 'en' : 'es';
+    var lang = root.getAttribute('data-atlas-lang') === 'en' ? 'en' : 'es';
     var t = L[lang];
     var dataNode = root.querySelector('script.atlas-data');
     if (!dataNode) return;
@@ -67,7 +73,7 @@
         });
         c.hidden = !ok; if (ok) shown++;
       });
-      count.textContent = shown ? t.count(shown, cards.length) : t.none;
+      count.textContent = shown ? t.count(shown, cards.length, root.getAttribute('data-noun')) : t.none;
     }
     form.addEventListener('input', apply);
     form.addEventListener('change', apply);

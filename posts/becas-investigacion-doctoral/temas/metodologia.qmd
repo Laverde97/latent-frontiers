@@ -19,6 +19,10 @@ title-block-banner: false
 [Atlas](../index.qmd) · [English](../en/topics/methodology.qmd){hreflang="en"}
 :::
 
+*Apéndice metodológico. El propósito del atlas es orientar la búsqueda doctoral; la puntuación solo ordena el trabajo de investigación del atlas.*
+
+- [Publicaciones científicas](publicaciones.qmd) · [Versiones y registro de cambios](cambios.qmd) · [Latinoamérica](../regiones/latinoamerica.qmd) · [Europa continental](../regiones/europa-continental.qmd) · [Irlanda](../regiones/irlanda.qmd) · [Reino Unido](../regiones/reino-unido.qmd)
+
 Este atlas sigue un protocolo fijado antes de puntuar (archivo `METHODOLOGY.md` del repositorio) y sus enmiendas fechadas.
 
 - **Unidad de análisis:** grupo de investigación con investigadores principales identificables.
@@ -30,6 +34,65 @@ Este atlas sigue un protocolo fijado antes de puntuar (archivo `METHODOLOGY.md` 
 
 La evidencia fue producida con asistencia de inteligencia artificial y no ha tenido un segundo evaluador humano. Las puntuaciones son una priorización editorial, no una clasificación oficial.
 
+## Puntuación de prioridad editorial
+
+![Puntuación de prioridad editorial por región](../images/scores-es.svg){fig-alt="Barras horizontales con la puntuación, la cota inferior y la cota superior de los grupos seleccionados en cada región"}
+
+<p class="fig-meta"><strong>Qué representa.</strong> La prioridad editorial de los grupos seleccionados en cada región, de 0 a 100.</p>
+<p class="fig-meta"><strong>Cómo se construyó.</strong> Puntuación = 100 × Σ wᵢ·sᵢ/5 con pesos normalizados que suman uno. El tramo sólido es la cota inferior (criterios sin verificar = 0); el tramo rayado es lo que añade redistribuir el peso de esos criterios; el bigote llega a la cota superior (criterios sin verificar = 5).</p>
+<p class="fig-meta"><strong>Hallazgos principales.</strong> 36 grupos seleccionados; 35 tienen al menos un criterio sin verificar y 2 tienen una selección que depende del tratamiento de esos criterios.</p>
+<p class="fig-meta"><strong>Interpretación estadística.</strong> Las diferencias de pocos puntos entre grupos vecinos no son concluyentes: en las simulaciones con errores de ±1 punto, las posiciones varían varios lugares (véase el intervalo de posición en cada página regional). Las puntuaciones solo se comparan dentro de una región.</p>
+<p class="fig-meta"><strong>Implicaciones científicas.</strong> Sirve para decidir qué grupos estudiar primero, no para juzgar la calidad científica de un grupo ni para comparar regiones.</p>
+<p class="fig-meta"><strong>Limitaciones.</strong> Los criterios C7 (financiación doctoral) y C8 (colaboración internacional) tienen muchos valores sin verificar; los puntajes son juicios de un solo evaluador asistido por IA.</p>
+
+<p class="fig-meta"><strong>Fuente:</strong> Elaboración propia con los datos del atlas (_data/groups.json); identificadores verificados en Crossref y PubMed; páginas institucionales. <strong>Fecha de verificación:</strong> 2026-12-22.</p>
+
+<details><summary>Tabla equivalente: Puntuación de prioridad editorial por región</summary>
+<div class="details-body">
+
+::: {.table-wrap}
+| Región | # | Grupo | Puntuación | Inf.–sup. | NA |
+|---|---|---|---|---|---|
+| Latinoamérica | 1 | Oral Diagnosis / Oral Pathology group, Piracicaba Dental School (Vargas, Santos-Silva, Lopes) | 73.7 | 70.0–75.0 | C7 |
+| Latinoamérica | 2 | CIM@LAB (Computer Imaging and Medical Applications Laboratory) | 72.6 | 69.0–74.0 | C7 |
+| Latinoamérica | 3 | LabCIn (Nature Inspired Computing Laboratory) - skin cancer (Krohling / Pacheco) | 62.1 | 59.0–64.0 | C7 |
+| Latinoamérica | 4 | Visual Lab, Institute of Computing (breast thermography/mammography) | 60.0 | 42.0–72.0 | C5;C6;C7;C8 |
+| Latinoamérica | 5 | Connectivity and Signal Processing group, UIS (Pertuz) - breast imaging | 56.8 | 54.0–59.0 | C7 |
+| Latinoamérica | 6 | Biomedical Engineering Programme (PEB/COPPE), UFRJ - ultrasound CAD (Pereira) | 55.8 | 53.0–58.0 | C7 |
+| Latinoamérica | 7 | Núcleo de Computação Aplicada (NCA) / Applied Computing Group | 55.7 | 39.0–69.0 | C5;C6;C7;C8 |
+| Latinoamérica | 8 | Image analysis and machine learning group of André R. Backes (informal name; no official lab name found) | 52.9 | 37.0–67.0 | C5;C6;C7;C8 |
+| Latinoamérica | 9 | Salas group, Universidad de Valparaíso (AI for MRI / mammography) | 52.6 | 50.0–55.0 | C7 |
+| Latinoamérica | 10 | Faculty of Computer Science (FACOM), UFU - histopathology image analysis (do Nascimento / Backes) | 51.6 | 49.0–54.0 | C7 |
+| Europa continental | 1 | Diagnostic Image Analysis Group (DIAG), Radboud University Medical Center | 97.9 | 93.0–98.0 | C7 |
+| Europa continental | 2 | Kather Lab / Clinical Artificial Intelligence, EKFZ for Digital Health | 93.7 | 89.0–94.0 | C7 |
+| Europa continental | 3 | AI for Oncology group (Teuwen) with Radiology (Beets-Tan), Netherlands Cancer Institute | 87.4 | 83.0–88.0 | C7 |
+| Europa continental | 4 | Digital Prevention, Diagnostics and Therapy Guidance (formerly Digital Biomarkers for Oncology Group), DKFZ / NCT Heidelberg | 85.3 | 81.0–86.0 | C7 |
+| Europa continental | 5 | Applied AI Research in Dermatology (Kittler, Tschandl), Medical University of Vienna | 84.2 | 80.0–85.0 | C7 |
+| Europa continental | 6 | Lab for Artificial Intelligence in Medicine, RWTH Aachen | 83.3 | 75.0–85.0 | C7;C8 |
+| Europa continental | 7 | Computational Breast Imaging - Fredrik Strand's Group, Karolinska Institutet | 82.1 | 78.0–83.0 | C7 |
+| Europa continental | 8 | The D-Lab (Department of Precision Medicine), GROW, Maastricht University | 81.1 | 77.0–82.0 | C7 |
+| Europa continental | 9 | Calderaro team (Pathology, Henri Mondor / Institut Mondor de Recherche Biomedicale, Inserm U955) | 78.9 | 75.0–80.0 | C7 |
+| Europa continental | 10 | Predictive medicine - Mattias Rantalainen's research group, Karolinska Institutet | 77.9 | 74.0–79.0 | C7 |
+| Irlanda | 1 | UCD Centre for Precision Surgery | 71.6 | 68.0–73.0 | C7 |
+| Irlanda | 2 | Bendechache group, ADAPT / School of Computer Science (medical image analysis) | 61.1 | 58.0–63.0 | C7 |
+| Irlanda | 3 | FOCAS Research Institute / Radiation and Environmental Science Centre - spectroscopic imaging & ML (Meade, Lyng) | 60.0 | 54.0–64.0 | C7;C8 |
+| Irlanda | 4 | Telecommunications Research Centre (TRC) - medical image segmentation (Ganchev) | 55.8 | 53.0–58.0 | C7 |
+| Irlanda | 5 | Mathematical Modelling and Intelligent Systems for Health and Environment (MISHE) - AI for brain and breast tumour imaging (Unnikrishnan) | 53.8 | 43.0–63.0 | C6;C7;C8 |
+| Irlanda | 6 | DCU School of Computing / Insight SFI Research Centre - medical image analysis (Mazo, O'Connor) | 45.3 | 43.0–48.0 | C7 |
+| Reino Unido | 1 | Tissue Image Analytics (TIA) Centre | 88.4 | 84.0–89.0 | C8 |
+| Reino Unido | 2 | Rittscher group, Big Data Institute / IBME | 87.1 | 74.0–89.0 | C5;C8 |
+| Reino Unido | 3 | Crispin-Ortuzar group, multimodal AI for cancer (Department of Oncology) | 80.0 | 76.0–81.0 | C8 |
+| Reino Unido | 4 | Radiotherapy and Imaging / Royal Marsden whole-body MRI AI (Messiou, Blackledge) | 78.9 | 75.0–80.0 | C8 |
+| Reino Unido | 5 | UCL Hawkes Institute / Surgery & Interventional Science GI endoscopy AI team (Lovat, Stoyanov, Haidry) | 77.0 | 77.0–77.0 |  |
+| Reino Unido | 6 | Cancer Imaging group (Comprehensive Cancer Imaging Centre), Imperial College London | 76.8 | 73.0–78.0 | C8 |
+| Reino Unido | 7 | Gilbert group, breast screening AI evaluation (Department of Radiology) | 69.5 | 66.0–71.0 | C8 |
+| Reino Unido | 8 | St Andrews computational pathology (Harrison, Harris-Birtill) | 68.9 | 62.0–72.0 | C7;C8 |
+| Reino Unido | 9 | Astley group, mammographic density deep learning (PROCAS) | 66.3 | 63.0–68.0 | C8 |
+| Reino Unido | 10 | Nabi group, Division of Imaging Science and Technology, radiomics | 58.9 | 53.0–63.0 | C7;C8 |
+:::
+
+</div>
+</details>
 ## Pesos de la matriz
 
 
@@ -47,7 +110,7 @@ La evidencia fue producida con asistencia de inteligencia artificial y no ha ten
 :::
 
 
-### Latinoamérica (46)
+### Latinoamérica (57)
 
 <details><summary>Matriz completa: Latinoamérica</summary>
 <div class="details-body">
@@ -76,7 +139,7 @@ La evidencia fue producida con asistencia de inteligencia artificial y no ha ten
 | la-fucs-patologia | 4 | 2 | 1 | 3 | 3 | 3 | 4 | 4 | NA | 3 | 53.7 | 51.0 | 56.0 | 0.95 | No | No |
 | la-hiba-ricci | 1 | 2 | 1 | 3 | 3 | 3 | 3 | 4 | NA | 3 | 51.6 | 49.0 | 54.0 | 0.95 | No | No |
 | la-tec-tamezpena | 1 | 2 | 1 | 3 | 3 | 3 | 3 | 3 | NA | 3 | 49.5 | 47.0 | 52.0 | 0.95 | No | No |
-| la-puc-mery | 3 | 3 | 1 | 3 | 3 | 3 | 3 | 3 | NA | 3 | 49.5 | 47.0 | 52.0 | 0.95 | No | No |
+| la-puc-mery | 3 | 4 | 1 | 3 | 3 | 3 | 3 | 3 | NA | 3 | 49.5 | 47.0 | 52.0 | 0.95 | No | No |
 | la-usfq-baldeon | 4 | 4 | 1 | 3 | 3 | 3 | 3 | 3 | NA | 3 | 49.5 | 47.0 | 52.0 | 0.95 | No | No |
 | la-pucp-castaneda | 2 | 2 | 1 | 3 | 3 | 3 | 3 | 3 | NA | 3 | 49.5 | 47.0 | 52.0 | 0.95 | No | No |
 | la-unesp-recogna | 3 | 3 | 1 | 3 | 3 | 3 | 2 | 3 | NA | 3 | 47.4 | 45.0 | 50.0 | 0.95 | No | No |
@@ -101,6 +164,17 @@ La evidencia fue producida con asistencia de inteligencia artificial y no ha ten
 | la-usp-eesc-schiabel | 0 | 4 | 1 | 2 | 1 | 2 | NA | NA | NA | NA | 28.6 | 20.0 | 50.0 | 0.70 | No | No |
 | la-usp-icmc-traina | 0 | 3 | 1 | 2 | 1 | 2 | NA | NA | NA | NA | 28.6 | 20.0 | 50.0 | 0.70 | No | No |
 | la-ufs-dantas | 0 | 4 | 1 | 2 | 1 | 2 | NA | NA | NA | NA | 28.6 | 20.0 | 50.0 | 0.70 | No | No |
+| la-mx-inr-roldanvaladez | 0 | 2 | 1 | NA | NA | NA | NA | NA | NA | NA | 20.0 | 5.0 | 80.0 | 0.25 | No | No |
+| la-mx-tecnm-santiagomontero-breast | 0 | 2 | 1 | NA | NA | NA | NA | NA | NA | NA | 20.0 | 5.0 | 80.0 | 0.25 | No | No |
+| la-mx-udg-cusur-ochoa-garcia-colon | 0 | 2 | 1 | NA | NA | NA | NA | NA | NA | NA | 20.0 | 5.0 | 80.0 | 0.25 | No | No |
+| la-cl-udec-godoy-thermography | 0 | 2 | 1 | NA | NA | NA | NA | NA | NA | NA | 20.0 | 5.0 | 80.0 | 0.25 | No | No |
+| la-cl-unab-itis-taramasco-oral | 0 | 2 | 1 | NA | NA | NA | NA | NA | NA | NA | 20.0 | 5.0 | 80.0 | 0.25 | No | No |
+| br-unesp-botucatu-pina-texture | 0 | 2 | 1 | NA | NA | NA | NA | NA | NA | NA | 20.0 | 5.0 | 80.0 | 0.25 | No | No |
+| br-fmrp-azevedomarques-radiomics | 0 | 2 | 1 | NA | NA | NA | NA | NA | NA | NA | 20.0 | 5.0 | 80.0 | 0.25 | No | No |
+| la-cl-udec-lindner-hcc | 0 | 0 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
+| la-co-uniandes-arbelaez-lung | 0 | 1 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
+| br-usp-nomura-rectal-radiomics | 0 | 1 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
+| br-ufrgs-savaris-ihc-breast | 0 | 1 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
 :::
 
 </div>
@@ -122,9 +196,8 @@ La evidencia fue producida con asistencia de inteligencia artificial y no ha ten
 | eu-aachen-truhn | 36 | 6 | 5 | 4 | 4 | 5 | 3 | 3 | NA | NA | 83.3 | 75.0 | 85.0 | 0.90 | Sí | Sí |
 | eu-ki-strand | 30 | 7 | 5 | 2 | 5 | 3 | 5 | 5 | NA | 4 | 82.1 | 78.0 | 83.0 | 0.95 | Sí | Sí |
 | eu-maastricht-dlab | 55 | 7 | 5 | 4 | 3 | 4 | 4 | 3 | NA | 5 | 81.1 | 77.0 | 82.0 | 0.95 | Sí | Sí |
-| eu-leuven | 15 | 6 | 4 | 4 | 5 | 3 | 4 | 4 | NA | 4 | 81.1 | 77.0 | 82.0 | 0.95 | Sí | Sí |
 | eu-creteil-calderaro | 15 | 5 | 4 | 4 | 5 | 3 | 4 | 3 | NA | 4 | 78.9 | 75.0 | 80.0 | 0.95 | Sí | Sí |
-| eu-ki-rantalainen | 20 | 8 | 4 | 4 | 4 | 4 | 4 | 3 | NA | 4 | 77.9 | 74.0 | 79.0 | 0.95 | Sí | No |
+| eu-ki-rantalainen | 20 | 8 | 4 | 4 | 4 | 4 | 4 | 3 | NA | 4 | 77.9 | 74.0 | 79.0 | 0.95 | Sí | Sí |
 | eu-bern-zlobec | 23 | 6 | 4 | 4 | 3 | 3 | 5 | 5 | NA | 3 | 77.9 | 74.0 | 79.0 | 0.95 | Sí | No |
 | eu-dkfz-radiology | 47 | 7 | 5 | 3 | 3 | 3 | 4 | 4 | NA | NA | 75.6 | 68.0 | 78.0 | 0.90 | Sí | No |
 | eu-erasmus-bigr | 23 | 8 | 4 | 4 | 3 | 4 | 4 | 3 | NA | NA | 74.4 | 67.0 | 77.0 | 0.90 | Sí | No |
@@ -134,6 +207,7 @@ La evidencia fue producida con asistencia de inteligencia artificial y no ha ten
 | eu-porto-saojoao | 26 | 8 | 4 | 4 | 3 | 3 | 3 | 3 | NA | 4 | 70.5 | 67.0 | 72.0 | 0.95 | Sí | No |
 | eu-simulamet | 10 | 8 | 3 | 4 | 4 | 4 | 2 | 2 | NA | 4 | 66.3 | 63.0 | 68.0 | 0.95 | Sí | No |
 | eu-brussels-vub | 8 | 7 | 3 | 3 | 3 | 3 | 2 | 3 | NA | NA | 57.8 | 52.0 | 62.0 | 0.90 | Sí | No |
+| eu-leuven | 15 | 2 | 4 | 4 | 5 | 3 | 4 | 4 | NA | 4 | 81.1 | 77.0 | 82.0 | 0.95 | No | No |
 | eu-villejuif-gr | 38 | 4 | 5 | 3 | 3 | 3 | 3 | 4 | NA | NA | 73.3 | 66.0 | 76.0 | 0.90 | No | No |
 | eu-vienna-cir | 17 | 3 | 4 | 4 | 3 | 4 | 3 | 3 | NA | NA | 72.2 | 65.0 | 75.0 | 0.90 | No | No |
 | eu-paris-cbio-walter | 12 | 3 | 3 | 4 | 4 | 4 | 2 | 3 | NA | NA | 67.8 | 61.0 | 71.0 | 0.90 | No | No |
@@ -150,7 +224,7 @@ La evidencia fue producida con asistencia de inteligencia artificial y no ha ten
 </div>
 </details>
 
-### Irlanda (42)
+### Irlanda (49)
 
 <details><summary>Matriz completa: Irlanda</summary>
 <div class="details-body">
@@ -159,10 +233,10 @@ La evidencia fue producida con asistencia de inteligencia artificial y no ha ten
 | ID | PubMed | Válidos | C1 | C2 | C3 | C4 | C5 | C6 | C7 | C8 | Puntuación | Inf. | Sup. | Cob. | Elegible | Seleccionados |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ie-ucd-precision-surgery | 9 | 6 | 3 | 4 | 3 | 4 | 3 | 5 | NA | 4 | 71.6 | 68.0 | 73.0 | 0.95 | Sí | Sí |
-| ie-galway-adapt-bendechache | 7 | 15 | 4 | 3 | 3 | 3 | 2 | 2 | NA | 3 | 61.1 | 58.0 | 63.0 | 0.95 | Sí | Sí |
+| ie-galway-adapt-bendechache | 7 | 16 | 4 | 3 | 3 | 3 | 2 | 2 | NA | 3 | 61.1 | 58.0 | 63.0 | 0.95 | Sí | Sí |
 | ie-tudublin-focas-meade-lyng | 2 | 9 | 3 | 3 | 3 | 3 | 3 | 3 | NA | NA | 60.0 | 54.0 | 64.0 | 0.90 | Sí | Sí |
-| ie-ul-ganchev-trc | 1 | 19 | 4 | 3 | 2 | 3 | 2 | 1 | NA | 3 | 55.8 | 53.0 | 58.0 | 0.95 | Sí | Sí |
-| ie-atu-sligo-unnikrishnan | 0 | 8 | 3 | 3 | 2 | 3 | 2 | NA | NA | NA | 53.8 | 43.0 | 63.0 | 0.80 | Sí | Sí |
+| ie-ul-ganchev-trc | 1 | 22 | 4 | 3 | 2 | 3 | 2 | 1 | NA | 3 | 55.8 | 53.0 | 58.0 | 0.95 | Sí | Sí |
+| ie-atu-sligo-unnikrishnan | 0 | 9 | 3 | 3 | 2 | 3 | 2 | NA | NA | NA | 53.8 | 43.0 | 63.0 | 0.80 | Sí | Sí |
 | ie-dcu-oconnor-mazo-insight | 1 | 5 | 2 | 3 | 2 | 3 | 2 | 1 | NA | 3 | 45.3 | 43.0 | 48.0 | 0.95 | Sí | Sí |
 | ie-tcd-finn-comppath | 2 | 2 | 1 | 3 | 2 | 2 | 3 | 4 | NA | NA | 45.6 | 41.0 | 51.0 | 0.90 | No | No |
 | ie-rcsi-byrne-pcm | 5 | 2 | 2 | 2 | 3 | 2 | 2 | 3 | NA | NA | 45.6 | 41.0 | 51.0 | 0.90 | No | No |
@@ -179,6 +253,7 @@ La evidencia fue producida con asistencia de inteligencia artificial y no ha ten
 | ie-ul-ece-mcgrath-nodule | 0 | 2 | 1 | NA | NA | NA | NA | NA | NA | NA | 20.0 | 5.0 | 80.0 | 0.25 | No | No |
 | ie-ucd-healy-ultrasound | 3 | 1 | 1 | NA | NA | NA | NA | NA | NA | NA | 20.0 | 5.0 | 80.0 | 0.25 | No | No |
 | ie-ucd-mater-pathology-mulligan | 2 | 1 | 1 | NA | NA | NA | NA | NA | NA | NA | 20.0 | 5.0 | 80.0 | 0.25 | No | No |
+| ie-ucd-mooney-multimodal-breast | 0 | 2 | 1 | NA | NA | NA | NA | NA | NA | NA | 20.0 | 5.0 | 80.0 | 0.25 | No | No |
 | ie-ucd-conway-gallagher-rahman | 4 | 0 | 1 | NA | NA | NA | NA | NA | NA | NA | 20.0 | 5.0 | 80.0 | 0.25 | No | No |
 | ie-ucc-iacucci-endoscopy | 2 | 2 | 1 | NA | NA | NA | NA | NA | NA | NA | 20.0 | 5.0 | 80.0 | 0.25 | No | No |
 | ie-cosmo-imd | 3 | 1 | 1 | NA | NA | NA | NA | NA | NA | NA | 20.0 | 5.0 | 80.0 | 0.25 | No | No |
@@ -187,13 +262,19 @@ La evidencia fue producida con asistencia de inteligencia artificial y no ha ten
 | ie-mtu-yousaf-dermoscopy | 0 | 1 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
 | ie-ucd-cs-saadeldin-melanoma | 0 | 0 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
 | ie-nci-muntean-breast-histo | 0 | 0 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
+| ie-mater-macmahon-prostate-mri | 0 | 0 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
+| ie-tcd-stjames-dalton-lung-screening | 0 | 0 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
+| ie-ucd-gulmez-reviews | 0 | 0 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
+| ie-uhg-orl-radiomics-sinonasal | 0 | 0 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
+| ie-galway-corcoran-farooq-skin | 0 | 0 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
+| ie-atu-galway-jameel-lung | 0 | 1 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
+| ie-galway-lambe-zafar-brain | 0 | 1 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
 | ie-galway-physics-golden-pet | 1 | 1 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
 | ie-ul-ldcrc-culhane | 0 | 1 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
 | ie-ucd-cs-dong | 1 | 1 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
 | ie-ucd-physics-lucey-pet | 1 | 1 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
 | ie-maynooth-hennelly | 0 | 1 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
 | ie-galway-okeeffe-thyroid-us | 1 | 1 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
-| ie-ucd-mooney-multimodal-breast | 0 | 1 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
 | ie-dcu-insight-tegenaw | 1 | 1 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
 | ie-ul-thorat-bernal | 1 | 1 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
 | ie-ucc-neurosurgery-fluorescence | 0 | 1 | 0 | NA | NA | NA | NA | NA | NA | NA | 0.0 | 0.0 | 75.0 | 0.25 | No | No |
@@ -224,7 +305,7 @@ La evidencia fue producida con asistencia de inteligencia artificial y no ha ten
 | uk-manchester-astley-breast-density | 9 | 6 | 3 | 4 | 3 | 3 | 4 | 3 | 3 | NA | 66.3 | 63.0 | 68.0 | 0.95 | Sí | Sí |
 | uk-dundee-nabi-imaging | 12 | 7 | 3 | 3 | 2 | 3 | 3 | 4 | NA | NA | 58.9 | 53.0 | 63.0 | 0.90 | Sí | Sí |
 | uk-birmingham-peet-paediatric-neuro-onc | 7 | 6 | 2 | 3 | 3 | 3 | 3 | 4 | NA | NA | 56.7 | 51.0 | 61.0 | 0.90 | Sí | No |
-| uk-cambridge-markowetz-computational-oncology | 11 | 3 | 3 | 4 | 4 | 3 | 4 | 5 | 4 | NA | 74.7 | 71.0 | 76.0 | 0.95 | No | No |
+| uk-cambridge-markowetz-computational-oncology | 11 | 4 | 3 | 4 | 4 | 3 | 4 | 5 | 4 | NA | 74.7 | 71.0 | 76.0 | 0.95 | No | No |
 | uk-sheffield-khurram-neopath | 16 | 3 | 4 | 4 | 3 | 4 | 4 | 3 | NA | 3 | 73.7 | 70.0 | 75.0 | 0.95 | No | No |
 | uk-oxford-verrill-pathology-ai | 13 | 4 | 3 | 3 | 3 | 3 | 4 | 5 | 3 | NA | 66.3 | 63.0 | 68.0 | 0.95 | No | No |
 | uk-cambridge-barrett-prostate-mri | 18 | 2 | 4 | 3 | 3 | 3 | NA | 3 | 3 | NA | 65.9 | 56.0 | 71.0 | 0.85 | No | No |

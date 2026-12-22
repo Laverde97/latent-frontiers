@@ -1,7 +1,7 @@
 ---
 title: "Diagnostic Image Analysis Group (DIAG), Radboud University Medical Center"
 lang: es
-description: "Ficha del grupo Diagnostic Image Analysis Group (DIAG), Radboud University Medical Center (Radboud University Medical Center)."
+description: "Diagnostic Image Analysis Group (DIAG), Radboud University Medical Center (Radboud University Medical Center): investigaciones, directores, programas doctorales y financiación."
 engine: markdown
 toc: true
 toc-depth: 3
@@ -24,66 +24,33 @@ bibliography: ../references.bib
 
 
 ```{=html}
-<dl class="atlas-facts"><div><dt>Institución</dt><dd>Radboud University Medical Center</dd></div><div><dt>Facultad o departamento</dt><dd>Department of Medical Imaging; Department of Pathology (Computational Pathology Group)</dd></div><div><dt>Ubicación</dt><dd>Nijmegen, Países Bajos</dd></div><div><dt>Región</dt><dd>Europa continental</dd></div><div><dt>Investigadores principales</dt><dd>Geert Litjens, Henkjan Huisman, Bram van Ginneken</dd></div><div><dt>Página oficial</dt><dd><a href="https://www.diagnijmegen.nl/people/">www.diagnijmegen.nl/people/</a> · <a href="https://www.diagnijmegen.nl/">www.diagnijmegen.nl/</a></dd></div><div><dt>Puntuación</dt><dd>97.9 · Cota inferior: 93.0</dd></div><div><dt>Posición en la región</dt><dd>1</dd></div><div><dt>Estabilidad (top 10)</dt><dd>100 % / 100 %</dd></div><div><dt>Indicador PubMed 2019–2026</dt><dd>75 (2022–2026: 57)</dd></div><div><dt>Identificadores verificados</dt><dd>15 / 8</dd></div></dl>
+<dl class="atlas-facts"><div><dt>Institución</dt><dd>Radboud University Medical Center</dd></div><div><dt>Facultad o departamento</dt><dd>Department of Medical Imaging; Department of Pathology (Computational Pathology Group)</dd></div><div><dt>Ubicación</dt><dd>Nijmegen, Países Bajos</dd></div><div><dt>Región</dt><dd>Europa continental</dd></div><div><dt>Investigadores principales</dt><dd>Geert Litjens, Henkjan Huisman, Bram van Ginneken</dd></div><div><dt>Página oficial</dt><dd><a href="https://www.diagnijmegen.nl/people/">www.diagnijmegen.nl/people/</a> · <a href="https://www.diagnijmegen.nl/">www.diagnijmegen.nl/</a></dd></div></dl>
 ```
 
 ::: {.atlas-note}
 Ficha completa: investigación en profundidad revisada.
 :::
 
-## Modalidades, tipos de cáncer y metodologías
+**Modalidades:** TC / TCBD, Resonancia magnética, Patología digital · **Tipos de cáncer:** Mama, Pulmón, Hígado, vías biliares y páncreas, Próstata, Piel / melanoma
 
-**Modalidades**
+## 1. Universidad {#s-university}
 
-```{=html}
-<ul class="atlas-tags"><li>TC / TCBD</li><li>Resonancia magnética</li><li>Patología digital</li></ul>
-```
+**Radboud University / Radboud University Medical Center (Radboudumc)** · Nijmegen, Países Bajos
 
-**Tipos de cáncer**
-
-```{=html}
-<ul class="atlas-tags"><li>Mama</li><li>Pulmón</li><li>Hígado, vías biliares y páncreas</li><li>Próstata</li><li>Piel / melanoma</li></ul>
-```
-
-**Metodologías**
-
-```{=html}
-<ul class="atlas-tags"><li>Aprendizaje profundo / CNN</li><li>U-Net / nnU-Net</li><li>MIL / supervisión débil</li><li>Incertidumbre / bayesiano</li><li>Análisis de supervivencia</li><li>Multimodal</li></ul>
-```
-
-## Síntesis crítica
-
-DIAG combina radiología y patología computacional a gran escala y ha liderado estudios internacionales de referencia, como PI-CAI y PANORAMA, que comparan sistemas de IA con radiólogos en conjuntos de prueba independientes. Su fortaleza metodológica son los retos abiertos con datos públicos y los estudios con lectores; sus brechas son la falta de evaluación prospectiva, la débil discriminación de los modelos pronósticos (AUROC externos de 0.57 a 0.68 en cáncer de páncreas) y la ausencia frecuente de intervalos de confianza y de calibración.
-
-## Identificación
-
+::: {.table-wrap}
 | | |
 |---|---|
-| Nombre oficial | Diagnostic Image Analysis Group (DIAG) |
-| Facultad | Radboudumc (parte de Radboud Imaging; Departamentos de Imagen Médica, Patología, Oncología Radioterápica, Cardiología y Neurología) |
-| Departamento | Departamento de Imagen Médica y Departamento de Patología (Computational Pathology Group) |
-| Centro de investigación | DIAG; Minimally Invasive Image-Guided Intervention Center (trabajo conjunto); Oncode Institute (afiliación de Litjens) |
-| Creación | 2010 |
-| Página oficial | https://www.diagnijmegen.nl/ |
-| Repositorios | https://github.com/DIAGNijmegen, https://grand-challenge.org/ |
-| GitHub | https://github.com/DIAGNijmegen |
+| Fundación | Radboud University: 1923 (opened 17 October 1923 as Catholic University Nijmegen); Radboudumc: Pendiente de verificación |
+| Naturaleza | Universidad pública de investigación; centro médico universitario (legalmente separado de la universidad) |
+| Facultad / departamento | Radboudumc: departamentos de Medical Imaging, Pathology, Radiation Oncology, Cardiology y Neurology (Radboud Imaging) |
+| Instituto de investigación | Radboud Imaging; Oncode Institute (afiliación del Computational Pathology Group) |
+| Sitio oficial | https://www.ru.nl/en |
+:::
 
-## Universidad e institución: Radboud University Nijmegen / Radboud University Medical Center (Radboudumc)
+La Universidad Radboud abrió el 17 de octubre de 1923 como Universidad Católica de Nimega, por iniciativa de la Fundación San Radboud. El Radboudumc es un centro médico universitario semiindependiente con 41 departamentos, 12 702 empleados y 219 010 pacientes en 2025. DIAG se creó en el Radboudumc en 2010 por Bram van Ginneken, quien fue profesor titular en 2012. (Tomado del dosier profundo existente, que cita páginas de ru.nl y radboudumc.nl.)
 
-Fundación: 1923 · Naturaleza: public (university and university medical centre) · <https://www.ru.nl/en ; https://www.radboudumc.nl/en>
-
-### Historia y trayectoria
-
-Radboud University abrió el 17 de octubre de 1923 como Catholic University Nijmegen, por iniciativa de la Saint Radboud Foundation (página de historia de la universidad); posteriormente cambió su nombre a Radboud University (la fecha del cambio no figura en la página consultada; un resultado de búsqueda secundario indica 2004, sin confirmación en una página oficial). Radboudumc es un centro médico universitario semiindependiente, legalmente separado de la universidad; su año exacto de fundación y su historia de fusión no figuraban en las páginas oficiales consultadas (una fuente secundaria sugiere una fusión en 1999 entre el hospital académico y la facultad de medicina, sin verificar). DIAG fue creado en Radboudumc en 2010 por Bram van Ginneken, quien fue profesor titular en 2012 (página de perfil de DIAG). Hoy el grupo declara unos ochenta estudiantes de doctorado, aproximadamente la mitad no neerlandeses (página de doctorado de DIAG), y forma parte de los departamentos de imagen, patología, oncología radioterápica, cardiología y neurología. El Computational Pathology Group dentro de DIAG está codirigido por Geert Litjens, con Jeroen van der Laak como investigador principal en patología. Radboudumc coordina proyectos de la UE como PANCAIM y BIGPICTURE (CORDIS).
-
-### Fortalezas
-
-- **Inteligencia artificial.** DIAG desarrolla algoritmos para la interpretación de imágenes médicas; creador de grand-challenge.org y organizador de los desafíos PROMISE12, CAMELYON, PANDA, PI-CAI y PANORAMA.
-- **Estadística y ciencia de datos.** Diseños confirmatorios de estudios con lectores con estadísticos externos (p. ej., N. Obuchowski como coautora en PI-CAI), planes de análisis preespecificados y protocolos registrados.
-- **Investigación médica.** Centro médico universitario con 176 líderes de grupos de investigación y 218 profesores (página de datos de Radboudumc 2025).
-- **Oncología.** Imagen y patología oncológicas de próstata, páncreas, pulmón y piel (carcinoma basocelular); consorcios de la UE PANCAIM, ProCAncer-I, PROMETHEUS, BIGPICTURE.
-
-### Posicionamiento (rankings)
+<details><summary>Posicionamiento (rankings)</summary>
+<div class="details-body">
 
 | Sistema | Edición | Ámbito | Posición |
 |---|---|---|---|
@@ -94,19 +61,35 @@ Radboud University abrió el 17 de octubre de 1923 como Catholic University Nijm
 | QS | 2026 | Medicina / Ciencias de la Computación | [Pendiente de verificación (topuniversities.com devolvió HTTP 403)](https://www.topuniversities.com/institution/radboud-university-nijmegen) |
 | THE | 2026 | Ciencias de la Computación / Clínica y Salud | [Pendiente de verificación (la página de timeshighereducation.com no se pudo recuperar)](https://www.timeshighereducation.com/world-university-rankings/radboud-university-nijmegen) |
 
-*Las posiciones institucionales no miden la calidad de un grupo concreto; se indican con su edición y fuente.*
+</div>
+</details>
 
-**Hospitales vinculados.** Radboudumc (Nijmegen) (Centro médico universitario en el que está integrado DIAG; 41 departamentos (38 médicos, 3 científicos); 2025: 12,702 empleados y 219,010 pacientes); Ziekenhuisgroep Twente (Almelo) (Centro colaborador que aportó datos de prueba externos (PI-CAI, Bosma et al.)); St Olav's Hospital, Trondheim University Hospital (Centro colaborador (datos de prueba de PI-CAI; Huisman ocupó una cátedra en NTNU entre 2021 y 2024))
+## 2. El grupo de investigación {#s-group}
 
-**Infraestructura.** Plataforma grand-challenge.org (creada por B. van Ginneken) que aloja PI-CAI, PANORAMA, PANDA y estudios con lectores; Visor de código abierto de imágenes de lámina completa (WSI) ASAP y organización pública de GitHub DIAGNijmegen (260 repositorios públicos, verificación por API 2026-12-18); Recursos computacionales y conjuntos de datos descritos por DIAG: base de datos de >100,000 tomografías computarizadas (TC) y cohorte internacional de resonancia magnética (RM) de próstata con más de 22,000 casos (según las páginas de vacantes)
+::: {.table-wrap}
+| | |
+|---|---|
+| Nombre oficial | Diagnostic Image Analysis Group (DIAG) |
+| Creación | 2010 |
+| Sitio del grupo | https://www.diagnijmegen.nl/ |
+:::
 
-**Innovación y transferencia.** Bram van Ginneken fundó Thirona (2014, software de análisis de imágenes de TC pulmonar) y Plain Medical (2024, IA para reducir la carga de trabajo de los radiólogos) y posee acciones de Thirona (declaración de intereses de PI-CAI); Geert Litjens declara participación accionaria en Aiosyn BV (conflictos de intereses de Uysal et al. 2026); el software de DIAG para tuberculosis CAD4TB se cita en el perfil de van Ginneken como la IA autónoma más utilizada para la interpretación de imágenes médicas.
+Fundado en 2010 por Bram van Ginneken (profesor desde 2012). Creó grand-challenge.org y organizó los desafíos PROMISE12, CAMELYON, PANDA, PI-CAI y PANORAMA. El Computational Pathology Group dentro de DIAG está codirigido por Geert Litjens, con Jeroen van der Laak como investigador principal de patología. Cerca de 80 estudiantes de doctorado, aproximadamente la mitad no neerlandeses (página de doctorado de DIAG). Tendencia 2022-2026: del benchmarking (PANDA) a estudios confirmatorios de IA frente a radiólogos (PI-CAI 2024, PANORAMA 2026) y a IA multimodal/agéntica (PROMETHEUS, inicio 2026-10).
 
-## Investigadores principales
+DIAG combina radiología y patología computacional a gran escala y ha liderado estudios internacionales de referencia, como PI-CAI y PANORAMA, que comparan sistemas de IA con radiólogos en conjuntos de prueba independientes. Su fortaleza metodológica son los retos abiertos con datos públicos y los estudios con lectores; sus brechas son la falta de evaluación prospectiva, la débil discriminación de los modelos pronósticos (AUROC externos de 0.57 a 0.68 en cáncer de páncreas) y la ausencia frecuente de intervalos de confianza y de calibración.
+
+Evaluación confirmatoria basada en desafíos de IA en imágenes de cáncer (resonancia magnética de próstata, TC de páncreas, gradación de Gleason) con estadística preespecificada y grandes estudios con lectores, además de infraestructura abierta (grand-challenge.org, ASAP, GitHub DIAGNijmegen con 260 repositorios públicos).
+
+**Hospitales vinculados.** Radboudumc (Nijmegen); Ziekenhuisgroep Twente (Almelo); St Olav's Hospital, Trondheim University Hospital
+
+**Colaboraciones internacionales.** PANCAIM (UE) — https://cordis.europa.eu/; BIGPICTURE (UE/IMI, coordinador van der Laak) — https://cordis.europa.eu/; ProCAncer-I (UE Horizon 2020) — https://cordis.europa.eu/project/id/101016851; PROMETHEUS (EIC, HORIZON-EIC 101306686) — https://www.diagnijmegen.nl/vacancies/prometheus/; PI-CAI: 62 lectores de 45 centros en 20 países — https://doi.org/10.1016/S1470-2045(24)00220-1
+
+## 3. Investigadores principales y equipo {#s-team}
 
 <details><summary>Henkjan Huisman · Profesor y líder de grupo de investigación, Radboud University Medical Center (DIAG)</summary>
 <div class="details-body">
 
+::: {.table-wrap}
 | | |
 |---|---|
 | Especialidad | IA en radiología para imagen de próstata y páncreas; ecografía abdominal y RM |
@@ -116,10 +99,9 @@ Radboud University abrió el 17 de octubre de 1923 como Catholic University Nijm
 | Publicaciones representativas | [@saha2024artificial]; [@alves2026artificial]; [@bosma2023semisupervised]; [@schuurmans2025endtoend]; [@fransen2025simulating] |
 | Perfil | https://www.diagnijmegen.nl/people/henkjan-huisman/ |
 | ORCID | 0000-0001-6753-3221 (impreso en los metadatos de autoría de Bosma et al. 2023; no aparece en la página del perfil) |
-| Correo institucional público | [correo en la fuente oficial] |
 | Supervisión doctoral | El perfil indica que es supervisor principal de 8 estudiantes de doctorado. |
 | Disponibilidad publicada | No publicada |
-| Evidencia de afiliación actual | https://www.diagnijmegen.nl/people/ ; https://doi.org/10.1016/S1470-2045(25)00567-4 (2026, afiliación a DIAG) |
+:::
 
 </div>
 </details>
@@ -127,6 +109,7 @@ Radboud University abrió el 17 de octubre de 1923 como Catholic University Nijm
 <details><summary>Geert Litjens · Profesor (inteligencia artificial para el análisis de imágenes médicas en radiología y patología); copresidente del Computational Pathology Group</summary>
 <div class="details-body">
 
+::: {.table-wrap}
 | | |
 |---|---|
 | Especialidad | Patología computacional y análisis de imágenes oncológicas (próstata, páncreas, piel) |
@@ -136,10 +119,9 @@ Radboud University abrió el 17 de octubre de 1923 como Catholic University Nijm
 | Publicaciones representativas | [@bulten2022artificial]; [@uysal2026patientlevel]; [@schuurmans2025endtoend]; [@geijs2024detection]; [@faryna2024evaluation] |
 | Perfil | https://www.diagnijmegen.nl/people/geert-litjens/ |
 | ORCID | 0000-0003-1554-1291 (printed in the PANDA paper metadata) |
-| Correo institucional público | [correo en la fuente oficial] |
 | Supervisión doctoral | No hay declaración sobre supervisión en la página de perfil. |
 | Disponibilidad publicada | No publicada |
-| Evidencia de afiliación actual | https://pmc.ncbi.nlm.nih.gov/articles/PMC13833659/ (artículo de 2026, Computational Pathology Group de Radboudumc) |
+:::
 
 </div>
 </details>
@@ -147,6 +129,7 @@ Radboud University abrió el 17 de octubre de 1923 como Catholic University Nijm
 <details><summary>Jeroen van der Laak · Profesor de Patología Computacional; investigador principal, Departamento de Patología, Radboudumc; profesor invitado en CMIV Linkoping</summary>
 <div class="details-body">
 
+::: {.table-wrap}
 | | |
 |---|---|
 | Especialidad | Análisis de imágenes de lámina completa (WSI) con aprendizaje profundo y biomarcadores de imagen |
@@ -156,10 +139,9 @@ Radboud University abrió el 17 de octubre de 1923 como Catholic University Nijm
 | Publicaciones representativas | [@bulten2022artificial] |
 | Perfil | https://www.diagnijmegen.nl/people/jeroen-van-der-laak/ |
 | ORCID | 0000-0001-7982-0754 (printed in the PANDA paper metadata) |
-| Correo institucional público | [correo en la fuente oficial] |
 | Supervisión doctoral | No hay declaración sobre supervisión en la página de perfil. |
 | Disponibilidad publicada | No publicada |
-| Evidencia de afiliación actual | https://www.diagnijmegen.nl/people/ (perfil consultado el 2026-12-18) |
+:::
 
 </div>
 </details>
@@ -167,6 +149,7 @@ Radboud University abrió el 17 de octubre de 1923 como Catholic University Nijm
 <details><summary>Bram van Ginneken · Profesor; fundador de DIAG (creado en 2010; profesor titular en 2012)</summary>
 <div class="details-body">
 
+::: {.table-wrap}
 | | |
 |---|---|
 | Especialidad | Análisis de imágenes médicas; TC de tórax, tamización de cáncer de pulmón; grand-challenge.org |
@@ -176,26 +159,31 @@ Radboud University abrió el 17 de octubre de 1923 como Catholic University Nijm
 | Publicaciones representativas | [@saha2024artificial] |
 | Perfil | https://www.diagnijmegen.nl/people/bram-van-ginneken/ |
 | ORCID | 0000-0003-2028-8972 (printed on profile) |
-| Correo institucional público | [correo en la fuente oficial] |
 | Supervisión doctoral | No hay declaración sobre supervisión en la página de perfil. |
 | Disponibilidad publicada | No publicada |
-| Evidencia de afiliación actual | https://www.diagnijmegen.nl/people/ ; afiliación a DIAG en la autoría de PI-CAI 2024 |
+:::
 
 </div>
 </details>
 
-**Posible supervisor con mayor afinidad para un perfil estadístico:** Henkjan Huisman. Autor sénior de los estudios confirmatorios de IA frente a radiólogos del grupo (PI-CAI, PANORAMA), con diseños preregistrados, pruebas de no inferioridad y cuantificación de la incertidumbre, lo que concuerda con un perfil doctoral en estadística/ciencia de datos; supervisa estudiantes de doctorado (8 según el perfil); proyectos actuales en próstata y páncreas (PROMETHEUS, PANCAIM). Alternativa para trabajo orientado a patología: Geert Litjens. No se encontró una declaración explícita de disponibilidad.
+*La afinidad es una valoración editorial; ninguna persona se presenta como disponible para dirigir tesis salvo que lo indique una página oficial.*
 
-*Es una valoración editorial de afinidad temática; no implica disponibilidad ni contacto previo.*
+## 4. Áreas de investigación {#s-areas}
 
-## Líneas de investigación
+- IA en resonancia magnética de próstata y estudios con lectores
+- IA en TC de cáncer de páncreas
+- Patología computacional (Gleason, carcinoma basocelular)
+- TC de pulmón e imágenes de tórax
+- Desafíos y evaluación comparativa (benchmarking)
 
-### AI for prostate cancer detection on MRI (PI-CAI)
+**Prioridades actuales.** IA multimodal y agéntica para la atención del cáncer de próstata (PROMETHEUS); Tamizaje oportunista de cáncer de páncreas con TC; Gradación patológica a nivel de paciente; Descarte de flujo de trabajo basado en incertidumbre
+
+## 5. Investigaciones realizadas {#s-investigations}
+
+### IA para la detección de cáncer de próstata en resonancia magnética (PI-CAI)
 
 - **Problema científico.** Detectar cáncer de próstata clínicamente significativo (GGG>=2) en RM y comparar la IA con los radiólogos.
-- **Motivación.** La lectura de RM adolece de baja especificidad, variabilidad entre lectores y carga de trabajo.
 - **Necesidad clínica.** Menos biopsias innecesarias y diagnósticos indolentes; rutas de lectura sostenibles.
-- **Hipótesis publicada.** La IA no es inferior a los radiólogos que usan PI-RADS 2.1 ni a las lecturas multidisciplinarias de rutina y, después, es superior (preespecificado, Saha et al.).
 - **Datos.** RM de próstata bi/multiparamétrica, PSA, edad, volumen prostático, histopatología con seguimiento >=3 años; informes de radiología.
 - **Métodos estadísticos.** Pruebas pareadas de no inferioridad sobre el AUROC y la especificidad a sensibilidad equiparada; IC de Wald; corrección de Holm; pruebas de permutación entre reinicios.
 - **Arquitecturas de IA.** Ensambles de nnU-Net; docente-estudiante semisupervisado guiado por informes; ensambles de 15 submodelos con métricas de incertidumbre.
@@ -206,12 +194,10 @@ Radboud University abrió el 17 de octubre de 1923 como Catholic University Nijm
 - **Preguntas abiertas.** Impacto prospectivo, calibración específica por escáner/centro, modelos multimodales longitudinales (PROMETHEUS).
 - **Evidencia.** [@saha2024artificial]; [@bosma2023semisupervised]; [@fransen2025simulating]
 
-### Pancreatic cancer detection and prognosis on CT
+### Detección y pronóstico del cáncer de páncreas en tomografía computarizada
 
 - **Problema científico.** Detectar el PDAC en TC y predecir la supervivencia.
-- **Motivación.** El PDAC se diagnostica tarde y la estadificación TNM es una herramienta pronóstica débil.
 - **Necesidad clínica.** Detección más temprana (incluida la tamización oportunista por TC) y mejor estratificación.
-- **Hipótesis publicada.** La IA no es inferior y luego es superior a los radiólogos en la detección del PDAC (preespecificado en PANORAMA); los modelos multimodales mejoran el pronóstico frente a los unimodales y al TNM (objetivo declarado).
 - **Datos.** TC con contraste en fase portal venosa, marcadores clínicos (CA19-9, CEA, ECOG, IMC), histopatología y seguimiento.
 - **Métodos estadísticos.** AUROC con IC, pruebas de no inferioridad/superioridad, Kaplan-Meier, log-rank, Cox.
 - **Arquitecturas de IA.** Segmentación con nnU-Net; modelo de imagen EfficientNet-B4; modelo clínico de red neuronal; fusión mediante regresión logística.
@@ -222,12 +208,10 @@ Radboud University abrió el 17 de octubre de 1923 como Catholic University Nijm
 - **Preguntas abiertas.** Tasas de falsos positivos por debajo de 1 en 1,000 para la tamización oportunista (vacante de DIAG), modelado del tiempo hasta el evento.
 - **Evidencia.** [@alves2026artificial]; [@schuurmans2025endtoend]
 
-### Computational pathology of prostate biopsies (Gleason grading)
+### Patología computacional de biopsias de próstata (gradación de Gleason)
 
 - **Problema científico.** Gradar biopsias de próstata con IA a nivel de lámina, de biopsia y de paciente.
-- **Motivación.** La gradación de Gleason adolece de variabilidad interobservador y el reporte a nivel de paciente no está validado para la IA.
 - **Necesidad clínica.** Reducción de la carga de trabajo de los patólogos y reporte coherente del grupo de grado.
-- **Hipótesis publicada.** El entrenamiento a nivel de biopsia y el empaquetado de láminas dan una mejor gradación a nivel de paciente que la votación de predicciones a nivel de corte (planteado en Uysal et al.).
 - **Datos.** WSI de biopsias con H&E, informes de patología, grados de consenso de uropatólogos.
 - **Métodos estadísticos.** Kappa ponderado cuadráticamente, sensibilidad/especificidad, estratificación de la heterogeneidad basada en entropía.
 - **Arquitecturas de IA.** Ensambles de CNN por parches con supervisión débil (PANDA), H-ViT, segmentación con agregación basada en reglas.
@@ -238,10 +222,9 @@ Radboud University abrió el 17 de octubre de 1923 como Catholic University Nijm
 - **Preguntas abiertas.** Ensayos prospectivos y vinculación con desenlaces; patología 3D.
 - **Evidencia.** [@bulten2022artificial]; [@uysal2026patientlevel]
 
-### Basal cell carcinoma and other pathology weak supervision (candidate evidence only)
+### Carcinoma basocelular y otras aplicaciones de supervisión débil en patología (solo evidencia candidata)
 
 - **Problema científico.** Detectar y subtipificar el BCC en histopatología de lámina completa con supervisión débil.
-- **Motivación.** Las etiquetas a nivel de lámina son baratas, mientras que la anotación a nivel de píxel no lo es.
 - **Necesidad clínica.** Reducción de la carga de trabajo en dermatopatología.
 - **Datos.** WSI con H&E
 - **Métodos estadísticos.** Pendiente de verificación
@@ -253,8 +236,9 @@ Radboud University abrió el 17 de octubre de 1923 como Catholic University Nijm
 - **Preguntas abiertas.** Pendiente de verificación
 - **Evidencia.** [@geijs2024detection]
 
-## Evolución científica
+### Evolución científica
 
+::: {.table-wrap}
 | Periodo | Descripción | Evidencia |
 |---|---|---|
 | 2022 | Validación externa ciega a gran escala de la IA de gradación de Gleason en próstata mediante el desafío PANDA, con un conjunto de datos público de 10,616 biopsias. | [@bulten2022artificial] |
@@ -262,17 +246,118 @@ Radboud University abrió el 17 de octubre de 1923 como Catholic University Nijm
 | 2024 | Del benchmarking de algoritmos a la evidencia confirmatoria de IA frente a radiólogos (PI-CAI, 62 lectores, prueba oculta de 1,000 casos). | [@saha2024artificial] |
 | 2025 | De la detección al flujo de trabajo y al pronóstico: simulación de la carga de trabajo del descarte basado en incertidumbre en RM de próstata y pronóstico multimodal en PDAC (PANCAIM). | [@fransen2025simulating]; [@schuurmans2025endtoend] |
 | 2025-2026 | Extensión del diseño de PI-CAI al cáncer de páncreas (PANORAMA, 68 lectores) y, en patología, de la gradación a nivel de lámina a la gradación a nivel de paciente; las vacantes de DIAG y el doctorado PROMETHEUS describen la IA multimodal y agéntica en próstata como el siguiente paso (inicio del proyecto 2026-10). | [@alves2026artificial]; [@uysal2026patientlevel]; <https://www.diagnijmegen.nl/vacancies/prometheus/> |
+:::
 
-## Investigaciones analizadas (7)
+## 6. Proyectos de investigación {#s-projects}
 
-Cada ficha distingue lo que afirman los autores de la valoración crítica del atlas. Las cifras se copian de la publicación con su unidad de análisis.
+<details><summary>Prostate Imaging - Cancer Artificial Intelligence challenge (PI-CAI) · active</summary>
+<div class="details-body">
+
+::: {.table-wrap}
+| | |
+|---|---|
+| IP | Henkjan Huisman (senior author); Maarten de Rooij; Bram van Ginneken (as co-conceptualisers per contributor statement) |
+| Fechas | 2022-05 – … |
+| Financiador | Health~Holland (LSHM20103) y Horizon 2020 de la UE (ProCAncer-I) |
+| Identificador | LSHM20103; ClinicalTrials.gov NCT05489341 |
+| Presupuesto documentado | No publicado (monto de Health~Holland: Pendiente de verificación) |
+| Objetivos | Comparar la IA con los radiólogos en la detección de csPCa en RM (benchmark). |
+| Resultados | AUROC 0.91 frente a 0.86 (subconjunto de 400 casos). |
+| Publicaciones derivadas | [@saha2024artificial] |
+| Enlace | https://pi-cai.grand-challenge.org/ |
+:::
+
+</div>
+</details>
+
+<details><summary>PANORAMA - pancreatic cancer diagnosis, radiologists against AI · finished</summary>
+<div class="details-body">
+
+::: {.table-wrap}
+| | |
+|---|---|
+| IP | Pendiente de verificación |
+| Financiador | Programa de investigación e innovación Horizonte 2020 de la Unión Europea (resumen) |
+| Identificador | Registered at Zenodo 10.5281/zenodo.10599559 |
+| Presupuesto documentado | No publicado por separado; véase PANCAIM |
+| Objetivos | Benchmark abierto de IA para la detección de PDAC en TC frente a 68 radiólogos. |
+| Resultados | AUROC 0.92 frente a 0.88 (391 pacientes). |
+| Publicaciones derivadas | [@alves2026artificial] |
+| Enlace | https://panorama.grand-challenge.org/ (not opened; Pendiente de verificación) |
+:::
+
+</div>
+</details>
+
+<details><summary>Pancreatic cancer AI for genomics and personalized Medicine (PANCAIM) · finished</summary>
+<div class="details-body">
+
+::: {.table-wrap}
+| | |
+|---|---|
+| IP | Henkjan Huisman (PI per DIAG profile) |
+| Fechas | 2021-01 – 2025-09 |
+| Financiador | Comisión Europea, Horizon 2020 (RIA, DT-TDS-04-2020) |
+| Identificador | 101016851 |
+| Presupuesto documentado | EUR 8,236,378.75 de costo total y contribución de la UE para todo el consorcio; contribución neta de la UE a Radboudumc EUR 1,581,250.00 (CORDIS) |
+| Objetivos | Integrar genómica, radiómica y patómica mediante IA explicable en dos etapas para el pronóstico del PDAC y las decisiones terapéuticas. |
+| Resultados | Modelo pronóstico multimodal de TC + variables clínicas (Schuurmans et al.). |
+| Publicaciones derivadas | [@schuurmans2025endtoend]; [@bosma2023semisupervised] |
+| Enlace | https://cordis.europa.eu/project/id/101016851 |
+:::
+
+</div>
+</details>
+
+<details><summary>An AI Platform integrating imaging data and models, supporting precision care through prostate cancer&#x27;s continuum (ProCAncer-I) · finished</summary>
+<div class="details-body">
+
+::: {.table-wrap}
+| | |
+|---|---|
+| IP | Radboudumc participant (DIAG Huisman group lists ProCAncer-I as current project) |
+| Fechas | 2020-10 – 2025-03 |
+| Financiador | Comisión Europea, Horizon 2020 (RIA) |
+| Identificador | 952159 |
+| Presupuesto documentado | EUR 9,997,870.00 de costo total y contribución de la UE para todo el consorcio (parte de Radboudumc no extraída) |
+| Objetivos | Infraestructura europea de imagen segura en la nube y modelos de IA para el cáncer de próstata. |
+| Resultados | Financiación reconocida en PI-CAI y RG-SSL. |
+| Publicaciones derivadas | [@saha2024artificial]; [@bosma2023semisupervised] |
+| Enlace | https://cordis.europa.eu/project/id/952159 |
+:::
+
+</div>
+</details>
+
+<details><summary>PROstate cancer Multimodal Explainable Transferable Holistic Expert for Universal Stratification (PROMETHEUS) · active</summary>
+<div class="details-body">
+
+::: {.table-wrap}
+| | |
+|---|---|
+| IP | Pendiente de verificación |
+| Fechas | 2026-10 – 2030-09 |
+| Financiador | European Innovation Council (HORIZON-EIC) |
+| Identificador | 101306686 |
+| Presupuesto documentado | EUR 3,975,618.68 de contribución de la UE para todo el consorcio; Radboudumc EUR 491,843.75 (CORDIS) |
+| Objetivos | IA de próstata multimodal y agéntica que integra RM, patología, trayectorias de PSA e historias clínicas. |
+| Resultados | No aplica (inicia en 2026-10). |
+| Enlace | https://cordis.europa.eu/project/id/101306686 |
+:::
+
+</div>
+</details>
+
+## 7. Análisis detallado de publicaciones {#s-papers}
+
+Fichas basadas en la lectura de cada artículo: se distingue lo que afirman los autores de la valoración crítica del atlas, y se indica si se leyó el texto completo o solo el resumen.
 
 <details class="paper-sheet"><summary>Artificial intelligence and radiologists in prostate cancer detection on MRI (PI-CAI): an international, paired, non-inferiority, confirmatory study (2024)</summary>
 <div class="details-body">
 
 *Inteligencia artificial y radiólogos en la detección de cáncer de próstata en RM (PI-CAI): un estudio internacional, pareado, de no inferioridad y confirmatorio*
 
-[@saha2024artificial] · <span class="access">Texto completo consultado — Texto completo leído en el manuscrito de autor depositado en NIH (PMC11587881), no en la versión del editor.</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/38876123/) · [Texto completo](https://pmc.ncbi.nlm.nih.gov/articles/PMC11587881/)
+[@saha2024artificial] · <span class="access">Texto completo consultado — Texto completo leído en el manuscrito de autor depositado en NIH (PMC11587881), no en la versión del editor.</span>
 
 | | |
 |---|---|
@@ -338,7 +423,7 @@ Cada ficha distingue lo que afirman los autores de la valoración crítica del a
 
 *Inteligencia artificial y radiólogos en la detección de cáncer de páncreas mediante TC de atención estándar (PANORAMA): un estudio observacional internacional, pareado, de no inferioridad y confirmatorio*
 
-[@alves2026artificial] · <span class="access">Análisis limitado al resumen</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/41275871/)
+[@alves2026artificial] · <span class="access">Análisis limitado al resumen</span>
 
 | | |
 |---|---|
@@ -404,7 +489,7 @@ Cada ficha distingue lo que afirman los autores de la valoración crítica del a
 
 *Aprendizaje semisupervisado con pseudoetiquetas guiadas por informes para la detección de cáncer de próstata basada en aprendizaje profundo mediante RM biparamétrica*
 
-[@bosma2023semisupervised] · <span class="access">Texto completo consultado</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/37795142/) · [Texto completo](https://pmc.ncbi.nlm.nih.gov/articles/PMC10546362/)
+[@bosma2023semisupervised] · <span class="access">Texto completo consultado</span>
 
 | | |
 |---|---|
@@ -470,7 +555,7 @@ Cada ficha distingue lo que afirman los autores de la valoración crítica del a
 
 *Pronóstico de extremo a extremo en el cáncer de páncreas mediante aprendizaje profundo multimodal: un estudio retrospectivo multicéntrico*
 
-[@schuurmans2025endtoend] · <span class="access">Texto completo consultado</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40410330/) · [Texto completo](https://pmc.ncbi.nlm.nih.gov/articles/PMC12634761/)
+[@schuurmans2025endtoend] · <span class="access">Texto completo consultado</span>
 
 | | |
 |---|---|
@@ -536,7 +621,7 @@ Cada ficha distingue lo que afirman los autores de la valoración crítica del a
 
 *Simulación de la reducción de la carga de trabajo con una ruta de detección de cáncer de próstata basada en IA que usa una métrica de incertidumbre de la predicción*
 
-[@fransen2025simulating] · <span class="access">Texto completo consultado</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40481873/) · [Texto completo](https://pmc.ncbi.nlm.nih.gov/articles/PMC12634809/)
+[@fransen2025simulating] · <span class="access">Texto completo consultado</span>
 
 | | |
 |---|---|
@@ -602,7 +687,7 @@ Cada ficha distingue lo que afirman los autores de la valoración crítica del a
 
 *Hacia la gradación de Gleason a nivel de paciente a partir del análisis basado en IA de cortes individuales*
 
-[@uysal2026patientlevel] · <span class="access">Texto completo consultado</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43152506/) · [Texto completo](https://pmc.ncbi.nlm.nih.gov/articles/PMC13833659/)
+[@uysal2026patientlevel] · <span class="access">Texto completo consultado</span>
 
 | | |
 |---|---|
@@ -668,7 +753,7 @@ Cada ficha distingue lo que afirman los autores de la valoración crítica del a
 
 *Inteligencia artificial para el diagnóstico y la gradación de Gleason del cáncer de próstata: el desafío PANDA*
 
-[@bulten2022artificial] · <span class="access">Texto completo consultado</span> · [PubMed](https://pubmed.ncbi.nlm.nih.gov/35027755/) · [Texto completo](https://pmc.ncbi.nlm.nih.gov/articles/PMC8799467/)
+[@bulten2022artificial] · <span class="access">Texto completo consultado</span>
 
 | | |
 |---|---|
@@ -729,181 +814,26 @@ Cada ficha distingue lo que afirman los autores de la valoración crítica del a
 </div>
 </details>
 
-## Proyectos de investigación
+## 8. Tecnologías de imagen médica, datos y software {#s-imaging}
 
-<details><summary>Prostate Imaging - Cancer Artificial Intelligence challenge (PI-CAI) · active</summary>
-<div class="details-body">
+**Infraestructura.** Plataforma grand-challenge.org (creada por B. van Ginneken) que aloja PI-CAI, PANORAMA, PANDA y estudios con lectores; Visor de código abierto de imágenes de lámina completa (WSI) ASAP y organización pública de GitHub DIAGNijmegen (260 repositorios públicos, verificación por API 2026-12-18); Recursos computacionales y conjuntos de datos descritos por DIAG: base de datos de >100,000 tomografías computarizadas (TC) y cohorte internacional de resonancia magnética (RM) de próstata con más de 22,000 casos (según las páginas de vacantes); plataforma grand-challenge.org; visor de láminas completas ASAP; GitHub DIAGNijmegen; Base de datos de más de 100 000 TC y una cohorte internacional de más de 22 000 casos de resonancia magnética de próstata (según las páginas de vacantes de DIAG) — https://www.diagnijmegen.nl/vacancies/prometheus/; Especificación de escáneres/clúster de cómputo: Pendiente de verificación
 
-| | |
+::: {.table-wrap}
+| Base de datos | Acceso |
 |---|---|
-| IP | Henkjan Huisman (senior author); Maarten de Rooij; Bram van Ginneken (as co-conceptualisers per contributor statement) |
-| Coordinación | Radboudumc (central coordinating centre) |
-| Participantes | Radboudumc, Ziekenhuisgroep Twente, Prostaat Centrum Noord-Nederland, St Olav's Hospital Trondheim, 62 lectores de 45 centros en 20 países |
-| Fechas | 2022-05 – ? |
-| Financiador | Health~Holland (LSHM20103) y Horizon 2020 de la UE (ProCAncer-I) |
-| Identificador | LSHM20103; ClinicalTrials.gov NCT05489341 |
-| Presupuesto documentado | No publicado (monto de Health~Holland: Pendiente de verificación) |
-| Objetivos | Comparar la IA con los radiólogos en la detección de csPCa en RM (benchmark). |
-| Metodología | Desafío abierto en grand-challenge.org con cohorte de prueba oculta y estudio con lectores. |
-| Datos | 10,207 exámenes; 1,500 públicos. |
-| Resultados | AUROC 0.91 frente a 0.86 (subconjunto de 400 casos). |
-| Publicaciones derivadas | [@saha2024artificial] |
-| Software | https://pi-cai.grand-challenge.org/ |
-| Impacto científico | Desafío alojado durante al menos 5 años desde mayo de 2022 (según el artículo). |
-| Impacto clínico documentado | Ninguno documentado (retrospectivo). |
-| Enlace | https://pi-cai.grand-challenge.org/ |
+| [PI-CAI dataset (10,207 prostate MRI examinations; 1,500 public annotated)](https://pi-cai.grand-challenge.org/) | Subconjunto de 1,500 casos público; las vías de acceso al conjunto completo se describen en el sitio |
+| [PANDA challenge dataset (10,616 prostate biopsy WSIs)](https://panda.grand-challenge.org/) | Público para investigación no comercial (según el artículo) |
+| [PANORAMA CT dataset (2,238 training cases; >1,000 tuning/testing)](https://panorama.grand-challenge.org/) | Pendiente de verificación |
+| [Radboudumc prostate biparametric MRI development set (7,756 examinations) and Ziekenhuisgroep Twente test set (300)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10546362/) | No se declara como público |
+| [PDAC CT cohorts (Radboudumc, UMCG, CNIO; 862 patients)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12634761/) | No se declara como público |
+| [Radboudumc consecutive 2022 prostate biopsy test cohort (106 patients; 803 cores)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13833659/) | Previa solicitud razonable al autor de correspondencia |
+:::
 
-</div>
-</details>
+**Software.** [https://github.com/DIAGNijmegen](https://github.com/DIAGNijmegen); [https://grand-challenge.org/](https://grand-challenge.org/)
 
-<details><summary>PANORAMA - pancreatic cancer diagnosis, radiologists against AI · finished</summary>
-<div class="details-body">
+## 9. Aportes científicos e impacto clínico {#s-impact}
 
-| | |
-|---|---|
-| IP | Pendiente de verificación |
-| Coordinación | Radboudumc (DIAG) |
-| Participantes | Radboudumc, Karolinska University Hospital, Haukeland University Hospital Bergen, UMC Groningen, Ziekenhuisgroep Twente |
-| Fechas | ? – ? |
-| Financiador | Programa de investigación e innovación Horizonte 2020 de la Unión Europea (resumen) |
-| Identificador | Registered at Zenodo 10.5281/zenodo.10599559 |
-| Presupuesto documentado | No publicado por separado; véase PANCAIM |
-| Objetivos | Benchmark abierto de IA para la detección de PDAC en TC frente a 68 radiólogos. |
-| Metodología | Desafío y estudio MRMC. |
-| Datos | 3,440 pacientes. |
-| Resultados | AUROC 0.92 frente a 0.88 (391 pacientes). |
-| Publicaciones derivadas | [@alves2026artificial] |
-| Software | No reportado |
-| Impacto científico | Publicación en Lancet Oncology. |
-| Impacto clínico documentado | Ninguno documentado. |
-| Enlace | https://panorama.grand-challenge.org/ (not opened; Pendiente de verificación) |
-
-</div>
-</details>
-
-<details><summary>Pancreatic cancer AI for genomics and personalized Medicine (PANCAIM) · finished</summary>
-<div class="details-body">
-
-| | |
-|---|---|
-| IP | Henkjan Huisman (PI per DIAG profile) |
-| Coordinación | Stichting Radboud Universitair Medisch Centrum (Netherlands) |
-| Participantes | Karolinska Institutet, Oslo University Hospital, CNIO Madrid, University of Glasgow, Collective Minds Radiology AB, Siemens Healthineers, The Hyve BV, Amires sro |
-| Fechas | 2021-01 – 2025-09 |
-| Financiador | Comisión Europea, Horizon 2020 (RIA, DT-TDS-04-2020) |
-| Identificador | 101016851 |
-| Presupuesto documentado | EUR 8,236,378.75 de costo total y contribución de la UE para todo el consorcio; contribución neta de la UE a Radboudumc EUR 1,581,250.00 (CORDIS) |
-| Objetivos | Integrar genómica, radiómica y patómica mediante IA explicable en dos etapas para el pronóstico del PDAC y las decisiones terapéuticas. |
-| Metodología | Biomarcadores de IA en dos etapas. |
-| Datos | Once repositorios europeos con casi 6,000 pacientes (CORDIS). |
-| Resultados | Modelo pronóstico multimodal de TC + variables clínicas (Schuurmans et al.). |
-| Publicaciones derivadas | [@schuurmans2025endtoend]; [@bosma2023semisupervised] |
-| Software | https://github.com/meganschuurmans/mosp |
-| Impacto científico | Financió trabajos relacionados con PANORAMA y el modelo pronóstico. |
-| Impacto clínico documentado | Ninguno documentado. |
-| Enlace | https://cordis.europa.eu/project/id/101016851 |
-
-</div>
-</details>
-
-<details><summary>An AI Platform integrating imaging data and models, supporting precision care through prostate cancer&#x27;s continuum (ProCAncer-I) · finished</summary>
-<div class="details-body">
-
-| | |
-|---|---|
-| IP | Radboudumc participant (DIAG Huisman group lists ProCAncer-I as current project) |
-| Coordinación | IDRYMA TECHNOLOGIAS KAI EREVNAS (Greece) |
-| Participantes | 20 participantes (CORDIS) |
-| Fechas | 2020-10 – 2025-03 |
-| Financiador | Comisión Europea, Horizon 2020 (RIA) |
-| Identificador | 952159 |
-| Presupuesto documentado | EUR 9,997,870.00 de costo total y contribución de la UE para todo el consorcio (parte de Radboudumc no extraída) |
-| Objetivos | Infraestructura europea de imagen segura en la nube y modelos de IA para el cáncer de próstata. |
-| Metodología | Plataforma federada de imagen y modelos de IA. |
-| Datos | Pendiente de verificación |
-| Resultados | Financiación reconocida en PI-CAI y RG-SSL. |
-| Publicaciones derivadas | [@saha2024artificial]; [@bosma2023semisupervised] |
-| Software | No reportado |
-| Impacto científico | Pendiente de verificación |
-| Impacto clínico documentado | Ninguno documentado. |
-| Enlace | https://cordis.europa.eu/project/id/952159 |
-
-</div>
-</details>
-
-<details><summary>PROstate cancer Multimodal Explainable Transferable Holistic Expert for Universal Stratification (PROMETHEUS) · active</summary>
-<div class="details-body">
-
-| | |
-|---|---|
-| IP | Pendiente de verificación |
-| Coordinación | Deutsches Krebsforschungszentrum Heidelberg (DKFZ) |
-| Participantes | Heidelberg University, Erasmus MC, Umea University, Karolinska Institutet, Stichting Radboud UMC, PNO Innovation GmbH |
-| Fechas | 2026-10 – 2030-09 |
-| Financiador | European Innovation Council (HORIZON-EIC) |
-| Identificador | 101306686 |
-| Presupuesto documentado | EUR 3,975,618.68 de contribución de la UE para todo el consorcio; Radboudumc EUR 491,843.75 (CORDIS) |
-| Objetivos | IA de próstata multimodal y agéntica que integra RM, patología, trayectorias de PSA e historias clínicas. |
-| Metodología | IA multimodal y agéntica. |
-| Datos | Cohorte internacional de RM de próstata de DIAG (más de 22,000 casos). |
-| Resultados | No aplica (inicia en 2026-10). |
-| Publicaciones derivadas | No reportado |
-| Software | No reportado |
-| Impacto científico | Pendiente de verificación |
-| Impacto clínico documentado | Ninguno documentado. |
-| Enlace | https://cordis.europa.eu/project/id/101306686 |
-
-</div>
-</details>
-
-## Bases de datos
-
-| Nombre | Papel | Acceso | Licencia | Evidencia |
-|---|---|---|---|---|
-| [PI-CAI dataset (10,207 prostate MRI examinations; 1,500 public annotated)](https://pi-cai.grand-challenge.org/) | created | Subconjunto de 1,500 casos público; las vías de acceso al conjunto completo se describen en el sitio | Pendiente de verificación | [@saha2024artificial] |
-| [PANDA challenge dataset (10,616 prostate biopsy WSIs)](https://panda.grand-challenge.org/) | created | Público para investigación no comercial (según el artículo) | Uso en investigación no comercial (según el artículo); licencia exacta: Pendiente de verificación | [@bulten2022artificial]; [@uysal2026patientlevel] |
-| [PANORAMA CT dataset (2,238 training cases; >1,000 tuning/testing)](https://panorama.grand-challenge.org/) | created | Pendiente de verificación | Pendiente de verificación | [@alves2026artificial] |
-| [Radboudumc prostate biparametric MRI development set (7,756 examinations) and Ziekenhuisgroep Twente test set (300)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10546362/) | used | No se declara como público | Information no disponible públicamente | [@bosma2023semisupervised]; [@fransen2025simulating] |
-| [PDAC CT cohorts (Radboudumc, UMCG, CNIO; 862 patients)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12634761/) | used | No se declara como público | Información no disponible públicamente | [@schuurmans2025endtoend] |
-| [Radboudumc consecutive 2022 prostate biopsy test cohort (106 patients; 803 cores)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13833659/) | created | Previa solicitud razonable al autor de correspondencia | Información no disponible públicamente | [@uysal2026patientlevel] |
-
-## Programas doctorales y vinculación
-
-<details><summary>PhD at DIAG (project-based, salaried), embedded in Radboudumc Graduate School or Donders Graduate School</summary>
-<div class="details-body">
-
-| | |
-|---|---|
-| Duración | Normalmente cuatro años (algunos proyectos de tres años); aviso en AcademicTransfer: 36 horas/semana |
-| Modalidad | Empleo como candidato a doctorado en un proyecto predefinido y ya financiado; más de 80% del tiempo para investigación, cerca de 10% para servicio al grupo y menos de 10% para cursos |
-| Admisión | Postular a una vacante publicada (carta de motivación, CV, tesis de maestría o muestra de trabajo, dos referencias); DIAG señala que escribir por correo para «postular a inscribirse» no tiene sentido, pero los CV de candidatos sólidos son bienvenidos. |
-| Requisitos académicos | Maestría (o equivalente) en IA, medicina, ciencias de la computación o de datos, ingeniería biomédica, medicina técnica o áreas afines; sólido manejo de Python/PyTorch (convocatoria de PROMETHEUS). Tesis: mínimo tres artículos de revista como primer autor, dos de ellos aceptados antes de presentarla al comité de manuscritos (página de DIAG). |
-| IELTS | Pendiente de verificación |
-| TOEFL iBT | Pendiente de verificación |
-| Exenciones | Pendiente de verificación |
-| Matrícula internacional | No aplica: los candidatos a doctorado son empleados asalariados (no se indica matrícula). Cifras de salario mensual bruto de 2025 según DIAG: EUR 3,017 (año 1), 3,493, 3,655, 3,824; convocatoria PROMETHEUS (AcademicTransfer, 2026): EUR 3,217-5,867 por mes, +3.5% desde el 1 de julio de 2026 y +3.5% desde el 1 de mayo de 2027. |
-| Fechas | Según cada vacante; doctorado PROMETHEUS: la página de DIAG indica 1 de octubre de 2026, AcademicTransfer indica 30 de septiembre de 2026 (cerrada). |
-| Contacto previo con supervisor | recomendado (DIAG: enviar el CV a un miembro del personal; postular a vacantes específicas) |
-| Propuesta de investigación | Sin propuesta de investigación propia; el proyecto está predefinido (página de DIAG). |
-| Documentos | Carta de motivación, CV, Tesis de maestría, publicaciones o muestra de trabajo, Datos de contacto de dos referencias |
-| Aplicación | https://www.diagnijmegen.nl/vacancies/ |
-| Verificado | 2026-12-18 |
-
-</div>
-</details>
-
-**Plazas financiadas recientes**
-
-| | | | |
-|---|---|---|---|
-| [PhD Position on Multimodal and Agentic AI Systems for Precision Prostate Cancer Care (PROMETHEUS)](https://www.diagnijmegen.nl/vacancies/prometheus/) | European Innovation Council (HORIZON-EIC 101306686) | 1 de octubre de 2026 (DIAG) / 30 de septiembre de 2026 (AcademicTransfer) | closed |
-| [PhD Position: AI-Based Opportunistic Screening of Pancreatic Cancer Using CT Scans](https://www.diagnijmegen.nl/vacancies/ai-based-opportunistic-screening-of-pancreatic-cancer-using-ct-scans/) | No indicado en la página | No indicado en la página (marcada como ocupada) | closed |
-| [PhD position on Multi-modal AI for detection and segmentation of metastatic cancer](https://www.diagnijmegen.nl/vacancies/oncofuture1/) | No indicado en la página | No indicado en la página (marcada como ocupada) | closed |
-| [Postdoctoral researcher position on AI for Thoracic Imaging and Precision Medicine in Radiology (postdoc, not PhD)](https://www.diagnijmegen.nl/vacancies/postdoc_pmr/) | No indicado | No indicado | open |
-
-## Revisión crítica del atlas
-
-*Revisión crítica de Claude (Opus), sin segundo evaluador humano · 2026-12-19.* Se verificaron la unidad de análisis, la partición, el tipo de incertidumbre y el papel de autoría en cada ficha.
+*Revisión crítica del atlas · Revisión crítica de Claude (Opus), sin segundo evaluador humano · 2026-12-19.*
 
 - PI-CAI: la IA superó a 62 radiólogos en el estudio con lectores de 400 casos (AUROC 0.91 frente a 0.86). Frente a las lecturas multidisciplinarias de rutina, la no inferioridad se reportó como no confirmada aunque el límite inferior (-0.04) quedó dentro del margen de -0.05, porque el protocolo exigía además una estimación puntual positiva. El atlas reporta la conclusión de los autores y este matiz, sin reinterpretarla.
 - PANORAMA se analiza solo a partir del resumen; su prevalencia de PDAC del 32 % es muy superior a la de un contexto de tamización, por lo que el AUROC no se traduce en valor predictivo positivo.
@@ -911,7 +841,9 @@ Cada ficha distingue lo que afirman los autores de la valoración crítica del a
 - La simulación de carga de trabajo (Fransen) elige umbrales con los mismos datos de evaluación (riesgo de optimismo).
 - El artículo de Gleason por paciente no reporta intervalos de confianza; la clasificación entre estrategias no tiene respaldo estadístico.
 
-## Brechas identificadas
+**Innovación y transferencia.** Bram van Ginneken fundó Thirona (2014, software de análisis de imágenes de TC pulmonar) y Plain Medical (2024, IA para reducir la carga de trabajo de los radiólogos) y posee acciones de Thirona (declaración de intereses de PI-CAI); Geert Litjens declara participación accionaria en Aiosyn BV (conflictos de intereses de Uysal et al. 2026); el software de DIAG para tuberculosis CAD4TB se cita en el perfil de van Ginneken como la IA autónoma más utilizada para la interpretación de imágenes médicas.
+
+## 10. Preguntas de investigación abiertas {#s-open}
 
 - **No hay evaluación clínica prospectiva de los sistemas de IA de PI-CAI ni de PANORAMA; los autores piden validación prospectiva.** Las ventajas retrospectivas en el AUROC pueden no traducirse en desenlaces para los pacientes ni en mejoras del flujo de trabajo. [@saha2024artificial]; [@alves2026artificial]
 - **Discriminación pronóstica débil y dicotomización binaria de la supervivencia censurada en PDAC.** Oportunidad estadística para aplicar métodos de supervivencia adecuados y calibración. [@schuurmans2025endtoend]
@@ -919,10 +851,10 @@ Cada ficha distingue lo que afirman los autores de la valoración crítica del a
 - **La IA de patología a nivel de paciente carece de intervalos de confianza y de cohortes más grandes.** Las diferencias entre estrategias de agregación no pueden clasificarse estadísticamente. [@uysal2026patientlevel]
 - **No se documentó la evidencia de texto completo sobre TC pulmonar, mama y BCC; PANORAMA y BCC se leyeron solo a nivel de resumen.** Panorama incompleto de la amplitud del grupo. [@alves2026artificial]; [@geijs2024detection]
 
-## Propuesta doctoral original
+## 11. Posibles temas de doctorado {#s-topics}
 
 ::: {.atlas-note}
-Idea editorial derivada de las brechas documentadas. No es un proyecto acordado con el grupo ni implica contacto previo, disponibilidad de supervisión, financiación o acceso a datos.
+Ideas editoriales derivadas de las brechas documentadas. No son proyectos acordados con el grupo ni implican contacto previo, disponibilidad de supervisión, financiación o acceso a datos.
 :::
 
 **Título provisional:** Predicción conformal y recalibración jerárquica para la priorización de RM de próstata entre centros y escáneres.
@@ -934,57 +866,115 @@ Idea editorial derivada de las brechas documentadas. No es un proyecto acordado 
 - **Validación:** validación cruzada dejando un centro fuera e intervalos bootstrap por paciente.
 - **Aporte esperado:** reglas de priorización con garantías de cobertura que puedan auditarse antes de un estudio prospectivo.
 
-## Oportunidades de colaboración internacional
+## 12. Programas de doctorado {#s-programmes}
 
-Rutas documentadas, sin acuerdo previo: los retos abiertos de DIAG (grand-challenge.org) permiten contribuir con métodos evaluados de forma independiente; las plazas doctorales de DIAG son puestos remunerados ligados a proyectos financiados y se publican como vacantes; los consorcios europeos en los que participa (por ejemplo PROMETHEUS, ProCAncer-I y PANCAIM) indican su red de colaboración. Ninguna de estas rutas está formalizada para el autor.
-
-## Fuentes consultadas
-
-<details><summary>Fuentes consultadas (28)</summary>
+<details><summary>PhD at DIAG (project-based, salaried), embedded in Radboudumc Graduate School or Donders Graduate School</summary>
 <div class="details-body">
 
-- <https://www.diagnijmegen.nl/people/> — Lista de profesores de DIAG (profesores titulares, asociados y asistentes) (2026-12-18)
-- <https://www.diagnijmegen.nl/people/henkjan-huisman/> — Perfil de Huisman: cargo, formación, proyectos, correo, supervisor de 8 doctorados (2026-12-18)
-- <https://www.diagnijmegen.nl/people/geert-litjens/> — Perfil de Litjens (2026-12-18)
-- <https://www.diagnijmegen.nl/people/jeroen-van-der-laak/> — Perfil de van der Laak (2026-12-18)
-- <https://www.diagnijmegen.nl/people/bram-van-ginneken/> — Perfil de van Ginneken (DIAG fundado en 2010, ORCID) (2026-12-18)
-- <https://www.diagnijmegen.nl/doing-a-phd-at-diag> — Cómo se contrata a los candidatos a doctorado en DIAG, salario, reglas de la tesis (2026-12-18)
-- <https://www.diagnijmegen.nl/vacancies/> — Vacantes abiertas y cerradas (2026-12-18)
-- <https://www.diagnijmegen.nl/vacancies/prometheus/> — Vacante de doctorado PROMETHEUS (2026-12-18)
-- <https://www.diagnijmegen.nl/vacancies/ai-based-opportunistic-screening-of-pancreatic-cancer-using-ct-scans/> — Vacante de doctorado sobre tamización pancreática oportunista (2026-12-18)
-- <https://www.academictransfer.com/en/jobs/363733/phd-candidate-multimodal-and-agentic-ai-for-precision-prostate-cancer-care> — Condiciones y fecha de cierre de la convocatoria de doctorado PROMETHEUS (2026-12-18)
-- <https://cordis.europa.eu/project/id/101016851> — Registro CORDIS de PANCAIM (2026-12-18)
-- <https://cordis.europa.eu/project/id/952159> — Registro CORDIS de ProCAncer-I (2026-12-18)
-- <https://cordis.europa.eu/project/id/101306686> — Registro CORDIS de PROMETHEUS (2026-12-18)
-- <https://cordis.europa.eu/project/id/945358> — Registro CORDIS de BIGPICTURE (coordinador Radboudumc; total EUR 71,681,907; UE EUR 32,319,825) (2026-12-18)
-- <https://www.ru.nl/en/about-us/organisation/facts-and-figures/performance-indicators/international-rankings> — Tabla de rankings de Radboud University (2026-12-18)
-- <https://www.shanghairanking.com/institution/radboud-university-nijmegen> — ARWU 2026 y GRAS 2026 (2026-12-18)
-- <https://www.ru.nl/en/about-us/history-and-identity/history-of-radboud-university> — Fundación de la universidad en 1923 (2026-12-18)
-- <https://www.radboudumc.nl/en/about-radboudumc> — Datos de Radboudumc 2025 (2026-12-18)
-- <https://www.radboudumc.nl/en/research/graduate-school> — Radboudumc Graduate School (2026-12-18)
-- <https://api.github.com/orgs/DIAGNijmegen> — Metadatos de la organización de GitHub (2026-12-18)
-- <https://pmc.ncbi.nlm.nih.gov/articles/PMC11587881/> — Texto completo de PI-CAI (manuscrito del autor) (2026-12-18)
-- <https://pmc.ncbi.nlm.nih.gov/articles/PMC10546362/> — Texto completo de RG-SSL de Bosma (2026-12-18)
-- <https://pmc.ncbi.nlm.nih.gov/articles/PMC12634761/> — Texto completo de pronóstico de PDAC de Schuurmans (2026-12-18)
-- <https://pmc.ncbi.nlm.nih.gov/articles/PMC12634809/> — Texto completo de simulación de carga de trabajo de Fransen (2026-12-18)
-- <https://pmc.ncbi.nlm.nih.gov/articles/PMC13833659/> — Texto completo de Gleason a nivel de paciente de Uysal (2026-12-18)
-- <https://pmc.ncbi.nlm.nih.gov/articles/PMC8799467/> — Texto completo de PANDA (2026-12-18)
-- <https://pubmed.ncbi.nlm.nih.gov/41275871/> — Resumen y afiliaciones de PANORAMA (2026-12-18)
-- <https://www.topuniversities.com/institution/radboud-university-nijmegen> — Página de QS (HTTP 403, rankings por disciplina no verificados) (2026-12-18)
+::: {.table-wrap}
+| | |
+|---|---|
+| Duración | Normalmente cuatro años (algunos proyectos de tres años); aviso en AcademicTransfer: 36 horas/semana |
+| Modalidad | Empleo como candidato a doctorado en un proyecto predefinido y ya financiado; más de 80% del tiempo para investigación, cerca de 10% para servicio al grupo y menos de 10% para cursos |
+| Admisión | Postular a una vacante publicada (carta de motivación, CV, tesis de maestría o muestra de trabajo, dos referencias); DIAG señala que escribir por correo para «postular a inscribirse» no tiene sentido, pero los CV de candidatos sólidos son bienvenidos. |
+| Matrícula internacional | No aplica: los candidatos a doctorado son empleados asalariados (no se indica matrícula). Cifras de salario mensual bruto de 2025 según DIAG: EUR 3,017 (año 1), 3,493, 3,655, 3,824; convocatoria PROMETHEUS (AcademicTransfer, 2026): EUR 3,217-5,867 por mes, +3.5% desde el 1 de julio de 2026 y +3.5% desde el 1 de mayo de 2027. |
+| Fechas | Según cada vacante; doctorado PROMETHEUS: la página de DIAG indica 1 de octubre de 2026, AcademicTransfer indica 30 de septiembre de 2026 (cerrada). |
+| Contacto previo con supervisor | recomendado (DIAG: enviar el CV a un miembro del personal; postular a vacantes específicas) |
+| Propuesta de investigación | Sin propuesta de investigación propia; el proyecto está predefinido (página de DIAG). |
+| Verificado | 2026-12-18 |
+:::
 
 </div>
 </details>
 
-## Referencias
+## 13. Becas y financiación disponibles {#s-scholarships}
+
+Programas de financiación aplicables al grupo, su universidad o su país. Verifique siempre la convocatoria vigente en el enlace oficial.
+
+::: {.table-wrap}
+| Oportunidad | Tipo | Estipendio o salario anual | ¿Elegible desde Colombia? | Cierre | Estado |
+|---|---|---|---|---|---|
+| [Becas doctorales INPhINIT — Convocatoria Incoming 2027](https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-incoming-call) | Contrato laboral (salario) | 35.800 EUR (2027 call ('labour amount')) | yes | 2027-01-12 14:00 Peninsular Spain | <span class="opp-status opp-status--OPEN">Abierta</span> |
+| [Helmholtz Information & Data Science School for Health (HIDSS4Health)](https://www.hidss4health.de/application) | Contrato laboral (salario) | 55.000 EUR (bruto · 2026 ('more than 55,000 €' gross per year; >35,000 € net)) | conditional | Pendiente de verificación | <span class="opp-status opp-status--UPCOMING_CONFIRMED">Próxima — confirmada</span> |
+| [EMBL International PhD Programme](https://www.embl.org/about/info/embl-international-phd-programme/application/) | Contrato laboral (salario) | Pendiente de verificación | yes | Pendiente de verificación | <span class="opp-status opp-status--UPCOMING_CONFIRMED">Próxima — confirmada</span> |
+| [DKFZ International PhD Program](https://www.dkfz.de/phd) | Contrato laboral (salario) | Pendiente de verificación | Pendiente de verificación | 2026/27 Winter Selection closed; next deadline not announced | <span class="opp-status opp-status--RECURRING_NOT_CONFIRMED">Recurrente — próxima convocatoria sin confirmar</span> |
+| [ELLIS PhD Program — convocatoria para el ingreso 2027](https://ellis.eu/news/ellis-phd-program-call-for-applications-2026) | Mixta | Pendiente de verificación | Pendiente de verificación | 2026-10-31 23:59 AoE | <span class="opp-status opp-status--CLOSED">Cerrada</span> |
+| [DFG Research Training Group KEMAI (Ulm) — Knowledge Infusion and Extraction for Explainable Medical AI](https://kemai.uni-ulm.de) | Contrato laboral (salario) | Pendiente de verificación | Pendiente de verificación | Second cohort (start Jan 2027) filled; associated-PhD route still open | <span class="opp-status opp-status--CLOSED">Cerrada</span> |
+| [Research Grants – Doctoral Programmes in Germany (inicio de financiación en oct. de 2027)](https://www.daad.de/en/the-daad/what-we-do/research-grants-doctoral-programmes-in-germany/) | Beca | Pendiente de verificación | yes | 2026-09-03 (call for funding from Oct 2027; per Univ. Münster) | <span class="opp-status opp-status--CLOSED">Cerrada</span> |
+| [HER-CARE — Hereditary and Early-onset breast cancer (red doctoral MSCA, 15 DC; eje de imágenes + IA)](https://cordis.europa.eu/project/id/101227105) | Contrato laboral (salario) | Pendiente de verificación | conditional | Late April 2026 (aggregator; posts closed) | <span class="opp-status opp-status--CLOSED">Cerrada</span> |
+| [FCT PhD Studentships Call 2026 — línea general](https://www.fct.pt/en/concursos/concurso-bolsas-de-doutoramento-2026-linha-de-candidatura-geral) | Beca | Pendiente de verificación | yes | 2026-03-31 17:00 Lisbon | <span class="opp-status opp-status--CLOSED">Cerrada</span> |
+| [Ayudas FPU 2026 (Formación de Profesorado Universitario)](https://www.ciencia.gob.es/en/Convocatorias/2026/FPU2025.html) | Contrato laboral (salario) | 31.924 EUR (2025 call (per Univ. Zaragoza doc; 2026 amount not confirmed)) | Pendiente de verificación | 2026-11-20 14:00 (Univ. Alicante) vs 2026-11-12 (UAM) — conflict | <span class="opp-status opp-status--CLOSED">Cerrada</span> |
+| [Swiss Government Excellence Scholarships 2027–2028 — PhD / Research Scholars (doctorado / investigadores)](https://www.sbfi.admin.ch/scholarships_en) | Beca | Pendiente de verificación | yes | 2026-11-30 (Colombia, per COLFUTURO) | <span class="opp-status opp-status--CLOSED">Cerrada</span> |
+| [TTRAIL — Transferable Trustworthy Radiotherapy with Artificial Intelligence (red doctoral MSCA, 15 candidaturas doctorales)](https://cordis.europa.eu/project/id/101312626) | Contrato laboral (salario) | Pendiente de verificación | conditional | Pendiente de verificación | <span class="opp-status opp-status--ELIGIBILITY_TO_CONFIRM">Elegibilidad por confirmar</span> |
+| [Cooperación DAAD–COLFUTURO (graduados colombianos; estudios de maestría y doctorado en Alemania)](https://www.colfuturo.org) | Crédito-beca | Pendiente de verificación | yes | Pendiente de verificación (COLFUTURO 2027 call expected Jan–Mar 2027 per Portafolio; unconfirmed) | <span class="opp-status opp-status--ELIGIBILITY_TO_CONFIRM">Elegibilidad por confirmar</span> |
+| [FutureMIND — Training Europe's Future Leaders in AI-driven Neuro-Oncology Diagnostics and Discovery (red doctoral MSCA, 14 DC)](https://cordis.europa.eu/project/id/101312148) | Contrato laboral (salario) | Pendiente de verificación | conditional | Pendiente de verificación | <span class="opp-status opp-status--ELIGIBILITY_TO_CONFIRM">Elegibilidad por confirmar</span> |
+| [Becas doctorales INPhINIT — Convocatoria Retaining 2027](https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-retaining-call) | Contrato laboral (salario) | 35.800 EUR (2027 call ('labour amount')) | Pendiente de verificación | 2027-03-02 14:00 Peninsular Spain | <span class="opp-status opp-status--ELIGIBILITY_TO_CONFIRM">Elegibilidad por confirmar</span> |
+:::
+
+[Directorio completo de oportunidades](../temas/plazas-doctorales.qmd)
+
+## 14. Plazas doctorales financiadas {#s-vacancies}
+
+::: {.table-wrap}
+| Oportunidad | Tipo | Estipendio o salario anual | ¿Elegible desde Colombia? | Cierre | Estado |
+|---|---|---|---|---|---|
+| [Candidatura doctoral '¿Deepfakes' en radiología? Datos de imagen sintéticos para la regulación de la IA médica](https://www.academictransfer.com/nl/jobs/364393/phd-candidate-deepfakes-in-radiology-synthetic-imaging-data-for-medical-ai-regulation) | Contrato laboral (salario) | Pendiente de verificación | conditional | 2026-10-21 | <span class="opp-status opp-status--CLOSED">Cerrada</span> |
+| [Candidatura doctoral 'Multimodal and Agentic AI for Precision Prostate Cancer Care'](https://www.academictransfer.com/en/jobs/363733/phd-candidate-multimodal-and-agentic-ai-for-precision-prostate-cancer-care) | Contrato laboral (salario) | Pendiente de verificación | conditional | 2026-09-30 | <span class="opp-status opp-status--CLOSED">Cerrada</span> |
+:::
+
+## 15. Oportunidades internacionales y movilidad {#s-international}
+
+Rutas documentadas, sin acuerdo previo: los retos abiertos de DIAG (grand-challenge.org) permiten contribuir con métodos evaluados de forma independiente; las plazas doctorales de DIAG son puestos remunerados ligados a proyectos financiados y se publican como vacantes; los consorcios europeos en los que participa (por ejemplo PROMETHEUS, ProCAncer-I y PANCAIM) indican su red de colaboración. Ninguna de estas rutas está formalizada para el autor.
+
+Opciones de movilidad (ruta B: estancia, codirección o cotutela sin dejar el doctorado actual):
+
+::: {.table-wrap}
+| Oportunidad | Tipo | Estipendio o salario anual | ¿Elegible desde Colombia? | Cierre | Estado |
+|---|---|---|---|---|---|
+| [FCT PhD Studentships Call 2026 — línea general](https://www.fct.pt/en/concursos/concurso-bolsas-de-doutoramento-2026-linha-de-candidatura-geral) | Beca | Pendiente de verificación | yes | 2026-03-31 17:00 Lisbon | <span class="opp-status opp-status--CLOSED">Cerrada</span> |
+| [Swiss Government Excellence Scholarships 2027–2028 — PhD / Research Scholars (doctorado / investigadores)](https://www.sbfi.admin.ch/scholarships_en) | Beca | Pendiente de verificación | yes | 2026-11-30 (Colombia, per COLFUTURO) | <span class="opp-status opp-status--CLOSED">Cerrada</span> |
+| [France Excellence Eiffel Scholarship Programme — nivel doctoral (2027/28)](https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence) | Beca | Pendiente de verificación | conditional | 2027-01-06 (institutions' submission to Campus France; internal university deadlines earlier, e.g. Paris-Saclay Nov 2026) | <span class="opp-status opp-status--ELIGIBILITY_TO_CONFIRM">Elegibilidad por confirmar</span> |
+| [DAAD Bi-nationally Supervised Doctoral Degrees / Cotutelle (sándwich o título conjunto)](https://www.daad.de/en/the-daad/what-we-do/) | Beca | Pendiente de verificación | yes | 2025-09-03 (2025 call); 2026 call for Brazil closed 2026-09-03; Colombia 2026/27 call not confirmed | <span class="opp-status opp-status--ELIGIBILITY_TO_CONFIRM">Elegibilidad por confirmar</span> |
+| [DAAD Research Grants — estancias cortas de investigación en Alemania (doctorado)](https://www.daad.de/en/the-daad/what-we-do/) | Beca | Pendiente de verificación | yes | 2026-03-11 (stays from Sept 2026, 2025/26 call per UIS); next rounds not announced | <span class="opp-status opp-status--ELIGIBILITY_TO_CONFIRM">Elegibilidad por confirmar</span> |
+:::
+
+## 16. Requisitos de admisión e inglés {#s-admission}
+
+::: {.table-wrap}
+| Programa | IELTS | TOEFL | Requisitos académicos | Documentos |
+|---|---|---|---|---|
+| PhD at DIAG (project-based, salaried), embedded in Radboudumc Graduate School or Donders Graduate School | Pendiente de verificación | Pendiente de verificación | Maestría (o equivalente) en IA, medicina, ciencias de la computación o de datos, ingeniería biomédica, medicina técnica o áreas afines; sólido manejo de Python/PyTorch (convocatoria de PROMETHEUS). Tesis: mínimo tres artículos de revista como primer autor, dos de ellos aceptados antes de presentarla al comité de manuscritos (página de DIAG). | Carta de motivación, CV, Tesis de maestría, publicaciones o muestra de trabajo, Datos de contacto de dos referencias |
+:::
+
+## 17. Enlaces oficiales de postulación y contacto {#s-links}
+
+- página de contacto del grupo: <https://www.diagnijmegen.nl/contact/>
+- vacantes: <https://www.diagnijmegen.nl/vacancies/>
+- Sitio oficial: <https://www.diagnijmegen.nl/people/>
+- Sitio oficial: <https://www.diagnijmegen.nl/>
+
+*El atlas no publica direcciones de correo; use los canales oficiales.*
+
+## 18. Referencias científicas {#s-refs}
 
 ::: {#refs}
 :::
 
 
-## Criterios de la matriz
+<details><summary>Apéndice: datos de selección del atlas</summary>
+<div class="details-body">
 
+La puntuación es una priorización editorial para ordenar el trabajo del atlas, no una clasificación de calidad.
 
-::: {.table-wrap}
+| | |
+|---|---|
+| Puntuación | 97.9 (Cota inferior: 93.0; cobertura 0.95) |
+| Posición en la región | 1 |
+| Estabilidad (top 10) | 100 % / 100 % |
+| Indicador PubMed 2019–2026 | 75 |
+| Identificadores verificados | 15 / 8 |
+| Artículos válidos para la regla de 5 | 8 |
+
 | Criterio | Peso | Valor (0–5) |
 |---|---|---|
 | C1. Investigación en imágenes diagnósticas oncológicas | 25 % | 5 |
@@ -995,10 +985,6 @@ Rutas documentadas, sin acuerdo previo: los retos abiertos de DIAG (grand-challe
 | C6. Investigación clínica y traslacional | 10 % | 4 |
 | C7. Financiación doctoral | 5 % | No verificado |
 | C8. Colaboración internacional | 5 % | 5 |
-:::
-
-<details><summary>Advertencias del cribado</summary>
-<div class="details-body">
 
 - Large group with several semi-independent PIs; counted once as DIAG
 - PI-CAI/PANORAMA last author is a consortium name; first author is DIAG member

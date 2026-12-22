@@ -1,0 +1,3448 @@
+{
+ "batch": "profiles-europe-uk",
+ "collected": "2026-12-22",
+ "profiles": [
+  {
+   "university": {
+    "official_name": "Heidelberg University (Ruprecht-Karls-Universität Heidelberg), Faculty of Medicine, and TU Dresden (Dresden University of Technology) — dual affiliation since 1 October 2026",
+    "country": "Germany",
+    "city": "Heidelberg / Dresden",
+    "founded": "Heidelberg University: 1386; TU Dresden: Pendiente de verificación",
+    "type": "Public research universities; Heidelberg University Hospital (university medical centre)",
+    "history": "Until 2026 the Kather Lab was based at TU Dresden (Chair of Clinical Artificial Intelligence since 2022) and the University Hospital Carl Gustav Carus Dresden, within the Else Kröner Fresenius Center (EKFZ) for Digital Health. Per the group's own site, since 1 October 2026 Jakob N. Kather holds the Hopp Foundation Professorship for Artificial Intelligence in Medicine at the Faculty of Medicine of Heidelberg University and is founding director of the Institute for Medical AI (IMAI) at Heidelberg University Hospital, while remaining affiliated with TU Dresden; the team now spans Heidelberg and Dresden. Heidelberg University, founded in 1386, is described by Wikipedia as Germany's oldest university.",
+    "url": "https://imai-heidelberg.de/"
+   },
+   "faculty_department": "Faculty of Medicine, Heidelberg University / Heidelberg University Hospital (Institute for Medical AI, IMAI); also Medical Oncology at Heidelberg University Hospital and NCT Heidelberg; continuing affiliation TU Dresden (EKFZ for Digital Health)",
+   "research_institute": "Institute for Medical AI (IMAI), Heidelberg University Hospital; Else Kröner Fresenius Center for Digital Health (EKFZ), TU Dresden",
+   "group": {
+    "official_name": "Kather Lab — Clinical Artificial Intelligence",
+    "established": "Chair of Clinical AI at TU Dresden since 2022; IMAI Heidelberg from 2026",
+    "history": "The lab was built at TU Dresden after Kather took the Chair of Clinical Artificial Intelligence in 2022 (group site, 'Selected Roles'). Earlier work (e.g. microsatellite-instability prediction from histology, Nature Medicine 2019) is listed among the group's key publications. In 2026 the group's site announces that the team spans Heidelberg and Dresden, with Kather as founding director of IMAI from 1 October 2026; the Dresden site is led scientifically by Dr. Zunamys I. Carrero and a Heidelberg office exists. The exact date the Dresden group's organisational unit was created is Pendiente de verificación.",
+    "url": "https://kather.ai/",
+    "distinctive": "Pioneering work on AI-based biomarkers from routine histology (and radiology) for precision oncology, transformer/foundation-model pipelines, swarm learning (decentralised privacy-preserving training) and autonomous LLM-based agents for oncology decision support. Strongly multimodal (pathology, radiology, text, genomics). Diagnostic-imaging content is substantial but pathology-weighted."
+   },
+   "associated_hospitals": [
+    "Heidelberg University Hospital (IMAI; Medical Oncology)",
+    "NCT Heidelberg (National Center for Tumor Diseases)",
+    "University Hospital Carl Gustav Carus Dresden (Dresden site; per TU Dresden news page cited in groups.json)"
+   ],
+   "imaging_infrastructure": [
+    "Pendiente de verificación (no scanner or compute-cluster specification found on kather.ai or imai-heidelberg.de; the group states most code is open source on GitHub: https://github.com/KatherLab)"
+   ],
+   "facilities": [
+    "IMAI Innovation & Implementation Center (clinical AI infrastructure, prospective evaluation of prototypes) — https://imai-heidelberg.de/",
+    "EKFZ for Digital Health Regulatory Affairs Office and innovation projects — https://digitalhealth.tu-dresden.de/"
+   ],
+   "international_collaborations": [
+    "EU Horizon projects ODELIA and GENIAL (listed under major funding) — https://kather.ai/",
+    "ESMO (founding Editor-in-Chief of ESMO Artificial Intelligence; ESMO EBAI and ELCAP guidance) — https://kather.ai/",
+    "BCRF 'BELLADONNA'; German consortia DECADE, DECIPHER-M, DEEP-HCC, TRANSFORM LIVER — https://kather.ai/"
+   ],
+   "main_research_areas": [
+    "Computational pathology and AI biomarkers",
+    "Agents and foundation models",
+    "LLMs for clinical text",
+    "Swarm/federated learning and privacy",
+    "Multimodal oncology AI incl. radiology"
+   ],
+   "current_priorities": [
+    "Autonomous medical AI agents (Nature 2026)",
+    "Safety/security of LLMs in healthcare (Nature 2026)",
+    "Foundation-model biomarker pipelines",
+    "Clinical implementation via IMAI"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "Dresden International Graduate School for Biomedicine and Bioengineering (DIGS-BB / DIGS-ILS), TU Dresden",
+     "url": "https://www.digs-bb.de/",
+     "language": "English",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Home page states 'PhD Winter Selection 2027 call is closed' (page read 2026-12-22); further cycles Pendiente de verificación"
+    },
+    {
+     "name": "Heidelberg Biosciences International Graduate School (HBIGS) — listed as Heidelberg option; applicability to IMAI/Faculty of Medicine candidates Pendiente de verificación",
+     "url": "https://www.hbigs.uni-heidelberg.de/",
+     "language": "Pendiente de verificación",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Pendiente de verificación"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "group contact page",
+     "url": "https://kather.ai/#contact"
+    },
+    {
+     "type": "institute page",
+     "url": "https://imai-heidelberg.de/"
+    },
+    {
+     "type": "graduate school",
+     "url": "https://www.digs-bb.de/"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Jakob Nikolas Kather",
+     "position": "Hopp Foundation Professor of Artificial Intelligence in Medicine, Heidelberg University; Founding Director, IMAI (since 1 Oct 2026); continuing affiliation TU Dresden (Professor of Clinical AI since 2022)",
+     "profile_url": "https://kather.ai/jakob-kather/",
+     "orcid": "0000-0002-3730-5348",
+     "google_scholar": "https://scholar.google.com/citations?user=w6-uFdEAAAAJ",
+     "research_interests": [
+      "AI biomarkers from histology",
+      "foundation models",
+      "autonomous agents",
+      "swarm learning",
+      "LLMs in oncology"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1038/s41586-026-10675-5",
+       "year": 2026,
+       "title": "Towards autonomous medical artificial intelligence agents",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1038/s43018-025-00991-6",
+       "year": 2025,
+       "title": "Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1016/j.annonc.2025.09.001",
+       "year": 2025,
+       "title": "ESMO guidance on the use of Large Language Models in Clinical Practice (ELCAP)",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "ERC Starting Grant NADIR — ERC — https://kather.ai/jakob-kather/",
+      "ODELIA and GENIAL — EU Horizon — https://kather.ai/",
+      "DECADE — German Cancer Aid — https://kather.ai/",
+      "DECIPHER-M, DEEP-HCC, TRANSFORM LIVER — BMFTR — https://kather.ai/"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación (site lists a large team incl. MSc researchers and Dr. level members but no thesis list; Kather lists >300 publications)",
+     "advertised_phd_opportunities": "None found on 2026-12-22 (site only has a general 'Join Us' statement: https://kather.ai/#join)",
+     "accepting_students": "Not stated — the site says the group is 'always looking for new team members' (https://kather.ai/), which is not a statement about PhD admission",
+     "fit_statistics_ai_imaging": "Strong fit for statistical learning/weakly supervised and multimodal modelling; imaging work is mainly histopathology with a growing radiology sub-team (Misera, Juglan, Jiang), so oncological radiology is a minority theme."
+    },
+    {
+     "name": "Zunamys I. Carrero",
+     "position": "Scientific Lead, Dresden site (Kather Lab team page)",
+     "profile_url": "https://kather.ai/#team",
+     "orcid": "0000-0001-8501-1566",
+     "google_scholar": "https://scholar.google.com/citations?hl=en&user=I_G3fPgAAAAJ",
+     "research_interests": [
+      "molecular oncology",
+      "deep-learning biomarkers",
+      "radiology AI (CT/MRI)"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1158/0008-5472.can-26-0132",
+       "year": 2026,
+       "title": "Deep Learning Predicts Mutations and Outcomes in Gastrointestinal Stromal Tumors",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1186/s12880-025-02075-4",
+       "year": 2026,
+       "title": "Reducing manual workload in CT and MRI annotation with the Segment Anything Model 2",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Leads project oversight at the Dresden site; co-author of CT/MRI annotation work, so relevant to radiology-oriented statistical learning."
+    },
+    {
+     "name": "Isabella Wiest",
+     "position": "Group Leader (LLMs and AI implementation), Kather Lab team page",
+     "profile_url": "https://kather.ai/#team",
+     "orcid": "0009-0004-4848-614X",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "large language models in clinical practice",
+      "oncology clinical data analysis"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1038/s41416-026-03428-8",
+       "year": 2026,
+       "title": "Differential effects of prior versus concomitant Steroid and Antibiotic Treatment on Immunotherapy Efficacy - A Pooled Analysis of the RAMONA, INTEGA, OPTIM, ELDORANDO, FORCE, TITAN-RCC and TITAN-TCC Trials of the German AIO Study Group",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1093/eurheartj/ehag570",
+       "year": 2026,
+       "title": "How to write a prompt: a short manual on using large language models",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Text/LLM and clinical-trial statistics orientation; limited imaging content, so lower fit for a pure imaging project."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://kather.ai/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Group page: research focus, team spans Heidelberg and Dresden, PI roles since 1 Oct 2026, funding, team list with roles and ORCIDs"
+    },
+    {
+     "url": "https://kather.ai/jakob-kather/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "PI profile: Hopp Foundation Professorship Heidelberg from 1 Oct 2026, IMAI founding director, continuing TU Dresden affiliation"
+    },
+    {
+     "url": "https://imai-heidelberg.de/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "IMAI structure, Innovation & Implementation Center, Kather Lab listed as research group"
+    },
+    {
+     "url": "https://digitalhealth.tu-dresden.de/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "EKFZ for Digital Health at TU Dresden"
+    },
+    {
+     "url": "https://www.digs-bb.de/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "DIGS-ILS/BB graduate school, PhD selection call status"
+    },
+    {
+     "url": "https://www.hbigs.uni-heidelberg.de/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "HBIGS graduate school"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0002-3730-5348/works",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID record employment at TUD and works"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1038/s41586-026-10675-5",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref verification of listed DOIs"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Heidelberg_University",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Heidelberg founded 1386 (secondary source)"
+    }
+   ],
+   "group_id": "eu-kather-dresden"
+  },
+  {
+   "university": {
+    "official_name": "German Cancer Research Center (Deutsches Krebsforschungszentrum, DKFZ) in the Helmholtz Association, with National Center for Tumor Diseases (NCT) Heidelberg; Heidelberg University",
+    "country": "Germany",
+    "city": "Heidelberg",
+    "founded": "DKFZ: Pendiente de verificación; Heidelberg University: 1386",
+    "type": "National cancer research centre (Helmholtz Association); Heidelberg University is a public research university",
+    "history": "DKFZ is a national cancer research centre based in Heidelberg and a member of the Helmholtz Association (Wikipedia). The Brinker division sits in the DKFZ research programme 'Epidemiology, Public Health, Prevention and Survivorship' and is run with the NCT Heidelberg. Heidelberg University, founded 1386, is described as Germany's oldest university (Wikipedia, secondary source).",
+    "url": "https://www.dkfz.de/en/"
+   },
+   "faculty_department": "DKFZ division 'Digital Prevention, Diagnostics and Therapy Guidance' (Abteilung), Epidemiology, Public Health, Prevention and Survivorship programme",
+   "research_institute": "DKFZ; NCT Heidelberg",
+   "group": {
+    "official_name": "Digital Prevention, Diagnostics and Therapy Guidance (formerly Digital Biomarkers for Oncology Group)",
+    "established": "Pendiente de verificación",
+    "history": "The division page presents a 20-member, almost fully externally funded team and states that, since 2020, it has produced more than 80 peer-reviewed papers (>5,000 citations) and software products downloaded over a million times. The former name 'Digital Biomarkers for Oncology Group' is recorded in groups.json; the date of the renaming and of the creation of the division (Abteilung) is Pendiente de verificación on the page consulted.",
+    "url": "https://www.dkfz.de/en/digital-prevention-diagnostics-and-therapy-guidance",
+    "distinctive": "Translation-oriented, explainable deep learning for cancer diagnostics (skin lesions and melanoma, histopathology for prostate, colorectal, ovarian, renal cancer) with regulatory-oriented software development (sKIn project to embed a dermatologist-like skin cancer AI in dermatoscopes). Imaging is mostly dermoscopic/clinical photographs and whole-slide images rather than CT/MRI."
+   },
+   "associated_hospitals": [
+    "Heidelberg University Hospital / NCT Heidelberg (Brinker holds employments at Heidelberg University Hospital and DKFZ per ORCID)"
+   ],
+   "imaging_infrastructure": [
+    "Pendiente de verificación"
+   ],
+   "facilities": [
+    "Division states in-house development of software as a medical device (sKIn) and a Quality/Risk management role in the team — https://www.dkfz.de/en/digital-prevention-diagnostics-and-therapy-guidance"
+   ],
+   "international_collaborations": [
+    "Pendiente de verificación (consortia listed on the division page: MiRisk, BAP-1 consortium, HECTOR, sKIn, MELCAYA, HEROES-AYA — partner institutions not itemised)"
+   ],
+   "main_research_areas": [
+    "Skin cancer / melanoma AI",
+    "Computational histopathology (prostate, colorectal, ovarian, renal)",
+    "Explainable and robust deep learning",
+    "Digital prevention apps (Sunface, Smokerface)",
+    "Proteomics deep learning"
+   ],
+   "current_priorities": [
+    "sKIn medical-device translation",
+    "MiRisk breast cancer risk app",
+    "HECTOR spatial transcriptomics for melanoma metastasis",
+    "BAP-1 consortium histology pipelines",
+    "MELCAYA melanoma risk in children/adolescents/young adults"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "Heidelberg University / DKFZ doctoral route (DKFZ graduate programme page not located by direct URL; HBIGS as Heidelberg option)",
+     "url": "https://www.hbigs.uni-heidelberg.de/",
+     "language": "Pendiente de verificación",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Pendiente de verificación"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "group contact page (section 'Contact' on division page)",
+     "url": "https://www.dkfz.de/en/digital-prevention-diagnostics-and-therapy-guidance"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Titus J. Brinker",
+     "position": "Head of Division (Abteilungsleitung), DKFZ; NCT Heidelberg",
+     "profile_url": "https://www.dkfz.de/en/digital-prevention-diagnostics-and-therapy-guidance",
+     "orcid": "0000-0002-3620-5919",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "AI in dermatology/oncology",
+      "explainable AI",
+      "computational pathology",
+      "digital prevention"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1038/s41467-025-64712-4",
+       "year": 2025,
+       "title": "Pathologist-like explainable AI for interpretable Gleason grading in prostate cancer",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1016/j.ejca.2024.115199",
+       "year": 2025,
+       "title": "Predicting benefit from PARP inhibitors using deep learning on H&E-stained ovarian cancer slides",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1016/j.jaad.2023.11.065",
+       "year": 2024,
+       "title": "Using multiple real-world dermoscopic photographs of one lesion improves melanoma classification via deep learning",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "sKIn; MELCAYA; HECTOR; HEROES-AYA; BAP-1 consortium — funders not itemised on page — https://www.dkfz.de/en/digital-prevention-diagnostics-and-therapy-guidance"
+     ],
+     "phd_supervision_experience": "Division team list names 7 doctoral candidates (Chanda, Heinlein, Hetz, Hoffsommer, Merl, Mittmann, Wies) — https://www.dkfz.de/en/digital-prevention-diagnostics-and-therapy-guidance; completed-thesis list Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Good fit for uncertainty estimation, domain shift and explainability in image classifiers (several papers on benchmarking uncertainty and stain normalisation); oncological imaging is skin and pathology rather than radiology."
+    },
+    {
+     "name": "Sarah Haggenmüller",
+     "position": "Postdoctoral researcher (Postdoktorandin) in the division — not a listed principal investigator; co-supervision role Pendiente de verificación",
+     "profile_url": "https://www.dkfz.de/en/digital-prevention-diagnostics-and-therapy-guidance",
+     "orcid": "Pendiente de verificación",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "AI in dermatology (listed publications of the division)"
+     ],
+     "recent_publications": [],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Postdoc-level contact within the group; publications not verified (ORCID not located)."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.dkfz.de/en/digital-prevention-diagnostics-and-therapy-guidance",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Division description, team list, projects, selected publications"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0002-3620-5919/employments",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID search: Brinker employed at Heidelberg University Hospital and DKFZ"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1038/s41467-025-64712-4",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref verification of listed DOIs"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/German_Cancer_Research_Center",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "DKFZ is Helmholtz member (secondary)"
+    },
+    {
+     "url": "https://www.hbigs.uni-heidelberg.de/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "HBIGS graduate school"
+    }
+   ],
+   "group_id": "eu-brinker-dkfz"
+  },
+  {
+   "university": {
+    "official_name": "RWTH Aachen University / Uniklinik RWTH Aachen (University Hospital Aachen)",
+    "country": "Germany",
+    "city": "Aachen",
+    "founded": "1870 (as Königliche Rheinisch-Westfälische Polytechnische Schule zu Aachen)",
+    "type": "Public technical research university; university hospital",
+    "history": "RWTH Aachen was founded in 1870 as the Royal Rhenish-Westphalian Polytechnic School in Aachen, Prussia; it is a TU9 member with about 45,000 students and ten faculties (Wikipedia, secondary source). The Truhn lab sits in the Department of Diagnostic and Interventional Radiology of the university hospital, chaired by Univ.-Prof. Dr. med. Christiane Kuhl.",
+    "url": "https://www.rwth-aachen.de/"
+   },
+   "faculty_department": "Faculty of Medicine, RWTH Aachen; Department of Diagnostic and Interventional Radiology, Uniklinik RWTH Aachen",
+   "research_institute": null,
+   "group": {
+    "official_name": "Lab for Artificial Intelligence in Medicine (AImedicine)",
+    "established": "Pendiente de verificación",
+    "history": "The lab describes itself as a young, interdisciplinary team developing deep-learning methods for clinical routine data, based at the Department of Diagnostic and Interventional Radiology. Daniel Truhn is group leader, with Sven Nebelung as senior scientist. Founding date and earlier leadership are Pendiente de verificación on the lab page.",
+    "url": "https://www.ukaachen.de/kliniken-institute/klinik-fuer-diagnostische-und-interventionelle-radiologie/forschung/labor-fuer-kuenstliche-intelligenz-in-der-medizin/",
+    "distinctive": "Radiology-embedded deep-learning lab with strong breast MRI work (contrast-agent reduction, fast acquisition, tissue segmentation), generative models (diffusion/GAN), multimodal fusion, and LLM/agent research; funded by DFG, BMFTR, Horizon Europe (ODELIA, JAIF, ERC Starting Grant SAGMA) and ERDF NRW."
+   },
+   "associated_hospitals": [
+    "Uniklinik RWTH Aachen",
+    "Franziskushospital Aachen (additional 1.5 T MRI and CT, per radiology research page)"
+   ],
+   "imaging_infrastructure": [
+    "5 fully equipped MRI scanners with fixed research time, incl. 3.0 T Philips Ingenia Elition and 1.5 T Philips Ingenia Ambition / Ingenia; 3.0 T and 1.5 T Philips Achieva",
+    "1 photon-counting CT system (Siemens Healthineers); 3 multislice CT systems incl. dual source",
+    "2 digital flat-panel DSA systems; PET/CT in cooperation with Nuclear Medicine; full breast diagnostics incl. tomosynthesis and breast MRI",
+    "Franziskushospital: 1 x 1.5 T MRI and 1 multislice dual-energy CT (all as stated on the department research page)"
+   ],
+   "facilities": [
+    "Departmental research working groups: Data Analysis, Mamma-Diagnostik, MRT-Forschung, onkologische CT-Diagnostik",
+    "Project RACOON (listed in departmental navigation)",
+    "GPU/compute cluster: Pendiente de verificación"
+   ],
+   "international_collaborations": [
+    "Horizon Europe ODELIA (GA 101057091) and JAIF (101250682) — https://www.ukaachen.de/kliniken-institute/klinik-fuer-diagnostische-und-interventionelle-radiologie/forschung/labor-fuer-kuenstliche-intelligenz-in-der-medizin/",
+    "ERC Starting Grant SAGMA (GA 101222556) — same page",
+    "German consortia Transform Liver and DECIPHER-M (BMFTR) — same page"
+   ],
+   "main_research_areas": [
+    "Multimodal AI fusion",
+    "Diffusion models and GANs for medical images",
+    "Breast MRI AI",
+    "LLMs and AI agents in medicine"
+   ],
+   "current_priorities": [
+    "Reasoning/agent models in oncology (npj Precision Oncology 2026)",
+    "Generative breast MRI acceleration",
+    "Federated/swarm learning with ODELIA"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "Dr. rer. medic. / Dr. med. doctoral studies at Uniklinik RWTH Aachen (department page 'Promovieren in der Radiologie')",
+     "url": "https://www.ukaachen.de/kliniken-institute/klinik-fuer-diagnostische-und-interventionelle-radiologie/lehre/promovieren-in-der-radiologie/",
+     "language": "German/English Pendiente de verificación",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Pendiente de verificación"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "group contact page",
+     "url": "https://www.ukaachen.de/kliniken-institute/klinik-fuer-diagnostische-und-interventionelle-radiologie/forschung/labor-fuer-kuenstliche-intelligenz-in-der-medizin/"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Daniel Truhn",
+     "position": "Univ.-Prof. Dr. med. Dipl.-Phys.; group leader, Lab for AI in Medicine, Uniklinik RWTH Aachen",
+     "profile_url": "https://www.ukaachen.de/kliniken-institute/klinik-fuer-diagnostische-und-interventionelle-radiologie/forschung/labor-fuer-kuenstliche-intelligenz-in-der-medizin/",
+     "orcid": "0000-0002-9605-0728 (ORCID name match; no employment listed on the record)",
+     "google_scholar": "Pendiente de verificación (lab page links Google Scholar, URL not extracted)",
+     "research_interests": [
+      "multimodal AI",
+      "generative models",
+      "breast MRI",
+      "LLM/agents"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1038/s41698-026-01787-2",
+       "year": 2026,
+       "title": "AI in oncology has entered the reasoning era",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1038/s41598-025-09041-8",
+       "year": 2025,
+       "title": "Medical slice transformer for improved diagnosis and explainability on 3D medical images with DINOv2",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1007/s00330-024-10853-x",
+       "year": 2024,
+       "title": "Accelerating breast MRI acquisition with generative AI models",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "MAMMA (515639690) — DFG — lab page",
+      "ODELIA (101057091), JAIF (101250682), SAGMA ERC StG (101222556) — EU — lab page",
+      "Transform Liver (031L0312C), DECIPHER-M (01KD2420B) — BMFTR — lab page"
+     ],
+     "phd_supervision_experience": "Lab page lists named PhD students (e.g. Paul Ehrlich, Dr. rer. medic.) — completed theses Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Excellent fit: breast MRI AI with statistical/generative modelling, explainability and reliability analysis; radiology-native oncological imaging."
+    },
+    {
+     "name": "Sven Nebelung",
+     "position": "Priv.-Doz. Dr. med.; Senior Scientist, Lab for AI in Medicine (per lab page)",
+     "profile_url": "https://www.ukaachen.de/kliniken-institute/klinik-fuer-diagnostische-und-interventionelle-radiologie/forschung/labor-fuer-kuenstliche-intelligenz-in-der-medizin/",
+     "orcid": "0000-0002-5267-9962",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "clinically motivated imaging research",
+      "image acquisition and post-processing",
+      "AI agents in radiology"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1038/s43856-026-01897-9",
+       "year": 2026,
+       "title": "Resolution-dependent self-supervised transfer in chest radiograph classification",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.3390/life16010152",
+       "year": 2026,
+       "title": "Low-Dose CT Quality Assurance at Scale: Automated Detection of Overscanning, Underscanning, and Image Noise",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Computational Biomechanics (517243167), Detection of Early Osteoarthritis (417508432) — DFG — lab page (lab-level funding)"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Imaging-methodology and radiology-translation profile; fit depends on topic (musculoskeletal and radiology AI, less oncology-specific)."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ukaachen.de/kliniken-institute/klinik-fuer-diagnostische-und-interventionelle-radiologie/forschung/labor-fuer-kuenstliche-intelligenz-in-der-medizin/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Lab description, funding, leaders, team"
+    },
+    {
+     "url": "https://www.ukaachen.de/kliniken-institute/klinik-fuer-diagnostische-und-interventionelle-radiologie/forschung/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Scanner inventory, research groups"
+    },
+    {
+     "url": "https://www.ukaachen.de/kliniken-institute/klinik-fuer-diagnostische-und-interventionelle-radiologie/lehre/promovieren-in-der-radiologie/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Doctoral route in radiology"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0002-9605-0728/works",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID works"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1038/s41698-026-01787-2",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref DOI checks"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/RWTH_Aachen_University",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "RWTH founding 1870 (secondary)"
+    }
+   ],
+   "group_id": "eu-aachen-truhn"
+  },
+  {
+   "university": {
+    "official_name": "Radboud University / Radboud University Medical Center (Radboudumc)",
+    "country": "Netherlands",
+    "city": "Nijmegen",
+    "founded": "Radboud University: 1923 (opened 17 October 1923 as Catholic University Nijmegen); Radboudumc: Pendiente de verificación",
+    "type": "Public research university; university medical centre (legally separate from the university)",
+    "history": "Radboud University opened on 17 October 1923 as the Catholic University Nijmegen, initiated by the Saint Radboud Foundation. Radboudumc is a semi-independent university medical centre with 41 departments, 12,702 employees and 219,010 patients in 2025. DIAG was set up at Radboudumc in 2010 by Bram van Ginneken, who became full professor in 2012. (From the existing deep dossier, which cites ru.nl and radboudumc.nl pages.)",
+    "url": "https://www.ru.nl/en"
+   },
+   "faculty_department": "Radboudumc: Departments of Medical Imaging, Pathology, Radiation Oncology, Cardiology and Neurology (Radboud Imaging)",
+   "research_institute": "Radboud Imaging; Oncode Institute (Computational Pathology Group affiliation)",
+   "group": {
+    "official_name": "Diagnostic Image Analysis Group (DIAG)",
+    "established": "2010",
+    "history": "Founded in 2010 by Bram van Ginneken (professor 2012). Created grand-challenge.org and organised PROMISE12, CAMELYON, PANDA, PI-CAI and PANORAMA challenges. The Computational Pathology Group within DIAG is co-chaired by Geert Litjens with Jeroen van der Laak as pathology PI. About 80 PhD students, roughly half non-Dutch (DIAG PhD page). Trend 2022-2026: from benchmarking (PANDA) to confirmatory AI-vs-radiologist studies (PI-CAI 2024, PANORAMA 2026) and multimodal/agentic AI (PROMETHEUS, start 2026-10).",
+    "url": "https://www.diagnijmegen.nl/",
+    "distinctive": "Challenge-based, confirmatory evaluation of cancer-imaging AI (prostate MRI, pancreatic CT, Gleason grading) with prespecified statistics and large reader studies, plus open infrastructure (grand-challenge.org, ASAP, GitHub DIAGNijmegen with 260 public repositories)."
+   },
+   "associated_hospitals": [
+    "Radboudumc (Nijmegen)",
+    "Ziekenhuisgroep Twente (Almelo) — external test data for PI-CAI",
+    "St Olav's Hospital, Trondheim — PI-CAI test data"
+   ],
+   "imaging_infrastructure": [
+    "grand-challenge.org platform; ASAP whole-slide viewer; GitHub DIAGNijmegen",
+    "Database of >100,000 CT scans and a 22,000+ case international prostate MRI cohort (per DIAG vacancy pages) — https://www.diagnijmegen.nl/vacancies/prometheus/",
+    "Scanner/compute-cluster specification: Pendiente de verificación"
+   ],
+   "facilities": [
+    "Radboudumc Center for Oncology",
+    "Minimally Invasive Image-Guided Intervention Center (co-working)"
+   ],
+   "international_collaborations": [
+    "PANCAIM (EU) — https://cordis.europa.eu/",
+    "BIGPICTURE (EU/IMI, coordinator van der Laak) — https://cordis.europa.eu/",
+    "ProCAncer-I (EU Horizon 2020) — https://cordis.europa.eu/project/id/101016851",
+    "PROMETHEUS (EIC, HORIZON-EIC 101306686) — https://www.diagnijmegen.nl/vacancies/prometheus/",
+    "PI-CAI: 62 readers from 45 centres in 20 countries — https://doi.org/10.1016/S1470-2045(24)00220-1"
+   ],
+   "main_research_areas": [
+    "Prostate MRI AI and reader studies",
+    "Pancreatic cancer CT AI",
+    "Computational pathology (Gleason, basal cell carcinoma)",
+    "Lung CT and chest imaging",
+    "Challenges and benchmarking"
+   ],
+   "current_priorities": [
+    "Multimodal and agentic AI for prostate cancer care (PROMETHEUS)",
+    "Pancreatic cancer opportunistic CT screening",
+    "Patient-level pathology grading",
+    "Uncertainty-based workflow rule-out"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "PhD at DIAG (project-based, salaried), within Radboudumc Graduate School or Donders Graduate School",
+     "url": "https://www.diagnijmegen.nl/doing-a-phd-at-diag",
+     "language": "English",
+     "duration": "Typically 4 years (some 3); 36 h/week on AcademicTransfer postings",
+     "admission_cycle": "Per vacancy; PROMETHEUS PhD closed 30 Sept/1 Oct 2026. Salary 2025: EUR 3,017 (year 1) to 3,824 (year 4) gross/month"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "group contact page",
+     "url": "https://www.diagnijmegen.nl/contact/"
+    },
+    {
+     "type": "vacancies",
+     "url": "https://www.diagnijmegen.nl/vacancies/"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Henkjan Huisman",
+     "position": "Professor and Research Group Leader, Radboudumc (DIAG)",
+     "profile_url": "https://www.diagnijmegen.nl/people/henkjan-huisman/",
+     "orcid": "0000-0001-6753-3221",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "prostate MRI AI",
+      "pancreatic CT AI",
+      "annotation-efficient and uncertainty-aware detection"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1016/S1470-2045(25)00567-4",
+       "year": 2026,
+       "title": "Artificial intelligence and radiologists in pancreatic cancer detection using standard of care CT scans (PANORAMA): an international, paired, non-inferiority, confirmatory, observational study",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1007/s00330-025-11694-y",
+       "year": 2025,
+       "title": "End-to-end prognostication in pancreatic cancer by multimodal deep learning: a retrospective, multicenter study",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1007/s00330-025-11727-6",
+       "year": 2025,
+       "title": "Simulating workload reduction with an AI-based prostate cancer detection pathway using a prediction uncertainty metric",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "PI-CAI — Health~Holland LSHM20103 / EU H2020 — https://pi-cai.grand-challenge.org/",
+      "PANCAIM (PI) — EU — https://cordis.europa.eu/",
+      "PROMETHEUS — EIC HORIZON-EIC 101306686 — https://www.diagnijmegen.nl/vacancies/prometheus/"
+     ],
+     "phd_supervision_experience": "Profile states he is primary supervisor of 8 PhD students (https://www.diagnijmegen.nl/people/henkjan-huisman/)",
+     "advertised_phd_opportunities": "https://www.diagnijmegen.nl/vacancies/ (PROMETHEUS PhD closed; postdoc 'AI for Thoracic Imaging' open; no open PhD found on 2026-12-22 in prior dossier check dated 2026-12-18)",
+     "accepting_students": "Not stated — DIAG states that emailing to 'apply to enrol' makes no sense; positions are project-based vacancies (https://www.diagnijmegen.nl/doing-a-phd-at-diag)",
+     "fit_statistics_ai_imaging": "Excellent: prespecified non-inferiority statistics, calibration and conformal-style uncertainty are explicit open problems in his own studies."
+    },
+    {
+     "name": "Geert Litjens",
+     "position": "Professor; co-chair Computational Pathology Group, Radboudumc",
+     "profile_url": "https://www.diagnijmegen.nl/people/geert-litjens/",
+     "orcid": "0000-0003-1554-1291",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "computational pathology",
+      "oncological image analysis",
+      "multimodal pancreatic prognosis"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1038/s41598-026-65427-2",
+       "year": 2026,
+       "title": "Towards patient-level Gleason grading from AI-based analysis of individual sections",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1016/j.media.2023.103063",
+       "year": 2024,
+       "title": "Detection and subtyping of basal cell carcinoma in whole-slide histopathology using weakly-supervised learning",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1016/j.modpat.2024.100563",
+       "year": 2024,
+       "title": "Evaluation of Artificial Intelligence-Based Gleason Grading Algorithms “in the Wild”",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "BIGPICTURE, AISCAP, ANTONI, CHIMERA, Deep Derma, PathRad Fusion — see dossier — https://www.diagnijmegen.nl/people/geert-litjens/"
+     ],
+     "phd_supervision_experience": "No supervision statement on profile; DIAG PhD students list: Pendiente de verificación",
+     "advertised_phd_opportunities": "https://www.diagnijmegen.nl/vacancies/ (PROMETHEUS PhD closed; postdoc 'AI for Thoracic Imaging' open; no open PhD found on 2026-12-22 in prior dossier check dated 2026-12-18)",
+     "accepting_students": "Not stated — DIAG states that emailing to 'apply to enrol' makes no sense; positions are project-based vacancies (https://www.diagnijmegen.nl/doing-a-phd-at-diag)",
+     "fit_statistics_ai_imaging": "Strong: weakly supervised learning and survival analysis; dossier flags missing confidence intervals in patient-level grading as a statistical opportunity."
+    },
+    {
+     "name": "Bram van Ginneken",
+     "position": "Professor; founder of DIAG; creator of grand-challenge.org",
+     "profile_url": "https://www.diagnijmegen.nl/people/bram-van-ginneken/",
+     "orcid": "0000-0003-2028-8972",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "lung CT and chest imaging AI",
+      "challenge infrastructure and benchmarking"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1016/S1470-2045(24)00220-1",
+       "year": 2024,
+       "title": "Artificial intelligence and radiologists in prostate cancer detection on MRI (PI-CAI): an international, paired, non-inferiority, confirmatory study",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "grand-challenge.org — Pendiente de verificación funder — https://grand-challenge.org/"
+     ],
+     "phd_supervision_experience": "No supervision statement on profile; founder-level; thesis list Pendiente de verificación",
+     "advertised_phd_opportunities": "https://www.diagnijmegen.nl/vacancies/ (PROMETHEUS PhD closed; postdoc 'AI for Thoracic Imaging' open; no open PhD found on 2026-12-22 in prior dossier check dated 2026-12-18)",
+     "accepting_students": "Not stated — DIAG states that emailing to 'apply to enrol' makes no sense; positions are project-based vacancies (https://www.diagnijmegen.nl/doing-a-phd-at-diag)",
+     "fit_statistics_ai_imaging": "Good for benchmarking methodology and lung-cancer CT; also founded spin-outs (Thirona, Plain Medical) so industry links exist."
+    },
+    {
+     "name": "Jeroen van der Laak",
+     "position": "Professor of Computational Pathology; PI Dept. of Pathology, Radboudumc",
+     "profile_url": "https://www.diagnijmegen.nl/people/jeroen-van-der-laak/",
+     "orcid": "0000-0001-7982-0754",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "computational pathology",
+      "whole-slide deep learning",
+      "imaging biomarkers"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1038/s41591-021-01620-2",
+       "year": 2022,
+       "title": "Artificial intelligence for diagnosis and Gleason grading of prostate cancer: the PANDA challenge",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "BIGPICTURE (coordinator), AIRAT, ALIVE, ANTONI, COMMITMENT, UNIC — see dossier — https://www.diagnijmegen.nl/people/jeroen-van-der-laak/"
+     ],
+     "phd_supervision_experience": "No supervision statement on profile",
+     "advertised_phd_opportunities": "https://www.diagnijmegen.nl/vacancies/ (PROMETHEUS PhD closed; postdoc 'AI for Thoracic Imaging' open; no open PhD found on 2026-12-22 in prior dossier check dated 2026-12-18)",
+     "accepting_students": "Not stated — DIAG states that emailing to 'apply to enrol' makes no sense; positions are project-based vacancies (https://www.diagnijmegen.nl/doing-a-phd-at-diag)",
+     "fit_statistics_ai_imaging": "Pathology-oriented; relevant if a candidate wants slide-based oncological imaging with clinical pathology validation."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.diagnijmegen.nl/people/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "DIAG staff list and profiles"
+    },
+    {
+     "url": "https://www.diagnijmegen.nl/doing-a-phd-at-diag",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "PhD route, salary, size of PhD cohort"
+    },
+    {
+     "url": "https://www.diagnijmegen.nl/vacancies/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Vacancies (PROMETHEUS)"
+    },
+    {
+     "url": "https://www.ru.nl/en/about-us/history-and-identity/history-of-radboud-university",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Radboud University opened 17 Oct 1923"
+    },
+    {
+     "url": "https://www.radboudumc.nl/en/about-radboudumc",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Radboudumc figures"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0001-6753-3221/person",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID names match (also 0000-0003-1554-1291, 0000-0001-7982-0754, 0000-0003-2028-8972)"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1016/S1470-2045(25)00567-4",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref verification of listed DOIs"
+    },
+    {
+     "url": "/mnt/c/Users/USUARIO/Documents/lf-atlas/posts/becas-investigacion-doctoral/_research/deep/eu-nijmegen-diag.json",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Existing deep dossier (2026-12-18), local file"
+    }
+   ],
+   "group_id": "eu-nijmegen-diag"
+  },
+  {
+   "university": {
+    "official_name": "Maastricht University (Faculty of Health, Medicine and Life Sciences, FHML)",
+    "country": "Netherlands",
+    "city": "Maastricht",
+    "founded": "1976",
+    "type": "Public research university",
+    "history": "Maastricht University was founded in 1976 and is the second youngest of the fourteen Dutch universities (Wikipedia, secondary source). The D-Lab belongs to the Department of Precision Medicine within the GROW Research Institute for Oncology and Reproduction of FHML; Lambin's page describes the department as hosting the D-Lab (data science lab), the M-Lab (biology lab) and a Clinical Trial Unit.",
+    "url": "https://www.maastrichtuniversity.nl/"
+   },
+   "faculty_department": "FHML — Department of Precision Medicine",
+   "research_institute": "GROW — Research Institute for Oncology and Reproduction",
+   "group": {
+    "official_name": "The D-Lab (Data-Driven Lab), Department of Precision Medicine",
+    "established": "Pendiente de verificación (official pages consulted do not state a founding year)",
+    "history": "Philippe Lambin is principal investigator in the Department of Precision Medicine (D-Lab, M-Lab, Clinical Trial Unit). Henry C. Woodruff is Associate Professor and head of the D-Lab and AI portfolio holder within GROW (own profile page); his career history lists postdoctoral fellowships 2014-2020 in Maastricht. Radiomics is the field the D-Lab helped originate (Lambin is a recognised founder per publications cited in groups.json, not stated on the pages consulted).",
+    "url": "https://www.maastrichtuniversity.nl/hc-woodruff",
+    "distinctive": "Radiomics and deep learning in medical imaging with emphasis on robustness, harmonisation across scanners, trustworthy/explainable AI (FUTURE-AI), and implementation from prototype to CE-marked tools; leads/partners in EU imaging AI consortia such as EUCanImage."
+   },
+   "associated_hospitals": [
+    "Maastricht UMC+ (MUMC+) — Pendiente de verificación on pages consulted",
+    "Maastro Clinic (Woodruff has a previous Maastro affiliation per ORCID)"
+   ],
+   "imaging_infrastructure": [
+    "Pendiente de verificación"
+   ],
+   "facilities": [
+    "AI4Imaging international course and FHML minor 'AI and Data Driven Care (MAI3000)' organised by Woodruff — https://www.maastrichtuniversity.nl/hc-woodruff"
+   ],
+   "international_collaborations": [
+    "EUCanImage working group (colorectal liver metastases CT paper authorship) — https://doi.org/10.1038/s41698-026-01482-2",
+    "FUTURE-AI guidelines (trustworthy AI in medical imaging) — https://doi.org/10.1109/jbhi.2025.3614546"
+   ],
+   "main_research_areas": [
+    "Radiomics",
+    "Deep learning in CT/MRI oncology",
+    "Harmonisation and robustness",
+    "Explainable/counterfactual AI",
+    "Foundation models for MRI"
+   ],
+   "current_priorities": [
+    "Multicentre robust detection (EUCanImage)",
+    "Foundation-model MRI for rectal cancer",
+    "Responsible AI governance and CE-marking pathways"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "PhD at FHML / GROW (graduate school page not located)",
+     "url": "https://www.maastrichtuniversity.nl/",
+     "language": "Pendiente de verificación",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Pendiente de verificación"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "staff profile",
+     "url": "https://www.maastrichtuniversity.nl/hc-woodruff"
+    },
+    {
+     "type": "staff profile",
+     "url": "https://maastrichtuniversity.nl/p-lambin/research"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Philippe Lambin",
+     "position": "Prof. Dr, MD PhD, Principal Investigator, Department of Precision Medicine, GROW, Maastricht University",
+     "profile_url": "https://maastrichtuniversity.nl/p-lambin/research",
+     "orcid": "0000-0001-7961-0191",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "radiomics",
+      "decision-support systems",
+      "in silico clinical trials"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1038/s41698-026-01322-3",
+       "year": 2026,
+       "title": "Predicting homologous recombination deficiency and treatment responses using a computed tomography-based foundation model: a preclinical study",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1186/s13244-026-02296-3",
+       "year": 2026,
+       "title": "A pre-trained foundation model framework for multiplanar MRI classification of extramural vascular invasion and mesorectal fascia invasion in rectal cancer",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1007/s00432-025-06119-8",
+       "year": 2025,
+       "title": "An interpretable ensemble model combining handcrafted radiomics and deep learning for predicting the overall survival of hepatocellular carcinoma patients after stereotactic body radiation therapy",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación (no thesis list on profile)",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Very strong: radiomics, reproducibility/feature robustness and clinical-trial methodology are core themes."
+    },
+    {
+     "name": "Henry C. Woodruff",
+     "position": "Associate Professor, Department of Precision Medicine; Head of The D-Lab; AI portfolio holder within GROW",
+     "profile_url": "https://www.maastrichtuniversity.nl/hc-woodruff",
+     "orcid": "0000-0001-7911-5123",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "AI in medical imaging",
+      "responsible AI implementation",
+      "grant programmes/consortia"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1038/s41698-026-01482-2",
+       "year": 2026,
+       "title": "Robust multicentre detection and classification of colorectal liver metastases on CT: application of foundation models",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1002/mp.17329",
+       "year": 2024,
+       "title": "Radiomic feature robustness in CT scans affected by fiducial marker induced streak artifacts for patients with hepatocellular carcinoma",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1371/journal.pone.0322365",
+       "year": 2025,
+       "title": "Harmonizing CT scanner acquisition variability in an anthropomorphic phantom: A comparative study of image-level and feature-level harmonization using GAN, ComBat, and their combination",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "EUCanImage — EU — see DOI 10.1038/s41698-026-01482-2 (working-group authorship)"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación (profile lists no thesis list)",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated — the profile states he is 'always open to connect' on AI programmes, which is not a PhD admission statement",
+     "fit_statistics_ai_imaging": "Strong: harmonisation, repeatability and uncertainty/counterfactual work on CT; supervision of statistics-trained students plausible but unverified."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.maastrichtuniversity.nl/hc-woodruff",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Woodruff role, D-Lab, courses, career history"
+    },
+    {
+     "url": "https://maastrichtuniversity.nl/p-lambin/research",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Lambin role, department structure, recent publications"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0001-7961-0191/person",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID name match Lambin; 0000-0001-7911-5123 Woodruff"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1038/s41698-026-01482-2",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref DOI verification"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Maastricht_University",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Founded 1976 (secondary)"
+    }
+   ],
+   "group_id": "eu-maastricht-dlab"
+  },
+  {
+   "university": {
+    "official_name": "Netherlands Cancer Institute – Antoni van Leeuwenhoek (NKI-AVL)",
+    "country": "Netherlands",
+    "city": "Amsterdam",
+    "founded": "1913",
+    "type": "Comprehensive cancer centre combining a research institute and a specialised cancer hospital (not a university)",
+    "history": "The NKI in Amsterdam was founded in 1913 by, among others, the surgeon Jacob Rotgans; NKI and the Antoni van Leeuwenhoek hospital form NKI-AVL, combining a research institute with a specialised cancer clinic. Since 1973 it is located next to the Slotervaart hospital in Amsterdam; it is a member of EU-LIFE (Wikipedia, secondary source; NKI site confirms the group and facility structure).",
+    "url": "https://nki.nl/"
+   },
+   "faculty_department": "Division of Medical Oncology / AI for Oncology group; Radiology (Beets-Tan) — exact department naming Pendiente de verificación",
+   "research_institute": "Netherlands Cancer Institute",
+   "group": {
+    "official_name": "AI for Oncology (Jonas Teuwen Group)",
+    "established": "2020 (NKI news item 'New group leader Jonas Teuwen uses algorithms in fight against cancer', 29-10-2020)",
+    "history": "The NKI news archive dates the announcement of Teuwen as new group leader to 29 October 2020. The page lists him as junior group leader with ~12 PhD students and several postdocs. The group's current Radiology partner is Regina Beets-Tan, whose own NKI page was not retrievable (404 on 2026-12-22).",
+    "url": "https://nki.nl/research/research-groups/jonas-teuwen",
+    "distinctive": "Imaging-AI group embedded in a dedicated cancer hospital: mammography/breast MRI longitudinal risk models, PET-CT multi-cancer segmentation, rectal tumour segmentation, and computational pathology/immunology (e.g. TCR reactivity prediction). Radiology collaboration provides large oncological imaging cohorts."
+   },
+   "associated_hospitals": [
+    "Antoni van Leeuwenhoek hospital (NKI-AVL)"
+   ],
+   "imaging_infrastructure": [
+    "Shared facilities listed by NKI: Bioimaging, Biostatistics Center, High performance computing, Health Technology Assessment, Biobank — https://nki.nl/research/facilities-platforms/ (scanner models Pendiente de verificación)"
+   ],
+   "facilities": [
+    "NKI Biostatistics Center and HPC core facility (https://nki.nl/research/facilities-platforms/)"
+   ],
+   "international_collaborations": [
+    "Pendiente de verificación (not itemised on the group page)"
+   ],
+   "main_research_areas": [
+    "Breast imaging AI (mammography, MRI)",
+    "PET-CT and CT tumour segmentation",
+    "Computational pathology/immunology",
+    "Radiomics in cancer of unknown primary"
+   ],
+   "current_priorities": [
+    "Longitudinal breast cancer risk prediction (Med Image Anal 2026)",
+    "Multi-cancer PET-CT segmentation (Med Image Anal 2026)",
+    "Brain metastasis deep learning (Radiology 2025)"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "PhD at NKI (research groups employ PhD students; formal graduate programme link not retrieved)",
+     "url": "https://nki.nl/research/research-groups/jonas-teuwen",
+     "language": "Pendiente de verificación",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Pendiente de verificación"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "group contact page",
+     "url": "https://nki.nl/research/research-groups/jonas-teuwen"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Jonas Teuwen",
+     "position": "Junior group leader, AI for Oncology, NKI",
+     "profile_url": "https://nki.nl/research/research-groups/jonas-teuwen",
+     "orcid": "0000-0002-1825-1428",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "medical image analysis",
+      "breast cancer AI",
+      "generative/inpainting models",
+      "multimodal oncology AI"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1016/j.media.2026.103990",
+       "year": 2026,
+       "title": "Incorporating global-local tissue changes to predict future breast cancer from longitudinal screening mammograms",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1038/s41598-025-14265-9",
+       "year": 2026,
+       "title": "Improving rectal tumor segmentation with anomaly fusion derived from anatomical inpainting: a multicenter study",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1016/j.media.2024.103269",
+       "year": 2024,
+       "title": "Improving lesion volume measurements on digital mammograms",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1148/ryai.250789",
+       "year": 2026,
+       "title": "Tumor-preserving Deformable Registration of Longitudinal DCE Breast MRI during Neoadjuvant Chemotherapy",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Group page lists 11+ named PhD students and 2 postdocs (https://nki.nl/research/research-groups/jonas-teuwen); completed theses Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Strong: multi-cancer segmentation and longitudinal risk prediction with methodological focus; many PhD students working on statistical/ML methods."
+    },
+    {
+     "name": "Regina G.H. Beets-Tan",
+     "position": "Radiology lead / professor associated with the NKI radiology collaboration — exact title Pendiente de verificación",
+     "profile_url": "Pendiente de verificación (nki.nl/research/research-groups/regina-beets-tan returned 404 on 2026-12-22)",
+     "orcid": "0000-0002-8533-5090",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "oncological radiology",
+      "radiomics",
+      "brain metastasis AI"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1148/radiol.242416",
+       "year": 2025,
+       "title": "A Data-Centric Approach to Deep Learning for Brain Metastasis Analysis at MRI",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1186/s41747-026-00691-5",
+       "year": 2026,
+       "title": "Tumor morphology on CT radiomics is largely driven by the local anatomical environment, not the primary tumor type",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1093/bjr/tqaf039",
+       "year": 2025,
+       "title": "Imaging of cancer of unknown primary: a systematic literature review of the past, present, and future",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Clinical radiology partner with large oncology imaging cohorts; suitable as clinical co-supervisor for radiomics/statistical-learning work."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://nki.nl/research/research-groups/jonas-teuwen",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Group page: leader, team, news (2020 group leader announcement), publications"
+    },
+    {
+     "url": "https://nki.nl/research/facilities-platforms/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "NKI shared facilities incl. Biostatistics Center, HPC, Bioimaging"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0002-1825-1428/person",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID name match Teuwen; 0000-0002-8533-5090 Beets-Tan"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1016/j.media.2026.103990",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref DOI verification"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Netherlands_Cancer_Institute",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "NKI founded 1913 (secondary)"
+    }
+   ],
+   "group_id": "eu-nki-ai-oncology"
+  },
+  {
+   "university": {
+    "official_name": "Université Paris-Est Créteil Val de Marne (UPEC) / AP-HP Hôpital Henri Mondor / Inserm",
+    "country": "France",
+    "city": "Créteil",
+    "founded": "1970 (UPEC inaugurated 1970, per Wikipedia secondary source); Henri Mondor hospital and Inserm U955: Pendiente de verificación",
+    "type": "Public university; public hospital group (AP-HP); national health research institute (Inserm)",
+    "history": "Paris-East Créteil University is a public university in Créteil, inaugurated in 1970 (Wikipedia). The Calderaro team is part of the Institut Mondor de Recherche Biomédicale (IMRB, Inserm U955) and works in the Pathology Department of the Henri Mondor University Hospital. IMRB lists the team within the 'Viruses, Hepatology, Cancer (VHC)' team led by Pawlotsky; its news item (2026) announces Calderaro's Annals of Oncology paper as 'of the Pawlotsky team'. The date of the IMRB creation is Pendiente de verificación on the pages consulted.",
+    "url": "https://www.u-pec.fr/"
+   },
+   "faculty_department": "Faculté de santé (Université Paris-Est Créteil); Department of Pathology, Henri Mondor University Hospital (AP-HP)",
+   "research_institute": "Institut Mondor de Recherche Biomédicale (IMRB), Inserm U955 — team Viruses, Hepatology, Cancer (VHC)",
+   "group": {
+    "official_name": "Calderaro team (Pathology, Henri Mondor / IMRB, Inserm U955) within team 'Viruses, Hepatology, Cancer' (Pawlotsky)",
+    "established": "Pendiente de verificación",
+    "history": "IMRB news (2026) credits Prof. Julien Calderaro of the Pawlotsky team with the AI2CCA confidence-based pathology model for intrahepatic cholangiocarcinoma, co-developed with Dr Yue Cheng, validated in French, Indian and Korean cohorts. Group founding date and earlier history: Pendiente de verificación. Calderaro co-authored the 2023 swarm-/transformer-era combined HCC-CCA reclassification study with the Kather lab.",
+    "url": "https://imrb.inserm.fr/?p=17615",
+    "distinctive": "Hepatobiliary cancer computational pathology with a 'trust-based' design: uncertainty (predictive entropy) so that the model only diagnoses when confident; AI predicting survival, gene signatures and immunotherapy response from H&E. The imaging modality is whole-slide pathology rather than radiology, so only partially matches 'diagnostic medical imaging'."
+   },
+   "associated_hospitals": [
+    "Henri Mondor University Hospital (AP-HP), Créteil"
+   ],
+   "imaging_infrastructure": [
+    "IMRB technological facilities include 'Imaging' and 'Bio-informatics' platforms — https://imrb.inserm.fr/en/ (digital pathology scanners/compute Pendiente de verificación)"
+   ],
+   "facilities": [
+    "IMRB platforms: Bio-informatics, Cell culture labs, Flow Cytometry, Genomic, Imaging, Biomarkers"
+   ],
+   "international_collaborations": [
+    "Validation cohorts in France, India and Korea (AI2CCA) — https://imrb.inserm.fr/?p=17615",
+    "Kather lab co-authorship — https://doi.org/10.1038/s41467-023-43749-3"
+   ],
+   "main_research_areas": [
+    "Liver cancer computational pathology",
+    "Uncertainty-aware AI pathology",
+    "AI prediction of immune signatures and treatment response"
+   ],
+   "current_priorities": [
+    "Diagnosis of intrahepatic cholangiocarcinoma from biopsies (Annals of Oncology 2026)",
+    "Response prediction to atezolizumab-bevacizumab in HCC"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "Doctoral studies via UPEC doctoral schools (specific school for the team Pendiente de verificación)",
+     "url": "https://www.u-pec.fr/",
+     "language": "French/English Pendiente de verificación",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Pendiente de verificación"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "institute page",
+     "url": "https://imrb.inserm.fr/en/"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Julien Calderaro",
+     "position": "Professor, Pathology Department, Henri Mondor; IMRB team 'Viruses, Hepatology, Cancer'",
+     "profile_url": "https://imrb.inserm.fr/?p=17615",
+     "orcid": "0000-0002-5370-0807",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "digital pathology of hepatobiliary cancers",
+      "AI biomarkers",
+      "uncertainty-aware diagnosis"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1016/j.annonc.2026.02.018",
+       "year": 2026,
+       "title": "A confidence-based, artificial intelligence pathology model for diagnosis of intrahepatic cholangiocarcinoma",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1016/s1470-2045(23)00468-0",
+       "year": 2023,
+       "title": "Artificial intelligence-based pathology as a biomarker of sensitivity to atezolizumab–bevacizumab in patients with hepatocellular carcinoma: a multicentre retrospective study",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1038/s41467-023-43749-3",
+       "year": 2023,
+       "title": "Deep learning-based phenotyping reclassifies combined hepatocellular-cholangiocarcinoma",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Good for uncertainty quantification and selective prediction on histology; modality is pathology, limited radiology."
+    },
+    {
+     "name": "Jean-Michel Pawlotsky",
+     "position": "Team leader, 'Viruses, Hepatology, Cancer (VHC)', IMRB; Henri Mondor",
+     "profile_url": "https://imrb.inserm.fr/en/",
+     "orcid": "0000-0003-0745-7559",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "viral hepatitis",
+      "hepatology",
+      "liver cancer"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1128/aac.01721-25",
+       "year": 2026,
+       "title": "Optimization of the antiviral spectrum of cyclophilin inhibitors targeting respiratory viruses",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Team-leader/administrative home of the group; scientific profile is virology/hepatology, not imaging AI. Included as the host team leader only."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://imrb.inserm.fr/?p=17615",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "IMRB news: Calderaro of the Pawlotsky team; AI2CCA details"
+    },
+    {
+     "url": "https://imrb.inserm.fr/en/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "IMRB teams (VHC — Pawlotsky) and technological platforms"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0002-5370-0807/person",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID name match Calderaro; 0000-0003-0745-7559 Pawlotsky (employments: IMRB, UPEC, Henri Mondor)"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1016/j.annonc.2026.02.018",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref DOI verification"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Paris-East_Cr%C3%A9teil_University",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "UPEC inaugurated 1970 (secondary)"
+    }
+   ],
+   "group_id": "eu-creteil-calderaro"
+  },
+  {
+   "university": {
+    "official_name": "Karolinska Institutet (KI), Department of Oncology-Pathology; Karolinska University Hospital",
+    "country": "Sweden",
+    "city": "Stockholm (Solna)",
+    "founded": "Pendiente de verificación (not stated in the extract consulted; Wikipedia describes KI as a research-led medical university in Solna)",
+    "type": "Public medical university",
+    "history": "Karolinska Institutet is a research-led medical university in Solna, Stockholm, whose Nobel Assembly awards the Nobel Prize in Physiology or Medicine (Wikipedia, secondary source). Strand's group is part of the KI Department of Oncology-Pathology and is physically located at Karolinska University Hospital (L2:03, Solna).",
+    "url": "https://ki.se/en"
+   },
+   "faculty_department": "Department of Oncology-Pathology, Karolinska Institutet",
+   "research_institute": null,
+   "group": {
+    "official_name": "Computational Breast Imaging – Fredrik Strand's Group",
+    "established": "Pendiente de verificación",
+    "history": "The KI group page names Fredrik Strand (Docent) as group leader of a team of postdoctoral researchers, research engineers, PhD students (Diaz Resendiz, Jithendra, Kaur, Pisani) and affiliated researchers. Its Swedish Research Council grant 'Integrative digital diagnostics for therapy optimization in early breast cancer' ran 2022-01-01 to 2025-12-31. Founding year Pendiente de verificación.",
+    "url": "https://ki.se/en/research/research-areas-centres-and-networks/research-groups/computational-breast-imaging-fredrik-strands-group",
+    "distinctive": "Clinically embedded breast-cancer AI across the care pathway: lead of the ScreenTrustCAD trial (AI as one of two readers in Swedish screening), ScreenTrustMRI randomised trial of risk-based MRI screening, AI risk-prediction plus genetics (IMAxGENE), and RadioVal (Horizon Europe) AI radiomics for neoadjuvant response across mammography, MRI and ultrasound."
+   },
+   "associated_hospitals": [
+    "Karolinska University Hospital",
+    "Capio S:t Göran Hospital (ScreenTrustCAD partner)"
+   ],
+   "imaging_infrastructure": [
+    "Pendiente de verificación (group page lists thousands of pixel-level annotated mammography, MRI and ultrasound examinations but no scanner/compute inventory)"
+   ],
+   "facilities": [
+    "Annotated multimodal breast imaging collection with expert radiologist segmentations (group page)"
+   ],
+   "international_collaborations": [
+    "RadioVal — Horizon Europe — https://ki.se/en/research/research-areas-centres-and-networks/research-groups/computational-breast-imaging-fredrik-strands-group",
+    "KTH collaboration for risk algorithms — https://ki.se/en/research/research-areas-centres-and-networks/research-groups/computational-breast-imaging-fredrik-strands-group"
+   ],
+   "main_research_areas": [
+    "AI in breast screening",
+    "Risk prediction and supplemental MRI",
+    "Breast MRI/ultrasound segmentation",
+    "Therapy-response prediction",
+    "Quality assurance of AI"
+   ],
+   "current_priorities": [
+    "ScreenTrustMRI randomised trial",
+    "RadioVal reader study and radiomics",
+    "IMAxGENE risk + genetics",
+    "Equity and constancy testing of deployed AI"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "KI doctoral education (page https://ki.se/en/education/doctoral-education returned 404 on 2026-12-22)",
+     "url": "https://ki.se/en",
+     "language": "English",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Pendiente de verificación"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "group contact page",
+     "url": "https://ki.se/en/research/research-areas-centres-and-networks/research-groups/computational-breast-imaging-fredrik-strands-group"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Fredrik Strand",
+     "position": "Group leader; Docent, Department of Oncology-Pathology, KI",
+     "profile_url": "https://ki.se/en/research/research-areas-centres-and-networks/research-groups/computational-breast-imaging-fredrik-strands-group",
+     "orcid": "0000-0003-3910-7086",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "AI in breast screening",
+      "risk prediction",
+      "breast MRI/ultrasound AI"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1016/s0140-6736(26)01728-9",
+       "year": 2026,
+       "title": "Supplemental MRI screening for breast cancer in women identified as high risk using artificial intelligence in Sweden (ScreenTrustMRI): a randomised controlled trial",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1148/radiol.242566",
+       "year": 2025,
+       "title": "Human-AI Interaction in the ScreenTrustCAD Trial: Recall Proportion and Positive Predictive Value Related to Screening Mammograms Flagged by AI CAD versus a Human Reader",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1038/s41591-024-03093-5",
+       "year": 2024,
+       "title": "AI-based selection of individuals for supplemental MRI in population-based breast cancer screening: the randomized ScreenTrustMRI trial",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1016/s2589-7500(23)00153-x",
+       "year": 2023,
+       "title": "Artificial intelligence for breast cancer detection in screening mammography in Sweden: a prospective, population-based, paired-reader, non-inferiority study",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "RadioVal — Horizon Europe — https://ki.se/en/research/research-areas-centres-and-networks/research-groups/computational-breast-imaging-fredrik-strands-group",
+      "ScreenTrustMRI — randomised trial — https://ki.se/en/research/research-areas-centres-and-networks/research-groups/computational-breast-imaging-fredrik-strands-group",
+      "IMAxGENE — Swedish Cancer Society — https://ki.se/en/research/research-areas-centres-and-networks/research-groups/computational-breast-imaging-fredrik-strands-group",
+      "Integrative digital diagnostics for therapy optimization in early breast cancer — Swedish Research Council 2022-2025 — https://ki.se/en/research/research-areas-centres-and-networks/research-groups/computational-breast-imaging-fredrik-strands-group"
+     ],
+     "phd_supervision_experience": "Page lists 4 current PhD students (Diaz Resendiz, Jithendra, Kaur, Pisani); completed theses Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Excellent: randomised-trial design, non-inferiority testing, calibration and risk prediction on breast imaging — directly statistical."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://ki.se/en/research/research-areas-centres-and-networks/research-groups/computational-breast-imaging-fredrik-strands-group",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Group description, research areas, funding, staff list, location"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0003-3910-7086/person",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID name match; employments KI and Karolinska University Hospital"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1038/s41591-024-03093-5",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref DOI verification"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Karolinska_Institute",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "KI general description (secondary)"
+    }
+   ],
+   "group_id": "eu-ki-strand"
+  },
+  {
+   "university": {
+    "official_name": "Medical University of Vienna (MedUni Wien), Department of Dermatology",
+    "country": "Austria",
+    "city": "Vienna",
+    "founded": "1365 (direct successor of the medical faculty of the University of Vienna, founded 1365 by Rudolf IV; Wikipedia, secondary source)",
+    "type": "Public medical university",
+    "history": "MedUni Vienna is the direct successor of the University of Vienna's faculty of medicine founded in 1365 by Duke Rudolf IV, and one of the oldest medical schools in the world (Wikipedia). The Applied AI-research in Dermatology group is part of the Department of Dermatology (Währinger Gürtel 18-20, Vienna).",
+    "url": "https://www.meduniwien.ac.at/web/en/"
+   },
+   "faculty_department": "Department of Dermatology, Medical University of Vienna",
+   "research_institute": null,
+   "group": {
+    "official_name": "Applied AI-research in Dermatology",
+    "established": "Pendiente de verificación",
+    "history": "The group page names Harald Kittler and Philipp Tschandl as principal investigators and lists projects DERMONAUT (digital teaching platform), AI in Dermatology Summit 2026 and AUTODIAL (computational methods for dermatopathology data). Founding date and earlier leadership: Pendiente de verificación. Kittler and Tschandl co-authored the 2019-2020 expert-level skin-cancer CNN, human-computer collaboration and HAM10000-era studies cited in groups.json.",
+    "url": "https://dermatologie.meduniwien.ac.at/en/applied-ai-research-in-dermatology",
+    "distinctive": "Clinically validated AI for dermoscopy and dermatopathology: large reader studies, human-computer collaboration, multimodal datasets (MILK10k) and decision-support models (reinforcement learning). Imaging is dermoscopic/clinical and histopathological rather than radiological."
+   },
+   "associated_hospitals": [
+    "Vienna General Hospital (AKH Wien) — Pendiente de verificación on page consulted"
+   ],
+   "imaging_infrastructure": [
+    "Pendiente de verificación"
+   ],
+   "facilities": [
+    "DERMONAUT learning platform and AI in Dermatology Summit 2026 (group projects page)"
+   ],
+   "international_collaborations": [
+    "Reader/dataset collaborations: MILK10k (ISIC-related) — https://doi.org/10.1016/j.jid.2025.06.1594",
+    "Reinforcement-learning decision support (Nature Medicine 2023) — https://doi.org/10.1038/s41591-023-02475-5"
+   ],
+   "main_research_areas": [
+    "Dermoscopy AI",
+    "Human-AI collaboration",
+    "Dermatopathology AI",
+    "Multimodal skin cancer datasets"
+   ],
+   "current_priorities": [
+    "AUTODIAL computational dermatopathology",
+    "Clinical evaluation and transparent validation of AI",
+    "MILK10k multimodal toolkit"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "MedUni Vienna PhD & Doctoral Programmes (index linked from meduniwien.ac.at; specific programme for this group Pendiente de verificación)",
+     "url": "https://www.meduniwien.ac.at/web/en/",
+     "language": "English Pendiente de verificación",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Pendiente de verificación"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "group contact page",
+     "url": "https://dermatologie.meduniwien.ac.at/en/applied-ai-research-in-dermatology"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Harald Kittler",
+     "position": "Univ.Prof. Dr.; Principal Investigator, Applied AI-research in Dermatology",
+     "profile_url": "https://dermatologie.meduniwien.ac.at/en/applied-ai-research-in-dermatology",
+     "orcid": "0000-0002-0051-8016",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "dermoscopy",
+      "melanoma diagnosis",
+      "AI decision support"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1016/j.jid.2025.06.1594",
+       "year": 2026,
+       "title": "MILK10k: A Hierarchical Multimodal Imaging-Learning Toolkit for Diagnosing Pigmented and Nonpigmented Skin Cancer and its Simulators",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1016/j.jid.2023.10.004",
+       "year": 2024,
+       "title": "Artificial Intelligence in Skin Cancer Diagnosis: A Reality Check",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1038/s41591-023-02475-5",
+       "year": 2023,
+       "title": "A reinforcement learning model for AI-based decision support in skin cancer",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "AUTODIAL — funder Pendiente de verificación — https://dermatologie.meduniwien.ac.at/en/applied-ai-research-in-dermatology/projects/"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Good for reader-study statistics and human-AI evaluation; imaging is dermatological."
+    },
+    {
+     "name": "Philipp Tschandl",
+     "position": "ap.Prof. Priv.Doz. Dipl.-Ing. Dr., PhD; Principal Investigator",
+     "profile_url": "https://dermatologie.meduniwien.ac.at/en/applied-ai-research-in-dermatology",
+     "orcid": "0000-0003-0391-7810",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "deep learning for skin lesions",
+      "datasets and benchmarks",
+      "human-computer collaboration"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1016/j.jid.2025.06.1594",
+       "year": 2026,
+       "title": "MILK10k: A Hierarchical Multimodal Imaging-Learning Toolkit for Diagnosing Pigmented and Nonpigmented Skin Cancer and its Simulators",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1111/jdv.18996",
+       "year": 2023,
+       "title": "Integrated diagnosis of nevi with severely atypical features and impact of second opinions",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.5826/dpc.1203a126",
+       "year": 2022,
+       "title": "Comparison of convolutional neural network architectures for robustness against common artefacts in dermatoscopic images",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "AUTODIAL — funder Pendiente de verificación — https://dermatologie.meduniwien.ac.at/en/applied-ai-research-in-dermatology/projects/"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Strong methodological fit (robustness, benchmarking, human-AI interaction) for a statistics-trained candidate."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://dermatologie.meduniwien.ac.at/en/applied-ai-research-in-dermatology",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Group description and PIs"
+    },
+    {
+     "url": "https://dermatologie.meduniwien.ac.at/en/applied-ai-research-in-dermatology/projects/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Group projects: DERMONAUT, AI in Dermatology Summit 2026, AUTODIAL"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0003-0391-7810/person",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID name match Tschandl; 0000-0002-0051-8016 Kittler (employed MedUni Vienna)"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1016/j.jid.2025.06.1594",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref DOI verification"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Medical_University_of_Vienna",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "founding 1365 (secondary)"
+    }
+   ],
+   "group_id": "eu-vienna-derm-ai"
+  },
+  {
+   "university": {
+    "official_name": "KU Leuven (TARGID, Translational Research in GastroIntestinal Disorders) / University Hospitals Leuven (UZ Leuven)",
+    "country": "Belgium",
+    "city": "Leuven",
+    "founded": "Pendiente de verificación (not stated in the extract consulted; Wikipedia: public research university in Leuven)",
+    "type": "Public research university; university hospital",
+    "history": "KU Leuven is a public research university in Leuven, Belgium (Wikipedia, secondary source). Raf Bisschops is professor in the Faculty of Medicine, unit Translational Research in GastroIntestinal Disorders (TARGID), Department of Chronic Diseases and Metabolism, based at UZ Leuven (Herestraat 49). His projects list him as promotor for AI-in-endoscopy projects from 2019 to 2030; a second, engineering-side promotor, Frederik Maes (ESAT-PSI), co-leads EndoQ.",
+    "url": "https://www.kuleuven.be/english/"
+   },
+   "faculty_department": "Faculty of Medicine, Department of Chronic Diseases and Metabolism (TARGID); Faculty of Engineering Science, Department of Electrical Engineering (ESAT-PSI) for the engineering partner",
+   "research_institute": "TARGID; ESAT — Processing Speech and Images (PSI); Medical Imaging Research Center",
+   "group": {
+    "official_name": "Endoscopy AI team (Bisschops, TARGID) with ESAT-PSI (Maes)",
+    "established": "Pendiente de verificación",
+    "history": "The KU Leuven who's-who page for Bisschops lists successive AI-in-endoscopy projects as promotor: implementation of AI in colonoscopic diagnostics (2019-2024), clinical implementation of AI in routine colonoscopy (2021-2024), AI for deep profiling of colorectal polyps (2022-2027), development and implementation of AI for detection and characterisation of colorectal disease (2022-2027), explainable AI for optical lesion invasion depth in early colorectal cancer (2025-2030), and defining endoscopic healing in IBD (2026-2030). EndoQ (AI-assisted colonoscopy reporting; 1 Aug 2024 - 31 Jul 2026, funder Agentschap Innoveren en Ondernemen) is promoted by Frederik Maes with fellow Tom Eelbode. The group's official name is Pendiente de verificación.",
+    "url": "https://www.kuleuven.be/wieiswie/en/person/00031939",
+    "distinctive": "Gastroenterology-led clinical AI in endoscopy with an engineering partner: real-time computer-aided polyp detection (CADe), CADx/histology-remission scoring in ulcerative colitis, and quality/reporting tools; long, continuous, funded project pipeline. Imaging is endoscopic video, relevant to colorectal cancer detection."
+   },
+   "associated_hospitals": [
+    "University Hospitals Leuven (UZ Leuven)"
+   ],
+   "imaging_infrastructure": [
+    "Pendiente de verificación"
+   ],
+   "facilities": [
+    "Pendiente de verificación"
+   ],
+   "international_collaborations": [
+    "ClinicalTrials.gov NCT04442607 (AI endoscopy study listed in groups.json) — https://clinicaltrials.gov/study/NCT04442607"
+   ],
+   "main_research_areas": [
+    "Colorectal polyp detection (CADe) and characterisation",
+    "AI endoscopy in IBD",
+    "Early colorectal cancer invasion depth",
+    "Barrett's esophagus surveillance",
+    "Endoscopy reporting quality"
+   ],
+   "current_priorities": [
+    "Explainable AI for lesion invasion depth (2025-2030)",
+    "Endoscopic healing in IBD (2026-2030)",
+    "EndoQ structured automated reporting"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "KU Leuven doctoral programme via Biomedical Sciences / Engineering Science doctoral schools (page not retrieved: KU Leuven phd URLs returned 404)",
+     "url": "https://www.kuleuven.be/english/",
+     "language": "English",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Pendiente de verificación"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "staff who's-who page",
+     "url": "https://www.kuleuven.be/wieiswie/en/person/00031939"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Raf Bisschops",
+     "position": "Professor, Faculty of Medicine, TARGID, KU Leuven; gastroenterologist at UZ Leuven",
+     "profile_url": "https://www.kuleuven.be/wieiswie/en/person/00031939",
+     "orcid": "0000-0002-9994-8226",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "AI endoscopy",
+      "colorectal polyp detection",
+      "IBD endoscopy"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1055/a-2541-0103",
+       "year": 2025,
+       "title": "Real-time automated assessment of histological disease activity in patients with ulcerative colitis using single-wavelength endoscopy technology",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1136/gutjnl-2024-331943",
+       "year": 2024,
+       "title": "Clinical consequences of computer-aided colorectal polyp detection",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1093/ecco-jcc/jjae180",
+       "year": 2024,
+       "title": "Development of an Automated Tool for the Estimation of Histological Remission in Ulcerative Colitis Using Single-Wavelength Endoscopy Technology",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Explainable AI for Optical Assessment of Lesion Invasion Depth in Early Colorectal Cancer (2025-2030) — funder Pendiente de verificación — https://www.kuleuven.be/wieiswie/en/person/00031939",
+      "Defining endoscopic healing in IBD (2026-2030) — https://www.kuleuven.be/wieiswie/en/person/00031939",
+      "Artificial intelligence for deep profiling and characterization of colorectal polyps (2022-2027) — https://www.kuleuven.be/wieiswie/en/person/00031939"
+     ],
+     "phd_supervision_experience": "Listed as 'Promotor' on at least 9 KU Leuven projects (2019-2030) — https://www.kuleuven.be/wieiswie/en/person/00031939; thesis list Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Good: reader-study and trial statistics for CADe/CADx; endoscopic video rather than radiology."
+    },
+    {
+     "name": "Frederik Maes",
+     "position": "Full professor, Department of Electrical Engineering (ESAT), PSI; Medical Imaging Research Center, KU Leuven",
+     "profile_url": "https://www.kuleuven.be/wieiswie/en/person/U0007203",
+     "orcid": "0000-0003-0027-1479",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "medical image computing",
+      "deep learning for medical images"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1007/978-3-032-38186-6_35",
+       "year": 2026,
+       "title": "Uncovering Interpretable Point-Wise Image Correspondences from Deep Segmentation Features",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.3389/fmedt.2026.1823048",
+       "year": 2026,
+       "title": "An automated deep learning-based pipeline for 3D characterisation of the murine upper airway from micro-CT",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "EndoQ — Quality support for colonoscopy with AI — Agentschap Innoveren en Ondernemen (HBC.2024.0245), 2024-2026 — https://research.kuleuven.be/portal/en/project/3E240694"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Strong methodological/engineering supervision for a statistics-trained candidate on image computing."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.kuleuven.be/wieiswie/en/person/00031939",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Bisschops role, unit, ORCID link, AI-in-endoscopy promotor projects"
+    },
+    {
+     "url": "https://research.kuleuven.be/portal/en/project/3E240694",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "EndoQ project: promotor Maes, fellow Eelbode, funder, period"
+    },
+    {
+     "url": "https://www.kuleuven.be/wieiswie/en/person/U0007203",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Maes role, ESAT-PSI"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0003-0027-1479/person",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID name match Maes (employed KU Leuven)"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1055/a-2541-0103",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref DOI verification"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/KU_Leuven",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "general description (secondary)"
+    }
+   ],
+   "group_id": "eu-leuven"
+  },
+  {
+   "university": {
+    "official_name": "University of Warwick",
+    "country": "United Kingdom (England)",
+    "city": "Coventry",
+    "founded": "1965 (Royal Charter; approved 1961)",
+    "type": "Public research university (Russell Group)",
+    "history": "Approved by the UK government in 1961, first graduate intake 1964, Royal Charter 1965; Warwick Medical School opened 2000 and University Hospital Coventry with a university clinical sciences building opened in 2006 (existing dossier, citing Warwick and Wikipedia). The TIA lab grew under Nasir Rajpoot from 2012 into the cross-faculty TIA Centre, computational partner of the PathLAKE digital-pathology consortium announced November 2018 with UHCW and Philips.",
+    "url": "https://warwick.ac.uk/"
+   },
+   "faculty_department": "Department of Computer Science (cross-faculty centre with Warwick Medical School links)",
+   "research_institute": "Tissue Image Analytics (TIA) Centre",
+   "group": {
+    "official_name": "Tissue Image Analytics (TIA) Centre",
+    "established": "TIA lab 2012 (Rajpoot page: founding Director since 2012); centre founding year not stated",
+    "history": "Led by founding Director Nasir Rajpoot from 2012; his official profile page says he held the directorship 'since 2012 until October 2026'. LEADERSHIP CHANGE CONFIRMED on the official Warwick TIA team page (read 2026-12-22): Fayyaz Minhas is now listed as 'Director (Tissue Image Analytics Centre)', Rajpoot as Professor in Core Faculty; Minhas's own page also lists him as Director. The TIA team page lists David Snead (UHCW) as Director of PathLAKE CoE. The centre also hosts open-source TIAToolbox and the Histofy Ltd spin-out (Rajpoot).",
+    "url": "https://warwick.ac.uk/tia",
+    "distinctive": "Computational pathology centre that created widely used nuclear segmentation (HoVer-Net), open-source TIAToolbox, graph/kernel slide representations (SlideGraph+, HistoKernel) and externally validated oral epithelial dysplasia transformation models; strong UK NHS and international clinical affiliate network."
+   },
+   "associated_hospitals": [
+    "University Hospitals Coventry and Warwickshire NHS Trust (UHCW) — PathLAKE lead partner"
+   ],
+   "imaging_infrastructure": [
+    "PathLAKE data lake of digitised pathology from five NHS labs (computational arm led from Warwick) — https://warwick.ac.uk/fac/cross_fac/pathlake/about",
+    "GPU/compute hardware: Pendiente de verificación"
+   ],
+   "facilities": [
+    "TIAToolbox open-source library — https://warwick.ac.uk/tia",
+    "TIA systems administrator and centre manager listed — https://warwick.ac.uk/fac/cross_fac/tia/people/"
+   ],
+   "international_collaborations": [
+    "Clinical affiliates incl. Prof Ian Cree (IARC/WHO, France) and honorary fellows from Edinburgh, Birmingham, Daiichi Sankyo — https://warwick.ac.uk/fac/cross_fac/tia/people/",
+    "PathLAKE consortium (Philips, UHCW) — https://warwick.ac.uk/fac/cross_fac/pathlake/about"
+   ],
+   "main_research_areas": [
+    "Nuclear segmentation/classification",
+    "Weakly supervised biomarker prediction",
+    "Oral epithelial dysplasia transformation",
+    "Tumour microenvironment markers",
+    "Graph/kernel WSI learning"
+   ],
+   "current_priorities": [
+    "Foundation-model MIL for cervical CMS",
+    "Pan-cancer kernel modelling (HistoKernel)",
+    "LUAD growth-pattern TIL markers",
+    "Histofy collaborative studentship"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "Computer Science MPhil/PhD (P-G5P9)",
+     "url": "https://warwick.ac.uk/study/postgraduate/courses/phd-computer-science/",
+     "language": "English",
+     "duration": "3-4 years full-time; up to 7 part-time",
+     "admission_cycle": "Visa applicants for Sept/Oct 2027 start: by 2 August 2027; start 4 October 2027; supervisor must be identified; IELTS 6.5 (no component <6.0); overseas fee GBP 33,110 (2026-27) — prior dossier"
+    },
+    {
+     "name": "Biomedical AI PhD (P-F10D)",
+     "url": "https://warwick.ac.uk/study/postgraduate/courses/phd-biomedical-ai/",
+     "language": "English",
+     "duration": "3-4 years full-time; up to 7 part-time",
+     "admission_cycle": "Same deadlines; research proposal aligned with supervisor required (prior dossier)"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "group contact page / expression of interest",
+     "url": "https://warwick.ac.uk/fac/cross_fac/tia/doctoralstudies"
+    },
+    {
+     "type": "graduate school / department admissions",
+     "url": "https://warwick.ac.uk/study/postgraduate/apply/"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Fayyaz ul Amir Afsar Minhas",
+     "position": "Associate Professor of Intelligent Systems in Biology and Medicine; Director of the TIA Centre (Warwick TIA team page, 2026-12-22); PI of PRISM lab",
+     "profile_url": "https://warwick.ac.uk/fac/sci/dcs/people/fayyaz_minhas/",
+     "orcid": "0000-0001-9129-1189",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "graph/kernel/causal slide representations",
+      "biases and confounders in histopathology AI",
+      "biomedical foundation models"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1016/j.media.2025.103491",
+       "year": 2025,
+       "title": "HistoKernel: Whole slide image level Maximum Mean Discrepancy kernels for pan-cancer predictive modelling",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1038/s41698-024-00778-5",
+       "year": 2025,
+       "title": "Deep learning for predicting prognostic consensus molecular subtypes in cervical cancer from histology images",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "EPSRC EP/W02909X/1 Causal modelling with graph neural networks in computational pathology (PI) — EPSRC — prior dossier",
+      "MRC industry-collaborative studentship 3106619 with Histofy — MRC — prior dossier"
+     ],
+     "phd_supervision_experience": "Alumni with co-supervision not extracted (prior dossier)",
+     "advertised_phd_opportunities": "Online TIA Centre expression-of-interest form (open at any time) — https://warwick.ac.uk/fac/cross_fac/tia/doctoralstudies; the same page states 'There are no live calls for applications at the moment' (read 2026-12-22)",
+     "accepting_students": "His page states: 'If you are prospective PhD, Masters or undergraduate student interested in working with me, please click here for details' (https://warwick.ac.uk/fac/sci/dcs/people/fayyaz_minhas/) — an invitation, not a statement that a funded place exists",
+     "fit_statistics_ai_imaging": "Excellent: kernel methods, causality and confounding in histopathology AI."
+    },
+    {
+     "name": "Nasir M. Rajpoot",
+     "position": "Professor of Computational Pathology; founding Director of the TIA Centre 2012 to October 2026 (own page); now listed as Professor, Core Faculty",
+     "profile_url": "https://warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/",
+     "orcid": "0000-0002-4706-1308",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "computational pathology",
+      "oral epithelial dysplasia",
+      "tumour microenvironment",
+      "biomarkers"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1038/s43856-025-00873-z",
+       "year": 2025,
+       "title": "Development and validation of an artificial intelligence-based pipeline for predicting oral epithelial dysplasia malignant transformation",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1002/path.6094",
+       "year": 2023,
+       "title": "A digital score of peri‐epithelial lymphocytic activity predicts malignant transformation in oral epithelial dysplasia",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "PathLAKE co-director (until his directorship end; TIA page now lists Snead as PathLAKE CoE Director) — UKRI/Innovate UK — https://warwick.ac.uk/fac/cross_fac/pathlake/about",
+      "Histofy Ltd (leadership since Feb 2024) — spin-out"
+     ],
+     "phd_supervision_experience": "Listed as potential PhD supervisor on TIA doctoral page; alumni list shows PhD completions 2013-2026 — https://warwick.ac.uk/fac/cross_fac/tia/people/",
+     "advertised_phd_opportunities": "Online TIA Centre expression-of-interest form (open at any time) — https://warwick.ac.uk/fac/cross_fac/tia/doctoralstudies; the same page states 'There are no live calls for applications at the moment' (read 2026-12-22)",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Strong; senior leader of weakly supervised pathology AI; pathology is the modality."
+    },
+    {
+     "name": "Shan E Ahmed Raza",
+     "position": "Associate Professor in Computer Science; TIA Core Faculty; lead developer of TIAToolbox",
+     "profile_url": "https://warwick.ac.uk/fac/sci/dcs/people/shan_raza/",
+     "orcid": "0000-0002-1097-1738",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "computational pathology",
+      "spatial/multiplex imaging",
+      "reproducible open-source AI"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1002/path.6498",
+       "year": 2025,
+       "title": "Novel growth pattern‐specific digital marker of TILs improves stratification of lung adenocarcinoma patients",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1007/978-3-032-25180-0_6",
+       "year": 2026,
+       "title": "Efficient Classification of Atypical vs. Normal Mitotic Figures Using LoRA-Fine-Tuned Foundation Models",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "TIAToolbox lead development — Pendiente de verificación funder — https://warwick.ac.uk/tia"
+     ],
+     "phd_supervision_experience": "Last author of AlRubaian et al. (PhD completed 2026) — prior dossier",
+     "advertised_phd_opportunities": "Online TIA Centre expression-of-interest form (open at any time) — https://warwick.ac.uk/fac/cross_fac/tia/doctoralstudies; the same page states 'There are no live calls for applications at the moment' (read 2026-12-22)",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Strong for reproducible, foundation-model-based pathology pipelines."
+    },
+    {
+     "name": "Adam J. Shephard",
+     "position": "Assistant Professor, Department of Computer Science; TIA Core Faculty",
+     "profile_url": "https://warwick.ac.uk/fac/sci/dcs/people/adam_shephard/",
+     "orcid": "0000-0003-0969-2990",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "oral epithelial dysplasia",
+      "head and neck and breast DCIS",
+      "multimodal learning"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1038/s43856-025-00873-z",
+       "year": 2025,
+       "title": "Development and validation of an artificial intelligence-based pipeline for predicting oral epithelial dysplasia malignant transformation",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1038/s41698-024-00624-8",
+       "year": 2024,
+       "title": "A fully automated and explainable algorithm for predicting malignant transformation in oral epithelial dysplasia",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "OMTscore / ODYN oral dysplasia projects — see prior dossier"
+     ],
+     "phd_supervision_experience": "Listed as potential PhD supervisor on TIA doctoral page",
+     "advertised_phd_opportunities": "Online TIA Centre expression-of-interest form (open at any time) — https://warwick.ac.uk/fac/cross_fac/tia/doctoralstudies; the same page states 'There are no live calls for applications at the moment' (read 2026-12-22)",
+     "accepting_students": "His page: 'I welcome enquiries from prospective MSc and PhD students' (https://warwick.ac.uk/fac/sci/dcs/people/adam_shephard/) — an invitation to enquire, not a confirmed vacancy",
+     "fit_statistics_ai_imaging": "Good for externally validated, explainable clinical-risk models."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://warwick.ac.uk/fac/cross_fac/tia/people/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Official TIA team page: Minhas listed as Director; Rajpoot Professor; Raza and Shephard core faculty; affiliates"
+    },
+    {
+     "url": "https://warwick.ac.uk/fac/sci/dcs/people/nasir_rajpoot/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Rajpoot: founding Director 2012 'until October 2026'"
+    },
+    {
+     "url": "https://warwick.ac.uk/fac/sci/dcs/people/fayyaz_minhas/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Minhas: Director TIA Centre, PRISM PI; availability sentence"
+    },
+    {
+     "url": "https://warwick.ac.uk/fac/cross_fac/tia/doctoralstudies",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "TIA doctoral studies; no live calls; expression-of-interest form"
+    },
+    {
+     "url": "https://warwick.ac.uk/tia",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Centre homepage, TIAToolbox"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0001-9129-1189/person",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID name matches for Minhas, Rajpoot (0000-0002-4706-1308), Shephard (0000-0003-0969-2990), Raza (0000-0002-1097-1738)"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1016/j.media.2025.103491",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref DOI verification"
+    },
+    {
+     "url": "/mnt/c/Users/USUARIO/Documents/lf-atlas/posts/becas-investigacion-doctoral/_research/deep/uk-warwick-tia.json",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Existing deep dossier (2026-12-18), local file"
+    }
+   ],
+   "group_id": "uk-warwick-tia"
+  },
+  {
+   "university": {
+    "official_name": "Imperial College London, Faculty of Medicine, Department of Surgery and Cancer",
+    "country": "United Kingdom (England)",
+    "city": "London",
+    "founded": "1907 (Royal College of Science and Royal School of Mines merged; City and Guilds joined 1910)",
+    "type": "Public research university",
+    "history": "Imperial College London's history begins with Prince Albert's vision of a South Kensington cultural district; in 1907 the Royal College of Science and Royal School of Mines merged to form Imperial College, with City and Guilds College joining in 1910 (Wikipedia, secondary source). The Cancer Imaging group sits in the Department of Surgery and Cancer at the Hammersmith Campus (Commonwealth Building).",
+    "url": "https://www.imperial.ac.uk/"
+   },
+   "faculty_department": "Faculty of Medicine — Department of Surgery and Cancer",
+   "research_institute": "Comprehensive Cancer Imaging Centre (CCIC); Imperial Experimental Cancer Medicine Centre; CRUK Convergence Science Centre",
+   "group": {
+    "official_name": "Cancer Imaging (group lead Prof Eric Aboagye); sub-group Translational Cancer AI (Dr Mitch Chen)",
+    "established": "Pendiente de verificación",
+    "history": "The Cancer Imaging group page states aims of developing PET, MRI and ultrasound methods for clinical studies of cancer biology and pharmacology and training the next generation of imaging scientists; group lead is Prof Eric Aboagye. A separate Translational Cancer AI group (contact Dr Mitch Chen, MRC Clinician Scientist and consultant cardiothoracic radiologist at Charing Cross Hospital) integrates CT and FDG-PET with spatial profiling for explainable lung-cancer biomarkers; its listed funders include MRC, CRUK Convergence Science Centre, NIHR Imperial BRC and the Academy of Medical Sciences. Founding years: Pendiente de verificación.",
+    "url": "https://www.imperial.ac.uk/department-surgery-cancer/research/cancer/groups/cancer-imaging-/",
+    "distinctive": "Imaging-genomics and radiomics for lung and ovarian cancer (PET/CT/MRI), linking imaging with tissue metabolome and spatial profiling, with multicohort validation and an explainable-biomarker focus."
+   },
+   "associated_hospitals": [
+    "Imperial College Healthcare NHS Trust (Charing Cross Hospital)",
+    "Hammersmith Hospital campus"
+   ],
+   "imaging_infrastructure": [
+    "PET, MRI and ultrasound research for clinical and tumour-model studies (group page) — scanner inventory Pendiente de verificación"
+   ],
+   "facilities": [
+    "Imperial Experimental Cancer Medicine Centre; CRUK Convergence Science Centre; North West London Pathology (funder/collaborator list on Translational Cancer AI page)"
+   ],
+   "international_collaborations": [
+    "Pendiente de verificación (group page lists collaborators but no external partner names retrieved)"
+   ],
+   "main_research_areas": [
+    "PET/MRI/US cancer imaging",
+    "Radiomics and imaging-genomics",
+    "Lung cancer AI biomarkers",
+    "Ovarian cancer imaging prognostics"
+   ],
+   "current_priorities": [
+    "Explainable imaging-clinical biomarkers for NSCLC prognosis (EJNMMI 2025)",
+    "End-to-end segmentation + radiomics in ovarian cancer (Lancet Digital Health 2026)",
+    "Radiogenomic biomarkers for EGFR targeting (Sci Rep 2026)"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "Imperial College PhD in the Faculty of Medicine (programme page for this group not located; generic faculty page returned 200)",
+     "url": "https://www.imperial.ac.uk/study/pg/medicine/",
+     "language": "English",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Pendiente de verificación"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "group contact page",
+     "url": "https://www.imperial.ac.uk/department-surgery-cancer/research/cancer/groups/cancer-imaging-/"
+    },
+    {
+     "type": "sub-group contact page",
+     "url": "https://www.imperial.ac.uk/department-surgery-cancer/research/cancer/groups/translational-cancer-ai/"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Eric O. Aboagye",
+     "position": "Professor, FMedSci; lead of Cancer Imaging group, Department of Surgery & Cancer",
+     "profile_url": "https://profiles.imperial.ac.uk/eric.aboagye",
+     "orcid": "0000-0003-2276-6771",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "PET/MRI cancer imaging",
+      "radiomics",
+      "imaging-genomics"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1007/s00259-025-07659-4",
+       "year": 2025,
+       "title": "An explainable imaging-clinical biomarker for non-small cell lung cancer prognostication based on normalised hotspot to centroid distance and [18F]FDG PET/CT radiomics",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1016/j.landig.2025.100955",
+       "year": 2026,
+       "title": "End-to-end integrative segmentation and radiomics prognostic models for risk stratification of high-grade serous ovarian cancer: a retrospective multicohort study",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1038/s41598-026-42948-4",
+       "year": 2026,
+       "title": "A radio-genomics biomarker for precision epidermal growth factor receptor mutation targeting therapy in non-small cell lung cancer",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1038/s41698-024-00502-3",
+       "year": 2024,
+       "title": "Deep representation learning of tissue metabolome and computed tomography annotates NSCLC classification and prognosis",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación (profile lists MRes Bioimaging Sciences tag; no thesis list)",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Strong: multicohort prognostic modelling, ML method comparison for recurrence/death prediction."
+    },
+    {
+     "name": "Mitch Chen",
+     "position": "Dr; MRC Clinician Scientist, Group Leader (Translational Cancer AI), consultant cardiothoracic radiologist, Charing Cross Hospital",
+     "profile_url": "https://profiles.imperial.ac.uk/mitchell.chen",
+     "orcid": "0000-0002-3779-5615",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "explainable imaging biomarkers",
+      "lung cancer CT/PET AI",
+      "spatial profiling integration"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1007/s00259-025-07659-4",
+       "year": 2025,
+       "title": "An explainable imaging-clinical biomarker for non-small cell lung cancer prognostication based on normalised hotspot to centroid distance and [18F]FDG PET/CT radiomics",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1016/j.landig.2025.100955",
+       "year": 2026,
+       "title": "End-to-end integrative segmentation and radiomics prognostic models for risk stratification of high-grade serous ovarian cancer: a retrospective multicohort study",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1016/j.crad.2025.107165",
+       "year": 2026,
+       "title": "Radiomics in clinical radiology: advances, challenges, and future directions",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Translational Cancer AI — funders MRC, CRUK Convergence Science Centre, NIHR Imperial BRC, Academy of Medical Sciences — https://www.imperial.ac.uk/department-surgery-cancer/research/cancer/groups/translational-cancer-ai/"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Good: radiologist-led, dual training in computing and medicine; explainability and multicohort validation."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.imperial.ac.uk/department-surgery-cancer/research/cancer/groups/cancer-imaging-/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Cancer Imaging group: lead, scope, PET/MRI/US"
+    },
+    {
+     "url": "https://www.imperial.ac.uk/department-surgery-cancer/research/cancer/groups/translational-cancer-ai/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Translational Cancer AI: leader contact, funders, aims"
+    },
+    {
+     "url": "https://profiles.imperial.ac.uk/eric.aboagye",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Aboagye profile and ORCID"
+    },
+    {
+     "url": "https://profiles.imperial.ac.uk/mitchell.chen",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Chen role, ORCID"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1007/s00259-025-07659-4",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref DOI verification"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Imperial_College_London",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Founding 1907 (secondary)"
+    }
+   ],
+   "group_id": "uk-imperial-cancer-imaging-aboagye"
+  },
+  {
+   "university": {
+    "official_name": "University of Cambridge, School of Clinical Medicine, Department of Radiology",
+    "country": "United Kingdom (England)",
+    "city": "Cambridge",
+    "founded": "1209",
+    "type": "Collegiate public research university",
+    "history": "Founded in 1209 after scholars left Oxford; second-oldest university in the English-speaking world (Wikipedia, secondary source). Gilbert's group is in the Department of Radiology within the School of Clinical Medicine, with clinical work at Cambridge University Hospitals NHS Foundation Trust.",
+    "url": "https://www.cam.ac.uk/"
+   },
+   "faculty_department": "School of Clinical Medicine — Department of Radiology",
+   "research_institute": null,
+   "group": {
+    "official_name": "Gilbert group (breast imaging and AI evaluation), Department of Radiology",
+    "established": "Pendiente de verificación",
+    "history": "Fiona Gilbert (Professor of Radiology; past President of the European Society of Breast Imaging; Lead advisor for AI in clinical radiology to the Royal College of Radiologists) led the CRUK-funded BRAID trial of supplemental imaging in dense breasts (interim results in The Lancet) and co-leads the EDITH programme (Early Detection using Information Technology in Health), a large prospective randomised trial on how AI should be used in mammography screening (profile page). Group founding date is Pendiente de verificación.",
+    "url": "https://www.medschl.cam.ac.uk/fiona-gilbert",
+    "distinctive": "Independent, UK screening-programme-scale evaluation of commercial/academic breast-cancer AI (eight-algorithm evaluation, triage, interval-cancer detection, risk prediction) with randomised and prospective trial designs."
+   },
+   "associated_hospitals": [
+    "Cambridge University Hospitals NHS Foundation Trust (Addenbrooke's)"
+   ],
+   "imaging_infrastructure": [
+    "Pendiente de verificación (profile mentions novel sodium MRI techniques; no scanner inventory)"
+   ],
+   "facilities": [
+    "BRAID trial and EDITH programme infrastructure (profile page)"
+   ],
+   "international_collaborations": [
+    "Academic and commercial AI developers (profile states collaborations; partners not named) — https://www.medschl.cam.ac.uk/fiona-gilbert"
+   ],
+   "main_research_areas": [
+    "Breast screening AI evaluation",
+    "Supplemental imaging in dense breasts",
+    "Risk prediction",
+    "Sodium MRI"
+   ],
+   "current_priorities": [
+    "EDITH randomised AI-in-screening trial",
+    "Independent multi-algorithm benchmarks (Eur Radiol 2026)",
+    "Risk prediction in triennial screening"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "Cambridge postgraduate research degree (PhD) via University admissions; specific radiology/clinical medicine route Pendiente de verificación",
+     "url": "https://www.postgraduate.study.cam.ac.uk/",
+     "language": "English",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Pendiente de verificación"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "staff profile",
+     "url": "https://www.medschl.cam.ac.uk/fiona-gilbert"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Fiona J. Gilbert",
+     "position": "Professor of Radiology, Department of Radiology, University of Cambridge; Lead advisor for AI for Clinical Radiology, Royal College of Radiologists",
+     "profile_url": "https://www.medschl.cam.ac.uk/fiona-gilbert",
+     "orcid": "0000-0002-0124-9962",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "breast imaging",
+      "AI evaluation in screening",
+      "early detection and response biomarkers"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1007/s00330-026-12997-4",
+       "year": 2026,
+       "title": "Independent evaluation of eight deep learning breast cancer detection algorithms as a second reader and for triage in a UK breast screening cohort",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1148/radiol.250391",
+       "year": 2025,
+       "title": "Evaluation of a Mammography-based Deep Learning Model for Breast Cancer Risk Prediction in a Triennial Screening Program",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1148/radiol.233147",
+       "year": 2024,
+       "title": "Deep Learning Algorithms for Breast Cancer Detection in a UK Screening Cohort: As Stand-alone Readers and Combined with Human Readers",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "EDITH — Early Detection using Information Technology in Health — funder Pendiente de verificación — https://www.medschl.cam.ac.uk/fiona-gilbert",
+      "BRAID — CRUK programme grant — https://www.medschl.cam.ac.uk/fiona-gilbert"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación (profile states >300 publications; no thesis list)",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Excellent for evaluation statistics: diagnostic accuracy, reader/AI comparison, triage thresholds, screening-trial design."
+    },
+    {
+     "name": "Sarah E. Hickman",
+     "position": "Researcher affiliated with University of Cambridge and Barts Health NHS Trust (ORCID); exact title Pendiente de verificación",
+     "profile_url": "Pendiente de verificación",
+     "orcid": "0000-0002-4637-7300",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "breast screening AI",
+      "mammography triage"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1148/radiol.231173",
+       "year": 2023,
+       "title": "Mammography Breast Cancer Screening Triage Using Deep Learning: A UK Retrospective Study",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1148/radiol.233147",
+       "year": 2024,
+       "title": "Deep Learning Algorithms for Breast Cancer Detection in a UK Screening Cohort: As Stand-alone Readers and Combined with Human Readers",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1148/radiol.251309",
+       "year": 2026,
+       "title": "Artificial Intelligence Detection Scores in Screening Mammography for Early Breast Cancer Alerts",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "First author of the group's main screening-AI evaluations; likely co-supervisor candidate but role is Pendiente de verificación."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.medschl.cam.ac.uk/fiona-gilbert",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Gilbert profile: role, BRAID, EDITH, RCR AI lead, publications count"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0002-0124-9962/person",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID: Gilbert employed at Cambridge University Hospitals and University of Cambridge"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0002-4637-7300/person",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID: Hickman, Barts Health and Cambridge"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1148/radiol.233147",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref DOI verification"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/University_of_Cambridge",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Founding 1209 (secondary)"
+    }
+   ],
+   "group_id": "uk-cambridge-gilbert-breast-ai"
+  },
+  {
+   "university": {
+    "official_name": "University of Cambridge, School of Clinical Medicine, Department of Oncology; Early Cancer Institute; CRUK Cambridge Centre",
+    "country": "United Kingdom (England)",
+    "city": "Cambridge",
+    "founded": "1209",
+    "type": "Collegiate public research university",
+    "history": "Founded in 1209; second-oldest university in the English-speaking world (Wikipedia, secondary source). The Department of Oncology is an academic department of the School of Clinical Medicine, led by Professor Rebecca Fitzgerald; its focus is translating findings into treatment, diagnosis and prevention.",
+    "url": "https://www.cam.ac.uk/"
+   },
+   "faculty_department": "School of Clinical Medicine — Department of Oncology",
+   "research_institute": "Early Cancer Institute; Cancer Research UK Cambridge Centre (Ovarian Programme; Mark Foundation Institute for Integrated Cancer Medicine)",
+   "group": {
+    "official_name": "Crispin-Ortuzar Group (Cancer Data Science & Digital Medicine)",
+    "established": "Pendiente de verificación",
+    "history": "Mireia Crispin Ortuzar is Associate Professor in the Department of Oncology and Research Group Leader in the Early Cancer Institute; PhD in Particle Physics (Oxford, 2015); previously at Memorial Sloan Kettering; co-leads the Ovarian Programme of the CRUK Cancer Centre and the Mark Foundation Institute for Integrated Cancer Medicine; Chief Digital Officer of the start-up 52 North Health (profile). Group founding date Pendiente de verificación.",
+    "url": "https://www.oncology.cam.ac.uk/directory/m-crispin",
+    "distinctive": "Multi-omic and multimodal (CT/MRI radiology, histopathology, genomics) integration models for ovarian and kidney cancer, including radiogenomics for neoadjuvant response, non-contrast CT kidney cancer screening, and pathology foundation/LLM models (SMMILe, ALPaCA)."
+   },
+   "associated_hospitals": [
+    "Cambridge University Hospitals NHS Foundation Trust (Addenbrooke's) — Pendiente de verificación on profile page"
+   ],
+   "imaging_infrastructure": [
+    "Pendiente de verificación"
+   ],
+   "facilities": [
+    "CRUK Cambridge Centre Ovarian Programme; Mark Foundation Institute for Integrated Cancer Medicine — https://crukcambridgecentre.org.uk/research/strategic/integrated-cancer-medicine"
+   ],
+   "international_collaborations": [
+    "Kather Lab and Truhn Lab co-authorship (Cell Rep Med 2026) — https://doi.org/10.1016/j.xcrm.2026.102966",
+    "Memorial Sloan Kettering (prior affiliation) — https://www.oncology.cam.ac.uk/directory/m-crispin"
+   ],
+   "main_research_areas": [
+    "Radiogenomics in ovarian cancer",
+    "Kidney cancer screening on non-contrast CT",
+    "Pathology foundation models",
+    "Multimodal oncology LLMs"
+   ],
+   "current_priorities": [
+    "Multimodal integration for immunotherapy (Nature Medicine 2026 commentary)",
+    "Spatial quantification in digital pathology (SMMILe)",
+    "Kidney cancer detection on non-contrast CT"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "Cambridge PhD in Oncology / Early Cancer Institute (programme page Pendiente de verificación)",
+     "url": "https://www.oncology.cam.ac.uk/",
+     "language": "English",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Pendiente de verificación"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "staff profile",
+     "url": "https://www.oncology.cam.ac.uk/directory/m-crispin"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Mireia Crispin Ortuzar",
+     "position": "Associate Professor, Department of Oncology; Research Group Leader, Early Cancer Institute",
+     "profile_url": "https://www.oncology.cam.ac.uk/directory/m-crispin",
+     "orcid": "0000-0002-4351-3709",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "multi-omic data integration",
+      "radiogenomics",
+      "kidney and ovarian cancer AI"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1038/s44360-026-00223-w",
+       "year": 2026,
+       "title": "Deep learning for kidney cancer screening using non-contrast computed tomography",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1038/s43018-025-01060-8",
+       "year": 2025,
+       "title": "SMMILe enables accurate spatial quantification in digital pathology using multiple-instance learning",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1007/s11548-025-03484-0",
+       "year": 2025,
+       "title": "Multi-task deep learning for automatic image segmentation and treatment response assessment in metastatic ovarian cancer",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1038/s41467-023-41820-7",
+       "year": 2023,
+       "title": "Integrated radiogenomics models predict response to neoadjuvant chemotherapy in high grade serous ovarian cancer",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Mark Foundation Institute for Integrated Cancer Medicine; CRUK Cancer Centre Ovarian Programme (co-lead) — https://www.oncology.cam.ac.uk/directory/m-crispin"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación (profile does not list students; the group's publications list many co-authored trainee-first-author papers)",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Excellent: multimodal statistical integration with a physics-trained group leader; radiology + pathology + genomics."
+    },
+    {
+     "name": "James D. Brenton",
+     "position": "Professor; Brenton Group (Functional genomics of ovarian cancer), CRUK Cambridge Institute, University of Cambridge",
+     "profile_url": "https://www.cruk.cam.ac.uk/research-groups/brenton-group",
+     "orcid": "0000-0002-5738-6683",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "ovarian cancer genomics",
+      "imaging response with radiogenomics"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1038/s41467-023-41820-7",
+       "year": 2023,
+       "title": "Integrated radiogenomics models predict response to neoadjuvant chemotherapy in high grade serous ovarian cancer",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1002/ijc.70217",
+       "year": 2025,
+       "title": "Clinical validation of a DNA methylation biomarker associated with overall survival of relapsed ovarian cancer patients",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Ovarian Programme, CRUK Cambridge Centre — https://crukcambridgecentre.org.uk/research/programmes/ovarian-cancer"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Clinical-genomics co-supervisor for radiogenomic projects; not an AI-methods lead."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.oncology.cam.ac.uk/directory/m-crispin",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crispin Ortuzar profile: role, programmes, background, publications, ORCID link"
+    },
+    {
+     "url": "https://www.cruk.cam.ac.uk/research-groups/brenton-group",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Brenton group: ovarian cancer genomics with imaging response"
+    },
+    {
+     "url": "https://www.oncology.cam.ac.uk/directory/james-brenton",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Department of Oncology page (led by Rebecca Fitzgerald)"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0002-4351-3709/person",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID: Crispin Ortuzar at University of Cambridge"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1038/s44360-026-00223-w",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref DOI verification"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/University_of_Cambridge",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Founding 1209 (secondary)"
+    }
+   ],
+   "group_id": "uk-cambridge-crispin-ortuzar"
+  },
+  {
+   "university": {
+    "official_name": "The Institute of Cancer Research, London (ICR), with The Royal Marsden NHS Foundation Trust",
+    "country": "United Kingdom (England)",
+    "city": "London / Sutton",
+    "founded": "1909 (as a research department of the Royal Marsden Hospital; joined the University of London in 2003)",
+    "type": "Public research institute, member institution of the University of London; NHS cancer hospital partner",
+    "history": "ICR was founded in 1909 as a research department of the Royal Marsden Hospital and joined the University of London in 2003 (Wikipedia, secondary source). The ICR/Royal Marsden Biomedical Research Centre partnership underpins clinical imaging research. Official ICR pages could not be read (icr.ac.uk pages returned HTTP 403 (Cloudflare challenge) to automated requests on 2026-12-22; not retried, no workaround attempted).",
+    "url": "https://www.icr.ac.uk/"
+   },
+   "faculty_department": "Division of Radiotherapy and Imaging, ICR; Department of Radiology, Royal Marsden Hospital",
+   "research_institute": "The Institute of Cancer Research",
+   "group": {
+    "official_name": "Radiotherapy and Imaging division — whole-body MRI AI (Messiou, Blackledge)",
+    "established": "Pendiente de verificación",
+    "history": "groups.json records an ICR news item on new AI models for medical imaging (fetched only via search; direct fetch 403). Group-level history, founding date and leadership changes: Pendiente de verificación. icr.ac.uk pages returned HTTP 403 (Cloudflare challenge) to automated requests on 2026-12-22; not retried, no workaround attempted.",
+    "url": "https://www.icr.ac.uk/our-research/research-divisions/radiotherapy-and-imaging",
+    "distinctive": "Whole-body MRI (diffusion-weighted) AI for myeloma and metastatic disease at the Royal Marsden: automated skeletal delineation, repeatability of radiomic features, AI-derived whole-body MRI metrics, CT radiomics classification; strongly clinical-imaging-native."
+   },
+   "associated_hospitals": [
+    "The Royal Marsden NHS Foundation Trust"
+   ],
+   "imaging_infrastructure": [
+    "Pendiente de verificación"
+   ],
+   "facilities": [
+    "Pendiente de verificación"
+   ],
+   "international_collaborations": [
+    "Pendiente de verificación"
+   ],
+   "main_research_areas": [
+    "Whole-body MRI AI",
+    "Radiomics repeatability",
+    "Multiple myeloma imaging",
+    "MR-guided radiotherapy segmentation"
+   ],
+   "current_priorities": [
+    "AI-derived whole-body MRI metrics in myeloma (Blood Advances 2026)",
+    "Per-fraction domain-adaptive MRI segmentation for radiotherapy (Adv Radiat Oncol 2025)"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "ICR PhD programme (page not retrievable: 403)",
+     "url": "https://www.icr.ac.uk/",
+     "language": "English",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Pendiente de verificación"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "division page (403 to automated access)",
+     "url": "https://www.icr.ac.uk/our-research/research-divisions/radiotherapy-and-imaging"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Christina Messiou",
+     "position": "Consultant radiologist, Royal Marsden Hospital; research lead for whole-body MRI (ICR) — exact academic title Pendiente de verificación",
+     "profile_url": "https://www.icr.ac.uk/about-us/icr-news/detail/new-ai-models-set-to-revolutionise-medical-imaging-and-transform-cancer-care",
+     "orcid": "0000-0002-0557-9379",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "whole-body MRI",
+      "myeloma imaging",
+      "radiomics"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1182/bloodadvances.2026020852",
+       "year": 2026,
+       "title": "AI-derived whole-body MRI metrics in patients with multiple myeloma reveal unique insights into body composition and outcomes",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1016/s1470-2045(23)00462-x",
+       "year": 2023,
+       "title": "A CT-based radiomics classification model for the prediction of histological type and tumour grade in retroperitoneal sarcoma (RADSARC-R): a retrospective multicohort analysis",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Clinical lead for large whole-body MRI cohorts; strong for statistical learning with clinical validation."
+    },
+    {
+     "name": "Matthew D. Blackledge",
+     "position": "Imaging scientist / group member, Institute of Cancer Research (ORCID: ICR employments) — exact title Pendiente de verificación",
+     "profile_url": "https://www.icr.ac.uk/about-us/icr-news/detail/new-ai-models-set-to-revolutionise-medical-imaging-and-transform-cancer-care",
+     "orcid": "0000-0001-8117-9003",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "deep learning for whole-body DWI",
+      "radiomics repeatability",
+      "MRI-guided radiotherapy"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1016/j.adro.2025.101745",
+       "year": 2025,
+       "title": "Domain-Adaptive and Per-Fraction Guided Deep Learning Framework for Magnetic Resonance Imaging-Based Segmentation of Organs at Risk in Gynecologic Cancers",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1016/j.cmpb.2025.109043",
+       "year": 2025,
+       "title": "A weakly-supervised deep learning model for fast localisation and delineation of the skeleton, internal organs, and spinal canal on whole-body diffusion-weighted MRI (WB-DWI)",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.3390/cancers16091647",
+       "year": 2024,
+       "title": "Inter- and Intra-Patient Repeatability of Radiomic Features from Multiparametric Whole-Body MRI in Patients with Metastatic Prostate Cancer",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Strong for repeatability/reliability and weakly supervised segmentation — directly relevant to statistical learning."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.icr.ac.uk/about-us/icr-news/detail/new-ai-models-set-to-revolutionise-medical-imaging-and-transform-cancer-care",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ICR news on new AI imaging models (reached via web search in earlier phase; direct fetch 403 on 2026-12-22)"
+    },
+    {
+     "url": "https://www.icr.ac.uk/our-research/research-divisions/radiotherapy-and-imaging",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ICR division page — HTTP 403 on 2026-12-22"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0002-0557-9379/person",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID Messiou: Royal Marsden employment; 0000-0001-8117-9003 Blackledge: ICR employments"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1016/j.adro.2025.101745",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref DOI verification"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Institute_of_Cancer_Research",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Founding 1909 (secondary)"
+    }
+   ],
+   "group_id": "uk-icr-messiou-blackledge"
+  },
+  {
+   "university": {
+    "official_name": "The University of Manchester (Division of Informatics, Imaging and Data Sciences)",
+    "country": "United Kingdom (England)",
+    "city": "Manchester",
+    "founded": "2004 (merger of UMIST and the Victoria University of Manchester; Wikipedia, secondary source)",
+    "type": "Public research university (red-brick)",
+    "history": "The current University of Manchester was formed in 2004 by merging the University of Manchester Institute of Science and Technology and the Victoria University of Manchester, following a century of close collaboration (Wikipedia). Astley's official Research Explorer profile could not be read (research.manchester.ac.uk returned HTTP 403 (Cloudflare challenge) on 2026-12-22; recorded and not retried); division and faculty placement are therefore Pendiente de verificación.",
+    "url": "https://www.manchester.ac.uk/"
+   },
+   "faculty_department": "Pendiente de verificación",
+   "research_institute": "Pendiente de verificación",
+   "group": {
+    "official_name": "Astley group — mammographic density deep learning (PROCAS)",
+    "established": "Pendiente de verificación",
+    "history": "Susan Astley's group has published a continuous series on deep-learning prediction of mammographic density (variable labels 2023; low vs standard dose 2024; high-risk women 2025; uncertainty estimates 2026; joint standard/low dose models 2026) in the PROCAS context, led by S. Squires with Astley as senior author (Crossref author lists). Official group history: Pendiente de verificación.",
+    "url": "https://research.manchester.ac.uk/en/persons/susan-astley-theodossiadis/",
+    "distinctive": "Density as a calibrated, uncertainty-aware continuous measurement: label variability, dose robustness and ordinal vs classification outputs, linked to breast-cancer risk (BMI mediation, recurrence after surgery)."
+   },
+   "associated_hospitals": [
+    "Wythenshawe Hospital / Manchester University NHS Foundation Trust (PROCAS screening, Nightingale Centre) — Pendiente de verificación (not confirmed on an official page)"
+   ],
+   "imaging_infrastructure": [
+    "Pendiente de verificación"
+   ],
+   "facilities": [
+    "Pendiente de verificación"
+   ],
+   "international_collaborations": [
+    "Pendiente de verificación"
+   ],
+   "main_research_areas": [
+    "Mammographic density deep learning",
+    "Breast cancer risk",
+    "Model uncertainty"
+   ],
+   "current_priorities": [
+    "Uncertainty estimates for density prediction (2026)",
+    "Density change as recurrence predictor (MEDICI, 2026)"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "University of Manchester PhD (page not retrieved)",
+     "url": "https://www.manchester.ac.uk/",
+     "language": "English",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Pendiente de verificación"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "staff profile (403 to automated access)",
+     "url": "https://research.manchester.ac.uk/en/persons/susan-astley-theodossiadis/"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Susan M. Astley",
+     "position": "Researcher/academic at The University of Manchester (ORCID employment); exact title Pendiente de verificación",
+     "profile_url": "https://research.manchester.ac.uk/en/persons/susan-astley-theodossiadis/",
+     "orcid": "0000-0002-2989-2765",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "mammographic density",
+      "deep learning in breast imaging",
+      "breast cancer risk"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1088/2057-1976/ae39e2",
+       "year": 2026,
+       "title": "Model uncertainty estimates for deep learning mammographic density prediction using ordinal and classification approaches",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1088/2057-1976/ae029b",
+       "year": 2025,
+       "title": "Mammographic density assessed using deep learning in women at high risk of developing breast cancer: the effect of weight change on density",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1186/s13058-026-02239-2",
+       "year": 2026,
+       "title": "Change in mammographic density as a potential predictor of cancer recurrence after breast conservation surgery and adjuvant endocrine therapy: results of the MEDICI study",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación (senior author on student-led papers by S. Squires; thesis list not accessible)",
+     "advertised_phd_opportunities": "None found on 2026-12-22 (profile not accessible: 403)",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Strong: uncertainty, calibration, ordinal modelling and risk mediation analysis are core statistical themes."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://research.manchester.ac.uk/en/persons/susan-astley-theodossiadis/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Research Explorer profile — HTTP 403 on 2026-12-22 (listed as source from earlier phase)"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0002-2989-2765/person",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID: Astley employed at University of Manchester"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1088/2057-1976/ae39e2",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref DOI verification; author lists"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/University_of_Manchester",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "University formed 2004 (secondary)"
+    }
+   ],
+   "group_id": "uk-manchester-astley-breast-density"
+  },
+  {
+   "university": {
+    "official_name": "University of Oxford (Big Data Institute; Institute of Biomedical Engineering, Department of Engineering Science)",
+    "country": "United Kingdom (England)",
+    "city": "Oxford",
+    "founded": "Teaching evidence from 1096; grew rapidly from 1167 (Wikipedia, secondary source)",
+    "type": "Collegiate public research university",
+    "history": "Oxford is the oldest university in the English-speaking world, with evidence of teaching as early as 1096 (Wikipedia). Rittscher was appointed Senior Research Fellow in 2013 (first joint appointment between the IBME and the Nuffield Department of Medicine), Professor of Engineering Science in 2014, and since 2018 is group leader in the Big Data Institute where his group is based (IBME profile).",
+    "url": "https://www.ox.ac.uk/"
+   },
+   "faculty_department": "Department of Engineering Science (IBME); Nuffield Department of Medicine (joint appointment)",
+   "research_institute": "Big Data Institute (Li Ka Shing Centre for Health Information and Discovery); IBME; adjunct member of the Ludwig Institute for Cancer Research and the Wellcome Centre for Human Genomics",
+   "group": {
+    "official_name": "Rittscher group (Computational pathology / biomedical image analysis), Big Data Institute and IBME",
+    "established": "2018 (group leader at the Big Data Institute since 2018, per profile)",
+    "history": "Rittscher previously led the Computer Vision Laboratory at GE Global Research (Niskayuna, NY) after a DPhil at Oxford; moved to Oxford in 2013. His research develops image-analysis algorithms and computational platforms for biomedical imaging, with work on endoscopy artefact detection (2021), quality control of digitised histology (2022), immune profiling of multiplexed tissue with graph networks (2022) and multi-scale histomorphology features (2025).",
+    "url": "https://ibme.ox.ac.uk/person/jens-rittscher/",
+    "distinctive": "Computer-vision background applied across endoscopy video, histology quality control, multiplexed immunofluorescence/spatial profiling and early cancer detection; strong engineering-science base."
+   },
+   "associated_hospitals": [
+    "Oxford University Hospitals NHS Foundation Trust — Pendiente de verificación on profile"
+   ],
+   "imaging_infrastructure": [
+    "Pendiente de verificación"
+   ],
+   "facilities": [
+    "Big Data Institute computational platforms — Pendiente de verificación"
+   ],
+   "international_collaborations": [
+    "Ludwig Institute for Cancer Research (adjunct membership) — https://ibme.ox.ac.uk/person/jens-rittscher/"
+   ],
+   "main_research_areas": [
+    "Computational pathology",
+    "Endoscopy image analysis",
+    "Multiplexed tissue imaging",
+    "Quality assessment of digitised histology"
+   ],
+   "current_priorities": [
+    "Multi-scale histomorphology feature fusion (Med Image Anal 2025)",
+    "Graph neural networks for immune profiling"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "DPhil in Engineering Science / Oxford doctoral routes (specific programme page Pendiente de verificación)",
+     "url": "https://www.ox.ac.uk/admissions/graduate",
+     "language": "English",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Pendiente de verificación"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "staff profile",
+     "url": "https://ibme.ox.ac.uk/person/jens-rittscher/"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Jens Rittscher",
+     "position": "Professor of Engineering Science; Professorial Research Fellow; group leader, Big Data Institute; Fellow of Harris Manchester College",
+     "profile_url": "https://ibme.ox.ac.uk/person/jens-rittscher/",
+     "orcid": "0000-0002-8528-8298",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "biomedical image analysis algorithms",
+      "computational pathology",
+      "endoscopy"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1016/j.media.2024.103437",
+       "year": 2025,
+       "title": "Self-interactive learning: Fusion and evolution of multi-scale histomorphology features for molecular traits prediction in computational pathology",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1038/s41598-022-08351-5",
+       "year": 2022,
+       "title": "Automated quality assessment of large digitised histology cohorts by artificial intelligence",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1109/embc48229.2022.9871251",
+       "year": 2022,
+       "title": "A Graph Based Neural Network Approach to Immune Profiling of Multiplexed Tissue Samples",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Profile states a DPhil at Oxford and group leadership; supervised-student list Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Strong methodological fit (image analysis algorithms, graph models, QC); oncology imaging mainly pathology/endoscopy."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://ibme.ox.ac.uk/person/jens-rittscher/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "IBME profile: appointments, BDI group leader since 2018, research focus"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0002-8528-8298/person",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID: Rittscher at University of Oxford"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1016/j.media.2024.103437",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref DOI verification"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/University_of_Oxford",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Oxford history (secondary)"
+    }
+   ],
+   "group_id": "uk-oxford-rittscher-computational-pathology"
+  },
+  {
+   "university": {
+    "official_name": "University of St Andrews (School of Medicine; School of Computer Science)",
+    "country": "United Kingdom (Scotland)",
+    "city": "St Andrews",
+    "founded": "1413 (papal bull of Antipope Benedict XIII; Wikipedia, secondary source)",
+    "type": "Public research university",
+    "history": "St Andrews was founded in 1413 and is the oldest of Scotland's four ancient universities and third-oldest in the English-speaking world (Wikipedia). The computational pathology work combines the School of Medicine (Harrison, pathology) and the School of Computer Science (Harris-Birtill). Staff profile pages could not be read (research-portal.st-andrews.ac.uk and risweb pages returned HTTP 403 on 2026-12-22; recorded, not retried).",
+    "url": "https://www.st-andrews.ac.uk/"
+   },
+   "faculty_department": "School of Medicine (pathology) and School of Computer Science",
+   "research_institute": "Pendiente de verificación",
+   "group": {
+    "official_name": "St Andrews computational pathology (Harrison, Harris-Birtill)",
+    "established": "Pendiente de verificación",
+    "history": "The groups.json source is a St Andrews research-portal item (MIUA 2024) by Myles, Um, Harrison, Harris-Birtill et al. on foundation models for colorectal cancer detection. Subsequent outputs include the SurGen dataset (1020 H&E whole-slide images with survival and genetic markers, GigaScience 2025), endometrial/cervical biopsy AI (2022-2024), mammography classification (2023) and multiplex immunofluorescence datasets (2026). Group founding and funding history: Pendiente de verificación.",
+    "url": "https://research-portal.st-andrews.ac.uk/en/publications/leveraging-foundation-models-for-enhanced-detection-of-colorectal/",
+    "distinctive": "Pathologist-computer-scientist pair producing open, annotated pathology datasets (SurGen) and clinical-grade biopsy AI (endometrial, cervical), plus mammography; strong data-curation and reproducibility angle."
+   },
+   "associated_hospitals": [
+    "NHS Fife / NHS Tayside — Pendiente de verificación"
+   ],
+   "imaging_infrastructure": [
+    "Pendiente de verificación"
+   ],
+   "facilities": [
+    "Pendiente de verificación"
+   ],
+   "international_collaborations": [
+    "Pendiente de verificación"
+   ],
+   "main_research_areas": [
+    "Digital pathology foundation models",
+    "Endometrial and cervical biopsy AI",
+    "Colorectal cancer WSI datasets",
+    "Mammography classification"
+   ],
+   "current_priorities": [
+    "SurGen dataset and foundation-model colorectal detection",
+    "Multiplex IF datasets in renal carcinoma (2026)"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "PhD at the University of St Andrews (programme page Pendiente de verificación)",
+     "url": "https://www.st-andrews.ac.uk/",
+     "language": "English",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Pendiente de verificación"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "portal item (403)",
+     "url": "https://research-portal.st-andrews.ac.uk/en/publications/leveraging-foundation-models-for-enhanced-detection-of-colorectal/"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "David J. Harrison",
+     "position": "St Andrews pathology academic (ORCID name match 'david harrison' with St Andrews search affiliation); exact title Pendiente de verificación",
+     "profile_url": "https://research-portal.st-andrews.ac.uk/en/publications/leveraging-foundation-models-for-enhanced-detection-of-colorectal/",
+     "orcid": "0000-0001-9041-9988",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "digital pathology",
+      "tumour microenvironment",
+      "renal and colorectal cancer"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1093/gigascience/giaf086",
+       "year": 2025,
+       "title": "SurGen: 1020 H&E-stained whole-slide images with survival and genetic markers",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.3390/cancers14215387",
+       "year": 2022,
+       "title": "Use of High-Plex Data Reveals Novel Insights into the Tumour Microenvironment of Clear Cell Renal Cell Carcinoma",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.3390/cancers14235957",
+       "year": 2022,
+       "title": "Lymphocyte Classification from Hoechst Stained Slides with Deep Learning",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Clinical pathology lead; suited as clinical co-supervisor."
+    },
+    {
+     "name": "David Harris-Birtill",
+     "position": "Academic, School of Computer Science, University of St Andrews (ORCID employment); exact title Pendiente de verificación",
+     "profile_url": "https://research-portal.st-andrews.ac.uk/en/publications/leveraging-foundation-models-for-enhanced-detection-of-colorectal/",
+     "orcid": "0000-0002-0740-3668",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "medical image AI",
+      "endometrial/cervical pathology AI",
+      "mammography",
+      "language models in health"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1371/journal.pdig.0000381",
+       "year": 2024,
+       "title": "Automated reporting of cervical biopsies using artificial intelligence",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1371/journal.pone.0282577",
+       "year": 2023,
+       "title": "Detection of malignancy in whole slide images of endometrial cancer biopsies using artificial intelligence",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1371/journal.pone.0280841",
+       "year": 2023,
+       "title": "A divide and conquer approach to maximise deep learning mammography classification accuracies",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Good: ML-method lead across pathology and mammography; computer-science home department suits a data-science candidate."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://research-portal.st-andrews.ac.uk/en/publications/leveraging-foundation-models-for-enhanced-detection-of-colorectal/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Research portal item (MIUA 2024, Myles, Um, Harrison, Harris-Birtill) — direct fetch 403 on 2026-12-22"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0002-0740-3668/person",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID Harris-Birtill, University of St Andrews; Harrison 0000-0001-9041-9988 found via St Andrews affiliation search"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1093/gigascience/giaf086",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref DOI verification (10.1093/gigascience/giaf147 from groups.json returned 'Resource not found' and was not used)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/University_of_St_Andrews",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Founding 1413 (secondary)"
+    }
+   ],
+   "group_id": "uk-st-andrews-digital-pathology"
+  },
+  {
+   "university": {
+    "official_name": "University of Dundee, Division of Imaging Science and Technology (School of Medicine)",
+    "country": "United Kingdom (Scotland)",
+    "city": "Dundee",
+    "founded": "1881 (university college; independent university status later; Wikipedia, secondary source)",
+    "type": "Public research university",
+    "history": "Founded as a university college in 1881 with a donation from the Baxter family; for much of its early life a constituent college of the University of St Andrews, later independent (Wikipedia). Official Dundee pages (staff profile, imaging division) could not be read (dundee.ac.uk and discovery.dundee.ac.uk returned HTTP 403 (Cloudflare challenge) on 2026-12-22; recorded, not retried); the groups.json entry records Nabi as Clinical Professor and Head of the Division of Imaging Science and Technology.",
+    "url": "https://www.dundee.ac.uk/"
+   },
+   "faculty_department": "School of Medicine — Division of Imaging Science and Technology (per groups.json; page 403)",
+   "research_institute": "Pendiente de verificación",
+   "group": {
+    "official_name": "Nabi group, Division of Imaging Science and Technology (radiomics)",
+    "established": "Pendiente de verificación",
+    "history": "Nabi (Clinical Professor, urological surgeon) is senior author of a series 2024-2026 of CT radiomics machine-learning papers on kidney and upper-tract urothelial cancer (grade, stage, survival, perirenal fat) with trainee first authors Alqahtani, Alhussaini, Al Mopti and Ogbonnaya, plus a radiogenomics paper on prostate cancer (2024). Founding date and history: Pendiente de verificación.",
+    "url": "https://www.dundee.ac.uk/medicine/research/imaging",
+    "distinctive": "Surgeon-led radiomics: CT-urogram and perirenal fat radiomics for urological cancers with radiogenomic mapping in prostate cancer."
+   },
+   "associated_hospitals": [
+    "NHS Tayside (Ninewells Hospital) — Pendiente de verificación (not confirmed on an accessible official page)"
+   ],
+   "imaging_infrastructure": [
+    "Pendiente de verificación"
+   ],
+   "facilities": [
+    "Pendiente de verificación"
+   ],
+   "international_collaborations": [
+    "Pendiente de verificación"
+   ],
+   "main_research_areas": [
+    "CT radiomics of kidney/upper-tract urothelial cancer",
+    "Perirenal fat radiomics",
+    "Prostate radiogenomics"
+   ],
+   "current_priorities": [
+    "Peritumoral fat radiomics for TNM stage and grade in clear-cell RCC (2026)"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "University of Dundee PhD (page Pendiente de verificación)",
+     "url": "https://www.dundee.ac.uk/",
+     "language": "English",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Pendiente de verificación"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "staff page (403)",
+     "url": "https://www.dundee.ac.uk/people/ghulam-nabi"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Ghulam Nabi",
+     "position": "Clinical Professor; Head of Division of Imaging Science and Technology, University of Dundee (per groups.json search result; official page 403)",
+     "profile_url": "https://www.dundee.ac.uk/people/ghulam-nabi",
+     "orcid": "Pendiente de verificación (several ORCID name matches, none confirmable)",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "radiomics",
+      "urological oncology imaging",
+      "radiogenomics"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.3390/diagnostics16071099",
+       "year": 2026,
+       "title": "Peritumoral Fat Radiomics for Dual Prediction of TNM Stage and Histological Grade in Clear Cell Renal Cell Carcinoma: Discovery of Target-Specific Optimal Imaging Distances",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.3390/cancers17071220",
+       "year": 2025,
+       "title": "Evaluating the Predictive Capability of Radiomics Features of Perirenal Fat in Enhanced CT Images for Staging and Grading of UTUC Tumours Using Machine Learning",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1097/js9.0000000000001483",
+       "year": 2024,
+       "title": "Radiomics-based machine learning approach for the prediction of grade and stage in upper urinary tract urothelial carcinoma: a step towards virtual biopsy",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Senior author on papers led by at least four different trainee first authors (Alqahtani, Alhussaini, Al Mopti, Ogbonnaya) — Crossref author lists; formal thesis list Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Good: radiomics ML with survival and staging endpoints; strongly statistical, CT-based oncology."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.dundee.ac.uk/people/ghulam-nabi",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Staff page (HTTP 403 on 2026-12-22; role from groups.json search result)"
+    },
+    {
+     "url": "https://www.dundee.ac.uk/medicine/research/imaging",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Imaging division page (HTTP 403 on 2026-12-22)"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.3390/diagnostics16071099",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref DOI verification and author lists"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/University_of_Dundee",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Founding 1881 (secondary)"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/search/?q=family-name:Nabi+AND+given-names:Ghulam",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID search returned multiple unverifiable matches"
+    }
+   ],
+   "group_id": "uk-dundee-nabi-imaging"
+  },
+  {
+   "university": {
+    "official_name": "University College London (UCL Hawkes Institute; Division of Surgery & Interventional Science) and University College London Hospitals NHS Foundation Trust (UCLH)",
+    "country": "United Kingdom (England)",
+    "city": "London",
+    "founded": "Pendiente de verificación (not stated in the extract consulted; Wikipedia: member institution of the federal University of London)",
+    "type": "Public research university; NHS teaching hospital trust",
+    "history": "UCL is a public research university in London and a member institution of the federal University of London (Wikipedia, secondary source). The UCL Engineering case study (Jan 2026) presents Odin Vision, a UCL Computer Science spin-out later acquired by Olympus, as an outcome of Prof Danail Stoyanov's work (Professor of Robot Vision, UCL Computer Science and UCL Hawkes Institute), supported by Innovate UK, Olympus, UK Space Agency, NVIDIA and NHS clinical partners.",
+    "url": "https://www.ucl.ac.uk/"
+   },
+   "faculty_department": "UCL Computer Science (Faculty of Engineering) and UCL Hawkes Institute; UCL Division of Surgery & Interventional Science (Faculty of Medical Sciences) — exact placement of Lovat/Haidry Pendiente de verificación",
+   "research_institute": "UCL Hawkes Institute (Wellcome/EPSRC Centre for Interventional and Surgical Sciences lineage Pendiente de verificación)",
+   "group": {
+    "official_name": "GI endoscopy AI team: Stoyanov (Computational Surgery / Hawkes Institute) with Lovat and Haidry (UCLH, Surgery & Interventional Science)",
+    "established": "Pendiente de verificación",
+    "history": "Collaboration documented in publications 2021-2025: Barrett's early-neoplasia CNN real-time prediction (Gastrointestinal Endoscopy 2021, Everson ... Haidry), Barrett's AI localisation (UEG Journal 2022, Hussein ... Haidry), polyp detection with 2D/3D CNNs (Med Image Anal 2022, González-Bueno Puyal ... Stoyanov), spatio-temporal polyp classification (2023), polyp characterisation video database (Dig Endosc 2023, Kader ... Lovat) and NICE polyp feature classification (IJCARS 2025, ... Stoyanov). Commercialisation via Odin Vision (cloud AI; acquired by Olympus). Formal group founding date Pendiente de verificación.",
+    "url": "https://www.ucl.ac.uk/engineering/case-studies/2026/jan/odin-visions-ai-powered-endoscopy-looks-drive-new-era-early-cancer-detection",
+    "distinctive": "Full pipeline from endoscopy computer vision (depth estimation, polyp detection/characterisation, Barrett's) to clinical validation at UCLH and commercial translation (Odin Vision / Olympus), with a public polyp video database."
+   },
+   "associated_hospitals": [
+    "University College London Hospitals NHS Foundation Trust (UCLH)"
+   ],
+   "imaging_infrastructure": [
+    "Pendiente de verificación"
+   ],
+   "facilities": [
+    "Public polyp video database (Kader et al. 2023) — https://doi.org/10.1111/den.14500"
+   ],
+   "international_collaborations": [
+    "Olympus Corporation (Odin Vision acquisition) and NVIDIA — https://www.ucl.ac.uk/engineering/case-studies/2026/jan/odin-visions-ai-powered-endoscopy-looks-drive-new-era-early-cancer-detection",
+    "Innovate UK; UK Space Agency — https://www.ucl.ac.uk/engineering/case-studies/2026/jan/odin-visions-ai-powered-endoscopy-looks-drive-new-era-early-cancer-detection"
+   ],
+   "main_research_areas": [
+    "Colonoscopy polyp detection and characterisation",
+    "Barrett's oesophagus neoplasia AI",
+    "Endoscopic depth estimation",
+    "Surgical robot vision"
+   ],
+   "current_priorities": [
+    "Cloud AI for real-time colorectal neoplasia detection (npj Digital Medicine 2025)",
+    "Zero-shot metric depth for endoscopy (2025)"
+   ],
+   "doctoral_programmes": [
+    {
+     "name": "UCL Doctoral School (PhD) — specific programme Pendiente de verificación",
+     "url": "https://www.ucl.ac.uk/",
+     "language": "English",
+     "duration": "Pendiente de verificación",
+     "admission_cycle": "Pendiente de verificación"
+    }
+   ],
+   "contact_channels": [
+    {
+     "type": "institute page",
+     "url": "https://www.ucl.ac.uk/hawkes-institute/"
+    }
+   ],
+   "supervisors": [
+    {
+     "name": "Danail Stoyanov",
+     "position": "Professor of Robot Vision, UCL Computer Science and UCL Hawkes Institute",
+     "profile_url": "https://www.ucl.ac.uk/engineering/case-studies/2026/jan/odin-visions-ai-powered-endoscopy-looks-drive-new-era-early-cancer-detection",
+     "orcid": "0000-0002-0980-3227",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "surgical and endoscopic computer vision",
+      "robotic surgery",
+      "depth estimation"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1007/s11548-025-03338-9",
+       "year": 2025,
+       "title": "NICE polyp feature classification for colonoscopy screening",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1007/978-3-032-08009-7_12",
+       "year": 2025,
+       "title": "Zero-Shot Monocular Metric Depth for Endoscopic Images",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1109/tmrb.2025.3573024",
+       "year": 2025,
+       "title": "Adjunct Tools for Colonoscopy Enhancement: A Comprehensive Review",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Odin Vision commercialisation (Innovate UK, Olympus, UKSA, NVIDIA partners) — https://www.ucl.ac.uk/engineering/case-studies/2026/jan/odin-visions-ai-powered-endoscopy-looks-drive-new-era-early-cancer-detection"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Strong methodological supervision (computer vision) for a statistics-trained candidate; domain is endoscopy video, partly pre-cancer/CRC detection."
+    },
+    {
+     "name": "Laurence B. Lovat",
+     "position": "Professor, UCL / UCLH gastroenterology (role as in groups.json; official profile not retrieved)",
+     "profile_url": "Pendiente de verificación",
+     "orcid": "Pendiente de verificación",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "Barrett's oesophagus",
+      "colonoscopy AI",
+      "endoscopic characterisation"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1111/den.14500",
+       "year": 2023,
+       "title": "Polyp characterization using deep learning and a publicly accessible polyp video database",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1038/s41746-025-02270-1",
+       "year": 2025,
+       "title": "A novel cloud-based artificial intelligence for real-time detection of colorectal neoplasia – a randomized controlled trial (EAGLE)",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Clinical lead; useful for validation-study statistics in endoscopy."
+    },
+    {
+     "name": "Rehan Haidry",
+     "position": "Consultant gastroenterologist, UCLH / UCL (role Pendiente de verificación)",
+     "profile_url": "Pendiente de verificación",
+     "orcid": "Pendiente de verificación",
+     "google_scholar": "Pendiente de verificación",
+     "research_interests": [
+      "Barrett's neoplasia AI",
+      "interpretable CNNs"
+     ],
+     "recent_publications": [
+      {
+       "doi": "10.1002/ueg2.12233",
+       "year": 2022,
+       "title": "A new artificial intelligence system successfully detects and localises early neoplasia in Barrett's esophagus by using convolutional neural networks",
+       "crossref_verified": true
+      },
+      {
+       "doi": "10.1016/j.gie.2022.11.020",
+       "year": 2023,
+       "title": "Computer-aided characterization of early cancer in Barrett’s esophagus on i-scan magnification imaging: a multicenter international study",
+       "crossref_verified": true
+      }
+     ],
+     "current_projects": [
+      "Pendiente de verificación"
+     ],
+     "phd_supervision_experience": "Pendiente de verificación",
+     "advertised_phd_opportunities": "None found on 2026-12-22",
+     "accepting_students": "Not stated",
+     "fit_statistics_ai_imaging": "Clinical co-supervisor for Barrett's AI; formal supervisory role Pendiente de verificación."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ucl.ac.uk/engineering/case-studies/2026/jan/odin-visions-ai-powered-endoscopy-looks-drive-new-era-early-cancer-detection",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "UCL Engineering case study: Odin Vision, Stoyanov role, partners"
+    },
+    {
+     "url": "https://www.ucl.ac.uk/hawkes-institute/",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "UCL Hawkes Institute page"
+    },
+    {
+     "url": "https://pub.orcid.org/v3.0/0000-0002-0980-3227/person",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "ORCID Stoyanov: UCL Hawkes Institute and UCL employments"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1111/den.14500",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "Crossref DOI verification and author lists (Lovat, Haidry, Stoyanov)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/University_College_London",
+     "accessed": "2026-12-22",
+     "what_it_confirms": "UCL general description (secondary)"
+    }
+   ],
+   "group_id": "uk-ucl-endoscopy-lovat-stoyanov"
+  }
+ ],
+ "queries": [
+  "ORCID public API (pub.orcid.org/v3.0) name/affiliation search, /person, /employments, /works",
+  "Crossref REST API /works/{doi} for every listed DOI (title and year overwritten from Crossref)",
+  "Direct fetch of official university/department/group pages with generic UA (AtlasResearchBot/1.0)",
+  "Wikipedia REST summary for university founding facts (secondary, flagged)",
+  "OpenAlex not used (shared anonymous daily budget)",
+  "CORDIS / UKRI Gateway to Research not queried in this batch: projects taken from official group/profile pages and prior dossiers"
+ ],
+ "notes": "HTTP 403 (Cloudflare) on icr.ac.uk, research.manchester.ac.uk, dundee.ac.uk, research-portal.st-andrews.ac.uk, risweb.st-andrews.ac.uk: recorded, no workaround. No HTTP 429 encountered. Leadership changes: Kather lab moved to Heidelberg (IMAI) from 1 Oct 2026 with continuing TU Dresden affiliation; Warwick TIA Centre team page lists Fayyaz Minhas as Director (Rajpoot directorship ended Oct 2026 per his page). Groups with <2 supervisors (only one verifiable senior supervisor): eu-ki-strand, uk-manchester-astley-breast-density, uk-oxford-rittscher-computational-pathology, uk-dundee-nabi-imaging. Titles/years of recent_publications overwritten from Crossref; DOIs that failed Crossref were dropped: []. 'accepting_students' is 'Not stated' everywhere; invitation sentences on personal pages are quoted but not treated as acceptance."
+}

@@ -35,8 +35,21 @@ def all_dois():
     for r, ev in load_evidence().items():
         for c in ev.get('candidates', []):
             dois += [p.get('doi') for p in c.get('publications', []) if norm_doi(p.get('doi')) in ok]  # verified screening DOIs only
+    # v0.2: investigation summaries and supervisors' recent publications (Crossref-verified by the batch agents;
+    # entry() only writes a record when Crossref returns metadata for the DOI)
+    for prefix in ('investigations', 'profiles'):
+        for f in sorted((RESEARCH / 'evidence').glob(f'{prefix}-*.json')):
+            if f.stem.endswith('.es'):
+                continue
+            d = json.loads(f.read_text(encoding='utf-8'))
+            for g in d.get('groups', d.get('profiles', [])):
+                dois += [x.get('doi') for x in g.get('investigations', []) if isinstance(x, dict)]
+                for sup in g.get('supervisors', []):
+                    dois += [x.get('doi') if isinstance(x, dict) else x for x in sup.get('recent_publications') or []]
     seen, out = set(), []
     for d in dois:
+        if not isinstance(d, str) or not d.lower().startswith(('10.', 'https://doi.org/10.')):
+            continue
         d = norm_doi(d)
         if d and d not in seen:
             seen.add(d)

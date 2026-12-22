@@ -1,7 +1,8 @@
 """Reproducible eligibility (5-paper rule) and C1 volume indicator for every candidate. Stdlib only.
 
 Qualifying paper = type 'original' or 'conference' (peer-reviewed), group member first/last/corresponding author,
-identifier verified in identifier_checks.csv (status 'verified'), year 2019-2026, counted once per group (DOI or PMID).
+identifier verified in identifier_checks.csv (status 'verified'), year 2019-2026, counted once per group (DOI or PMID),
+and not marked out of scope (publication field in_scope == false: not about cancer or a cancer precursor; amendment 2026-12-22).
 Rule (amendment 2026-12-19, METHODOLOGY.md): eligible if >= 5 qualifying papers and the latest is from 2024 or later.
 C1 volume n = max(PubMed 2019-2026 count, qualifying papers); level by the pre-registered thresholds
 0-1 -> 0, 2-4 -> 1, 5-7 -> 2, 8-14 -> 3, 15-29 -> 4, >= 30 -> 5 (5 also requires > 1 modality or task).
@@ -58,6 +59,8 @@ def main():
             typ = (p.get('type') or '').lower()
             if typ == 'review':
                 reviews += 1
+            if p.get('in_scope') is False:
+                continue
             if typ in TYPES and (p.get('group_role') or '').lower() in ROLES and 2019 <= int(p.get('year') or 0) <= 2026:
                 if verified:
                     qual.append(key)
