@@ -12,7 +12,7 @@ from html import escape
 from common import DATA, POST, RESEARCH
 import figures
 
-TODAY = '2026-12-18'
+TODAY = '2026-12-22'
 REGIONS = ['latam', 'continental-europe', 'ireland', 'uk']
 SLUG = {'es': {'latam': 'latinoamerica', 'continental-europe': 'europa-continental', 'ireland': 'irlanda', 'uk': 'reino-unido'},
         'en': {'latam': 'latin-america', 'continental-europe': 'continental-europe', 'ireland': 'ireland', 'uk': 'united-kingdom'}}
@@ -117,6 +117,16 @@ def script(page):
 EMAIL_RE = re.compile(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[a-z]{2,}')
 
 
+def short(x, n):
+    x = re.sub(r'\(?https?://\S+\)?', '', str(x or '—')).strip()
+    x = md(x)
+    return x if len(x) <= n else x[:n].rsplit(' ', 1)[0] + '…'
+
+
+def norm_title(s):
+    return re.sub(r'[^a-z0-9]+', ' ', (s or '').lower()).strip()
+
+
 def write(relpath, text):
     lang = 'en' if relpath.startswith('en/') else 'es'
     text = EMAIL_RE.sub('[correo en la fuente oficial]' if lang == 'es' else '[email in the official source]', text)
@@ -166,7 +176,7 @@ def directory(groups, tax, lang, page, only_region=None):
     filters = 'country,institution,cancer,modality,method,status' if only_region else 'region,country,cancer,modality,method,status'
     data = json.dumps(items, ensure_ascii=False).replace('</', '<\\/')
     return ('\n```{=html}\n'
-            f'<div class="atlas-directory" data-lang="{lang}" data-filters="{filters}">'
+            f'<div class="atlas-directory" data-atlas-lang="{lang}" data-filters="{filters}">'
             f'<script type="application/json" class="atlas-data">{data}</script>'
             f'<div class="atlas-dir">{"".join(cards)}</div></div>\n```\n')
 
@@ -202,16 +212,34 @@ def facts(g, lang, page):
     urls = ' · '.join(f'<a href="{h(u["url"])}">{h(re.sub(r"^https?://(www\\.)?", "", u["url"])[:48])}</a>'
                       for u in g['official_urls'] if u.get('url'))[:900] or ('Pendiente de verificación' if lang == 'es' else 'Pending verification')
     pis = ', '.join(h(i['name']) for i in g['senior_investigators'])
-    sens = (f"{g['top10_random_weights'] * 100:.0f} % / {g['top10_perturbed_scores'] * 100:.0f} %"
-            if g.get('top10_random_weights') is not None else t['na'])
     cells = [(t['institution'], h(g['institution'])), (t['department'], h(g['department'] or '—')), (t['location'], h(loc)),
-             (t['region'], h(g['region_es'] if lang == 'es' else g['region_en'])), (t['pis'], pis), (t['official'], urls),
-             (t['score'], f"{fmt_score(g, lang)} · {t['lower']}: {g['lower_bound'] if g.get('lower_bound') is not None else t['na']}"),
-             (t['rank'], str(g['rank'])), (t['sens'], sens),
-             (t['pubmed'], f"{g['pubmed_2019_2026']} ({'2022–2026' if True else ''}: {g['pubmed_2022_2026']})"),
-             (t['ids'], f"{g['n_ids_verified']} / {g['n_listed_publications']}")]
+             (t['region'], h(g['region_es'] if lang == 'es' else g['region_en'])), (t['pis'], pis), (t['official'], urls)]
     return ('\n```{=html}\n<dl class="atlas-facts">' +
             ''.join(f'<div><dt>{h(k)}</dt><dd>{v}</dd></div>' for k, v in cells) + '</dl>\n```\n')
+
+
+def selection_appendix(g, lang):
+    t = L[lang]
+    es = lang == 'es'
+    sens = (f"{g['top10_random_weights'] * 100:.0f} % / {g['top10_perturbed_scores'] * 100:.0f} %"
+            if g.get('top10_random_weights') is not None else t['na'])
+    rows = [(t['score'], f"{fmt_score(g, lang)} ({t['lower']}: {g['lower_bound'] if g.get('lower_bound') is not None else t['na']}; "
+                         f"{'cobertura' if es else 'coverage'} {g.get('coverage') or 0:.2f})"),
+            (t['rank'], str(g.get('rank') or '—')), (t['sens'], sens),
+            (t['pubmed'], str(g.get('pubmed_2019_2026'))), (t['ids'], f"{g['n_ids_verified']} / {g['n_listed_publications']}"),
+            ('Artículos válidos para la regla de 5' if es else 'Papers counting toward the 5-paper rule', str(g.get('qualifying_verified', '—')))]
+    out = (f'\n<details><summary>{"Apéndice: datos de selección del atlas" if es else "Appendix: atlas selection data"}</summary>\n'
+           '<div class="details-body">\n\n' + ('La puntuación es una priorización editorial para ordenar el trabajo del atlas, no una clasificación de calidad.\n\n'
+                                              if es else 'The score is an editorial prioritisation used to order the atlas work, not a quality ranking.\n\n'))
+    out += '| | |\n|---|---|\n' + '\n'.join(f'| {k} | {v} |' for k, v in rows) + '\n\n'
+    out += criteria_table(g, lang) + '\n\n'
+    note = g.get('note_es') if es else g.get('note')
+    if note:
+        out += f'*{"Justificación resumida" if es else "Summary of the rationale"}:* {note}\n\n'
+    if g.get('flags'):
+        out += '\n'.join(f'- {md(f)}' for f in g['flags']) + '\n\n'
+    return out + '</div>\n</details>\n'
+
 
 
 def listed_pubs(g, ev_pubs, lang):
@@ -255,31 +283,37 @@ def crumbs(lang, page, g=None, region=None):
     return f'::: {{.atlas-crumbs}}\n[{t["atlas"]}]({root}) · [{t["other_lang"]}]({alt}){{hreflang="{other}"}}\n:::\n\n'
 
 
-def group_page(g, groups, tax, ev_pubs, deep_render, lang):
+def group_page(g, groups, tax, ev_pubs, ctx, lang):
+    import group_sections as gs
     t = L[lang]
+    es = lang == 'es'
     page = path_of(lang, 'group', g['id'])
-    desc = (f"Ficha del grupo {g['name']} ({g['institution']})." if lang == 'es' else
-            f"Profile of {g['name']} ({g['institution']}).")
-    out = front(md(g['name']).replace('"', "'"), lang, md(desc).replace('"', "'"), page,
-                f'bibliography: {rel(page, "references.bib")}\n' if g['deep'] else '')
+    desc = (f"{g['name']} ({g['institution']}): investigaciones, directores, programas doctorales y financiación." if es else
+            f"{g['name']} ({g['institution']}): investigations, supervisors, doctoral programmes and funding.")
+    out = front(md(g['name']).replace('"', "'"), lang, md(desc).replace('"', "'"), page, f'bibliography: {rel(page, "references.bib")}\n')
     out += '::: {.atlas}\n\n' + crumbs(lang, page, g)
-    out += f'<span class="atlas-region atlas-region--{g["region"]}">{h(g["region_es"] if lang == "es" else g["region_en"])}</span> {badge(g, lang)}\n\n'
+    out += f'<span class="atlas-region atlas-region--{g["region"]}">{h(g["region_es"] if es else g["region_en"])}</span> {badge(g, lang)}\n\n'
     out += facts(g, lang, page)
-    out += f'\n::: {{.atlas-note}}\n{t["deep_status"] if g["deep"] else t["prelim_status"]}\n:::\n'
-    out += f'\n## {t["modalities"]}, {t["cancers"].lower()} {"y" if lang == "es" else "and"} {t["methods"].lower()}\n\n'
-    for key, tk in (('modalities', 'modality'), ('cancers', 'cancer'), ('methods', 'method')):
-        out += f'**{t[key]}**\n\n```{{=html}}\n{tags(g[key], tk, tax, lang)}\n```\n\n'
-    if g['deep'] and deep_render:
-        out += deep_render(g, lang, page)
+    deep, deep_native = (None, True)
+    if g.get('deep'):
+        from render_deep import load
+        deep, deep_native = load(g['id'], lang)
+    prof, prof_native = gs.pick(ctx['prof'], g['id'], lang)
+    inv, inv_native = gs.pick(ctx['inv'], g['id'], lang)
+    if g.get('deep_complete'):
+        status = t['deep_status']
     else:
-        out += listed_pubs(g, ev_pubs, lang)
-    out += f'\n## {t["criteria"]}\n\n' + wrap(criteria_table(g, lang)) + '\n'
-    note = g.get('note_es') if lang == 'es' else g.get('note')
-    if note:
-        out += f'*{"Justificación resumida" if lang == "es" else "Summary of the rationale"}:* {note}\n\n'
-    if g.get('flags'):
-        out += (f'<details><summary>{"Advertencias del cribado" if lang == "es" else "Screening caveats"}</summary>\n'
-                '<div class="details-body">\n\n' + '\n'.join(f'- {md(f)}' for f in g['flags']) + '\n\n</div>\n</details>\n')
+        status = ('Ficha preliminar — en desarrollo. ' if es else 'Preliminary profile — in development. ') + (
+            ('Incluye perfil institucional, posibles directores y resúmenes de investigaciones basados en los resúmenes de los artículos; el análisis en profundidad está previsto para una próxima versión.'
+             if es else 'It includes the institutional profile, potential supervisors and abstract-based summaries of investigations; the in-depth analysis is planned for a later release.')
+            if (prof or inv) else t['prelim_status'])
+    out += f'\n::: {{.atlas-note}}\n{status}\n:::\n'
+    out += f'\n**{t["modalities"]}:** ' + ', '.join(cat_label(tax, 'modality', k, lang) for k in g['modalities']) + \
+           f' · **{t["cancers"]}:** ' + ', '.join(cat_label(tax, 'cancer', k, lang) for k in g['cancers']) + '\n\n'
+    opp_page = rel(page, path_of(lang, 'topic', TOPICS['positions'][0 if es else 1]))
+    reg_opps = [o for o in ctx['opps'] if o.get('region') == g['region'] or g['id'] in (o.get('group_ids') or [])]
+    out += gs.compose(g, lang, page, deep, deep_native, prof, prof_native, inv, inv_native, reg_opps, ev_pubs, opp_page)
+    out += selection_appendix(g, lang)
     out += nav(groups, g, lang, page) + '\n:::\n'
     write(page, out)
 
@@ -468,7 +502,10 @@ def dashboard(m, lang):
              ('verified', 'Identificadores DOI/PMID verificados', 'Verified DOI/PMID records'),
              ('analysed', 'Publicaciones analizadas en profundidad', 'Publications analysed in depth'),
              ('projects', 'Proyectos documentados', 'Projects documented'),
-             ('funding', 'Oportunidades de financiación', 'Funding opportunities'),
+             ('opps', 'Oportunidades de financiación verificadas', 'Verified funding opportunities'),
+             ('opps_open', 'Convocatorias abiertas', 'Open calls'),
+             ('supervisors', 'Posibles directores identificados', 'Potential supervisors identified'),
+             ('inv_summaries', 'Investigaciones resumidas (15 preguntas)', 'Investigations summarised (15 questions)'),
              ('proposals', 'Propuestas doctorales', 'Doctoral proposals')]
     o = '<div class="atlas-dash">' + ''.join(
         f'<div class="atlas-dash__tile"><span class="atlas-dash__n">{m[k]}</span><span class="atlas-dash__l">{h(a if es else b)}</span></div>'
@@ -479,6 +516,17 @@ def dashboard(m, lang):
     o += bar('Artículos analizados en profundidad' if es else 'Scientific papers analysed', m['analysed'], 200, lang)
     o += bar('Propuestas doctorales' if es else 'Doctoral research proposals', m['proposals'], 40, lang)
     o += '</div>'
+    prev = m.get('v01') or {}
+    if prev:
+        cmp_rows = [('screened', 'Grupos cribados', 'Groups screened'), ('eligible', 'Grupos elegibles', 'Eligible groups'),
+                    ('selected', 'Grupos seleccionados', 'Selected groups'), ('publications', 'Publicaciones únicas', 'Unique publications'),
+                    ('verified', 'Identificadores verificados', 'Verified identifiers'), ('analysed', 'Artículos analizados en profundidad', 'Papers analysed in depth'),
+                    ('inv_summaries', 'Investigaciones resumidas', 'Investigations summarised'), ('opps', 'Oportunidades verificadas', 'Verified opportunities'),
+                    ('supervisors', 'Posibles directores', 'Potential supervisors')]
+        o += ('<details class="atlas-cmp"><summary>' + ('Comparación v0.1 → ' if es else 'Comparison v0.1 → ') + h(m['version']) + '</summary>'
+              '<table><thead><tr><th>' + ('Indicador' if es else 'Indicator') + '</th><th>v0.1</th><th>' + h(m['version']) + '</th></tr></thead><tbody>'
+              + ''.join(f'<tr><td>{h(a if es else b)}</td><td>{prev.get(k, "—")}</td><td>{m.get(k, "—")}</td></tr>' for k, a, b in cmp_rows)
+              + '</tbody></table><p class="fig-meta">' + ('«—»: indicador que no existía en v0.1.' if es else '"—": indicator that did not exist in v0.1.') + '</p></details>')
     o += (f'<p class="fig-meta">{"Versión" if es else "Version"} {h(m["version"])} · '
           f'{"Última actualización científica" if es else "Last scientific update"}: {h(m["updated"])} · '
           + ('Indicadores calculados automáticamente a partir de los datos del atlas; no se calcula un porcentaje global de avance.' if es else
@@ -558,37 +606,27 @@ def portal(groups, tax, editorial, m, release, lang):
             f'## {t["atlas_title"]} {{#atlas .atlas-divider__title}}\n\n'
             f'<p class="atlas-divider__subtitle">{h(t["atlas_sub"])}</p>\n\n')
     out += f'## {rs.get("title", "")} {{#research-status}}\n\n::: {{.atlas-status}}\n{rs.get("body", "")}\n:::\n'
-    out += dashboard(m, lang)
     out += editorial.get('hub_intro', {}).get(lang, '') + '\n\n'
+    # three main entry points (the three questions)
+    q = [('groups', '¿Dónde puedo hacer investigación doctoral?', 'Where can I do doctoral research?',
+          f'{m["selected"]} grupos seleccionados en {m["universities_selected"]} instituciones, con perfiles y posibles directores.',
+          f'{m["selected"]} selected groups at {m["universities_selected"]} institutions, with profiles and potential supervisors.'),
+         ('investigations', '¿Qué han investigado estos grupos?', 'What have these groups investigated?',
+          f'{m["analysed"]} artículos analizados en profundidad y {m["inv_summaries"]} investigaciones resumidas en 15 preguntas.',
+          f'{m["analysed"]} papers analysed in depth and {m["inv_summaries"]} investigations summarised in 15 questions.'),
+         ('positions', '¿Cómo puedo financiar el doctorado?', 'How can I fund a PhD?',
+          f'{m["opps"]} oportunidades verificadas ({m["opps_open"]} abiertas), becas, contratos y movilidad.',
+          f'{m["opps"]} verified opportunities ({m["opps_open"]} open): scholarships, contracts and mobility.')]
+    out += '\n```{=html}\n<div class="atlas-main3">' + ''.join(
+        f'<a class="atlas-main3__card" href="{h(rel(page, path_of(lang, "topic", TOPICS[k][0 if es else 1])).replace(".qmd", ".html"))}">'
+        f'<span class="atlas-main3__q">{h(a if es else b)}</span><span class="atlas-main3__d">{h(c if es else d)}</span></a>'
+        for k, a, b, c, d in q) + '</div>\n```\n'
+    out += f'\n## {"Secciones del atlas" if es else "Atlas sections"}\n\n```{{=html}}\n<ul class="atlas-sections">' + ''.join(
+        f'<li><a href="{h(rel(page, path_of(lang, "topic", a if es else b)).replace(".qmd", ".html"))}">{h(ta if es else tb)}</a>'
+        f'<span>{h(da if es else db)}</span></li>' for k, a, b, ta, tb, da, db in SECTIONS) + '</ul>\n```\n'
+    out += f'\n## {"Avance de la investigación" if es else "Research progress"}\n' + dashboard(m, lang)
     out += f'\n## {"Avance por región" if es else "Progress by region"}\n' + region_cards(groups, m, editorial, lang, page)
     out += f'\n## {"Mapa" if es else "Map"}\n' + map_block(groups, lang, page)
-    out += f'\n## {"Directorio de grupos" if es else "Group directory"}\n' + directory(groups, tax, lang, page)
-    out += f'\n## {"Visualizaciones" if es else "Visualisations"}\n'
-    figs = editorial.get('figures', {})
-    sc_rows = [f'| {t["region"]} | # | {t["group"]} | {t["score"]} | {"Inf.–sup." if es else "Lower–upper"} | NA |', '|---|---|---|---|---|---|']
-    for g in sorted([g for g in groups if g.get('selected')], key=lambda g: (REGIONS.index(g['region']), g['rank'])):
-        sc_rows.append(f"| {g['region_es'] if es else g['region_en']} | {g['rank']} | {md(g['name'])} | {g['score']:.1f} | "
-                       f"{g['lower_bound']:.1f}–{(g.get('upper_bound') or g['score']):.1f} | {g.get('na') or ''} |")
-    out += f'\n### {"Puntuación de prioridad editorial" if es else "Editorial priority score"}\n'
-    out += figure_block(lang, page, 'scores', 'Puntuación de prioridad editorial por región' if es else 'Editorial priority score by region',
-                        'Barras horizontales con la puntuación, la cota inferior y la cota superior de los grupos seleccionados en cada región' if es else
-                        'Horizontal bars with the score, lower bound and upper bound of the selected groups in each region',
-                        figs.get('scores', {}).get(lang), score_findings(groups, lang), '\n'.join(sc_rows))
-    for key, tk, es_t, en_t in (('modalities', 'modality', 'Grupos y modalidades de imagen', 'Groups and imaging modalities'),
-                                ('cancers', 'cancer', 'Grupos y tipos de cáncer', 'Groups and cancer types'),
-                                ('methods', 'method', 'Grupos y metodologías', 'Groups and methods')):
-        title = es_t if es else en_t
-        out += f'\n### {title}\n'
-        out += figure_block(lang, page, f'heat-{tk}', title,
-                            f'Matriz de grupos por {t[key].lower()}' if es else f'Matrix of groups by {t[key].lower()}',
-                            figs.get(tk, {}).get(lang), auto_findings(groups, tax, key, tk, lang), matrix_table(groups, tax, key, tk, lang))
-    out += f'\n## {"Temas transversales" if es else "Cross-cutting topics"}\n\n'
-    labels = {'method': ('Metodología y matriz de selección', 'Methodology and selection matrix'),
-              'funding': ('Becas y financiación (preliminar)', 'Scholarships and funding (preliminary)'),
-              'papers': ('Publicaciones científicas', 'Scientific publications'),
-              'changelog': ('Versiones y registro de cambios', 'Releases and changelog')}
-    for k, (es_s, en_s) in TOPICS.items():
-        out += f'- [{labels[k][0 if es else 1]}]({rel(page, path_of(lang, "topic", es_s if es else en_s))})\n'
     out += editorial.get('hub_limits', {}).get(lang, '') + '\n'
     out += script(page) + '\n:::::\n'
     write('_portal-es.qmd' if es else 'en/_portal-en.qmd', out)
@@ -603,16 +641,18 @@ def changelog_page(release, lang):
             'This atlas is published in releases. The roadmap is a planned sequence, not a commitment to dates.\n\n')
     out += f'## {"Hoja de ruta" if es else "Roadmap"}\n\n'
     rows = [f'| {"Versión" if es else "Version"} | {"Contenido" if es else "Content"} | {"Estado" if es else "Status"} |', '|---|---|---|']
-    published = {c['version'] for c in release.get('changelog', [])}
+    published = {c['version'] for c in release.get('changelog', []) if not c.get('draft')}
+    drafts = {c['version'] for c in release.get('changelog', []) if c.get('draft')}
     for v, a, b in release.get('roadmap', []):
-        st = (('Publicada' if es else 'Published') if v in published else ('Planificada' if es else 'Planned'))
+        st = (('Publicada' if es else 'Published') if v in published else
+              ('Borrador en revisión' if es else 'Draft under review') if v in drafts else ('Planificada' if es else 'Planned'))
         rows.append(f'| {v} | {a if es else b} | {st} |')
     out += wrap('\n'.join(rows)) + '\n'
     secs = [('added', 'Contenido científico nuevo', 'New scientific content'), ('updated', 'Contenido actualizado', 'Updated content'),
             ('methods', 'Mejoras metodológicas', 'Methodological improvements'), ('corrections', 'Correcciones', 'Corrections'),
             ('upcoming', 'Próximas actividades', 'Upcoming activities')]
     for c in release.get('changelog', []):
-        out += f'\n## {c["version"]} · {c["date"]}\n\n'
+        out += f'\n## {c["version"]} · {c["date"]}' + ((' · borrador' if es else ' · draft') if c.get('draft') else '') + '\n\n'
         for k, a, b in secs:
             items = c.get(lang, {}).get(k, [])
             if items:
@@ -629,7 +669,23 @@ def method_page(groups, editorial, lang):
     title = 'Metodología y matriz de selección' if es else 'Methodology and selection matrix'
     out = front(title, lang, title, page) + '::: {.atlas}\n\n'
     out += crumbs_topic(lang, page, 'method')
+    out += ('*Apéndice metodológico. El propósito del atlas es orientar la búsqueda doctoral; la puntuación solo ordena el trabajo de investigación del atlas.*\n\n'
+            if es else '*Methodological appendix. The atlas exists to guide the doctoral search; the score only orders the atlas research work.*\n\n')
+    out += '- ' + ' · '.join(f'[{a}]({rel(page, path_of(lang, "topic", TOPICS[k][0 if es else 1]))})' for k, a in
+                             (('papers', 'Publicaciones científicas' if es else 'Scientific publications'),
+                              ('changelog', 'Versiones y registro de cambios' if es else 'Releases and changelog'))) + ' · ' + \
+           ' · '.join(f'[{(next(g for g in groups if g["region"] == r)["region_es" if es else "region_en"])}]({rel(page, path_of(lang, "region", SLUG[lang][r]))})' for r in REGIONS) + '\n\n'
     out += editorial.get('method', {}).get(lang, '') + '\n\n'
+    t = L[lang]
+    sc_rows = [f'| {t["region"]} | # | {t["group"]} | {t["score"]} | {"Inf.–sup." if es else "Lower–upper"} | NA |', '|---|---|---|---|---|---|']
+    for g in sorted([g for g in groups if g.get('selected')], key=lambda g: (REGIONS.index(g['region']), g['rank'])):
+        sc_rows.append(f"| {g['region_es'] if es else g['region_en']} | {g['rank']} | {md(g['name'])} | {g['score']:.1f} | "
+                       f"{g['lower_bound']:.1f}–{(g.get('upper_bound') or g['score']):.1f} | {g.get('na') or ''} |")
+    out += f'## {"Puntuación de prioridad editorial" if es else "Editorial priority score"}\n'
+    out += figure_block(lang, page, 'scores', 'Puntuación de prioridad editorial por región' if es else 'Editorial priority score by region',
+                        'Barras horizontales con la puntuación, la cota inferior y la cota superior de los grupos seleccionados en cada región' if es else
+                        'Horizontal bars with the score, lower bound and upper bound of the selected groups in each region',
+                        editorial.get('figures', {}).get('scores', {}).get(lang), score_findings(groups, lang), '\n'.join(sc_rows))
     out += f'## {"Pesos de la matriz" if es else "Matrix weights"}\n\n'
     rows = [f'| {t["criterion"]} | {t["weight"]} | w |', '|---|---|---|'] + [f'| {k}. {a if es else b} | {w} % | {w / 100:.2f} |' for k, (w, a, b) in CRIT.items()]
     out += wrap('\n'.join(rows)) + '\n'
@@ -715,6 +771,408 @@ def papers_page(groups, ev_all, deep, lang):
     write(page, out)
 
 
+# ------------------------------------------------------------------ v0.2 sections (doctoral search architecture)
+SECTIONS = [  # key, slug_es, slug_en, title_es, title_en, blurb_es, blurb_en
+    ('groups', 'grupos-de-investigacion', 'research-groups', 'Grupos de investigación', 'Research groups',
+     'Directorio filtrable de los grupos seleccionados en las cuatro regiones.', 'Filterable directory of the selected groups in the four regions.'),
+    ('investigations', 'investigaciones', 'investigations', 'Investigaciones científicas', 'Scientific investigations',
+     'Qué problemas oncológicos estudian, con qué datos, modelos y resultados.', 'Which oncology problems they study, with which data, models and results.'),
+    ('funding', 'financiacion', 'funding', 'Becas y financiación', 'Scholarships and funding',
+     'Programas de becas, contratos y créditos-beca, con su elegibilidad desde Colombia.', 'Scholarship, contract and loan-scholarship programmes, with eligibility from Colombia.'),
+    ('positions', 'plazas-doctorales', 'phd-positions', 'Plazas doctorales disponibles', 'Available PhD positions',
+     'Directorio interactivo de oportunidades verificadas, con filtros.', 'Interactive directory of verified opportunities, with filters.'),
+    ('universities', 'universidades', 'universities', 'Universidades', 'Universities',
+     'Instituciones de los grupos, con su contexto y programas.', 'The groups\' institutions, with context and programmes.'),
+    ('imaging', 'imagen-y-cancer', 'imaging-and-cancer', 'Imagen médica y cáncer', 'Medical imaging and cancer',
+     'Modalidades, tipos de cáncer y métodos que aparecen en los artículos verificados.', 'Modalities, cancer types and methods found in the verified papers.'),
+    ('programmes', 'programas-doctorales', 'phd-programmes', 'Programas de doctorado', 'PhD programmes',
+     'Programas doctorales vinculados a los grupos.', 'Doctoral programmes linked to the groups.'),
+    ('supervisors', 'directores', 'supervisors', 'Posibles directores', 'Potential supervisors',
+     'Investigadores con perfil oficial verificado; sin asumir disponibilidad.', 'Researchers with a verified official profile; availability is not assumed.'),
+    ('mobility', 'movilidad', 'mobility', 'Movilidad internacional', 'International mobility',
+     'Estancias, codirección y cotutela sin dejar el doctorado actual (ruta B).', 'Research stays, co-supervision and cotutelle while keeping the current doctorate (pathway B).'),
+    ('requirements', 'requisitos', 'requirements', 'Requisitos de admisión e inglés', 'Admission and English requirements',
+     'IELTS, TOEFL, documentos y requisitos académicos publicados.', 'Published IELTS, TOEFL, document and academic requirements.'),
+    ('costs', 'costos-de-vida', 'living-costs', 'Costos de vida y cobertura', 'Living costs and coverage',
+     'Costos oficiales por ciudad frente a estipendios y salarios publicados.', 'Official costs by city compared with published stipends and salaries.'),
+    ('method', 'metodologia', 'methodology', 'Metodología y referencias', 'Methodology and references',
+     'Apéndice: selección, matriz, publicaciones, versiones y referencias.', 'Appendix: selection, matrix, publications, releases and references.'),
+]
+TOPICS.update({k: (a, b) for k, a, b, *_ in SECTIONS})
+YN = {'yes': ('Sí', 'Yes'), 'no': ('No', 'No'), 'conditional': ('Condicional', 'Conditional'), 'partial': ('Parcial', 'Partial')}
+
+
+def yn(v, lang):
+    if v in YN:
+        return YN[v][0 if lang == 'es' else 1]
+    return 'Pendiente de verificación' if lang == 'es' and v in (None, '', PV) else ('Pending verification' if v in (None, '', PV) else str(v))
+
+
+PV = 'Pendiente de verificación'
+
+
+def topic_front(key, lang, extra=''):
+    es = lang == 'es'
+    row = next(x for x in SECTIONS if x[0] == key)
+    page = path_of(lang, 'topic', row[1] if es else row[2])
+    out = front(row[3] if es else row[4], lang, row[5] if es else row[6], page, extra) + '::: {.atlas}\n\n' + crumbs_topic(lang, page, key)
+    out += f'*{row[5] if es else row[6]}*\n\n'
+    return page, out
+
+
+def section_nav(lang, page, here=None):
+    es = lang == 'es'
+    items = []
+    for k, a, b, ta, tb, *_ in SECTIONS:
+        if k == here:
+            continue
+        items.append(f'[{ta if es else tb}]({rel(page, path_of(lang, "topic", a if es else b))})')
+    return '\n::: {.atlas-secnav}\n' + ' · '.join(items) + '\n:::\n'
+
+
+def opp_card_items(opps, groups_by_id, lang):
+    import group_sections as gs
+    es = lang == 'es'
+    items, cards = [], []
+    for o in opps:
+        st = gs.STATUS.get(o.get('status'), (o.get('status'), o.get('status')))[0 if es else 1]
+        mo = gs.MODEL.get(o.get('funding_model'), (o.get('funding_model'),) * 2)[0 if es else 1]
+        gnames = [groups_by_id[x]['name'] for x in o.get('group_ids') or [] if x in groups_by_id]
+        dl = str(o.get('deadline') or '')
+        dl_bucket = dl[:7] if re.match(r'^\d{4}-\d{2}', dl) else ('Sin fecha confirmada' if es else 'No confirmed date')
+        ielts = o.get('ielts_academic') if o.get('ielts_academic') not in (None, '', PV) else ('Pendiente' if es else 'Pending')
+        reg = {'latam': ('Latinoamérica', 'Latin America'), 'continental-europe': ('Europa continental', 'Continental Europe'),
+               'ireland': ('Irlanda', 'Ireland'), 'uk': ('Reino Unido', 'United Kingdom')}.get(o.get('region'), (o.get('region'),) * 2)[0 if es else 1]
+        items.append({'id': o['id'], 'region': reg, 'country': gs.country(o.get('country'), lang), 'university': o.get('university'),
+                      'group': gnames, 'type': mo, 'funded': yn('yes' if o.get('fully_funded') else 'no', lang),
+                      'salaried': yn('yes' if o.get('funding_model') == 'salaried_contract' else 'no', lang),
+                      'colombia': yn(o.get('eligible_colombian'), lang), 'status': st, 'deadline': dl_bucket, 'english': ielts,
+                      'pathway': {'A': ('A: doctorado completo', 'A: full PhD'), 'B': ('B: movilidad', 'B: mobility'),
+                                  'A,B': ('A y B', 'A and B')}.get(o.get('pathway'), (o.get('pathway') or '—',) * 2)[0 if es else 1],
+                      'kind': ('Plaza concreta' if es else 'Specific post') if o.get('kind') == 'vacancy' else ('Programa' if es else 'Programme')})
+        title = (o.get('title_es') if es else None) or o.get('title')
+        money = gs.money(o.get('stipend_annual'), lang)
+        eur = f' (≈ {o["stipend_annual_eur"]:,} EUR)'.replace(',', '.' if es else ',') if o.get('stipend_annual_eur') and (o.get('stipend_annual') or {}).get('currency') != 'EUR' else ''
+        note = (o.get('eligible_colombian_note_es') if es else None) or o.get('eligible_colombian_note') or ''
+        cards.append(
+            f'<article data-id="{h(o["id"])}"><span class="opp-status opp-status--{h(o.get("status"))}">{h(st)}</span> '
+            f'<span class="atlas-tag-type">{h(mo)}</span>'
+            f'<h4><a href="{h(o.get("official_url") or "#")}">{h(title)}</a></h4>'
+            f'<p>{h(o.get("university") or o.get("funder"))} · {h(gs.country(o.get("country"), lang))}</p>'
+            f'<dl class="opp-facts"><div><dt>{"Estipendio o salario anual" if es else "Annual stipend or salary"}</dt><dd>{h(money)}{h(eur)}</dd></div>'
+            f'<div><dt>{"Matrícula internacional cubierta" if es else "International fees covered"}</dt><dd>{h(yn(o.get("tuition_international_covered"), lang))}</dd></div>'
+            f'<div><dt>{"Elegible desde Colombia" if es else "Eligible from Colombia"}</dt><dd>{h(yn(o.get("eligible_colombian"), lang))}</dd></div>'
+            f'<div><dt>{"Cierre" if es else "Deadline"}</dt><dd>{h(o.get("deadline") or "—")}</dd></div>'
+            f'<div><dt>IELTS</dt><dd>{h(ielts)}</dd></div>'
+            f'<div><dt>{"Verificado" if es else "Verified"}</dt><dd>{h(o.get("verified"))}</dd></div></dl>'
+            + (f'<p class="opp-note">{h(note[:260])}</p>' if note else '')
+            + (f'<p class="opp-note">{"Enlace a un portal de empleo académico: no se localizó la página oficial de la institución." if es else "Link to an academic job portal: the institution’s own page was not located."}</p>'
+               if o.get('link_kind') == 'discovery' else '') + '</article>')
+    return items, cards
+
+
+def opp_directory(opps, groups_by_id, lang, filters):
+    items, cards = opp_card_items(opps, groups_by_id, lang)
+    data = json.dumps(items, ensure_ascii=False).replace('</', '<\\/')
+    noun = 'oportunidades' if lang == 'es' else 'opportunities'
+    return ('\n```{=html}\n'
+            f'<div class="atlas-directory atlas-opps" data-atlas-lang="{lang}" data-noun="{noun}" data-filters="{filters}">'
+            f'<script type="application/json" class="atlas-data">{data}</script>'
+            f'<div class="atlas-dir">{"".join(cards)}</div></div>\n```\n')
+
+
+def opp_compare_table(opps, lang):
+    import group_sections as gs
+    es = lang == 'es'
+    head = ('| Programa | País | Tipo | Estipendio o salario anual | ≈ EUR | Matrícula | Duración (meses) | Colombia | Estado |' if es else
+            '| Programme | Country | Type | Annual stipend or salary | ≈ EUR | Fees | Duration (months) | Colombia | Status |')
+    rows = [head, '|---|---|---|---|---|---|---|---|---|']
+    for o in opps:
+        title = (o.get('title_es') if es else None) or o.get('title')
+        rows.append(f"| [{md(title)}]({o.get('official_url')}) | {md(gs.country(o.get('country'), lang))} | {md(gs.MODEL.get(o.get('funding_model'), ('',''))[0 if es else 1])} | "
+                    f"{md(gs.money(o.get('stipend_annual'), lang))} | {o.get('stipend_annual_eur') or '—'} | {md(yn(o.get('tuition_international_covered'), lang))} | "
+                    f"{md(str(o.get('duration_months') if o.get('duration_months') not in (None, PV) else '—'))} | {md(yn(o.get('eligible_colombian'), lang))} | "
+                    f"{md(gs.STATUS.get(o.get('status'), ('',''))[0 if es else 1])} |")
+    return wrap('\n'.join(rows))
+
+
+def fx_note(ctx, lang):
+    fx = (ctx.get('opp_payload') or {}).get('fx') or {}
+    if not fx.get('date'):
+        return ''
+    return (f'*Conversión aproximada a euros con tasas de referencia del {fx["date"]} ({fx.get("source", "")}). Solo orientativa; los montos oficiales son los de la moneda original.*\n\n'
+            if lang == 'es' else
+            f'*Approximate conversion to euros with reference rates of {fx["date"]} ({fx.get("source", "")}). Indicative only; official amounts are those in the original currency.*\n\n')
+
+
+def page_groups(groups, tax, editorial, lang):
+    page, out = topic_front('groups', lang)
+    es = lang == 'es'
+    out += directory(groups, tax, lang, page)
+    out += f'\n## {"Por región" if es else "By region"}\n\n'
+    for r in REGIONS:
+        m = [g for g in groups if g['region'] == r]
+        nm = m[0]['region_es'] if es else m[0]['region_en']
+        out += f'- [{nm}]({rel(page, path_of(lang, "region", SLUG[lang][r]))}): {sum(1 for g in m if g.get("selected"))} ' + ('seleccionados' if es else 'selected') + '\n'
+    out += section_nav(lang, page, 'groups') + script(page) + '\n:::\n'
+    write(page, out)
+
+
+def page_investigations(groups, ctx, lang):
+    import group_sections as gs
+    from render_deep import load
+    page, out = topic_front('investigations', lang, f'bibliography: {rel(path_of(lang, "topic", "x"), "references.bib")}\n')
+    es = lang == 'es'
+    out += ('Para cada grupo seleccionado se resume qué investiga y cómo aborda problemas oncológicos reales. '
+            'Los grupos con dossier completo tienen fichas basadas en la lectura de cada artículo y una revisión crítica; '
+            'los demás tienen resúmenes estructurados basados en los resúmenes de los artículos. Cada título enlaza al análisis completo en la página del grupo.\n\n'
+            if es else
+            'For each selected group this page summarises what it investigates and how it approaches real oncology problems. '
+            'Groups with a complete dossier have sheets based on reading each paper plus a critical review; '
+            'the others have structured summaries based on paper abstracts. Each title links to the full analysis on the group page.\n\n')
+    for r in REGIONS:
+        m = sorted([g for g in groups if g['region'] == r and g.get('selected')], key=lambda g: g['rank'])
+        out += f'## {m[0]["region_es"] if es else m[0]["region_en"]}\n\n'
+        for g in m:
+            gp = rel(page, path_of(lang, 'group', g['id']))
+            out += f'### [{md(g["name"])}]({gp}#s-papers)\n\n'
+            if g.get('deep'):
+                d, _ = load(g['id'], lang)
+                pubs = d.get('publications') or []
+                out += f'*{"Dossier completo" if es else "Complete dossier"} · {len(pubs)} {"artículos analizados" if es else "papers analysed"}.*\n\n'
+                for p in pubs:
+                    t_ = (p.get('title_es') if es else None) or p.get('title')
+                    out += f'- **{md(t_)}** ({p.get("year")}). {md(str(p.get("clinical_problem") or p.get("objective") or ""))[:300]}\n'
+            else:
+                inv, _ = gs.pick(ctx['inv'], g['id'], lang)
+                if inv and inv.get('investigations'):
+                    if inv.get('overview'):
+                        out += inv['overview'] + '\n\n'
+                    for x in inv['investigations']:
+                        out += f'- **{md(gs.ttl(x, lang))}** ({x.get("year")}). {md(x.get("q1_problem"))[:300]}\n'
+                else:
+                    out += '*' + ('Resumen de investigaciones pendiente.' if es else 'Investigation summary pending.') + '*\n'
+            out += '\n'
+    out += section_nav(lang, page, 'investigations') + '\n:::\n'
+    write(page, out)
+
+
+def page_imaging(groups, tax, editorial, lang):
+    page, out = topic_front('imaging', lang)
+    es = lang == 'es'
+    t = L[lang]
+    figs = editorial.get('figures', {})
+    for key, tk, es_t, en_t in (('modalities', 'modality', 'Grupos y modalidades de imagen', 'Groups and imaging modalities'),
+                                ('cancers', 'cancer', 'Grupos y tipos de cáncer', 'Groups and cancer types'),
+                                ('methods', 'method', 'Grupos y metodologías', 'Groups and methods')):
+        title = es_t if es else en_t
+        out += f'\n## {title}\n'
+        out += figure_block(lang, page, f'heat-{tk}', title, f'Matriz de grupos por {t[key].lower()}' if es else f'Matrix of groups by {t[key].lower()}',
+                            figs.get(tk, {}).get(lang), auto_findings(groups, tax, key, tk, lang), matrix_table(groups, tax, key, tk, lang))
+    out += section_nav(lang, page, 'imaging') + '\n:::\n'
+    write(page, out)
+
+
+def page_universities(groups, ctx, lang):
+    import group_sections as gs
+    page, out = topic_front('universities', lang)
+    es = lang == 'es'
+    unis = {}
+    for g in groups:
+        if not g.get('selected'):
+            continue
+        prof, _ = gs.pick(ctx['prof'], g['id'], lang)
+        u = (prof or {}).get('university') or {}
+        k = u.get('official_name') or g['institution']
+        e = unis.setdefault(k, {'city': g.get('city'), 'country': g['country_es'] if es else g['country'], 'groups': [], 'u': u, 'progs': []})
+        e['groups'].append(g)
+        e['progs'] += [p for p in (prof or {}).get('doctoral_programmes') or [] if p.get('name')]
+    rows = ['| Universidad | Ciudad, país | Grupos en el atlas | Fundación | Programas doctorales |' if es else
+            '| University | City, country | Groups in the atlas | Founded | Doctoral programmes |', '|---|---|---|---|---|']
+    for k, e in sorted(unis.items(), key=lambda kv: (kv[1]['country'] or '', kv[0])):
+        gl = '; '.join(f'[{md(g["name"])}]({rel(page, path_of(lang, "group", g["id"]))})' for g in e['groups'])
+        pl = '; '.join(f'[{md(p["name"])}]({p["url"]})' if str(p.get('url') or '').startswith('http') else md(p['name']) for p in e['progs'][:3]) or '—'
+        nm = f'[{md(k)}]({e["u"]["url"]})' if str(e['u'].get('url') or '').startswith('http') else md(k)
+        rows.append(f'| {nm} | {md(e["city"])}, {md(e["country"])} | {gl} | {md(str(e["u"].get("founded") or "—"))} | {pl} |')
+    out += f'{len(unis)} ' + ('instituciones.' if es else 'institutions.') + '\n' + wrap('\n'.join(rows))
+    hist = [(k, e['u'].get('history')) for k, e in sorted(unis.items()) if e['u'].get('history')]
+    if hist:
+        out += f'\n## {"Contexto institucional" if es else "Institutional background"}\n\n'
+        for k, x in hist:
+            out += f'<details><summary>{h(k)}</summary>\n<div class="details-body">\n\n{x}\n\n</div>\n</details>\n'
+    out += section_nav(lang, page, 'universities') + '\n:::\n'
+    write(page, out)
+
+
+def page_programmes(groups, ctx, lang):
+    import group_sections as gs
+    from render_deep import load
+    page, out = topic_front('programmes', lang)
+    es = lang == 'es'
+    rows = ['| Programa | Universidad | Grupo | Idioma | Duración | Admisión |' if es else
+            '| Programme | University | Group | Language | Duration | Admission |', '|---|---|---|---|---|---|']
+    n = 0
+    for g in sorted([g for g in groups if g.get('selected')], key=lambda g: (REGIONS.index(g['region']), g['rank'])):
+        gl = f'[{md(g["name"])}]({rel(page, path_of(lang, "group", g["id"]))})'
+        progs = []
+        if g.get('deep'):
+            d, _ = load(g['id'], lang)
+            progs = [{'name': p.get('official_name'), 'url': p.get('apply_url') or p.get('url'), 'language': p.get('language'),
+                      'duration': p.get('duration'), 'admission_cycle': p.get('admission')} for p in (d.get('doctoral') or {}).get('programmes') or []]
+        if not progs:
+            prof, _ = gs.pick(ctx['prof'], g['id'], lang)
+            progs = (prof or {}).get('doctoral_programmes') or []
+        for p in progs:
+            n += 1
+            nm = f'[{md(p.get("name"))}]({p["url"]})' if str(p.get('url') or '').startswith('http') else md(p.get('name'))
+            rows.append(f'| {nm} | {md(g["institution"])} | {gl} | {md(str(p.get("language") or "—"))} | {md(str(p.get("duration") or "—"))} | {md(str(p.get("admission_cycle") or "—"))[:160]} |')
+    out += f'{n} ' + ('programas vinculados a grupos seleccionados.' if es else 'programmes linked to selected groups.') + '\n' + wrap('\n'.join(rows))
+    out += section_nav(lang, page, 'programmes') + '\n:::\n'
+    write(page, out)
+
+
+def page_funding(ctx, editorial, lang):
+    import group_sections as gs
+    page, out = topic_front('funding', lang)
+    es = lang == 'es'
+    out += editorial.get('funding', {}).get(lang, '') + '\n\n'
+    out += ('**Beca** y **contrato** no son lo mismo: una beca (*studentship*, *scholarship*) suele ser un estipendio exento de impuestos; '
+            'un contrato doctoral es un empleo con salario bruto, cotizaciones y derechos laborales; un crédito-beca puede exigir devolución parcial. '
+            'Las cifras se muestran tal como las publica la fuente.\n\n' if es else
+            'A **scholarship** and a **contract** are not the same: a scholarship or studentship is usually a tax-free stipend; '
+            'a doctoral contract is employment with a gross salary, contributions and employment rights; a loan-scholarship may require partial repayment. '
+            'Figures are shown exactly as the source publishes them.\n\n')
+    progs = [o for o in ctx['opps'] if o.get('kind') == 'programme']
+    for r in REGIONS:
+        m = [o for o in progs if o.get('region') == r]
+        if not m:
+            continue
+        nm = {'latam': ('Latinoamérica y Colombia', 'Latin America and Colombia'), 'continental-europe': ('Europa continental', 'Continental Europe'),
+              'ireland': ('Irlanda', 'Ireland'), 'uk': ('Reino Unido', 'United Kingdom')}[r][0 if es else 1]
+        out += f'\n## {nm} ({len(m)})\n' + opp_compare_table(m, lang)
+    out += fx_note(ctx, lang)
+    legacy = ctx.get('legacy_funding') or []
+    if legacy:
+        out += (f'\n<details><summary>{"Programas identificados en v0.1 pendientes de reverificación" if es else "Programmes identified in v0.1, pending re-verification"} ({len(legacy)})</summary>\n<div class="details-body">\n\n')
+        out += '\n'.join((f'- [{md(p.get("official_name"))}]({p["official_url"]})' if str(p.get('official_url') or '').startswith('http') else f'- {md(p.get("official_name"))}')
+                          + f' · {md(gs.country(p.get("country"), lang))} · {md(p.get("verified_on") or "")}' for p in legacy) + '\n\n</div>\n</details>\n'
+    out += f'\n[{"Ver el directorio interactivo de oportunidades" if es else "Open the interactive opportunity directory"}]({rel(page, path_of(lang, "topic", TOPICS["positions"][0 if es else 1]))})\n'
+    out += section_nav(lang, page, 'funding') + '\n:::\n'
+    write(page, out)
+
+
+def page_positions(groups, ctx, lang):
+    page, out = topic_front('positions', lang)
+    es = lang == 'es'
+    out += ('Cada tarjeta enlaza a la página **oficial** de la convocatoria. Estados: *Abierta* solo si la página oficial muestra una convocatoria con cierre futuro en la fecha de verificación; '
+            '*Recurrente — próxima convocatoria sin confirmar* cuando el programa existe pero no ha publicado fechas. Nunca se infieren montos, fechas ni elegibilidad.\n\n' if es else
+            'Each card links to the **official** call page. Status: *Open* only if the official page shows a call with a future deadline on the verification date; '
+            '*Recurring — next call not confirmed* when the scheme exists but has not published dates. Amounts, dates and eligibility are never inferred.\n\n')
+    gb = {g['id']: g for g in groups}
+    out += opp_directory(ctx['opps'], gb, lang, 'region,country,university,group,type,funded,salaried,colombia,status,deadline,english,pathway,kind')
+    out += fx_note(ctx, lang)
+    out += section_nav(lang, page, 'positions') + script(page) + '\n:::\n'
+    write(page, out)
+
+
+def page_supervisors(groups, ctx, lang):
+    import group_sections as gs
+    page, out = topic_front('supervisors', lang)
+    es = lang == 'es'
+    out += ('Investigadores identificados en páginas oficiales. **Ninguna persona se presenta como disponible para dirigir una tesis** salvo que una página oficial lo indique. '
+            'La afinidad con un perfil de estadística e IA es una valoración editorial.\n\n' if es else
+            'Researchers identified on official pages. **Nobody is presented as available to supervise** unless an official page says so. '
+            'Fit with a statistics and AI profile is an editorial judgement.\n\n')
+    rows = ['| Nombre | Cargo | Grupo | Intereses | ORCID | ¿Acepta doctorandos? | Perfil |' if es else
+            '| Name | Position | Group | Interests | ORCID | Accepting students? | Profile |', '|---|---|---|---|---|---|---|']
+    n = 0
+    for g in sorted([g for g in groups if g.get('selected')], key=lambda g: (REGIONS.index(g['region']), g['rank'])):
+        prof, _ = gs.pick(ctx['prof'], g['id'], lang)
+        for s in (prof or {}).get('supervisors') or []:
+            n += 1
+            orc = s.get('orcid') if re.match(r'^\d{4}-', str(s.get('orcid') or '')) else '—'
+            orc = f'[{orc}](https://orcid.org/{orc})' if orc != '—' else orc
+            prof_l = f'[{"perfil" if es else "profile"}]({s["profile_url"]})' if str(s.get('profile_url') or '').startswith('http') else '—'
+            interests = s.get('research_interests')
+            interests = ', '.join(interests[:4]) if isinstance(interests, list) else str(interests or '')
+            rows.append(f'| {md(s.get("name"))} | {md(s.get("position"))} | [{md(g["name"])}]({rel(page, path_of(lang, "group", g["id"]))}#s-team) | '
+                        f'{md(interests)[:140]} | {orc} | {short(s.get("accepting_students"), 140)} | {prof_l} |')
+    out += f'{n} ' + ('personas identificadas.' if es else 'people identified.') + '\n' + wrap('\n'.join(rows))
+    out += section_nav(lang, page, 'supervisors') + '\n:::\n'
+    write(page, out)
+
+
+def page_mobility(groups, ctx, editorial, lang):
+    page, out = topic_front('mobility', lang)
+    es = lang == 'es'
+    out += editorial.get('mobility', {}).get(lang, '') + '\n\n'
+    mob = [o for o in ctx['opps'] if 'B' in (o.get('pathway') or '')]
+    out += f'## {"Programas para la ruta B" if es else "Schemes for pathway B"} ({len(mob)})\n' + opp_compare_table(mob, lang)
+    out += ('*No se asume ningún convenio entre la Universidad El Bosque y otras universidades; la cotutela requiere un acuerdo específico entre ambas instituciones.*\n'
+            if es else '*No agreement between Universidad El Bosque and other universities is assumed; a cotutelle requires a specific agreement between both institutions.*\n')
+    out += section_nav(lang, page, 'mobility') + '\n:::\n'
+    write(page, out)
+
+
+def page_requirements(groups, ctx, lang):
+    import group_sections as gs
+    from render_deep import load
+    page, out = topic_front('requirements', lang)
+    es = lang == 'es'
+    rows = ['| Programa u oportunidad | País | IELTS Academic | TOEFL | Otros requisitos | Fuente |' if es else
+            '| Programme or opportunity | Country | IELTS Academic | TOEFL | Other requirements | Source |', '|---|---|---|---|---|---|']
+    for g in [g for g in groups if g.get('deep')]:
+        d, _ = load(g['id'], lang)
+        for p in (d.get('doctoral') or {}).get('programmes') or []:
+            en_ = p.get('english') or {}
+            rows.append(f'| {md(p.get("official_name"))} | {md(g["country_es"] if es else g["country"])} | {md(str(en_.get("ielts") or "—"))} | '
+                        f'{md(str(en_.get("toefl") or "—"))} | {md(str(p.get("academic_requirements") or "—"))[:160]} | {"<" + p["apply_url"] + ">" if p.get("apply_url") else "—"} |')
+    for o in ctx['opps']:
+        if o.get('ielts_academic') in (None, '', PV) and o.get('toefl') in (None, '', PV):
+            continue
+        title = (o.get('title_es') if es else None) or o.get('title')
+        rows.append(f'| [{md(title)}]({o.get("official_url")}) | {md(gs.country(o.get("country"), lang))} | {md(str(o.get("ielts_academic") or "—"))} | {md(str(o.get("toefl") or "—"))} | '
+                    f'{md(str((o.get("academic_eligibility_es") if es else None) or o.get("academic_eligibility") or "—"))[:160]} | {md(o.get("verified"))} |')
+    out += ('Requisitos tal como los publica cada programa en la fecha indicada. Los requisitos cambian: confirme siempre en la página oficial.\n'
+            if es else 'Requirements as published by each programme on the date shown. They change: always confirm on the official page.\n') + wrap('\n'.join(rows))
+    out += section_nav(lang, page, 'requirements') + '\n:::\n'
+    write(page, out)
+
+
+def page_costs(ctx, lang):
+    page, out = topic_front('costs', lang)
+    es = lang == 'es'
+    lc = ctx.get('costs') or {}
+    recs = lc.get('records') or []
+
+    def rng(x):
+        if not isinstance(x, dict):
+            return 'Pendiente de verificación' if es else 'Pending verification'
+        lo, hi = x.get('low'), x.get('high')
+        v = f'{lo:,}' if lo is not None else '?'
+        if hi not in (None, lo):
+            v += f'–{hi:,}'
+        return f'{v} {x.get("currency", "")}'.replace(',', '.' if es else ',')
+    rows = ['| Universidad | Ciudad | Costo mensual oficial | Requisito de fondos para visado | Fuente |' if es else
+            '| University | City | Official monthly cost | Visa funds requirement | Source |', '|---|---|---|---|---|']
+    for r in recs:
+        v = r.get('visa_funds_requirement') or {}
+        vtxt = md(str(v.get('rule') or '—'))[:160] if isinstance(v, dict) else '—'
+        rows.append(f'| {md(r.get("university"))} | {md(r.get("city"))}, {md(r.get("country"))} | {rng(r.get("monthly_estimate"))} | {vtxt} | '
+                    f'{"<" + r["source_url"] + ">" if str(r.get("source_url") or "").startswith("http") else "—"} |')
+    out += ('Estimaciones **oficiales** publicadas por cada universidad o por la autoridad migratoria. Donde no hay cifra oficial se indica «Pendiente de verificación»; el atlas no calcula promedios propios.\n'
+            if es else '**Official** estimates published by each university or immigration authority. Where there is no official figure, "Pending verification" is shown; the atlas computes no averages of its own.\n')
+    out += wrap('\n'.join(rows))
+    fx = lc.get('fx') or {}
+    if fx.get('date'):
+        out += (f'\n*Tasas de referencia: {fx["date"]}, {fx.get("source", "")}.*\n' if es else f'\n*Reference rates: {fx["date"]}, {fx.get("source", "")}.*\n')
+    out += (f'\n## {"Cobertura: estipendio o salario frente al costo" if es else "Coverage: stipend or salary versus cost"}\n\n'
+            + ('Compare el estipendio de cada oportunidad (página de plazas) con el costo oficial de su ciudad en esta tabla. Un salario bruto de contrato doctoral está sujeto a impuestos y cotizaciones; un estipendio de beca suele estar exento.\n'
+               if es else 'Compare each opportunity\'s stipend (positions page) with the official cost of its city in this table. A gross doctoral-contract salary is subject to tax and contributions; a scholarship stipend is usually tax-free.\n'))
+    out += section_nav(lang, page, 'costs') + '\n:::\n'
+    write(page, out)
+
+
 # ------------------------------------------------------------------ main
 def load_json(p, default):
     return json.loads(p.read_text(encoding='utf-8')) if p.exists() else default
@@ -753,6 +1211,21 @@ def main():
     for g in groups:
         g['deep_complete'] = bool(deep.get(g['id'], {}).get('_complete'))
     stats = metrics(groups, deep, fund, editorial, ver_ids, ev_all, release)
+    import group_sections as gs
+    prof_pair, inv_pair = gs.load_all()
+    opp_payload = load_json(DATA / 'opportunities.json', {})
+    ctx = {'prof': prof_pair, 'inv': inv_pair, 'opps': opp_payload.get('opportunities', []), 'opp_payload': opp_payload,
+           'costs': load_json(RESEARCH / 'evidence' / 'living-costs.json', {}),
+           'legacy_funding': [p for p in fund if not any(norm_title(p.get('official_name')) and norm_title(o.get('title')) and
+                                                      (norm_title(p.get('official_name')) in norm_title(o.get('title')) or norm_title(o.get('title')) in norm_title(p.get('official_name')))
+                                                      for o in opp_payload.get('opportunities', []))]}
+    sel_ids = {g['id'] for g in groups if g.get('selected')}
+    stats['opps'] = len(ctx['opps'])
+    stats['opps_open'] = sum(1 for o in ctx['opps'] if o.get('status') == 'OPEN')
+    stats['supervisors'] = sum(len(r.get('supervisors') or []) for gid, r in prof_pair[0].items() if gid in sel_ids)
+    stats['inv_summaries'] = sum(len(r.get('investigations') or []) for gid, r in inv_pair[0].items() if gid in sel_ids)
+    stats['universities_selected'] = len({g['institution'] for g in groups if g.get('selected')})
+    stats['v01'] = load_json(RESEARCH / 'data' / 'metrics_v0.1.json', {})
     rec = load_json(RESEARCH / 'data' / 'reconciliation.json', {})
     if rec:  # single source for publication counts (see reconcile.py)
         stats.update(publications=rec['unique_total'], verified=rec['verified_unique'], analysed=rec['deep_unique'])
@@ -769,11 +1242,21 @@ def main():
             region_page(r, groups, tax, editorial, fund, lang)
         for g in groups:
             if has_page(g):
-                group_page(g, groups, tax, ev_all.get(g['id'], []), deep_render, lang)
+                group_page(g, groups, tax, ev_all.get(g['id'], []), ctx, lang)
         method_page(groups, editorial, lang)
-        funding_page(fund, editorial, lang)
         papers_page(groups, ev_all, deep, lang)
         changelog_page(release, lang)
+        page_groups(groups, tax, editorial, lang)
+        page_investigations(groups, ctx, lang)
+        page_imaging(groups, tax, editorial, lang)
+        page_universities(groups, ctx, lang)
+        page_programmes(groups, ctx, lang)
+        page_funding(ctx, editorial, lang)
+        page_positions(groups, ctx, lang)
+        page_supervisors(groups, ctx, lang)
+        page_mobility(groups, ctx, editorial, lang)
+        page_requirements(groups, ctx, lang)
+        page_costs(ctx, lang)
     (DATA / 'metrics.json').write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding='utf-8')
     print('pages written; stats', stats)
 

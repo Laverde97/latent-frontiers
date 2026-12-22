@@ -64,7 +64,7 @@
     "source": "https://zenodo.org/records/10078294"
    }
   ],
-  "history": "University College Dublin traces its origins to the Catholic University of Ireland founded in 1854 (date not verified from an official page in this session) and today is Ireland's largest university, located at Belfield, Dublin 4. The group studied here is a clinical-academic unit rather than a UCD engineering or statistics school. According to the UCD people profile, Ronan Cahill was appointed Professor of Surgery at UCD and the Mater in June 2014, became Section Head of Surgery in 2017 and in 2019 was appointed Director of the Centre for Precision Surgery and of the Digital Surgery Unit at the Mater. The centre was developed around the Government of Ireland's Disruptive Technologies Innovation Fund (DTIF) project 'The Future of Colorectal Cancer Diagnosis and Treatment' (a consortium including UCD, RCSI, IBM Research and Dechiphex) and, from May 2022, the Horizon Europe CLASSICA project, which Cahill coordinates. UCD's own medicine web pages describe the centre as an applied research and educational centre and 'the only centre of its kind in Ireland' (page read via a browser-like request before it was flagged as against the site's block; treat as secondary).",
+  "history": "University College Dublin traces its origins to the Catholic University of Ireland founded in 1854 (date not verified from an official page in this session) and today is Ireland's largest university, located at Belfield, Dublin 4. The group studied here is a clinical-academic unit rather than a UCD engineering or statistics school. According to the UCD people profile, Ronan Cahill was appointed Professor of Surgery at UCD and the Mater in June 2014, became Section Head of Surgery in 2017 and in 2019 was appointed Director of the Centre for Precision Surgery and of the Digital Surgery Unit at the Mater. The centre was developed around the Government of Ireland's Disruptive Technologies Innovation Fund (DTIF) project 'The Future of Colorectal Cancer Diagnosis and Treatment' (a consortium including UCD, RCSI, IBM Research and Deciphex) and, from May 2022, the Horizon Europe CLASSICA project, which Cahill coordinates. UCD's own medicine web pages describe the centre as an applied research and educational centre and 'the only centre of its kind in Ireland' (page read via a browser-like request before it was flagged as against the site's block; treat as secondary).",
   "strengths": {
    "ai": "UCD hosts the SFI/Research Ireland Centre for Research Training in Machine Learning (director Brian Mac Namee, UCD School of Computer Science, listed as a collaborator on the Precision Surgery team page); this group's AI work is done with IBM Research Europe and Arctur (Slovenia), not within UCD Computer Science.",
    "statistics_data_science": "No UCD statistics partner is named on the group's papers; statistical analyses in the papers are basic (Mann-Whitney, ROI-level CV), which is an opening for a statistician but also means limited in-group methodological supervision (appraisal).",
@@ -110,7 +110,7 @@
     "accessed": "2026-12-19"
    }
   ],
-  "innovation_transfer": "Documented: (a) DTIF consortium with IBM Research Ireland, RCSI and Dechiphex funded as €5.7 million government plus €2 million industry (UCD Digital Surgery Unit page, read via a browser-like request); (b) patents named in competing-interest statements: 'Process for Visual Determination of Tissue Biology' PCT/EP2018/079359 (awarded), 'Flexible Endoscopic NIR Imaging Probe' PCT/EP2023/063671, 'Visual Perfusion Computation' PCT/EP2022/076712 and 'ICG Expert Interpreter' PCT/EP 2403605.5 as printed (10.1371/journal.pone.0317771); (c) industry funding/consultancy declared by Cahill (Stryker, Intuitive, Medtronic, Johnson & Johnson/Ethicon, Diagnostic Green, Palliare, Arthrex, Astellas, Touch Surgery) (10.1038/s41598-026-35233-x); (d) software developed with MathWorks (Fluorescence Tracker App) and Arctur (CLASSICA tracking software). No spin-out company documented in sources read. Note declared conflicts of interest relevant to a PhD applicant."
+  "innovation_transfer": "Documented: (a) DTIF consortium with IBM Research Ireland, RCSI and Deciphex funded as €5.7 million government plus €2 million industry (UCD Digital Surgery Unit page, read via a browser-like request); (b) patents named in competing-interest statements: 'Process for Visual Determination of Tissue Biology' PCT/EP2018/079359 (awarded), 'Flexible Endoscopic NIR Imaging Probe' PCT/EP2023/063671, 'Visual Perfusion Computation' PCT/EP2022/076712 and 'ICG Expert Interpreter' PCT/EP 2403605.5 as printed (10.1371/journal.pone.0317771); (c) industry funding/consultancy declared by Cahill (Stryker, Intuitive, Medtronic, Johnson & Johnson/Ethicon, Diagnostic Green, Palliare, Arthrex, Astellas, Touch Surgery) (10.1038/s41598-026-35233-x); (d) software developed with MathWorks (Fluorescence Tracker App) and Arctur (CLASSICA tracking software). No spin-out company documented in sources read. Note declared conflicts of interest relevant to a PhD applicant."
  },
  "researchers": [
   {
@@ -226,7 +226,7 @@
     "ML/AI engineering of ICG pipelines"
    ],
    "projects": [
-    "DTIF consortium (UCD, RCSI, IBM Research Ireland, Dechiphex)"
+    "DTIF consortium (UCD, RCSI, IBM Research Ireland, Deciphex)"
    ],
    "representative_publications": [
     "10.1038/s41598-026-35233-x",
@@ -813,13 +813,13 @@
     "Mater Misericordiae University Hospital",
     "RCSI",
     "IBM Research Ireland",
-    "Dechiphex"
+    "Deciphex"
    ],
    "start": null,
    "end": null,
    "status": "finished",
    "funder": "Government of Ireland, Disruptive Technologies Innovation Fund (Enterprise Ireland)",
-   "budget": "EUR 5.7 million government funding plus EUR 2 million from industry (UCD Digital Surgery page) - consortium total, not UCD share",
+   "budget": "EUR 5.7 million government funding plus EUR 2 million from industry as reported on UCD pages (read in December 2026; not re-accessible on 2026-12-22): consortium total, not the UCD share. The official government press release (Department of Enterprise, 10 Dec 2018, https://enterprise.gov.ie/en/news-and-events/department-news/2018/december/10122018a.html) confirms the call (DTIF Call 1), the title and the consortium but does not list the amount.",
    "grant_id": "Pendiente de verificación",
    "objectives": "Bio-physical models, applied mathematics, video analytics and AI with novel dyes for real-time assistive technologies in colorectal cancer surgery.",
    "methods": "As in the group papers (ICG time-series ML).",
@@ -834,7 +834,8 @@
    "scientific_impact": "Foundation of the group's ICG-ML pipeline.",
    "clinical_impact": "None documented.",
    "continuation": "Described as 'successfully concluded' in the UCD people profile; led into CLASSICA.",
-   "url": "https://people.ucd.ie/ronan.cahill"
+   "url": "https://people.ucd.ie/ronan.cahill",
+   "lead_note": "Per the official government press release the project is led by RCSI, with Deciphex, IBM Research and University College Dublin as partners; UCD pages present Ronan Cahill as lead of the digital-surgery work (https://enterprise.gov.ie/en/news-and-events/department-news/2018/december/10122018a.html)."
   },
   {
    "name": "Future of Colorectal Cancer Surgery study",

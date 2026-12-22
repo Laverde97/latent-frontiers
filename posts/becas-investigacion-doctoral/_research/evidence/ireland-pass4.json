@@ -1,0 +1,844 @@
+{
+ "region": "Ireland (Republic of Ireland) - pass 4 (targeted)",
+ "search_date": "2026-12-22",
+ "queries": [
+  {
+   "source": "openalex",
+   "query": "works filter institutions.country_code:IE + publication_year 2019-2026 + search over 14 topic strings (breast mammography; prostate MRI; lung CT nodule; brain tumour MRI; histopathology WSI; PET CT radiomics; radiogenomics; screening AI imaging; multimodal; nuclear medicine; colorectal polyp; skin lesion; ultrasound; digital pathology); counts 140/153/135/238/145/95/76/1041/695/211/56/153/205/487; 1219 unique records; 85 unknown-DOI records with Irish first/last author and AI+cancer title screened manually",
+   "date": "2026-12-22"
+  },
+  {
+   "source": "openalex",
+   "query": "author lookups: Ganchev A5002555209 (45 works with medical keywords, affiliations audited), Mazo A5034557821, Farooq, Corcoran, Kechadi, Dev; institution ATU I4387152698 (295 cancer-term works screened)",
+   "date": "2026-12-22"
+  },
+  {
+   "source": "openalex",
+   "query": "hospital institution filters (Beaumont I2801846703, Mater I2803071314, CUH I2802396013, UHG I2802635630, St Vincent's I4210115218, Tallaght I2803035300) + 3 AI/cancer query strings: run started but HTTP 429 exhausted the shared free daily budget (retry-after ~25,000 s); results lost. Hospitals were instead covered through PubMed [ad] queries (below)",
+   "date": "2026-12-22"
+  },
+  {
+   "source": "pubmed",
+   "query": "eutils esearch: hospital/university affiliation block (St James's, Beaumont, Mater, CUH, UHG, St Vincent's, Tallaght, Mercy, UHL, RCSI, TCD, UCD, UCC, Galway, DCU, UL, Maynooth, TU Dublin) AND AI terms AND cancer terms AND Ireland[ad] AND one modality string, 2019:2026[dp]; hits breast 51, prostate 18, lung 48, brain 24, pathology 44, nuclear medicine 31, radiomics/radiogenomics 74, screening 155, multimodal 34, colorectal 52, skin 7, molecular/spectroscopy 24; 281 unique PMIDs fetched, 56 already known, 39 with Irish first/last affiliation and AI+cancer title screened. Produced 1 new lead (MacMahon) and the Quirk, Waters, Gulmez, O'Sullivan/Cronin reviews",
+   "date": "2026-12-22"
+  },
+  {
+   "source": "crossref",
+   "query": "DOI verification (title, first/last author, year, container) for every listed DOI; arXiv DOI 10.48550/arxiv.2607.07553 not in Crossref, taken from OpenAlex record",
+   "date": "2026-12-22"
+  },
+  {
+   "source": "institutional repositories (TARA, CORA, ARAN, DORAS, UL Researcher Repository, UCD Research Repository)",
+   "query": "NOT queried: no free API access established in this run and OpenAlex budget exhausted; coverage not claimed",
+   "date": "2026-12-22"
+  },
+  {
+   "source": "MICCAI/ISBI/MIDL/MIUA proceedings, DBLP",
+   "query": "NOT queried for Ireland in this pass (time spent on LatAm and OpenAlex outage); coverage not claimed",
+   "date": "2026-12-22"
+  },
+  {
+   "source": "insight/ADAPT/CURAM/CeADAR centres",
+   "query": "covered only incidentally via OpenAlex/PubMed affiliation strings (Insight, ADAPT, Lero strings seen); no centre-level site search",
+   "date": "2026-12-22"
+  }
+ ],
+ "notes": [
+  "Verdicts. Ganchev: UL (TRC) affiliation printed on 27 of 29 cancer/medical-imaging papers screened, always as third affiliation after Plovdiv and BAS; Ganchev always last author; group stands as UL-affiliated but with a secondary-affiliation caveat.",
+  "Unnikrishnan (ATU Sligo): affiliation consistently ATU; 8 DOIs already known + 2 reviews + 1 first-author Oladimeji paper + 1 preprint added; the group clearly exceeds 5 original papers with 2024+ output; this pass adds no new original 2024+ paper beyond those known.",
+  "DCU (O'Connor/Mazo): Mazo line confirmed, no new qualifying paper; one candidate rejected (multiple sclerosis). O'Connor/Smeaton oncology imaging output not mined (API budget).",
+  "New groups: 7 leads, none meets the bar (reviews-only or 1-2 papers). Ireland yield of this pass is honestly low; known Irish groups appear well covered by passes 1-3.",
+  "OpenAlex free budget exhausted by shared use (HTTP 429, retry-after ~25,000 s) midway; hospital-level OpenAlex queries were lost and replaced by PubMed.",
+  "PubMed parsing note: first parser version picked up DOIs from reference lists; corrected (PubmedData/ArticleIdList) and re-run before any record was used."
+ ],
+ "candidates": [
+  {
+   "id": "ie-ul-ganchev-trc-supp4",
+   "group_name": "UL Telecommunications Research Centre - Ganchev (supplement, pass 4: affiliation audit)",
+   "institution": "University of Limerick",
+   "flags": [
+    "AFFILIATION AUDIT (OpenAlex raw affiliation strings, Crossref author affiliations): of ~29 Ganchev cancer/medical-imaging papers 2023-2026 screened, UL (Telecommunications Research Centre/TRC, ECE) is printed as a THIRD affiliation (after Univ. of Plovdiv and Bulgarian Academy of Sciences) on all but two (DFP-Net 2026, ICSPIS 2024 polyp paper), where only Plovdiv/IMI-BAS is printed. This corrects the pass-3 impression that UL was printed only on WSEAS/ICSPIS items. Crossref author-level affiliation for DenLsNet-C was empty; UL print for it rests on OpenAlex raw string",
+    "Ganchev is last author on every item; first authors are Chinese collaborators (NCUST, Zhejiang A&F, Hebei Key Lab). Corresponding-author status not verified. Group is a UL-hosted line of work of a Plovdiv-based professor; UL is secondary affiliation, so group location should be shown with this caveat",
+    "DFP-Net and the ICSPIS polyp paper do not print UL: listed but should not count as UL-affiliated evidence",
+    "Not added (non-cancer): YOLO-CXR (multiple small lesions in chest X-ray), ConvNeXt-ST-AFF and FUSCANet (skin disease classification), agricultural/traffic YOLO papers, Frontiers editorial 10.3389/fmolb.2026.1816401"
+   ],
+   "publications": [
+    {
+     "doi": "10.3390/info14090486",
+     "pmid": null,
+     "title": "GSCEU-Net: An End-to-End Lightweight Skin Lesion Segmentation Model with Feature Fusion Based on U-Net Enhancements",
+     "first_author": "Hao S",
+     "last_author": "Ganchev I",
+     "year": 2023,
+     "venue": "Information",
+     "type": "original",
+     "pub_class": "original",
+     "group_role": "last",
+     "modality": "dermoscopy",
+     "cancer": "skin lesion / melanoma",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://doi.org/10.3390/info14090486"
+    },
+    {
+     "doi": "10.1007/s11227-025-07383-8",
+     "pmid": null,
+     "title": "DenLsNet-C: a novel model for breast cancer classification in pathology images based on DenseNet and LSTM",
+     "first_author": "Jia Y",
+     "last_author": "Ganchev I",
+     "year": 2025,
+     "venue": "The Journal of Supercomputing",
+     "type": "original",
+     "pub_class": "original",
+     "group_role": "last",
+     "modality": "histopathology",
+     "cancer": "breast cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1007/s11227-025-07383-8"
+    },
+    {
+     "doi": "10.37394/23208.2026.23.34",
+     "pmid": null,
+     "title": "DFP-Net: Melanoma Segmentation based on Deep Feature Pyramid Network",
+     "first_author": "Wang H",
+     "last_author": "Ganchev I",
+     "year": 2026,
+     "venue": "WSEAS Transactions on Biology and Biomedicine",
+     "type": "original",
+     "pub_class": "original",
+     "group_role": "last",
+     "modality": "dermoscopy",
+     "cancer": "melanoma",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://doi.org/10.37394/23208.2026.23.34"
+    },
+    {
+     "doi": "10.1109/icspis63676.2024.10812647",
+     "pmid": null,
+     "title": "Impact of Channel Numbers and Training Epochs on U-Net’s Polyp Segmentation Performance",
+     "first_author": "Ji Z",
+     "last_author": "Ganchev I",
+     "year": 2024,
+     "venue": "2024 7th International Conference on Signal Processing and Information Security (ICSPIS)",
+     "type": "conference_peer_reviewed",
+     "pub_class": "conference_peer_reviewed",
+     "group_role": "last",
+     "modality": "endoscopy",
+     "cancer": "colorectal polyps (precursor lesions)",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1109/icspis63676.2024.10812647"
+    }
+   ],
+   "senior_investigators": [],
+   "official_urls": [],
+   "exclusion_reason": null,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1007/s11227-025-07383-8, 10.37394/23208.2026.23.34, 10.1109/icspis63676.2024.10812647"
+   },
+   "supplements": "ie-ul-ganchev-trc"
+  },
+  {
+   "id": "ie-atu-sligo-unnikrishnan-supp4",
+   "group_name": "ATU Sligo - Unnikrishnan (supplement, pass 4)",
+   "institution": "Atlantic Technological University",
+   "flags": [
+    "Affiliation check: OpenAlex/Crossref print Atlantic Technological University (ATU, Sligo campus; former IT Sligo) for Unnikrishnan, Oladimeji and Ayaz on all papers screened; 295 ATU-linked works with cancer/AI search terms screened, ATU-Sligo imaging-AI work is concentrated on this group (8 DOIs already in pass 2/3)",
+    "Two 2025 reviews (Image and Vision Computing; Computers in Biology and Medicine) were flagged in pass 3 but not listed as publications; listed here as narrative_review (abstracts not read, classification inferred from titles: second title says \"A review for clinical applications\")",
+    "AA-ViT (arXiv 2607.07553, Meraj first, Unnikrishnan last) is a preprint; modality/cancer not read from abstract",
+    "ACI 2023 brain tumour paper: last author Ibitoye is at Univ. of Greenwich; Oladimeji (ATU) is first author",
+    "Not added: Ayaz/Ibitoye bioRxiv 2026 (10.64898/2026.11.02.763649, last author not group), ATU Letterkenny items (Ibrahim/Cullen/Butler breast multigraph CNN: separate campus and group; Bannigan/Henna few-shot brain tumour SmartComp 2025, abstract not read), Tun/Malik health-economics review, UWB microwave antenna breast-detection papers (hardware, not AI)"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.imavis.2025.105601",
+     "pmid": null,
+     "title": "Deep learning advances in breast medical imaging with a focus on clinical readiness and radiologists’ perspective",
+     "first_author": "Oladimeji OO",
+     "last_author": "Unnikrishnan S",
+     "year": 2025,
+     "venue": "Image and Vision Computing",
+     "type": "narrative_review",
+     "pub_class": "narrative_review",
+     "group_role": "last",
+     "modality": "mammography/ultrasound/MRI",
+     "cancer": "breast cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1016/j.imavis.2025.105601"
+    },
+    {
+     "doi": "10.1016/j.compbiomed.2025.110649",
+     "pmid": null,
+     "title": "Post-hoc eXplainable AI methods for analyzing medical images of gliomas (— A review for clinical applications)",
+     "first_author": "Ayaz H",
+     "last_author": "Unnikrishnan S",
+     "year": 2025,
+     "venue": "Computers in Biology and Medicine",
+     "type": "narrative_review",
+     "pub_class": "narrative_review",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "glioma",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1016/j.compbiomed.2025.110649"
+    },
+    {
+     "doi": "10.48550/arxiv.2607.07553",
+     "pmid": null,
+     "title": "AA-ViT: Anatomically Aware Vision Transformer with Structural and Frequency Priors",
+     "first_author": "Meraj T",
+     "last_author": "Unnikrishnan S",
+     "year": 2026,
+     "venue": "arXiv",
+     "type": "preprint",
+     "pub_class": "preprint",
+     "group_role": "last",
+     "modality": "not read",
+     "cancer": "not read",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.48550/arxiv.2607.07553"
+    },
+    {
+     "doi": "10.1108/aci-09-2023-0022",
+     "pmid": null,
+     "title": "Brain tumor classification using ResNet50-convolutional block attention module",
+     "first_author": "Oladimeji OO",
+     "last_author": "Ibitoye AOJ",
+     "year": 2023,
+     "venue": "Applied Computing and Informatics",
+     "type": "original",
+     "pub_class": "original",
+     "group_role": "first",
+     "modality": "MRI",
+     "cancer": "brain tumour",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1108/aci-09-2023-0022"
+    }
+   ],
+   "senior_investigators": [],
+   "official_urls": [],
+   "exclusion_reason": null,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1016/j.imavis.2025.105601, 10.1016/j.compbiomed.2025.110649, 10.48550/arxiv.2607.07553"
+   },
+   "supplements": "ie-atu-sligo-unnikrishnan"
+  },
+  {
+   "id": "ie-dcu-oconnor-mazo-insight-supp4",
+   "group_name": "DCU Insight - O'Connor/Mazo (pass 4 check; no additions)",
+   "institution": "Dublin City University",
+   "flags": [
+    "Checked Mazo (OpenAlex author A5034557821; DCU/Insight and Univ. del Valle) 2019-2026: items already in pass 2 (ISBI 2024 breast subtype WSI, J Pers Med 2022, J Clin Pathol 2021, XAIMed-Net 2024, Artif Intell Med 2026 review) confirmed; no new qualifying paper",
+    "REJECTED: XAI-ResUNet (10.1049/icp.2024.3318, Mazo last) is multiple sclerosis lesion segmentation, not oncology. Mazo 2019/2020 breast CDSS and gene-signature papers are non-imaging",
+    "O'Connor (OpenAlex 701 works) and Smeaton (796) not mined for oncology imaging in this pass because OpenAlex free budget was exhausted (HTTP 429, retry-after ~25000 s); coverage of O'Connor/Smeaton is NOT claimed",
+    "Rejected DCU/Deciphex item: Kuklyte/O'Shea 2021 Toxicol Pathol (10.1177/0192623320986423) concerns lesions in nonclinical toxicology studies, not oncology"
+   ],
+   "publications": [],
+   "senior_investigators": [],
+   "official_urls": [],
+   "exclusion_reason": null,
+   "recent_activity": {
+    "has_2024plus_paper": false,
+    "evidence": null
+   },
+   "supplements": "ie-dcu-oconnor-mazo-insight"
+  },
+  {
+   "id": "ie-galway-adapt-bendechache-supp4",
+   "group_name": "Galway ADAPT/Lero - Bendechache (supplement, pass 4)",
+   "institution": "University of Galway",
+   "flags": [
+    "Last-author items by Bendechache (Raj of DCU CRT-AI; Muhammad, ADAPT) are IET Conference Proceedings (peer-reviewed conference volume, content type read from Crossref only)",
+    "Ranjbarzadeh is first author of the 2023 review (DCU affiliation at that time per OpenAlex) and last author of Safarpour 2025; he later appears at University of Galway; role recorded as last/first as printed, Bendechache co-authorship of Safarpour 2025 not verified (author list not read)",
+    "Kamsari/Ranjbarzadeh 2025 Sci Data UNet-ConvNeXt (PMID 41286401) and Anari/Bendechache breast tumour segmentation 2025 (Multimedia Syst, PMID 39762417) found via PubMed but DOI not resolved in this pass (PubMed record DOI absent); not listed"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.compbiomed.2022.106405",
+     "pmid": null,
+     "title": "Brain tumor segmentation of MRI images: A comprehensive review on the application of artificial intelligence tools",
+     "first_author": "Ranjbarzadeh R",
+     "last_author": "Bendechache M",
+     "year": 2023,
+     "venue": "Computers in Biology and Medicine",
+     "type": "narrative_review",
+     "pub_class": "narrative_review",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "brain tumour",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1016/j.compbiomed.2022.106405"
+    },
+    {
+     "doi": "10.1049/icp.2024.3319",
+     "pmid": null,
+     "title": "OxML challenge 2023: Carcinoma classification using data augmentation",
+     "first_author": "Raj K",
+     "last_author": "Bendechache M",
+     "year": 2024,
+     "venue": "IET Conference Proceedings",
+     "type": "conference_peer_reviewed",
+     "pub_class": "conference_peer_reviewed",
+     "group_role": "last",
+     "modality": "histopathology/imaging (not read)",
+     "cancer": "carcinoma",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1049/icp.2024.3319"
+    },
+    {
+     "doi": "10.1049/icp.2024.3275",
+     "pmid": null,
+     "title": "Improving diagnostic trust: an explainable deep learning framework for genitourinary cancer prediction",
+     "first_author": "Muhammad D",
+     "last_author": "Bendechache M",
+     "year": 2024,
+     "venue": "IET Conference Proceedings",
+     "type": "conference_peer_reviewed",
+     "pub_class": "conference_peer_reviewed",
+     "group_role": "last",
+     "modality": "not read",
+     "cancer": "genitourinary cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1049/icp.2024.3275"
+    },
+    {
+     "doi": "10.1007/s00530-025-02075-y",
+     "pmid": null,
+     "title": "Explainable deep learning framework for brain tumor segmentation using vision transformer and conditional random fields",
+     "first_author": "Safarpour H",
+     "last_author": "Ranjbarzadeh R",
+     "year": 2025,
+     "venue": "Multimedia Systems",
+     "type": "original",
+     "pub_class": "original",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "brain tumour",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1007/s00530-025-02075-y"
+    }
+   ],
+   "senior_investigators": [],
+   "official_urls": [],
+   "exclusion_reason": null,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1049/icp.2024.3319, 10.1049/icp.2024.3275, 10.1007/s00530-025-02075-y"
+   },
+   "supplements": "ie-galway-adapt-bendechache"
+  },
+  {
+   "id": "ie-mtu-cork-oreilly-ye-multimodal-supp4",
+   "group_name": "MTU Cork - O'Reilly/Ye/Beder (supplement, pass 4)",
+   "institution": "Munster Technological University",
+   "flags": [
+    "Both items are conference papers with no abstract in Crossref; content read from titles only",
+    "Tariq/Beder 2024 (IET Conf. Proc.) is a different MTU sub-group (Beder last); recorded here for convenience"
+   ],
+   "publications": [
+    {
+     "doi": "10.1109/cbms69103.2026.00094",
+     "pmid": null,
+     "title": "Trimodal Deep Learning for Glioma Survival Prediction: A Feasibility Study Integrating Histopathology, Gene Expression, and MRI",
+     "first_author": "Swift I",
+     "last_author": "Ye JH",
+     "year": 2026,
+     "venue": "2026 IEEE 39th International Symposium on Computer-Based Medical Systems (CBMS)",
+     "type": "conference_peer_reviewed",
+     "pub_class": "conference_peer_reviewed",
+     "group_role": "last",
+     "modality": "histopathology + MRI + gene expression",
+     "cancer": "glioma",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1109/cbms69103.2026.00094"
+    },
+    {
+     "doi": "10.1049/icp.2024.3306",
+     "pmid": null,
+     "title": "A novel approach to brain tumor classification using a ResNet50v2-GRU hybrid model",
+     "first_author": "Tariq MU",
+     "last_author": "Beder C",
+     "year": 2024,
+     "venue": "IET Conference Proceedings",
+     "type": "conference_peer_reviewed",
+     "pub_class": "conference_peer_reviewed",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "brain tumour",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1049/icp.2024.3306"
+    }
+   ],
+   "senior_investigators": [],
+   "official_urls": [],
+   "exclusion_reason": null,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1109/cbms69103.2026.00094, 10.1049/icp.2024.3306"
+   },
+   "supplements": "ie-mtu-cork-oreilly-ye-multimodal"
+  },
+  {
+   "id": "ie-tcd-kelly-radiomics-supp4",
+   "group_name": "TCD/St James's - Kelly radiomics (supplement, pass 4)",
+   "institution": "Trinity College Dublin",
+   "flags": [
+    "Both items are reviews (Kelly last): they document the group but do not count toward original-paper bars",
+    "Quirk/Dalton (BJR Open) listed as separate lead below (Dalton is St James's radiology)"
+   ],
+   "publications": [
+    {
+     "doi": "10.3390/curroncol30050372",
+     "pmid": null,
+     "title": "Radiomics and Radiogenomics in Pelvic Oncology: Current Applications and Future Directions",
+     "first_author": "O’Sullivan NJ",
+     "last_author": "Kelly ME",
+     "year": 2023,
+     "venue": "Current Oncology",
+     "type": "narrative_review",
+     "pub_class": "narrative_review",
+     "group_role": "last",
+     "modality": "CT/MRI",
+     "cancer": "pelvic cancers",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://doi.org/10.3390/curroncol30050372"
+    },
+    {
+     "doi": "10.1016/j.ejrai.2026.100134",
+     "pmid": null,
+     "title": "The use of radiomics for prognosis, treatment response prediction and risk stratification in anal cancer - A systematic review",
+     "first_author": "Cronin P",
+     "last_author": "Kelly ME",
+     "year": 2026,
+     "venue": "European Journal of Radiology Artificial Intelligence",
+     "type": "systematic_review",
+     "pub_class": "systematic_review",
+     "group_role": "last",
+     "modality": "MRI/PET",
+     "cancer": "anal cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1016/j.ejrai.2026.100134"
+    }
+   ],
+   "senior_investigators": [],
+   "official_urls": [],
+   "exclusion_reason": null,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1016/j.ejrai.2026.100134"
+   },
+   "supplements": "ie-tcd-kelly-radiomics"
+  },
+  {
+   "id": "ie-ucc-wolsztynski-pet-supp4",
+   "group_name": "UCC/Galway - Wolsztynski (supplement, pass 4)",
+   "institution": "University College Cork",
+   "flags": [
+    "Systematic review (O'Donnell first, Wolsztynski last) on ML survival analysis in cancer; whether imaging-derived inputs dominate was not established (abstract available in Crossref but not screened for imaging); weak fit",
+    "O'Donnell/Wolsztynski 2024 PLoS ONE BCR-free survival (10.1371/journal.pone.0311162) uses mRNA variables, not imaging: rejected"
+   ],
+   "publications": [
+    {
+     "doi": "10.1002/cam4.71375",
+     "pmid": null,
+     "title": "A Systematic Review on Machine Learning Techniques for Survival Analysis in Cancer",
+     "first_author": "O'Donnell A",
+     "last_author": "Wolsztynski E",
+     "year": 2025,
+     "venue": "Cancer Medicine",
+     "type": "systematic_review",
+     "pub_class": "systematic_review",
+     "group_role": "last",
+     "modality": "not established",
+     "cancer": "multiple cancers",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1002/cam4.71375"
+    }
+   ],
+   "senior_investigators": [],
+   "official_urls": [],
+   "exclusion_reason": null,
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1002/cam4.71375"
+   },
+   "supplements": "ie-ucc-wolsztynski-pet"
+  },
+  {
+   "id": "ie-mater-macmahon-prostate-mri",
+   "group_name": "Mater Misericordiae University Hospital Radiology - MacMahon (AI-accelerated prostate MRI)",
+   "institution": "Mater Misericordiae University Hospital",
+   "flags": [
+    "Only one item found (systematic review); 3 authors, all Mater Radiology",
+    "Lead only"
+   ],
+   "publications": [
+    {
+     "doi": "10.1093/bjr/tqae093",
+     "pmid": null,
+     "title": "AI-accelerated prostate MRI: a systematic review",
+     "first_author": "Reinhardt C",
+     "last_author": "MacMahon PJ",
+     "year": 2024,
+     "venue": "British Journal of Radiology",
+     "type": "systematic_review",
+     "pub_class": "systematic_review",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "prostate cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1093/bjr/tqae093"
+    }
+   ],
+   "senior_investigators": [],
+   "official_urls": [],
+   "exclusion_reason": "Does not meet bar: 1 systematic review, 0 original papers",
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1093/bjr/tqae093"
+   },
+   "group_name_is_official": false,
+   "faculty_department": "Department of Radiology",
+   "city": "Dublin",
+   "lat": 53.3597,
+   "lon": -6.2672,
+   "country": "Ireland",
+   "modalities": [
+    "MRI"
+   ]
+  },
+  {
+   "id": "ie-tcd-stjames-dalton-lung-screening",
+   "group_name": "TCD / St James's Hospital Radiology - Quirk/Dalton (AI in lung cancer screening)",
+   "institution": "Trinity College Dublin",
+   "flags": [
+    "Single systematic review (Quirk first, TCD; Dalton last, St James's Radiology)"
+   ],
+   "publications": [
+    {
+     "doi": "10.1093/bjro/tzae035",
+     "pmid": null,
+     "title": "Future implications of artificial intelligence in lung cancer screening: a systematic review",
+     "first_author": "Quirk J",
+     "last_author": "Dalton B",
+     "year": 2023,
+     "venue": "BJR|Open",
+     "type": "systematic_review",
+     "pub_class": "systematic_review",
+     "group_role": "last",
+     "modality": "CT",
+     "cancer": "lung cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1093/bjro/tzae035"
+    }
+   ],
+   "senior_investigators": [],
+   "official_urls": [],
+   "exclusion_reason": "Does not meet bar: 1 systematic review",
+   "recent_activity": {
+    "has_2024plus_paper": false,
+    "evidence": null
+   },
+   "group_name_is_official": false,
+   "faculty_department": "School of Medicine / Radiology, St James's Hospital",
+   "city": "Dublin",
+   "lat": 53.3418,
+   "lon": -6.2951,
+   "country": "Ireland",
+   "modalities": [
+    "CT"
+   ]
+  },
+  {
+   "id": "ie-ucd-gulmez-reviews",
+   "group_name": "UCD College of Engineering and Architecture - Gulmez (CNN/AI reviews in oncology)",
+   "institution": "University College Dublin",
+   "flags": [
+    "Both items are sole-author 2026 reviews; no original research found",
+    "Author is sole author, so first/last/corresponding trivially"
+   ],
+   "publications": [
+    {
+     "doi": "10.1016/j.ejro.2026.100741",
+     "pmid": null,
+     "title": "Convolutional neural networks for prostate cancer detection, classification, and segmentation: A systematic review and bibliometric analysis",
+     "first_author": "Gülmez B",
+     "last_author": "Gülmez B",
+     "year": 2026,
+     "venue": "European Journal of Radiology Open",
+     "type": "systematic_review",
+     "pub_class": "systematic_review",
+     "group_role": "first",
+     "modality": "MRI",
+     "cancer": "prostate cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1016/j.ejro.2026.100741"
+    },
+    {
+     "doi": "10.1016/j.critrevonc.2026.105126",
+     "pmid": null,
+     "title": "Artificial intelligence applications in ovarian cancer detection: A systematic literature review of deep learning approaches and clinical translation challenges",
+     "first_author": "Gülmez B",
+     "last_author": "Gülmez B",
+     "year": 2026,
+     "venue": "Critical Reviews in Oncology/Hematology",
+     "type": "systematic_review",
+     "pub_class": "systematic_review",
+     "group_role": "first",
+     "modality": "imaging (multi)",
+     "cancer": "ovarian cancer",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1016/j.critrevonc.2026.105126"
+    }
+   ],
+   "senior_investigators": [],
+   "official_urls": [],
+   "exclusion_reason": "Does not meet bar: reviews only",
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1016/j.ejro.2026.100741, 10.1016/j.critrevonc.2026.105126"
+   },
+   "group_name_is_official": false,
+   "faculty_department": "College of Engineering and Architecture",
+   "city": "Dublin",
+   "lat": 53.3067,
+   "lon": -6.221,
+   "country": "Ireland",
+   "modalities": [
+    "MRI",
+    "multiple"
+   ]
+  },
+  {
+   "id": "ie-uhg-orl-radiomics-sinonasal",
+   "group_name": "University Hospital Galway ENT - sinonasal radiomics reviews (Waters, Young, Subramaniam)",
+   "institution": "University of Galway",
+   "flags": [
+    "Two 2025 systematic reviews on radiomics for sinonasal tumours (Galway University Hospital Otolaryngology)"
+   ],
+   "publications": [
+    {
+     "doi": "10.3390/cancers17132175",
+     "pmid": null,
+     "title": "Role of Radiomics to Predict Malignant Transformation of Sinonasal Inverted Papilloma: A Systematic Review",
+     "first_author": "Waters C",
+     "last_author": "Young O",
+     "year": 2025,
+     "venue": "Cancers",
+     "type": "systematic_review",
+     "pub_class": "systematic_review",
+     "group_role": "last",
+     "modality": "CT/MRI",
+     "cancer": "sinonasal inverted papilloma",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://doi.org/10.3390/cancers17132175"
+    },
+    {
+     "doi": "10.1111/coa.70031",
+     "pmid": null,
+     "title": "Role of Radiomics to Predict Disease Recurrence in Sinonasal Squamous Cell Carcinoma: A Systematic Review and Meta‐Analysis",
+     "first_author": "Waters C",
+     "last_author": "Subramaniam T",
+     "year": 2025,
+     "venue": "Clinical Otolaryngology",
+     "type": "systematic_review",
+     "pub_class": "systematic_review",
+     "group_role": "last",
+     "modality": "CT/MRI",
+     "cancer": "sinonasal squamous cell carcinoma",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://doi.org/10.1111/coa.70031"
+    }
+   ],
+   "senior_investigators": [],
+   "official_urls": [],
+   "exclusion_reason": "Does not meet bar: reviews only (no original model)",
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.3390/cancers17132175, 10.1111/coa.70031"
+   },
+   "group_name_is_official": false,
+   "faculty_department": "Department of Otolaryngology-Head and Neck Surgery",
+   "city": "Galway",
+   "lat": 53.2776,
+   "lon": -9.0603,
+   "country": "Ireland",
+   "modalities": [
+    "CT",
+    "MRI"
+   ]
+  },
+  {
+   "id": "ie-galway-corcoran-farooq-skin",
+   "group_name": "University of Galway - Corcoran/Farooq (skin lesion and thermographic breast imaging)",
+   "institution": "University of Galway",
+   "flags": [
+    "Farooq thesis/preprint-like item 10.13025/29360 (2019) not verified in Crossref: not listed",
+    "Only 2 verifiable items"
+   ],
+   "publications": [
+    {
+     "doi": "10.1109/issc49989.2020.9180164",
+     "pmid": null,
+     "title": "Infrared Imaging for Human Thermography and Breast Tumor Classification using Thermal Images",
+     "first_author": "Farooq MA",
+     "last_author": "Corcoran P",
+     "year": 2020,
+     "venue": "2020 31st Irish Signals and Systems Conference (ISSC)",
+     "type": "conference_peer_reviewed",
+     "pub_class": "conference_peer_reviewed",
+     "group_role": "last",
+     "modality": "thermography",
+     "cancer": "breast tumour",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1109/issc49989.2020.9180164"
+    },
+    {
+     "doi": "10.1109/embc53108.2024.10781852",
+     "pmid": null,
+     "title": "Derm-T2IM: Harnessing Synthetic Skin Lesion Data via Stable Diffusion Models for Enhanced Skin Disease Classification using ViT and CNN",
+     "first_author": "Farooq MA",
+     "last_author": "Corcoran P",
+     "year": 2024,
+     "venue": "2024 46th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+     "type": "conference_peer_reviewed",
+     "pub_class": "conference_peer_reviewed",
+     "group_role": "last",
+     "modality": "dermoscopy",
+     "cancer": "skin lesions",
+     "finding": null,
+     "source_level": "metadata",
+     "url": "https://doi.org/10.1109/embc53108.2024.10781852"
+    }
+   ],
+   "senior_investigators": [],
+   "official_urls": [],
+   "exclusion_reason": "Does not meet bar: 2 conference papers",
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.1109/embc53108.2024.10781852"
+   },
+   "group_name_is_official": false,
+   "faculty_department": "College of Science and Engineering",
+   "city": "Galway",
+   "lat": 53.2776,
+   "lon": -9.0603,
+   "country": "Ireland",
+   "modalities": [
+    "thermography",
+    "dermoscopy"
+   ]
+  },
+  {
+   "id": "ie-atu-galway-jameel-lung",
+   "group_name": "ATU Galway JANUS Research Centre - Jameel (multimodal lung cancer)",
+   "institution": "Atlantic Technological University",
+   "flags": [
+    "Single 2026 paper; Jafar first (NED University, Pakistan), Jameel last (ATU Galway)",
+    "ATU Galway-based, not ATU Sligo"
+   ],
+   "publications": [
+    {
+     "doi": "10.3390/info17090839",
+     "pmid": null,
+     "title": "Refined Graph-Guided Fusion Network for Explainable Multimodal Lung Cancer Classification Using CT Imaging and Semantic Features",
+     "first_author": "Jafar A",
+     "last_author": "Jameel SM",
+     "year": 2026,
+     "venue": "Information",
+     "type": "original",
+     "pub_class": "original",
+     "group_role": "last",
+     "modality": "CT + semantic features",
+     "cancer": "lung cancer",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://doi.org/10.3390/info17090839"
+    }
+   ],
+   "senior_investigators": [],
+   "official_urls": [],
+   "exclusion_reason": "Does not meet bar: 1 original paper",
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.3390/info17090839"
+   },
+   "group_name_is_official": false,
+   "faculty_department": "JANUS Research Centre",
+   "city": "Galway",
+   "lat": 53.2776,
+   "lon": -9.0603,
+   "country": "Ireland",
+   "modalities": [
+    "CT"
+   ]
+  },
+  {
+   "id": "ie-galway-lambe-zafar-brain",
+   "group_name": "University of Galway Lambe Institute - Zafar (GAN brain tumour classification)",
+   "institution": "University of Galway",
+   "flags": [
+    "Single 2025 paper; Zafar J (Government College University Lahore) first, Zafar H (Lambe Institute) last"
+   ],
+   "publications": [
+    {
+     "doi": "10.3390/jimaging11040101",
+     "pmid": null,
+     "title": "Dual-Stream Contrastive Latent Learning Generative Adversarial Network for Brain Image Synthesis and Tumor Classification",
+     "first_author": "Zafar J",
+     "last_author": "Zafar H",
+     "year": 2025,
+     "venue": "Journal of Imaging",
+     "type": "original",
+     "pub_class": "original",
+     "group_role": "last",
+     "modality": "MRI",
+     "cancer": "brain tumour",
+     "finding": null,
+     "source_level": "abstract",
+     "url": "https://doi.org/10.3390/jimaging11040101"
+    }
+   ],
+   "senior_investigators": [],
+   "official_urls": [],
+   "exclusion_reason": "Does not meet bar: 1 original paper",
+   "recent_activity": {
+    "has_2024plus_paper": true,
+    "evidence": "10.3390/jimaging11040101"
+   },
+   "group_name_is_official": false,
+   "faculty_department": "Lambe Institute for Translational Research",
+   "city": "Galway",
+   "lat": 53.2776,
+   "lon": -9.0603,
+   "country": "Ireland",
+   "modalities": [
+    "MRI"
+   ]
+  }
+ ]
+}
