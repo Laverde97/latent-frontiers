@@ -4,9 +4,10 @@ A research blog exploring AI, machine learning, medicine, and the journey of doc
 ## English Fluency Lab (Beta 1.0)
 
 A free, interactive English course for Spanish speakers, from A1 to C1. It is
-experimental and no teacher has reviewed it yet. See the
-[course README](english/README.md) and the
-[project summary](english/_docs/PROJECT_SUMMARY.md).
+experimental and no teacher has reviewed it yet. It is now an independent
+project: [website](https://laverde97.github.io/english-fluency-lab/) and
+[repository](https://github.com/Laverde97/english-fluency-lab). The
+[`english/`](english/README.md) folder keeps the earlier application for a time.
 
 ## Licensing
 

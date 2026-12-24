@@ -1,11 +1,18 @@
 # English Fluency Lab
 
+> **This project has moved.** It is developed at
+> [Laverde97/english-fluency-lab](https://github.com/Laverde97/english-fluency-lab),
+> with its own website: <https://laverde97.github.io/english-fluency-lab/>.
+> The earlier address redirects there and keeps the parameters of each link.
+> This folder stays for a time, for compatibility and as a way back.
+> It is no longer updated.
+
 **Beta 1.0. Experimental and educational. No teacher has reviewed it yet.**
 
 A free English course for Spanish speakers from Latin America, from A1 to C1,
 centred on speaking and listening. It runs in the browser, with no account.
 
-**Open it:** <https://laverde97.github.io/latent-frontiers/english/>
+**Open it:** <https://laverde97.github.io/english-fluency-lab/>
 
 ## What it contains
 
@@ -26,7 +33,7 @@ centred on speaking and listening. It runs in the browser, with no account.
 ## Report a mistake
 
 Use "Report a mistake" in the course, or
-[open an issue](https://github.com/Laverde97/latent-frontiers/issues/new?title=English%20Fluency%20Lab%3A%20).
+[open an issue](https://github.com/Laverde97/english-fluency-lab/issues/new/choose).
 Say which lesson and which question. English teachers are especially welcome.
 
 ## Run it locally
@@ -35,7 +42,7 @@ Say which lesson and which question. English teachers are especially welcome.
 quarto render                                    # from the repository root
 cd english && npm install
 PORT=4173 node _tests/serve.js
-# http://127.0.0.1:4173/latent-frontiers/english/
+# http://127.0.0.1:4173/latent-frontiers/english/ (redirects to the new website)
 ```
 
 ## Documentation
