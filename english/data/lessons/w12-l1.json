@@ -1,0 +1,614 @@
+{
+ "id": "w12-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Modals of advice and obligation",
+ "level": "B1",
+ "week": 12,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can give advice that fits how serious the problem is.",
+   "es": "Puedo dar consejos adecuados a la gravedad del problema."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w12-advice",
+  "w12-landlord",
+  "w12-leak",
+  "w12-owe",
+  "w12-get-rid-of",
+  "w12-put-up-with",
+  "w12-ignore",
+  "w12-get-worse"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Before you say \"you should\", ask one question. Advice after a question is help; advice before it can sound like an order.",
+  "es": "Antes de decir «you should», haz una pregunta. Un consejo después de una pregunta es ayuda; antes, puede sonar a orden."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Problems and remedies",
+   "items": [
+    "w12-advice",
+    "w12-landlord",
+    "w12-leak",
+    "w12-owe",
+    "w12-get-rid-of",
+    "w12-put-up-with",
+    "w12-ignore",
+    "w12-get-worse"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "gap",
+     "prompt": "Let me give you a ___ of advice: read the contract twice.",
+     "accept": [
+      "piece",
+      "bit",
+      "word"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "advice",
+        "good"
+       ],
+       "feedback": {
+        "en": "Advice is uncountable, so we count it with \"a piece of\".",
+        "es": "Advice es incontable; se cuenta con «a piece of»."
+       }
+      }
+     ],
+     "vocab": "w12-advice"
+    },
+    {
+     "id": "v2",
+     "type": "mcq",
+     "prompt": "\"The bathroom ceiling is ___, and there's water on the floor.\"",
+     "options": [
+      "leaking",
+      "owing",
+      "ignoring"
+     ],
+     "answer": 0,
+     "vocab": "w12-leak"
+    },
+    {
+     "id": "v3",
+     "type": "gap",
+     "prompt": "I can't put up ___ my neighbour's drum lessons any more.",
+     "accept": [
+      "with"
+     ],
+     "vocab": "w12-put-up-with"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "\"He saw me and said nothing.\" He ___ me.",
+     "options": [
+      "ignored",
+      "didn't know",
+      "owed"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Ignore = see or hear, and decide not to react.",
+      "es": "Ignore = ver u oír y no hacer caso."
+     },
+     "vocab": "w12-ignore"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "How do I get ___ of this smell? I've washed everything.",
+     "accept": [
+      "rid"
+     ],
+     "vocab": "w12-get-rid-of"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "From a hint to an order",
+   "explanation": {
+    "en": "Choose the strength. Suggestion: you could. Advice: you should, you ought to. Strong advice or warning: you'd better (= had better). Duty: you have to, you must. Prohibition: you mustn't, you can't. All of them take the base verb; only ought and have need to. The negative of you'd better is you'd better not.",
+    "es": "Elige la fuerza. Sugerencia: you could. Consejo: you should, you ought to. Consejo fuerte o advertencia: you'd better (= had better). Obligación: you have to, you must. Prohibición: you mustn't, you can't. Todos llevan verbo base; solo ought y have necesitan to. La negación de you'd better es you'd better not."
+   },
+   "table": {
+    "head": [
+     "Strength",
+     "Form",
+     "Example"
+    ],
+    "rows": [
+     [
+      "1 idea",
+      "could",
+      "You could talk to her."
+     ],
+     [
+      "2 advice",
+      "should / ought to",
+      "You should talk to her."
+     ],
+     [
+      "3 warning",
+      "'d better",
+      "You'd better talk to her today."
+     ],
+     [
+      "4 duty",
+      "have to / must",
+      "You have to tell the police."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "You'd better not touch that; it's hot.",
+     "es": "Más vale que no toques eso; está caliente."
+    },
+    {
+     "en": "You ought to see a dentist about that tooth.",
+     "es": "Deberías ir al dentista por ese diente."
+    }
+   ],
+   "watchOut": {
+    "en": "\"You'd better\" is not a comparison and it isn't polite with your boss. It means: do it, or something bad will happen.",
+    "es": "«You'd better» no es una comparación ni es cortés con tu jefe. Significa: hazlo o pasará algo malo."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "A child is about to touch a hot oven. You say…",
+     "options": [
+      "You'd better not touch that!",
+      "You could not touch that.",
+      "You don't have to touch that."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A warning about something bad: you'd better not.",
+      "es": "Advertencia: you'd better not."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "You ought ___ call your mother more often.",
+     "accept": [
+      "to"
+     ],
+     "explanation": {
+      "en": "Ought is the modal that needs to.",
+      "es": "Ought es el modal que lleva to."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "You ___ better leave now, or you'll miss the train.",
+     "accept": [
+      "'d",
+      "had",
+      "’d"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "would",
+        "have"
+       ],
+       "feedback": {
+        "en": "'d better = had better.",
+        "es": "'d better = had better."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "'d here is had.",
+      "es": "Aquí 'd es had."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "A friend is choosing a film. Which one is a gentle idea?",
+     "options": [
+      "You could try that French one.",
+      "You must see that French one.",
+      "You'd better see that French one."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Could opens a possibility without pressure.",
+      "es": "Could abre una posibilidad sin presionar."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"You should to rest.\" What is wrong?",
+     "options": [
+      "There shouldn't be a \"to\".",
+      "It should be \"resting\".",
+      "Nothing is wrong."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Should + base verb: You should rest.",
+      "es": "Should + verbo base: You should rest."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "reading",
+   "title": "Ask the neighbours",
+   "text": "**Tenant in trouble** posted:\n\nI've rented a flat for eight months. In October black mould appeared behind the wardrobe. I told the landlord, who said, \"Open a window.\" I did. It's got worse, and now my daughter has a cough that won't go away. A friend says I should stop paying the rent until he fixes it. Is that a good idea?\n\n**Halima:** You poor thing! First of all, you ought to take your daughter to the doctor. The wall can wait; she can't. And ask the doctor to write down what they think is causing it.\n\n**Gord_67:** Your friend means well, but you'd better not stop paying. In most places, if you owe rent, the landlord can ask you to leave, even if he's in the wrong. Don't give him a reason.\n\n**Beatriz M.:** I was in the same situation. You have to have proof. Take photos with dates, and from now on write to him instead of phoning. A phone call disappears; an email doesn't. If he ignores two emails, the council can send somebody to look at the flat. That's what worked for me.\n\n**NiceGuyEddie:** You could just paint over it lol\n\n**Beatriz M.:** You mustn't paint over it. It comes back, and then it looks as if you were hiding it.\n\n**Tenant in trouble:** Thank you all. Doctor tomorrow, camera tonight. Eddie, please never become a landlord.",
+   "glossary": {
+    "rent": "alquiler",
+    "tenant": "inquilino",
+    "proof": "prueba",
+    "mould": "moho",
+    "wardrobe": "armario, clóset"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What does Halima think is most urgent?",
+     "options": [
+      "The child's health",
+      "The mould on the wall",
+      "The unpaid rent"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She says the wall can wait, but the child can't.",
+      "es": "Dice que la pared puede esperar, la niña no."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why does Gord advise against the friend's idea?",
+     "options": [
+      "It's risky for the tenant.",
+      "The landlord is right.",
+      "It would be too expensive."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "If you owe rent, the landlord has a reason to act.",
+      "es": "Si debes el alquiler, el casero tiene un motivo para actuar."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "Why does Beatriz prefer email?",
+     "options": [
+      "It leaves a record.",
+      "It is faster.",
+      "It is more polite."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"A phone call disappears; an email doesn't.\"",
+      "es": "«A phone call disappears; an email doesn't»."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "How do the others feel about Eddie's suggestion?",
+     "options": [
+      "It is a bad idea.",
+      "It is the cheapest solution.",
+      "It is only for emergencies."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Beatriz says \"you mustn't\", and the tenant jokes about it.",
+      "es": "Beatriz dice «you mustn't» y el inquilino bromea."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "listening",
+   "title": "A tooth, a boss and a flight",
+   "lines": [
+    {
+     "speaker": "Declan",
+     "text": "Aoife, have you got a minute? My tooth's killing me.",
+     "es": "Aoife, ¿tienes un minuto? El diente me está matando.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Aoife",
+     "text": "Since when?",
+     "es": "¿Desde cuándo?",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Declan",
+     "text": "Since Tuesday. I thought it would go away.",
+     "es": "Desde el martes. Pensé que se me pasaría.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Aoife",
+     "text": "You could try a painkiller, I suppose. Is your face swollen?",
+     "es": "Podrías probar un analgésico, supongo. ¿Tienes la cara hinchada?",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Declan",
+     "text": "A bit. On the left. And I've got a temperature.",
+     "es": "Un poco. A la izquierda. Y tengo fiebre.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Aoife",
+     "text": "Declan! Then you should see a dentist today.",
+     "es": "¡Declan! Entonces deberías ir al dentista hoy.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Declan",
+     "text": "I can't today. I've got a meeting with my boss, and I'm flying to Oslo at six.",
+     "es": "Hoy no puedo. Tengo una reunión con mi jefa y vuelo a Oslo a las seis.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Aoife",
+     "text": "You'd better not get on a plane with that. It'll be ten times worse up there.",
+     "es": "Más vale que no te subas a un avión así. Allí arriba será diez veces peor.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Declan",
+     "text": "So what do I say to my boss?",
+     "es": "¿Y qué le digo a mi jefa?",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Aoife",
+     "text": "The truth! Give me the phone. I'll tell her myself.",
+     "es": "¡La verdad! Dame el teléfono. Se lo digo yo.",
+     "lang": "en-IE"
+    }
+   ],
+   "intro": {
+    "en": "Declan asks his sister for advice. Count how many times her advice becomes stronger.",
+    "es": "Declan pide consejo a su hermana. Cuenta cuántas veces el consejo se hace más fuerte."
+   },
+   "shadow": [
+    3,
+    5,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What makes Aoife change from \"could\" to \"should\"?",
+     "options": [
+      "His swollen face and temperature",
+      "The time of his flight to Oslo",
+      "The price of the dentist"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Swelling and a temperature are more serious.",
+      "es": "La hinchazón y la fiebre son más graves."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Why is the flight a bad idea?",
+     "options": [
+      "The pain could increase.",
+      "He will miss the meeting.",
+      "The plane is late."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"It'll be ten times worse up there.\"",
+      "es": "«It'll be ten times worse up there»."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does Aoife do at the end?",
+     "options": [
+      "She offers to help him.",
+      "She stops giving him advice.",
+      "She agrees with his plan."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"I'll tell her myself.\"",
+      "es": "«I'll tell her myself»."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "You'd better not get on a plane with that.",
+     "accept": [
+      "You'd better not get on a plane with that."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "The right strength",
+   "repeat": [
+    {
+     "text": "You could try talking to him first.",
+     "es": "Podrías intentar hablar con él primero."
+    },
+    {
+     "text": "You'd better not wait until Monday.",
+     "es": "Más vale que no esperes al lunes."
+    },
+    {
+     "text": "Let me give you a piece of advice.",
+     "es": "Déjame darte un consejo."
+    }
+   ],
+   "challenge": {
+    "prompt": "A friend lends money to a cousin who never pays it back. Now the cousin is asking for more. Ask a question, show you understand and give three pieces of advice of different strength, with reasons.",
+    "promptEs": "Un amigo presta dinero a un primo que nunca lo devuelve. Ahora el primo pide más. Haz una pregunta, muestra comprensión y da tres consejos de distinta fuerza, con motivos.",
+    "seconds": [
+     60,
+     90
+    ],
+    "prepare": [
+     "a question",
+     "that must be…",
+     "you could…",
+     "you should…",
+     "you'd better not…"
+    ],
+    "model": "Oh dear, that sounds awkward. How much does he owe you already? Three hundred? I see. Well, you could just say that you can't afford it this month. It's true, isn't it? But I think you should be honest with him, because this isn't really about money any more. You're angry, and he probably doesn't know. Write it down first if it helps. And you'd better not lend him anything else until he's paid back at least a part of it. If you do, you'll lose the money and the cousin. I learned that with my flatmate. I got rid of the problem in the end, but I still miss her cooking.",
+    "followUps": [
+     "What if he says it's an emergency?",
+     "Should families lend each other money at all?",
+     "What's the worst advice you've ever been given?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My advice had different strengths.",
+      "es": "Mis consejos tenían distinta fuerza."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I asked and showed that I understood before giving advice.",
+      "es": "Pregunté y mostré comprensión antes de aconsejar."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Más vale que te vayas ya.\" You'd better ___ now.",
+     "accept": [
+      "go",
+      "leave"
+     ],
+     "vocab": "w12-get-worse"
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"Te doy un consejo.\"",
+     "options": [
+      "Let me give you some advice.",
+      "Let me give you an advice.",
+      "Let me give you some advices."
+     ],
+     "answer": 0,
+     "vocab": "w12-advice"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Me debes una disculpa.\" You ___ me an apology.",
+     "accept": [
+      "owe"
+     ],
+     "vocab": "w12-owe"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"You mustn't tell her\" means…",
+     "options": [
+      "don't tell her.",
+      "you needn't tell her.",
+      "maybe tell her later."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Mustn't = a prohibition. Needn't = it isn't necessary.",
+      "es": "Mustn't = prohibición. Needn't = no hace falta."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "You",
+      "ought",
+      "to",
+      "talk",
+      "to",
+      "your",
+      "landlord",
+      "about",
+      "it."
+     ],
+     "accept": [
+      "You ought to talk to your landlord about it."
+     ],
+     "vocab": "w12-landlord"
+    }
+   ]
+  }
+ ]
+}

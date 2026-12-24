@@ -1,0 +1,157 @@
+{
+ "id": "d-w25-eleven-oclock",
+ "title": "Eleven o'clock",
+ "level": "C1",
+ "minutes": 4,
+ "goal": {
+  "en": "Be brief and honest, explain without jargon, admit the warning and refuse to speculate.",
+  "es": "Ser breve y honesto, explicar sin jerga, admitir el aviso y no especular."
+ },
+ "setting": {
+  "en": "It's eleven. You're speaking to the press for the hospital. You haven't been given the questions. A journalist from a local radio station begins.",
+  "es": "Son las once. Hablas con la prensa en nombre del hospital. No conoces las preguntas. Empieza una periodista de una radio local."
+ },
+ "roles": {
+  "bot": "Journalist"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Have patients' records been lost? Yes or no?",
+   "es": "¿Se han perdido historiales? ¿Sí o no?",
+   "options": [
+    {
+     "text": "No. Nothing has been lost. What we can't do at the moment is search them quickly.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "A clear no, and then the real problem.",
+      "es": "Un no claro y luego el problema real."
+     }
+    },
+    {
+     "text": "Not as far as we know.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Careful, but it sounds as if you doubted it.",
+      "es": "Prudente, pero suena a duda."
+     }
+    },
+    {
+     "text": "It's complicated.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "That will be the headline.",
+      "es": "Ese será el titular."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "\"Can't search\"? What does that mean for somebody sitting at home with an appointment today?",
+   "es": "¿«No se puede buscar»? ¿Qué supone eso para quien tiene cita hoy?",
+   "options": [
+    {
+     "text": "It means that urgent care goes on as normal, and we'll ring everyone else before one o'clock. If we haven't rung you, please come.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "Concrete, useful and in layman's terms.",
+      "es": "Concreto, útil y en palabras sencillas."
+     }
+    },
+    {
+     "text": "Some appointments will be deferred.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Whose? People are listening in their kitchens.",
+      "es": "¿Las de quién? La gente escucha desde la cocina."
+     }
+    },
+    {
+     "text": "The indexing layer has failed.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "A red card from every kitchen in the city.",
+      "es": "Tarjeta roja de todas las cocinas de la ciudad."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "We've been told that a doctor warned you about this months ago. Is that right?",
+   "es": "Nos dicen que una médica les avisó hace meses. ¿Es cierto?",
+   "options": [
+    {
+     "text": "It is. We were warned in August, and we should have acted on it. We'll publish what we did and didn't do by the end of the month.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "You admit it, take responsibility and give a date.",
+      "es": "Lo admites, asumes la responsabilidad y das fecha."
+     }
+    },
+    {
+     "text": "I'd need to check that.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "You were in the room. It'll come out anyway.",
+      "es": "Estabas en la sala. Se sabrá igual."
+     }
+    },
+    {
+     "text": "No comment.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "Everybody has just heard \"yes\".",
+      "es": "Todos acaban de oír «sí»."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "So whose fault is it? Is somebody going to resign?",
+   "es": "¿De quién es la culpa? ¿Va a renunciar alguien?",
+   "options": [
+    {
+     "text": "I'd rather not guess at eleven in the morning about something we've known since six. Today is for patients.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "You decline to speculate, with a reason.",
+      "es": "No especulas, y das una razón."
+     }
+    },
+    {
+     "text": "It's too early to say.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Fair. A reason would make it stronger.",
+      "es": "Justo. Con una razón sería más fuerte."
+     }
+    },
+    {
+     "text": "Probably the engineers.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "They're upstairs, finding a woman's allergy.",
+      "es": "Están arriba, buscando la alergia de una mujer."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "One last thing. The woman with the allergy. We heard about her too. How is she?",
+   "es": "Una última cosa. La mujer de la alergia. También nos lo contaron. ¿Cómo está?",
+   "end": true
+  }
+ }
+}

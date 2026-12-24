@@ -1,0 +1,512 @@
+{
+ "id": "w04-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Getting around: transport and directions",
+ "level": "A1",
+ "week": 4,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can ask for directions, understand them and use public transport.",
+   "es": "Puedo preguntar cómo llegar, entender la respuesta y usar el transporte público."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w04-left",
+  "w04-right",
+  "w04-straight",
+  "w04-block",
+  "w04-turn",
+  "w04-ticket",
+  "w04-stop",
+  "w04-far"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "In directions, listen for three things only: how many blocks, left or right, and a place you can see.",
+  "es": "Al oír indicaciones, busca solo tres cosas: cuántas cuadras, izquierda o derecha y un lugar visible."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Getting around",
+   "items": [
+    "w04-left",
+    "w04-right",
+    "w04-straight",
+    "w04-block",
+    "w04-turn",
+    "w04-ticket",
+    "w04-stop",
+    "w04-far"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Todo recto\" in English:",
+     "options": [
+      "go straight",
+      "go right",
+      "turn right"
+     ],
+     "answer": 0,
+     "vocab": "w04-straight"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "The bank isn't on the left. It's on the ___.",
+     "accept": [
+      "right"
+     ],
+     "vocab": "w04-right"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "You want to go by train. First, you buy a…",
+     "options": [
+      "ticket",
+      "block",
+      "stop"
+     ],
+     "answer": 0,
+     "vocab": "w04-ticket"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "\"Is it ___ from here?\" — \"No, it's near. Five minutes.\"",
+     "accept": [
+      "far"
+     ],
+     "vocab": "w04-far"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "The place where you wait for the bus is the bus…",
+     "options": [
+      "stop",
+      "block",
+      "turn"
+     ],
+     "answer": 0,
+     "vocab": "w04-stop"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Is this the right bus?",
+   "lines": [
+    {
+     "speaker": "Carlos",
+     "text": "Excuse me, does this bus go to the City Museum?",
+     "es": "Disculpe, ¿este autobús va al Museo de la Ciudad?"
+    },
+    {
+     "speaker": "Driver",
+     "text": "No, you need the number 9. This is the 6.",
+     "es": "No, necesita el número 9. Este es el 6."
+    },
+    {
+     "speaker": "Carlos",
+     "text": "Oh. Is it far? Can I walk?",
+     "es": "Ah. ¿Está lejos? ¿Puedo ir a pie?"
+    },
+    {
+     "speaker": "Driver",
+     "text": "Sure, it's ten minutes. Go straight for three blocks.",
+     "es": "Claro, son diez minutos. Siga recto tres cuadras."
+    },
+    {
+     "speaker": "Carlos",
+     "text": "Straight, three blocks…",
+     "es": "Recto, tres cuadras…"
+    },
+    {
+     "speaker": "Driver",
+     "text": "Then turn left at the big church. The museum is on the right, across from a park.",
+     "es": "Luego gire a la izquierda en la iglesia grande. El museo está a la derecha, enfrente de un parque."
+    },
+    {
+     "speaker": "Carlos",
+     "text": "Left at the church, and it's on the right.",
+     "es": "A la izquierda en la iglesia y está a la derecha."
+    },
+    {
+     "speaker": "Driver",
+     "text": "You got it! And it's free today.",
+     "es": "¡Eso es! Y hoy es gratis."
+    }
+   ],
+   "intro": {
+    "en": "Carlos wants to go to the City Museum. Follow the way in your head.",
+    "es": "Carlos quiere ir al Museo de la Ciudad. Sigue el camino en tu cabeza."
+   },
+   "shadow": [
+    0,
+    3,
+    5
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Which bus goes to the museum?",
+     "options": [
+      "Number 9",
+      "Number 6",
+      "Number 3"
+     ],
+     "answer": 0,
+     "quote": [
+      "No, you need the number 9. This is the 6."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Where does Carlos turn left?",
+     "options": [
+      "At the church",
+      "At the park",
+      "At the museum"
+     ],
+     "answer": 0,
+     "quote": [
+      "Then turn left at the big church. The museum is on the right, across from a park."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does Carlos do to remember the way?",
+     "options": [
+      "He repeats it aloud.",
+      "He writes it down.",
+      "He takes a photo."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Repeating is a very good technique.",
+      "es": "Repetir es una técnica muy buena."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "Go straight for three blocks.",
+     "accept": [
+      "Go straight for three blocks."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Go, turn, take: the imperative",
+   "explanation": {
+    "en": "For directions, use the verb alone, with no \"you\": Go straight. Turn left. Take the number 9. For no, use don't: Don't turn at the bank. Transport: by bus, by train, by car, but on foot. You get on and off a bus or a train; you get in and out of a car.",
+    "es": "Para dar indicaciones usa el verbo solo, sin «you»: Go straight. Turn left. Take the number 9. Para negar, usa don't: Don't turn at the bank. Transporte: by bus, by train, by car, pero on foot. Subes y bajas de un bus o tren con get on y get off; de un carro, con get in y get out."
+   },
+   "table": {
+    "head": [
+     "Do it",
+     "Don't do it"
+    ],
+    "rows": [
+     [
+      "Turn right.",
+      "Don't turn right."
+     ],
+     [
+      "Take the train.",
+      "Don't take the train."
+     ],
+     [
+      "Get off here.",
+      "Don't get off here."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Take the blue line and get off at Main Street.",
+     "es": "Tome la línea azul y baje en Main Street."
+    },
+    {
+     "en": "I go to work by bus, but on Fridays I go on foot.",
+     "es": "Voy al trabajo en bus, pero los viernes voy a pie."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Turn to the left\" is possible, but \"Turn left\" is more natural.",
+    "es": "«Turn to the left» es posible, pero «Turn left» es más natural."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "Choose the correct direction.",
+     "options": [
+      "Turn left at the bank.",
+      "You left turn at the bank.",
+      "To turn left at the bank."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Only the verb: Turn.",
+      "es": "Solo el verbo: Turn."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "___ get off here! It's the next stop.",
+     "accept": [
+      "Don't",
+      "Do not"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "No"
+       ],
+       "feedback": {
+        "en": "For no: Don't + verb.",
+        "es": "Para negar: Don't + verbo."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Don't + verb.",
+      "es": "Don't + verbo."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "My sister goes to school ___ foot.",
+     "accept": [
+      "on"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "by",
+        "in"
+       ],
+       "feedback": {
+        "en": "On foot, but by bus.",
+        "es": "On foot, pero by bus."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "on foot.",
+      "es": "on foot."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"This is our stop! Let's get ___.\"",
+     "options": [
+      "off",
+      "on",
+      "in"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "You get off a bus.",
+      "es": "De un bus te bajas con get off."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Take",
+      "the",
+      "number",
+      "nine",
+      "to",
+      "the",
+      "hospital."
+     ],
+     "accept": [
+      "Take the number nine to the hospital."
+     ],
+     "explanation": {
+      "en": "Take + the line + to + place.",
+      "es": "Take + la línea + to + lugar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "From the station to your home",
+   "repeat": [
+    {
+     "text": "Excuse me, how do I get to the park?",
+     "es": "Disculpe, ¿cómo llego al parque?"
+    },
+    {
+     "text": "Go straight, and turn right at the bank.",
+     "es": "Siga recto y gire a la derecha en el banco."
+    },
+    {
+     "text": "It's on the left, next to a school.",
+     "es": "Está a la izquierda, al lado de una escuela."
+    }
+   ],
+   "challenge": {
+    "prompt": "A friend comes to visit you for the first time. Explain how to go from the bus stop or station to your home. Give at least four directions and two places that your friend can see.",
+    "promptEs": "Un amigo viene a visitarte por primera vez. Explica cómo ir desde la parada o la estación hasta tu casa. Da al menos cuatro indicaciones y dos lugares que pueda ver.",
+    "seconds": [
+     35,
+     65
+    ],
+    "think": "Walk home in your mind and give yourself orders in English: go, turn, cross, stop.",
+    "prepare": [
+     "get off at…",
+     "go straight…",
+     "turn…",
+     "across from…",
+     "it's number…"
+    ],
+    "model": "OK, take the number 12 bus and get off at City Hospital. Don't get off at City Park! That's the stop before. Go straight for two blocks. There's a yellow bakery on the corner. Turn left there. Then walk past the school, and my street is the first street on the right. My building is number 30. It's next to a small blue café. Call me when you are in front of the café, and I'll open the door!",
+    "followUps": [
+     "How do you go to work or school?",
+     "Is your home far from the center?",
+     "Where is the nearest supermarket? Give directions."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My friend can follow the directions.",
+      "es": "Mi amigo puede seguir las indicaciones."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used go, turn and take without \"you\".",
+      "es": "Usé go, turn y take sin «you»."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Gire a la derecha.\" ___ right.",
+     "accept": [
+      "Turn"
+     ],
+     "vocab": "w04-turn"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Siga recto.\" Go ___.",
+     "accept": [
+      "straight",
+      "straight ahead",
+      "straight on"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "right"
+       ],
+       "feedback": {
+        "en": "Right = derecha. Recto = straight.",
+        "es": "Right = derecha. Recto = straight."
+       }
+      }
+     ],
+     "vocab": "w04-straight"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"En autobús\" =",
+     "options": [
+      "by bus",
+      "in bus",
+      "on foot"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "By + transport, with no \"the\": by bus, by train.",
+      "es": "By + transporte, sin «the»: by bus, by train."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "dictation",
+     "audio": "It's two blocks from here.",
+     "accept": [
+      "It's two blocks from here.",
+      "It is two blocks from here"
+     ],
+     "vocab": "w04-block"
+    },
+    {
+     "id": "q5",
+     "type": "gap",
+     "prompt": "\"Bájate aquí.\" Get ___ here.",
+     "accept": [
+      "off"
+     ],
+     "explanation": {
+      "en": "You get on and off a bus.",
+      "es": "Del bus te subes con get on y te bajas con get off."
+     }
+    }
+   ]
+  }
+ ]
+}

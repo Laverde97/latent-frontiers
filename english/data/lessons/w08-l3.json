@@ -1,0 +1,561 @@
+{
+ "id": "w08-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Comparatives",
+ "level": "A2",
+ "week": 8,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can compare people, places and things and explain which I prefer.",
+   "es": "Puedo comparar personas, lugares y cosas y explicar cuál prefiero."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w08-safe",
+  "w08-dangerous",
+  "w08-comfortable",
+  "w08-heavy",
+  "w08-same",
+  "w08-prefer",
+  "w08-crowd"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "When you compare, choose one criterion at a time: price, time, comfort. Then decide.",
+  "es": "Al comparar, elige un criterio cada vez: precio, tiempo, comodidad. Luego decide."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Comparing",
+   "items": [
+    "w08-safe",
+    "w08-dangerous",
+    "w08-comfortable",
+    "w08-heavy",
+    "w08-same",
+    "w08-prefer",
+    "w08-crowd"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"No danger\" =",
+     "options": [
+      "safe",
+      "sure",
+      "same"
+     ],
+     "answer": 0,
+     "vocab": "w08-safe"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "Your phone is the same ___ mine!",
+     "accept": [
+      "as"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "that",
+        "than",
+        "like"
+       ],
+       "feedback": {
+        "en": "The same as.",
+        "es": "The same as."
+       }
+      }
+     ],
+     "vocab": "w08-same"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"I prefer trains ___ planes.\"",
+     "options": [
+      "to",
+      "than",
+      "that"
+     ],
+     "answer": 0,
+     "vocab": "w08-prefer"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "This sofa is hard. The other one is more ___.",
+     "accept": [
+      "comfortable",
+      "comfy"
+     ],
+     "vocab": "w08-comfortable"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "20 kilos is ___ than 15 kilos.",
+     "options": [
+      "heavier",
+      "heavyer",
+      "more heavy"
+     ],
+     "answer": 0,
+     "vocab": "w08-heavy"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "Better, worse, as … as",
+   "explanation": {
+    "en": "Short adjectives: -er + than (older, nicer). Two syllables with -y: -ier (easier, noisier). Long adjectives: more / less + adjective + than. To say two things are equal: as + adjective + as. To say they aren't: not as … as: My car isn't as fast as yours. To make a difference bigger or smaller: much cheaper, a bit cheaper.",
+    "es": "Adjetivos cortos: -er + than (older, nicer). De dos sílabas en -y: -ier (easier, noisier). Largos: more / less + adjetivo + than. Para decir que dos cosas son iguales: as + adjetivo + as. Para decir que no: not as … as: My car isn't as fast as yours. Para graduar la diferencia: much cheaper, a bit cheaper."
+   },
+   "table": {
+    "head": [
+     "Adjective",
+     "Comparative",
+     "Equal"
+    ],
+    "rows": [
+     [
+      "easy",
+      "easier than",
+      "as easy as"
+     ],
+     [
+      "comfortable",
+      "more comfortable than",
+      "as comfortable as"
+     ],
+     [
+      "good",
+      "better than",
+      "as good as"
+     ],
+     [
+      "far",
+      "farther / further than",
+      "as far as"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The bus is much cheaper than a taxi, but it's slower.",
+     "es": "El autobús es mucho más barato que un taxi, pero más lento."
+    },
+    {
+     "en": "My cooking isn't as good as my mother's.",
+     "es": "No cocino tan bien como mi madre."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Than me\" and \"than I am\" are both fine; \"that me\" is not. And \"more easier\" is one more too many.",
+    "es": "«Than me» y «than I am» son correctos; «that me», no. Y en «more easier» sobra el more."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "English spelling is ___ (difficult) than Spanish spelling.",
+     "accept": [
+      "more difficult",
+      "harder"
+     ],
+     "explanation": {
+      "en": "long adjective: more difficult than.",
+      "es": "adjetivo largo: more difficult than."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "My new job is ___ (easy) than my old one.",
+     "accept": [
+      "easier"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "more easy",
+        "easyer"
+       ],
+       "feedback": {
+        "en": "Easy → easier.",
+        "es": "Easy → easier."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "-y → -ier.",
+      "es": "-y → -ier."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"Ana mide 1,60. Eva mide 1,75.\"",
+     "options": [
+      "Ana isn't as tall as Eva.",
+      "Ana isn't so tall than Eva.",
+      "Ana is as tall as Eva."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "not as + adjective + as.",
+      "es": "not as + adjetivo + as."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "The hotel was good, but the food was ___ (bad) than last year.",
+     "accept": [
+      "worse"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "more bad",
+        "worst",
+        "badder"
+       ],
+       "feedback": {
+        "en": "Bad → worse.",
+        "es": "Bad → worse."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "bad → worse.",
+      "es": "bad → worse."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "The house costs $90,000; the apartment costs $89,000. The apartment is…",
+     "options": [
+      "a bit cheaper.",
+      "much cheaper.",
+      "as cheap as the house."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A small difference: a bit.",
+      "es": "Diferencia pequeña: a bit."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "listening",
+   "title": "City mouse, country mouse",
+   "lines": [
+    {
+     "speaker": "Ruth",
+     "text": "How do you sleep here? It's so noisy!",
+     "es": "¿Cómo duermes aquí? ¡Hay tanto ruido!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Helen",
+     "text": "You get used to it. Your place is too quiet for me. I can hear the sheep thinking.",
+     "es": "Una se acostumbra. Tu casa es demasiado silenciosa para mí. Oigo pensar a las ovejas.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ruth",
+     "text": "Ha! But my house is bigger, and it costs much less.",
+     "es": "¡Ja! Pero mi casa es más grande y cuesta mucho menos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Helen",
+     "text": "True. But the nearest cinema is forty miles away!",
+     "es": "Cierto. ¡Pero el cine más cercano está a cuarenta millas!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ruth",
+     "text": "And the nearest neighbour brings me eggs. Do you know yours?",
+     "es": "Y mi vecino más cercano me trae huevos. ¿Tú conoces al tuyo?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Helen",
+     "text": "Not as well as you do. He's got a drum kit, I know that.",
+     "es": "No tan bien como tú. Tiene una batería, eso sí lo sé.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ruth",
+     "text": "Is it safer here than it was?",
+     "es": "¿Es más seguro esto que antes?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Helen",
+     "text": "Much safer. And the buses are better. But I must say, your eggs are nicer.",
+     "es": "Mucho más. Y los autobuses son mejores. Pero tengo que admitir que tus huevos son más ricos.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Two sisters compare their lives. Helen lives in London; Ruth lives in a village in Wales.",
+    "es": "Dos hermanas comparan sus vidas. Helen vive en Londres; Ruth, en un pueblo de Gales."
+   },
+   "shadow": [
+    2,
+    5,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What does Helen dislike about Ruth's village?",
+     "options": [
+      "The silence and distance",
+      "The price of the houses",
+      "The noisy neighbors"
+     ],
+     "answer": 0,
+     "quote": [
+      "You get used to it. Your place is too quiet for me. I can hear the sheep thinking.",
+      "True. But the nearest cinema is forty miles away!"
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What is better about Ruth's life?",
+     "options": [
+      "Space, price, neighbors",
+      "Buses and cinemas",
+      "Music and restaurants"
+     ],
+     "answer": 0,
+     "quote": [
+      "Ha! But my house is bigger, and it costs much less.",
+      "And the nearest neighbour brings me eggs. Do you know yours?"
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does Helen know about her neighbor?",
+     "options": [
+      "He plays the drums.",
+      "He has sheep.",
+      "He brings eggs."
+     ],
+     "answer": 0,
+     "quote": [
+      "Not as well as you do. He's got a drum kit, I know that."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "\"You get used to it\" means…",
+     "options": [
+      "it becomes normal for you.",
+      "you used it a long time ago.",
+      "it is very useful for you."
+     ],
+     "answer": 0,
+     "quote": [
+      "You get used to it. Your place is too quiet for me. I can hear the sheep thinking."
+     ],
+     "explanation": {
+      "en": "Get used to = something strange becomes normal.",
+      "es": "Get used to = acostumbrarse: algo raro se vuelve normal."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "The buses are better than before.",
+     "accept": [
+      "The buses are better than before."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "This or that?",
+   "repeat": [
+    {
+     "text": "The bus isn't as fast as the train.",
+     "es": "El autobús no es tan rápido como el tren."
+    },
+    {
+     "text": "Living alone is much more expensive.",
+     "es": "Vivir solo es mucho más caro."
+    },
+    {
+     "text": "I prefer small towns to big cities.",
+     "es": "Prefiero los pueblos pequeños a las ciudades grandes."
+    }
+   ],
+   "challenge": {
+    "prompt": "Choose one pair: city or country, cat or dog, book or movie, living alone or with others. Compare them in four ways and say which you prefer and why. Admit one good thing about the other.",
+    "promptEs": "Elige una pareja: ciudad o campo, gato o perro, libro o película, vivir solo o acompañado. Compáralos de cuatro maneras, di cuál prefieres y por qué. Admite algo bueno del otro.",
+    "seconds": [
+     45,
+     80
+    ],
+    "think": "Hold one thing in each hand. Which one is heavier, older, cheaper, more useful?",
+    "prepare": [
+     "criterion 1, 2, 3, 4",
+     "not as … as",
+     "I prefer… because…",
+     "but…"
+    ],
+    "model": "I'm going to compare living alone and living with friends. Living alone is much quieter, and the kitchen is cleaner. Well, my kitchen isn't cleaner, but at least it's my mess! Living with friends is cheaper: I paid 300 euros less every month. It's also more fun on Sundays. But it isn't as easy as people think. My friend Hugo ate my cheese for two years. So I prefer living alone now, because I'm older and I need to sleep. But nobody asks me \"How was your day?\", and I miss that.",
+    "followUps": [
+     "Is your life easier than your grandparents' life?",
+     "What is more important: time or money?",
+     "Is English harder than Spanish?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used -er, more and as … as.",
+      "es": "Usé -er, more y as … as."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I admitted something good about the other side.",
+      "es": "Admití algo bueno del otro lado."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Peor que ayer\": ___ than yesterday",
+     "accept": [
+      "worse"
+     ],
+     "explanation": {
+      "en": "Bad → worse.",
+      "es": "Bad → worse."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"No es tan caro como parece.\" It isn't ___ expensive as it looks.",
+     "accept": [
+      "as",
+      "so"
+     ],
+     "explanation": {
+      "en": "Not as + adjective + as.",
+      "es": "Not as + adjetivo + as."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Más fácil\" =",
+     "options": [
+      "easier",
+      "more easy",
+      "easyer"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Easy ends in -y: easier.",
+      "es": "Easy termina en -y: easier."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "\"Prefiero el té al café.\" I prefer tea ___ coffee.",
+     "accept": [
+      "to"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "than",
+        "that"
+       ],
+       "feedback": {
+        "en": "Prefer A to B.",
+        "es": "Prefer A to B."
+       }
+      }
+     ],
+     "vocab": "w08-prefer"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Flying",
+      "is",
+      "safer",
+      "than",
+      "driving."
+     ],
+     "accept": [
+      "Flying is safer than driving."
+     ],
+     "vocab": "w08-safe"
+    }
+   ]
+  }
+ ]
+}

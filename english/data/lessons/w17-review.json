@@ -1,0 +1,495 @@
+{
+ "id": "w17-review",
+ "kind": "review",
+ "structure": 2,
+ "title": "Week 17 check: extended listening",
+ "level": "B2",
+ "week": 17,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can follow long, fast and indirect speech and report what was said and what was meant.",
+   "es": "Puedo seguir un discurso largo, rápido e indirecto y contar lo dicho y lo que se quería decir."
+  }
+ ],
+ "prerequisites": [
+  "w17-l1",
+  "w17-l2",
+  "w17-l3",
+  "w17-l4",
+  "w17-l5"
+ ],
+ "vocabIds": [],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Pick one real podcast episode. Listen to three minutes a day, and write one fact, one opinion and one thing that was implied.",
+  "es": "Elige un episodio real de un pódcast. Escucha tres minutos al día y anota un hecho, una opinión y algo implícito."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "The committee and the statue",
+   "lines": [
+    {
+     "speaker": "Chair",
+     "text": "So, item four, the statue. I think we can all agree that it's very… large.",
+     "es": "Punto cuatro, la estatua. Creo que todos coincidimos en que es muy… grande.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mr Hobbs",
+     "text": "I'll be honest, I drove past it twice. I thought somebody had delivered something for the drains.",
+     "es": "Seré sincero: pasé por delante dos veces. Creí que habían entregado algo para las alcantarillas.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ms Adeyemi",
+     "text": "I actually rather like it. It makes people stop. My daughter asked me what it was, and we talked for an hour.",
+     "es": "La verdad, a mí me gusta bastante. Hace que la gente se pare. Mi hija me preguntó qué era y hablamos una hora.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Chair",
+     "text": "And did you reach a conclusion?",
+     "es": "¿Y llegaron a una conclusión?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ms Adeyemi",
+     "text": "We decided it was a whale. Or her grandfather.",
+     "es": "Decidimos que era una ballena. O su abuelo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mr Hobbs",
+     "text": "With all due respect, we're not running a museum. What does it cost to maintain?",
+     "es": "Con todo respeto, no llevamos un museo. ¿Cuánto cuesta mantenerla?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Chair",
+     "text": "That's not nothing, I'm afraid. It has to be polished. By hand. The artist was quite firm about that.",
+     "es": "No es poca cosa, me temo. Hay que pulirla. A mano. El artista fue bastante firme.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mr Fenn",
+     "text": "I'd be happy to do it.",
+     "es": "Yo lo haría encantado.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Chair",
+     "text": "That's terribly kind of you, Mr Fenn, but it's four metres high.",
+     "es": "Es muy amable, señor Fenn, pero mide cuatro metros.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mr Fenn",
+     "text": "Oh, I've got a ladder.",
+     "es": "Ah, tengo escalera.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Chair",
+     "text": "I'm sure you have. Shall we perhaps look at whether the park might be a more… spacious home for it? The far end, say. Behind the trees.",
+     "es": "No lo dudo. ¿Y si miramos si el parque sería un hogar más… espacioso? Al fondo, por ejemplo. Detrás de los árboles.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ms Adeyemi",
+     "text": "You want to hide it.",
+     "es": "Quiere esconderla.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Chair",
+     "text": "I want to give it space. A lot of space.",
+     "es": "Quiero darle espacio. Mucho espacio.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "A town committee discusses a statue that an artist has given them. Everybody is polite. Work out who is in favour, who is against and who hasn't understood.",
+    "es": "Una comisión municipal habla de una estatua que les regaló un artista. Todos son corteses. Averigua quién está a favor, quién en contra y quién no se ha enterado."
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What does Mr Hobbs imply with the comment about the drains?",
+     "options": [
+      "It doesn't look like art.",
+      "It was delivered to the wrong address.",
+      "The drains need to be repaired."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "He took it for building material.",
+      "es": "La tomó por material de obra."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What evidence does Ms Adeyemi give for her view?",
+     "options": [
+      "It started a conversation.",
+      "Experts have praised it.",
+      "It attracts tourists."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"We talked for an hour.\"",
+      "es": "«We talked for an hour»."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does the chair mean by \"That's terribly kind of you, but…\"?",
+     "options": [
+      "No, thank you.",
+      "Yes, please start on Monday.",
+      "You are too expensive."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A polite refusal, which Mr Fenn doesn't recognise.",
+      "es": "Negativa cortés que el señor Fenn no reconoce."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What does the chair really want?",
+     "options": [
+      "To hide the statue",
+      "To protect the statue",
+      "To buy another statue"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Behind the trees.\"",
+      "es": "«Behind the trees»."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "gap",
+     "prompt": "Mr Fenn offers a ladder. He can't ___ understood the hint.",
+     "accept": [
+      "have"
+     ],
+     "explanation": {
+      "en": "Past deduction: can't have + participle.",
+      "es": "Deducción pasada: can't have + participio."
+     }
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "I thought somebody had delivered something for the drains.",
+     "accept": [
+      "I thought somebody had delivered something for the drains."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "The interpreter's glass of water",
+   "text": "Kasia Wrona has spent twenty-two years sitting in small glass booths at the back of large rooms. While a delegate speaks in one language, she says the same thing in another, about two seconds later. People suppose that the hard part is vocabulary. \"Vocabulary you can prepare,\" she says. \"What you can't prepare is what they don't say.\"\n\nShe remembers a fishing conference at which one delegation answered every proposal with \"We take note of your interesting suggestion.\" After the third time, a young colleague in the booth whispered that things were going well. Kasia poured herself a glass of water. In that room, \"interesting\" was a door being closed very softly. Her problem was professional: should she translate the words or the door? If she made it too clear, she would be saying something the speaker had chosen not to say. If she left it as it was, half of the room would go to lunch believing in an agreement that didn't exist.\n\nWhat she does, she says, is to translate the temperature. If the original is cool, her version should be cool. She lowers her voice, slows down and trusts listeners to pick up on it. She admits that it doesn't always work. Once, a minister told a joke that depended on the name of a cheese. She had two seconds. \"The minister has just told a joke that can't be translated,\" she said into the microphone. \"Please laugh now.\" They did, warmly, and the minister told her later that he'd never had such an intelligent audience.\n\nWould a machine do the job? She has tried a few, and she isn't sentimental about it: for a list of prices, she says, they're excellent, and they don't need lunch. \"But I'd like to see one swallow,\" she adds, \"when the other side says 'interesting'.\"",
+   "glossary": {
+    "interpreter": "intérprete",
+    "booth": "cabina",
+    "delegate": "delegado",
+    "swallow": "tragar(se)",
+    "pour": "servir, verter"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What does Kasia find most difficult?",
+     "options": [
+      "Meanings that aren't stated",
+      "Technical words about fishing",
+      "The speed of the speakers"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"What you can't prepare is what they don't say.\"",
+      "es": "«What you can't prepare is what they don't say»."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What did Kasia notice that her colleague missed?",
+     "options": [
+      "The answer was a polite refusal.",
+      "The talks were going very well.",
+      "The delegate had made a mistake."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Unlike her colleague, she heard the refusal.",
+      "es": "A diferencia de su colega, oyó la negativa."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What was her professional dilemma?",
+     "options": [
+      "Whether to make a hidden refusal explicit",
+      "Whether to correct the delegate's grammar",
+      "Whether to leave the booth"
+     ],
+     "answer": 0,
+     "quote": [
+      "She remembers a fishing conference at which one delegation answered every proposal with \"We take note of your interesting suggestion.\" After the third time, a young colleague in the booth whispered that things were going well. Kasia poured herself a glass of water. In that room, \"interesting\" was a door being closed very softly. Her problem was professional: should she translate the words or the door? If she made it too clear, she would be saying something the speaker had chosen not to say. If she left it as it was, half of the room would go to lunch believing in an agreement that didn't exist."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "\"To translate the temperature\" means…",
+     "options": [
+      "to keep the emotional tone of the original.",
+      "to speak in a warmer way than the speaker.",
+      "to describe the conditions in the room."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Cool words should sound cool.",
+      "es": "Las palabras frías deben sonar frías."
+     }
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "What does her last comment imply about machines?",
+     "options": [
+      "They may miss what is meant but not said.",
+      "They will soon replace all interpreters.",
+      "They need too much time to work."
+     ],
+     "answer": 0,
+     "quote": [
+      "Would a machine do the job? She has tried a few, and she isn't sentimental about it: for a list of prices, she says, they're excellent, and they don't need lunch. \"But I'd like to see one swallow,\" she adds, \"when the other side says 'interesting'.\""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "interaction",
+   "title": "The dinner invitation",
+   "dialogue": "d-w17-the-dinner-invitation",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "What was said, what was meant",
+   "prompt": "Write 140–180 words about a conversation, a meeting or a scene from a film in which people didn't say what they meant. Report the words, explain the hidden meaning with evidence, use different degrees of certainty and say what you would have done.",
+   "promptEs": "Escribe 140–180 palabras sobre una conversación, reunión o escena de película en la que no se dijo lo que se quería decir. Cuenta las palabras, explica el sentido oculto con pruebas, usa distintos grados de certeza y di qué habrías hecho tú.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 125,
+     "label": {
+      "en": "At least 125 words",
+      "es": "Al menos 125 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 195,
+     "label": {
+      "en": "No more than 195 words",
+      "es": "No más de 195 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(must|might|may|can't|could) have \\w+"
+     ],
+     "label": {
+      "en": "A deduction about the past",
+      "es": "Una deducción sobre el pasado"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(implied|hinted|suggested|meant|between the lines|presumably)\\b"
+     ],
+     "label": {
+      "en": "Words for implicit meaning",
+      "es": "Vocabulario del sentido implícito"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(said|told|asked|replied|answered)\\b"
+     ],
+     "label": {
+      "en": "Reported words",
+      "es": "Palabras contadas"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(would|'d) (have|rather)\\b"
+     ],
+     "label": {
+      "en": "What you would have done",
+      "es": "Lo que habrías hecho"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "Each interpretation has evidence.",
+      "es": "Cada interpretación tiene pruebas."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I didn't present a guess as a fact.",
+      "es": "No presenté una suposición como un hecho."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Last month our manager came into the kitchen and said, \"Somebody's been working very late, I see.\" She was looking at the lights, not at anyone in particular. Three of us said good morning at the same time.\n\nPaulo, who had finished a report at midnight, smiled. He must have taken it as a compliment. I thought she might have been worried about him, because she'd told us in January that nobody should answer emails after seven. Lena, however, whispered that it was about the electricity bill.\n\nThe next day a small sign appeared by the door: \"Last one out, please switch off.\" So Lena was presumably right, and yet I'm not completely sure. On Friday the manager sent Paulo home at three o'clock and told him, rather bluntly, to go and see his children.\n\nShe may have meant both things. Looking back, I'd have asked her directly, in private. A hint that three people understand in three different ways isn't tact. It's a puzzle, and somebody always gets the wrong answer."
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Two versions of the meeting",
+   "repeat": [
+    {
+     "text": "What he said was \"interesting\". What he meant was no.",
+     "es": "Lo que dijo fue «interesante». Lo que quería decir era no."
+    },
+    {
+     "text": "She can't have understood the hint.",
+     "es": "No puede haber captado la indirecta."
+    },
+    {
+     "text": "Reading between the lines, they want to hide it.",
+     "es": "Leyendo entre líneas, quieren esconderla."
+    }
+   ],
+   "challenge": {
+    "prompt": "Report the meeting about the statue to an absent member. First give the official version, in neutral language. Then add the unofficial one: what each person really wanted and how you know. Finish with your own view, and be careful to mark what is fact and what is inference.",
+    "promptEs": "Cuenta la reunión de la estatua a alguien que faltó. Primero, la versión oficial y neutra. Luego, la extraoficial: qué quería cada persona y cómo lo sabes. Termina con tu opinión y marca bien qué es hecho y qué es inferencia.",
+    "seconds": [
+     110,
+     160
+    ],
+    "think": "Run the meeting again in your head, without the words: who looked at whom?",
+    "prepare": [
+     "official version",
+     "Hobbs",
+     "Adeyemi",
+     "Fenn",
+     "the chair",
+     "my view"
+    ],
+    "model": "Officially, we discussed the statue, looked at the cost of maintaining it and agreed to consider a new location in the park. That's what the minutes will say. Now, between you and me. Hobbs hates it. He never used the word, but he told us he'd mistaken it for something to do with the drains, so I think that's a safe conclusion. Ms Adeyemi likes it, and she was the only one who gave a proper reason: it makes people talk. She got an hour out of her daughter! Poor Mr Fenn offered to polish it by hand, and he can't have noticed that the chair was saying no, because he went on to offer his own ladder. As for the chair, what she said was that it needed space. What she meant, presumably, was trees, and plenty of them. That part's my interpretation, but Ms Adeyemi said it out loud, and nobody laughed. If you ask me, I'd leave it exactly where it is for a year. We might get used to it. Somebody might even find out what it is.",
+    "followUps": [
+     "Is it fair to share the unofficial version?",
+     "How would you tell the artist?",
+     "When have minutes hidden the truth?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I separated facts from inferences.",
+      "es": "Separé hechos de inferencias."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I gave evidence for each hidden intention.",
+      "es": "Di pruebas de cada intención oculta."
+     }
+    },
+    {
+     "id": "c3",
+     "label": {
+      "en": "The official version was really neutral.",
+      "es": "La versión oficial era de verdad neutral."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  }
+ ]
+}

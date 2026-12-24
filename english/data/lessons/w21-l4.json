@@ -1,0 +1,468 @@
+{
+ "id": "w21-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Lexical precision",
+ "level": "C1",
+ "week": 21,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can replace vague words with exact ones and combine words the way skilled writers do.",
+   "es": "Puedo cambiar palabras vagas por otras exactas y combinarlas como quien escribe bien."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w21-draw-a-conclusion",
+  "w21-pose-a-threat",
+  "w21-shed-light-on",
+  "w21-compelling",
+  "w21-negligible",
+  "w21-mitigate",
+  "w21-pinpoint"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Collect pairs, not words: not \"conclusion\", but \"draw a conclusion\", \"a foregone conclusion\", \"jump to conclusions\".",
+  "es": "Colecciona parejas, no palabras: no «conclusion», sino «draw a conclusion», «a foregone conclusion», «jump to conclusions»."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Exact verbs and strong partners",
+   "items": [
+    "w21-draw-a-conclusion",
+    "w21-pose-a-threat",
+    "w21-shed-light-on",
+    "w21-compelling",
+    "w21-negligible",
+    "w21-mitigate",
+    "w21-pinpoint"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"The new letters help us understand the case.\" With more precision: the letters ___ the case.",
+     "options": [
+      "shed light on",
+      "pose a threat to",
+      "draw conclusions"
+     ],
+     "answer": 0,
+     "vocab": "w21-shed-light-on"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "From one interview, we can't ___ any conclusions.",
+     "accept": [
+      "draw",
+      "reach"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "take",
+        "make",
+        "get"
+       ],
+       "feedback": {
+        "en": "Conclusions are drawn: draw a conclusion.",
+        "es": "Con conclusion se usa draw."
+       }
+      }
+     ],
+     "vocab": "w21-draw-a-conclusion"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "The groups differed by 0.02 points out of 100. The difference was…",
+     "options": [
+      "negligible",
+      "compelling",
+      "pinpointed"
+     ],
+     "answer": 0,
+     "vocab": "w21-negligible"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "\"Something is wrong with the server, but we can't say exactly what.\" They can't ___ the fault.",
+     "options": [
+      "pinpoint",
+      "mitigate",
+      "pose"
+     ],
+     "answer": 0,
+     "vocab": "w21-pinpoint"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "Masks don't remove the risk, but they ___ it.",
+     "accept": [
+      "mitigate",
+      "reduce",
+      "lower",
+      "lessen",
+      "cut",
+      "limit"
+     ],
+     "vocab": "w21-mitigate"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "Precision with nouns and adverbs",
+   "explanation": {
+    "en": "Three habits make language exact. First, choose the partner a word normally has: heavy traffic but strong coffee; deeply concerned but highly unlikely. Second, replace thing, get, do and very + adjective: \"a very big problem\" → \"a severe shortage\". Third, use a noun group when you need density: \"how fast the disease spreads\" → \"the rate of transmission\". Too many noun groups in a row are hard to read, so use this last one with care.",
+    "es": "Tres hábitos dan exactitud. Primero, elige la pareja habitual de cada palabra: heavy traffic pero strong coffee; deeply concerned pero highly unlikely. Segundo, sustituye thing, get, do y very + adjetivo: «a very big problem» → «a severe shortage». Tercero, usa un grupo nominal cuando necesites densidad: «how fast the disease spreads» → «the rate of transmission». Demasiados grupos nominales seguidos son difíciles de leer: úsalos con cuidado."
+   },
+   "table": {
+    "head": [
+     "Vague",
+     "Precise"
+    ],
+    "rows": [
+     [
+      "a big difference",
+      "a marked difference"
+     ],
+     [
+      "get worse",
+      "deteriorate"
+     ],
+     [
+      "very tired",
+      "exhausted"
+     ],
+     [
+      "do research about",
+      "carry out research into"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The findings are broadly in line with earlier work.",
+     "es": "Los resultados coinciden en líneas generales con trabajos anteriores."
+    },
+    {
+     "en": "He was bitterly disappointed by the decision.",
+     "es": "La decisión lo decepcionó amargamente."
+    }
+   ],
+   "watchOut": {
+    "en": "Precision is not length. \"Utilise\" says nothing that \"use\" doesn't. Choose the longer word only if it adds meaning.",
+    "es": "Precisión no es longitud. «Utilise» no dice nada que «use» no diga. Elige la palabra larga solo si añade significado."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "Which combination is natural?",
+     "options": [
+      "highly unlikely",
+      "deeply unlikely",
+      "strongly unlikely"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "highly + likely / unlikely / skilled.",
+      "es": "highly + likely / unlikely / skilled."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"We did a study about sleep in nurses.\" The most natural and precise version:",
+     "options": [
+      "We carried out a study of nurses' sleep.",
+      "We realised a study about nurses' sleep.",
+      "We made an investigation to nurses' sleep."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Carry out a study = realizar un estudio; realise = become aware.",
+      "es": "Carry out a study = realizar un estudio; realise = darse cuenta."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "The patient's condition has ___ overnight. (got worse, one word)",
+     "accept": [
+      "deteriorated",
+      "worsened"
+     ],
+     "explanation": {
+      "en": "deteriorate / worsen = get worse.",
+      "es": "deteriorate / worsen = get worse."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Which revision removes words without losing meaning? \"Due to the fact that it was raining, we made the decision to stay.\"",
+     "options": [
+      "Because it was raining, we decided to stay.",
+      "Owing to the fact of rain, a decision to stay was made.",
+      "On account of its raining, the staying was decided on by us."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "because for due to the fact that; decided for made the decision to.",
+      "es": "because por due to the fact that; decided por made the decision to."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "gap",
+     "prompt": "There is a ___ body of evidence that early reading helps. (natural partner: \"large\" or \"growing\")",
+     "accept": [
+      "growing",
+      "large",
+      "vast",
+      "solid",
+      "substantial",
+      "considerable"
+     ],
+     "explanation": {
+      "en": "a growing / large body of evidence.",
+      "es": "a growing / large body of evidence."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "reading",
+   "title": "An editor's margin notes",
+   "text": "A young researcher sent her first article to an old friend, a newspaper editor. It came back with more ink in the margins than on the lines.\n\nNext to \"The programme had a big impact on many aspects of the lives of the participants\", he had written: Which aspects? A bus can have a big impact. She changed it to \"Eight months later, participants were sleeping an hour longer and visiting their doctor half as often.\"\n\nNext to \"It is widely known that\": By whom? If it's known, drop this. If it isn't, prove it.\n\nNext to \"very unique\": Something is unique or it isn't. You wouldn't say \"very dead\".\n\nNext to \"utilised a methodology whereby questions were posed\": Asked?\n\nOn the last page she had tried to sound certain: \"This proves beyond doubt that the method should be adopted everywhere.\" Beneath it he had drawn a tiny boat on an enormous sea, and written: You have 46 people in one town. That's the boat. Stay in the boat. It's a very good boat.\n\nShe has the drawing above her desk. Precision, she tells her own students now, isn't a matter of long words, or even of short ones. It's knowing the size of your boat.",
+   "glossary": {
+    "margin": "margen",
+    "ink": "tinta",
+    "tiny": "diminuto",
+    "beneath": "debajo de",
+    "enormous": "enorme"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What is the editor's problem with \"a big impact on many aspects\"?",
+     "options": [
+      "It says nothing specific.",
+      "It breaks a grammar rule.",
+      "It is too negative for a paper."
+     ],
+     "answer": 0,
+     "quote": [
+      "Next to \"The programme had a big impact on many aspects of the lives of the participants\", he had written: Which aspects? A bus can have a big impact. She changed it to \"Eight months later, participants were sleeping an hour longer and visiting their doctor half as often.\""
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What does the boat represent?",
+     "options": [
+      "What her data can support",
+      "The cost of the programme",
+      "The article's chance of success"
+     ],
+     "answer": 0,
+     "quote": [
+      "On the last page she had tried to sound certain: \"This proves beyond doubt that the method should be adopted everywhere.\" Beneath it he had drawn a tiny boat on an enormous sea, and written: You have 46 people in one town. That's the boat. Stay in the boat. It's a very good boat."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "\"You wouldn't say 'very dead'\" explains that unique is…",
+     "options": [
+      "an absolute word.",
+      "a very informal word.",
+      "a word with a sad meaning."
+     ],
+     "answer": 0,
+     "quote": [
+      "Next to \"very unique\": Something is unique or it isn't. You wouldn't say \"very dead\"."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What does \"It's a very good boat\" add to the criticism?",
+     "options": [
+      "Respect for a modest result",
+      "Irony about a useless study",
+      "Advice about her next topic"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "He limits the claim, not the value of the work.",
+      "es": "Limita la afirmación, no el valor del trabajo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "The size of your boat",
+   "repeat": [
+    {
+     "text": "There's compelling evidence for the first claim, less for the second.",
+     "es": "Hay pruebas convincentes de la primera afirmación; menos, de la segunda."
+    },
+    {
+     "text": "The effect was real but negligible in practice.",
+     "es": "El efecto era real, pero insignificante en la práctica."
+    },
+    {
+     "text": "We still can't pinpoint the cause.",
+     "es": "Seguimos sin poder determinar la causa."
+    }
+   ],
+   "challenge": {
+    "prompt": "Take a vague claim that you hear often, for example \"Technology is changing education\". Make it precise in three steps: what exactly, for whom, and by how much. Then say what evidence would support it and what conclusion you could not draw.",
+    "promptEs": "Toma una afirmación vaga que oigas a menudo, por ejemplo «Technology is changing education». Hazla precisa en tres pasos: qué exactamente, para quién y cuánto. Luego di qué pruebas la respaldarían y qué conclusión no podrías sacar.",
+    "seconds": [
+     100,
+     140
+    ],
+    "think": "Look at an object near you and describe it so exactly that only that object fits.",
+    "prepare": [
+     "vague claim",
+     "what",
+     "for whom",
+     "how much",
+     "the limit"
+    ],
+    "model": "People love saying that artificial intelligence is transforming medicine. Let me try to find the size of that boat. What exactly? Not medicine as a whole, but the reading of certain images: X-rays, for instance. For whom? For radiologists in hospitals that already have good digital records, which rules out a large part of the world. And by how much? Here I'd want a figure, say, how many minutes per scan, and how many cancers found that would otherwise have been missed. Now, compelling evidence would be a trial in which some clinics use the system and others don't, with the same kind of patients. What I couldn't conclude, even from an excellent trial, is that patients live longer. Finding more isn't the same as curing more. So my sentence would be: in well-equipped hospitals, software may speed up the first reading of chest X-rays. It's less exciting. But I'd be prepared to sign it.",
+    "followUps": [
+     "Make this precise: \"Young people don't read any more.\"",
+     "Which fashionable word in your field has lost its meaning?",
+     "When is it useful to be deliberately vague?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My final claim was smaller and clearer than the first.",
+      "es": "Mi afirmación final fue más pequeña y clara que la primera."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used natural word partners such as compelling evidence or draw a conclusion.",
+      "es": "Usé combinaciones naturales como compelling evidence o draw a conclusion."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Sacar conclusiones precipitadas\" is to jump to ___.",
+     "accept": [
+      "conclusions"
+     ],
+     "vocab": "w21-draw-a-conclusion"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Suponer una amenaza\": to ___ a threat",
+     "accept": [
+      "pose"
+     ],
+     "vocab": "w21-pose-a-threat"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "An argument that is hard to resist is…",
+     "options": [
+      "compelling",
+      "negligible",
+      "notorious"
+     ],
+     "answer": 0,
+     "vocab": "w21-compelling"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "These",
+      "letters",
+      "shed",
+      "light",
+      "on",
+      "her",
+      "final",
+      "years."
+     ],
+     "accept": [
+      "These letters shed light on her final years."
+     ],
+     "vocab": "w21-shed-light-on"
+    },
+    {
+     "id": "q5",
+     "type": "mcq",
+     "prompt": "\"Heavy\" is a natural partner of…",
+     "options": [
+      "traffic",
+      "coffee",
+      "evidence"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Heavy traffic; strong coffee; strong evidence.",
+      "es": "Heavy traffic; strong coffee; strong evidence."
+     }
+    }
+   ]
+  }
+ ]
+}

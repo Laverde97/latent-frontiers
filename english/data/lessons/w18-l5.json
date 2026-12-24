@@ -1,0 +1,571 @@
+{
+ "id": "w18-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Discourse markers",
+ "level": "B2",
+ "week": 18,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can guide a listener through a long answer with discourse markers that show what comes next.",
+   "es": "Puedo guiar a quien escucha en una respuesta larga con marcadores que anuncian lo que viene."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w18-actually",
+  "w18-anyway",
+  "w18-mind-you",
+  "w18-on-the-whole",
+  "w18-as-far-as-im-concerned",
+  "w18-speaking-of-which",
+  "w18-that-said",
+  "w18-at-the-end-of-the-day"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Record one minute of yourself. Count \"and\", \"so\" and silence. Replace two of the \"ands\" with markers that mean something.",
+  "es": "Grábate un minuto. Cuenta «and», «so» y silencios. Cambia dos «and» por marcadores que signifiquen algo."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Small words with a job",
+   "items": [
+    "w18-actually",
+    "w18-anyway",
+    "w18-mind-you",
+    "w18-on-the-whole",
+    "w18-as-far-as-im-concerned",
+    "w18-speaking-of-which",
+    "w18-that-said",
+    "w18-at-the-end-of-the-day"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Actually, she's a vet.\" The speaker is probably…",
+     "options": [
+      "correcting an idea.",
+      "talking about today only.",
+      "changing the subject."
+     ],
+     "answer": 0,
+     "vocab": "w18-actually"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "The food was wonderful. ___ you, we were very hungry.",
+     "accept": [
+      "Mind"
+     ],
+     "vocab": "w18-mind-you"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "After a long story about parking, you return to the main point:",
+     "options": [
+      "Anyway, …",
+      "Mind you, …",
+      "On the whole, …"
+     ],
+     "answer": 0,
+     "vocab": "w18-anyway"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "It isn't cheap. That ___, it'll last for years.",
+     "accept": [
+      "said"
+     ],
+     "vocab": "w18-that-said"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "Your friend mentions money, and you remember a debt. You say…",
+     "options": [
+      "Speaking of which, …",
+      "That said, …",
+      "As far as I'm concerned, …"
+     ],
+     "answer": 0,
+     "vocab": "w18-speaking-of-which"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "The flat with one problem",
+   "lines": [
+    {
+     "speaker": "Fran",
+     "text": "So? What was it like?",
+     "es": "¿Y? ¿Cómo era?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Zainab",
+     "text": "Well, on the whole, really nice. Big windows, proper kitchen, quiet street.",
+     "es": "Bueno, en general, muy bonito. Ventanas grandes, cocina de verdad, calle tranquila.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Fran",
+     "text": "But?",
+     "es": "¿Pero?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Zainab",
+     "text": "Actually, there's no but. Mind you, I didn't see the bathroom, because it was locked.",
+     "es": "La verdad, no hay pero. Eso sí, no vi el baño, porque estaba cerrado con llave.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Fran",
+     "text": "Locked?",
+     "es": "¿Con llave?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Zainab",
+     "text": "The agent said the key was \"with somebody\". Anyway, the rent's reasonable, and it's ten minutes from work.",
+     "es": "El agente dijo que la llave la tenía «alguien». En fin, el alquiler es razonable y está a diez minutos del trabajo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Fran",
+     "text": "Hang on. Go back to the bathroom.",
+     "es": "Un momento. Vuelve al baño.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Zainab",
+     "text": "As far as I'm concerned, a bathroom's a bathroom.",
+     "es": "Para mí, un baño es un baño.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Fran",
+     "text": "Zainab. There was somebody in it.",
+     "es": "Zainab. Había alguien dentro.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Zainab",
+     "text": "What? Oh. Oh! That would explain the singing.",
+     "es": "¿Qué? Ah. ¡Ah! Eso explicaría que cantaran.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Zainab is telling a friend about a flat she's visited. Listen to the small words: each one tells you which way she will turn.",
+    "es": "Zainab le cuenta a una amiga cómo es un apartamento que ha visitado. Escucha las palabras pequeñas: cada una avisa hacia dónde girará."
+   },
+   "shadow": [
+    1,
+    3,
+    5
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What does \"Mind you\" introduce?",
+     "options": [
+      "A possible problem",
+      "A new topic about work",
+      "A reason to rent the flat"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "There's no but… and then comes the but.",
+      "es": "No hay pero… y entonces llega el pero."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Why does Zainab say \"Anyway\"?",
+     "options": [
+      "To change the subject",
+      "To agree with her friend",
+      "To finish the conversation"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She moves on quickly; Fran doesn't let her.",
+      "es": "Pasa rápido a otra cosa; Fran no la deja."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does Fran infer?",
+     "options": [
+      "The flat isn't empty.",
+      "The bathroom has no window.",
+      "The rent is too high."
+     ],
+     "answer": 0,
+     "quote": [
+      "Zainab. There was somebody in it."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What evidence confirms it?",
+     "options": [
+      "Zainab heard someone singing.",
+      "The agent told her the truth.",
+      "Fran knows the building."
+     ],
+     "answer": 0,
+     "quote": [
+      "What? Oh. Oh! That would explain the singing."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "As far as I'm concerned, a bathroom's a bathroom.",
+     "accept": [
+      "As far as I'm concerned, a bathroom's a bathroom."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Position, punctuation and weight",
+   "explanation": {
+    "en": "At the start of a sentence, discourse markers stand apart, so they take a comma in writing and a small pause in speech. Speech prefers actually, mind you, anyway, that said. Formal writing prefers in fact, nevertheless, however, overall. Position changes the focus: Actually, I like it (correcting you). I actually like it (surprising myself). One marker for each turn is enough.",
+    "es": "Al principio de la frase, los marcadores van aparte: llevan coma al escribir y una pausa breve al hablar. Al hablar: actually, mind you, anyway, that said. En lo formal: in fact, nevertheless, however, overall. La posición cambia el foco: Actually, I like it (te corrijo). I actually like it (me sorprende). Un marcador por giro basta."
+   },
+   "table": {
+    "head": [
+     "Job",
+     "Spoken",
+     "Formal"
+    ],
+    "rows": [
+     [
+      "contrast",
+      "mind you, that said",
+      "nevertheless, however"
+     ],
+     [
+      "correct",
+      "actually",
+      "in fact"
+     ],
+     [
+      "return",
+      "anyway",
+      "to return to the main point"
+     ],
+     [
+      "generalise",
+      "on the whole",
+      "overall, in general"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Overall, the results were positive. Nevertheless, two patients left the study.",
+     "es": "En general, los resultados fueron positivos. No obstante, dos pacientes abandonaron el estudio."
+    },
+    {
+     "en": "I actually enjoyed the exam.",
+     "es": "La verdad es que disfruté el examen."
+    }
+   ],
+   "watchOut": {
+    "en": "\"In fact\" adds a stronger point; \"actually\" often corrects. \"Actually\" can sound cold when it corrects somebody, so soften your voice.",
+    "es": "«In fact» añade algo más fuerte; «actually» suele corregir. «Actually» puede sonar frío al corregir: suaviza la voz."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "Which one fits a research report?",
+     "options": [
+      "Nevertheless, the difference was small.",
+      "Mind you, the difference was small.",
+      "Anyway, the difference was small."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Mind you and anyway belong to speech.",
+      "es": "Mind you y anyway son orales."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "It wasn't good. In ___, it was the worst meal of my life.",
+     "accept": [
+      "fact"
+     ],
+     "explanation": {
+      "en": "In fact adds a stronger version.",
+      "es": "In fact añade una versión más fuerte."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"I actually like Mondays.\" The speaker…",
+     "options": [
+      "expects you to be surprised.",
+      "is correcting a date.",
+      "dislikes the other days."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "In the middle position, actually signals something unexpected.",
+      "es": "En posición media, actually anuncia algo inesperado."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"Actualmente vivo en Lima.\"",
+     "options": [
+      "I currently live in Lima.",
+      "I actually live in Lima.",
+      "I live in Lima in fact."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Actualmente = currently, at the moment.",
+      "es": "Actualmente = currently, at the moment."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "gap",
+     "prompt": "\"Dicho esto, funciona.\" That ___, it works.",
+     "accept": [
+      "said"
+     ],
+     "explanation": {
+      "en": "That said = although this is true; a comma follows.",
+      "es": "That said = aunque eso sea cierto; lleva coma."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "pronunciation",
+   "title": "The marker's own melody",
+   "focus": "Pauses and intonation of discourse markers",
+   "tip": {
+    "en": "A marker is a small group on its own. \"ANyway ↘… the RENT'S reasonable.\" If your voice falls firmly on \"anyway\", you're closing a subject. \"MIND you ↗… I didn't see the BATHroom\": the rise tells us that something is coming. \"Actually\" has three syllables in most mouths: /ˈæk.tʃə.li/.",
+    "es": "Un marcador forma su propio grupo. «ANyway ↘… the RENT'S reasonable.» Si la voz cae con firmeza en «anyway», cierras un tema. «MIND you ↗… I didn't see the BATHroom»: la subida avisa de que viene algo. «Actually» tiene tres sílabas para la mayoría: /ˈæk.tʃə.li/."
+   },
+   "repeat": [
+    {
+     "text": "Anyway, the rent's reasonable.",
+     "es": "En fin, el alquiler es razonable.",
+     "ipa": "ˈeniweɪ ðə ˈrents ˈriːzənəbəl"
+    },
+    {
+     "text": "Mind you, I didn't see the bathroom.",
+     "es": "Eso sí, no vi el baño.",
+     "ipa": "ˈmaɪnd ju aɪ ˈdɪdnt siː ðə ˈbɑːθruːm"
+    },
+    {
+     "text": "On the whole, it went well.",
+     "es": "En general, fue bien.",
+     "ipa": "ɒn ðə ˈhəʊl ɪt went ˈwel"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "dictation",
+     "audio": "Actually, I've never been there.",
+     "accept": [
+      "Actually, I've never been there."
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "\"ANyway ↘\" with a strong fall often means…",
+     "options": [
+      "let's change or end this subject.",
+      "please tell me more about it.",
+      "I don't agree with you."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The fall closes.",
+      "es": "La caída cierra."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Two minutes without \"and… and… and\"",
+   "repeat": [
+    {
+     "text": "On the whole, I'd recommend it.",
+     "es": "En general, lo recomendaría."
+    },
+    {
+     "text": "That said, it isn't for everybody.",
+     "es": "Dicho esto, no es para todos."
+    },
+    {
+     "text": "Anyway, as I was saying, it's quiet.",
+     "es": "En fin, como decía, es tranquilo."
+    }
+   ],
+   "challenge": {
+    "prompt": "Give a long answer to this question: \"What's it really like to live where you live?\" Use at least five different markers: one to generalise, one to contrast, one to correct a common idea, one to go off and one to come back.",
+    "promptEs": "Da una respuesta larga a: «What's it really like to live where you live?». Usa al menos cinco marcadores: uno para generalizar, uno para contrastar, uno para corregir una idea común, uno para desviarte y otro para volver.",
+    "seconds": [
+     90,
+     130
+    ],
+    "prepare": [
+     "on the whole",
+     "mind you / that said",
+     "actually",
+     "speaking of which",
+     "anyway"
+    ],
+    "model": "On the whole, it's a good place to live. It's small enough to cross on foot and big enough to avoid people. Mind you, that depends on who you're avoiding. Everybody thinks it's a sleepy old town, but actually, half of the people here are under thirty, because of the university, so on Thursdays nobody sleeps at all. Speaking of which, the bells. There's a church opposite my window that rings every fifteen minutes, all night, and it's four minutes fast. I've written to them. They wrote back, very politely, to say that the bell was right and that the town was late. Anyway, as I was saying, it's a good place. The air's clean, the bread's good and the bus drivers wait if they see you running. That said, I wouldn't come for the winters. As far as I'm concerned, February here should be illegal.",
+    "followUps": [
+     "What do tourists misunderstand about it?",
+     "Would you stay there for ever?",
+     "Say the first part again as if it were a formal report."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "Each marker had a clear job.",
+      "es": "Cada marcador tenía una función clara."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I paused after the markers.",
+      "es": "Hice pausa tras los marcadores."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "\"Actually\" means…",
+     "options": [
+      "in reality",
+      "at present",
+      "finally"
+     ],
+     "answer": 0,
+     "vocab": "w18-actually"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "It's small. Mind ___, it's in the centre.",
+     "accept": [
+      "you"
+     ],
+     "vocab": "w18-mind-you"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"En general\" = on the ___",
+     "accept": [
+      "whole"
+     ],
+     "vocab": "w18-on-the-whole"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "In formal writing, \"that said\" could become…",
+     "options": [
+      "nevertheless.",
+      "anyway.",
+      "speaking of which."
+     ],
+     "answer": 0,
+     "vocab": "w18-that-said"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "As",
+      "far",
+      "as",
+      "I",
+      "am",
+      "concerned",
+      "it",
+      "is",
+      "finished."
+     ],
+     "accept": [
+      "As far as I am concerned it is finished."
+     ],
+     "vocab": "w18-as-far-as-im-concerned"
+    }
+   ]
+  }
+ ]
+}

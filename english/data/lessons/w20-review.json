@@ -1,0 +1,505 @@
+{
+ "id": "w20-review",
+ "kind": "review",
+ "structure": 2,
+ "title": "B2 integrated assessment",
+ "level": "B2",
+ "week": 20,
+ "minutes": 75,
+ "objectives": [
+  {
+   "en": "I can defend a position in speech and writing, respond to criticism and improve my work.",
+   "es": "Puedo defender una postura de palabra y por escrito, responder a críticas y mejorar mi trabajo."
+  }
+ ],
+ "prerequisites": [
+  "w20-l1",
+  "w20-l2",
+  "w20-l3",
+  "w20-l4",
+  "w20-l5"
+ ],
+ "vocabIds": [],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "This closes B2. Record the debate again in a month, without notes, and compare the two. Then take the B2 exam.",
+  "es": "Con esto cierras B2. Vuelve a grabar el debate en un mes, sin notas, y compara. Luego haz el examen B2."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "The panel on borrowed time",
+   "lines": [
+    {
+     "speaker": "Chair",
+     "text": "We've got six minutes and one question: should research institutes move to a four-day week? Dr Adair, you've done it.",
+     "es": "Tenemos seis minutos y una pregunta: ¿deberían los institutos de investigación pasar a cuatro días? Dra. Adair, ustedes lo han hecho.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Dr Adair",
+     "text": "We have, for eighteen months. Same pay, four days. We published slightly more papers than before, and we lost two people instead of nine.",
+     "es": "Sí, durante dieciocho meses. Mismo sueldo, cuatro días. Publicamos algo más que antes y perdimos a dos personas en vez de nueve.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Chair",
+     "text": "That sounds compelling. Professor Menon?",
+     "es": "Suena convincente. ¿Profesor Menon?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Prof Menon",
+     "text": "I congratulate Dr Adair. But let us be careful. Those papers were begun three years ago. If the shorter week has a cost, it will be seen in 2029, not today.",
+     "es": "Felicito a la Dra. Adair. Pero seamos prudentes. Esos artículos se empezaron hace tres años. Si la semana corta tiene un costo, se verá en 2029, no hoy.",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Dr Adair",
+     "text": "I'll concede that. Papers are a slow measure. People leaving isn't.",
+     "es": "Lo concedo. Los artículos son una medida lenta. Que la gente se vaya, no.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Chair",
+     "text": "Ms Rourke, you represent the technicians.",
+     "es": "Señora Rourke, usted representa al personal técnico.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ms Rourke",
+     "text": "I do, and I've a question nobody's asked. Who feeds the cells on the fifth day?",
+     "es": "Así es, y tengo una pregunta que nadie ha hecho. ¿Quién alimenta las células el quinto día?",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Dr Adair",
+     "text": "We've a rota for that.",
+     "es": "Tenemos turnos para eso.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ms Rourke",
+     "text": "You have. And who's on it? Not the professors. In your own report the technicians worked four and a half days.",
+     "es": "Los tienen. ¿Y quién está en ellos? Los catedráticos no. En su propio informe el personal técnico trabajó cuatro días y medio.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Dr Adair",
+     "text": "That's true. It's in there because we put it in. We should have fixed it sooner.",
+     "es": "Es cierto. Está ahí porque lo pusimos nosotros. Deberíamos haberlo arreglado antes.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Prof Menon",
+     "text": "So it was a four-day week for some.",
+     "es": "O sea, una semana de cuatro días para algunos.",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Ms Rourke",
+     "text": "I'm not against it. I'd love it. I'm just wary of a holiday that somebody else pays for.",
+     "es": "No estoy en contra. Me encantaría. Solo desconfío de unas vacaciones que paga otro.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Chair",
+     "text": "Is there any common ground?",
+     "es": "¿Hay algún punto en común?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Dr Adair",
+     "text": "Try it, publish everything, and start the rota with the director.",
+     "es": "Probarlo, publicarlo todo y empezar los turnos por la directora.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ms Rourke",
+     "text": "Start on Sunday. I'll show you where the cells are.",
+     "es": "Empiece el domingo. Le enseñaré dónde están las células.",
+     "lang": "en-IE"
+    }
+   ],
+   "intro": {
+    "en": "A conference panel on whether researchers should work four days a week. Three speakers, three accents and a lively chair. Note claims, evidence and concessions.",
+    "es": "Mesa redonda sobre si los investigadores deberían trabajar cuatro días. Tres ponentes, tres acentos y una moderadora ágil. Anota tesis, datos y concesiones."
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What is Professor Menon's objection?",
+     "options": [
+      "The number of papers can't show the effect yet.",
+      "The institute is lying about its results.",
+      "Four days is not enough for any research."
+     ],
+     "answer": 0,
+     "quote": [
+      "I congratulate Dr Adair. But let us be careful. Those papers were begun three years ago. If the shorter week has a cost, it will be seen in 2029, not today."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does Dr Adair keep after conceding his point?",
+     "options": [
+      "Her evidence about people leaving",
+      "Her evidence about the papers",
+      "Her idea about the year 2029"
+     ],
+     "answer": 0,
+     "quote": [
+      "I'll concede that. Papers are a slow measure. People leaving isn't."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What problem does Ms Rourke reveal?",
+     "options": [
+      "The benefit wasn't shared equally.",
+      "The cells died on the fifth day.",
+      "The technicians had refused to join."
+     ],
+     "answer": 0,
+     "quote": [
+      "You have. And who's on it? Not the professors. In your own report the technicians worked four and a half days.",
+      "So it was a four-day week for some."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "How does Dr Adair react to the criticism about the report?",
+     "options": [
+      "She admits the plan was unfair.",
+      "She says the report is wrong.",
+      "She blames the technicians."
+     ],
+     "answer": 0,
+     "quote": [
+      "That's true. It's in there because we put it in. We should have fixed it sooner."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "\"A holiday that somebody else pays for\" means…",
+     "options": [
+      "some gain while others pay.",
+      "the trip costs far too much.",
+      "the state offers a free day."
+     ],
+     "answer": 0,
+     "quote": [
+      "I'm not against it. I'd love it. I'm just wary of a holiday that somebody else pays for."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "It's in there because we put it in.",
+     "accept": [
+      "It's in there because we put it in."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "On being persuaded",
+   "text": "My grandfather changed his mind in public once, in 1961, and people were still talking about it at his funeral.\n\nHe was chairman of an island council that had fought for eleven years against a bridge. A bridge, he used to say, would bring thieves, tourists and people from the mainland, in ascending order. He'd given speeches. He had written a song. Then, at an open meeting, a young nurse stood up and read out a list of dates. It took her four minutes. They were the nights on which the ferry hadn't sailed and she had been alone with somebody who needed a hospital. She offered no opinion about the bridge. She sat down.\n\nMy grandfather got to his feet. According to my aunt, who was there, he said, \"I've been answering the wrong question.\" Then he asked for the vote to be taken again.\n\nWe usually describe persuasion as a kind of victory: you win, they give in. In that room nobody had defeated him. The nurse hadn't mentioned his arguments, let alone rebutted them. She had simply put something on the table that was heavier than they were, and he was honest enough to feel the weight.\n\nI've thought about it a good deal, in a time when changing one's mind is treated as a weakness, and politicians are shown old films of themselves disagreeing with themselves. What made it possible? The list, of course. But I also think it mattered that she hadn't tried to make him look a fool. She'd left him a door, and it was the right size for a proud man.\n\nThe bridge was opened in 1966. It brought, in his opinion, exactly the people that he had feared, and he married one of them.",
+   "glossary": {
+    "thief": "ladrón",
+    "council": "consejo",
+    "ferry": "transbordador",
+    "to give in": "ceder",
+    "weight": "peso",
+    "proud": "orgulloso"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What did the nurse do that was so effective?",
+     "options": [
+      "She let the dates speak.",
+      "She answered his arguments.",
+      "She asked for another vote."
+     ],
+     "answer": 0,
+     "quote": [
+      "He was chairman of an island council that had fought for eleven years against a bridge. A bridge, he used to say, would bring thieves, tourists and people from the mainland, in ascending order. He'd given speeches. He had written a song. Then, at an open meeting, a young nurse stood up and read out a list of dates. It took her four minutes. They were the nights on which the ferry hadn't sailed and she had been alone with somebody who needed a hospital. She offered no opinion about the bridge. She sat down."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "\"I've been answering the wrong question\" suggests that he…",
+     "options": [
+      "had missed what mattered most.",
+      "hadn't understood the nurse.",
+      "had made a mistake in a speech."
+     ],
+     "answer": 0,
+     "quote": [
+      "My grandfather got to his feet. According to my aunt, who was there, he said, \"I've been answering the wrong question.\" Then he asked for the vote to be taken again.",
+      "We usually describe persuasion as a kind of victory: you win, they give in. In that room nobody had defeated him. The nurse hadn't mentioned his arguments, let alone rebutted them. She had simply put something on the table that was heavier than they were, and he was honest enough to feel the weight."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What does the writer think about persuasion?",
+     "options": [
+      "It needn't have a loser.",
+      "It only works on stubborn people.",
+      "It needs strong counterarguments."
+     ],
+     "answer": 0,
+     "quote": [
+      "We usually describe persuasion as a kind of victory: you win, they give in. In that room nobody had defeated him. The nurse hadn't mentioned his arguments, let alone rebutted them. She had simply put something on the table that was heavier than they were, and he was honest enough to feel the weight."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What was \"the right size for a proud man\"?",
+     "options": [
+      "A way to change without shame",
+      "A comfortable seat at the meeting",
+      "An important job on the council"
+     ],
+     "answer": 0,
+     "quote": [
+      "I've thought about it a good deal, in a time when changing one's mind is treated as a weakness, and politicians are shown old films of themselves disagreeing with themselves. What made it possible? The list, of course. But I also think it mattered that she hadn't tried to make him look a fool. She'd left him a door, and it was the right size for a proud man."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "What is the tone of the last sentence?",
+     "options": [
+      "Affectionate and ironic",
+      "Bitter and sad",
+      "Neutral and official"
+     ],
+     "answer": 0,
+     "quote": [
+      "The bridge was opened in 1966. It brought, in his opinion, exactly the people that he had feared, and he married one of them."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "interaction",
+   "title": "Peer review, live",
+   "dialogue": "d-w20-peer-review-live",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "The argued essay",
+   "prompt": "Write 210–250 words: \"Is changing your mind a strength or a weakness?\" Open with a specific scene, take a position, support it with an example from this week or from your life, answer the strongest objection and finish with more than a summary.",
+   "promptEs": "Escribe 210–250 palabras: «Is changing your mind a strength or a weakness?». Abre con una escena concreta, toma postura, apóyala con un ejemplo de la semana o de tu vida, responde a la objeción más fuerte y termina con algo más que un resumen.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 190,
+     "label": {
+      "en": "At least 190 words",
+      "es": "Al menos 190 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 265,
+     "label": {
+      "en": "No more than 265 words",
+      "es": "No más de 265 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(even if|even though|although|granted|however|whereas|by contrast)\\b"
+     ],
+     "label": {
+      "en": "Concession or contrast",
+      "es": "Concesión o contraste"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(this|these|such) [a-z]+"
+     ],
+     "label": {
+      "en": "Reference that links ideas",
+      "es": "Referencia que enlaza ideas"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(would|could|might)\\b"
+     ],
+     "label": {
+      "en": "Imagined or careful claims",
+      "es": "Afirmaciones prudentes o imaginadas"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "excludes",
+     "patterns": [
+      "\\b(nowadays|in conclusion, there are|it depends on each person)\\b"
+     ],
+     "label": {
+      "en": "No empty formulas",
+      "es": "Sin fórmulas vacías"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My position is clear by the end of the first paragraph.",
+      "es": "Mi postura está clara al acabar el primer párrafo."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The ending adds an idea.",
+      "es": "El final añade una idea."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Four years ago I stood in front of my students and told them that the homework they'd been doing since September was useless. I had set it myself. I'd like to argue that this was the best lesson of the year, although it certainly didn't feel like one.\n\nChanging your mind is a strength when something has actually changed: a new fact, a voice you hadn't heard, a number that refuses to go away. In my case it was a boy who asked me, politely, what the exercises were for. I opened my mouth and found nothing in it. To continue would have been easier. It would also have taught thirty people that a teacher's pride matters more than their evenings.\n\nThe strongest objection is that nobody can rely on a person who moves with the wind. This is a serious point. A captain who has second thoughts every ten minutes is dangerous, even if each of those thoughts is intelligent. But such people don't change their minds; they've never made them up. What makes a change trustworthy is that you can explain what it cost and what caused it.\n\nSo perhaps we've been asking the wrong question. It isn't how often somebody changes, but whether they can tell you why. My students still remember that morning. Several of them have since told me, with great pleasure, that I was wrong about something else."
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "The B2 defence",
+   "repeat": [
+    {
+     "text": "I'll concede that. Papers are a slow measure.",
+     "es": "Lo concedo. Los artículos son una medida lenta."
+    },
+    {
+     "text": "That's more than the data can carry.",
+     "es": "Eso es más de lo que los datos soportan."
+    },
+    {
+     "text": "Even if you're right, the question remains.",
+     "es": "Aunque tenga razón, la pregunta sigue ahí."
+    }
+   ],
+   "challenge": {
+    "prompt": "Give an argued presentation of about three minutes on a proposal you care about. Include a concrete opening, a claim with evidence and its limits, the strongest objection, a concession, your answer and a precise request. Then answer three hostile questions without preparation, conceding what is fair.",
+    "promptEs": "Haz una presentación argumentada de unos tres minutos sobre una propuesta que te importe. Incluye apertura concreta, tesis con datos y límites, la objeción más fuerte, una concesión, tu respuesta y una petición precisa. Luego responde a tres preguntas hostiles sin preparación, concediendo lo justo.",
+    "seconds": [
+     150,
+     210
+    ],
+    "think": "Say your request first, in one breath. Then ask yourself what the nurse on the island would have said.",
+    "prepare": [
+     "scene",
+     "claim",
+     "evidence + limit",
+     "objection",
+     "concession",
+     "request"
+    ],
+    "model": "This is a visitor's badge from our research centre. In the last year we've given out four hundred and twelve of them, and I've checked: eleven went to people who live within a kilometre of the building. Eleven. We study their water, their sleep and their children's lungs, and they've never been past the front desk. I think that's wrong, and I also think it's bad science. Let me take the second part, because it's the one that surprises people. Two years ago we sent out a questionnaire about damp houses, and hardly anybody answered. Then a cleaner on our own staff, who lives across the road, read it and laughed. \"Nobody's going to tell you they've got damp,\" she said. \"They'll think you're from the landlord.\" We changed one sentence. The answers tripled. Now, that's a single story, and I won't pretend that it's a study. The strongest objection is time. We've got deadlines, and residents aren't trained. Granted. They'll ask questions that slow us down. But I'd rather be slowed down in March than discover in November that we've been measuring the wrong thing. So what I'm asking for isn't a committee, and it isn't money. It's one open evening a month, for six months, beginning on the third of February, with two scientists at the door who don't use a single slide. If fewer than twenty people come, I'll stop, and I'll say so in this room. I've already asked the cleaner to choose the first question. She says she's got a list.",
+    "followUps": [
+     "You're using one anecdote to change a policy. Isn't that exactly what you criticise in others?",
+     "What if the residents want something that the data don't support?",
+     "Why should scientists do the work of a press office?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I conceded what was fair and kept what was solid.",
+      "es": "Concedí lo justo y mantuve lo sólido."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My request was precise, limited and dated.",
+      "es": "Mi petición fue precisa, limitada y con fecha."
+     }
+    },
+    {
+     "id": "c3",
+     "label": {
+      "en": "I answered three difficult questions without notes.",
+      "es": "Respondí a tres preguntas difíciles sin notas."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  }
+ ]
+}

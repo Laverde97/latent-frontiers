@@ -1,0 +1,578 @@
+{
+ "id": "w25-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Spontaneous responses",
+ "level": "C1",
+ "week": 25,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can respond without preparation: buy time, answer partially, change direction and sound natural.",
+   "es": "Puedo responder sin preparación: ganar tiempo, contestar en parte, cambiar de rumbo y sonar natural."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w25-off-the-top-of-my-head",
+  "w25-on-the-spot",
+  "w25-play-it-by-ear",
+  "w25-my-mind-went-blank",
+  "w25-come-to-think-of-it",
+  "w25-get-a-word-in-edgeways",
+  "w25-for-want-of-a-better-word",
+  "w25-quick-witted",
+  "w25-be-lost-for-words"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Every day this week, open a book at random, choose a noun and speak about it for sixty seconds. By Sunday you'll no longer need the book.",
+  "es": "Cada día de esta semana abre un libro al azar, elige un sustantivo y habla sesenta segundos. El domingo ya no necesitarás el libro."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Thinking on your feet",
+   "items": [
+    "w25-off-the-top-of-my-head",
+    "w25-on-the-spot",
+    "w25-play-it-by-ear",
+    "w25-my-mind-went-blank",
+    "w25-come-to-think-of-it",
+    "w25-get-a-word-in-edgeways",
+    "w25-for-want-of-a-better-word",
+    "w25-quick-witted",
+    "w25-be-lost-for-words"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"I haven't checked, but I'd guess two hundred.\"",
+     "options": [
+      "Off the top of my head, two hundred.",
+      "For want of a better word, two hundred.",
+      "To cut a long story short, two hundred."
+     ],
+     "answer": 0,
+     "vocab": "w25-off-the-top-of-my-head"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "She asked me in front of everybody. She really put me on the ___.",
+     "accept": [
+      "spot"
+     ],
+     "vocab": "w25-on-the-spot"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "No plan for the evening? Let's…",
+     "options": [
+      "play it by ear.",
+      "go blank.",
+      "get a word in."
+     ],
+     "answer": 0,
+     "vocab": "w25-play-it-by-ear"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "Come to ___ of it, I've never seen him eat.",
+     "accept": [
+      "think"
+     ],
+     "vocab": "w25-come-to-think-of-it"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "He talked for an hour without stopping. I couldn't…",
+     "options": [
+      "get a word in edgeways.",
+      "go blank for an hour.",
+      "be lost for words."
+     ],
+     "answer": 0,
+     "vocab": "w25-get-a-word-in-edgeways"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Unscripted",
+   "lines": [
+    {
+     "speaker": "Host",
+     "text": "Welcome back. Orla Tiernan fixes church organs. Orla, what's the strangest thing you've ever found inside one?",
+     "es": "Bienvenidos de nuevo. Orla Tiernan repara órganos de iglesia. Orla, ¿qué es lo más raro que has encontrado dentro de uno?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Orla",
+     "text": "Oh, now. You've put me on the spot. Well… there was the sandwich. Though, come to think of it, no. The letters. There were letters, about thirty of them, inside one of the big pipes. That's why it wouldn't play.",
+     "es": "Uy. Me pones en un aprieto. Bueno… estaba el sándwich. Aunque, ahora que lo pienso, no. Las cartas. Había cartas, unas treinta, dentro de uno de los tubos grandes. Por eso no sonaba.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Host",
+     "text": "Love letters?",
+     "es": "¿Cartas de amor?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Orla",
+     "text": "D'you know, I didn't read them. Well, I read one. Well, I read enough. Let's say that the organist had been, for want of a better word, busy.",
+     "es": "¿Sabes?, no las leí. Bueno, leí una. Bueno, leí lo suficiente. Digamos que el organista había estado, por decirlo de algún modo, ocupado.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Host",
+     "text": "What did you do with them?",
+     "es": "¿Qué hiciste con ellas?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Orla",
+     "text": "That's a harder question than it sounds, that is. I put them back. Not in the pipe, like. Behind it. So the pipe could sing, and they'd still be… there.",
+     "es": "Es una pregunta más difícil de lo que parece. Las volví a poner. No en el tubo, ¿eh? Detrás. Para que el tubo pudiera cantar y ellas siguieran… ahí.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Host",
+     "text": "Do you believe in God, Orla?",
+     "es": "¿Crees en Dios, Orla?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Orla",
+     "text": "Good Lord. … Sorry. That's either the wrong answer or the right one. Can I come back to that?",
+     "es": "Santo Dios. … Perdón. O es la respuesta equivocada o la correcta. ¿Puedo volver a eso luego?",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Host",
+     "text": "You can. What about noise? Do you live in a quiet house?",
+     "es": "Claro. ¿Y el ruido? ¿Vives en una casa silenciosa?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Orla",
+     "text": "Four children and a drum kit. I go to work for the quiet. And to answer your other question, it's mostly when I turn the thing back on. That first note. If I believe in anything, it's for about four seconds then.",
+     "es": "Cuatro hijos y una batería. Voy al trabajo buscando silencio. Y respondiendo a lo otro, es sobre todo cuando lo vuelvo a encender. Esa primera nota. Si creo en algo, es durante unos cuatro segundos, entonces.",
+     "lang": "en-IE"
+    }
+   ],
+   "intro": {
+    "en": "The guest on a live podcast hasn't been given the questions. Listen for what she does in the first three seconds of each answer.",
+    "es": "La invitada de un pódcast en directo no conoce las preguntas. Fíjate en qué hace en los tres primeros segundos de cada respuesta."
+   },
+   "shadow": [
+    1,
+    5,
+    9
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What does Orla do while she's looking for an answer?",
+     "options": [
+      "She comments on the question.",
+      "She remains silent for minutes.",
+      "She asks the host to repeat it."
+     ],
+     "answer": 0,
+     "quote": [
+      "Oh, now. You've put me on the spot. Well… there was the sandwich. Though, come to think of it, no. The letters. There were letters, about thirty of them, inside one of the big pipes. That's why it wouldn't play."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "\"Well, I read one. Well, I read enough.\" The effect is…",
+     "options": [
+      "a comic step-by-step confession.",
+      "an angry refusal to continue.",
+      "a sign that she's forgotten the story."
+     ],
+     "answer": 0,
+     "quote": [
+      "D'you know, I didn't read them. Well, I read one. Well, I read enough. Let's say that the organist had been, for want of a better word, busy."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why did she put the letters behind the pipe?",
+     "options": [
+      "To protect the secret",
+      "To help their owner find them",
+      "To hide them from the police"
+     ],
+     "answer": 0,
+     "quote": [
+      "That's a harder question than it sounds, that is. I put them back. Not in the pipe, like. Behind it. So the pipe could sing, and they'd still be… there."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "How does she handle the question about God?",
+     "options": [
+      "She postpones it and returns when she's ready.",
+      "She refuses, because it's too personal.",
+      "She changes the subject and never answers."
+     ],
+     "answer": 0,
+     "quote": [
+      "Good Lord. … Sorry. That's either the wrong answer or the right one. Can I come back to that?",
+      "Four children and a drum kit. I go to work for the quiet. And to answer your other question, it's mostly when I turn the thing back on. That first note. If I believe in anything, it's for about four seconds then."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "\"That's a harder question than it sounds, that is.\" The repeated ending is…",
+     "options": [
+      "a feature of informal spoken English.",
+      "a mistake that she corrects later.",
+      "a question to the presenter."
+     ],
+     "answer": 0,
+     "quote": [
+      "That's a harder question than it sounds, that is. I put them back. Not in the pipe, like. Behind it. So the pipe could sing, and they'd still be… there."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "That's a harder question than it sounds, that is.",
+     "accept": [
+      "That's a harder question than it sounds, that is."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "The grammar of live speech: tails, heads, vagueness, repair",
+   "explanation": {
+    "en": "Real speech has its own grammar. Tails: He's a clever man, your uncle. It's hard, that is. Heads: My sister, she's never late. Vague language: sort of, kind of, or something, and so on, forty-odd, sixish. Repair: I mean, or rather, what I'm trying to say is… Openers: Well (this won't be simple), Look (I'm being direct), Mind you (contrast), Actually (correction). Use them in conversation, not in essays; two in a row is plenty.",
+    "es": "El habla real tiene su gramática. Colas: He's a clever man, your uncle. It's hard, that is. Cabezas: My sister, she's never late. Lenguaje vago: sort of, kind of, or something, and so on, forty-odd, sixish. Reparación: I mean, or rather, what I'm trying to say is… Inicios: Well (no será simple), Look (soy directo), Mind you (contraste), Actually (corrección). Úsalos al conversar, no en ensayos; dos seguidos ya bastan."
+   },
+   "table": {
+    "head": [
+     "Function",
+     "Example"
+    ],
+    "rows": [
+     [
+      "buy time",
+      "Well, let me see…"
+     ],
+     [
+      "soften",
+      "It's sort of blue."
+     ],
+     [
+      "approximate",
+      "There were thirty-odd people."
+     ],
+     [
+      "repair",
+      "He's my boss, or rather, he was."
+     ],
+     [
+      "contrast",
+      "It's small. Mind you, it's cheap."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "They're lovely, these biscuits.",
+     "es": "Están riquísimas, estas galletas."
+    },
+    {
+     "en": "Let's meet at sevenish and play it by ear.",
+     "es": "Quedamos sobre las siete y ya vemos."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Actually\" isn't \"actualmente\" (currently). And \"sort of\" before every noun makes you sound unsure rather than fluent.",
+    "es": "«Actually» no es «actualmente» (currently). Y «sort of» ante cada sustantivo suena inseguro, no fluido."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "\"It rains a lot here. ___, the gardens are beautiful.\" (contrast, spoken)",
+     "options": [
+      "Mind you",
+      "Or rather",
+      "And so on"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Mind you adds a contrasting thought.",
+      "es": "Mind you añade un contraste."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "There were forty-___ people. (= a few more than forty)",
+     "accept": [
+      "odd"
+     ],
+     "explanation": {
+      "en": "Number + -odd = a little more than.",
+      "es": "Número + -odd = y pico."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"He's my cousin, ___, my cousin's husband.\"",
+     "options": [
+      "or rather",
+      "mind you",
+      "sort of"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Or rather corrects what you've just said.",
+      "es": "Or rather corrige lo que acabas de decir."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Which one belongs in an academic essay?",
+     "options": [
+      "The sample was approximately forty.",
+      "There were forty-odd people or something.",
+      "Forty people, that was the sample, that was."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Vague spoken forms don't fit formal writing.",
+      "es": "Las formas vagas orales no encajan en lo formal."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "pronunciation",
+   "title": "Sounding unhurried when you aren't",
+   "focus": "Openers, linking and one strong stress per phrase",
+   "tip": {
+    "en": "Under pressure, Spanish speakers tend to speed up and give every syllable the same weight. Do the opposite: stretch the opener (\"Weeell…\"), link the small words (\"come to think of it\" /ˌkʌm tə ˈθɪŋk əv ɪt/), and give each phrase one strong stress. \"Off the top of my HEAD, about FORty.\" Then stop. A short answer with a clear fall sounds confident.",
+    "es": "Bajo presión, los hispanohablantes solemos acelerar y dar a cada sílaba el mismo peso. Haz lo contrario: alarga el inicio («Weeell…»), enlaza las palabras pequeñas («come to think of it» /ˌkʌm tə ˈθɪŋk əv ɪt/) y da a cada frase un solo acento fuerte. «Off the top of my HEAD, about FORty.» Y para. Una respuesta corta con caída clara suena segura."
+   },
+   "repeat": [
+    {
+     "text": "Come to think of it, I've never asked.",
+     "es": "Ahora que lo pienso, nunca lo he preguntado.",
+     "ipa": "ˌkʌm tə ˈθɪŋk əv ɪt aɪv ˈnevər ˈɑːskt"
+    },
+    {
+     "text": "Off the top of my head, about forty.",
+     "es": "Así, de memoria, unos cuarenta.",
+     "ipa": "ˌɒf ðə ˌtɒp əv maɪ ˈhed əˌbaʊt ˈfɔːti"
+    },
+    {
+     "text": "That's a harder question than it sounds.",
+     "es": "Es una pregunta más difícil de lo que parece.",
+     "ipa": "ˌðæts ə ˈhɑːdə ˌkwestʃən ðən ɪt ˈsaʊndz"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "dictation",
+     "audio": "Off the top of my head about forty.",
+     "accept": [
+      "Off the top of my head about forty."
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "In \"come to think of it\", which word carries the main stress?",
+     "options": [
+      "think",
+      "come",
+      "it"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "/ˌkʌm tə ˈθɪŋk əv ɪt/",
+      "es": "/ˌkʌm tə ˈθɪŋk əv ɪt/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Five questions, no notes",
+   "repeat": [
+    {
+     "text": "You've put me on the spot.",
+     "es": "Me pones en un aprieto."
+    },
+    {
+     "text": "Can I come back to that?",
+     "es": "¿Puedo volver a eso después?"
+    },
+    {
+     "text": "He's my boss, or rather, he was.",
+     "es": "Es mi jefe, o mejor dicho, lo era."
+    }
+   ],
+   "challenge": {
+    "prompt": "Answer these five questions one after another, without stopping the recording: What's the strangest object in your home? What would you ban? Whose job would you never do? What did you believe at fifteen? What's worth being late for? Buy time once, repair one sentence, postpone one question and return to it.",
+    "promptEs": "Responde a estas cinco preguntas seguidas, sin parar la grabación: ¿qué objeto raro hay en tu casa?, ¿qué prohibirías?, ¿qué trabajo no harías nunca?, ¿qué creías a los quince años?, ¿por qué merece la pena llegar tarde? Gana tiempo una vez, corrige una frase, aplaza una pregunta y vuelve a ella.",
+    "seconds": [
+     110,
+     170
+    ],
+    "think": "Don't prepare answers. Prepare your first three seconds.",
+    "prepare": [
+     "buy time: Well, let me see…",
+     "repair: or rather…",
+     "postpone: can I come back to that?",
+     "return: to answer your other question…"
+    ],
+    "model": "The strangest object. Well, let me see. There's a tooth. It's in a matchbox. It isn't mine, or rather, it isn't any more; it was, when I was six. My mother posted it to me last year with no explanation. What would I ban? Can I come back to that? I've got too many candidates. Whose job would I never do? Anyone who has to ring people up and tell them that their flight's been cancelled. I'd apologise so much that they'd start comforting me. At fifteen, now, at fifteen I believed that adults had a sort of meeting where everything was explained to them, and that I'd be invited eventually. I'm forty-odd, and I'm still checking the post. What's worth being late for? Come to think of it, the same thing I was late for today, which was a man playing the cello in the underground. I missed two trains. And to answer your other question, that's what I'd ban: the sort of music they play in lifts. Mind you, somebody wrote it, didn't they? Somebody went home that evening and said, \"I've finished it, darling. It's for the lift.\"",
+    "followUps": [
+     "Why did your mother send it?",
+     "What do you do when your mind goes blank?",
+     "Is being quick-witted the same thing as being intelligent?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I kept speaking while I was thinking.",
+      "es": "Seguí hablando mientras pensaba."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I repaired or postponed at least once, naturally.",
+      "es": "Corregí o aplacé al menos una vez con naturalidad."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "\"Actualmente\" in English:",
+     "options": [
+      "currently",
+      "actually",
+      "eventually"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Actually = en realidad; eventually = al final.",
+      "es": "Actually = en realidad; eventually = al final."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "My mind went ___. I couldn't remember my own address.",
+     "accept": [
+      "blank"
+     ],
+     "vocab": "w25-my-mind-went-blank"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "Let's meet at eight___. (= about eight)",
+     "accept": [
+      "ish",
+      "-ish"
+     ],
+     "explanation": {
+      "en": "-ish = approximately.",
+      "es": "-ish = aproximadamente."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"Play it by ear\" means…",
+     "options": [
+      "decide as you go along.",
+      "listen more carefully.",
+      "play very quietly."
+     ],
+     "answer": 0,
+     "vocab": "w25-play-it-by-ear"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "That",
+      "is",
+      "a",
+      "harder",
+      "question",
+      "than",
+      "it",
+      "sounds."
+     ],
+     "accept": [
+      "That is a harder question than it sounds."
+     ]
+    }
+   ]
+  }
+ ]
+}

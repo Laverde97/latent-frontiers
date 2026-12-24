@@ -1,0 +1,497 @@
+{
+ "id": "w04-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Buying food",
+ "level": "A1",
+ "week": 4,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can buy food and say how much I want.",
+   "es": "Puedo comprar comida y decir cuánto quiero."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w04-bread",
+  "w04-egg",
+  "w04-cheese",
+  "w04-chicken",
+  "w04-vegetable",
+  "w04-apple",
+  "w04-rice",
+  "w04-bag"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Can you count it? Three apples: yes. Three rices: no. For rice, count the bag: a bag of rice.",
+  "es": "¿Se puede contar? Three apples: sí. Three rices: no. Con el arroz, cuenta la bolsa: a bag of rice."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "At the market",
+   "items": [
+    "w04-bread",
+    "w04-egg",
+    "w04-cheese",
+    "w04-chicken",
+    "w04-vegetable",
+    "w04-apple",
+    "w04-rice",
+    "w04-bag"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "It is white, small, and you cook it in water.",
+     "options": [
+      "rice",
+      "cheese",
+      "bread"
+     ],
+     "answer": 0,
+     "vocab": "w04-rice"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I want a ___ of oranges, please: five or six oranges together.",
+     "accept": [
+      "bag"
+     ],
+     "vocab": "w04-bag"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Carrots, onions and tomatoes\" are…",
+     "options": [
+      "vegetables",
+      "fruit salad",
+      "drinks"
+     ],
+     "answer": 0,
+     "vocab": "w04-vegetable"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "I need some bread.",
+      "I need a bread.",
+      "I need two breads."
+     ],
+     "answer": 0,
+     "vocab": "w04-bread"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "I make breakfast with two ___ and some cheese. They come from chickens!",
+     "accept": [
+      "eggs"
+     ],
+     "vocab": "w04-egg"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Saturday at the market",
+   "lines": [
+    {
+     "speaker": "Seller",
+     "text": "Good morning! What can I get you?",
+     "es": "¡Buenos días! ¿Qué le doy?"
+    },
+    {
+     "speaker": "Omar",
+     "text": "Hi. I need some tomatoes, please. Six.",
+     "es": "Hola. Quiero unos tomates, por favor. Seis."
+    },
+    {
+     "speaker": "Seller",
+     "text": "Here you are. Anything else?",
+     "es": "Aquí tiene. ¿Algo más?"
+    },
+    {
+     "speaker": "Omar",
+     "text": "Yes. A piece of that cheese and a dozen eggs.",
+     "es": "Sí. Un trozo de ese queso y una docena de huevos."
+    },
+    {
+     "speaker": "Seller",
+     "text": "This cheese? It's from my farm. It's very good.",
+     "es": "¿Este queso? Es de mi granja. Es muy bueno."
+    },
+    {
+     "speaker": "Omar",
+     "text": "Great. Do you have any bread?",
+     "es": "Genial. ¿Tiene pan?"
+    },
+    {
+     "speaker": "Seller",
+     "text": "No, sorry. The bakery is next to the bank.",
+     "es": "No, lo siento. La panadería está al lado del banco."
+    },
+    {
+     "speaker": "Omar",
+     "text": "OK, thank you. That's all.",
+     "es": "Bien, gracias. Eso es todo."
+    },
+    {
+     "speaker": "Seller",
+     "text": "Sir! Your eggs!",
+     "es": "¡Señor! ¡Sus huevos!"
+    }
+   ],
+   "intro": {
+    "en": "Omar buys food for a dinner. What does he forget?",
+    "es": "Omar compra comida para una cena. ¿Qué se le olvida?"
+   },
+   "shadow": [
+    0,
+    3,
+    5
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What does Omar buy?",
+     "options": [
+      "Tomatoes, cheese and eggs",
+      "Tomatoes, bread and eggs",
+      "Cheese, bread and rice"
+     ],
+     "answer": 0,
+     "quote": [
+      "Hi. I need some tomatoes, please. Six.",
+      "Yes. A piece of that cheese and a dozen eggs."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Where can he buy bread?",
+     "options": [
+      "Next to the bank",
+      "At the market",
+      "On the farm"
+     ],
+     "answer": 0,
+     "quote": [
+      "No, sorry. The bakery is next to the bank."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does Omar forget?",
+     "options": [
+      "His eggs",
+      "His money",
+      "His cheese"
+     ],
+     "answer": 0,
+     "quote": [
+      "Sir! Your eggs!"
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "\"Anything else?\" means…",
+     "options": [
+      "Do you want more things?",
+      "Is it for another person?",
+      "Where are you from?"
+     ],
+     "answer": 0,
+     "quote": [
+      "Here you are. Anything else?"
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "A dozen eggs, please.",
+     "accept": [
+      "A dozen eggs, please."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "A, some and any",
+   "explanation": {
+    "en": "Some nouns you can count: an apple, two apples. Others you can't: rice, bread, water, cheese, money. Use a / an with one thing. Use some in positive sentences with plurals and things you can't count: some eggs, some rice. Use any with not and in most questions: I don't have any milk. Do you have any milk?",
+    "es": "Algunos sustantivos se cuentan: an apple, two apples. Otros no: rice, bread, water, cheese, money. Usa a / an con una cosa. Usa some en frases afirmativas con plurales y con lo que no se cuenta: some eggs, some rice. Usa any con not y en la mayoría de las preguntas: I don't have any milk. Do you have any milk?"
+   },
+   "table": {
+    "head": [
+     "You can count it",
+     "You can't count it"
+    ],
+    "rows": [
+     [
+      "an egg",
+      "some rice"
+     ],
+     [
+      "some eggs",
+      "some cheese"
+     ],
+     [
+      "How many eggs?",
+      "How much rice?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "There is some soup, but there isn't any bread.",
+     "es": "Hay sopa, pero no hay pan."
+    },
+    {
+     "en": "How many apples do you want?",
+     "es": "¿Cuántas manzanas quiere?"
+    }
+   ],
+   "watchOut": {
+    "en": "To offer something, use some in the question: \"Do you want some coffee?\"",
+    "es": "Para ofrecer, usa some en la pregunta: «Do you want some coffee?»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "We don't have ___ eggs.",
+     "accept": [
+      "any"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "some",
+        "no"
+       ],
+       "feedback": {
+        "en": "With don't: any.",
+        "es": "Con don't: any."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "not + any.",
+      "es": "not + any."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"How ___ rice do you need?\"",
+     "options": [
+      "much",
+      "many",
+      "some"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "You can't count rice: how much.",
+      "es": "El arroz no se cuenta: how much."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"How ___ tomatoes do you need?\"",
+     "options": [
+      "many",
+      "much",
+      "any"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "You can count tomatoes: how many.",
+      "es": "Los tomates se cuentan: how many."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "I want ___ cheese and some bread.",
+     "accept": [
+      "some"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "a",
+        "one"
+       ],
+       "feedback": {
+        "en": "Cheese in general: some cheese.",
+        "es": "Cheese en general: some cheese."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "some + uncountable.",
+      "es": "some + incontable."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "You offer coffee to a friend. The natural question:",
+     "options": [
+      "Do you want some coffee?",
+      "Do you want many coffee?",
+      "Do you want a coffees?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "An offer takes some.",
+      "es": "Un ofrecimiento lleva some."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "My shopping list",
+   "repeat": [
+    {
+     "text": "I need some chicken and a bag of rice.",
+     "es": "Necesito pollo y una bolsa de arroz."
+    },
+    {
+     "text": "Do you have any fresh fish?",
+     "es": "¿Tiene pescado fresco?"
+    },
+    {
+     "text": "That's all, thank you.",
+     "es": "Eso es todo, gracias."
+    }
+   ],
+   "challenge": {
+    "prompt": "You are at a market and four friends come for dinner tonight. Greet the seller, ask for four things with quantities, ask if they have one more thing, and finish.",
+    "promptEs": "Estás en un mercado y cuatro amigos vienen a cenar esta noche. Saluda, pide cuatro cosas con cantidades, pregunta si tienen una cosa más y termina.",
+    "seconds": [
+     35,
+     60
+    ],
+    "think": "Open your fridge in your head. What is there? What isn't there?",
+    "prepare": [
+     "hello",
+     "six…",
+     "a bag of…",
+     "a piece of…",
+     "Do you have any…?",
+     "That's all"
+    ],
+    "model": "Good morning! I need some vegetables, please. Six tomatoes, two onions and a bag of potatoes. I want a piece of cheese too. That one, the yellow one. How much is it? OK. Do you have any fresh fish? No? Then a chicken, please, a small one. And some lemons. Three. That's all, thank you. Have a nice day!",
+    "followUps": [
+     "How many eggs do you eat in a week?",
+     "What food do you always have at home?",
+     "What vegetable don't you like?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used some, any and a correctly.",
+      "es": "Usé bien some, any y a."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I said quantities.",
+      "es": "Dije cantidades."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"¿Cuántos huevos?\" How ___ eggs?",
+     "accept": [
+      "many"
+     ],
+     "vocab": "w04-egg"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"No hay pan.\" There isn't ___ bread.",
+     "accept": [
+      "any"
+     ],
+     "vocab": "w04-bread"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Cocina\" (room) =",
+     "options": [
+      "kitchen",
+      "chicken",
+      "cheese"
+     ],
+     "answer": 0,
+     "vocab": "w04-chicken"
+    },
+    {
+     "id": "q4",
+     "type": "dictation",
+     "audio": "I need a bag of apples.",
+     "accept": [
+      "I need a bag of apples."
+     ],
+     "vocab": "w04-apple"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,522 @@
+{
+ "id": "w14-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Preparing a short presentation",
+ "level": "B1",
+ "week": 14,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can plan a three-minute talk around one message and an order that helps the listener.",
+   "es": "Puedo planificar una charla de tres minutos en torno a un mensaje y un orden que ayude a quien escucha."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w14-audience",
+  "w14-main-point",
+  "w14-outline",
+  "w14-slide",
+  "w14-evidence",
+  "w14-figure",
+  "w14-leave-out",
+  "w14-get-to-the-point"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "If you can't say your message in one sentence, the talk isn't ready. Write that sentence first and throw away what doesn't help it.",
+  "es": "Si no puedes decir tu mensaje en una frase, la charla no está lista. Escribe esa frase primero y descarta lo que no la apoye."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Planning a talk",
+   "items": [
+    "w14-audience",
+    "w14-main-point",
+    "w14-outline",
+    "w14-slide",
+    "w14-evidence",
+    "w14-figure",
+    "w14-leave-out",
+    "w14-get-to-the-point"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "You have five minutes and ten ideas. What should you do?",
+     "options": [
+      "Leave out most of them.",
+      "Speak twice as fast.",
+      "Put them all on one slide."
+     ],
+     "answer": 0,
+     "vocab": "w14-leave-out"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "Sleep helps memory. There's a lot of ___ for that.",
+     "accept": [
+      "evidence",
+      "proof"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "evidences"
+       ],
+       "feedback": {
+        "en": "Evidence is uncountable: a lot of evidence.",
+        "es": "Evidence es incontable: a lot of evidence."
+       }
+      }
+     ],
+     "vocab": "w14-evidence"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"He talked for ten minutes about the weather before he ___.\"",
+     "options": [
+      "got to the point",
+      "left out the point",
+      "made a figure"
+     ],
+     "answer": 0,
+     "vocab": "w14-get-to-the-point"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "The ___ are clear: sales went from 200 to 900.",
+     "accept": [
+      "figures",
+      "numbers"
+     ],
+     "vocab": "w14-figure"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "Your ___ are ten-year-old children. Choose simple words.",
+     "options": [
+      "audience",
+      "assistants",
+      "public"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Audience = the people who listen to you.",
+      "es": "Audience = las personas que te escuchan."
+     },
+     "vocab": "w14-audience"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "From mess to message",
+   "lines": [
+    {
+     "speaker": "Luke",
+     "text": "Right, show me what you've got.",
+     "es": "A ver, enséñame lo que tienes.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Kemi",
+     "text": "OK. History of bees, parts of the body, how honey is made, why they're dying, types of flowers, my uncle's hives…",
+     "es": "Bien. Historia de las abejas, partes del cuerpo, cómo se hace la miel, por qué mueren, tipos de flores, las colmenas de mi tío…",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Luke",
+     "text": "Stop! How long have you got?",
+     "es": "¡Para! ¿Cuánto tiempo tienes?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Kemi",
+     "text": "Three minutes.",
+     "es": "Tres minutos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Luke",
+     "text": "So what's the one thing you want people to remember?",
+     "es": "Entonces, ¿qué única cosa quieres que recuerden?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Kemi",
+     "text": "That they can help. Even on a balcony.",
+     "es": "Que pueden ayudar. Incluso en un balcón.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Luke",
+     "text": "That's it! That's your talk. What do they need to know before that?",
+     "es": "¡Eso es! Esa es tu charla. ¿Qué necesitan saber antes?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Kemi",
+     "text": "Well, that bees are in trouble. And what a balcony can do.",
+     "es": "Pues que las abejas tienen problemas. Y lo que puede hacer un balcón.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Luke",
+     "text": "Problem, solution, first step. And your uncle?",
+     "es": "Problema, solución, primer paso. ¿Y tu tío?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Kemi",
+     "text": "Maybe I could start with him. He's been stung four hundred times, and he still says good morning to them.",
+     "es": "Quizá podría empezar por él. Le han picado cuatrocientas veces y todavía les da los buenos días.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Kemi has to give a talk about bees. A friend helps her to find the message. What does she throw away?",
+    "es": "Kemi tiene que dar una charla sobre abejas. Un amigo la ayuda a encontrar el mensaje. ¿Qué descarta?"
+   },
+   "shadow": [
+    4,
+    6,
+    9
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "How does Luke help?",
+     "options": [
+      "He asks her questions.",
+      "He writes the talk for her.",
+      "He teaches her about bees."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "He never tells her the answer.",
+      "es": "Nunca le da la respuesta."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Which topic will she probably leave out?",
+     "options": [
+      "Parts of the bee's body",
+      "Why bees are in trouble",
+      "What people can do"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It doesn't help her message.",
+      "es": "No ayuda a su mensaje."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why is the uncle a good opening?",
+     "options": [
+      "His story is surprising.",
+      "He knows all the figures.",
+      "He has a nice balcony."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A person interests us more than a list.",
+      "es": "Una persona interesa más que una lista."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What structure does Luke suggest?",
+     "options": [
+      "Problem, solution, first step",
+      "Past, present, future",
+      "Three jokes and an ending"
+     ],
+     "answer": 0,
+     "quote": [
+      "Problem, solution, first step. And your uncle?"
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "What's the one thing you want people to remember?",
+     "accept": [
+      "What's the one thing you want people to remember?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Signposting: telling people where they are",
+   "explanation": {
+    "en": "Listeners can't turn back the page, so tell them where you are. Use going to for the plan (I'm going to talk about…), let's or I'd like to for the next step (Let's look at…), and a short summary before you move on (So, that's the problem). After look at, talk about and move on to, use a noun or -ing.",
+    "es": "Quien escucha no puede volver atrás en la página, así que dile dónde estás. Usa going to para el plan (I'm going to talk about…), let's o I'd like to para el paso siguiente (Let's look at…) y un resumen corto antes de avanzar (So, that's the problem). Tras look at, talk about y move on to va un sustantivo o -ing."
+   },
+   "table": {
+    "head": [
+     "Moment",
+     "Useful language"
+    ],
+    "rows": [
+     [
+      "start",
+      "Today I'm going to talk about…"
+     ],
+     [
+      "change",
+      "Let's move on to… / Now let's look at…"
+     ],
+     [
+      "example",
+      "Let me give you an example."
+     ],
+     [
+      "end",
+      "To sum up, … / The one thing I'd like you to remember is…"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "First, I'm going to tell you a story.",
+     "es": "Primero voy a contarles una historia."
+    },
+    {
+     "en": "So that's the problem. Now let's look at the solution.",
+     "es": "Ese es el problema. Ahora veamos la solución."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Discuss\" has no about: I'm going to discuss the results, but talk about the results.",
+    "es": "«Discuss» va sin about: I'm going to discuss the results, pero talk about the results."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "Let's move ___ to the second part.",
+     "accept": [
+      "on"
+     ],
+     "explanation": {
+      "en": "Move on to = go to the next topic.",
+      "es": "Move on to = pasar al siguiente tema."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Which one is correct?",
+     "options": [
+      "I'm going to discuss the results.",
+      "I'm going to discuss about the results.",
+      "I'm going to discuss on the results."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Discuss + object, no preposition.",
+      "es": "Discuss + objeto, sin preposición."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "To ___ up, bees need us, and we need bees.",
+     "accept": [
+      "sum"
+     ],
+     "explanation": {
+      "en": "To sum up = in short, at the end.",
+      "es": "To sum up = en resumen."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "You have finished the first part. What do you say?",
+     "options": [
+      "So that's the problem. Now, what can we do?",
+      "And then, and also, and another thing.",
+      "I have nothing else, next slide."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "You close one part and open the next with a question.",
+      "es": "Cierras una parte y abres la siguiente con una pregunta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "One sentence, three steps",
+   "repeat": [
+    {
+     "text": "Today I'm going to talk about bees.",
+     "es": "Hoy voy a hablar de abejas."
+    },
+    {
+     "text": "The one thing I'd like you to remember is this.",
+     "es": "Lo único que me gustaría que recordaran es esto."
+    },
+    {
+     "text": "So that's the problem. Now let's look at the solution.",
+     "es": "Ese es el problema. Ahora veamos la solución."
+    }
+   ],
+   "challenge": {
+    "prompt": "Choose a topic you know well. Explain your plan to a friend: who the audience is, your message in one sentence, how you'll open, your two main points, what you're leaving out and how you'll finish.",
+    "promptEs": "Elige un tema que conozcas bien. Explica tu plan a un amigo: quién es el público, tu mensaje en una frase, cómo empezarás, tus dos ideas principales, qué dejas fuera y cómo terminarás.",
+    "seconds": [
+     60,
+     90
+    ],
+    "think": "Say your message in English in under ten words. Then try it in five.",
+    "prepare": [
+     "audience",
+     "message",
+     "opening",
+     "two points",
+     "left out",
+     "ending"
+    ],
+    "model": "My talk's for people at work, so about fifteen tired colleagues after lunch. My message is: walk to one meeting a day. That's it. I'm going to open with a question: when did you last have a good idea sitting down? Then I've got two points. First, we sit for almost nine hours a day, and I'll show one figure, not ten. Second, two of us tried walking meetings for a month, and I'll tell them what happened, including the day it snowed. I'm leaving out all the medical details, because I'm not a doctor and they'd fall asleep. And I'll finish by opening the door and asking who's coming with me.",
+    "followUps": [
+     "What will your audience disagree with?",
+     "What if you only had one minute?",
+     "Why did you choose that opening?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I said my message in one sentence.",
+      "es": "Dije mi mensaje en una frase."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I explained what I'm leaving out and why.",
+      "es": "Expliqué qué dejo fuera y por qué."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Vamos al grano.\" Let's get to the ___.",
+     "accept": [
+      "point"
+     ],
+     "vocab": "w14-get-to-the-point"
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"Pasemos a la segunda parte.\"",
+     "options": [
+      "Let's move on to the second part.",
+      "Let's pass to the second part.",
+      "Let's move at the second part."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Move on to = go to the next topic.",
+      "es": "Move on to = pasar al tema siguiente."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "I'll leave ___ the details because we're short of time.",
+     "accept": [
+      "out"
+     ],
+     "vocab": "w14-leave-out"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "An outline is…",
+     "options": [
+      "a short plan.",
+      "the full text.",
+      "the last slide."
+     ],
+     "answer": 0,
+     "vocab": "w14-outline"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "The",
+      "one",
+      "thing",
+      "I",
+      "want",
+      "you",
+      "to",
+      "remember",
+      "is",
+      "this."
+     ],
+     "accept": [
+      "The one thing I want you to remember is this."
+     ]
+    }
+   ]
+  }
+ ]
+}

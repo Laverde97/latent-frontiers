@@ -1,0 +1,468 @@
+{
+ "id": "w18-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Advanced conditionals",
+ "level": "B2",
+ "week": 18,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can speculate about the past and its present consequences with third and mixed conditionals.",
+   "es": "Puedo especular sobre el pasado y sus consecuencias presentes con el tercer condicional y los mixtos."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w18-by-chance",
+  "w18-narrowly",
+  "w18-turn-down",
+  "w18-regret",
+  "w18-consequence",
+  "w18-as-it-is"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Choose one accident in your life, good or bad, and follow it: if that hadn't happened, where would I be now?",
+  "es": "Elige un accidente de tu vida, bueno o malo, y síguelo: si eso no hubiera pasado, ¿dónde estaría ahora?"
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "reading",
+   "title": "The wrong envelope",
+   "text": "In 1994 a tired clerk at a language school in Bristol put two letters into two envelopes and got them the wrong way round. A letter for a man in Porto, telling him that he had been accepted, went to a woman in Kraków. The one for her, politely refusing her application, went to Porto.\n\nDanuta, who had no idea that she'd been rejected, packed a bag and arrived in September. The clerk, by now more awake, found her name on no list at all. \"If I'd been less embarrassed,\" he said many years later, \"I would have sent her home.\" Instead he found her a chair. The man in Porto, believing that nobody wanted him, joined his cousin's restaurant. If he had received the right letter, one of the best fish soups on the Portuguese coast would never have been invented, or so his customers say.\n\nDanuta stayed for a year, then for three. She married a man she had met in the queue for the photocopier. Their daughter, who found the letters in the attic last winter, is fond of doing the arithmetic. If the clerk had slept better, she wouldn't exist. If the photocopier hadn't been so slow, she wouldn't exist either. \"It makes me very patient with bad machines,\" she says.\n\nShe wrote to Porto, of course. The man remembered the letter perfectly. Was he angry? He thought about it for a week and then answered on the back of a menu. \"If they had accepted me, I would be a retired English teacher with a bad back. As it is, I am a cook with a bad back. Come and eat.\"",
+   "glossary": {
+    "envelope": "sobre",
+    "attic": "desván",
+    "clerk": "administrativo",
+    "reject": "rechazar",
+    "retired": "jubilado"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What exactly did the clerk do wrong?",
+     "options": [
+      "He exchanged two letters.",
+      "He forgot to send a letter.",
+      "He accepted too many students."
+     ],
+     "answer": 0,
+     "quote": [
+      "In 1994 a tired clerk at a language school in Bristol put two letters into two envelopes and got them the wrong way round. A letter for a man in Porto, telling him that he had been accepted, went to a woman in Kraków. The one for her, politely refusing her application, went to Porto."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why didn't the clerk send Danuta home?",
+     "options": [
+      "He was ashamed of his mistake.",
+      "He had fallen in love with her.",
+      "There was an empty place on the list."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"If I'd been less embarrassed, I would have sent her home.\"",
+      "es": "«If I'd been less embarrassed, I would have sent her home»."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What does the daughter mean by \"doing the arithmetic\"?",
+     "options": [
+      "Following the lucky accidents",
+      "Calculating the course fees",
+      "Counting the letters in the attic"
+     ],
+     "answer": 0,
+     "quote": [
+      "Danuta stayed for a year, then for three. She married a man she had met in the queue for the photocopier. Their daughter, who found the letters in the attic last winter, is fond of doing the arithmetic. If the clerk had slept better, she wouldn't exist. If the photocopier hadn't been so slow, she wouldn't exist either. \"It makes me very patient with bad machines,\" she says."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What is the cook's attitude to the mistake?",
+     "options": [
+      "He accepts it with humour.",
+      "He still wants an apology.",
+      "He regrets becoming a cook."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Either way he'd have a bad back, and he invites her to eat.",
+      "es": "En ambos casos tendría la espalda mal, y la invita a comer."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "Third and mixed conditionals",
+   "explanation": {
+    "en": "Third conditional: if + past perfect, would have + participle. Both parts are past and unreal: If he had slept, he wouldn't have made the mistake. Mixed: past cause, present result: if + past perfect, would + base form: If they had accepted me, I would be a teacher (now). The other direction: permanent cause, past result: If I weren't so shy, I would have spoken. Could and might can replace would.",
+    "es": "Tercer condicional: if + past perfect, would have + participio. Ambas partes son pasadas e irreales: If he had slept, he wouldn't have made the mistake. Mixto: causa pasada, resultado presente: if + past perfect, would + forma base: If they had accepted me, I would be a teacher (ahora). Al revés: causa permanente, resultado pasado: If I weren't so shy, I would have spoken. Could y might pueden sustituir a would."
+   },
+   "table": {
+    "head": [
+     "Cause",
+     "Result",
+     "Example"
+    ],
+    "rows": [
+     [
+      "past",
+      "past",
+      "If I'd seen it, I'd have stopped."
+     ],
+     [
+      "past",
+      "now",
+      "If I'd stayed, I'd be rich today."
+     ],
+     [
+      "always true",
+      "past",
+      "If I were taller, they'd have chosen me."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "If you had told me, I could have helped.",
+     "es": "Si me lo hubieras dicho, habría podido ayudar."
+    },
+    {
+     "en": "If she hadn't moved to Bristol, I wouldn't be here.",
+     "es": "Si no se hubiera mudado a Bristol, yo no estaría aquí."
+    }
+   ],
+   "watchOut": {
+    "en": "'d can be had or would. If I'd known (had), I'd have come (would). Look at the next word: participle after had; have after would.",
+    "es": "'d puede ser had o would. If I'd known (had), I'd have come (would). Mira lo que sigue: participio tras had; have tras would."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "If I ___ (take) the earlier train, I would have arrived on time.",
+     "accept": [
+      "had taken",
+      "'d taken"
+     ],
+     "explanation": {
+      "en": "If + past perfect.",
+      "es": "If + past perfect."
+     },
+     "nearMiss": [
+      {
+       "answers": [
+        "would have taken"
+       ],
+       "feedback": {
+        "en": "Would isn't used next to if here.",
+        "es": "Aquí would no va junto a if."
+       }
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "If he had studied medicine, he ___ (be) a doctor now.",
+     "accept": [
+      "would be",
+      "'d be",
+      "might be",
+      "could be"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "would have been"
+       ],
+       "feedback": {
+        "en": "Now = present result: would be.",
+        "es": "Now = resultado presente: would be."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Past cause, present result.",
+      "es": "Causa pasada, resultado presente."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"If I weren't afraid of heights, I ___ to the top with you.\" (yesterday)",
+     "options": [
+      "would have climbed",
+      "would be climbing",
+      "had climbed"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Permanent cause, past result.",
+      "es": "Causa permanente, resultado pasado."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "In \"If I'd known, I'd have come\", the two 'd are…",
+     "options": [
+      "had, would",
+      "would, had",
+      "had, had"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Known is a participle (had); have follows would.",
+      "es": "Known es participio (had); have va tras would."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"If she'd called, I'd have answered.\" What really happened?",
+     "options": [
+      "She didn't call.",
+      "She called, but I didn't answer.",
+      "I answered the phone."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Both parts are unreal.",
+      "es": "Ambas partes son irreales."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "vocab",
+   "title": "Chance and choice",
+   "items": [
+    "w18-by-chance",
+    "w18-narrowly",
+    "w18-turn-down",
+    "w18-regret",
+    "w18-consequence",
+    "w18-as-it-is"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"I ___ telling her. She was so upset.\"",
+     "options": [
+      "regret",
+      "turned down",
+      "narrowly"
+     ],
+     "answer": 0,
+     "vocab": "w18-regret"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I wasn't looking for a flat. I found this one by ___.",
+     "accept": [
+      "chance",
+      "accident"
+     ],
+     "vocab": "w18-by-chance"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "If we'd saved more, we'd buy it. \"___, we can't.\"",
+     "options": [
+      "As it is",
+      "By chance",
+      "As if"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "As it is returns to reality.",
+      "es": "As it is vuelve a la realidad."
+     },
+     "vocab": "w18-as-it-is"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "They offered him the job, but he turned it ___.",
+     "accept": [
+      "down"
+     ],
+     "vocab": "w18-turn-down"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "The accident that made you",
+   "repeat": [
+    {
+     "text": "If I'd known, I'd have stayed.",
+     "es": "De haberlo sabido, me habría quedado."
+    },
+    {
+     "text": "If she hadn't been late, we'd never have met.",
+     "es": "Si no se hubiera retrasado, nunca nos habríamos conocido."
+    },
+    {
+     "text": "As it is, I've got no regrets.",
+     "es": "Tal como están las cosas, no me arrepiento."
+    }
+   ],
+   "challenge": {
+    "prompt": "Tell the story of a small chance or decision that changed your life or somebody else's. Explain what happened, then follow the chain: what would have happened otherwise, and what would be different today. End with whether you would change it.",
+    "promptEs": "Cuenta un azar o una decisión pequeña que cambió tu vida o la de otra persona. Explica qué pasó y sigue la cadena: qué habría pasado de otro modo y qué sería distinto hoy. Acaba con si lo cambiarías.",
+    "seconds": [
+     80,
+     120
+    ],
+    "think": "Say three times in your head, faster each time: \"If that hadn't happened, I wouldn't be here.\"",
+    "prepare": [
+     "what happened",
+     "if it hadn't…, … would have",
+     "today I would be…",
+     "regret or not"
+    ],
+    "model": "I became a nurse because of a broken umbrella. I was nineteen, I was on my way to an interview at a bank, and it was pouring. My umbrella turned inside out, so I ran into the nearest door, which happened to be a hospital. There was an old man in the entrance who thought that I worked there. He asked me to hold his hand while they looked for his daughter, and I did. For two hours. If it hadn't rained, I'd have got to the bank on time, and knowing me, I'd have got the job. I'd probably be the manager of something by now, with a very good umbrella. As it is, I work nights and I'm always tired. But if I'd gone to that interview, I'd never have found out that I can sit still with people when things are bad. Do I regret it? Only at four in the morning, and never for long.",
+    "followUps": [
+     "Which decision are you glad you got wrong?",
+     "Is there anything you would really change?",
+     "If you hadn't started learning English, what would be different?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used at least one third and one mixed conditional.",
+      "es": "Usé al menos un tercer condicional y uno mixto."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I kept would out of the if-part.",
+      "es": "No puse would en la parte con if."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "If I had known, I would ___ called you.",
+     "accept": [
+      "have",
+      "'ve"
+     ],
+     "explanation": {
+      "en": "Would have + participle.",
+      "es": "Would have + participio."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "If you'd slept, you ___ be so tired now.",
+     "accept": [
+      "wouldn't",
+      "would not"
+     ],
+     "explanation": {
+      "en": "Past cause, present result.",
+      "es": "Causa pasada, resultado presente."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"We met by chance\" means that…",
+     "options": [
+      "we hadn't planned it.",
+      "we took a risk.",
+      "we had luck with money."
+     ],
+     "answer": 0,
+     "vocab": "w18-by-chance"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "Unreal past cause, present result:",
+     "options": [
+      "If I'd stayed, I'd be rich.",
+      "If I stayed, I'd be rich.",
+      "If I'd stayed, I'd have been rich."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "If + past perfect, would + base form.",
+      "es": "If + past perfect, would + forma base."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "If",
+      "you",
+      "had",
+      "told",
+      "me",
+      "I",
+      "could",
+      "have",
+      "helped."
+     ],
+     "accept": [
+      "If you had told me I could have helped."
+     ]
+    }
+   ]
+  }
+ ]
+}

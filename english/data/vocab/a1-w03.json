@@ -1,0 +1,582 @@
+{
+ "set": "w03",
+ "level": "A1",
+ "ipaConvention": "General American, broad transcription",
+ "review": {
+  "status": "pending-human-review",
+  "method": "AI-assisted draft; automated schema validation"
+ },
+ "items": [
+  {
+   "id": "w03-parents",
+   "word": "parents",
+   "ipa": "/ˈpɛrənts/",
+   "pos": "noun",
+   "es": "padres (madre y padre)",
+   "example": "My parents live in Quito.",
+   "collocations": [],
+   "trap": {
+    "en": "Parents = mother and father. Cousins and uncles are relatives, not \"parents\".",
+    "es": "Parents = madre y padre. Los primos y tíos son relatives, no «parents»."
+   }
+  },
+  {
+   "id": "w03-mother",
+   "word": "mother",
+   "ipa": "/ˈmʌðər/",
+   "pos": "noun",
+   "es": "madre",
+   "example": "My mother is a teacher.",
+   "collocations": [],
+   "trap": {
+    "en": "In conversation: mom.",
+    "es": "En conversación: mom."
+   },
+   "accept": [
+    "mom"
+   ]
+  },
+  {
+   "id": "w03-father",
+   "word": "father",
+   "ipa": "/ˈfɑːðər/",
+   "pos": "noun",
+   "es": "padre",
+   "example": "My father works at night.",
+   "collocations": [],
+   "trap": {
+    "en": "In conversation: dad. One father, two parents.",
+    "es": "En conversación: dad. One father = un padre; parents = padre y madre."
+   },
+   "accept": [
+    "dad"
+   ]
+  },
+  {
+   "id": "w03-brother",
+   "word": "brother",
+   "ipa": "/ˈbrʌðər/",
+   "pos": "noun",
+   "es": "hermano",
+   "example": "I have one brother.",
+   "collocations": [
+    "older brother",
+    "younger brother"
+   ],
+   "trap": {
+    "en": "\"Hermanos\" (boys and girls) = brothers and sisters.",
+    "es": "«Hermanos» (chicos y chicas) = brothers and sisters."
+   }
+  },
+  {
+   "id": "w03-sister",
+   "word": "sister",
+   "ipa": "/ˈsɪstər/",
+   "pos": "noun",
+   "es": "hermana",
+   "example": "My sister is a nurse.",
+   "collocations": []
+  },
+  {
+   "id": "w03-son",
+   "word": "son",
+   "ipa": "/sʌn/",
+   "pos": "noun",
+   "es": "hijo",
+   "example": "Their son is five years old.",
+   "collocations": [],
+   "trap": {
+    "en": "Son and sun sound the same.",
+    "es": "Son y sun suenan igual."
+   }
+  },
+  {
+   "id": "w03-daughter",
+   "word": "daughter",
+   "ipa": "/ˈdɔːtər/",
+   "pos": "noun",
+   "es": "hija",
+   "example": "Her daughter is in college.",
+   "collocations": [],
+   "trap": {
+    "en": "The gh is silent.",
+    "es": "La gh no suena."
+   }
+  },
+  {
+   "id": "w03-children",
+   "word": "children",
+   "ipa": "/ˈtʃɪldrən/",
+   "pos": "noun",
+   "es": "hijos; niños",
+   "example": "They have three children.",
+   "collocations": [
+    "two children"
+   ],
+   "trap": {
+    "en": "One child, two children. In conversation: kids.",
+    "es": "One child, two children. En conversación: kids."
+   },
+   "accept": [
+    "kids"
+   ]
+  },
+  {
+   "id": "w03-husband",
+   "word": "husband",
+   "ipa": "/ˈhʌzbənd/",
+   "pos": "noun",
+   "es": "esposo, marido",
+   "example": "Her husband cooks every day.",
+   "collocations": []
+  },
+  {
+   "id": "w03-wife",
+   "word": "wife",
+   "ipa": "/waɪf/",
+   "pos": "noun",
+   "es": "esposa",
+   "example": "His wife is from Texas.",
+   "collocations": [],
+   "trap": {
+    "en": "Plural: wives.",
+    "es": "Plural: wives."
+   }
+  },
+  {
+   "id": "w03-grandmother",
+   "word": "grandmother",
+   "ipa": "/ˈɡrænˌmʌðər/",
+   "pos": "noun",
+   "es": "abuela",
+   "example": "My grandmother is 80.",
+   "collocations": [
+    "grandfather",
+    "grandparents"
+   ],
+   "trap": {
+    "en": "In conversation: grandma and grandpa.",
+    "es": "En conversación: grandma y grandpa."
+   },
+   "accept": [
+    "grandma"
+   ]
+  },
+  {
+   "id": "w03-aunt",
+   "word": "aunt",
+   "ipa": "/ænt/",
+   "pos": "noun",
+   "es": "tía",
+   "example": "My aunt has a small shop.",
+   "collocations": [],
+   "trap": {
+    "en": "Many Americans say it like \"ant\" (hormiga).",
+    "es": "Muchos estadounidenses lo dicen como «ant» (hormiga)."
+   }
+  },
+  {
+   "id": "w03-uncle",
+   "word": "uncle",
+   "ipa": "/ˈʌŋkəl/",
+   "pos": "noun",
+   "es": "tío",
+   "example": "Her uncle is very funny.",
+   "collocations": []
+  },
+  {
+   "id": "w03-cousin",
+   "word": "cousin",
+   "ipa": "/ˈkʌzən/",
+   "pos": "noun",
+   "es": "primo, prima",
+   "example": "My cousin lives in Lima.",
+   "collocations": [],
+   "trap": {
+    "en": "The same word for a man and a woman.",
+    "es": "La misma palabra para hombre y mujer."
+   }
+  },
+  {
+   "id": "w03-job",
+   "word": "job",
+   "ipa": "/dʒɑːb/",
+   "pos": "noun",
+   "es": "trabajo, empleo",
+   "example": "I like my job.",
+   "collocations": [
+    "a new job",
+    "a part-time job"
+   ],
+   "trap": {
+    "en": "Job is countable: \"a job\". Work has no \"a\": \"I have work\".",
+    "es": "Job es contable: «a job». Work va sin «a»: «I have work»."
+   }
+  },
+  {
+   "id": "w03-nurse",
+   "word": "nurse",
+   "ipa": "/nɜːrs/",
+   "pos": "noun",
+   "es": "enfermero, enfermera",
+   "example": "The nurse works at night.",
+   "collocations": []
+  },
+  {
+   "id": "w03-engineer",
+   "word": "engineer",
+   "ipa": "/ˌɛndʒəˈnɪr/",
+   "pos": "noun",
+   "es": "ingeniero, ingeniera",
+   "example": "She is an engineer.",
+   "collocations": [],
+   "trap": {
+    "en": "Say an, because it starts with a vowel sound.",
+    "es": "Se dice an, porque empieza con sonido vocálico."
+   }
+  },
+  {
+   "id": "w03-waiter",
+   "word": "waiter",
+   "ipa": "/ˈweɪtər/",
+   "pos": "noun",
+   "es": "mesero, camarero",
+   "example": "The waiter is very fast.",
+   "collocations": [],
+   "trap": {
+    "en": "For a woman you can hear waitress. Server is for everybody.",
+    "es": "Para una mujer se oye waitress. Server vale para todos."
+   },
+   "accept": [
+    "server",
+    "waitress"
+   ]
+  },
+  {
+   "id": "w03-farmer",
+   "word": "farmer",
+   "ipa": "/ˈfɑːrmər/",
+   "pos": "noun",
+   "es": "agricultor, granjero",
+   "example": "My uncle is a farmer.",
+   "collocations": []
+  },
+  {
+   "id": "w03-hospital",
+   "word": "hospital",
+   "ipa": "/ˈhɑːspɪtəl/",
+   "pos": "noun",
+   "es": "hospital",
+   "example": "He works in a hospital.",
+   "collocations": [],
+   "trap": {
+    "en": "The h sounds. The stress is on HOS.",
+    "es": "La h suena. El acento va en HOS."
+   }
+  },
+  {
+   "id": "w03-office",
+   "word": "office",
+   "ipa": "/ˈɔːfɪs/",
+   "pos": "noun",
+   "es": "oficina",
+   "example": "I work in an office.",
+   "collocations": [
+    "in an office"
+   ]
+  },
+  {
+   "id": "w03-factory",
+   "word": "factory",
+   "ipa": "/ˈfæktəri/",
+   "pos": "noun",
+   "es": "fábrica",
+   "example": "They work in a car factory.",
+   "collocations": [
+    "a car factory"
+   ]
+  },
+  {
+   "id": "w03-tall",
+   "word": "tall",
+   "ipa": "/tɔːl/",
+   "pos": "adjective",
+   "es": "alto",
+   "example": "My son is very tall.",
+   "collocations": [],
+   "trap": {
+    "en": "Tall for people and trees. High for mountains and prices.",
+    "es": "Tall para personas y árboles. High para montañas y precios."
+   }
+  },
+  {
+   "id": "w03-short",
+   "word": "short",
+   "ipa": "/ʃɔːrt/",
+   "pos": "adjective",
+   "es": "bajo; corto",
+   "example": "She is short and strong.",
+   "collocations": [
+    "short hair"
+   ]
+  },
+  {
+   "id": "w03-young",
+   "word": "young",
+   "ipa": "/jʌŋ/",
+   "pos": "adjective",
+   "es": "joven",
+   "example": "The teacher is young.",
+   "collocations": []
+  },
+  {
+   "id": "w03-friendly",
+   "word": "friendly",
+   "ipa": "/ˈfrɛndli/",
+   "pos": "adjective",
+   "es": "amable, simpático",
+   "example": "Our neighbors are friendly.",
+   "collocations": [],
+   "trap": {
+    "en": "It ends in -ly, but it is an adjective: \"a friendly dog\".",
+    "es": "Termina en -ly, pero es adjetivo: «a friendly dog»."
+   }
+  },
+  {
+   "id": "w03-shy",
+   "word": "shy",
+   "ipa": "/ʃaɪ/",
+   "pos": "adjective",
+   "es": "tímido",
+   "example": "He is shy with new people.",
+   "collocations": []
+  },
+  {
+   "id": "w03-funny",
+   "word": "funny",
+   "ipa": "/ˈfʌni/",
+   "pos": "adjective",
+   "es": "gracioso",
+   "example": "My uncle is very funny.",
+   "collocations": []
+  },
+  {
+   "id": "w03-hair",
+   "word": "hair",
+   "ipa": "/hɛr/",
+   "pos": "noun",
+   "es": "pelo, cabello",
+   "example": "She has long, black hair.",
+   "collocations": [
+    "curly hair",
+    "straight hair"
+   ],
+   "trap": {
+    "en": "No plural for hair: \"Her hair is black\", not \"Her hairs are\".",
+    "es": "Sin plural: «Her hair is black», no «Her hairs are»."
+   }
+  },
+  {
+   "id": "w03-glasses",
+   "word": "glasses",
+   "ipa": "/ˈɡlæsɪz/",
+   "pos": "noun",
+   "es": "lentes, gafas",
+   "example": "He wears glasses.",
+   "collocations": [
+    "wear glasses"
+   ],
+   "trap": {
+    "en": "Use wear for glasses, clothes and shoes.",
+    "es": "Usa wear con gafas, ropa y zapatos."
+   }
+  },
+  {
+   "id": "w03-street",
+   "word": "street",
+   "ipa": "/striːt/",
+   "pos": "noun",
+   "es": "calle",
+   "example": "Our street is quiet.",
+   "collocations": [
+    "on my street"
+   ],
+   "trap": {
+    "en": "No \"e\" before s: say street, not \"estreet\".",
+    "es": "Sin «e» delante: di street, no «estreet»."
+   }
+  },
+  {
+   "id": "w03-park",
+   "word": "park",
+   "ipa": "/pɑːrk/",
+   "pos": "noun",
+   "es": "parque",
+   "example": "There is a park near here.",
+   "collocations": [
+    "in the park"
+   ]
+  },
+  {
+   "id": "w03-bank",
+   "word": "bank",
+   "ipa": "/bæŋk/",
+   "pos": "noun",
+   "es": "banco (de dinero)",
+   "example": "The bank opens at nine.",
+   "collocations": [],
+   "trap": {
+    "en": "The bank is for money. The seat in a park is a bench.",
+    "es": "Bank es el del dinero. El asiento del parque es bench."
+   }
+  },
+  {
+   "id": "w03-library",
+   "word": "library",
+   "ipa": "/ˈlaɪˌbrɛri/",
+   "pos": "noun",
+   "es": "biblioteca",
+   "example": "The library is free.",
+   "collocations": [],
+   "trap": {
+    "en": "False friend: a librería is a bookstore.",
+    "es": "Falso amigo: librería es bookstore."
+   }
+  },
+  {
+   "id": "w03-museum",
+   "word": "museum",
+   "ipa": "/mjuːˈziːəm/",
+   "pos": "noun",
+   "es": "museo",
+   "example": "There are two museums.",
+   "collocations": [],
+   "trap": {
+    "en": "The stress is on ZI: mu-SE-um.",
+    "es": "El acento va en la segunda sílaba: mu-SE-um."
+   }
+  },
+  {
+   "id": "w03-bridge",
+   "word": "bridge",
+   "ipa": "/brɪdʒ/",
+   "pos": "noun",
+   "es": "puente",
+   "example": "There is an old bridge.",
+   "collocations": []
+  },
+  {
+   "id": "w03-quiet",
+   "word": "quiet",
+   "ipa": "/ˈkwaɪət/",
+   "pos": "adjective",
+   "es": "tranquilo, silencioso",
+   "example": "The park is quiet at night.",
+   "collocations": [
+    "a quiet street"
+   ]
+  },
+  {
+   "id": "w03-noisy",
+   "word": "noisy",
+   "ipa": "/ˈnɔɪzi/",
+   "pos": "adjective",
+   "es": "ruidoso",
+   "example": "The market is noisy.",
+   "collocations": [
+    "a noisy bar"
+   ]
+  },
+  {
+   "id": "w03-next-to",
+   "word": "next to",
+   "ipa": "/ˈnɛkst tə/",
+   "pos": "preposition",
+   "es": "al lado de",
+   "example": "The bank is next to the hotel.",
+   "collocations": [],
+   "trap": {
+    "en": "Next TO, but near with no \"to\": \"near the hotel\".",
+    "es": "Next TO, pero near sin «to»: «near the hotel»."
+   }
+  },
+  {
+   "id": "w03-between",
+   "word": "between",
+   "ipa": "/bɪˈtwiːn/",
+   "pos": "preposition",
+   "es": "entre (dos)",
+   "example": "The café is between two shops.",
+   "collocations": []
+  },
+  {
+   "id": "w03-across-from",
+   "word": "across from",
+   "ipa": "/əˈkrɔːs frʌm/",
+   "pos": "preposition",
+   "es": "enfrente de",
+   "example": "We live across from the school.",
+   "collocations": [],
+   "trap": {
+    "en": "American: across from. British: opposite.",
+    "es": "Estadounidense: across from. Británico: opposite."
+   },
+   "accept": [
+    "opposite"
+   ]
+  },
+  {
+   "id": "w03-behind",
+   "word": "behind",
+   "ipa": "/bɪˈhaɪnd/",
+   "pos": "preposition",
+   "es": "detrás de",
+   "example": "The garden is behind the house.",
+   "collocations": []
+  },
+  {
+   "id": "w03-in-front-of",
+   "word": "in front of",
+   "ipa": "/ɪn ˈfrʌnt əv/",
+   "pos": "preposition",
+   "es": "delante de",
+   "example": "The car is in front of the house.",
+   "collocations": [],
+   "trap": {
+    "en": "In front of = delante de. \"Enfrente\" (the other side of the street) = across from.",
+    "es": "In front of = delante de. «Enfrente» (al otro lado de la calle) = across from."
+   }
+  },
+  {
+   "id": "w03-under",
+   "word": "under",
+   "ipa": "/ˈʌndər/",
+   "pos": "preposition",
+   "es": "debajo de",
+   "example": "The cat is under the bed.",
+   "collocations": []
+  },
+  {
+   "id": "w03-corner",
+   "word": "corner",
+   "ipa": "/ˈkɔːrnər/",
+   "pos": "noun",
+   "es": "esquina",
+   "example": "The shop is on the corner.",
+   "collocations": [
+    "on the corner"
+   ]
+  },
+  {
+   "id": "w03-key",
+   "word": "key",
+   "ipa": "/kiː/",
+   "pos": "noun",
+   "es": "llave",
+   "example": "My keys are in my bag.",
+   "collocations": [
+    "car keys"
+   ]
+  }
+ ]
+}

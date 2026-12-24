@@ -1,0 +1,545 @@
+{
+ "id": "w24-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Negotiation",
+ "level": "C1",
+ "week": 24,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can negotiate by exploring interests, trading concessions and naming an impasse without breaking the relationship.",
+   "es": "Puedo negociar explorando intereses, intercambiando concesiones y nombrando un bloqueo sin romper la relación."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w24-leverage",
+  "w24-sticking-point",
+  "w24-sweeten-the-deal",
+  "w24-walk-away",
+  "w24-reciprocate",
+  "w24-stall",
+  "w24-call-someones-bluff",
+  "w24-bottom-line",
+  "w24-in-good-faith"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Before any negotiation, answer in writing: what will I do if there's no deal? Whoever has a good answer can afford to be kind.",
+  "es": "Antes de negociar, responde por escrito: ¿qué haré si no hay acuerdo? Quien tiene buena respuesta puede permitirse ser amable."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "At the table, second visit",
+   "items": [
+    "w24-leverage",
+    "w24-sticking-point",
+    "w24-sweeten-the-deal",
+    "w24-walk-away",
+    "w24-reciprocate",
+    "w24-stall",
+    "w24-call-someones-bluff",
+    "w24-bottom-line",
+    "w24-in-good-faith"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"We agree on everything except the price.\" The price is the…",
+     "options": [
+      "sticking point.",
+      "hidden leverage.",
+      "empty threat."
+     ],
+     "answer": 0,
+     "vocab": "w24-sticking-point"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "\"If you don't sign today, I'll sell it to someone else!\" \"Please do.\" You've called his ___.",
+     "accept": [
+      "bluff"
+     ],
+     "vocab": "w24-call-someones-bluff"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "They always need \"one more week to think\". They may be…",
+     "options": [
+      "stalling.",
+      "reciprocating.",
+      "sweetening."
+     ],
+     "answer": 0,
+     "vocab": "w24-stall"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "We offered to pay early, and they ___ by lowering the price.",
+     "accept": [
+      "reciprocated",
+      "responded",
+      "replied"
+     ],
+     "vocab": "w24-reciprocate"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "You have three other offers, and they need you by Friday. You have…",
+     "options": [
+      "leverage.",
+      "a sticking point.",
+      "bad faith."
+     ],
+     "answer": 0,
+     "vocab": "w24-leverage"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "The orchard",
+   "lines": [
+    {
+     "speaker": "Strand",
+     "text": "I'll be straightforward with you. I need forty per cent more, or I'm selling.",
+     "es": "Seré franco. Necesito un cuarenta por ciento más o vendo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Imelda",
+     "text": "That's a big number. Would you mind my asking what's behind it?",
+     "es": "Es una cifra grande. ¿Le importa que le pregunte qué hay detrás?",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Strand",
+     "text": "What's behind it is that everything's gone up.",
+     "es": "Detrás está que todo ha subido.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Imelda",
+     "text": "It has. Forty per cent, though? It sounds as though something in particular's worrying you.",
+     "es": "Es verdad. Pero ¿un cuarenta? Parece que le preocupa algo en concreto.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Strand",
+     "text": "… The wall. The long one on the road. If it comes down on somebody, it's me they'll be writing to. I've had a quote for nine thousand.",
+     "es": "… El muro. El largo de la carretera. Si le cae a alguien, a mí me escribirán. Tengo un presupuesto de nueve mil.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Imelda",
+     "text": "So it isn't really the rent. It's the wall.",
+     "es": "Entonces no es el alquiler. Es el muro.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Strand",
+     "text": "Well. It's the wall's rent, if you like.",
+     "es": "Bueno. Es el alquiler del muro, si quiere.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Imelda",
+     "text": "Supposing I had it rebuilt. My brother-in-law does dry stone. In return, I'd want ten years instead of three, because I can't plant trees on a three-year contract.",
+     "es": "Suponga que lo hago reconstruir yo. Mi cuñado hace piedra seca. A cambio querría diez años en vez de tres, porque no puedo plantar árboles con un contrato de tres.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Strand",
+     "text": "Ten's a long time at my age.",
+     "es": "Diez es mucho a mi edad.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Imelda",
+     "text": "I'd rather you said that than signed something you didn't like. What if it passed to your daughter on the same terms?",
+     "es": "Prefiero que lo diga a que firme algo que no le guste. ¿Y si pasara a su hija en las mismas condiciones?",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Strand",
+     "text": "And the rent?",
+     "es": "¿Y el alquiler?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Imelda",
+     "text": "Up by the inflation figure, every year, so that neither of us has to have this conversation again.",
+     "es": "Subiría cada año según la inflación, para que ninguno tenga que repetir esta conversación.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Strand",
+     "text": "I've rather enjoyed it, actually.",
+     "es": "Pues la verdad es que la he disfrutado.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Imelda rents an orchard from Mr Strand. The contract is ending. Each of them begins with a position; listen for the interest underneath.",
+    "es": "Imelda alquila un huerto al señor Strand. El contrato termina. Cada uno empieza con una postura; busca el interés que hay debajo."
+   },
+   "shadow": [
+    3,
+    7,
+    9
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What is Mr Strand's real interest?",
+     "options": [
+      "Not having to worry about the wall",
+      "Selling the whole orchard quickly",
+      "Finding a tenant who will pay more"
+     ],
+     "answer": 0,
+     "quote": [
+      "… The wall. The long one on the road. If it comes down on somebody, it's me they'll be writing to. I've had a quote for nine thousand."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How does Imelda discover it?",
+     "options": [
+      "She asks and shows that she doubts the number.",
+      "She calls his bluff and offers to leave.",
+      "She has already seen the quote for the wall."
+     ],
+     "answer": 0,
+     "quote": [
+      "It has. Forty per cent, though? It sounds as though something in particular's worrying you."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does each of them give and get?",
+     "options": [
+      "She repairs the wall and gets a longer contract.",
+      "He repairs the wall and gets a higher rent.",
+      "She pays forty per cent more and gets the land."
+     ],
+     "answer": 0,
+     "quote": [
+      "Supposing I had it rebuilt. My brother-in-law does dry stone. In return, I'd want ten years instead of three, because I can't plant trees on a three-year contract."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "How does she deal with \"Ten's a long time at my age\"?",
+     "options": [
+      "She adapts her proposal.",
+      "She says he isn't old.",
+      "She drops the whole idea."
+     ],
+     "answer": 0,
+     "quote": [
+      "I'd rather you said that than signed something you didn't like. What if it passed to your daughter on the same terms?"
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "What does \"the wall's rent, if you like\" show?",
+     "options": [
+      "He accepts her point.",
+      "He wants a second rent.",
+      "He's annoyed with her."
+     ],
+     "answer": 0,
+     "quote": [
+      "Well. It's the wall's rent, if you like."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "I'd rather you said that than signed something you didn't like.",
+     "accept": [
+      "I'd rather you said that than signed something you didn't like."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Imagined proposals: supposing, what if, would rather, it's (high) time",
+   "explanation": {
+    "en": "Hypothetical language lets you test an idea without committing. Supposing / suppose / what if + past: Supposing I had it rebuilt? (For a real possibility, use the present: What if they say no?) Would rather + another subject + past: I'd rather you said no now (= I'd prefer it; present meaning). It's (high) time + past: It's high time we talked. As long as / provided / on condition that + present: I'll sign provided (that) it passes to my daughter. The past here marks distance, not time.",
+    "es": "El lenguaje hipotético permite probar una idea sin comprometerse. Supposing / suppose / what if + pasado: Supposing I had it rebuilt? (Si la posibilidad es real, presente: What if they say no?) Would rather + otro sujeto + pasado: I'd rather you said no now (= lo preferiría; sentido presente). It's (high) time + pasado: It's high time we talked. As long as / provided / on condition that + presente: I'll sign provided (that) it passes to my daughter. El pasado marca distancia, no tiempo."
+   },
+   "table": {
+    "head": [
+     "Pattern",
+     "Example"
+    ],
+    "rows": [
+     [
+      "supposing + past",
+      "Supposing we split the cost?"
+     ],
+     [
+      "'d rather + you + past",
+      "I'd rather you told me the truth."
+     ],
+     [
+      "it's time + past",
+      "It's time we came to a decision."
+     ],
+     [
+      "provided + present",
+      "We'll agree provided the date is fixed."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I'd rather we didn't discuss the price in front of him.",
+     "es": "Preferiría que no habláramos del precio delante de él."
+    },
+    {
+     "en": "It's high time somebody rebuilt that wall.",
+     "es": "Ya va siendo hora de que alguien reconstruya ese muro."
+    }
+   ],
+   "watchOut": {
+    "en": "\"I'd rather that you say\" is a literal translation. After would rather + another person: past. With the same subject: I'd rather wait.",
+    "es": "«I'd rather that you say» es traducción literal. Tras would rather + otra persona: pasado. Con el mismo sujeto: I'd rather wait."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "I'd rather you ___ (not / tell) anyone yet.",
+     "accept": [
+      "didn't tell"
+     ],
+     "explanation": {
+      "en": "Would rather + other subject + past.",
+      "es": "Would rather + otro sujeto + pasado."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"Ya es hora de que hablemos.\"",
+     "options": [
+      "It's time we talked.",
+      "It's time we will talk.",
+      "It's time that we are talking."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It's time + past.",
+      "es": "It's time + pasado."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "We'll sign, provided that the date ___ (be) confirmed.",
+     "accept": [
+      "is"
+     ],
+     "explanation": {
+      "en": "Provided that + present for the future.",
+      "es": "Provided that + presente para el futuro."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "You want to test an idea without promising anything.",
+     "options": [
+      "Supposing we paid in two parts?",
+      "We'll pay in two parts tomorrow.",
+      "We must pay in two parts, then."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Supposing + past: only a possibility.",
+      "es": "Supposing + pasado: solo una posibilidad."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "interaction",
+   "title": "The scholarship and the salary",
+   "dialogue": "d-w24-the-scholarship-and-the-salary",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "The interest beneath",
+   "repeat": [
+    {
+     "text": "Would you mind my asking what's behind it?",
+     "es": "¿Le importa que pregunte qué hay detrás?"
+    },
+    {
+     "text": "I'd rather you said no now than in June.",
+     "es": "Prefiero que diga que no ahora y no en junio."
+    },
+    {
+     "text": "Supposing we split the cost of the wall?",
+     "es": "¿Y si compartimos el costo del muro?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Tell a colleague about a negotiation (yours, or Imelda's). Distinguish positions from interests, explain what each side could give at low cost to itself, name the sticking point and how it was solved, or why it wasn't. End with what you'd have done if there had been no deal.",
+    "promptEs": "Cuenta a un colega una negociación (tuya o la de Imelda). Distingue posturas de intereses, explica qué podía dar cada parte con poco costo, nombra el escollo y cómo se resolvió o por qué no. Termina con lo que habrías hecho si no hubiera habido acuerdo.",
+    "seconds": [
+     100,
+     150
+    ],
+    "prepare": [
+     "positions",
+     "interests",
+     "cheap for me, valuable for you",
+     "sticking point",
+     "my alternative"
+    ],
+    "model": "My brother and I inherited a flat, and for a year we didn't speak about anything else, or rather, we didn't speak. His position was \"sell\". Mine was \"keep\". You can't split the difference between those two; nobody wants half a sofa. It was his wife, in the end, who asked us both the same question: what are you afraid of? He was afraid of the bills. He'd lost his job in the spring and he hadn't told me, which would have been useful to know. And I was afraid of my mother's kitchen belonging to somebody with a different radio. So then it was almost easy. I took over the bills, which I could afford, and he agreed to wait three years. In return he gets the whole of the rent from the front room. The sticking point was the piano, because neither of us plays and both of us wanted it. It's in the flat, so it's still there, being wanted. If there'd been no deal, I'd have let him sell. I'd made my mind up about that in advance, and I think that's why I could listen. It's high time we learned to play it, incidentally.",
+    "followUps": [
+     "How do you negotiate with somebody who enjoys conflict?",
+     "What if the other side has all the leverage?",
+     "Have you ever regretted winning?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I separated positions from interests.",
+      "es": "Distinguí posturas de intereses."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used hypothetical forms to test ideas.",
+      "es": "Usé formas hipotéticas para probar ideas."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "It's high time we ___ (talk) about this.",
+     "accept": [
+      "talked",
+      "were talking"
+     ],
+     "explanation": {
+      "en": "It's high time + past.",
+      "es": "It's high time + pasado."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"Preferiría que esperaras.\"",
+     "options": [
+      "I'd rather you waited.",
+      "I'd rather you wait for.",
+      "I'd rather that you will wait."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "I'd rather + another subject + past.",
+      "es": "I'd rather + otro sujeto + pasado."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "We negotiated in good ___.",
+     "accept": [
+      "faith"
+     ],
+     "vocab": "w24-in-good-faith"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "The one thing that prevents agreement:",
+     "options": [
+      "the sticking point",
+      "the bottom drawer",
+      "the leverage"
+     ],
+     "answer": 0,
+     "vocab": "w24-sticking-point"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Supposing",
+      "we",
+      "split",
+      "the",
+      "cost",
+      "of",
+      "the",
+      "wall?"
+     ],
+     "accept": [
+      "Supposing we split the cost of the wall?"
+     ]
+    }
+   ]
+  }
+ ]
+}

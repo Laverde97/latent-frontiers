@@ -1,0 +1,664 @@
+{
+ "id": "w19-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Environment",
+ "level": "B2",
+ "week": 19,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can discuss an environmental problem using causes, scale and realistic solutions.",
+   "es": "Puedo debatir un problema ambiental con causas, escala y soluciones realistas."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w19-emissions",
+  "w19-renewable",
+  "w19-waste",
+  "w19-drought",
+  "w19-sustainable",
+  "w19-shortage",
+  "w19-tackle",
+  "w19-a-drop-in-the-ocean",
+  "w19-greenwashing"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Next time you hear \"we should all…\", ask who can change most, and how much.",
+  "es": "La próxima vez que oigas «we should all…», pregunta quién puede cambiar más y cuánto."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Scale and solutions",
+   "items": [
+    "w19-emissions",
+    "w19-renewable",
+    "w19-waste",
+    "w19-drought",
+    "w19-sustainable",
+    "w19-shortage",
+    "w19-tackle",
+    "w19-a-drop-in-the-ocean",
+    "w19-greenwashing"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "A company prints a leaf on the box but changes nothing. That's…",
+     "options": [
+      "greenwashing.",
+      "renewable.",
+      "a shortage."
+     ],
+     "answer": 0,
+     "vocab": "w19-greenwashing"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "It hasn't rained for eight months. There's a serious ___.",
+     "accept": [
+      "drought"
+     ],
+     "vocab": "w19-drought"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"My two bags a week are a drop in the ocean.\" The speaker thinks that…",
+     "options": [
+      "the effect is very small.",
+      "the sea is dirty.",
+      "everybody should do it."
+     ],
+     "answer": 0,
+     "vocab": "w19-a-drop-in-the-ocean"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "How can the city ___ the problem? (= deal with)",
+     "accept": [
+      "tackle"
+     ],
+     "vocab": "w19-tackle"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"We can go on doing this for ever without destroying it.\" It is…",
+     "options": [
+      "sustainable.",
+      "outstanding.",
+      "wasteful."
+     ],
+     "answer": 0,
+     "vocab": "w19-sustainable"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "The village that sold its lawn",
+   "text": "In the third year of the drought, the mayor of a small town in the south of Spain did some arithmetic on the back of an electricity bill. The town had 1,900 inhabitants, a well that was getting deeper and more expensive to pump, and a lawn the size of a football pitch in front of the town hall, which had been planted in 1998 to look modern. In July the lawn used more water than two hundred of his neighbours did.\n\nUntil then the campaign against the shortage had consisted of posters. Children had been taught to turn off the tap while brushing their teeth, and they'd done it proudly. All of that saved, he calculated, about as much water in a month as the lawn used before lunch.\n\nHe proposed getting rid of it. The meeting was long. Somebody said that visitors would think the town was poor. Somebody else pointed out that visitors never came, precisely because in August there was nowhere to sit. In the end the grass was rolled up and sold to a hotel on the coast, which is another story and possibly another problem, and forty trees that need little water were planted, with the kind of shade under which people play cards.\n\nWater use fell by almost a fifth in the first year. The mayor doesn't claim that he has saved the planet, and he gets annoyed when journalists suggest that the children's effort was pointless. \"They were right,\" he says. \"They were just small. First you have to look for the lawn.\"\n\nIt has become an expression in the area. When people discuss any large problem, a hospital waiting list or a family budget, sooner or later somebody asks, \"Fine, but where's the lawn?\"",
+   "glossary": {
+    "lawn": "césped",
+    "pump": "bombear",
+    "well": "pozo",
+    "shade": "sombra",
+    "tap": "llave del agua",
+    "proud": "orgulloso"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What did the mayor's arithmetic show?",
+     "options": [
+      "The lawn used a huge amount.",
+      "The well had already dried up.",
+      "The children were wasting water."
+     ],
+     "answer": 0,
+     "quote": [
+      "In the third year of the drought, the mayor of a small town in the south of Spain did some arithmetic on the back of an electricity bill. The town had 1,900 inhabitants, a well that was getting deeper and more expensive to pump, and a lawn the size of a football pitch in front of the town hall, which had been planted in 1998 to look modern. In July the lawn used more water than two hundred of his neighbours did."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What was wrong with the earlier campaign?",
+     "options": [
+      "It aimed at a tiny saving.",
+      "It cost more than it saved.",
+      "The children ignored the advice."
+     ],
+     "answer": 0,
+     "quote": [
+      "Until then the campaign against the shortage had consisted of posters. Children had been taught to turn off the tap while brushing their teeth, and they'd done it proudly. All of that saved, he calculated, about as much water in a month as the lawn used before lunch."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "Why does the writer call the hotel \"possibly another problem\"?",
+     "options": [
+      "The grass needs water there too.",
+      "The hotel never paid for the grass.",
+      "Visitors have stopped going there."
+     ],
+     "answer": 0,
+     "quote": [
+      "He proposed getting rid of it. The meeting was long. Somebody said that visitors would think the town was poor. Somebody else pointed out that visitors never came, precisely because in August there was nowhere to sit. In the end the grass was rolled up and sold to a hotel on the coast, which is another story and possibly another problem, and forty trees that need little water were planted, with the kind of shade under which people play cards."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What is the mayor's opinion of the children's effort?",
+     "options": [
+      "It was good, but it wasn't enough.",
+      "It was a waste of time.",
+      "It was more important than the trees."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"They were right. They were just small.\"",
+      "es": "«They were right. They were just small»."
+     }
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "\"Where's the lawn?\" is a way of asking…",
+     "options": [
+      "what the biggest cause is.",
+      "who is guilty.",
+      "how much it will cost."
+     ],
+     "answer": 0,
+     "quote": [
+      "Water use fell by almost a fifth in the first year. The mayor doesn't claim that he has saved the planet, and he gets annoyed when journalists suggest that the children's effort was pointless. \"They were right,\" he says. \"They were just small. First you have to look for the lawn.\"",
+      "It has become an expression in the area. When people discuss any large problem, a hospital waiting list or a family budget, sooner or later somebody asks, \"Fine, but where's the lawn?\""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "pronunciation",
+   "title": "Word families that move their stress",
+   "focus": "Stress shifts in academic and scientific words",
+   "tip": {
+    "en": "English word families often move the stress. enVIronment > environMENtal; SCIence > scienTIFic; techNOLogy > technoLOGical; eCOnomy > ecoNOMic. Words ending in -ic, -ical, -tion and -ity put the stress just before the ending. The unstressed vowels become weak.",
+    "es": "Las familias de palabras suelen mover el acento. enVIronment > environMENtal; SCIence > scienTIFic; techNOLogy > technoLOGical; eCOnomy > ecoNOMic. En palabras acabadas en -ic, -ical, -tion e -ity el acento va justo antes de la terminación. Las vocales sin acento se debilitan."
+   },
+   "repeat": [
+    {
+     "text": "It's an environmental problem.",
+     "es": "Es un problema ambiental.",
+     "ipa": "ɪts ən ɪnˌvaɪrənˈmentəl ˈprɒbləm"
+    },
+    {
+     "text": "The scientific evidence is strong.",
+     "es": "Los datos científicos son sólidos.",
+     "ipa": "ðə ˌsaɪənˈtɪfɪk ˈevɪdəns ɪz ˈstrɒŋ"
+    },
+    {
+     "text": "It's possible, but the possibility is small.",
+     "es": "Es posible, pero la posibilidad es pequeña.",
+     "ipa": "ɪts ˈpɒsəbəl bət ðə ˌpɒsəˈbɪləti ɪz ˈsmɔːl"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "dictation",
+     "audio": "The scientific evidence is strong.",
+     "accept": [
+      "The scientific evidence is strong."
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "Where is the main stress in \"electricity\"?",
+     "options": [
+      "elecTRIcity",
+      "eLECtricity",
+      "electriciTY"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Just before -ity: elecTRIcity.",
+      "es": "Justo antes de -ity: elecTRIcity."
+     }
+    },
+    {
+     "id": "p3",
+     "type": "mcq",
+     "prompt": "Which pair moves the stress?",
+     "options": [
+      "economy > economic",
+      "manage > manager",
+      "teach > teacher"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "eCOnomy > ecoNOMic. The ending -er doesn't move it.",
+      "es": "eCOnomy > ecoNOMic. La terminación -er no lo mueve."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "listening",
+   "title": "The river that came back",
+   "lines": [
+    {
+     "speaker": "Tamsin",
+     "text": "When we said we were taking the dam out, people were furious. They'd learned to swim there. So had their parents.",
+     "es": "Cuando dijimos que quitaríamos la presa, la gente se puso furiosa. Habían aprendido a nadar allí. Sus padres también.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Student",
+     "text": "So why did you do it?",
+     "es": "¿Y por qué lo hicieron?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Tamsin",
+     "text": "It hadn't produced any electricity since 1974. It was cracking. And repairing it would have cost four times as much as removing it.",
+     "es": "No producía electricidad desde 1974. Se estaba agrietando. Y repararla habría costado cuatro veces más que quitarla.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Student",
+     "text": "And the lake?",
+     "es": "¿Y el lago?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Tamsin",
+     "text": "Gone in three days. It looked dreadful, I won't lie. Grey mud, old tyres and a car nobody has ever explained.",
+     "es": "Desapareció en tres días. Tenía un aspecto horrible, no miento. Barro gris, neumáticos viejos y un carro que nadie ha explicado.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Tamsin",
+     "text": "But seeds had been lying in that mud for eighty years. By June it was green. By the second autumn, salmon were jumping twenty miles upstream.",
+     "es": "Pero en ese barro había semillas desde hacía ochenta años. En junio estaba verde. Al segundo otoño saltaban salmones veinte millas río arriba.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Student",
+     "text": "So everybody was happy in the end?",
+     "es": "¿Así que al final todos contentos?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Tamsin",
+     "text": "No. One man still brings his chair and sits where the lake used to be. He told me the river's lovely. He just misses the quiet.",
+     "es": "No. Un hombre aún trae su silla y se sienta donde estaba el lago. Me dijo que el río es precioso. Solo echa de menos la calma.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Tamsin, an ecologist, tells a class what happened when an old dam was removed. Listen for what people feared, what happened and what nobody expected.",
+    "es": "Tamsin, ecóloga, cuenta en clase qué pasó al quitar una vieja presa. Escucha qué temía la gente, qué ocurrió y qué no esperaba nadie."
+   },
+   "shadow": [
+    2,
+    5,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What was the main practical reason for removing the dam?",
+     "options": [
+      "Repairs would have cost far more.",
+      "It produced too much electricity.",
+      "The salmon had begun to disappear."
+     ],
+     "answer": 0,
+     "quote": [
+      "It hadn't produced any electricity since 1974. It was cracking. And repairing it would have cost four times as much as removing it."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What was special about the mud?",
+     "options": [
+      "Its seeds were still alive.",
+      "It was dangerous for swimmers.",
+      "It came from another river."
+     ],
+     "answer": 0,
+     "quote": [
+      "But seeds had been lying in that mud for eighty years. By June it was green. By the second autumn, salmon were jumping twenty miles upstream."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why does she include the man with the chair?",
+     "options": [
+      "To admit that a good change also has a cost",
+      "To show that he hasn't understood the project",
+      "To make the students laugh at him"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Something was gained and something was lost.",
+      "es": "Algo se ganó y algo se perdió."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "How does she describe the first weeks?",
+     "options": [
+      "Honestly, including the ugly part",
+      "With pride and no criticism",
+      "As a mistake that she regrets"
+     ],
+     "answer": 0,
+     "quote": [
+      "Gone in three days. It looked dreadful, I won't lie. Grey mud, old tyres and a car nobody has ever explained."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "But seeds had been lying in that mud for eighty years.",
+     "accept": [
+      "But seeds had been lying in that mud for eighty years."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "grammar",
+   "title": "Cause and effect without \"because, because\"",
+   "explanation": {
+    "en": "Vary the structure. Verbs: X causes / leads to / results in Y; Y results from X. Prepositions: because of, due to, thanks to (positive), as a result of + noun. Connectors: therefore, consequently, as a result + sentence. A participle can show a result: Demand doubled, leaving the wells dry. Lead to and result in are followed by a noun or -ing.",
+    "es": "Varía la estructura. Verbos: X causes / leads to / results in Y; Y results from X. Preposiciones: because of, due to, thanks to (positivo), as a result of + sustantivo. Conectores: therefore, consequently, as a result + oración. Un participio puede mostrar el resultado: Demand doubled, leaving the wells dry. Lead to y result in llevan sustantivo o -ing."
+   },
+   "table": {
+    "head": [
+     "Direction",
+     "Example"
+    ],
+    "rows": [
+     [
+      "cause > effect",
+      "The drought led to a shortage."
+     ],
+     [
+      "effect < cause",
+      "The shortage was due to the drought."
+     ],
+     [
+      "new sentence",
+      "Prices rose. Consequently, demand fell."
+     ],
+     [
+      "result with -ing",
+      "Prices rose, making life harder."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Planting trees resulted in cooler streets.",
+     "es": "Plantar árboles dio lugar a calles más frescas."
+    },
+    {
+     "en": "Thanks to the shade, people came back to the square.",
+     "es": "Gracias a la sombra, la gente volvió a la plaza."
+    }
+   ],
+   "watchOut": {
+    "en": "Affect is usually the verb and effect the noun: It affects us; it has an effect on us.",
+    "es": "Affect suele ser el verbo y effect el sustantivo: It affects us; it has an effect on us."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "The new law had a big ___ on small farms.",
+     "options": [
+      "effect",
+      "affect",
+      "affects"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Noun: effect on.",
+      "es": "Sustantivo: effect on."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "Cheap flights led ___ more pollution.",
+     "accept": [
+      "to"
+     ],
+     "explanation": {
+      "en": "Lead to + noun.",
+      "es": "Lead to + sustantivo."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "The river flooded, ___ (leave) hundreds of people without a home.",
+     "accept": [
+      "leaving"
+     ],
+     "explanation": {
+      "en": "Comma + -ing shows the result.",
+      "es": "Coma + -ing indica el resultado."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"Results ___ poor planning\" (poor planning is the cause).",
+     "options": [
+      "from",
+      "in",
+      "to"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Effect results from cause.",
+      "es": "Efecto results from causa."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "Which one is positive?",
+     "options": [
+      "thanks to",
+      "due to",
+      "because of"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Thanks to normally introduces a good cause.",
+      "es": "Thanks to suele introducir una causa buena."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "speaking",
+   "title": "Where's the lawn?",
+   "repeat": [
+    {
+     "text": "First you have to look for the lawn.",
+     "es": "Primero hay que buscar el césped."
+    },
+    {
+     "text": "It's a drop in the ocean, but it's my drop.",
+     "es": "Es una gota en el mar, pero es la mía."
+    },
+    {
+     "text": "How do we tackle the biggest cause?",
+     "es": "¿Cómo abordamos la causa principal?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Choose an environmental problem where you live. Describe it with one figure or a clear comparison, name the small solution everybody repeats, look for \"the lawn\", propose a realistic action, say who should pay for it and answer someone who says that it's hopeless.",
+    "promptEs": "Elige un problema ambiental de donde vives. Descríbelo con una cifra o comparación clara, nombra la pequeña solución que todos repiten, busca «el césped», propón una acción realista, di quién la paga y responde a quien dice que no hay remedio.",
+    "seconds": [
+     100,
+     150
+    ],
+    "think": "Imagine the problem as a pie. Which slice is the biggest?",
+    "prepare": [
+     "the problem and its scale",
+     "small solution",
+     "the lawn",
+     "action",
+     "who pays",
+     "hopeless?"
+    ],
+    "model": "In my city the air is bad, and in January it's so bad that schools cancel sport. What we're always told is to leave the car at home on Fridays. I do it, and I feel wonderful for about ten minutes. But if you look for the lawn, it isn't my car. A few thousand old lorries cross the city every night because the ring road was never finished, and according to the city's own report they're responsible for a huge part of the dirt, although they're a small part of the traffic. So here's what I'd do. Finish the road? That takes ten years. Meanwhile, let old lorries in only between ten and noon, and help small owners to change the engine with a cheap loan. Who pays? The companies whose goods they carry, a little per trip. I know somebody'll say it's hopeless, that other countries pollute more. That's true, and it doesn't clean one pair of lungs here. A drop in the ocean is still wet.",
+    "followUps": [
+     "What would you give up yourself? What wouldn't you?",
+     "Is it fair to ask poorer people to change first?",
+     "How do you recognise greenwashing?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I compared the size of causes.",
+      "es": "Comparé el tamaño de las causas."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I varied my cause-and-effect language.",
+      "es": "Varié el lenguaje de causa y efecto."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "The new law affects farmers. It has an ___ on farmers.",
+     "accept": [
+      "effect",
+      "impact"
+     ],
+     "explanation": {
+      "en": "Effect is the noun: an effect on.",
+      "es": "Effect es el sustantivo: an effect on."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"The shortage was due ___ the drought.\"",
+     "options": [
+      "to",
+      "of",
+      "from"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Due to + noun.",
+      "es": "Due to + sustantivo."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "Drought rhymes with…",
+     "options": [
+      "out.",
+      "thought.",
+      "boat."
+     ],
+     "answer": 0,
+     "vocab": "w19-drought"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "\"Una gota en el mar\" = a drop in the ___",
+     "accept": [
+      "ocean"
+     ],
+     "vocab": "w19-a-drop-in-the-ocean"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Prices",
+      "rose",
+      "making",
+      "life",
+      "harder",
+      "for",
+      "everybody."
+     ],
+     "accept": [
+      "Prices rose making life harder for everybody."
+     ]
+    }
+   ]
+  }
+ ]
+}

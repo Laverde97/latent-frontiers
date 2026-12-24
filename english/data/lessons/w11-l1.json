@@ -1,0 +1,540 @@
+{
+ "id": "w11-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Talking about your studies",
+ "level": "B1",
+ "week": 11,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can explain what I study or studied, why I chose it and what I find difficult.",
+   "es": "Puedo explicar qué estudio o estudié, por qué lo elegí y qué me resulta difícil."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w11-degree",
+  "w11-major-in",
+  "w11-lecture",
+  "w11-assignment",
+  "w11-hand-in",
+  "w11-deadline",
+  "w11-fail",
+  "w11-scholarship",
+  "w11-dissertation"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "People remember reasons better than subjects. Say why you chose it before you list the modules.",
+  "es": "La gente recuerda mejor los motivos que las materias. Di por qué lo elegiste antes de enumerar asignaturas."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "University life",
+   "items": [
+    "w11-degree",
+    "w11-major-in",
+    "w11-lecture",
+    "w11-assignment",
+    "w11-hand-in",
+    "w11-deadline",
+    "w11-fail",
+    "w11-scholarship",
+    "w11-dissertation"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"I can't come tonight. My essay is ___ tomorrow, and I haven't started.\"",
+     "options": [
+      "due",
+      "deadline",
+      "handed"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Due = it must be ready by then.",
+      "es": "Due = debe estar listo para entonces."
+     },
+     "vocab": "w11-assignment"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "You have to hand ___ the assignment before noon.",
+     "accept": [
+      "in"
+     ],
+     "vocab": "w11-hand-in"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Tengo que hacer una lectura para la clase de mañana.\" In English this is a…",
+     "options": [
+      "reading.",
+      "lecture.",
+      "degree."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A lecture is a talk given by a teacher.",
+      "es": "Una lecture es una clase magistral."
+     },
+     "vocab": "w11-lecture"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "She couldn't pay for the course, so she applied for a ___.",
+     "accept": [
+      "scholarship",
+      "grant"
+     ],
+     "vocab": "w11-scholarship"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "Which sentence is about studying, not working?",
+     "options": [
+      "I'm in my last year of a degree.",
+      "I've changed career twice.",
+      "My career started in 2015."
+     ],
+     "answer": 0,
+     "vocab": "w11-degree"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Why bridges?",
+   "lines": [
+    {
+     "speaker": "Tamsin",
+     "text": "So what did you do before this?",
+     "es": "¿Y qué hiciste antes de esto?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rafael",
+     "text": "I did a degree in civil engineering in Quito. I've always been fascinated by bridges.",
+     "es": "Estudié ingeniería civil en Quito. Siempre me han fascinado los puentes.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Tamsin",
+     "text": "Bridges? How come?",
+     "es": "¿Los puentes? ¿Y eso?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rafael",
+     "text": "When I was nine, the bridge near my house collapsed. Nobody was hurt, but it took me two hours to get to school for a year.",
+     "es": "Cuando tenía nueve años se cayó el puente de al lado de casa. No hubo heridos, pero tardé dos horas en llegar al colegio durante un año.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Tamsin",
+     "text": "That's a good reason! I did philosophy, so I spent three years asking whether bridges exist.",
+     "es": "¡Es un buen motivo! Yo estudié filosofía, así que pasé tres años preguntándome si los puentes existen.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rafael",
+     "text": "Ha! So why data science now?",
+     "es": "¡Ja! ¿Y por qué ciencia de datos ahora?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Tamsin",
+     "text": "I got tired of questions without answers. And I need a job, to be honest.",
+     "es": "Me cansé de las preguntas sin respuesta. Y necesito un trabajo, la verdad.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rafael",
+     "text": "I find the statistics really hard. You?",
+     "es": "A mí la estadística me cuesta mucho. ¿Y a ti?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Tamsin",
+     "text": "The statistics is fine. It's the coding that keeps me awake.",
+     "es": "La estadística, bien. Lo que me quita el sueño es programar.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rafael",
+     "text": "Coding is the easy part for me. We should study together.",
+     "es": "Programar es lo que a mí me resulta fácil. Deberíamos estudiar juntos.",
+     "lang": "en-US"
+    }
+   ],
+   "intro": {
+    "en": "Two people meet at the first session of a master's course. Listen for the reasons, not only the subjects.",
+    "es": "Dos personas se conocen en la primera sesión de un máster. Escucha los motivos, no solo las materias."
+   },
+   "shadow": [
+    1,
+    3,
+    8
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why did Rafael choose his degree?",
+     "options": [
+      "Because of an event in his childhood",
+      "Because his father built bridges",
+      "Because he was good at maths"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The bridge near his house fell when he was nine.",
+      "es": "El puente cerca de su casa se cayó cuando tenía nueve años."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does Tamsin's joke say about philosophy?",
+     "options": [
+      "It asks strange questions.",
+      "It is easier than engineering.",
+      "It helps you to build things."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Three years asking whether bridges exist.\"",
+      "es": "«Three years asking whether bridges exist»."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why does studying together make sense?",
+     "options": [
+      "They can help each other.",
+      "They live near each other.",
+      "They have the same problem."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "He finds statistics hard; she finds coding hard.",
+      "es": "A él le cuesta la estadística; a ella, programar."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "I've always been fascinated by bridges.",
+     "accept": [
+      "I've always been fascinated by bridges."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Present perfect or simple past?",
+   "explanation": {
+    "en": "Use the simple past for finished periods: I studied in Quito from 2015 to 2020. Use the present perfect for something that continues now or has a result now: I've been here since September. Use for + a length of time and since + a starting point. With how long and a present situation, English needs the present perfect: How long have you studied here?",
+    "es": "Usa el pasado simple para periodos terminados: I studied in Quito from 2015 to 2020. Usa el present perfect para algo que continúa ahora o tiene un resultado ahora: I've been here since September. Usa for + duración y since + punto de inicio. Con how long y una situación actual, el inglés pide present perfect: How long have you studied here?"
+   },
+   "table": {
+    "head": [
+     "Time",
+     "Form",
+     "Example"
+    ],
+    "rows": [
+     [
+      "finished",
+      "simple past",
+      "I lived in Lima for two years. (I left.)"
+     ],
+     [
+      "still true",
+      "present perfect",
+      "I've lived in Lima for two years. (I'm still there.)"
+     ],
+     [
+      "starting point",
+      "since",
+      "since 2021, since I was a child"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I've wanted to be a vet since I was six.",
+     "es": "Quiero ser veterinario desde los seis años."
+    },
+    {
+     "en": "She studied law, but she's never worked as a lawyer.",
+     "es": "Estudió Derecho, pero nunca ha trabajado de abogada."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Estudio aquí desde hace dos años\" is not \"I study here since two years\". Say: I've studied here for two years.",
+    "es": "«Estudio aquí desde hace dos años» no es «I study here since two years». Di: I've studied here for two years."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "I ___ (be) at this university since 2023.",
+     "accept": [
+      "have been",
+      "'ve been"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "am",
+        "was"
+       ],
+       "feedback": {
+        "en": "It started in 2023 and continues now: have been.",
+        "es": "Empezó en 2023 y continúa: have been."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Since + present perfect.",
+      "es": "Since + present perfect."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"How long ___ English?\"",
+     "options": [
+      "have you studied",
+      "do you study",
+      "are you studying"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A present situation that began in the past.",
+      "es": "Una situación actual que empezó en el pasado."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "We've known each other ___ ten years.",
+     "accept": [
+      "for"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "since"
+       ],
+       "feedback": {
+        "en": "Ten years is a length of time: for. Since goes with a starting point.",
+        "es": "Diez años es una duración: for. Since va con el punto de inicio."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "For + a length of time: for ten years.",
+      "es": "For + duración: for ten years."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"I ___ in Madrid for a year, and then I came home.\"",
+     "options": [
+      "lived",
+      "have lived",
+      "live"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The year in Madrid is finished.",
+      "es": "El año en Madrid ya terminó."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "He says: \"I've worked here for six months.\" Where does he work now?",
+     "options": [
+      "Here",
+      "In another place",
+      "We can't know"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The present perfect with for tells you it continues.",
+      "es": "El present perfect con for indica que continúa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "The reason behind the subject",
+   "repeat": [
+    {
+     "text": "I did a degree in civil engineering.",
+     "es": "Estudié ingeniería civil."
+    },
+    {
+     "text": "I've always been fascinated by bridges.",
+     "es": "Siempre me han fascinado los puentes."
+    },
+    {
+     "text": "I find the statistics really hard.",
+     "es": "La estadística me cuesta mucho."
+    }
+   ],
+   "challenge": {
+    "prompt": "You meet another student on the first day of a course. Say what you study or studied, why you chose it, what you enjoy and what you find hard. End with a question.",
+    "promptEs": "Conoces a otro estudiante el primer día de un curso. Di qué estudias o estudiaste, por qué lo elegiste, qué disfrutas y qué te cuesta. Termina con una pregunta.",
+    "seconds": [
+     60,
+     90
+    ],
+    "think": "Think of the exact moment when you chose your subject. Where were you?",
+    "prepare": [
+     "subject",
+     "the reason",
+     "what I enjoy",
+     "what is hard",
+     "a question"
+    ],
+    "model": "I did a degree in nursing, and I've worked in a children's hospital for four years. To be honest, I didn't choose it for a noble reason. My best friend had applied, and I didn't want to be alone. But in the second year we had a placement in a hospital, and I met a little boy who refused to speak to anybody. I read him the same book about a duck every day for two weeks. When he finally spoke, he said, \"Not the duck again.\" I've been sure since then. What I love is the contact with the families. What I find hard is the statistics, because in this course everybody seems to love numbers. How about you? What did you do before this?",
+    "followUps": [
+     "Would you choose the same subject again?",
+     "What's the most useful thing you've learned?",
+     "What do people get wrong about your field?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I gave a real reason, not only the name of the subject.",
+      "es": "Di un motivo real, no solo el nombre de la materia."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used for and since correctly.",
+      "es": "Usé for y since correctamente."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Estudio aquí desde hace un año.\" I've studied here ___ a year.",
+     "accept": [
+      "for"
+     ],
+     "explanation": {
+      "en": "For + a length of time.",
+      "es": "For + duración."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Entregué el trabajo tarde.\" I ___ in the assignment late.",
+     "accept": [
+      "handed",
+      "turned"
+     ],
+     "vocab": "w11-hand-in"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"She's giving a lecture tomorrow\" means that she…",
+     "options": [
+      "is going to teach a class.",
+      "is going to read a book.",
+      "is going to take an exam."
+     ],
+     "answer": 0,
+     "vocab": "w11-lecture"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "I've loved maths ___ I was a child.",
+     "accept": [
+      "since"
+     ],
+     "explanation": {
+      "en": "Since + a starting point.",
+      "es": "Since + punto de inicio."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "How",
+      "long",
+      "have",
+      "you",
+      "worked",
+      "on",
+      "your",
+      "dissertation?"
+     ],
+     "accept": [
+      "How long have you worked on your dissertation?"
+     ],
+     "vocab": "w11-dissertation"
+    }
+   ]
+  }
+ ]
+}

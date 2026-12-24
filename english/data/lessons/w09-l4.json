@@ -1,0 +1,532 @@
+{
+ "id": "w09-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Agreeing and disagreeing",
+ "level": "B1",
+ "week": 9,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can agree, partly agree and disagree without damaging the relationship.",
+   "es": "Puedo estar de acuerdo, en parte o en desacuerdo sin dañar la relación."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w09-agree-with",
+  "w09-have-a-point",
+  "w09-to-some-extent",
+  "w09-on-the-other-hand",
+  "w09-argue",
+  "w09-fair",
+  "w09-compromise"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "In British conversation, the first words of a disagreement are often an agreement: \"I see what you mean, but…\"",
+  "es": "En una conversación británica, el desacuerdo suele empezar con un acuerdo: «I see what you mean, but…»."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "From \"exactly\" to \"I'm not so sure\"",
+   "items": [
+    "w09-agree-with",
+    "w09-have-a-point",
+    "w09-to-some-extent",
+    "w09-on-the-other-hand",
+    "w09-argue",
+    "w09-fair",
+    "w09-compromise"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "I agree with most of that.",
+      "I'm agree with most of that.",
+      "I am agreeing to most of that."
+     ],
+     "answer": 0,
+     "vocab": "w09-agree-with"
+    },
+    {
+     "id": "v2",
+     "type": "mcq",
+     "prompt": "She wants the sea, he wants the mountains; they go to a lake. That is a…",
+     "options": [
+      "compromise",
+      "commitment",
+      "argument"
+     ],
+     "answer": 0,
+     "vocab": "w09-compromise"
+    },
+    {
+     "id": "v3",
+     "type": "gap",
+     "prompt": "\"It's cheap, but it takes six hours.\" — \"You have a ___. Let's fly.\"",
+     "accept": [
+      "point"
+     ],
+     "vocab": "w09-have-a-point"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "I agree to some ___, but not completely.",
+     "accept": [
+      "extent",
+      "degree"
+     ],
+     "vocab": "w09-to-some-extent"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"We ___ the budget for an hour and everyone was happy with the result.\"",
+     "options": [
+      "discussed",
+      "argued",
+      "argued with"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "No anger here: discuss.",
+      "es": "Sin enfado: discuss."
+     },
+     "vocab": "w09-argue"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Planning Gran's birthday",
+   "lines": [
+    {
+     "speaker": "Lewis",
+     "text": "I think we should do a big surprise party. Fifty people, live music.",
+     "es": "Creo que deberíamos hacer una gran fiesta sorpresa. Cincuenta personas, música en directo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Hannah",
+     "text": "That's a lovely idea, but she's eighty, and she hates surprises.",
+     "es": "Es una idea preciosa, pero cumple ochenta y odia las sorpresas.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lewis",
+     "text": "Fair point. But eighty only happens once!",
+     "es": "Es verdad. ¡Pero ochenta solo se cumplen una vez!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Hannah",
+     "text": "True. I'm just not sure she'd enjoy it. Don't you think something smaller would be nicer?",
+     "es": "Cierto. Es que no sé si lo disfrutaría. ¿No crees que algo más pequeño sería más bonito?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lewis",
+     "text": "To some extent, yes. On the other hand, her friends from Cardiff would love to come.",
+     "es": "Hasta cierto punto, sí. Por otro lado, a sus amigas de Cardiff les encantaría venir.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Hannah",
+     "text": "OK, how about this: lunch with the family, and her Cardiff friends come for tea at four?",
+     "es": "Bueno, ¿y si comemos en familia y sus amigas de Cardiff vienen a tomar el té a las cuatro?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lewis",
+     "text": "And the live music?",
+     "es": "¿Y la música en directo?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Hannah",
+     "text": "You can play your guitar. Quietly.",
+     "es": "Puedes tocar la guitarra. Bajito.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "A brother and sister disagree about a party. Notice what they say before each \"but\".",
+    "es": "Un hermano y una hermana no se ponen de acuerdo sobre una fiesta. Fíjate en lo que dicen antes de cada «but»."
+   },
+   "shadow": [
+    1,
+    3,
+    4
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why doesn't Hannah like the first plan?",
+     "options": [
+      "Gran wouldn't enjoy it.",
+      "It costs too much.",
+      "Gran's friends can't travel."
+     ],
+     "answer": 0,
+     "quote": [
+      "That's a lovely idea, but she's eighty, and she hates surprises.",
+      "True. I'm just not sure she'd enjoy it. Don't you think something smaller would be nicer?"
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does Lewis give up, and what does he get?",
+     "options": [
+      "No big party, but old friends come",
+      "No friends, but a good live band",
+      "No family lunch, but a surprise"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The friends come at four; there are not fifty people.",
+      "es": "Las amigas vienen a las cuatro; no hay cincuenta personas."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "\"You can play your guitar. Quietly.\" What is Hannah really doing?",
+     "options": [
+      "Teasing him kindly",
+      "Getting angry with him",
+      "Praising his music"
+     ],
+     "answer": 0,
+     "quote": [
+      "You can play your guitar. Quietly."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "I'm just not sure she'd enjoy it.",
+     "accept": [
+      "I'm just not sure she'd enjoy it.",
+      "I'm just not sure she would enjoy it"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Softening a disagreement",
+   "explanation": {
+    "en": "Three tools make disagreement polite. First, partial agreement: That's true, but… / I see what you mean, but… Second, a softener: I'm not sure (that)… / I'm afraid I don't agree. Third, a negative question that invites the other person: Don't you think it's too late? To agree with a negative, use neither or me neither: \"I don't like it.\" — \"Neither do I.\"",
+    "es": "Tres herramientas hacen amable un desacuerdo. Primera, acuerdo parcial: That's true, but… / I see what you mean, but… Segunda, un suavizador: I'm not sure (that)… / I'm afraid I don't agree. Tercera, una pregunta negativa que invita al otro: Don't you think it's too late? Para coincidir con algo negativo, usa neither: «I don't like it.» — «Neither do I.»"
+   },
+   "table": {
+    "head": [
+     "They say",
+     "You agree",
+     "You disagree"
+    ],
+    "rows": [
+     [
+      "I love it.",
+      "So do I.",
+      "Really? I'm not so sure."
+     ],
+     [
+      "I don't like it.",
+      "Neither do I.",
+      "Oh, I do!"
+     ],
+     [
+      "I'm worried.",
+      "So am I.",
+      "I'm not, actually."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I see what you mean, but we don't have the money.",
+     "es": "Entiendo lo que dices, pero no tenemos el dinero."
+    },
+    {
+     "en": "\"I can't stand him.\" — \"Neither can I.\"",
+     "es": "«No lo soporto.» — «Yo tampoco.»"
+    }
+   ],
+   "watchOut": {
+    "en": "After so and neither, use the auxiliary first: \"So do I\", not \"So I do\". \"Me too\" is fine for positives; for negatives, \"me neither\".",
+    "es": "Tras so y neither, primero el auxiliar: «So do I», no «So I do». «Me too» vale para afirmaciones; para negaciones, «me neither»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "\"I've never been there.\" — \"Neither ___ I.\"",
+     "accept": [
+      "have"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "do",
+        "did"
+       ],
+       "feedback": {
+        "en": "Repeat the auxiliary: I've → have.",
+        "es": "Repite el auxiliar: I've → have."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "I've → Neither have I.",
+      "es": "I've → Neither have I."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"I'm really tired.\" — \"___\"",
+     "options": [
+      "So am I.",
+      "So do I.",
+      "So I am."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "I'm → So am I.",
+      "es": "I'm → So am I."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Your boss says: \"Let's meet at seven a.m.\" The most polite disagreement:",
+     "options": [
+      "I see why, but don't you think that's a bit early?",
+      "You're wrong. Nobody wants to be here at that time.",
+      "I'm not agree with seven, it's better at nine."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Partial agreement + negative question + a bit.",
+      "es": "Acuerdo parcial + pregunta negativa + a bit."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "I'm ___ I don't agree with that.",
+     "accept": [
+      "afraid",
+      "sorry"
+     ],
+     "explanation": {
+      "en": "I'm afraid = lo siento, pero. It is not about fear.",
+      "es": "I'm afraid = lo siento, pero. No tiene que ver con el miedo."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Don't",
+      "you",
+      "think",
+      "it",
+      "would",
+      "be",
+      "better",
+      "to",
+      "wait?"
+     ],
+     "accept": [
+      "Don't you think it would be better to wait?"
+     ],
+     "explanation": {
+      "en": "A negative question suggests an opinion.",
+      "es": "Una pregunta negativa sugiere una opinión."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "interaction",
+   "title": "The office move",
+   "dialogue": "d-w09-the-office-move",
+   "difficulty": "challenge",
+   "followUp": {
+    "en": "Repeat the scene with the opposite opinion: you love the idea and Priya doesn't.",
+    "es": "Repite la escena con la opinión contraria: a ti te encanta la idea y a Priya no."
+   }
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Both sides of the table",
+   "repeat": [
+    {
+     "text": "You've got a point, but I'm not completely convinced.",
+     "es": "Tienes algo de razón, pero no estoy del todo convencido."
+    },
+    {
+     "text": "I agree to some extent.",
+     "es": "Estoy de acuerdo hasta cierto punto."
+    },
+    {
+     "text": "Don't you think that's a bit risky?",
+     "es": "¿No crees que es un poco arriesgado?"
+    }
+   ],
+   "challenge": {
+    "prompt": "You and a friend are planning a holiday. You want nature and a tent; your friend wants a city and a hotel. Play both voices: two polite disagreements, one agreement with so or neither, and a compromise.",
+    "promptEs": "Un amigo y tú planean unas vacaciones. Tú quieres naturaleza y tienda de campaña; tu amigo, ciudad y hotel. Haz las dos voces: dos desacuerdos amables, un acuerdo con so o neither y un punto medio.",
+    "seconds": [
+     70,
+     100
+    ],
+    "think": "Say your friend's best argument to yourself in English. Is it stronger than yours?",
+    "prepare": [
+     "your plan and reason",
+     "your friend's plan and reason",
+     "so / neither",
+     "the compromise"
+    ],
+    "model": "I'd love to go camping by a lake. — That sounds peaceful, but don't you think it'll be cold in October? I was thinking of Lisbon. — Lisbon's lovely, but I'm not sure about the prices. And I can't stand crowds. — Neither can I, to be honest. But I need a proper shower! — Fair enough. How about a small cabin near Sintra? There's a forest, and Lisbon is forty minutes away by train. — A cabin with a shower? You've got a deal.",
+    "followUps": [
+     "\"I think people who are late are rude.\" Agree or disagree politely.",
+     "Your friend says: \"I don't trust doctors.\" Respond.",
+     "Suggest a compromise: one flatmate is hot and the other is cold."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I accepted part of the other view before disagreeing.",
+      "es": "Acepté parte de la otra opinión antes de discrepar."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The compromise gave something to both people.",
+      "es": "El punto medio daba algo a los dos."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Estoy de acuerdo contigo.\" I ___ you.",
+     "accept": [
+      "agree with"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "am agree with",
+        "'m agree with"
+       ],
+       "feedback": {
+        "en": "Agree is the verb; no am.",
+        "es": "Agree es el verbo; sin am."
+       }
+      }
+     ],
+     "vocab": "w09-agree-with"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Yo tampoco.\" (They say: \"I don't smoke.\") Neither ___.",
+     "accept": [
+      "do I"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "I do"
+       ],
+       "feedback": {
+        "en": "Auxiliary first: neither do I.",
+        "es": "Primero el auxiliar: neither do I."
+       }
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Por otro lado\" in English: on the other ___",
+     "accept": [
+      "hand"
+     ],
+     "vocab": "w09-on-the-other-hand"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"Compromiso\" as in \"work duty\" is…",
+     "options": [
+      "commitment",
+      "compromise",
+      "argument"
+     ],
+     "answer": 0,
+     "vocab": "w09-compromise"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "That's a fair point.",
+     "accept": [
+      "That's a fair point."
+     ],
+     "vocab": "w09-fair"
+    }
+   ]
+  }
+ ]
+}

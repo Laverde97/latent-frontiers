@@ -1,0 +1,600 @@
+{
+ "id": "w15-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Debating respectfully",
+ "level": "B2",
+ "week": 15,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can challenge an argument, not the person, and keep a debate respectful.",
+   "es": "Puedo cuestionar un argumento, no a la persona, y mantener el debate respetuoso."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w15-concede",
+  "w15-counterargument",
+  "w15-flaw",
+  "w15-assumption",
+  "w15-beside-the-point",
+  "w15-misleading",
+  "w15-with-respect"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Before you answer an argument, repeat it fairly. If the other person says \"Yes, exactly\", you have earned the right to disagree.",
+  "es": "Antes de responder a un argumento, repítelo con justicia. Si la otra persona dice «Yes, exactly», te has ganado el derecho a discrepar."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Debating without wounds",
+   "items": [
+    "w15-concede",
+    "w15-counterargument",
+    "w15-flaw",
+    "w15-assumption",
+    "w15-beside-the-point",
+    "w15-misleading",
+    "w15-with-respect"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"You think everyone has a car, but many people don't.\" The speaker has found a wrong…",
+     "options": [
+      "assumption",
+      "counterargument",
+      "concession"
+     ],
+     "answer": 0,
+     "vocab": "w15-assumption"
+    },
+    {
+     "id": "v2",
+     "type": "mcq",
+     "prompt": "A bar chart that starts at 95 instead of 0 is often…",
+     "options": [
+      "misleading",
+      "beside the point",
+      "conceded"
+     ],
+     "answer": 0,
+     "vocab": "w15-misleading"
+    },
+    {
+     "id": "v3",
+     "type": "gap",
+     "prompt": "OK, I ___ that the first year was a success. The second wasn't, though.",
+     "accept": [
+      "concede",
+      "admit",
+      "accept"
+     ],
+     "vocab": "w15-concede"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "We're discussing safety. The colour of the building is beside the ___.",
+     "accept": [
+      "point"
+     ],
+     "vocab": "w15-beside-the-point"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "The best reply to \"You're too young to understand politics\":",
+     "options": [
+      "My age is beside the point. What about the argument?",
+      "You are too old to understand it properly yourself.",
+      "With respect, you don't know anything about politics."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It returns to the argument without attacking the person.",
+      "es": "Vuelve al argumento sin atacar a la persona."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "A debate about uniforms",
+   "lines": [
+    {
+     "speaker": "Callum",
+     "text": "Uniforms make everyone equal. You can't tell who's rich and who isn't.",
+     "es": "El uniforme nos hace iguales. No se sabe quién tiene dinero y quién no.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Zainab",
+     "text": "So, if I've understood you, your point is that uniforms hide differences in money. Is that fair?",
+     "es": "O sea, si te he entendido, dices que el uniforme oculta las diferencias de dinero. ¿Es así?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Callum",
+     "text": "Yes, exactly.",
+     "es": "Sí, exacto.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Zainab",
+     "text": "I can see the appeal of that. But doesn't it assume that clothes are the only sign? People look at your phone, your shoes, your holidays.",
+     "es": "Entiendo su atractivo. Pero ¿no supone que la ropa es la única señal? La gente mira el celular, los zapatos, las vacaciones.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Callum",
+     "text": "OK, I'll concede that. But it's one less thing to worry about at seven in the morning.",
+     "es": "Bien, eso lo admito. Pero es una preocupación menos a las siete de la mañana.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Zainab",
+     "text": "That's a stronger argument, actually. I'd still question the price, though. My brother's blazer cost ninety pounds.",
+     "es": "Ese argumento es más fuerte, la verdad. Aun así, cuestionaría el precio. La americana de mi hermano costó noventa libras.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Callum",
+     "text": "Then isn't the problem the price rather than the uniform?",
+     "es": "Entonces, ¿el problema no es el precio más que el uniforme?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Zainab",
+     "text": "Hm. That's a good question. Maybe it is.",
+     "es": "Mm. Buena pregunta. Quizá sí.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Two students debate school uniforms. Notice how Zainab repeats Callum's argument before she answers.",
+    "es": "Dos estudiantes debaten sobre los uniformes. Fíjate en cómo Zainab repite el argumento de Callum antes de responder."
+   },
+   "shadow": [
+    1,
+    3,
+    6
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What is Zainab's first move?",
+     "options": [
+      "She checks she has understood.",
+      "She attacks his logic directly.",
+      "She gives her own opinion."
+     ],
+     "answer": 0,
+     "quote": [
+      "So, if I've understood you, your point is that uniforms hide differences in money. Is that fair?"
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does she say is wrong with his first argument?",
+     "options": [
+      "Clothes aren't the only sign.",
+      "It is based on false numbers.",
+      "It ignores teachers' opinions."
+     ],
+     "answer": 0,
+     "quote": [
+      "I can see the appeal of that. But doesn't it assume that clothes are the only sign? People look at your phone, your shoes, your holidays."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How does the debate end?",
+     "options": [
+      "Both have moved a little.",
+      "Callum wins and Zainab gives up.",
+      "They refuse to continue."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Callum concedes a point; Zainab admits the problem may be the price.",
+      "es": "Callum admite un punto; Zainab reconoce que el problema quizá sea el precio."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "I can see the appeal of that.",
+     "accept": [
+      "I can see the appeal of that."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Concession: although, despite, however",
+   "explanation": {
+    "en": "To accept one fact and defend another, use concession. Although / even though + sentence: Although it was expensive, it worked. Despite / in spite of + noun or -ing: Despite the cost, it worked. However starts a new sentence, with a comma: It was expensive. However, it worked. Put the idea you want people to remember in the main clause.",
+    "es": "Para aceptar un hecho y defender otro, usa la concesión. Although / even though + oración: Although it was expensive, it worked. Despite / in spite of + sustantivo o -ing: Despite the cost, it worked. However abre frase nueva, con coma: It was expensive. However, it worked. Pon en la oración principal la idea que quieres que recuerden."
+   },
+   "table": {
+    "head": [
+     "Link",
+     "Followed by",
+     "Example"
+    ],
+    "rows": [
+     [
+      "although, even though",
+      "subject + verb",
+      "Although I agree with her, I'll vote no."
+     ],
+     [
+      "despite, in spite of",
+      "noun / -ing",
+      "Despite agreeing with her, I'll vote no."
+     ],
+     [
+      "however",
+      "new sentence",
+      "I agree with her. However, I'll vote no."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Even though he apologised, she didn't come back.",
+     "es": "Aunque se disculpó, ella no volvió."
+    },
+    {
+     "en": "In spite of the rain, thousands of people marched.",
+     "es": "A pesar de la lluvia, miles de personas se manifestaron."
+    }
+   ],
+   "watchOut": {
+    "en": "Not \"despite of\": it is despite, or in spite of. And not \"Although…, but…\": one link is enough.",
+    "es": "No «despite of»: es despite, o in spite of. Y no «Although…, but…»: basta un conector."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "Despite the evidence, he refused to change his mind.",
+      "Despite of the evidence, he refused to change his mind.",
+      "Despite the evidence was clear, he refused to change his mind."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "despite + noun, with no of.",
+      "es": "despite + sustantivo, sin of."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "___ I see your point, I can't agree.",
+     "accept": [
+      "Although",
+      "Though",
+      "While",
+      "Even though"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "Despite",
+        "However"
+       ],
+       "feedback": {
+        "en": "A full sentence follows (I see), so use although.",
+        "es": "Sigue una oración (I see), así que usa although."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "although + subject + verb.",
+      "es": "although + sujeto + verbo."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "In spite of ___ (be) tired, she won the debate.",
+     "accept": [
+      "being"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "be",
+        "was",
+        "to be"
+       ],
+       "feedback": {
+        "en": "After in spite of use -ing: being.",
+        "es": "Tras in spite of, usa -ing: being."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "preposition + -ing.",
+      "es": "preposición + -ing."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Correct the sentence \"Although it's late, but I'll stay.\"",
+     "options": [
+      "Although it's late, I'll stay.",
+      "However it's late, I'll stay.",
+      "Although it's late, however I'll stay."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Use only one linking word.",
+      "es": "Usa un solo conector."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "You want readers to remember that the plan works. Which is better?",
+     "options": [
+      "Although it is slow, the plan works.",
+      "Although the plan works, it is slow.",
+      "The plan works, but it is slow."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The main clause carries the weight.",
+      "es": "La oración principal lleva el peso."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "pronunciation",
+   "title": "Polite but firm",
+   "focus": "fall–rise ↘↗ on the part you accept, fall ↘ on the part you defend",
+   "tip": {
+    "en": "\"It's ↘↗CHEAP…\" tells the listener that a \"but\" is coming, even if you don't say it. Finish your own point with a clear fall.",
+    "es": "«It's ↘↗CHEAP…» avisa de que viene un «but», aunque no lo digas. Termina tu idea con una bajada clara."
+   },
+   "repeat": [
+    {
+     "text": "It's a nice idea…",
+     "es": "Es una idea bonita…",
+     "ipa": "ɪts ə ˈnaɪs aɪˈdɪə"
+    },
+    {
+     "text": "I can see the appeal of that, but I'm not convinced.",
+     "es": "Le veo el atractivo, pero no me convence."
+    },
+    {
+     "text": "That's true. However, it doesn't answer my question.",
+     "es": "Es cierto. Sin embargo, no responde a mi pregunta."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "dictation",
+     "audio": "I'll concede that, but it doesn't change my view.",
+     "accept": [
+      "I'll concede that, but it doesn't change my view."
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "Someone says \"The food was ↘↗good…\" with a fall and a rise. What is probably next?",
+     "options": [
+      "but the service was terrible.",
+      "and the service was perfect.",
+      "so I'll go back tomorrow."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The fall–rise suggests a reservation.",
+      "es": "La bajada y subida sugiere una reserva."
+     }
+    },
+    {
+     "id": "p3",
+     "type": "minimalPair",
+     "pair": [
+      "flaw",
+      "flow"
+     ],
+     "say": "flaw"
+    },
+    {
+     "id": "p4",
+     "type": "mcq",
+     "prompt": "In \"flaw\" and \"floor\", most speakers in the south of England…",
+     "options": [
+      "pronounce both words the same.",
+      "pronounce the r in floor strongly.",
+      "say flaw with two syllables."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Without a pronounced r, both are /flɔː/. In American English they are different.",
+      "es": "Sin r pronunciada, ambas son /flɔː/. En inglés americano son distintas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "The strongest version",
+   "repeat": [
+    {
+     "text": "If I've understood you correctly, you're saying that it's unfair.",
+     "es": "Si te he entendido bien, dices que es injusto."
+    },
+    {
+     "text": "I'll concede that, but it doesn't change my view.",
+     "es": "Eso lo admito, pero no cambia mi opinión."
+    },
+    {
+     "text": "Isn't that based on an assumption?",
+     "es": "¿No se basa eso en una suposición?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Take an opinion that you do not share, for example \"Children should not have phones before sixteen\". First present it in its strongest version. Then concede one point, question one assumption and close respectfully.",
+    "promptEs": "Toma una opinión que no compartes, por ejemplo «Los niños no deberían tener celular antes de los dieciséis». Primero preséntala en su versión más fuerte. Luego admite un punto, cuestiona una suposición y cierra con respeto.",
+    "seconds": [
+     80,
+     120
+    ],
+    "think": "Say the other side's best argument in English until it almost convinces you.",
+    "prepare": [
+     "the strongest version",
+     "the point I concede",
+     "the assumption",
+     "a respectful close"
+    ],
+    "model": "The case against phones before sixteen is stronger than people think. If I put it fairly, it goes like this: attention is like a muscle, phones are designed to interrupt it, and a child can't be expected to resist what adults can't resist. I'll concede all three. Even so, I think the conclusion assumes something, namely that children learn self-control simply by getting older. My own experience is that you learn it by practising, with someone next to you. So although I share the worry, I'd rather give a twelve-year-old a simple phone and clear rules than give a sixteen-year-old everything at once. I may be wrong, and I'd love to see what other families have tried.",
+    "followUps": [
+     "\"That's easy to say if you don't have children.\" Reply without getting angry.",
+     "Concede a point about a football team or a singer that you dislike.",
+     "What do you do when somebody interrupts you?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The other side would accept my summary of their view.",
+      "es": "El otro lado aceptaría mi resumen de su postura."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I questioned the argument, not the person.",
+      "es": "Cuestioné el argumento, no a la persona."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"A pesar del precio\": ___ the price",
+     "accept": [
+      "despite",
+      "in spite of"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "despite of"
+       ],
+       "feedback": {
+        "en": "Despite has no of.",
+        "es": "Despite no lleva of."
+       }
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Eso no viene al caso.\" That's beside the ___.",
+     "accept": [
+      "point"
+     ],
+     "vocab": "w15-beside-the-point"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "An idea that you accept without checking it:",
+     "options": [
+      "an assumption",
+      "a flaw",
+      "a concession"
+     ],
+     "answer": 0,
+     "vocab": "w15-assumption"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Although",
+      "he",
+      "was",
+      "right,",
+      "nobody",
+      "listened",
+      "to",
+      "him."
+     ],
+     "accept": [
+      "Although he was right, nobody listened to him.",
+      "Nobody listened to him although he was right."
+     ]
+    },
+    {
+     "id": "q5",
+     "type": "gap",
+     "prompt": "\"Hay un fallo en tu argumento.\" There's a ___ in your argument.",
+     "accept": [
+      "flaw",
+      "weakness"
+     ],
+     "vocab": "w15-flaw"
+    }
+   ]
+  }
+ ]
+}

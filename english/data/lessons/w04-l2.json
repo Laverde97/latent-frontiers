@@ -1,0 +1,566 @@
+{
+ "id": "w04-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "How much is it? Prices",
+ "level": "A1",
+ "week": 4,
+ "minutes": 45,
+ "objectives": [
+  {
+   "en": "I can ask for prices, understand them and pay.",
+   "es": "Puedo preguntar precios, entenderlos y pagar."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w04-price",
+  "w04-cheap",
+  "w04-expensive",
+  "w04-cost",
+  "w04-pay",
+  "w04-cash",
+  "w04-change",
+  "w04-receipt"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "$7.50 is \"seven fifty\", not \"seven point fifty\". $15 is fif-TEEN; $50 is FIF-ty.",
+  "es": "$7.50 se dice «seven fifty», no «seven point fifty». $15 es fif-TEEN; $50 es FIF-ty."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Money",
+   "items": [
+    "w04-price",
+    "w04-cheap",
+    "w04-expensive",
+    "w04-cost",
+    "w04-pay",
+    "w04-cash",
+    "w04-change",
+    "w04-receipt"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "$900 for a pair of socks! They are…",
+     "options": [
+      "expensive",
+      "cheap",
+      "cash"
+     ],
+     "answer": 0,
+     "vocab": "w04-expensive"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "You pay with a $20 bill. It costs $15. The seller gives you $5: that is your ___.",
+     "accept": [
+      "change"
+     ],
+     "vocab": "w04-change"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"¿Me da el recibo?\" You want the…",
+     "options": [
+      "receipt",
+      "recipe",
+      "price"
+     ],
+     "answer": 0,
+     "vocab": "w04-receipt"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "How much does it ___?",
+     "accept": [
+      "cost"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "costs"
+       ],
+       "feedback": {
+        "en": "After does, no -s.",
+        "es": "Después de does, sin -s."
+       }
+      }
+     ],
+     "vocab": "w04-cost"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "Coins and bills are…",
+     "options": [
+      "cash",
+      "card",
+      "receipt"
+     ],
+     "answer": 0,
+     "vocab": "w04-cash"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Three prices",
+   "lines": [
+    {
+     "speaker": "Mia",
+     "text": "Excuse me, how much is this blue hat?",
+     "es": "Perdone, ¿cuánto cuesta este sombrero azul?"
+    },
+    {
+     "speaker": "Clerk",
+     "text": "It's thirteen dollars.",
+     "es": "Trece dólares."
+    },
+    {
+     "speaker": "Mia",
+     "text": "Thirty?",
+     "es": "¿Treinta?"
+    },
+    {
+     "speaker": "Clerk",
+     "text": "No, thirteen. One three.",
+     "es": "No, trece. Uno tres."
+    },
+    {
+     "speaker": "Mia",
+     "text": "Oh, that's cheap! And how much are these shoes?",
+     "es": "¡Ah, qué barato! ¿Y cuánto cuestan estos zapatos?"
+    },
+    {
+     "speaker": "Clerk",
+     "text": "They're eighty-nine ninety-nine.",
+     "es": "Ochenta y nueve con noventa y nueve."
+    },
+    {
+     "speaker": "Mia",
+     "text": "Hmm. Just the hat, please. Can I pay by card?",
+     "es": "Mm. Solo el sombrero, por favor. ¿Puedo pagar con tarjeta?"
+    },
+    {
+     "speaker": "Clerk",
+     "text": "Sure. Do you want your receipt?",
+     "es": "Claro. ¿Quiere el recibo?"
+    }
+   ],
+   "intro": {
+    "en": "Listen to three short scenes in shops. Write the prices before you read.",
+    "es": "Escucha tres escenas cortas en tiendas. Escribe los precios antes de leer."
+   },
+   "shadow": [
+    0,
+    4,
+    6
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "How much is the hat?",
+     "options": [
+      "$13",
+      "$30",
+      "$33"
+     ],
+     "answer": 0,
+     "quote": [
+      "No, thirteen. One three."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How does the clerk explain the number?",
+     "options": [
+      "He says each digit.",
+      "He writes it on paper.",
+      "He shows his fingers."
+     ],
+     "answer": 0,
+     "quote": [
+      "No, thirteen. One three."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why doesn't Mia buy the shoes?",
+     "options": [
+      "They are expensive.",
+      "They are the wrong color.",
+      "She has no card."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She says \"Hmm. Just the hat\" after she hears the price.",
+      "es": "Dice «Hmm. Just the hat» al oír el precio."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "How much are these shoes?",
+     "accept": [
+      "How much are these shoes?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "How much is…? This, that, these, those",
+   "explanation": {
+    "en": "One thing near you: this. One thing far: that. Two or more near: these. Two or more far: those. Then ask: How much is this? How much are these? You can also use cost: How much does it cost? How much do they cost?",
+    "es": "Una cosa cerca: this. Una cosa lejos: that. Dos o más cerca: these. Dos o más lejos: those. Luego pregunta: How much is this? How much are these? También puedes usar cost: How much does it cost? How much do they cost?"
+   },
+   "table": {
+    "head": [
+     "",
+     "Near",
+     "Far"
+    ],
+    "rows": [
+     [
+      "one",
+      "this hat",
+      "that hat"
+     ],
+     [
+      "two or more",
+      "these hats",
+      "those hats"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "How much are those oranges?",
+     "es": "¿Cuánto cuestan esas naranjas?"
+    },
+    {
+     "en": "This bag is $20, but that one is $12.",
+     "es": "Esta bolsa cuesta 20 $, pero esa cuesta 12 $."
+    }
+   ],
+   "watchOut": {
+    "en": "This has a short i; these has a long i and a z sound at the end.",
+    "es": "This lleva i corta; these, i larga y termina con sonido de abeja (z)."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "How much ___ these pants?",
+     "accept": [
+      "are"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "is"
+       ],
+       "feedback": {
+        "en": "These pants: plural, are.",
+        "es": "These pants: plural, are."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "these → are.",
+      "es": "these → are."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "You hold two apples in your hand. You ask:",
+     "options": [
+      "How much are these?",
+      "How much is those?",
+      "How much are that?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Two and near: these.",
+      "es": "Dos y cerca: these."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "The watch is far from you, in a window. You ask:",
+     "options": [
+      "How much is that watch?",
+      "How much is these watch?",
+      "How much are this watch?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "One and far: that.",
+      "es": "Uno y lejos: that."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "How",
+      "much",
+      "does",
+      "this",
+      "shirt",
+      "cost?"
+     ],
+     "accept": [
+      "How much does this shirt cost?"
+     ],
+     "explanation": {
+      "en": "How much + does + this shirt + cost.",
+      "es": "How much + does + this shirt + cost."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"$4.25\" is…",
+     "options": [
+      "four twenty-five",
+      "four point two five",
+      "forty-two five"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Say dollars and cents as two numbers.",
+      "es": "Di dólares y centavos como dos números."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "pronunciation",
+   "title": "Thirteen or thirty?",
+   "focus": "thir-TEEN · THIR-ty",
+   "tip": {
+    "en": "In -teen numbers, the second part is long and strong. In -ty numbers, the first part is strong and -ty is short. If people don't understand, say the digits: \"one three\".",
+    "es": "En los números -teen, la segunda parte es larga y fuerte. En los -ty, la primera es fuerte y -ty es corta. Si no te entienden, di las cifras: «one three»."
+   },
+   "repeat": [
+    {
+     "text": "It's thirteen dollars.",
+     "es": "Son trece dólares.",
+     "ipa": "/ˌθɜːrˈtiːn/"
+    },
+    {
+     "text": "It's thirty dollars.",
+     "es": "Son treinta dólares.",
+     "ipa": "/ˈθɜːrti/"
+    },
+    {
+     "text": "Fifteen, not fifty.",
+     "es": "Quince, no cincuenta.",
+     "ipa": "/ˌfɪfˈtiːn/ – /ˈfɪfti/"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "minimalPair",
+     "pair": [
+      "fifteen",
+      "fifty"
+     ],
+     "say": "fifteen"
+    },
+    {
+     "id": "p2",
+     "type": "minimalPair",
+     "pair": [
+      "eighteen",
+      "eighty"
+     ],
+     "say": "eighteen"
+    },
+    {
+     "id": "p3",
+     "type": "mcq",
+     "prompt": "You hear a long, strong \"TEEN\" at the end. The number is…",
+     "options": [
+      "16",
+      "60",
+      "66"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A strong ending: sixteen.",
+      "es": "Final fuerte: sixteen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "In the shop",
+   "repeat": [
+    {
+     "text": "Excuse me, how much is this one?",
+     "es": "Perdone, ¿cuánto cuesta este?"
+    },
+    {
+     "text": "That's too expensive for me.",
+     "es": "Es demasiado caro para mí."
+    },
+    {
+     "text": "Can I pay in cash?",
+     "es": "¿Puedo pagar en efectivo?"
+    }
+   ],
+   "challenge": {
+    "prompt": "You have $40 and you need a present for a friend. Speak with the clerk: ask three prices, say that one thing is too expensive, choose one and pay. Say both parts.",
+    "promptEs": "Tienes 40 $ y necesitas un regalo para un amigo. Habla con el dependiente: pregunta tres precios, di que algo es demasiado caro, elige y paga. Haz las dos voces.",
+    "seconds": [
+     35,
+     65
+    ],
+    "think": "Look at three objects near you. Say a price for each one in English: \"It's twenty-two fifty.\"",
+    "prepare": [
+     "How much is…?",
+     "How much are…?",
+     "too expensive",
+     "I'll take it",
+     "card or cash"
+    ],
+    "model": "Excuse me, how much is this scarf? — It's forty-five dollars. — Oh, that's too expensive for me. How much are those cups? — They're twelve fifty each. — And this small lamp? — It's eighteen dollars. — Eighteen or eighty? — Eighteen! — Great, I'll take the lamp. Can I pay by card? — Of course. Here's your receipt. — Thank you! Goodbye.",
+    "followUps": [
+     "How much is a coffee in your city?",
+     "What is expensive in your country?",
+     "Do you pay by card or in cash?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used this, that, these or those.",
+      "es": "Usé this, that, these o those."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The prices were clear.",
+      "es": "Los precios fueron claros."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"¿Cuánto cuestan estos?\" How much are ___?",
+     "accept": [
+      "these"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "this"
+       ],
+       "feedback": {
+        "en": "Plural: these.",
+        "es": "Plural: these."
+       }
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Pagar en efectivo\": pay in ___",
+     "accept": [
+      "cash"
+     ],
+     "vocab": "w04-cash"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"It's $30.\" You hear…",
+     "options": [
+      "THIR-ty",
+      "thir-TEEN",
+      "thirty-TEEN"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "$30: the first part is strong. $13 is thir-TEEN.",
+      "es": "$30: la primera parte es fuerte. $13 es thir-TEEN."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "dictation",
+     "audio": "How much does it cost?",
+     "accept": [
+      "How much does it cost?"
+     ],
+     "vocab": "w04-cost"
+    },
+    {
+     "id": "q5",
+     "type": "gap",
+     "prompt": "The opposite of cheap: ___",
+     "accept": [
+      "expensive"
+     ],
+     "vocab": "w04-expensive"
+    }
+   ]
+  }
+ ]
+}

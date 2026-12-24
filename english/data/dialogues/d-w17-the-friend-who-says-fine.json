@@ -1,0 +1,124 @@
+{
+ "id": "d-w17-the-friend-who-says-fine",
+ "title": "The friend who says \"fine\"",
+ "level": "B2",
+ "minutes": 4,
+ "goal": {
+  "en": "Pick up on hints, check your inference gently and don't jump to conclusions.",
+  "es": "Captar indirectas, comprobar tu inferencia con tacto y no precipitarte."
+ },
+ "setting": {
+  "en": "Your friend Rowan rings. Everything is \"fine\". Something in the answers suggests that it isn't.",
+  "es": "Te llama tu amigo Rowan. Todo está «fine». Algo en sus respuestas sugiere que no."
+ },
+ "roles": {
+  "bot": "Rowan"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Hi. No, nothing special. I'm fine. I just thought I'd ring. On a Tuesday. At eleven at night.",
+   "es": "Hola. No, nada especial. Estoy bien. Se me ocurrió llamar. Un martes. A las once de la noche.",
+   "options": [
+    {
+     "text": "It's lovely to hear you. You don't usually ring this late, though. Is everything all right?",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "You name the evidence and leave the door open.",
+      "es": "Nombras la prueba y dejas la puerta abierta."
+     }
+    },
+    {
+     "text": "Are you OK?",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Kind. Mention what you noticed, and it's harder to answer \"fine\".",
+      "es": "Amable. Menciona lo que notaste y será más difícil responder «fine»."
+     }
+    },
+    {
+     "text": "You've lost your job, haven't you?",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "That's jumping to conclusions.",
+      "es": "Eso es precipitarse."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Oh, you know. Leah's gone to stay with her sister for a while. The flat's very tidy.",
+   "es": "Bueno, ya sabes. Leah se ha ido un tiempo con su hermana. El apartamento está muy ordenado.",
+   "options": [
+    {
+     "text": "That sounds quiet. Do you want to talk about it, or shall we talk about something else?",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "You understood, and you let him choose.",
+      "es": "Entendiste y le dejas elegir."
+     }
+    },
+    {
+     "text": "How long is she staying?",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "A practical question. The feeling is in \"very tidy\".",
+      "es": "Pregunta práctica. El sentimiento está en «very tidy»."
+     }
+    },
+    {
+     "text": "Oh good, tidy flats are great!",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "He wasn't talking about cleaning.",
+      "es": "No hablaba de la limpieza."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "There's not much to say. I made a lasagne for four. I don't know why.",
+   "es": "No hay mucho que decir. Hice una lasaña para cuatro. No sé por qué.",
+   "options": [
+    {
+     "text": "Then I could be there in half an hour with a fork. Unless you'd rather be on your own tonight?",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "You take the hint and check it.",
+      "es": "Captas la indirecta y la compruebas."
+     }
+    },
+    {
+     "text": "You must be hungry.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Literally possible! But who is the lasagne for?",
+      "es": "¡Literalmente posible! ¿Pero para quién es la lasaña?"
+     }
+    },
+    {
+     "text": "You mustn't be hungry.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "For a deduction: you can't be hungry. And the hint is still waiting.",
+      "es": "Para deducir: you can't be hungry. Y la indirecta sigue esperando."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "No. No, that'd be… I'd like that. Bring two forks. I can't find ours.",
+   "es": "No. No, eso sería… me gustaría. Trae dos tenedores. No encuentro los nuestros.",
+   "end": true
+  }
+ }
+}

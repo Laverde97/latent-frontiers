@@ -1,0 +1,157 @@
+{
+ "id": "d-w10-the-lost-laptop",
+ "title": "The lost laptop",
+ "level": "B1",
+ "minutes": 4,
+ "goal": {
+  "en": "Give a clear account in the right order: background, event, what had happened before, what you did.",
+  "es": "Dar un relato claro y ordenado: contexto, hecho, qué había pasado antes y qué hiciste."
+ },
+ "setting": {
+  "en": "You are at a police station. Your laptop has disappeared from a café. Tell the officer what happened.",
+  "es": "Estás en una comisaría. Tu portátil ha desaparecido de una cafetería. Cuéntale al agente qué pasó."
+ },
+ "roles": {
+  "bot": "Officer Doyle"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Take your time. What were you doing when you noticed it was missing?",
+   "es": "Tómese su tiempo. ¿Qué estaba haciendo cuando notó que faltaba?",
+   "options": [
+    {
+     "text": "I was paying at the counter. When I went back to my table, it wasn't there.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "Background in progress, then the event. Very clear.",
+      "es": "Fondo en curso y luego el hecho. Muy claro."
+     }
+    },
+    {
+     "text": "I paid and my laptop wasn't there.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Understandable. \"I was paying when…\" gives the exact moment.",
+      "es": "Se entiende. «I was paying when…» da el momento exacto."
+     }
+    },
+    {
+     "text": "I am paying and my laptop is not there.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "This happened in the past: I was paying… it wasn't there.",
+      "es": "Ocurrió en el pasado: I was paying… it wasn't there."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "I see. Had you left it on the table?",
+   "es": "Entiendo. ¿Lo había dejado en la mesa?",
+   "options": [
+    {
+     "text": "Yes, I'd left it there for about two minutes, under my coat.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "You step back with had and add a useful detail.",
+      "es": "Retrocedes con had y añades un detalle útil."
+     }
+    },
+    {
+     "text": "Yes, I left it there.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Correct. How long? That helps the officer.",
+      "es": "Correcto. ¿Cuánto tiempo? Eso ayuda al agente."
+     }
+    },
+    {
+     "text": "Yes, I have left it on the table since two minutes.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "Say \"I'd left it on the table for two minutes\".",
+      "es": "Di «I'd left it on the table for two minutes»."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Did you notice anyone nearby?",
+   "es": "¿Se fijó en alguien cerca?",
+   "options": [
+    {
+     "text": "A man was sitting behind me. He was wearing a green cap. By the time I came back, he'd gone.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "A description plus the order of events. Excellent.",
+      "es": "Descripción y orden de los hechos. Excelente."
+     }
+    },
+    {
+     "text": "There was a man with a green cap.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good detail. Where was he? What was he doing?",
+      "es": "Buen detalle. ¿Dónde estaba? ¿Qué hacía?"
+     }
+    },
+    {
+     "text": "Yes, everybody.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "That doesn't help. Choose one person and describe them.",
+      "es": "No ayuda. Elija a una persona y descríbala."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "That's helpful. What did you do then?",
+   "es": "Eso ayuda. ¿Qué hizo entonces?",
+   "options": [
+    {
+     "text": "First I asked the staff, and as soon as they said no, I came straight here.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "Ordered and brief.",
+      "es": "Ordenado y breve."
+     }
+    },
+    {
+     "text": "I asked and I came.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Clear but thin. Add first, then or as soon as.",
+      "es": "Claro pero escaso. Añada first, then o as soon as."
+     }
+    },
+    {
+     "text": "I was asking and I was coming.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "These events move the story: I asked, and then I came.",
+      "es": "Estos hechos hacen avanzar la historia: I asked, and then I came."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Well, I've got good news. A man in a green cap handed in a laptop ten minutes ago. He thought you'd forgotten it.",
+   "es": "Pues tengo buenas noticias. Un hombre con gorra verde ha entregado un portátil hace diez minutos. Pensaba que usted lo había olvidado.",
+   "end": true
+  }
+ }
+}

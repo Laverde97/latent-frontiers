@@ -1,0 +1,157 @@
+{
+ "id": "d-w18-the-article-that-must-be-corrected",
+ "title": "The article that must be corrected",
+ "level": "B2",
+ "minutes": 4,
+ "goal": {
+  "en": "Report accurately, apologise with the right grammar and speculate tactfully.",
+  "es": "Informar con exactitud, disculparte con la gramática correcta y especular con tacto."
+ },
+ "setting": {
+  "en": "You work for the newspaper. You're ringing Mr Bascombe to apologise and to check the correction.",
+  "es": "Trabajas en el periódico. Llamas al señor Bascombe para disculparte y revisar la corrección."
+ },
+ "roles": {
+  "bot": "Mr Bascombe"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Bascombe's Bicycles. Leonard speaking. Alive.",
+   "es": "Bicicletas Bascombe. Habla Leonard. Vivo.",
+   "options": [
+    {
+     "text": "Mr Bascombe, I'm calling from the newspaper. I'd like to apologise for publishing that notice.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "Apologise for + -ing: precise and direct.",
+      "es": "Apologise for + -ing: preciso y directo."
+     }
+    },
+    {
+     "text": "I'm sorry about the article.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Kind. Say who you are first.",
+      "es": "Amable. Di antes quién eres."
+     }
+    },
+    {
+     "text": "We regret to inform you that you died.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "He knows. He read it.",
+      "es": "Ya lo sabe. Lo leyó."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Oh, don't be sorry. How did it happen, though?",
+   "es": "Ah, no se disculpe. ¿Pero cómo pasó?",
+   "options": [
+    {
+     "text": "It had been written in advance, and it was printed by mistake. It should have been checked twice.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "Passives for the process, and should have for responsibility.",
+      "es": "Pasivas para el proceso y should have para la responsabilidad."
+     }
+    },
+    {
+     "text": "My colleague pressed the wrong button.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Possibly true. The newspaper should answer, not one person.",
+      "es": "Quizá sea cierto. Debe responder el periódico, no una persona."
+     }
+    },
+    {
+     "text": "Mistakes were made.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "That hides everything. By whom? What mistakes?",
+      "es": "Eso lo oculta todo. ¿Quién? ¿Qué errores?"
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Well, if you'd checked, I'd never have got my flowers.",
+   "es": "Bueno, si lo hubieran revisado, nunca me habrían llegado las flores.",
+   "options": [
+    {
+     "text": "That's very generous. Is it true that you and a former employee, who you hadn't seen for years, are having lunch?",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "A relative clause and real interest.",
+      "es": "Una relativa e interés real."
+     }
+    },
+    {
+     "text": "Ha! That's true.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "A good laugh. You could ask about the visitor.",
+      "es": "Buena risa. Podrías preguntar por la visita."
+     }
+    },
+    {
+     "text": "If you would have died, it would be worse.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "If you had died… and perhaps don't say it.",
+      "es": "If you had died… y quizá mejor no decirlo."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "On Sunday. He still says he was right in 1997. Now, about that king.",
+   "es": "El domingo. Aún dice que en 1997 tenía razón. Y sobre lo del rey…",
+   "options": [
+    {
+     "text": "You told my colleague that it was a duke and that he never paid. Shall we include that?",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "Accurate reporting and a check.",
+      "es": "Informe exacto y comprobación."
+     }
+    },
+    {
+     "text": "I'll change it to \"duke\".",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good. Confirm the second fact too.",
+      "es": "Bien. Confirma también el segundo dato."
+     }
+    },
+    {
+     "text": "You said me it was a duke.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "You told me that…",
+      "es": "You told me that…"
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Include it. His family may be reading. And tell your editor that she can print the rest when the time comes. Not before.",
+   "es": "Inclúyalo. Puede que lo lea su familia. Y dígale a su directora que puede imprimir el resto a su debido tiempo. Antes no.",
+   "end": true
+  }
+ }
+}

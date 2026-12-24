@@ -1,0 +1,494 @@
+{
+ "id": "w23-review",
+ "kind": "review",
+ "structure": 2,
+ "title": "Week 23 check: complex listening",
+ "level": "C1",
+ "week": 23,
+ "minutes": 75,
+ "objectives": [
+  {
+   "en": "I can follow complex, ironic and varied speech and explain what lies beneath it.",
+   "es": "Puedo seguir un discurso complejo, irónico y variado y explicar qué hay debajo."
+  }
+ ],
+ "prerequisites": [
+  "w23-l1",
+  "w23-l2",
+  "w23-l3",
+  "w23-l4",
+  "w23-l5"
+ ],
+ "vocabIds": [],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Choose one long podcast with two accents that aren't yours. Listen without subtitles. Afterwards record one minute: what they said, what they meant, where they stood.",
+  "es": "Elige un pódcast largo con dos acentos que no sean el tuyo. Escúchalo sin subtítulos. Luego graba un minuto: qué dijeron, qué querían decir y dónde se situaban."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "The prize nobody wanted",
+   "lines": [
+    {
+     "speaker": "Chair",
+     "text": "So we're down to two. The Halloran, and the, er, the long one.",
+     "es": "Quedan dos. El de Halloran y el, eh, el largo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Desmond",
+     "text": "\"The long one\" has a title, Beatrice.",
+     "es": "«El largo» tiene título, Beatrice.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Chair",
+     "text": "It has several, Desmond. They're spread over the first page.",
+     "es": "Tiene varios, Desmond. Están repartidos por toda la primera página.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ruth",
+     "text": "I'll say it plainly, since someone has to. The long one is extraordinary, and I didn't enjoy a minute of it.",
+     "es": "Lo diré claro, ya que alguien tiene que hacerlo. El largo es extraordinario y no disfruté ni un minuto.",
+     "lang": "en-ZA"
+    },
+    {
+     "speaker": "Desmond",
+     "text": "That's a perfectly respectable reason to give it a prize.",
+     "es": "Es un motivo perfectamente respetable para premiarlo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Kiran",
+     "text": "The Halloran is charming. My mother read it in one afternoon. She was very pleased with it. She has since asked me what it was about.",
+     "es": "El de Halloran es encantador. Mi madre lo leyó en una tarde. Le gustó mucho. Después me preguntó de qué trataba.",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Chair",
+     "text": "I take it that's not a vote.",
+     "es": "Supongo que eso no es un voto.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Kiran",
+     "text": "It's an observation.",
+     "es": "Es una observación.",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Desmond",
+     "text": "I should perhaps mention that Halloran and I were at university together.",
+     "es": "Quizá debería mencionar que Halloran y yo fuimos juntos a la universidad.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ruth",
+     "text": "Should you perhaps have mentioned it in March?",
+     "es": "¿Y quizá deberías haberlo mencionado en marzo?",
+     "lang": "en-ZA"
+    },
+    {
+     "speaker": "Desmond",
+     "text": "We weren't friends.",
+     "es": "No éramos amigos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ruth",
+     "text": "No. I've read the chapter with the pompous student in it.",
+     "es": "No. He leído el capítulo donde sale el estudiante pomposo.",
+     "lang": "en-ZA"
+    },
+    {
+     "speaker": "Chair",
+     "text": "Well! Shall we have some tea before we vote?",
+     "es": "¡Bueno! ¿Tomamos un té antes de votar?",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "The committee of a literary prize meets to choose a winner. There's irony, implication and a quiet war. Work out each person's stance before the last line.",
+    "es": "El jurado de un premio literario se reúne para elegir. Hay ironía, insinuaciones y una guerra discreta. Averigua la postura de cada uno antes de la última frase."
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What is the chair's attitude to \"the long one\"?",
+     "options": [
+      "She finds it tiring.",
+      "She forgot to read it.",
+      "She wants it to win."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She pretends to forget its name and jokes about its titles.",
+      "es": "Finge olvidar el nombre y bromea con sus títulos."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does Kiran imply about the Halloran?",
+     "options": [
+      "It's pleasant but easily forgotten.",
+      "It's too difficult for his mother.",
+      "It's the best book of the year."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She enjoyed it and couldn't remember what it was about.",
+      "es": "Lo disfrutó y no recordaba de qué trataba."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why does Desmond's confession matter?",
+     "options": [
+      "He may not be impartial.",
+      "He has written part of the book.",
+      "He wants to leave the committee."
+     ],
+     "answer": 0,
+     "quote": [
+      "I should perhaps mention that Halloran and I were at university together."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What does Ruth suggest with \"the pompous student\"?",
+     "options": [
+      "The character is Desmond.",
+      "Desmond hasn't read the book.",
+      "The author is an unpleasant man."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "So his dislike of the Halloran has a personal reason.",
+      "es": "Así que su antipatía tiene un motivo personal."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "What is the function of the chair's last line?",
+     "options": [
+      "To stop a conflict before it becomes open",
+      "To celebrate that they've reached a decision",
+      "To show that she's thirsty"
+     ],
+     "answer": 0,
+     "quote": [
+      "Well! Shall we have some tea before we vote?"
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "The long one is extraordinary, and I didn't enjoy a minute of it.",
+     "accept": [
+      "The long one is extraordinary, and I didn't enjoy a minute of it."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "The apology",
+   "text": "In 2019 the company that ran the ferries apologised for the accident. I've kept the text, because I use it with my students, and because my cousin was on the boat.\n\n\"We regret that some passengers may have experienced distress,\" it begins. Regret, we note, isn't the same as apologise; one can regret the weather. \"Some\" passengers: which ones, one wonders, enjoyed it? They \"may have\" experienced distress. There is a photograph of forty people standing on the bottom of an upturned boat. It is \"distress\", moreover, that was \"experienced\", as if it had been part of the ticket.\n\n\"Mistakes were made in relation to maintenance procedures.\" I ask my students to find the person in this sentence, and they look for quite a long time. \"To the extent that these fell below our usual high standards, we are sorry.\" The students like this one best. If you read it slowly, it says that there might have been no fall, that the standards are high, and that the sorrow depends on the result of a calculation.\n\nI'm being unfair, of course. Somebody wrote that text in a small room, with a lawyer on each side, and may well have wanted to say something different. A plain apology can cost a company millions, and an honest person can be made to sound like a machine by three careful colleagues. That's not to say that we have to admire the result.\n\nThere was a second apology, as it happens, that never reached the newspapers. The engineer who had signed the last inspection went to each of the houses. He didn't bring a text. My cousin says that he stood in the doorway with his hat in his hands and said, \"I looked at that door, and I thought, it'll last until Monday.\"\n\nI don't use that one with my students. There isn't anything to explain.",
+   "glossary": {
+    "distress": "angustia",
+    "upturned": "volcado",
+    "sorrow": "pesar",
+    "lawyer": "abogado",
+    "doorway": "umbral"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What is the writer's stance towards the official text?",
+     "options": [
+      "Scathing, through close and ironic reading",
+      "Neutral, as a teacher of language",
+      "Grateful, because the company apologised"
+     ],
+     "answer": 0,
+     "quote": [
+      "\"We regret that some passengers may have experienced distress,\" it begins. Regret, we note, isn't the same as apologise; one can regret the weather. \"Some\" passengers: which ones, one wonders, enjoyed it? They \"may have\" experienced distress. There is a photograph of forty people standing on the bottom of an upturned boat. It is \"distress\", moreover, that was \"experienced\", as if it had been part of the ticket.",
+      "\"Mistakes were made in relation to maintenance procedures.\" I ask my students to find the person in this sentence, and they look for quite a long time. \"To the extent that these fell below our usual high standards, we are sorry.\" The students like this one best. If you read it slowly, it says that there might have been no fall, that the standards are high, and that the sorrow depends on the result of a calculation."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why does the writer ask, \"Which ones, one wonders, enjoyed it?\"",
+     "options": [
+      "To show how absurd the word \"some\" is here",
+      "To find out who hadn't been injured",
+      "To criticise the passengers for complaining"
+     ],
+     "answer": 0,
+     "quote": [
+      "\"We regret that some passengers may have experienced distress,\" it begins. Regret, we note, isn't the same as apologise; one can regret the weather. \"Some\" passengers: which ones, one wonders, enjoyed it? They \"may have\" experienced distress. There is a photograph of forty people standing on the bottom of an upturned boat. It is \"distress\", moreover, that was \"experienced\", as if it had been part of the ticket."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What does the exercise with \"Mistakes were made\" show?",
+     "options": [
+      "The passive hides who is responsible.",
+      "Students don't know enough grammar.",
+      "The company had fired the engineer."
+     ],
+     "answer": 0,
+     "quote": [
+      "\"Mistakes were made in relation to maintenance procedures.\" I ask my students to find the person in this sentence, and they look for quite a long time. \"To the extent that these fell below our usual high standards, we are sorry.\" The students like this one best. If you read it slowly, it says that there might have been no fall, that the standards are high, and that the sorrow depends on the result of a calculation."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "In \"I'm being unfair, of course\", the writer…",
+     "options": [
+      "concedes one point only.",
+      "withdraws all the criticism.",
+      "apologises to the engineer."
+     ],
+     "answer": 0,
+     "quote": [
+      "I'm being unfair, of course. Somebody wrote that text in a small room, with a lawyer on each side, and may well have wanted to say something different. A plain apology can cost a company millions, and an honest person can be made to sound like a machine by three careful colleagues. That's not to say that we have to admire the result."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "Why doesn't the writer use the second apology in class?",
+     "options": [
+      "It has nothing to explain.",
+      "It contains grammar mistakes.",
+      "The engineer didn't allow it."
+     ],
+     "answer": 0,
+     "quote": [
+      "I don't use that one with my students. There isn't anything to explain."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "interaction",
+   "title": "Tea with the committee",
+   "dialogue": "d-w23-tea-with-the-committee",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "Reading between somebody's lines",
+   "prompt": "Find or invent a short public text (an apology, a notice, a company message, a reference). Quote two or three phrases and write 220–260 words that analyse what it presupposes, implies and avoids. Show your stance clearly, concede one point in the author's favour and finish with the plain version of what the text means.",
+   "promptEs": "Busca o inventa un texto público breve (disculpa, aviso, mensaje de empresa, recomendación). Cita dos o tres frases y escribe 220–260 palabras sobre qué presupone, insinúa y evita. Muestra tu postura, concede un punto a favor del autor y termina con la versión clara de lo que significa.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 200,
+     "label": {
+      "en": "At least 200 words",
+      "es": "Al menos 200 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 280,
+     "label": {
+      "en": "No more than 280 words",
+      "es": "No más de 280 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(presupposes?|implies|implied|suggests?|hints?|insinuates?|omits?|avoids?)\\b"
+     ],
+     "label": {
+      "en": "Verbs for hidden meaning",
+      "es": "Verbos del sentido oculto"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(admittedly|granted|may well|of course|to be fair|that's not to say)\\b"
+     ],
+     "label": {
+      "en": "A concession",
+      "es": "Una concesión"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\"[^\"]{4,}\""
+     ],
+     "label": {
+      "en": "Quoted words",
+      "es": "Palabras citadas"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(so-called|supposedly|apparently|presumably|hardly|not exactly|rather|allegedly)\\b"
+     ],
+     "label": {
+      "en": "A stance marker",
+      "es": "Un marcador de postura"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My interpretation is supported by the exact words.",
+      "es": "Mi interpretación se apoya en las palabras exactas."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The final version is really plain.",
+      "es": "La versión final es de verdad clara."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "The following notice appeared last month in the lift of our building: \"In order to improve your experience, the lift will no longer stop at the third floor. We thank those residents who have already adapted.\"\n\nI live on the third floor, so I'm hardly impartial, but the text deserves to be admired. \"In order to improve your experience\" presupposes that there was something wrong with an experience which consisted of arriving at my own door. \"No longer\" at least admits that the lift used to stop there. The rest of the sentence behaves as if the lift had taken the decision by itself.\n\nThe masterpiece is the second sentence. By thanking those who \"have already adapted\", it implies that adapting is both possible and polite, and that anyone who complains is a little slow. Mrs Quigley, who is eighty-four, has presumably been adapting on the stairs. What the notice avoids is any reason, any date and any name.\n\nTo be fair, whoever wrote it may well have been embarrassed. The company had, I've since learned, received a warning about the third-floor door, which could open when the lift wasn't there. That is an excellent reason to close it. It's also rather a good reason to tell people.\n\nA plain version might read: \"The door on the third floor is dangerous. Until we can afford to repair it, please get out on the second or the fourth. We're sorry, and we'll carry Mrs Quigley's shopping.\" I'd have thanked them for that. I'd have carried it myself."
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "What they said, what they meant, where they stood",
+   "repeat": [
+    {
+     "text": "It's an observation, not a vote.",
+     "es": "Es una observación, no un voto."
+    },
+    {
+     "text": "She's hardly impartial, and she says so.",
+     "es": "No es precisamente imparcial, y lo dice."
+    },
+    {
+     "text": "That's not to say we have to admire it.",
+     "es": "Eso no quiere decir que tengamos que admirarlo."
+    }
+   ],
+   "challenge": {
+    "prompt": "Explain the committee's meeting to a friend who wasn't there and doesn't share the culture. For each person give the words, the real meaning and the stance, with evidence. Point out where irony could be misunderstood, say who you think will win and why, and finish by telling one meeting or family dinner of your own where the most important thing wasn't said.",
+    "promptEs": "Explica la reunión del jurado a un amigo que no estuvo y no comparte la cultura. De cada persona da las palabras, el sentido real y la postura, con pruebas. Señala dónde se podría malinterpretar la ironía, di quién crees que ganará y termina con una reunión o cena familiar tuya en la que no se dijo lo más importante.",
+    "seconds": [
+     150,
+     220
+    ],
+    "think": "Put a caption under each person's face. What aren't they saying?",
+    "prepare": [
+     "Beatrice",
+     "Ruth",
+     "Kiran",
+     "Desmond",
+     "where irony misleads",
+     "my own dinner"
+    ],
+    "model": "There were two books left, and four people being extremely polite. You'd have thought that Beatrice had simply forgotten the title of one of them. She hadn't. Calling it \"the long one\" was her review. Ruth's the only person who said anything directly, and even that could confuse you: she called the same book extraordinary, and added that she hadn't enjoyed a minute of it. She meant both, and I think she'll vote for it. Kiran was the most dangerous. All he did was tell a story about his mother, who loved the other book and couldn't remember what it was about. If you took that literally, you'd think that he was recommending it. Then Desmond mentioned, \"perhaps\", that he'd been at university with one of the authors. It sounds like honesty, but it's eight months late, and Ruth made sure that everyone noticed. If somebody from a more direct culture had been there, I suspect they'd have gone home believing that it was a pleasant afternoon. My guess is that the long one wins, and that nobody admits to having liked it. As for my own dinner, when I told my family that I was leaving my job, my father asked whether anybody wanted more potatoes. Nobody did. He asked again. It took me years to understand that the second time he'd been saying, \"I'm frightened for you.\" I took the potatoes, luckily. I think that was the right answer.",
+    "followUps": [
+     "What would each of them say if nobody could hear them?",
+     "Is this kind of politeness a kindness or a weapon?",
+     "When did you understand something years too late?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I separated words, meaning and stance for each person.",
+      "es": "Separé palabras, sentido y postura de cada persona."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I explained the irony to an outsider.",
+      "es": "Expliqué la ironía a alguien de fuera."
+     }
+    },
+    {
+     "id": "c3",
+     "label": {
+      "en": "My own story left something for the listener to infer.",
+      "es": "Mi historia dejó algo por inferir."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  }
+ ]
+}

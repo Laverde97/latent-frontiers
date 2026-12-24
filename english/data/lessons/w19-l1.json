@@ -1,0 +1,472 @@
+{
+ "id": "w19-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Science",
+ "level": "B2",
+ "week": 19,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can explain a scientific finding to a non-specialist without exaggerating it.",
+   "es": "Puedo explicar un hallazgo científico a un no especialista sin exagerarlo."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w19-hypothesis",
+  "w19-sample",
+  "w19-control-group",
+  "w19-randomly",
+  "w19-correlation",
+  "w19-bias",
+  "w19-replicate",
+  "w19-peer-reviewed",
+  "w19-breakthrough"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Before sharing a headline, ask three things: in whom, compared with what, and how big?",
+  "es": "Antes de compartir un titular, pregunta tres cosas: ¿en quién, comparado con qué y cuánto?"
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "From question to finding",
+   "items": [
+    "w19-hypothesis",
+    "w19-sample",
+    "w19-control-group",
+    "w19-randomly",
+    "w19-correlation",
+    "w19-bias",
+    "w19-replicate",
+    "w19-peer-reviewed",
+    "w19-breakthrough"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "A study asked only people in a gym about health. The main problem is…",
+     "options": [
+      "selection bias.",
+      "peer review.",
+      "replication."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Gym users aren't typical of everyone.",
+      "es": "Quien va al gimnasio no representa a todos."
+     },
+     "vocab": "w19-bias"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "The two groups were chosen by a computer. People were ___ assigned.",
+     "accept": [
+      "randomly"
+     ],
+     "vocab": "w19-randomly"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Another team repeated the experiment and got the same result.\" They ___ it.",
+     "options": [
+      "replicated",
+      "correlated",
+      "randomised"
+     ],
+     "answer": 0,
+     "vocab": "w19-replicate"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "To know if the pill works, you need a group without it: a ___ group.",
+     "accept": [
+      "control"
+     ],
+     "vocab": "w19-control-group"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "Towns with more storks have more babies. This is…",
+     "options": [
+      "a correlation.",
+      "a cause.",
+      "a breakthrough."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Bigger towns may have more of both.",
+      "es": "Los pueblos grandes pueden tener más de ambos."
+     },
+     "vocab": "w19-correlation"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "Chocolate, again",
+   "text": "Every few months chocolate becomes good for you. The latest headline said, \"A bar a day keeps memory loss away\", and it was shared by at least four of my relatives, none of whom have ever shared a study about broccoli.\n\nSo I read the paper. Researchers had given 60 healthy adults over seventy either a drink rich in certain plant chemicals or a similar drink without them, for eight weeks. Neither the participants nor the staff knew who was drinking what. At the end, the first group did slightly better on one of the five memory tests. On the other four there was no clear difference.\n\nIt's a decent small study. The groups were assigned randomly, there was a control group, and the authors say openly that the result needs to be replicated. It just isn't about chocolate. The drink contained a dose that you could only reach by eating about seven bars a day, at which point memory would not be your main problem. Nor was it about memory loss, since nobody in the study had any. And if you test five things, one of them may look good by chance.\n\nNone of this is the researchers' fault. Between their careful last paragraph and my aunt's telephone there were a press release, a news agency and somebody whose job was to write a headline in six minutes. At each step a \"may\" fell off.\n\nI explained this at Sunday lunch, at some length. My aunt listened politely. Then she passed me the chocolate and asked whether there was any evidence against it.",
+   "glossary": {
+    "headline": "titular",
+    "memory loss": "pérdida de memoria",
+    "dose": "dosis",
+    "press release": "comunicado de prensa",
+    "bar": "tableta"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What did the study really find?",
+     "options": [
+      "One small advantage",
+      "A strong effect of chocolate",
+      "A cure for memory loss"
+     ],
+     "answer": 0,
+     "quote": [
+      "So I read the paper. Researchers had given 60 healthy adults over seventy either a drink rich in certain plant chemicals or a similar drink without them, for eight weeks. Neither the participants nor the staff knew who was drinking what. At the end, the first group did slightly better on one of the five memory tests. On the other four there was no clear difference."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why does the number of tests matter?",
+     "options": [
+      "One good result may be luck.",
+      "Five tests tire older people.",
+      "More tests mean a stronger study."
+     ],
+     "answer": 0,
+     "quote": [
+      "It's a decent small study. The groups were assigned randomly, there was a control group, and the authors say openly that the result needs to be replicated. It just isn't about chocolate. The drink contained a dose that you could only reach by eating about seven bars a day, at which point memory would not be your main problem. Nor was it about memory loss, since nobody in the study had any. And if you test five things, one of them may look good by chance."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "\"At each step a 'may' fell off\" means that…",
+     "options": [
+      "the claim grew too certain.",
+      "the text lost some pages.",
+      "the researchers changed their minds."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "May shows caution; without it, a possibility becomes a fact.",
+      "es": "May muestra cautela; sin él, una posibilidad se vuelve hecho."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What does the writer think of the researchers?",
+     "options": [
+      "They were careful and honest.",
+      "They were paid to flatter chocolate.",
+      "They should have written the headline."
+     ],
+     "answer": 0,
+     "quote": [
+      "It's a decent small study. The groups were assigned randomly, there was a control group, and the authors say openly that the result needs to be replicated. It just isn't about chocolate. The drink contained a dose that you could only reach by eating about seven bars a day, at which point memory would not be your main problem. Nor was it about memory loss, since nobody in the study had any. And if you test five things, one of them may look good by chance.",
+      "None of this is the researchers' fault. Between their careful last paragraph and my aunt's telephone there were a press release, a news agency and somebody whose job was to write a headline in six minutes. At each step a \"may\" fell off."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "What is funny about the aunt's question?",
+     "options": [
+      "She turns science to her advantage.",
+      "She hasn't listened to a single word.",
+      "She proves that the writer was wrong."
+     ],
+     "answer": 0,
+     "quote": [
+      "I explained this at Sunday lunch, at some length. My aunt listened politely. Then she passed me the chocolate and asked whether there was any evidence against it."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Claims that fit the evidence",
+   "explanation": {
+    "en": "Match the verb to the study. An experiment with random groups can say X reduces Y or X led to Y. An observation can only say X is associated with / linked to Y; people who do X tend to… One small study suggests; many studies show. Use may, seems to, on average and in this sample to mark limits. Avoid prove: science rarely proves.",
+    "es": "Ajusta el verbo al estudio. Un experimento con grupos al azar puede decir X reduces Y o X led to Y. Una observación solo X is associated with / linked to Y; people who do X tend to… Un estudio pequeño suggests; muchos show. Usa may, seems to, on average e in this sample para marcar límites. Evita prove: la ciencia rara vez demuestra."
+   },
+   "table": {
+    "head": [
+     "Evidence",
+     "Language"
+    ],
+    "rows": [
+     [
+      "one small study",
+      "The results suggest that X may…"
+     ],
+     [
+      "observation",
+      "X is associated with Y."
+     ],
+     [
+      "large experiment",
+      "X reduced Y by 12 per cent."
+     ],
+     [
+      "many studies",
+      "There is strong evidence that…"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Coffee drinking is associated with better sleep in this sample, which is surprising.",
+     "es": "En esta muestra tomar café se asocia con dormir mejor, lo cual sorprende."
+    },
+    {
+     "en": "On average, the treated group recovered two days earlier.",
+     "es": "En promedio, el grupo tratado se recuperó dos días antes."
+    }
+   ],
+   "watchOut": {
+    "en": "Research and evidence are uncountable: a piece of research, some evidence. Never \"researches\" or \"an evidence\".",
+    "es": "Research y evidence son incontables: a piece of research, some evidence. Nunca «researches» ni «an evidence»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "Researchers asked 2,000 people about sleep and mood. Which claim fits?",
+     "options": [
+      "Poor sleep is linked to low mood.",
+      "Poor sleep always causes low mood.",
+      "Better sleep cures most low mood."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It's an observation: no cause can be claimed.",
+      "es": "Es una observación: no se puede afirmar causa."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "There ___ strong evidence that vaccines save lives.",
+     "accept": [
+      "is"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "are"
+       ],
+       "feedback": {
+        "en": "Evidence is uncountable: there is evidence.",
+        "es": "Evidence es incontable: there is evidence."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Uncountable + singular verb.",
+      "es": "Incontable + verbo singular."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "A pilot study with 12 people. Choose the best verb.",
+     "options": [
+      "suggests",
+      "proves",
+      "confirms"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Very small study: suggest.",
+      "es": "Estudio muy pequeño: suggest."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "Exercise is associated ___ longer life.",
+     "accept": [
+      "with"
+     ],
+     "explanation": {
+      "en": "Associated with; linked to.",
+      "es": "Associated with; linked to."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "The headline and the study",
+   "repeat": [
+    {
+     "text": "The study suggests that it may help some people.",
+     "es": "El estudio sugiere que puede ayudar a algunas personas."
+    },
+    {
+     "text": "There was no control group.",
+     "es": "No había grupo de control."
+    },
+    {
+     "text": "That's a correlation, not a cause.",
+     "es": "Es una correlación, no una causa."
+    }
+   ],
+   "challenge": {
+    "prompt": "Explain a study you know (or the chocolate one) to a relative who has just shared the headline. Say what the headline claimed, what was actually done and in whom, what was found, one limit and what it means for daily life. Stay warm: nobody changes their mind during a lecture.",
+    "promptEs": "Explica un estudio que conozcas (o el del chocolate) a un familiar que acaba de compartir el titular. Di qué afirmaba, qué se hizo y en quién, qué se halló, un límite y qué implica en la vida diaria. Sé cercano: nadie cambia de opinión en un sermón.",
+    "seconds": [
+     90,
+     130
+    ],
+    "prepare": [
+     "the headline",
+     "who and how many",
+     "compared with what",
+     "how big",
+     "so in real life…"
+    ],
+    "model": "I saw what you sent me about walking backwards, Uncle Raf. It sounds great, doesn't it? \"Walk backwards and cure your knees.\" So I had a quick look at the actual study, because I know what your garden's like. They took about forty people with knee pain and randomly divided them. Half did their usual exercises, and the other half did the same exercises plus ten minutes of walking backwards, three times a week. After six weeks both groups had less pain, and the backwards group had a bit less than the others. So it isn't nonsense at all. But it doesn't cure anything, it was only forty people, and they did it in a room with a physiotherapist next to them, not on wet grass with a dog. If you want to try it, I'd do it in the corridor, holding the wall. And I'd keep doing the boring exercises, because everybody who did those got better too.",
+    "followUps": [
+     "How would you explain \"control group\" to a child?",
+     "Why don't people like the word \"may\"?",
+     "Tell me about a study that changed your behaviour."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My verbs fitted the strength of the evidence.",
+      "es": "Mis verbos encajaban con la fuerza de las pruebas."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I said who was studied and compared with what.",
+      "es": "Dije a quién se estudió y con qué se comparó."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "One hypothesis, two…",
+     "options": [
+      "hypotheses",
+      "hypothesises",
+      "hypothesis"
+     ],
+     "answer": 0,
+     "vocab": "w19-hypothesis"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "X is ___ with Y, but we can't say that it causes it.",
+     "accept": [
+      "associated",
+      "correlated",
+      "linked"
+     ],
+     "explanation": {
+      "en": "Associated with = they appear together.",
+      "es": "Associated with = aparecen juntos."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Researches show…\" Correct it.",
+     "options": [
+      "Research shows…",
+      "Researches shows…",
+      "A research shows…"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Research is uncountable: singular verb.",
+      "es": "Research es incontable: verbo en singular."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "A small study can only ___ something; it can't prove it.",
+     "accept": [
+      "suggest"
+     ],
+     "explanation": {
+      "en": "Small study: suggest.",
+      "es": "Estudio pequeño: suggest."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "People",
+      "were",
+      "randomly",
+      "assigned",
+      "to",
+      "two",
+      "groups."
+     ],
+     "accept": [
+      "People were randomly assigned to two groups."
+     ],
+     "vocab": "w19-randomly"
+    }
+   ]
+  }
+ ]
+}

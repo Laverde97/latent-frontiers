@@ -1,0 +1,429 @@
+{
+ "id": "w07-review",
+ "kind": "review",
+ "structure": 2,
+ "title": "Week 7 check: travel role-plays",
+ "level": "A2",
+ "week": 7,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can get through a difficult travel day on my own in English.",
+   "es": "Puedo superar solo, en inglés, un día de viaje complicado."
+  }
+ ],
+ "prerequisites": [
+  "w07-l1",
+  "w07-l2",
+  "w07-l3",
+  "w07-l4",
+  "w07-l5"
+ ],
+ "vocabIds": [],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Make a list of the five phrases that saved you this week. Put them in your phone before your next trip.",
+  "es": "Haz una lista de las cinco frases que te salvaron esta semana. Guárdalas en el teléfono antes de tu próximo viaje."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "The lost guitar",
+   "lines": [
+    {
+     "speaker": "Agent",
+     "text": "Hello there. What can I do for you?",
+     "es": "Hola. ¿En qué puedo ayudarle?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mateo",
+     "text": "Hi. I just arrived from Madrid, and my guitar isn't here. All the other bags are out.",
+     "es": "Hola. Acabo de llegar de Madrid y mi guitarra no está. Las demás maletas ya salieron.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Agent",
+     "text": "Oh dear. Can you describe it?",
+     "es": "Vaya por Dios. ¿Puede describirla?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mateo",
+     "text": "It's in a hard black case, bigger than a suitcase, with a yellow star on it.",
+     "es": "Va en un estuche negro rígido, más grande que una maleta, con una estrella amarilla.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Agent",
+     "text": "Let me check. Ah. It's still in Madrid, I'm afraid. It'll be on the first flight tomorrow.",
+     "es": "Déjeme ver. Ah. Me temo que sigue en Madrid. Vendrá en el primer vuelo de mañana.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mateo",
+     "text": "Tomorrow? But I'm playing in a concert tonight!",
+     "es": "¿Mañana? ¡Pero esta noche toco en un concierto!",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Agent",
+     "text": "Tonight? Right. Hold on a second… My brother-in-law's got a guitar shop. He might lend you one.",
+     "es": "¿Esta noche? Ya veo. Espere un segundo… Mi cuñado tiene una tienda de guitarras. A lo mejor le presta una.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mateo",
+     "text": "Are you serious? That would be amazing!",
+     "es": "¿En serio? ¡Sería increíble!",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Agent",
+     "text": "Fill in this form with your hotel address, and I'll give him a ring. Any chance of two tickets?",
+     "es": "Rellene este formulario con la dirección de su hotel y yo le llamo. ¿Habrá dos entradas?",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "New situation: Mateo's flight arrived in Glasgow, but his guitar didn't. Listen to his conversation at the desk.",
+    "es": "Situación nueva: el vuelo de Mateo llegó a Glasgow, pero su guitarra no. Escucha su conversación en el mostrador."
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Where is Mateo's guitar?",
+     "options": [
+      "In Madrid",
+      "In Glasgow",
+      "On another flight tonight"
+     ],
+     "answer": 0,
+     "quote": [
+      "Let me check. Ah. It's still in Madrid, I'm afraid. It'll be on the first flight tomorrow."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Why can't he wait until tomorrow?",
+     "options": [
+      "He has a concert tonight.",
+      "He is flying home tonight.",
+      "The desk is closing now."
+     ],
+     "answer": 0,
+     "quote": [
+      "Tomorrow? But I'm playing in a concert tonight!"
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How does the agent solve the problem?",
+     "options": [
+      "By calling a guitar shop",
+      "By buying him a new one",
+      "By sending another plane"
+     ],
+     "answer": 0,
+     "quote": [
+      "Tonight? Right. Hold on a second… My brother-in-law's got a guitar shop. He might lend you one.",
+      "Fill in this form with your hotel address, and I'll give him a ring. Any chance of two tickets?"
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "\"I'll give him a ring\" means…",
+     "options": [
+      "I'll call him.",
+      "I'll marry him.",
+      "I'll give him money."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "British informal: give someone a ring = call.",
+      "es": "Británico informal: give someone a ring = llamar."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "It'll be on the first flight tomorrow.",
+     "accept": [
+      "It'll be on the first flight tomorrow.",
+      "It will be on the first flight tomorrow"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "Rules of the Seven Seas Hostel",
+   "text": "WELCOME, SAILOR! Please read before you sleep.\n\nCheck-in is from 2 p.m. If you arrive earlier, you can leave your luggage at the desk. You don't have to pay for this. Check-out is at 10:30. If you leave later, you have to pay £10.\n\nQUIET HOURS are from 11 p.m. to 7 a.m. You can use the kitchen at night, but you can't use the blender. (Thank you, Giorgio, for this rule.)\n\nTOWELS. You can borrow one for £2. You have to leave a £5 deposit, and you'll get it back when you return the towel. If your towel is wet, that's fine. If it's pink, and it was white before, that's not.\n\nFOOD. Write your name on it. The shelf with a green label is for everyone: take what you want and leave what you don't need. You shouldn't leave fish there. You know why.\n\nPROBLEMS? Knock on the blue door or call 07700 900 118. Captain Jo will help you at any time. Really at any time. She never sleeps.",
+   "glossary": {
+    "blender": "licuadora",
+    "deposit": "depósito de garantía",
+    "shelf": "estante",
+    "knock": "tocar (la puerta)"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "You arrive at noon. What can you do?",
+     "options": [
+      "Leave your bags for free",
+      "Go to your room",
+      "Pay £10 and check in"
+     ],
+     "answer": 0,
+     "quote": [
+      "Check-in is from 2 p.m. If you arrive earlier, you can leave your luggage at the desk. You don't have to pay for this. Check-out is at 10:30. If you leave later, you have to pay £10."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "How much money do you give for a towel, and how much is returned?",
+     "options": [
+      "£7, and £5 comes back",
+      "£2, and £2 comes back",
+      "£5, and nothing comes back"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "£2 to borrow it + £5 deposit.",
+      "es": "2 £ de alquiler + 5 £ de fianza."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What probably happened with Giorgio?",
+     "options": [
+      "He used the blender at night.",
+      "He cooked fish for everyone.",
+      "He lost two towels."
+     ],
+     "answer": 0,
+     "quote": [
+      "QUIET HOURS are from 11 p.m. to 7 a.m. You can use the kitchen at night, but you can't use the blender. (Thank you, Giorgio, for this rule.)"
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What can you do with the food on the green shelf?",
+     "options": [
+      "Eat it for free",
+      "Buy it from Captain Jo",
+      "Look at it, but not eat it"
+     ],
+     "answer": 0,
+     "quote": [
+      "FOOD. Write your name on it. The shelf with a green label is for everyone: take what you want and leave what you don't need. You shouldn't leave fish there. You know why."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "interaction",
+   "title": "Missed connection",
+   "dialogue": "d-w07-missed-connection",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "A complaint that works",
+   "prompt": "Write an email to a hotel (70–100 words). You stayed there last weekend and had two problems. Say when you stayed, explain the problems politely, say what happened when you asked for help, and ask for something concrete.",
+   "promptEs": "Escribe un correo a un hotel (70–100 palabras). Te alojaste el fin de semana pasado y tuviste dos problemas. Di cuándo estuviste, explica los problemas con educación, di qué pasó cuando pediste ayuda y pide algo concreto.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 70,
+     "label": {
+      "en": "At least 70 words",
+      "es": "Al menos 70 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 110,
+     "label": {
+      "en": "No more than 110 words",
+      "es": "No más de 110 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "(last|ago|on (friday|saturday|sunday))"
+     ],
+     "label": {
+      "en": "Says when",
+      "es": "Dice cuándo"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "(too|enough|didn't work|doesn't work|there was(n't)?|there were(n't)?)"
+     ],
+     "label": {
+      "en": "Explains a problem",
+      "es": "Explica un problema"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "(could you|i'd like|i would like|refund|discount)"
+     ],
+     "label": {
+      "en": "Asks for something",
+      "es": "Pide algo"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "(dear|hello|good morning)"
+     ],
+     "label": {
+      "en": "Opens politely",
+      "es": "Abre con educación"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The hotel can understand and check the facts.",
+      "es": "El hotel puede entender y comprobar los hechos."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I am polite and clear about what I want.",
+      "es": "Soy educado y claro sobre lo que quiero."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Dear Manager,\n\nMy name is Pablo Rey, and I stayed in room 212 last weekend. The staff were friendly, but I had two problems. First, there wasn't any hot water on Saturday morning. Second, the bar under my room was too noisy, and I couldn't sleep until 3 a.m. I told reception, but they said that the hotel was full.\n\nI paid £180 for two nights. Could you give me a refund for one of them, please? I'm sending you a copy of my receipt.\n\nThank you for your help.\n\nPablo Rey"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "The worst travel day",
+   "repeat": [
+    {
+     "text": "First we missed the train, and then it started to rain.",
+     "es": "Primero perdimos el tren y luego empezó a llover."
+    },
+    {
+     "text": "I'm sorry to bother you, but could you help me?",
+     "es": "Perdone la molestia, ¿podría ayudarme?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Your bag is lost, your hotel has no reservation for you, and you have a sore throat. Solve the three problems in English, one after another, with different people.",
+    "promptEs": "Tu maleta se perdió, el hotel no tiene tu reserva y te duele la garganta. Resuelve los tres problemas en inglés, uno tras otro, con personas distintas.",
+    "seconds": [
+     70,
+     110
+    ],
+    "think": "Three doors: airport, hotel, pharmacy. Before you open each one, say your first sentence in your head.",
+    "prepare": [
+     "describe the bag",
+     "I made a reservation…",
+     "Is there another room?",
+     "My throat…",
+     "How often…?"
+    ],
+    "model": "Excuse me, my suitcase isn't here. It's red, a bit bigger than this one, with my name on it. — I'm sorry. It'll arrive tomorrow. What's your address here? — The Park Hotel, on Mill Road. … Good evening. I have a reservation under Campos. — I'm afraid we don't have that name. — Could you check again, please? C-A-M-P-O-S. Here's the email. — Oh, it's for next month! — Oh no. That was my mistake. Do you have a room for tonight? — Only a small one, on the fifth floor. — I'll take it! … Hello. I have a sore throat, and I can't take any more problems today. What should I take? — These. One every six hours. — Thank you. You're the first good thing that has happened today.",
+    "followUps": [
+     "Which of the three problems was the worst?",
+     "What should you always have in your carry-on bag?",
+     "Describe your suitcase."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I explained three problems clearly.",
+      "es": "Expliqué bien tres problemas."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I asked for solutions politely.",
+      "es": "Pedí soluciones con educación."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  }
+ ]
+}

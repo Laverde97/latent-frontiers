@@ -1,0 +1,655 @@
+{
+ "id": "w25-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Professional meetings",
+ "level": "C1",
+ "week": 25,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can chair a professional meeting: set the purpose, manage voices, reach a decision and record who does what.",
+   "es": "Puedo dirigir una reunión profesional: fijar el propósito, gestionar las voces, llegar a una decisión y registrar quién hace qué."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w25-chair",
+  "w25-minutes",
+  "w25-action-point",
+  "w25-any-other-business",
+  "w25-defer",
+  "w25-table",
+  "w25-sidetracked",
+  "w25-sign-off-on",
+  "w25-take-something-offline"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "At the end of your next meeting ask, \"So what have we decided?\" If there's a silence, you've found out something important.",
+  "es": "Al final de tu próxima reunión pregunta: «So what have we decided?». Si hay silencio, has descubierto algo importante."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "From the chair",
+   "items": [
+    "w25-chair",
+    "w25-minutes",
+    "w25-action-point",
+    "w25-any-other-business",
+    "w25-defer",
+    "w25-table",
+    "w25-sidetracked",
+    "w25-sign-off-on",
+    "w25-take-something-offline"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "In London: \"I'd like to table a proposal.\" The speaker wants to…",
+     "options": [
+      "discuss it now.",
+      "postpone it.",
+      "put it in writing on the wall."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "In American English it would mean the opposite.",
+      "es": "En EE. UU. significaría lo contrario."
+     },
+     "vocab": "w25-table"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "Could somebody take the ___, please? I'll need a record of what we decide.",
+     "accept": [
+      "minutes",
+      "notes"
+     ],
+     "vocab": "w25-minutes"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Interesting, but it isn't today's topic.\" We're getting…",
+     "options": [
+      "sidetracked.",
+      "deferred.",
+      "signed off."
+     ],
+     "answer": 0,
+     "vocab": "w25-sidetracked"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "The budget needs to be signed ___ on by the director.",
+     "accept": [
+      "off"
+     ],
+     "vocab": "w25-sign-off-on"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "Two people discuss a detail while eight people wait. The chair says:",
+     "options": [
+      "\"Could you two take that offline?\"",
+      "\"Could you two take the minutes?\"",
+      "\"Is there any other business?\""
+     ],
+     "answer": 0,
+     "vocab": "w25-take-something-offline"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Twelve minutes to decide",
+   "lines": [
+    {
+     "speaker": "Nkechi",
+     "text": "Right, it's ten past, so let's make a start. We've got one decision to make today, and that's whether we move the conference online. By half past, we'll have voted.",
+     "es": "Bien, son y diez, así que empecemos. Hoy tenemos una decisión: si pasamos el congreso a en línea. A y media habremos votado.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Gordon",
+     "text": "Before we do that, can I just say that the coffee last year…",
+     "es": "Antes de eso, solo quería decir que el café del año pasado…",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Nkechi",
+     "text": "You can, Gordon, under any other business. Yuki, you've done the figures.",
+     "es": "Puedes, Gordon, en asuntos varios. Yuki, tú has hecho las cuentas.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Yuki",
+     "text": "Online would cost about a third. But we'd probably lose…",
+     "es": "En línea costaría un tercio. Pero probablemente perderíamos…",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Gordon",
+     "text": "Nobody watches those things.",
+     "es": "Nadie ve esas cosas.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Nkechi",
+     "text": "Let Yuki finish. Lose what?",
+     "es": "Deja terminar a Yuki. ¿Perderíamos qué?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Yuki",
+     "text": "The students. The last time we did it online, they registered and then they didn't speak. In person, about half of them found a supervisor or a job.",
+     "es": "A los estudiantes. La última vez en línea se inscribieron y luego no hablaron. En persona, la mitad encontró tutor o trabajo.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Nkechi",
+     "text": "That's not in the paper you sent round. It ought to be. So, on the one hand we've got two thirds of the money, and on the other, half of the students. Farida, you've been quiet.",
+     "es": "Eso no está en el documento que enviaste. Debería. Entonces, por un lado dos tercios del dinero y por otro la mitad de los estudiantes. Farida, has estado callada.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Farida",
+     "text": "I was wondering whether it has to be one or the other. We could have the talks recorded, and use the days in person only for conversation. Two days rather than four.",
+     "es": "Me preguntaba si tiene que ser una cosa o la otra. Podríamos grabar las charlas y usar los días presenciales solo para conversar. Dos días en vez de cuatro.",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Nkechi",
+     "text": "Does anyone object to that in principle? … Gordon?",
+     "es": "¿Alguien se opone en principio? … ¿Gordon?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Gordon",
+     "text": "Not if there's decent coffee.",
+     "es": "No, si el café es decente.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Nkechi",
+     "text": "Then it's minuted. Yuki to cost two days by Thursday, Farida to write a page on how it'd work, Gordon to be in charge of coffee. And it's twenty-five past.",
+     "es": "Consta en acta. Yuki calcula dos días para el jueves, Farida escribe una página sobre cómo sería y Gordon se encarga del café. Y son y veinticinco.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Nkechi chairs a meeting with little time. Count how many times she uses her voice to protect somebody else's.",
+    "es": "Nkechi dirige una reunión con poco tiempo. Cuenta cuántas veces usa su voz para proteger la de otra persona."
+   },
+   "shadow": [
+    0,
+    7,
+    11
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "How does Nkechi handle Gordon's first comment?",
+     "options": [
+      "She gives it a place later in the meeting.",
+      "She tells him that coffee is unimportant.",
+      "She lets him finish, because he's older."
+     ],
+     "answer": 0,
+     "quote": [
+      "You can, Gordon, under any other business. Yuki, you've done the figures."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What important information was missing from the paper?",
+     "options": [
+      "What students gain by meeting in person",
+      "How much an online conference costs",
+      "How many people registered last time"
+     ],
+     "answer": 0,
+     "quote": [
+      "The students. The last time we did it online, they registered and then they didn't speak. In person, about half of them found a supervisor or a job.",
+      "That's not in the paper you sent round. It ought to be. So, on the one hand we've got two thirds of the money, and on the other, half of the students. Farida, you've been quiet."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What effect does \"Farida, you've been quiet\" have?",
+     "options": [
+      "It brings in a new option.",
+      "It embarrasses her a little.",
+      "It ends the whole discussion."
+     ],
+     "answer": 0,
+     "quote": [
+      "That's not in the paper you sent round. It ought to be. So, on the one hand we've got two thirds of the money, and on the other, half of the students. Farida, you've been quiet.",
+      "I was wondering whether it has to be one or the other. We could have the talks recorded, and use the days in person only for conversation. Two days rather than four."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "How does the group reach a decision?",
+     "options": [
+      "By combining two options",
+      "By voting on both options",
+      "By leaving it to the director"
+     ],
+     "answer": 0,
+     "quote": [
+      "I was wondering whether it has to be one or the other. We could have the talks recorded, and use the days in person only for conversation. Two days rather than four.",
+      "Does anyone object to that in principle? … Gordon?"
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "What makes the ending effective?",
+     "options": [
+      "Each task has a name and most have a deadline or a product.",
+      "Everyone's asked for a final opinion.",
+      "She thanks the group for the interesting discussion."
+     ],
+     "answer": 0,
+     "quote": [
+      "Then it's minuted. Yuki to cost two days by Thursday, Farida to write a page on how it'd work, Gordon to be in charge of coffee. And it's twenty-five past."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "I was wondering whether it has to be one or the other.",
+     "accept": [
+      "I was wondering whether it has to be one or the other."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Looking ahead: future perfect, be due to, be to, have something done",
+   "explanation": {
+    "en": "Meetings live in the future. Future perfect: finished before a point: By half past, we'll have voted. Future continuous: in progress or already arranged: I'll be seeing her on Friday anyway. Be due to: scheduled: The report's due to come out in May. Be to: official arrangement or instruction, common in minutes: Yuki is to cost two days. Causative: have/get something done by someone: We'll have the talks recorded.",
+    "es": "Las reuniones viven en el futuro. Futuro perfecto: terminado antes de un punto: By half past, we'll have voted. Futuro continuo: en curso o ya previsto: I'll be seeing her on Friday anyway. Be due to: programado: The report's due to come out in May. Be to: acuerdo oficial o instrucción, común en actas: Yuki is to cost two days. Causativo: have/get something done: We'll have the talks recorded (haremos que las graben)."
+   },
+   "table": {
+    "head": [
+     "Meaning",
+     "Example"
+    ],
+    "rows": [
+     [
+      "finished by then",
+      "We'll have finished by six."
+     ],
+     [
+      "arranged anyway",
+      "I'll be passing your office."
+     ],
+     [
+      "scheduled",
+      "It's due to start at nine."
+     ],
+     [
+      "instruction in minutes",
+      "Dr Shah is to contact the printer."
+     ],
+     [
+      "done by someone else",
+      "We're having the roof repaired."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "By the time you land, they'll have made up their minds.",
+     "es": "Cuando aterrices, ya habrán decidido."
+    },
+    {
+     "en": "We had the contract checked by a lawyer.",
+     "es": "Hicimos que un abogado revisara el contrato."
+    }
+   ],
+   "watchOut": {
+    "en": "\"We recorded the talks\" = we did it ourselves. \"We had the talks recorded\" = somebody did it for us. \"We had recorded the talks\" = earlier in the past. Word order changes the meaning.",
+    "es": "«We recorded the talks» = lo hicimos nosotros. «We had the talks recorded» = alguien lo hizo por nosotros. «We had recorded the talks» = antes en el pasado. El orden cambia el sentido."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "By Friday we ___ (finish) the report.",
+     "accept": [
+      "will have finished",
+      "'ll have finished"
+     ],
+     "explanation": {
+      "en": "By + future point: future perfect.",
+      "es": "By + punto futuro: futuro perfecto."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "A professional cut your hair.",
+     "options": [
+      "I had my hair cut.",
+      "I had cut my hair.",
+      "I have cut my hair myself."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Have + object + participle.",
+      "es": "Have + objeto + participio."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "In the minutes: \"Ms Okafor is ___ contact the speakers by Monday.\"",
+     "accept": [
+      "to"
+     ],
+     "explanation": {
+      "en": "Be to + verb: instruction or arrangement.",
+      "es": "Be to + verbo: instrucción o acuerdo."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "The train is on the timetable for 9:05.",
+     "options": [
+      "It's due to leave at 9:05.",
+      "It's due leaving at 9:05.",
+      "It dues to leave at 9:05."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Be due to + base form.",
+      "es": "Be due to + forma base."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "Minutes that somebody will read",
+   "prompt": "Write the minutes of Nkechi's meeting, or of a real meeting of yours, in 130–170 words. Record the purpose, the two or three arguments that mattered, the decision and the action points with names and dates. Leave out who interrupted whom. Neutral tone.",
+   "promptEs": "Escribe el acta de la reunión de Nkechi, o de una tuya, en 130–170 palabras. Recoge el propósito, los dos o tres argumentos que importaron, la decisión y las tareas con nombres y fechas. Omite quién interrumpió a quién. Tono neutro.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 115,
+     "label": {
+      "en": "At least 115 words",
+      "es": "Al menos 115 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 185,
+     "label": {
+      "en": "No more than 185 words",
+      "es": "No más de 185 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(agreed|decided|decision|approved|deferred)\\b"
+     ],
+     "label": {
+      "en": "The decision",
+      "es": "La decisión"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(is to|are to|will)\\b"
+     ],
+     "label": {
+      "en": "Action points",
+      "es": "Tareas"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(by|before) (Monday|Tuesday|Wednesday|Thursday|Friday|the end|\\d|January|February|March|April|May|June|July|August|September|October|November|December)\\b"
+     ],
+     "label": {
+      "en": "A deadline",
+      "es": "Una fecha límite"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "excludes",
+     "patterns": [
+      "\\b(annoying|stupid|as usual|interrupted|unfortunately|of course)\\b"
+     ],
+     "label": {
+      "en": "Neutral tone",
+      "es": "Tono neutro"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "Somebody who wasn't there could act on it.",
+      "es": "Alguien que no estuvo podría actuar con esto."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "Every action has one person's name.",
+      "es": "Cada tarea tiene el nombre de una persona."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Conference planning meeting, 14 October. Present: N. Eze (chair), Y. Tanaka, F. Rao, G. Hill.\n\nPurpose. To decide whether next year's conference should be held online.\n\nDiscussion. Y. Tanaka reported that an online event would cost roughly a third of the present budget. However, at the last online conference students took little part, whereas about half of those attending in person had found a supervisor or a position. F. Rao suggested a mixed format: talks would be recorded, and the time in person would be used for discussion only.\n\nDecision. It was agreed in principle to hold a two-day conference in person, with recorded talks, instead of the usual four days. The final decision was deferred until costs are available.\n\nAction points. Y. Tanaka is to calculate the cost of two days by Thursday 17 October. F. Rao is to write one page describing how the format would work. G. Hill is responsible for the coffee.\n\nNext meeting: 21 October."
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "You're in the chair",
+   "repeat": [
+    {
+     "text": "Let Yuki finish. Lose what?",
+     "es": "Deja terminar a Yuki. ¿Perderíamos qué?"
+    },
+    {
+     "text": "By half past, we'll have voted.",
+     "es": "A y media habremos votado."
+    },
+    {
+     "text": "Does anyone object to that in principle?",
+     "es": "¿Alguien se opone en principio?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Chair a short meeting on your own, speaking to imaginary colleagues: open it with a purpose and a time, invite someone quiet, stop someone who has gone off the subject without humiliating them, summarise two positions fairly, propose a decision and close with action points.",
+    "promptEs": "Dirige tú una reunión breve ante colegas imaginarios: abre con propósito y hora, invita a alguien callado, frena a quien se desvía sin humillarlo, resume dos posturas con justicia, propón una decisión y cierra con tareas.",
+    "seconds": [
+     110,
+     160
+    ],
+    "prepare": [
+     "purpose + time",
+     "invite",
+     "redirect",
+     "two positions",
+     "decision",
+     "who does what by when"
+    ],
+    "model": "Good morning, everybody. It's nine o'clock, so let's begin with those of us who are here. We're here to decide one thing: whether the clinic opens on Saturdays. By twenty to ten we'll have an answer, or we'll know exactly what's stopping us. Pilar, would you start? … Thank you. So that's forty calls a week from people who can't come during working hours. … Edmund, I'm going to stop you there, because the parking deserves a proper discussion, and it won't get one today. Could you send me two lines, and I'll put it on next week's agenda? Good. Jun, you'd be the one opening the door on Saturdays. What aren't we thinking of? … I see. The laboratory's closed. So there are two positions, as I understand it. One is that people need us on Saturdays; the other's that without a laboratory we'd be offering them half a visit. Have I put that fairly? Then here's a proposal: two Saturdays a month, only for appointments that need no tests, as a trial until June. Does anyone object? No? Then Pilar's to write to the patients by Friday, Jun's to choose the dates, and I'll talk to the laboratory, because I think they owe us a favour. Thank you. It's nine thirty-six.",
+    "followUps": [
+     "How do you stop someone who's more senior than you?",
+     "When is a meeting the wrong tool?",
+     "What do people in your country do that would shock Nkechi?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I protected at least one quiet voice.",
+      "es": "Protegí al menos una voz callada."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I closed with names, tasks and dates.",
+      "es": "Cerré con nombres, tareas y fechas."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "A lawyer checked it for us.",
+     "options": [
+      "We had it checked.",
+      "We had checked it.",
+      "We have checked it."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Have + object + participle: somebody else did it.",
+      "es": "Have + objeto + participio: lo hizo otra persona."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "I'm certain: by Monday they ___ have decided.",
+     "accept": [
+      "will",
+      "'ll"
+     ],
+     "explanation": {
+      "en": "By + future point: future perfect.",
+      "es": "By + momento futuro: futuro perfecto."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "In British English, to table a proposal is to…",
+     "options": [
+      "put it forward.",
+      "postpone it.",
+      "cancel it."
+     ],
+     "answer": 0,
+     "vocab": "w25-table"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "Can somebody take the ___? (= written record)",
+     "accept": [
+      "minutes",
+      "notes"
+     ],
+     "vocab": "w25-minutes"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Does",
+      "anyone",
+      "object",
+      "to",
+      "that",
+      "in",
+      "principle?"
+     ],
+     "accept": [
+      "Does anyone object to that in principle?"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,515 @@
+{
+ "id": "w19-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Technology",
+ "level": "B2",
+ "week": 19,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can discuss a technology's benefits and risks and explain an AI system honestly.",
+   "es": "Puedo debatir beneficios y riesgos de una tecnología y explicar con honestidad un sistema de IA."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w19-train-a-model",
+  "w19-accurate",
+  "w19-flag",
+  "w19-false-alarm",
+  "w19-oversee",
+  "w19-outperform",
+  "w19-accountable",
+  "w19-rely-on",
+  "w19-drawback"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Whenever you read \"AI decided\", replace it with \"people chose to let a system decide\". Does the story change?",
+  "es": "Cuando leas «AI decided», cámbialo por «people chose to let a system decide». ¿Cambia la historia?"
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Talking about systems",
+   "items": [
+    "w19-train-a-model",
+    "w19-accurate",
+    "w19-flag",
+    "w19-false-alarm",
+    "w19-oversee",
+    "w19-outperform",
+    "w19-accountable",
+    "w19-rely-on",
+    "w19-drawback"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"It is 17.3482 °C outside.\" It's snowing. The number is…",
+     "options": [
+      "precise but not accurate.",
+      "accurate but not precise.",
+      "neither accurate nor precise."
+     ],
+     "answer": 0,
+     "vocab": "w19-accurate"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "If something goes wrong, who's ___? A machine can't be.",
+     "accept": [
+      "accountable",
+      "responsible"
+     ],
+     "vocab": "w19-accountable"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "Out of 100 warnings, 96 were about nothing. They were…",
+     "options": [
+      "false alarms.",
+      "drawbacks.",
+      "outperformed."
+     ],
+     "answer": 0,
+     "vocab": "w19-false-alarm"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "The model was trained ___ ten years of photographs.",
+     "accept": [
+      "on",
+      "with",
+      "using"
+     ],
+     "vocab": "w19-train-a-model"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"The software doesn't decide. It ___ cases for a doctor to check.\"",
+     "options": [
+      "flags",
+      "relies",
+      "trains"
+     ],
+     "answer": 0,
+     "vocab": "w19-flag"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "The alarm that cried wolf",
+   "lines": [
+    {
+     "speaker": "Moderator",
+     "text": "Tunde, your team built it. How accurate is it?",
+     "es": "Tunde, su equipo lo creó. ¿Qué precisión tiene?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Tunde",
+     "text": "On paper, very. It finds nine out of ten patients who are going to get worse.",
+     "es": "Sobre el papel, mucha. Detecta a nueve de cada diez pacientes que van a empeorar.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Moderator",
+     "text": "That sounds wonderful. Kirsty, you use it every night.",
+     "es": "Suena maravilloso. Kirsty, usted lo usa cada noche.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Kirsty",
+     "text": "It is wonderful. It's also wrong most of the time.",
+     "es": "Es maravilloso. También se equivoca casi siempre.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Moderator",
+     "text": "How can both be true?",
+     "es": "¿Cómo pueden ser ciertas ambas cosas?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Tunde",
+     "text": "Because serious cases are rare. Imagine a thousand patients, and ten of them will get worse. We find nine. But we also flag ninety who are fine.",
+     "es": "Porque los casos graves son raros. Imagine mil pacientes, y diez empeorarán. Encontramos nueve. Pero también marcamos a noventa que están bien.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Kirsty",
+     "text": "So when it rings, the chance that it's real is about one in eleven. By four in the morning, you start to hate it.",
+     "es": "Así que cuando suena, la probabilidad de que sea real es de una entre once. A las cuatro de la mañana empiezas a odiarlo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Moderator",
+     "text": "Did you turn it off?",
+     "es": "¿Lo apagaron?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Kirsty",
+     "text": "Somebody did. In the second month. And that night it would have been right.",
+     "es": "Alguien lo apagó. En el segundo mes. Y esa noche habría acertado.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Tunde",
+     "text": "That was our fault, not hers. We'd measured the model. We hadn't measured the nurse.",
+     "es": "Fue culpa nuestra, no de ella. Habíamos medido el modelo. No habíamos medido a la enfermera.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "At a hospital conference, a nurse and a data scientist talk about a system that predicts which patients will get worse. Listen for the numbers.",
+    "es": "En un congreso hospitalario, una enfermera y un científico de datos hablan de un sistema que predice qué pacientes empeorarán. Atiende a las cifras."
+   },
+   "shadow": [
+    3,
+    5,
+    9
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Of 99 patients flagged, how many will really get worse?",
+     "options": [
+      "9",
+      "10",
+      "90"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Nine true cases + ninety false alarms = 99 flags.",
+      "es": "Nueve casos reales + noventa falsas alarmas = 99 avisos."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How can a system that finds nine out of ten be \"wrong most of the time\"?",
+     "options": [
+      "Real cases are rare, so false alarms outnumber them.",
+      "It was trained on patients from another country.",
+      "The nurses don't know how to read the screen."
+     ],
+     "answer": 0,
+     "quote": [
+      "Because serious cases are rare. Imagine a thousand patients, and ten of them will get worse. We find nine. But we also flag ninety who are fine."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does Tunde mean by \"We hadn't measured the nurse\"?",
+     "options": [
+      "They had ignored tired users.",
+      "They had no data on her health.",
+      "They thought nurses were worse."
+     ],
+     "answer": 0,
+     "quote": [
+      "That was our fault, not hers. We'd measured the model. We hadn't measured the nurse."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What is Tunde's attitude to responsibility?",
+     "options": [
+      "He accepts it for his team.",
+      "He blames the nurse on duty.",
+      "He says nobody could have known."
+     ],
+     "answer": 0,
+     "quote": [
+      "That was our fault, not hers. We'd measured the model. We hadn't measured the nurse."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "gap",
+     "prompt": "When the alarm rings, it's real about one time in ___.",
+     "accept": [
+      "eleven",
+      "11"
+     ],
+     "explanation": {
+      "en": "9 real cases out of 99 flags.",
+      "es": "9 casos reales de 99 avisos."
+     }
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "By four in the morning, you start to hate it.",
+     "accept": [
+      "By four in the morning, you start to hate it."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Comparing trade-offs: the more…, the more…; while; whereas",
+   "explanation": {
+    "en": "Technology debates are about trade-offs. The + comparative, the + comparative: The more sensitive the alarm (is), the more false alarms you get. While and whereas put two facts side by side: Humans get tired, whereas machines don't. Rather than / instead of choose: It should support nurses rather than replace them. Both halves of rather than have the same form.",
+    "es": "El debate tecnológico trata de equilibrios. The + comparativo, the + comparativo: The more sensitive the alarm (is), the more false alarms you get. While y whereas ponen dos hechos en paralelo: Humans get tired, whereas machines don't. Rather than / instead of eligen: It should support nurses rather than replace them. Ambas mitades de rather than llevan la misma forma."
+   },
+   "table": {
+    "head": [
+     "Relation",
+     "Pattern"
+    ],
+    "rows": [
+     [
+      "they change together",
+      "The faster we go, the less we check."
+     ],
+     [
+      "two facts",
+      "It's cheap, whereas the old one was expensive."
+     ],
+     [
+      "preference",
+      "support them rather than replace them"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The larger the sample, the more reliable the estimate.",
+     "es": "Cuanto mayor es la muestra, más fiable es la estimación."
+    },
+    {
+     "en": "While the tool saves time, it can hide mistakes.",
+     "es": "Aunque la herramienta ahorra tiempo, puede ocultar errores."
+    }
+   ],
+   "watchOut": {
+    "en": "\"The more you practise, the better you speak.\" You can keep is after its subject (the more sensitive it is), but the comparative comes first: \"The more it is sensitive\" is wrong.",
+    "es": "«The more you practise, the better you speak.» Puedes dejar is tras su sujeto (the more sensitive it is), pero el comparativo va primero: «The more it is sensitive» es incorrecto."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "The more alarms there are, the ___ (little) attention people pay.",
+     "accept": [
+      "less"
+     ],
+     "explanation": {
+      "en": "Little > less.",
+      "es": "Little > less."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Humans can explain their decisions, ___ many models can't.",
+     "options": [
+      "whereas",
+      "rather than",
+      "the more"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Whereas contrasts two facts.",
+      "es": "Whereas contrasta dos hechos."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"It should help teachers ___ them.\"",
+     "options": [
+      "rather than replace",
+      "rather than replacing to",
+      "whereas replace"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Same form on both sides: help… replace.",
+      "es": "Misma forma en ambos lados: help… replace."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "The older the data, the ___ (useful) the prediction. (= not so useful)",
+     "accept": [
+      "less useful"
+     ],
+     "explanation": {
+      "en": "The + less + adjective.",
+      "es": "The + less + adjetivo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Explain the machine to the person it affects",
+   "repeat": [
+    {
+     "text": "The more sensitive it is, the more false alarms we get.",
+     "es": "Cuanto más sensible es, más falsas alarmas tenemos."
+    },
+    {
+     "text": "It should support people rather than replace them.",
+     "es": "Debería apoyar a las personas en vez de sustituirlas."
+    },
+    {
+     "text": "Who's accountable if it goes wrong?",
+     "es": "¿Quién responde si sale mal?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Choose a system that makes or supports decisions: medical alerts, exam marking, loans, translation, routes. Explain what it does, what it's trained on, one benefit with a number or an example, one drawback and who should be accountable. Speak to a person affected by it, not to an engineer.",
+    "promptEs": "Elige un sistema que decide o ayuda a decidir: alertas médicas, corrección de exámenes, préstamos, traducción, rutas. Explica qué hace, con qué se entrena, un beneficio con cifra o ejemplo, un inconveniente y quién debe responder. Habla a una persona afectada, no a un ingeniero.",
+    "seconds": [
+     100,
+     140
+    ],
+    "prepare": [
+     "what it does",
+     "trained on",
+     "benefit",
+     "drawback",
+     "accountable",
+     "what you can ask for"
+    ],
+    "model": "You've applied for a loan, and before I look at your papers, a program gives you a score, so let me tell you what that is. It compares you with thousands of people who borrowed money in the past, and it estimates how likely you are to pay it back. The good thing is speed: you'll have an answer today, whereas it used to take three weeks. It's also consistent. It doesn't care if you're wearing a tie. The drawback is that it only knows the past. If people from your area were refused for years, it may have learned that as if it were a fact about you. And the more unusual your life is, the less reliable the score. So here's what I can promise. It supports my decision rather than making it. If it says no, a person has to read your case and write down the reason, and that person's accountable, by name. This month it's me. So, is there anything in your story that a machine might misunderstand?",
+    "followUps": [
+     "Would you prefer to be judged by a person or a system? Why?",
+     "What should never be automated?",
+     "Explain why a 90 per cent accurate test can still be wrong most of the time."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I explained it without technical words, or explained the words.",
+      "es": "Lo expliqué sin tecnicismos, o los aclaré."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I named a person or an institution as accountable.",
+      "es": "Nombré a una persona o institución responsable."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "Very detailed, but far from the truth:",
+     "options": [
+      "precise, not accurate",
+      "accurate, not precise",
+      "reliable, not precise"
+     ],
+     "answer": 0,
+     "vocab": "w19-accurate"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "The more you practise, the ___ you'll speak.",
+     "accept": [
+      "better"
+     ],
+     "explanation": {
+      "en": "The more…, the + comparative.",
+      "es": "The more…, the + comparativo."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "You can't rely ___ it completely.",
+     "accept": [
+      "on",
+      "upon"
+     ],
+     "vocab": "w19-rely-on"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"The main drawback\" is the main…",
+     "options": [
+      "disadvantage.",
+      "advantage.",
+      "design."
+     ],
+     "answer": 0,
+     "vocab": "w19-drawback"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "It",
+      "should",
+      "support",
+      "people",
+      "rather",
+      "than",
+      "replace",
+      "them."
+     ],
+     "accept": [
+      "It should support people rather than replace them."
+     ]
+    }
+   ]
+  }
+ ]
+}

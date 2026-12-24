@@ -1,0 +1,157 @@
+{
+ "id": "d-w19-the-sceptical-neighbour",
+ "title": "The sceptical neighbour",
+ "level": "B2",
+ "minutes": 4,
+ "goal": {
+  "en": "Present evidence with its limits, respect his values and keep the conversation open.",
+  "es": "Presentar datos con sus límites, respetar sus valores y mantener abierta la conversación."
+ },
+ "setting": {
+  "en": "You're collecting signatures for later school start times. Mr Pettigrew opens the door. He doesn't believe in \"studies\".",
+  "es": "Recoges firmas para que los colegios empiecen más tarde. Abre el señor Pettigrew. No cree en «estudios»."
+ },
+ "roles": {
+  "bot": "Mr Pettigrew"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Later? In my day we got up at five and walked. Studies! You can prove anything with a study.",
+   "es": "¿Más tarde? En mis tiempos nos levantábamos a las cinco y a pie. ¡Estudios! Con un estudio se demuestra cualquier cosa.",
+   "options": [
+    {
+     "text": "You're right to be careful. One study doesn't prove much. In this case several point the same way, though they aren't perfect.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "You accept his doubt and describe the evidence honestly.",
+      "es": "Aceptas su duda y describes los datos con honestidad."
+     }
+    },
+    {
+     "text": "There's a lot of evidence, actually.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "True, but \"actually\" can sound like a lesson.",
+      "es": "Cierto, pero «actually» puede sonar a sermón."
+     }
+    },
+    {
+     "text": "Science has proved that you're wrong.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "Science suggests; and the door is closing.",
+      "es": "La ciencia sugiere; y la puerta se cierra."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Hm. And what about the parents who start work at seven? Who looks after the kids?",
+   "es": "Hm. ¿Y los padres que entran a las siete? ¿Quién cuida a los niños?",
+   "options": [
+    {
+     "text": "That's the strongest argument against it. The idea is to open the building early, whereas lessons would begin later.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "You concede the point and offer a solution.",
+      "es": "Concedes el punto y ofreces una solución."
+     }
+    },
+    {
+     "text": "Good question. I'm not sure.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Honest. Offer to find out.",
+      "es": "Sincero. Ofrécete a averiguarlo."
+     }
+    },
+    {
+     "text": "That's a drop in the ocean.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "For a family it isn't small at all.",
+      "es": "Para una familia no es poca cosa."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Well, that's not stupid. My granddaughter falls asleep in her soup, poor thing.",
+   "es": "Bueno, eso no es una tontería. Mi nieta se duerme en la sopa, pobrecita.",
+   "options": [
+    {
+     "text": "How old is she? If lessons had started at half past nine, would it have helped her this year?",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "You connect the topic with his own life.",
+      "es": "Conectas el tema con su vida."
+     }
+    },
+    {
+     "text": "Then you should sign!",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Possibly, but he's only just begun to think.",
+      "es": "Quizá, pero apenas empieza a pensarlo."
+     }
+    },
+    {
+     "text": "Teenagers are all like that.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "That's a stereotype, and he's talking about one person.",
+      "es": "Es un estereotipo, y habla de una persona."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "Fifteen. It might have. Look, leave me the paper. I'm not promising anything.",
+   "es": "Quince. Puede ser. Mire, déjeme el papel. No prometo nada.",
+   "options": [
+    {
+     "text": "That's all I'm asking. If you read it and still disagree, I'd honestly like to know why.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "Respect, and a door left open.",
+      "es": "Respeto y una puerta abierta."
+     }
+    },
+    {
+     "text": "Thank you!",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good. Tell him when you'll come back.",
+      "es": "Bien. Dile cuándo volverás."
+     }
+    },
+    {
+     "text": "Everybody else in the street has signed.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "Pressure closes minds. And is it true?",
+      "es": "La presión cierra mentes. ¿Y es verdad?"
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "You'd better come on Thursday, then. After lunch. I'm not at my best in the mornings.",
+   "es": "Entonces venga el jueves. Después de comer. Por las mañanas no estoy en mi mejor momento.",
+   "end": true
+  }
+ }
+}

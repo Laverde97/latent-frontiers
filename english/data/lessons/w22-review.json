@@ -1,0 +1,471 @@
+{
+ "id": "w22-review",
+ "kind": "review",
+ "structure": 2,
+ "title": "Week 22 check: academic presentation",
+ "level": "C1",
+ "week": 22,
+ "minutes": 75,
+ "objectives": [
+  {
+   "en": "I can follow a lecture, question a study, synthesise evidence and defend my conclusion.",
+   "es": "Puedo seguir una clase, cuestionar un estudio, sintetizar pruebas y defender mi conclusión."
+  }
+ ],
+ "prerequisites": [
+  "w22-l1",
+  "w22-l2",
+  "w22-l3",
+  "w22-l4",
+  "w22-l5"
+ ],
+ "vocabIds": [],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Choose one real paper in your field this week. Notes, critical paragraph, two-minute talk, one feared question. That's a week of doctoral English.",
+  "es": "Elige esta semana un artículo real de tu campo. Apuntes, párrafo crítico, charla de dos minutos y una pregunta temida. Eso es una semana de inglés doctoral."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "The missing planes",
+   "lines": [
+    {
+     "speaker": "Lecturer",
+     "text": "Today I'd like to talk about absence. More precisely, about data that aren't there, and what they'd say if they were.",
+     "es": "Hoy quiero hablar de la ausencia. Más exactamente, de datos que no están y de lo que dirían si estuvieran.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lecturer",
+     "text": "You may know the story, which is usually told about the mathematician Abraham Wald. During the war, planes were coming back full of holes, and somebody asked where extra protection should go.",
+     "es": "Quizá conozcan la historia, que suele contarse sobre el matemático Abraham Wald. Durante la guerra los aviones volvían llenos de agujeros y alguien preguntó dónde poner protección extra.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lecturer",
+     "text": "The holes were mostly in the wings and the body. Very few were in the engines. So, the obvious answer: protect the wings.",
+     "es": "Los agujeros estaban sobre todo en las alas y el fuselaje. Muy pocos en los motores. Así que la respuesta obvia: proteger las alas.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lecturer",
+     "text": "Now, stop for a moment and ask what we're looking at. We aren't looking at planes that were hit. We're looking at planes that were hit and came home.",
+     "es": "Ahora deténganse y pregunten qué estamos mirando. No miramos aviones alcanzados. Miramos aviones alcanzados que volvieron a casa.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lecturer",
+     "text": "Where were the engines with holes in them? At the bottom of the sea.",
+     "es": "¿Dónde estaban los motores con agujeros? En el fondo del mar.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lecturer",
+     "text": "The story's been polished over the years, I should say, and the real calculations were a good deal less tidy. But the principle has survived, and it has a name: survivorship bias.",
+     "es": "Debo decir que la historia se ha pulido con los años y los cálculos reales eran bastante menos limpios. Pero el principio ha sobrevivido y tiene nombre: sesgo del superviviente.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lecturer",
+     "text": "You'll meet it every day. Successful people who tell you to leave school. Old buildings, which prove that everything used to be built better. Patients who completed the course.",
+     "es": "Lo encontrarán cada día. Gente de éxito que les dice que dejen los estudios. Edificios antiguos que prueban que antes todo se construía mejor. Pacientes que terminaron el curso.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lecturer",
+     "text": "So before you ask what the data say, ask who isn't here to speak.",
+     "es": "Así que antes de preguntar qué dicen los datos, preguntad quién no está aquí para hablar.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "A short lecture based on a well-known story from the Second World War. Listen for the problem, the obvious answer and the reason it was wrong.",
+    "es": "Una clase breve basada en una historia conocida de la Segunda Guerra Mundial. Busca el problema, la respuesta obvia y por qué era errónea."
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why were there few holes in the engines of the planes?",
+     "options": [
+      "Planes that were hit there didn't return.",
+      "The engines had better protection already.",
+      "The enemy aimed at the wings."
+     ],
+     "answer": 0,
+     "quote": [
+      "Where were the engines with holes in them? At the bottom of the sea."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does the lecturer admit about the story?",
+     "options": [
+      "It has been simplified over time.",
+      "It happened in a different war.",
+      "Wald himself wrote it as a joke."
+     ],
+     "answer": 0,
+     "quote": [
+      "The story's been polished over the years, I should say, and the real calculations were a good deal less tidy. But the principle has survived, and it has a name: survivorship bias."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why do old buildings appear in the list?",
+     "options": [
+      "We only see the survivors.",
+      "Better engineers built them.",
+      "They contain many holes."
+     ],
+     "answer": 0,
+     "quote": [
+      "You'll meet it every day. Successful people who tell you to leave school. Old buildings, which prove that everything used to be built better. Patients who completed the course."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "How does this lecture connect with the breathing study?",
+     "options": [
+      "People who left the course are like the missing planes.",
+      "Both studies were carried out by mathematicians.",
+      "Both of them had a control group."
+     ],
+     "answer": 0,
+     "quote": [
+      "You'll meet it every day. Successful people who tell you to leave school. Old buildings, which prove that everything used to be built better. Patients who completed the course."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "\"Ask who isn't here to speak\" is advice to…",
+     "options": [
+      "think about missing data.",
+      "invite more guests.",
+      "speak louder in lectures."
+     ],
+     "answer": 0,
+     "quote": [
+      "So before you ask what the data say, ask who isn't here to speak."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "We're looking at planes that were hit and came home.",
+     "accept": [
+      "We're looking at planes that were hit and came home."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "The review that nobody asked for",
+   "text": "In her second year Dr Noor Haddad did what doctoral students do: she wrote a review of everything that had been published on her topic, which was whether hospital gardens help patients to recover. She found fifty-three papers. Forty-nine reported a benefit. She wrote a confident chapter.\n\nHer supervisor returned it with a single question in the margin: \"Where are the gardens that did nothing?\"\n\nIt's an irritating question, and it took her five months to answer. She wrote to every hospital in the country that had built a garden in the previous decade, a hundred and eighteen of them, and asked whether anyone had measured anything. Thirty-one had. Nineteen of these had never published a word. \"We didn't find much,\" wrote one, \"so we didn't think that anybody would be interested.\" Another had put the results in a drawer, and the drawer in a basement.\n\nWhen she added the drawers to the papers, the effect was about half as large. It didn't vanish. Patients in rooms that looked onto a garden did seem to need slightly less pain relief, in the better studies as well as the worse ones. But \"slightly\" is a different word from the ones she'd used in her confident chapter, and she had to go through it with a pencil, removing adjectives.\n\nWhat interests me about her story isn't that the literature was biased; nobody who has tried to publish an uninteresting result will be surprised. It's that no one had lied. Forty-nine teams had honestly reported what they'd found, nineteen others had modestly kept quiet, and the sum of all this honesty and modesty was a false impression.\n\nHer thesis was praised for its fifth chapter, which describes the drawers. Hardly anyone mentions the gardens. She has since planted one, behind the department. When visitors ask whether it works, she tells them that it depends on what they'd have done otherwise.",
+   "glossary": {
+    "margin": "margen",
+    "decade": "década",
+    "drawer": "cajón",
+    "basement": "sótano",
+    "biased": "sesgado",
+    "pencil": "lápiz"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What was the problem with her first review?",
+     "options": [
+      "It included only published results.",
+      "It used too many technical terms.",
+      "It covered hospitals from other countries."
+     ],
+     "answer": 0,
+     "quote": [
+      "It's an irritating question, and it took her five months to answer. She wrote to every hospital in the country that had built a garden in the previous decade, a hundred and eighteen of them, and asked whether anyone had measured anything. Thirty-one had. Nineteen of these had never published a word. \"We didn't find much,\" wrote one, \"so we didn't think that anybody would be interested.\" Another had put the results in a drawer, and the drawer in a basement."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why had nineteen hospitals not published?",
+     "options": [
+      "Their results seemed dull.",
+      "Their directors said no.",
+      "Their gardens were closed."
+     ],
+     "answer": 0,
+     "quote": [
+      "It's an irritating question, and it took her five months to answer. She wrote to every hospital in the country that had built a garden in the previous decade, a hundred and eighteen of them, and asked whether anyone had measured anything. Thirty-one had. Nineteen of these had never published a word. \"We didn't find much,\" wrote one, \"so we didn't think that anybody would be interested.\" Another had put the results in a drawer, and the drawer in a basement."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What happened when she added the unpublished results?",
+     "options": [
+      "The benefit became smaller but remained.",
+      "The benefit disappeared completely.",
+      "The benefit became larger than before."
+     ],
+     "answer": 0,
+     "quote": [
+      "When she added the drawers to the papers, the effect was about half as large. It didn't vanish. Patients in rooms that looked onto a garden did seem to need slightly less pain relief, in the better studies as well as the worse ones. But \"slightly\" is a different word from the ones she'd used in her confident chapter, and she had to go through it with a pencil, removing adjectives."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What does the writer find most interesting?",
+     "options": [
+      "A false picture can arise without anybody lying.",
+      "Hospitals keep their documents in basements.",
+      "Doctoral students write confident chapters."
+     ],
+     "answer": 0,
+     "quote": [
+      "What interests me about her story isn't that the literature was biased; nobody who has tried to publish an uninteresting result will be surprised. It's that no one had lied. Forty-nine teams had honestly reported what they'd found, nineteen others had modestly kept quiet, and the sum of all this honesty and modesty was a false impression."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "What does her answer to visitors imply?",
+     "options": [
+      "Effects need a comparison.",
+      "She no longer likes gardens.",
+      "Visitors should help with it."
+     ],
+     "answer": 0,
+     "quote": [
+      "Her thesis was praised for its fifth chapter, which describes the drawers. Hardly anyone mentions the gardens. She has since planted one, behind the department. When visitors ask whether it works, she tells them that it depends on what they'd have done otherwise."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "interaction",
+   "title": "Questions after your talk",
+   "dialogue": "d-w22-questions-after-your-talk",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "A mini-review",
+   "prompt": "Write a mini-review of 220–260 words on a question from your field or from daily life: Do uniforms improve behaviour? Do standing desks help? Does reading on paper improve understanding? Synthesise three or four real or clearly invented studies by ideas, explain a discrepancy, discuss what may be missing from the evidence and state a conclusion that the data warrant.",
+   "promptEs": "Escribe una minirrevisión de 220–260 palabras sobre una pregunta de tu campo o de la vida diaria: ¿los uniformes mejoran la conducta?, ¿sirven los escritorios de pie?, ¿se entiende mejor en papel? Sintetiza por ideas tres o cuatro estudios reales o claramente inventados, explica una discrepancia, comenta qué puede faltar y concluye según lo que los datos justifican.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 200,
+     "label": {
+      "en": "At least 200 words",
+      "es": "Al menos 200 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 280,
+     "label": {
+      "en": "No more than 280 words",
+      "es": "No más de 280 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(whereas|by contrast|at odds|however|although|while|conversely)\\b"
+     ],
+     "label": {
+      "en": "Contrast between findings",
+      "es": "Contraste entre hallazgos"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(consistent with|converges?|similarly|corroborates?|in line with|both)\\b"
+     ],
+     "label": {
+      "en": "Agreement between findings",
+      "es": "Acuerdo entre hallazgos"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(may|might|suggests?|appears?|seems?|tentative)\\b"
+     ],
+     "label": {
+      "en": "Careful claims",
+      "es": "Afirmaciones prudentes"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(unpublished|missing|remains|scarce|not measured|dropped out|not reported|unknown|never published)\\b"
+     ],
+     "label": {
+      "en": "What is missing",
+      "es": "Lo que falta"
+     }
+    },
+    {
+     "id": "k7",
+     "type": "excludes",
+     "patterns": [
+      "\\b(according to me|proves|in the last years)\\b"
+     ],
+     "label": {
+      "en": "No common errors",
+      "es": "Sin errores comunes"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "Ideas come first; sources support them.",
+      "es": "Primero las ideas; las fuentes las apoyan."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I'd be happy to defend the last sentence in a viva.",
+      "es": "Defendería la última frase en una defensa oral."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Do people understand a text better on paper than on a screen? The studies discussed here are invented for practice, but the pattern will be familiar to anyone who has read the real ones.\n\nFor long texts read under time pressure, the evidence converges on a small advantage for paper. University students remembered the order of events better after reading a printed chapter (A), and a larger school study reported a similar difference in the final test (B). By contrast, no gap appeared when readers had as much time as they wanted (C). These findings aren't necessarily at odds. One explanation is that people read more quickly on screens and overestimate how much they have understood, so that the disadvantage disappears when they slow down.\n\nThe kind of text also seems to matter. For short pieces of news, none of the studies found any difference, whereas for technical articles one of them favoured the screen, presumably because readers could search it (C).\n\nTwo limitations should be spelled out. Most participants had learned to read on paper, so the advantage may simply be a matter of habit and could shrink with younger readers. Moreover, studies which find no difference are less likely to be written up, and results that were never published can't be counted here.\n\nA tentative conclusion is therefore warranted: for a long, difficult text and a short deadline, paper is probably the safer choice. For everything else, the best medium appears to be the one that makes you stop, go back and read the sentence again."
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "The full academic turn",
+   "repeat": [
+    {
+     "text": "I wouldn't go as far as \"proved\".",
+     "es": "No llegaría a decir «demostrado»."
+    },
+    {
+     "text": "When I include them, the effect shrinks by a third.",
+     "es": "Al incluirlos, el efecto se reduce un tercio."
+    },
+    {
+     "text": "Ask who isn't here to speak.",
+     "es": "Pregunten quién no está aquí para hablar."
+    }
+   ],
+   "challenge": {
+    "prompt": "Present your mini-review in about three minutes for a mixed audience: open with a moment or a question, give the pattern, explain one discrepancy, say who or what is missing from the evidence and finish with a claim you'd defend. Then answer three questions: one that misunderstands you, one that attacks the evidence and one that is beyond your scope.",
+    "promptEs": "Presenta tu minirrevisión en unos tres minutos ante un público mixto: abre con un momento o pregunta, da el patrón, explica una discrepancia, di quién o qué falta en los datos y termina con una afirmación que defenderías. Luego responde a tres preguntas: una que te malinterpreta, otra que ataca los datos y otra fuera de tu alcance.",
+    "seconds": [
+     150,
+     220
+    ],
+    "think": "Say the last sentence of your talk in your head. Would you sign it?",
+    "prepare": [
+     "opening",
+     "pattern",
+     "discrepancy",
+     "who's missing",
+     "final claim"
+    ],
+    "model": "Last week my daughter told me that she had read a chapter on her phone, on the bus, standing up. I asked her what it was about. She said, \"A river. I think.\" Which brings me to a question that's been studied more than you'd expect: do we understand less on a screen? If you put the studies side by side, there is a pattern, and it's a quiet one. When a text's long and the clock's running, people do a little better on paper. When nobody hurries them, the difference goes away. So those two groups of results, which have been thrown at each other for years, may not be at odds at all. What the screen seems to change is our speed. We go faster, and, this is the part I like, we're more confident that we've understood. Now, who isn't here? Two groups. The first is people who grew up reading on glass; nearly everybody in these studies learned on paper, so what we're calling an advantage of paper might be nothing more than an old habit. The second is every study that found nothing and was left in a drawer. I don't know how many there are. I'd be surprised if there were none. So this is what I'd sign. For something long and difficult, with a deadline, print it, or at least pretend that you have, and slow down. I wouldn't go any further than that. My daughter, by the way, read the chapter again on Sunday, at the kitchen table, on the same phone. It was about a war. The river was on page two.",
+    "followUps": [
+     "So you're saying that phones make children stupid?",
+     "Your studies come from universities. Why should a primary school listen to you?",
+     "Should governments stop buying tablets?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My final claim was one that I could defend.",
+      "es": "Mi afirmación final era defendible."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I corrected a misunderstanding without losing patience.",
+      "es": "Corregí un malentendido sin perder la paciencia."
+     }
+    },
+    {
+     "id": "c3",
+     "label": {
+      "en": "I said clearly when a question was beyond my scope.",
+      "es": "Dije con claridad cuándo una pregunta excedía mi alcance."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  }
+ ]
+}

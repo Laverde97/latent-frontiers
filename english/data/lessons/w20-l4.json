@@ -1,0 +1,546 @@
+{
+ "id": "w20-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Structured writing",
+ "level": "B2",
+ "week": 20,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can write a structured argument of about 220 words with paragraphs that build on each other.",
+   "es": "Puedo escribir un texto argumentativo de unas 220 palabras con párrafos que se apoyan entre sí."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w20-not-only-that-but",
+  "w20-by-contrast",
+  "w20-for-this-reason",
+  "w20-in-the-long-run",
+  "w20-to-some-extent",
+  "w20-the-former-the-latter",
+  "w20-all-in-all"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Write the last sentence of each paragraph on a separate paper. They should read like a ladder.",
+  "es": "Escribe la última frase de cada párrafo en un papel aparte. Deben leerse como una escalera."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "reading",
+   "title": "Two openings, two endings",
+   "text": "Read these two openings for the essay question \"Should cities ban cars from their centres?\"\n\n**A.** \"Nowadays, in today's modern world, cars are a very controversial topic. Some people think that they are good, and other people think that they are bad. In this essay I will discuss both views.\"\n\n**B.** \"Every Sunday morning, Bogotá closes more than a hundred kilometres of road to cars, and huge crowds walk and cycle down the middle. Nobody has to persuade them. Whether the same thing could work on a wet Tuesday is a harder question, and it is the one that matters.\"\n\nOpening A isn't wrong. It's empty. You could change \"cars\" to \"cats\" and nothing would need to be corrected. Opening B gives a scene, limits its own evidence and arrives at a precise question. Note that it doesn't announce an opinion yet; some teachers prefer you to do that at once, and in an exam it is usually safer.\n\nNow the endings. **A.** \"In conclusion, there are advantages and disadvantages, and it depends on each person.\" **B.** \"A total ban would punish those who live furthest out. A ban that begins with the streets around schools, and grows as the buses improve, would not. The first street could be closed on Monday.\"\n\nEnding A leaves the reader where they started, a little older. Ending B gives a verdict, limits its scope and takes one step into the real world.\n\nWhat joins an opening to an ending is a chain of paragraphs, and each one needs a job: the main reason, the evidence, the objection, the answer. If you can't say in four words what a paragraph is doing, delete it. Your reader won't miss it, and neither will you, by Thursday.",
+   "glossary": {
+    "ban": "prohibir",
+    "crowd": "multitud",
+    "persuade": "convencer",
+    "punish": "castigar",
+    "scope": "alcance",
+    "verdict": "veredicto"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What is the main problem with opening A?",
+     "options": [
+      "It could introduce almost any topic.",
+      "It contains several grammar mistakes.",
+      "It gives the writer's opinion too soon."
+     ],
+     "answer": 0,
+     "quote": [
+      "Opening A isn't wrong. It's empty. You could change \"cars\" to \"cats\" and nothing would need to be corrected. Opening B gives a scene, limits its own evidence and arrives at a precise question. Note that it doesn't announce an opinion yet; some teachers prefer you to do that at once, and in an exam it is usually safer."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "How does opening B limit its own evidence?",
+     "options": [
+      "A Sunday isn't a normal day.",
+      "Few people really took part.",
+      "The writer never saw the city."
+     ],
+     "answer": 0,
+     "quote": [
+      "**B.** \"Every Sunday morning, Bogotá closes more than a hundred kilometres of road to cars, and huge crowds walk and cycle down the middle. Nobody has to persuade them. Whether the same thing could work on a wet Tuesday is a harder question, and it is the one that matters.\""
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "Why is ending B stronger?",
+     "options": [
+      "It takes a clear position.",
+      "It repeats every reason.",
+      "It avoids all the problems."
+     ],
+     "answer": 0,
+     "quote": [
+      "Ending A leaves the reader where they started, a little older. Ending B gives a verdict, limits its scope and takes one step into the real world."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What test does the writer suggest for each paragraph?",
+     "options": [
+      "Say its job in a few words.",
+      "Read it backwards.",
+      "Count how many sentences it has."
+     ],
+     "answer": 0,
+     "quote": [
+      "What joins an opening to an ending is a chain of paragraphs, and each one needs a job: the main reason, the evidence, the objection, the answer. If you can't say in four words what a paragraph is doing, delete it. Your reader won't miss it, and neither will you, by Thursday."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "\"A little older\" is a humorous way of saying that ending A…",
+     "options": [
+      "wastes the reader's time.",
+      "is about old people.",
+      "makes the reader wiser."
+     ],
+     "answer": 0,
+     "quote": [
+      "Ending A leaves the reader where they started, a little older. Ending B gives a verdict, limits its scope and takes one step into the real world."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "vocab",
+   "title": "Linking ideas, not only sentences",
+   "items": [
+    "w20-not-only-that-but",
+    "w20-by-contrast",
+    "w20-for-this-reason",
+    "w20-in-the-long-run",
+    "w20-to-some-extent",
+    "w20-the-former-the-latter",
+    "w20-all-in-all"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Tea and coffee were served. The latter was cold.\" What was cold?",
+     "options": [
+      "The coffee",
+      "The tea",
+      "Both drinks"
+     ],
+     "answer": 0,
+     "vocab": "w20-the-former-the-latter"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "It's expensive now, but it'll save money in the long ___.",
+     "accept": [
+      "run",
+      "term"
+     ],
+     "vocab": "w20-in-the-long-run"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "Link: \"Trams are quiet. ___, buses can be heard from the fourth floor.\"",
+     "options": [
+      "By contrast",
+      "For this reason",
+      "All in all"
+     ],
+     "answer": 0,
+     "vocab": "w20-by-contrast"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "Few people use it after eight. For this ___, it closes early.",
+     "accept": [
+      "reason"
+     ],
+     "vocab": "w20-for-this-reason"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Reference: this, these, such, one, do so",
+   "explanation": {
+    "en": "Good paragraphs refer back without repeating. This + noun summarises the last idea: Prices doubled. This increase hurt small shops. Such + noun = of that kind: Such changes take time. One / ones replaces a countable noun: the old plan and the new one. Do so replaces a verb: Few people cycle, but those who do so arrive earlier. \"This\" alone can be unclear: add a noun.",
+    "es": "Los buenos párrafos retoman sin repetir. This + sustantivo resume lo anterior: Prices doubled. This increase hurt small shops. Such + sustantivo = de ese tipo: Such changes take time. One / ones sustituye a un contable: the old plan and the new one. Do so sustituye a un verbo: Few people cycle, but those who do so arrive earlier. «This» solo puede ser confuso: añade un sustantivo."
+   },
+   "table": {
+    "head": [
+     "Tool",
+     "Example"
+    ],
+    "rows": [
+     [
+      "this + noun",
+      "This decision surprised everyone."
+     ],
+     [
+      "such + noun",
+      "Such decisions are rarely popular."
+     ],
+     [
+      "one / ones",
+      "The green buses are older than the red ones."
+     ],
+     [
+      "do so",
+      "If you wish to object, please do so by Friday."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The city closed two streets. This experiment lasted a month.",
+     "es": "La ciudad cerró dos calles. Este experimento duró un mes."
+    },
+    {
+     "en": "Many shops feared the change, but such fears proved wrong.",
+     "es": "Muchos comercios temían el cambio, pero esos temores resultaron infundados."
+    }
+   ],
+   "watchOut": {
+    "en": "\"The before mentioned\" and \"the same\" for objects sound like a contract. Use this, that or it.",
+    "es": "«The before mentioned» y «the same» suenan a contrato. Usa this, that o it."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "\"The bus fare rose by 20 per cent. ___ led to protests.\" The clearest option:",
+     "options": [
+      "This increase",
+      "This thing",
+      "The before mentioned"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "This + noun leaves no doubt.",
+      "es": "This + sustantivo no deja dudas."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "The old bridge was wood; the new ___ is steel.",
+     "accept": [
+      "one"
+     ],
+     "explanation": {
+      "en": "One replaces bridge.",
+      "es": "One sustituye a bridge."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "You may ask questions, but please do ___ at the end.",
+     "accept": [
+      "so"
+     ],
+     "explanation": {
+      "en": "Do so = ask questions.",
+      "es": "Do so = hacer preguntas."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"Some people cheat. ___ behaviour damages everybody.\"",
+     "options": [
+      "Such",
+      "So",
+      "This kind"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Such + noun = behaviour of that kind.",
+      "es": "Such + sustantivo = conducta de ese tipo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "An argument that moves",
+   "prompt": "Write 200–240 words on one question: Should city centres be closed to cars? Should museums be free? Should everybody learn to code? Use four paragraphs: a specific opening with your position, your main reason with evidence or an example, the strongest objection with your answer, and an ending with a verdict and a first step.",
+   "promptEs": "Escribe 200–240 palabras sobre una pregunta: ¿Cerrar el centro a los carros? ¿Museos gratis? ¿Que todos aprendan a programar? Usa cuatro párrafos: apertura concreta con tu postura, motivo principal con dato o ejemplo, la objeción más fuerte con tu respuesta y un final con veredicto y primer paso.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 180,
+     "label": {
+      "en": "At least 180 words",
+      "es": "Al menos 180 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 255,
+     "label": {
+      "en": "No more than 255 words",
+      "es": "No más de 255 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(although|however|whereas|even if|even though|by contrast|nevertheless|despite)\\b"
+     ],
+     "label": {
+      "en": "Contrast or concession",
+      "es": "Contraste o concesión"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(this|these|such) [a-z]+"
+     ],
+     "label": {
+      "en": "Reference with this / these / such + noun",
+      "es": "Referencia con this / these / such + sustantivo"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(for this reason|as a result|therefore|consequently|because|led to|in the long run)\\b"
+     ],
+     "label": {
+      "en": "Reasons and results",
+      "es": "Causas y resultados"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "excludes",
+     "patterns": [
+      "\\b(nowadays|in today's modern world|there are advantages and disadvantages)\\b"
+     ],
+     "label": {
+      "en": "No empty formulas",
+      "es": "Sin fórmulas vacías"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "Each paragraph has one job.",
+      "es": "Cada párrafo tiene una función."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The objection is a strong one, and I answer it.",
+      "es": "La objeción es fuerte y la respondo."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "On a rainy afternoon last March I counted the visitors in our city museum: four, including a man who had come in to dry his umbrella. An adult ticket costs twelve euros. I believe that entry should be free, at least to the permanent collection.\n\nThe main reason is habit. People who pay twelve euros feel that they must see everything, get tired and, as a result, don't return until the next decade. By contrast, those who can walk in for ten minutes may look at a single picture, and come back on Thursday for another. When the museum in our neighbouring town dropped its charge, visits almost doubled within a year. This increase came mostly from people who live nearby.\n\nThe strongest objection is financial. Tickets pay for heating and guards, and it seems unfair to ask those who never visit to cover the cost. To some extent I agree. However, tickets provide less than a tenth of our museum's income, and the café earns more when there are people in the building to drink coffee. Special exhibitions could still be paid for.\n\nA museum isn't a luxury that happens to belong to the city. It is the city's memory, kept behind a till. The council should open the doors free of charge every Thursday for six months, and count. The man with the umbrella, I'm told, stayed for an hour."
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Say the ladder, not the text",
+   "repeat": [
+    {
+     "text": "This increase came mostly from people nearby.",
+     "es": "Este aumento vino sobre todo de vecinos."
+    },
+    {
+     "text": "In the long run, such changes save money.",
+     "es": "A la larga, esos cambios ahorran dinero."
+    },
+    {
+     "text": "The strongest objection is financial.",
+     "es": "La objeción más fuerte es económica."
+    }
+   ],
+   "challenge": {
+    "prompt": "Without reading, defend your essay to a friend in four steps, one for each paragraph: the scene and your position, the reason, the objection with your answer, the verdict and first step.",
+    "promptEs": "Sin leer, defiende tu ensayo ante un amigo en cuatro pasos, uno por párrafo: escena y postura, motivo, objeción con respuesta, veredicto y primer paso.",
+    "seconds": [
+     70,
+     110
+    ],
+    "prepare": [
+     "scene + position",
+     "reason",
+     "objection + answer",
+     "verdict + first step"
+    ],
+    "model": "Last March I sat in our museum for an afternoon, and four people came in. One of them only wanted to dry his umbrella. So I think the main collection should be free. My reason isn't generosity, it's habit. If you've paid twelve euros, you try to see everything, your feet hurt and you don't come back. If it's free, you go in for ten minutes on the way home. I know what you'll say: somebody has to pay the guards. True. But the tickets cover less than a tenth of the costs, and people who come in for a painting stay for a cake. What I'd do is open the doors on Thursdays for six months and count. That's all. And the man with the umbrella stayed for an hour, by the way.",
+    "followUps": [
+     "Which paragraph was hardest to say without reading?",
+     "What did you leave out, and did anyone miss it?",
+     "How would you change it for somebody who hates museums?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I kept the four steps in order.",
+      "es": "Mantuve los cuatro pasos en orden."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "It sounded like speech, not like an essay read aloud.",
+      "es": "Sonó a conversación, no a ensayo leído."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "\"Red or blue? The former, please.\"",
+     "options": [
+      "Red",
+      "Blue",
+      "Neither of them"
+     ],
+     "answer": 0,
+     "vocab": "w20-the-former-the-latter"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "The first plan was cheap; the second ___ was better.",
+     "accept": [
+      "one"
+     ],
+     "explanation": {
+      "en": "One replaces plan.",
+      "es": "One sustituye a plan."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"A la larga\" = in the ___ run",
+     "accept": [
+      "long"
+     ],
+     "vocab": "w20-in-the-long-run"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "Which opening is stronger?",
+     "options": [
+      "At six today, the last baker in our street closed.",
+      "Nowadays, bakeries are a very controversial topic.",
+      "In this essay, I will talk about our local bakeries."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A specific scene beats a general announcement.",
+      "es": "Una escena concreta vale más que un anuncio general."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Such",
+      "changes",
+      "take",
+      "time",
+      "but",
+      "they",
+      "save",
+      "money",
+      "in",
+      "the",
+      "long",
+      "run."
+     ],
+     "accept": [
+      "Such changes take time but they save money in the long run."
+     ]
+    }
+   ]
+  }
+ ]
+}

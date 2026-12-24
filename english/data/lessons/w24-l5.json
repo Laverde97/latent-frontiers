@@ -1,0 +1,546 @@
+{
+ "id": "w24-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Formal and informal registers",
+ "level": "C1",
+ "week": 24,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can move the same message between registers without changing what it means, and choose the right one.",
+   "es": "Puedo pasar un mensaje de un registro a otro sin cambiar lo que significa y elegir el adecuado."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w24-enquire",
+  "w24-commence",
+  "w24-prior-to",
+  "w24-endeavour",
+  "w24-get-back-to",
+  "w24-sort-out",
+  "w24-a-heads-up",
+  "w24-bear-with",
+  "w24-hereby"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Translate one real message a day, English to English: from boss to friend, or from friend to lawyer.",
+  "es": "Traduce un mensaje real al día, de inglés a inglés: de jefe a amigo, o de amigo a abogado."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Two wardrobes",
+   "items": [
+    "w24-enquire",
+    "w24-commence",
+    "w24-prior-to",
+    "w24-endeavour",
+    "w24-get-back-to",
+    "w24-sort-out",
+    "w24-a-heads-up",
+    "w24-bear-with",
+    "w24-hereby"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "You're writing to a tribunal. Which verb fits?",
+     "options": [
+      "The hearing will commence at ten.",
+      "The hearing will kick off at ten.",
+      "The hearing will get going at ten."
+     ],
+     "answer": 0,
+     "vocab": "w24-commence"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "\"I'll find out and ___ back to you.\"",
+     "accept": [
+      "get"
+     ],
+     "vocab": "w24-get-back-to"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"I hereby ask you to pass the salt\" is…",
+     "options": [
+      "comic: the register is legal.",
+      "rude: it's a direct order.",
+      "normal at a family breakfast."
+     ],
+     "answer": 0,
+     "vocab": "w24-hereby"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "\"Just a heads-___: the lift's broken.\"",
+     "accept": [
+      "up"
+     ],
+     "vocab": "w24-a-heads-up"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "The screen is slow and the audience is waiting.",
+     "options": [
+      "Please bear with me.",
+      "Please endeavour me.",
+      "Please sort me out."
+     ],
+     "answer": 0,
+     "vocab": "w24-bear-with"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "One resignation, four ways",
+   "text": "**1. To the company**\n\n*Dear Ms Kowalczyk, I am writing to inform you of my decision to resign from my position as laboratory manager. In accordance with my contract, my last working day will be 28 February. I would like to express my gratitude for the opportunities I have been given over the past nine years, and I shall endeavour to ensure a smooth handover. Yours sincerely, Ottilie Brandt*\n\n**2. To her immediate boss, the same morning**\n\n*Hi Greg, just a heads-up before you hear it from HR: I've handed in my notice. I wanted you to know first, or at least second. It isn't about you, and it isn't really about the budget either. Have you got ten minutes this afternoon? O.*\n\n**3. To the group chat**\n\n*did it!!! hands still shaking. greg looked like id run over his dog. drinks thurs?*\n\n**4. In a notebook**\n\n*I kept the lab key in my pocket all day, although nobody had asked for it. In the lift I practised looking like someone who had left. Nine years. The window by the freezer still doesn't close.*\n\nIt would be a mistake to think that one of these is the true version and that the others are masks. The first isn't insincere. It's public: it will be read by strangers, perhaps in ten years, perhaps in a court, and it protects both sides by saying nothing that could be misunderstood. The second does what a formal letter can't do, which is to look somebody in the eye. The third would be unforgivable as an email and is perfect where it is.\n\nImagine them in the wrong order, though. Imagine Ms Kowalczyk receiving number three, or Greg, after nine years, receiving only number one. Nothing would be grammatically wrong. Register, we could say, is the grammar of relationships, and its mistakes aren't underlined in red. They're simply remembered.",
+   "glossary": {
+    "notice": "preaviso",
+    "endeavour": "procurar",
+    "handover": "traspaso",
+    "freezer": "congelador",
+    "mask": "máscara",
+    "underline": "subrayar"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "Why does the first letter say so little?",
+     "options": [
+      "It must be safe for unknown readers in the future.",
+      "The writer has nothing good to say about the company.",
+      "Company rules limit the number of words."
+     ],
+     "answer": 0,
+     "quote": [
+      "It would be a mistake to think that one of these is the true version and that the others are masks. The first isn't insincere. It's public: it will be read by strangers, perhaps in ten years, perhaps in a court, and it protects both sides by saying nothing that could be misunderstood. The second does what a formal letter can't do, which is to look somebody in the eye. The third would be unforgivable as an email and is perfect where it is."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What does the second message do that the first can't?",
+     "options": [
+      "It speaks to a person and invites a conversation.",
+      "It explains the exact legal conditions.",
+      "It hides the decision from human resources."
+     ],
+     "answer": 0,
+     "quote": [
+      "It would be a mistake to think that one of these is the true version and that the others are masks. The first isn't insincere. It's public: it will be read by strangers, perhaps in ten years, perhaps in a court, and it protects both sides by saying nothing that could be misunderstood. The second does what a formal letter can't do, which is to look somebody in the eye. The third would be unforgivable as an email and is perfect where it is."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "Why would it hurt Greg to receive only the first letter?",
+     "options": [
+      "It would treat a close colleague as a stranger.",
+      "It contains more serious criticism of his work.",
+      "He'd have to translate it for his team."
+     ],
+     "answer": 0,
+     "quote": [
+      "Imagine them in the wrong order, though. Imagine Ms Kowalczyk receiving number three, or Greg, after nine years, receiving only number one. Nothing would be grammatically wrong. Register, we could say, is the grammar of relationships, and its mistakes aren't underlined in red. They're simply remembered."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What do the notebook lines communicate?",
+     "options": [
+      "A feeling she never states",
+      "A complaint about the windows",
+      "A plan to return the key"
+     ],
+     "answer": 0,
+     "quote": [
+      "*I kept the lab key in my pocket all day, although nobody had asked for it. In the lift I practised looking like someone who had left. Nine years. The window by the freezer still doesn't close.*"
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "\"Its mistakes aren't underlined in red. They're simply remembered.\" This means that register errors…",
+     "options": [
+      "have social effects which nobody points out.",
+      "are found by a computer program.",
+      "are less serious than spelling mistakes."
+     ],
+     "answer": 0,
+     "quote": [
+      "Imagine them in the wrong order, though. Imagine Ms Kowalczyk receiving number three, or Greg, after nine years, receiving only number one. Nothing would be grammatically wrong. Register, we could say, is the grammar of relationships, and its mistakes aren't underlined in red. They're simply remembered."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "What makes a sentence formal",
+   "explanation": {
+    "en": "Formality is a set of choices. Latin verbs v. phrasal verbs: obtain/get hold of, postpone/put off, tolerate/put up with. Full forms v. contractions. Passive and nouns v. people and verbs: Your request has been approved v. We've said yes. Formal relatives: the person to whom I spoke v. the person I spoke to. Linkers: however/but, therefore/so. Mix with care: one \"gonna\" sinks a formal letter, and one \"to whom\" freezes a chat. Most professional English today sits in the middle: clear, full sentences, people as subjects.",
+    "es": "La formalidad es un conjunto de elecciones. Verbos latinos o phrasal verbs: obtain/get hold of, postpone/put off, tolerate/put up with. Formas plenas o contracciones. Pasiva y sustantivos o personas y verbos: Your request has been approved o We've said yes. Relativos formales: the person to whom I spoke o the person I spoke to. Conectores: however/but, therefore/so. Mezcla con cuidado: un «gonna» hunde una carta formal y un «to whom» congela un chat. Casi todo el inglés profesional actual está en el medio: claro, frases completas y personas como sujeto."
+   },
+   "table": {
+    "head": [
+     "Formal",
+     "Everyday"
+    ],
+    "rows": [
+     [
+      "We regret to inform you that…",
+      "I'm afraid…"
+     ],
+     [
+      "The meeting has been postponed.",
+      "We've put the meeting off."
+     ],
+     [
+      "the colleague with whom I work",
+      "the colleague I work with"
+     ],
+     [
+      "Should you require assistance, …",
+      "If you need a hand, …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I should be grateful if you would confirm receipt.",
+     "es": "Le agradecería que acusara recibo."
+    },
+    {
+     "en": "Could you let me know you've got this?",
+     "es": "¿Me avisas de que te ha llegado?"
+    }
+   ],
+   "watchOut": {
+    "en": "Spanish formality doesn't transfer word for word: \"I remain at your disposal\" sounds stiff. Write: Please let me know if you have any questions.",
+    "es": "La formalidad española no se traduce palabra por palabra: «I remain at your disposal» suena rígido. Escribe: Please let me know if you have any questions."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "Formal version of \"We've put it off until May\":",
+     "options": [
+      "It has been postponed until May.",
+      "It has been put on until May.",
+      "We've gotten it off until May."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Postpone + passive.",
+      "es": "Postpone + pasiva."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "The colleague ___ whom I share an office is on leave.",
+     "accept": [
+      "with"
+     ],
+     "explanation": {
+      "en": "Formal relative: preposition + whom.",
+      "es": "Relativo formal: preposición + whom."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "A message to a colleague you know well:",
+     "options": [
+      "Could you let me know when it's done?",
+      "Kindly inform the undersigned upon completion.",
+      "Yo, done or what?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Clear, friendly, professional.",
+      "es": "Claro, amable, profesional."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "Everyday version of \"tolerate\": to put up ___ something",
+     "accept": [
+      "with"
+     ],
+     "explanation": {
+      "en": "Put up with = tolerar, aguantar.",
+      "es": "Put up with = tolerar, aguantar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "listening",
+   "title": "Wrong wardrobe",
+   "lines": [
+    {
+     "speaker": "Barnaby",
+     "text": "Good evening, Mother. I am calling with reference to Sunday lunch. I regret to inform you that, owing to circumstances beyond my control, my attendance can no longer be guaranteed.",
+     "es": "Buenas noches, madre. Llamo en relación con la comida del domingo. Lamento informarle de que, por circunstancias ajenas a mi voluntad, mi asistencia ya no puede garantizarse.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Priya",
+     "text": "Hi, Your Honour! It's me, Priya, from the parking thing. So I'm running super late, like twenty minutes? Don't start without me! Cheers, bye!",
+     "es": "¡Hola, señoría! Soy Priya, la de lo del estacionamiento. Que voy tardísimo, ¿unos veinte minutos? ¡No empiecen sin mí! ¡Gracias, chao!",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Technician",
+     "text": "Hi, this is a message for Mr Lowe. We've had a look at your late wife's laptop. So, good news! It's not dead!",
+     "es": "Hola, un mensaje para el señor Lowe. Hemos mirado el portátil de su difunta esposa. ¡Buenas noticias! ¡No está muerto!",
+     "lang": "en-NZ"
+    }
+   ],
+   "intro": {
+    "en": "Three voice messages left on the wrong register. Listen, and prepare to repair each of them.",
+    "es": "Tres mensajes de voz en el registro equivocado. Escucha y prepárate para arreglar cada uno."
+   },
+   "shadow": [
+    0,
+    2
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What is the effect of Barnaby's formality?",
+     "options": [
+      "He sounds cold, or as if he were joking.",
+      "He sounds warm and respectful to his mother.",
+      "He sounds as though he's very busy at work."
+     ],
+     "answer": 0,
+     "quote": [
+      "Good evening, Mother. I am calling with reference to Sunday lunch. I regret to inform you that, owing to circumstances beyond my control, my attendance can no longer be guaranteed."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What should Priya have changed first?",
+     "options": [
+      "Her greeting and her tone",
+      "The exact number of minutes",
+      "The reason for her delay"
+     ],
+     "answer": 0,
+     "quote": [
+      "Hi, Your Honour! It's me, Priya, from the parking thing. So I'm running super late, like twenty minutes? Don't start without me! Cheers, bye!"
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why is the technician's message painful?",
+     "options": [
+      "The joke touches his loss.",
+      "The computer can't be fixed.",
+      "It gives false information."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"It's not dead\" is a common joke about machines; not here.",
+      "es": "«It's not dead» es una broma habitual con máquinas; aquí no."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What do the three messages have in common?",
+     "options": [
+      "They misjudge the relationship.",
+      "They contain grammar mistakes.",
+      "They were recorded by accident."
+     ],
+     "answer": 0,
+     "quote": [
+      "Good evening, Mother. I am calling with reference to Sunday lunch. I regret to inform you that, owing to circumstances beyond my control, my attendance can no longer be guaranteed.",
+      "Hi, Your Honour! It's me, Priya, from the parking thing. So I'm running super late, like twenty minutes? Don't start without me! Cheers, bye!",
+      "Hi, this is a message for Mr Lowe. We've had a look at your late wife's laptop. So, good news! It's not dead!"
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "We've had a look at your late wife's laptop.",
+     "accept": [
+      "We've had a look at your late wife's laptop."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "English to English",
+   "repeat": [
+    {
+     "text": "Please bear with me for a moment.",
+     "es": "Tenga un momento de paciencia, por favor."
+    },
+    {
+     "text": "Just a heads-up before you hear it from HR.",
+     "es": "Te aviso antes de que te enteres por Recursos Humanos."
+    },
+    {
+     "text": "I should be grateful if you would confirm receipt.",
+     "es": "Le agradecería que acusara recibo."
+    }
+   ],
+   "challenge": {
+    "prompt": "You have to cancel something important. Give the message three times: a voicemail to a close friend, a message to your boss and a formal statement to an organisation. The facts must be the same. Then repair one of the three messages from the listening, and explain what you changed and why.",
+    "promptEs": "Tienes que cancelar algo importante. Da el mensaje tres veces: buzón a un amigo íntimo, mensaje a tu jefa y comunicación formal a una organización. Los hechos deben ser los mismos. Luego arregla uno de los tres mensajes del audio y explica qué cambiaste y por qué.",
+    "seconds": [
+     120,
+     170
+    ],
+    "prepare": [
+     "the facts",
+     "friend",
+     "boss",
+     "organisation",
+     "my repair + two reasons"
+    ],
+    "model": "Right. Friend first. Hey, it's me. Listen, I can't make Berlin. I've done something stupid to my back and I'm lying on the kitchen floor as we speak. I'm so annoyed. Eat something enormous for me. Boss. Hello, Annika, just a heads-up about Berlin. I've injured my back, and I've been told not to fly for two weeks. I'm really sorry about the timing. Leo knows the slides well, and he's willing to go. Shall we speak at four? And the organisers. I regret to inform you that, for medical reasons, I shall be unable to deliver my presentation on the twelfth of May. With your permission, my colleague Dr Leo Fisk will present in my place. I apologise for any inconvenience this may cause. Now the repair, and I'd choose the computer. \"Hello, Mr Lowe, it's Tama from the repair shop. We've been able to start your wife's laptop, and all the files are there. Come in whenever it suits you. There's no hurry at all.\" I took out the good news. It is good news, but it's for him to say so. And I put in \"all the files are there\", because I think that's what he was really asking us.",
+    "followUps": [
+     "In which register do you feel most like yourself in English?",
+     "Is your first language more formal or less?",
+     "When is it kind to be formal?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The facts stayed the same in all three versions.",
+      "es": "Los hechos se mantuvieron en las tres versiones."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I explained the repair in terms of the relationship.",
+      "es": "Expliqué el arreglo según la relación."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "Formal for \"before\":",
+     "options": [
+      "prior to",
+      "hereby",
+      "sort out"
+     ],
+     "answer": 0,
+     "vocab": "w24-prior-to"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "I can't put up ___ this noise.",
+     "accept": [
+      "with"
+     ],
+     "explanation": {
+      "en": "Put up with = tolerate.",
+      "es": "Put up with = tolerar, aguantar."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "Informal warning:",
+     "options": [
+      "a heads-up",
+      "an endeavour",
+      "an enquiry"
+     ],
+     "answer": 0,
+     "vocab": "w24-a-heads-up"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "Please bear ___ me while I find the page.",
+     "accept": [
+      "with"
+     ],
+     "vocab": "w24-bear-with"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "The",
+      "meeting",
+      "has",
+      "been",
+      "postponed",
+      "until",
+      "further",
+      "notice."
+     ],
+     "accept": [
+      "The meeting has been postponed until further notice."
+     ]
+    }
+   ]
+  }
+ ]
+}

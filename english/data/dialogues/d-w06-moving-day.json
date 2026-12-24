@@ -1,0 +1,157 @@
+{
+ "id": "d-w06-moving-day",
+ "title": "Moving day",
+ "level": "A2",
+ "minutes": 4,
+ "goal": {
+  "en": "Invite Sam to help, arrange a time, solve a problem and confirm.",
+  "es": "Pedir ayuda a Sam, acordar una hora, resolver un problema y confirmar."
+ },
+ "setting": {
+  "en": "You're moving to a new apartment and you need help from your friend Sam.",
+  "es": "Te mudas de apartamento y necesitas la ayuda de tu amigo Sam."
+ },
+ "roles": {
+  "bot": "Sam"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Hi! What's new?",
+   "es": "¡Hola! ¿Qué hay de nuevo?",
+   "options": [
+    {
+     "text": "I'm moving on Saturday! Are you free to help me for two hours?",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "News, day and a clear, small request.",
+      "es": "Noticia, día y una petición clara y pequeña."
+     }
+    },
+    {
+     "text": "I'm going to move. Can you help me?",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good. Say when, so Sam can answer.",
+      "es": "Bien. Di cuándo para que Sam pueda responder."
+     }
+    },
+    {
+     "text": "I move this Saturday. Do you like to help?",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "\"I'm moving on Saturday. Would you like to help?\"",
+      "es": "«I'm moving on Saturday. Would you like to help?»"
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Saturday… I'm playing basketball at eleven.",
+   "es": "El sábado… Juego al baloncesto a las once.",
+   "options": [
+    {
+     "text": "No problem. How about half past two instead? I'll make a late lunch!",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "Another time and something nice for him.",
+      "es": "Otra hora y algo agradable para él."
+     }
+    },
+    {
+     "text": "And after?",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "He understands. \"How about after that?\" is more complete.",
+      "es": "Te entiende. «How about after that?» es más completo."
+     }
+    },
+    {
+     "text": "Cancel it.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "That's an order. Offer another time: \"How about three?\"",
+      "es": "Eso es una orden. Ofrece otra hora: «How about three?»."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Lunch? Now I'm interested. But I don't have a car.",
+   "es": "¿Almuerzo? Ahora me interesa. Pero no tengo carro.",
+   "options": [
+    {
+     "text": "That's OK. My cousin is bringing his van, and he'll pick you up at half past two.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "Arrangement, solution and time: excellent.",
+      "es": "Acuerdo, solución y hora: excelente."
+     }
+    },
+    {
+     "text": "Don't worry, I'll find a car.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "A good quick decision with 'll.",
+      "es": "Buena decisión rápida con 'll."
+     }
+    },
+    {
+     "text": "It's not my problem.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "He is helping you! Try \"Don't worry, I'll find a car.\"",
+      "es": "¡Te está ayudando! Prueba «Don't worry, I'll find a car»."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "Perfect. So, Saturday, half past two.",
+   "es": "Perfecto. Entonces, sábado a las dos y media.",
+   "options": [
+    {
+     "text": "Yes, half past two at your place. You're the best!",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "You confirm time and place and thank him.",
+      "es": "Confirmas hora y lugar y das las gracias."
+     }
+    },
+    {
+     "text": "Yes. Thank you!",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good. Repeat the place too.",
+      "es": "Bien. Repite también el lugar."
+     }
+    },
+    {
+     "text": "Yes. Be on time.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "With a friend who helps you, say thank you first.",
+      "es": "Con un amigo que te ayuda, primero da las gracias."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "What are you going to cook?",
+   "es": "¿Qué vas a cocinar?",
+   "end": true
+  }
+ }
+}

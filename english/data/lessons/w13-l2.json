@@ -1,0 +1,563 @@
+{
+ "id": "w13-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Common idioms",
+ "level": "B1",
+ "week": 13,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can understand common idioms in context and use a few of them without forcing them.",
+   "es": "Puedo entender modismos comunes en contexto y usar algunos sin forzarlos."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w13-a-piece-of-cake",
+  "w13-under-the-weather",
+  "w13-once-in-a-blue-moon",
+  "w13-not-my-cup-of-tea",
+  "w13-pull-someones-leg",
+  "w13-cost-an-arm-and-a-leg",
+  "w13-hit-the-nail-on-the-head",
+  "w13-in-the-same-boat"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "One idiom in the right place sounds natural. Three in a row sound like a phrasebook.",
+  "es": "Un modismo en el lugar justo suena natural. Tres seguidos suenan a manual."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "reading",
+   "title": "The day everything was a piece of cake",
+   "text": "When I moved to Sheffield, my colleague Hattie told me that organising the office party would be a piece of cake. I spent two days looking for the cake.\n\nThat was my first month. In my second, she said she was feeling under the weather, and I looked out of the window. It was sunny. In my third, she told me to break a leg before a presentation, and I'm sorry to say that I nearly rang the police.\n\nSo I made a decision. Every time I heard a strange expression, I wrote it in a small notebook with the situation next to it: who said it, to whom, and what their face looked like. The face is important. \"Break a leg\" comes with a smile. \"You're pulling my leg\" comes with a different one. English people seem to have a lot of feelings about legs.\n\nAfter a year I had more than two hundred. I didn't try to use them all. A friend of mine did, and he sounded like a detective from 1950. I chose about ten that felt like mine. \"Once in a blue moon\" is one of them, because it's how often I exercise. \"It's not my cup of tea\" is another. It has saved me from three musicals and one very long wedding video.\n\nLast week Hattie had to give a speech, and she was terrified. \"Don't worry,\" I said. \"It'll be a piece of cake.\" And I'd actually brought one, with a candle. She cried. I think I got the idiom right.",
+   "glossary": {
+    "colleague": "compañero de trabajo",
+    "notebook": "cuaderno",
+    "terrified": "aterrorizado",
+    "candle": "vela"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "Why did the writer spend two days looking for a cake?",
+     "options": [
+      "They didn't know the idiom.",
+      "Hattie had lost the cake.",
+      "All the shops were closed."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A piece of cake = something very easy.",
+      "es": "A piece of cake = algo muy fácil."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why does the writer record people's faces?",
+     "options": [
+      "To remember the attitude",
+      "To remember their names",
+      "To draw them later"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The same leg can be a wish or a joke.",
+      "es": "La misma pierna puede ser un deseo o una broma."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What was wrong with the friend who used every idiom?",
+     "options": [
+      "He sounded unnatural.",
+      "He made grammar mistakes.",
+      "Nobody could hear him."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Like a detective from 1950.\"",
+      "es": "«Like a detective from 1950»."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What do we learn about the writer's exercise?",
+     "options": [
+      "It almost never happens.",
+      "It happens at night.",
+      "It happens every month."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Once in a blue moon = very rarely.",
+      "es": "Once in a blue moon = muy rara vez."
+     }
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "Why is the end a good joke?",
+     "options": [
+      "There was a real cake too.",
+      "Hattie doesn't like cake.",
+      "The candle was for a birthday."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Finally the literal meaning works too.",
+      "es": "Por fin funciona también el sentido literal."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "vocab",
+   "title": "Idioms worth having",
+   "items": [
+    "w13-a-piece-of-cake",
+    "w13-under-the-weather",
+    "w13-once-in-a-blue-moon",
+    "w13-not-my-cup-of-tea",
+    "w13-pull-someones-leg",
+    "w13-cost-an-arm-and-a-leg",
+    "w13-hit-the-nail-on-the-head",
+    "w13-in-the-same-boat"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Ese celular costó un ojo de la cara.\"",
+     "options": [
+      "That phone cost an arm and a leg.",
+      "That phone cost an eye of the face.",
+      "That phone hit the nail on the head."
+     ],
+     "answer": 0,
+     "vocab": "w13-cost-an-arm-and-a-leg"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "\"You've won a car!\" — \"Really? You're ___ my leg!\"",
+     "accept": [
+      "pulling"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "taking"
+       ],
+       "feedback": {
+        "en": "Take the hair or the leg doesn't exist: you're pulling my leg.",
+        "es": "En inglés se dice you're pulling my leg."
+       }
+      }
+     ],
+     "vocab": "w13-pull-someones-leg"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "A colleague invites you to an opera. You don't like opera. Politely:",
+     "options": [
+      "Thanks, but it's not really my cup of tea.",
+      "Thanks, but it's really a piece of cake.",
+      "Sorry, but we're all in the same boat."
+     ],
+     "answer": 0,
+     "vocab": "w13-not-my-cup-of-tea"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "You've hit the ___ on the head. That's exactly the problem.",
+     "accept": [
+      "nail"
+     ],
+     "vocab": "w13-hit-the-nail-on-the-head"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"I haven't got any money either. We're ___.\"",
+     "options": [
+      "in the same boat",
+      "under the weather",
+      "once in a blue moon"
+     ],
+     "answer": 0,
+     "vocab": "w13-in-the-same-boat"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "listening",
+   "title": "Tea, legs and moons",
+   "lines": [
+    {
+     "speaker": "Dominic",
+     "text": "You look terrible.",
+     "es": "Tienes muy mala cara.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Saoirse",
+     "text": "Thanks. I'm a bit under the weather.",
+     "es": "Gracias. Estoy un poco indispuesta.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Dominic",
+     "text": "Is that why you missed the run?",
+     "es": "¿Por eso no viniste a correr?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Saoirse",
+     "text": "Dom, running at seven on a Sunday isn't my cup of tea at the best of times.",
+     "es": "Dom, correr a las siete un domingo no es lo mío ni en mis mejores días.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Dominic",
+     "text": "You said you'd come!",
+     "es": "¡Dijiste que vendrías!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Saoirse",
+     "text": "I was pulling your leg. I run once in a blue moon, and only for buses.",
+     "es": "Te tomaba el pelo. Corro muy de vez en cuando, y solo para tomar el autobús.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Dominic",
+     "text": "Well, I ran ten kilometres. It was a piece of cake.",
+     "es": "Pues yo corrí diez kilómetros. Pan comido.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Saoirse",
+     "text": "Was it? So why are you walking like a penguin?",
+     "es": "¿Ah, sí? ¿Y por qué caminas como un pingüino?",
+     "lang": "en-IE"
+    }
+   ],
+   "intro": {
+    "en": "Two housemates talk on a Sunday morning. Find five idioms. Which one is used as a joke?",
+    "es": "Dos compañeros de apartamento hablan un domingo por la mañana. Busca cinco modismos. ¿Cuál se usa como broma?"
+   },
+   "shadow": [
+    1,
+    3,
+    5
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "How serious is Saoirse's illness?",
+     "options": [
+      "Not very serious",
+      "Very serious",
+      "She isn't ill at all"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Under the weather = slightly ill.",
+      "es": "Under the weather = algo enferma."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Was Dominic's run really easy?",
+     "options": [
+      "No, he can hardly walk.",
+      "Yes, he does it every day.",
+      "We have no information."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She notices that he walks like a penguin.",
+      "es": "Ella nota que camina como un pingüino."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "\"At the best of times\" means…",
+     "options": [
+      "even on a good day.",
+      "early in the morning.",
+      "when I was younger."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She wouldn't like it even if she were well.",
+      "es": "Tampoco le gustaría estando bien."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "I run once in a blue moon.",
+     "accept": [
+      "I run once in a blue moon."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "grammar",
+   "title": "Idioms are frozen, but the verb moves",
+   "explanation": {
+    "en": "You can't change the nouns or their number: a piece of cake, not \"a slice of cake\"; an arm and a leg, not \"arms and legs\". But the verb changes with time and person, and the possessive with the person: She hit the nail on the head. He was pulling our leg. Small words such as a bit, really or absolutely fit before many idioms: a bit under the weather.",
+    "es": "No puedes cambiar los sustantivos ni su número: a piece of cake, no «a slice of cake»; an arm and a leg, no «arms and legs». Pero el verbo cambia con el tiempo y la persona, y el posesivo con la persona: She hit the nail on the head. He was pulling our leg. Palabras como a bit, really o absolutely caben delante de muchos: a bit under the weather."
+   },
+   "table": {
+    "head": [
+     "Fixed",
+     "Free"
+    ],
+    "rows": [
+     [
+      "cost an arm and a leg",
+      "costs, will cost, has cost"
+     ],
+     [
+      "pull ___ leg",
+      "my, your, his, Anna's"
+     ],
+     [
+      "not ___ cup of tea",
+      "my, really my, exactly her"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The repairs are going to cost us an arm and a leg.",
+     "es": "La reparación nos va a costar un ojo de la cara."
+    },
+    {
+     "en": "Jazz has never been my father's cup of tea.",
+     "es": "A mi padre nunca le ha ido el jazz."
+    }
+   ],
+   "watchOut": {
+    "en": "Don't translate idioms word by word. \"Llueven chuzos de punta\" is \"it's pouring\"; the famous \"cats and dogs\" is understood but rarely said today.",
+    "es": "No traduzcas modismos palabra por palabra. «Llueve a cántaros» es «it's pouring»; el famoso «cats and dogs» se entiende, pero hoy apenas se dice."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "That holiday ___ (cost) us an arm and a leg last year.",
+     "accept": [
+      "cost"
+     ],
+     "explanation": {
+      "en": "Cost – cost – cost: it doesn't change.",
+      "es": "Cost – cost – cost: no cambia."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Choose the correct one.",
+     "options": [
+      "The exam was a piece of cake.",
+      "The exam was a slice of cake.",
+      "The exam was pieces of cake."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The nouns are fixed.",
+      "es": "Los sustantivos son fijos."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "We believed him, but he was ___ (pull) our leg.",
+     "accept": [
+      "pulling"
+     ],
+     "explanation": {
+      "en": "Past continuous: was pulling.",
+      "es": "Pasado continuo: was pulling."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"Romantic films are not ___.\"",
+     "options": [
+      "her cup of tea",
+      "the cup of tea of her",
+      "her cups of tea"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Possessive + cup of tea, singular.",
+      "es": "Posesivo + cup of tea, en singular."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "One idiom, one story",
+   "repeat": [
+    {
+     "text": "I'm feeling a bit under the weather.",
+     "es": "Me siento un poco indispuesto."
+    },
+    {
+     "text": "It's not really my cup of tea.",
+     "es": "No es lo mío."
+    },
+    {
+     "text": "You've hit the nail on the head.",
+     "es": "Has dado en el clavo."
+    }
+   ],
+   "challenge": {
+    "prompt": "Choose two idioms from this lesson and tell a short true story in which each one appears naturally. Your listener should be able to guess the meaning from the story.",
+    "promptEs": "Elige dos modismos de esta lección y cuenta una historia breve y real en la que aparezcan con naturalidad. Quien escucha debería poder deducir su significado.",
+    "seconds": [
+     50,
+     85
+    ],
+    "prepare": [
+     "idiom 1 in context",
+     "idiom 2 in context",
+     "how it ended"
+    ],
+    "model": "Last spring my brother told me he'd bought a boat. I laughed, because he loves pulling my leg, and he can't even swim. Then he sent me a photo. It was real. It was also twenty years old, and the engine didn't work. \"How much was it?\" I asked. He didn't answer. That's how I knew it had cost an arm and a leg. He's repaired it since then, and he uses it once in a blue moon, mostly to eat sandwiches in. Honestly, boats aren't my cup of tea, but I have to say that the sandwiches taste better there.",
+    "followUps": [
+     "Explain one idiom from your language in English.",
+     "When did somebody last pull your leg?",
+     "What's a piece of cake for you but hard for others?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The story made the idioms easy to understand.",
+      "es": "La historia hacía fáciles de entender los modismos."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used no more than three.",
+      "es": "Usé como mucho tres."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"No es lo mío.\" It's not my cup of ___.",
+     "accept": [
+      "tea"
+     ],
+     "vocab": "w13-not-my-cup-of-tea"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Está pan comido.\" It's a ___ of cake.",
+     "accept": [
+      "piece"
+     ],
+     "vocab": "w13-a-piece-of-cake"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"We go to the cinema once in a blue moon\" means…",
+     "options": [
+      "almost never.",
+      "once a month.",
+      "only at night."
+     ],
+     "answer": 0,
+     "vocab": "w13-once-in-a-blue-moon"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "I'm ___ the weather today, so I'll stay in bed.",
+     "accept": [
+      "under"
+     ],
+     "vocab": "w13-under-the-weather"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "We",
+      "are",
+      "all",
+      "in",
+      "the",
+      "same",
+      "boat."
+     ],
+     "accept": [
+      "We are all in the same boat."
+     ],
+     "vocab": "w13-in-the-same-boat"
+    }
+   ]
+  }
+ ]
+}

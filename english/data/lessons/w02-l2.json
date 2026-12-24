@@ -1,0 +1,633 @@
+{
+ "id": "w02-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Simple Present: I, you, we, they",
+ "level": "A1",
+ "week": 2,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can ask people about their habits and answer yes or no.",
+   "es": "Puedo preguntar a otras personas por sus hábitos y responder sí o no."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w02-work",
+  "w02-study",
+  "w02-cook",
+  "w02-clean",
+  "w02-watch",
+  "w02-listen-to",
+  "w02-play",
+  "w02-exercise"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "The key is one small word: do. It opens the question and it carries \"not\". Practise it until you stop thinking about it.",
+  "es": "La clave es una palabra pequeña: do. Abre la pregunta y lleva el «not». Practícala hasta que no tengas que pensarla."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Things people do",
+   "items": [
+    "w02-work",
+    "w02-study",
+    "w02-cook",
+    "w02-clean",
+    "w02-watch",
+    "w02-listen-to",
+    "w02-play",
+    "w02-exercise"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "gap",
+     "prompt": "I ___ to music on the bus.",
+     "accept": [
+      "listen"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "hear",
+        "listening"
+       ],
+       "feedback": {
+        "en": "With music you choose, use listen to.",
+        "es": "Con la música que eliges oír, usa listen to."
+       }
+      }
+     ],
+     "vocab": "w02-listen-to"
+    },
+    {
+     "id": "v2",
+     "type": "mcq",
+     "prompt": "What do you do with a movie?",
+     "options": [
+      "You watch it.",
+      "You look at it.",
+      "You listen to it."
+     ],
+     "answer": 0,
+     "vocab": "w02-watch"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"We ___ dinner together every night.\" Choose the best verb.",
+     "options": [
+      "cook",
+      "clean",
+      "study"
+     ],
+     "answer": 0,
+     "vocab": "w02-cook"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "They ___ soccer in the park.",
+     "accept": [
+      "play"
+     ],
+     "vocab": "w02-play"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "I exercise at home.",
+      "I make exercise at home.",
+      "I make exercise in home."
+     ],
+     "answer": 0,
+     "vocab": "w02-exercise"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "Do you…? I don't…",
+   "explanation": {
+    "en": "With I, you, we and they, ask with \"do\" and say no with \"don't\". The main verb does not change: Do you cook? No, I don't. I don't cook. Short answers use do, not the main verb: Yes, I do.",
+    "es": "Con I, you, we y they, pregunta con «do» y niega con «don't». El verbo principal no cambia: Do you cook? No, I don't. I don't cook. Las respuestas cortas usan do, no el verbo principal: Yes, I do."
+   },
+   "table": {
+    "head": [
+     "Yes",
+     "No",
+     "Question"
+    ],
+    "rows": [
+     [
+      "I work on Saturdays.",
+      "I don't work on Saturdays.",
+      "Do you work on Saturdays?"
+     ],
+     [
+      "They cook at home.",
+      "They don't cook at home.",
+      "Do they cook at home?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Do you watch TV at night? — No, I don't. I read.",
+     "es": "¿Ves la tele por la noche? — No. Leo."
+    },
+    {
+     "en": "We don't eat meat.",
+     "es": "No comemos carne."
+    }
+   ],
+   "watchOut": {
+    "en": "Spanish makes a question with your voice: \"¿Trabajas los sábados?\" English needs do: \"Do you work on Saturdays?\" And never put \"are\" before the base form: not \"Are you work?\"",
+    "es": "El español pregunta con la voz: «¿Trabajas los sábados?». El inglés necesita do: «Do you work on Saturdays?». Y nunca pongas «are» delante del verbo en forma base: no «Are you work?»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "___ you study at night?",
+     "accept": [
+      "Do"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "Are"
+       ],
+       "feedback": {
+        "en": "Are goes with adjectives and places: \"Are you tired?\" With an action, use Do.",
+        "es": "Are va con adjetivos y lugares: «Are you tired?». Con una acción, usa Do."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Study is an action verb, so the question starts with Do.",
+      "es": "Study es un verbo de acción, así que la pregunta empieza con Do."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"Do they play the guitar?\" Choose the short answer.",
+     "options": [
+      "Yes, they do.",
+      "Yes, they play.",
+      "Yes, they are."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Repeat do in the short answer: Yes, they do.",
+      "es": "Repite do en la respuesta corta: Yes, they do."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "I ___ like coffee. I drink tea.",
+     "accept": [
+      "don't",
+      "do not"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "no",
+        "not"
+       ],
+       "feedback": {
+        "en": "\"I no like\" copies Spanish. English needs don't.",
+        "es": "«I no like» copia el español. En inglés hace falta don't."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Negative: I + don't + verb.",
+      "es": "Negación: I + don't + verbo."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Do",
+      "you",
+      "watch",
+      "TV",
+      "in",
+      "the",
+      "morning?"
+     ],
+     "accept": [
+      "Do you watch TV in the morning?"
+     ],
+     "explanation": {
+      "en": "Order: Do + person + verb + the rest.",
+      "es": "Orden: Do + persona + verbo + lo demás."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "Find the correct question.",
+     "options": [
+      "What do you do on Sundays?",
+      "What you do on Sundays?",
+      "What are you do on Sundays?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The question word goes first, then do, then the person. The second \"do\" is the main verb.",
+      "es": "Primero la palabra interrogativa, luego do y luego la persona. El segundo «do» es el verbo principal."
+     }
+    },
+    {
+     "id": "g6",
+     "type": "gap",
+     "prompt": "We ___ cook on Fridays. We order pizza.",
+     "accept": [
+      "don't",
+      "do not"
+     ],
+     "explanation": {
+      "en": "They order pizza, so the first sentence is negative.",
+      "es": "Piden pizza, así que la primera frase es negativa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "pronunciation",
+   "title": "Do you… in one breath",
+   "focus": "\"Do you\" sounds like /dʒə/ or /də jə/ in natural speech",
+   "tip": {
+    "en": "In a question, \"do you\" is so short that it sounds like one syllable: /dʒə/ (\"juh\"). The verb is strong: juh COOK? juh WORK? In the answer, \"do\" is strong: Yes, I DO.",
+    "es": "En la pregunta, «do you» es tan corto que suena como una sola sílaba: /dʒə/ (parecido a «ya»). El verbo es fuerte: ya COOK? ya WORK? En la respuesta, «do» es fuerte: Yes, I DO."
+   },
+   "repeat": [
+    {
+     "text": "Do you cook?",
+     "es": "¿Cocinas?",
+     "ipa": "/də jə ˈkʊk/"
+    },
+    {
+     "text": "Yes, I do.",
+     "es": "Sí.",
+     "ipa": "/jɛs aɪ ˈduː/"
+    },
+    {
+     "text": "No, I don't.",
+     "es": "No.",
+     "ipa": "/noʊ aɪ ˈdoʊnt/"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "mcq",
+     "prompt": "Listen. What do you hear?",
+     "options": [
+      "Do you work here?",
+      "Did you walk here?",
+      "You work here."
+     ],
+     "answer": 0,
+     "audio": "Do you work here?",
+     "explanation": {
+      "en": "\"Do you\" is short. The strong word is work.",
+      "es": "«Do you» es corto. La palabra fuerte es work."
+     }
+    },
+    {
+     "id": "p2",
+     "type": "minimalPair",
+     "pair": [
+      "want",
+      "won't"
+     ],
+     "say": "want"
+    },
+    {
+     "id": "p3",
+     "type": "minimalPair",
+     "pair": [
+      "wash",
+      "watch"
+     ],
+     "say": "watch"
+    },
+    {
+     "id": "p4",
+     "type": "mcq",
+     "prompt": "Listen. What do you hear?",
+     "options": [
+      "Do you cook?",
+      "Can you cook?",
+      "You cook."
+     ],
+     "answer": 0,
+     "audio": "Do you cook?",
+     "explanation": {
+      "en": "\"Do you\" is one quick sound before the strong word: cook.",
+      "es": "«Do you» es un sonido rápido delante de la palabra fuerte: cook."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "listening",
+   "title": "A survey in the street",
+   "lines": [
+    {
+     "speaker": "Student",
+     "text": "Excuse me. Do you have one minute for a survey?",
+     "es": "Disculpe. ¿Tiene un minuto para una encuesta?"
+    },
+    {
+     "speaker": "Woman",
+     "text": "One minute? Sure.",
+     "es": "¿Un minuto? Claro."
+    },
+    {
+     "speaker": "Student",
+     "text": "Great. Do you exercise?",
+     "es": "Genial. ¿Hace ejercicio?"
+    },
+    {
+     "speaker": "Woman",
+     "text": "No, I don't. But I walk to work every day.",
+     "es": "No. Pero voy caminando al trabajo todos los días."
+    },
+    {
+     "speaker": "Student",
+     "text": "Do you and your family eat together?",
+     "es": "¿Usted y su familia comen juntos?"
+    },
+    {
+     "speaker": "Woman",
+     "text": "Yes, we do. We cook on Sundays.",
+     "es": "Sí. Cocinamos los domingos."
+    },
+    {
+     "speaker": "Student",
+     "text": "Last question. Do you watch the news on TV?",
+     "es": "Última pregunta. ¿Ve las noticias en la tele?"
+    },
+    {
+     "speaker": "Woman",
+     "text": "No, I listen to the news on my phone.",
+     "es": "No, escucho las noticias en el teléfono."
+    }
+   ],
+   "intro": {
+    "en": "A student asks a woman three questions. Read the questions below only after the first listening.",
+    "es": "Una estudiante le hace tres preguntas a una mujer. Lee las preguntas de abajo solo después de escuchar una vez."
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Does the woman exercise?",
+     "options": [
+      "No, but she walks to work.",
+      "Yes, she exercises at work.",
+      "Yes, she walks with her family."
+     ],
+     "answer": 0,
+     "quote": [
+      "No, I don't. But I walk to work every day."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "When does the family cook?",
+     "options": [
+      "On Sundays",
+      "Every day",
+      "After work"
+     ],
+     "answer": 0,
+     "quote": [
+      "Yes, we do. We cook on Sundays."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How does she get the news?",
+     "options": [
+      "She listens on her phone.",
+      "She watches it on TV.",
+      "She reads the newspaper."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She says no to TV and then: \"I listen to the news on my phone.\"",
+      "es": "Dice que no a la tele y luego: «I listen to the news on my phone»."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "Do you have one minute for a survey?",
+     "accept": [
+      "Do you have one minute for a survey?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "interaction",
+   "title": "A new roommate",
+   "dialogue": "d-w02-a-new-roommate",
+   "difficulty": "guided",
+   "followUp": {
+    "en": "Now say the same conversation aloud with your own habits.",
+    "es": "Ahora di la misma conversación en voz alta con tus propios hábitos."
+   }
+  },
+  {
+   "id": "s6",
+   "type": "speaking",
+   "title": "Interview a friend",
+   "repeat": [
+    {
+     "text": "Do you work on Saturdays?",
+     "es": "¿Trabajas los sábados?"
+    },
+    {
+     "text": "No, I don't, but I study.",
+     "es": "No, pero estudio."
+    },
+    {
+     "text": "What do you do after dinner?",
+     "es": "¿Qué haces después de cenar?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Imagine a new classmate. Ask four questions about habits, and answer each one yourself with one detail.",
+    "promptEs": "Imagina a un compañero nuevo. Haz cuatro preguntas sobre hábitos y contesta cada una tú mismo con un detalle.",
+    "seconds": [
+     40,
+     70
+    ],
+    "think": "Look around your room. For each object, make a question: a book… Do you read? A plate… Do you cook?",
+    "prepare": [
+     "work or study",
+     "food",
+     "free time",
+     "the weekend"
+    ],
+    "model": "Do you work on Saturdays? No, I don't. I work from Monday to Friday. Do you cook? Yes, I do. I cook with my brother. Do you watch TV? No, I don't, but I watch videos on my phone. What do you do on Sundays? I play soccer with my friends.",
+    "followUps": [
+     "Do you study English every day?",
+     "Do your friends speak English?",
+     "What do you do when you are tired?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "Every question starts with Do or with a question word and do.",
+      "es": "Todas mis preguntas empiezan con Do o con palabra interrogativa y do."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I gave a detail in each answer.",
+      "es": "Di un detalle en cada respuesta."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"¿Cocinas?\" in English: ___",
+     "accept": [
+      "Do you cook?",
+      "Do you cook"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "You cook?",
+        "Are you cook?"
+       ],
+       "feedback": {
+        "en": "Start with Do: \"Do you cook?\"",
+        "es": "Empieza con Do: «Do you cook?»."
+       }
+      }
+     ],
+     "vocab": "w02-cook"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Yo no trabajo los domingos.\" I ___ on Sundays.",
+     "accept": [
+      "don't work",
+      "do not work"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "no work",
+        "not work"
+       ],
+       "feedback": {
+        "en": "Use don't before the verb.",
+        "es": "Usa don't delante del verbo."
+       }
+      }
+     ],
+     "vocab": "w02-work"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Hacer ejercicio\" in English, one word: ___",
+     "accept": [
+      "exercise",
+      "work out"
+     ],
+     "vocab": "w02-exercise"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "We",
+      "don't",
+      "clean",
+      "the",
+      "house",
+      "on",
+      "Mondays."
+     ],
+     "accept": [
+      "We don't clean the house on Mondays.",
+      "On Mondays we don't clean the house."
+     ],
+     "vocab": "w02-clean"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "They study English at night.",
+     "accept": [
+      "They study English at night."
+     ]
+    }
+   ]
+  }
+ ]
+}

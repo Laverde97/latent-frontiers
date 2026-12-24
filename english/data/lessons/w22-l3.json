@@ -1,0 +1,694 @@
+{
+ "id": "w22-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Critical reading",
+ "level": "C1",
+ "week": 22,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can read a research paper critically, separating what was done, what was found and what is claimed.",
+   "es": "Puedo leer un artículo científico con espíritu crítico, separando lo que se hizo, lo hallado y lo que se afirma."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w22-confounder",
+  "w22-attrition",
+  "w22-cherry-pick",
+  "w22-overstate",
+  "w22-warrant",
+  "w22-spurious",
+  "w22-disclose",
+  "w22-take-at-face-value"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Read the next abstract backwards: conclusion first. Then look for the sentence in the results that has to carry it.",
+  "es": "Lee el próximo resumen al revés: primero la conclusión. Luego busca la frase de los resultados que debe sostenerla."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "reading",
+   "title": "An abstract and its shadow",
+   "text": "**The abstract.** \"Mindful breathing reduces stress in hospital staff. *Background:* Stress among hospital staff is a growing concern. *Methods:* We enrolled 212 volunteers from three hospitals in an eight-week breathing programme. Stress was measured with a questionnaire before and after. *Results:* Of the 97 participants who completed the programme, 81 per cent reported lower stress (p < 0.001). *Conclusions:* Mindful breathing is an effective, low-cost way to reduce stress and should be offered to all hospital staff.\"\n\n**A reader's notes.** The title states a cause. Can this design support it? There is no comparison group, so we don't know what would have happened without the programme. It ran from January to March; perhaps everybody is less stressed when the winter ends.\n\nTwo hundred and twelve people began and 97 finished. What happened to the other 115? The abstract doesn't say. If those who found it useless stopped coming, the 81 per cent describes the people who liked it enough to stay. It would be a little like judging a restaurant by asking only those who ordered dessert.\n\nThey were volunteers, so they already believed, or hoped, that breathing would help. Stress was self-reported to the same people who had taught the course for eight weeks and brought biscuits.\n\nNone of this shows that the programme doesn't work. It may well help. What the study shows is that people who chose a breathing course, and stayed until the end, said that they felt better in spring. That's worth knowing. It just isn't the title.\n\nThe word that worries me most is \"all\". From 97 volunteers in three hospitals we've travelled, in four words, to every member of staff everywhere, including the night porter, who, when I asked him about stress, told me that what he needed was not a way to breathe but a second porter.",
+   "glossary": {
+    "abstract": "resumen (de un artículo)",
+    "enrol": "inscribir",
+    "volunteer": "voluntario",
+    "self-reported": "declarado por el propio participante",
+    "porter": "camillero, conserje"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What is the main problem with the claim in the title?",
+     "options": [
+      "Without a comparison group, the cause can't be established.",
+      "The programme was too short to have any effect.",
+      "The questionnaire had been designed by the hospital."
+     ],
+     "answer": 0,
+     "quote": [
+      "**A reader's notes.** The title states a cause. Can this design support it? There is no comparison group, so we don't know what would have happened without the programme. It ran from January to March; perhaps everybody is less stressed when the winter ends."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why does the reader ask about the 115 people?",
+     "options": [
+      "Perhaps it didn't help them.",
+      "They may have become ill.",
+      "They should have been paid."
+     ],
+     "answer": 0,
+     "quote": [
+      "Two hundred and twelve people began and 97 finished. What happened to the other 115? The abstract doesn't say. If those who found it useless stopped coming, the 81 per cent describes the people who liked it enough to stay. It would be a little like judging a restaurant by asking only those who ordered dessert."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What does the restaurant comparison illustrate?",
+     "options": [
+      "Asking only satisfied people",
+      "The low cost of the programme",
+      "The importance of eating well"
+     ],
+     "answer": 0,
+     "quote": [
+      "Two hundred and twelve people began and 97 finished. What happened to the other 115? The abstract doesn't say. If those who found it useless stopped coming, the 81 per cent describes the people who liked it enough to stay. It would be a little like judging a restaurant by asking only those who ordered dessert."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "How does the reader sum up what the study really shows?",
+     "options": [
+      "Those who stayed felt better.",
+      "Breathing helps most people.",
+      "Breathing has no effect at all."
+     ],
+     "answer": 0,
+     "quote": [
+      "None of this shows that the programme doesn't work. It may well help. What the study shows is that people who chose a breathing course, and stayed until the end, said that they felt better in spring. That's worth knowing. It just isn't the title."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "What does the porter's answer suggest?",
+     "options": [
+      "The cause of stress may lie in working conditions.",
+      "Night porters don't understand research.",
+      "He had already tried the programme without success."
+     ],
+     "answer": 0,
+     "quote": [
+      "The word that worries me most is \"all\". From 97 volunteers in three hospitals we've travelled, in four words, to every member of staff everywhere, including the night porter, who, when I asked him about stress, told me that what he needed was not a way to breathe but a second porter."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "vocab",
+   "title": "Questioning a paper",
+   "items": [
+    "w22-confounder",
+    "w22-attrition",
+    "w22-cherry-pick",
+    "w22-overstate",
+    "w22-warrant",
+    "w22-spurious",
+    "w22-disclose",
+    "w22-take-at-face-value"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "People who carry lighters get more lung disease. Smoking is the…",
+     "options": [
+      "confounder.",
+      "attrition.",
+      "warrant."
+     ],
+     "answer": 0,
+     "vocab": "w22-confounder"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "Half of the participants left. The ___ rate was 50 per cent.",
+     "accept": [
+      "attrition",
+      "dropout"
+     ],
+     "vocab": "w22-attrition"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"They tested twelve months and reported the two good ones.\" They…",
+     "options": [
+      "cherry-picked.",
+      "disclosed.",
+      "overfitted."
+     ],
+     "answer": 0,
+     "vocab": "w22-cherry-pick"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "With so few data, that conclusion isn't ___. (= justified)",
+     "accept": [
+      "warranted",
+      "justified"
+     ],
+     "vocab": "w22-warrant"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"The title overstates the result\" means that the title…",
+     "options": [
+      "claims too much.",
+      "is too long.",
+      "is in the wrong place."
+     ],
+     "answer": 0,
+     "vocab": "w22-overstate"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "listening",
+   "title": "Two readers, one paper",
+   "lines": [
+    {
+     "speaker": "Bronagh",
+     "text": "I wanted to throw it out of the window, to be honest. No control group, half of them vanish, and then \"should be offered to all\".",
+     "es": "La verdad, quería tirarlo por la ventana. Sin grupo de control, la mitad desaparece y luego «should be offered to all».",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Sanjay",
+     "text": "All true. But would you have run it differently, with their money? They had four thousand pounds and no statistician.",
+     "es": "Todo cierto. Pero ¿lo habrías hecho de otro modo con su dinero? Tenían cuatro mil libras y ningún estadístico.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bronagh",
+     "text": "I'd have written a different title. That's free.",
+     "es": "Habría escrito otro título. Eso es gratis.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Sanjay",
+     "text": "Granted. The title's indefensible. What I don't want is for the students to leave thinking that the study's worthless. It isn't. It tells you that people in those hospitals are desperate enough to spend their lunch hour breathing.",
+     "es": "De acuerdo. El título es indefendible. Lo que no quiero es que los estudiantes salgan pensando que el estudio no vale nada. Sí sirve. Te dice que en esos hospitales la gente está lo bastante desesperada como para pasar la comida respirando.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bronagh",
+     "text": "Ha. That's a finding in itself. You'd never get that from the abstract.",
+     "es": "Ja. Eso ya es un hallazgo. Nunca lo sacarías del resumen.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Sanjay",
+     "text": "So can we ask them two questions instead of one? Not only \"What's wrong with it?\" but \"What does it show that the authors didn't notice?\"",
+     "es": "¿Podemos hacerles dos preguntas en vez de una? No solo «¿Qué falla?», sino «¿Qué muestra que los autores no notaron?».",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bronagh",
+     "text": "Fine. But I'm keeping the window as a backup.",
+     "es": "Bien. Pero me reservo la ventana.",
+     "lang": "en-IE"
+    }
+   ],
+   "intro": {
+    "en": "Bronagh and Sanjay prepare a journal club. They've read the same paper and disagree about how severe they should be.",
+    "es": "Bronagh y Sanjay preparan un club de lectura. Han leído el mismo artículo y discrepan sobre lo duros que deben ser."
+   },
+   "shadow": [
+    3,
+    4,
+    5
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "On what do both of them agree?",
+     "options": [
+      "The title claims more than the study shows.",
+      "The study should never have been published.",
+      "The authors deserved more money."
+     ],
+     "answer": 0,
+     "quote": [
+      "I'd have written a different title. That's free.",
+      "Granted. The title's indefensible. What I don't want is for the students to leave thinking that the study's worthless. It isn't. It tells you that people in those hospitals are desperate enough to spend their lunch hour breathing."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What is Sanjay's concern about the students?",
+     "options": [
+      "Criticism might teach them to dismiss everything.",
+      "They might not finish reading the paper.",
+      "They might copy the title in their own work."
+     ],
+     "answer": 0,
+     "quote": [
+      "Granted. The title's indefensible. What I don't want is for the students to leave thinking that the study's worthless. It isn't. It tells you that people in those hospitals are desperate enough to spend their lunch hour breathing."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does Sanjay find in the study?",
+     "options": [
+      "Signs of bad conditions",
+      "Proof that breathing works",
+      "A mistake in the budget"
+     ],
+     "answer": 0,
+     "quote": [
+      "Granted. The title's indefensible. What I don't want is for the students to leave thinking that the study's worthless. It isn't. It tells you that people in those hospitals are desperate enough to spend their lunch hour breathing."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "How do they improve the plan for the session?",
+     "options": [
+      "They add a second question.",
+      "They invite the two authors.",
+      "They choose a better paper."
+     ],
+     "answer": 0,
+     "quote": [
+      "So can we ask them two questions instead of one? Not only \"What's wrong with it?\" but \"What does it show that the authors didn't notice?\""
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "But would you have run it differently, with their money?",
+     "accept": [
+      "But would you have run it differently, with their money?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "grammar",
+   "title": "Evaluating with precision: fail to, purport to, to what extent",
+   "explanation": {
+    "en": "Critical language has degrees. Neutral: The authors argue / report / find. Doubtful: The authors claim / purport to show. Critical: The study fails to account for…; It overlooks…; The conclusion doesn't follow from… Balanced: While the sample is small, the question is important. To what extent…? asks for a measure, not yes or no. Criticise the study, not the person.",
+    "es": "El lenguaje crítico tiene grados. Neutro: The authors argue / report / find. Con duda: claim / purport to show. Crítico: The study fails to account for…; It overlooks…; The conclusion doesn't follow from… Equilibrado: While the sample is small, the question is important. To what extent…? pide un grado, no sí o no. Critica el estudio, no a la persona."
+   },
+   "table": {
+    "head": [
+     "Degree",
+     "Example"
+    ],
+    "rows": [
+     [
+      "neutral",
+      "Lee (2020) reports a decrease."
+     ],
+     [
+      "doubt",
+      "Lee (2020) claims to have found a decrease."
+     ],
+     [
+      "criticism",
+      "Lee (2020) fails to consider the season."
+     ],
+     [
+      "balance",
+      "While limited, the study raises a real question."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The authors overlook an obvious explanation: the end of winter.",
+     "es": "Los autores pasan por alto una explicación obvia: el fin del invierno."
+    },
+    {
+     "en": "To what extent do these results apply to night staff?",
+     "es": "¿Hasta qué punto se aplican estos resultados al personal nocturno?"
+    }
+   ],
+   "watchOut": {
+    "en": "\"The authors pretend to show\" doesn't mean \"pretenden\". Pretend = fingir. Use claim, aim or intend.",
+    "es": "«The authors pretend to show» no significa «pretenden». Pretend = fingir. Usa claim, aim o intend."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "\"Los autores pretenden medir el estrés.\"",
+     "options": [
+      "The authors aim to measure stress.",
+      "The authors pretend to measure stress.",
+      "The authors pretended measuring stress."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Aim to = pretender, tener como objetivo.",
+      "es": "Aim to = pretender, tener como objetivo."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "The study fails ___ explain why so many people left.",
+     "accept": [
+      "to"
+     ],
+     "explanation": {
+      "en": "Fail to + base form.",
+      "es": "Fail to + forma base."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Which comment is critical but fair?",
+     "options": [
+      "The design can't rule out a seasonal effect.",
+      "The authors don't understand science.",
+      "It's an awful paper from beginning to end."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It names a specific limit.",
+      "es": "Nombra un límite concreto."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "To what ___ can we generalise from 97 volunteers?",
+     "accept": [
+      "extent"
+     ],
+     "explanation": {
+      "en": "To what extent = how much.",
+      "es": "To what extent = hasta qué punto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "writing",
+   "title": "A critical paragraph",
+   "prompt": "Write a critical summary of 170–210 words of the breathing study for a journal club. Report what was done and found, evaluate the main claim with two specific limitations, recognise one real merit and end by saying what claim the data would warrant and what study you'd run next.",
+   "promptEs": "Escribe un resumen crítico de 170–210 palabras del estudio de la respiración para un club de lectura. Informa de qué se hizo y halló, evalúa la tesis con dos limitaciones concretas, reconoce un mérito y termina con qué afirmación justificarían los datos y qué estudio harías después.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 155,
+     "label": {
+      "en": "At least 155 words",
+      "es": "Al menos 155 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 225,
+     "label": {
+      "en": "No more than 225 words",
+      "es": "No más de 225 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(claims?|argues?|reports?|conclude[sd]?|state[sd]?)\\b"
+     ],
+     "label": {
+      "en": "Reporting what the authors say",
+      "es": "Decir qué afirman los autores"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(fails? to|overlooks?|does not|doesn't|cannot|can't|without)\\b"
+     ],
+     "label": {
+      "en": "Specific limitation",
+      "es": "Limitación concreta"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(although|while|however|nevertheless|even so)\\b"
+     ],
+     "label": {
+      "en": "Balance",
+      "es": "Equilibrio"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(warrant|suggests?|may|might|would|could)\\b"
+     ],
+     "label": {
+      "en": "A claim that fits the data",
+      "es": "Una afirmación acorde a los datos"
+     }
+    },
+    {
+     "id": "k7",
+     "type": "excludes",
+     "patterns": [
+      "\\b(proves?|terrible|awful|stupid)\\b"
+     ],
+     "label": {
+      "en": "No insults and no \"prove\"",
+      "es": "Sin insultos y sin «prove»"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I criticised the design, not the authors.",
+      "es": "Critiqué el diseño, no a los autores."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My final claim is smaller and stronger.",
+      "es": "Mi afirmación final es más pequeña y más sólida."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "This study followed hospital volunteers through an eight-week breathing programme and measured stress with a questionnaire before and after. Of 212 people who enrolled, 97 completed it, and 81 per cent of these reported lower stress. The authors conclude that breathing \"is effective\" and should be offered to all staff.\n\nThe design cannot support that claim. Without a comparison group, improvement caused by the programme can't be separated from improvement that would have happened anyway, for instance as winter ended. More seriously, over half of the participants left, and the paper fails to say why. If they stopped because the course didn't help, the reported figure describes satisfied customers rather than hospital staff.\n\nThe study nevertheless has a real merit, although its authors don't mention it. More than two hundred busy people volunteered to spend their breaks in this way, which suggests a level of need that deserves attention in itself.\n\nWhat the data would warrant is a more modest sentence: staff who chose the programme and completed it reported feeling less stressed. A useful next step would be to assign volunteers randomly to the programme or to a waiting list, to contact those who leave, and to ask all of them what they'd change first about their work."
+  },
+  {
+   "id": "s6",
+   "type": "speaking",
+   "title": "Defend it, then question it",
+   "repeat": [
+    {
+     "text": "The title claims more than the data can carry.",
+     "es": "El título afirma más de lo que los datos permiten sostener."
+    },
+    {
+     "text": "What does it show that the authors didn't notice?",
+     "es": "¿Qué muestra que los autores no notaron?"
+    },
+    {
+     "text": "The conclusion doesn't follow from the results.",
+     "es": "La conclusión no se deduce de los resultados."
+    }
+   ],
+   "challenge": {
+    "prompt": "At the journal club, first defend the breathing study for forty-five seconds as if you were one of its authors, honestly and without exaggeration. Then change chairs and question it for forty-five seconds as a fair critic. Finish with the claim that both of you could sign.",
+    "promptEs": "En el club de lectura, defiende primero el estudio cuarenta y cinco segundos como si fueras autor, con honestidad y sin exagerar. Luego cambia de silla y cuestiónalo otros cuarenta y cinco como crítico justo. Termina con la afirmación que ambos firmaríais.",
+    "seconds": [
+     100,
+     150
+    ],
+    "prepare": [
+     "author: aim, conditions, result",
+     "critic: two limits",
+     "a merit",
+     "the shared claim"
+    ],
+    "model": "Speaking as an author, then. We had four thousand pounds, three hospitals and a problem that nobody was looking at. We offered something simple, and two hundred and twelve people came, in January, in their lunch hour. Nearly a hundred stayed for eight weeks. Eighty-one per cent of those told us they felt better. I'm not going to apologise for that. We should have asked the others why they'd left, I admit, and I'd write the title differently today. Right, now from the other chair. My difficulty is precisely with the people who aren't in the room. More than half of them disappeared, and we're told nothing about them. And the ones who stayed felt better in March. Well, so did I. I don't doubt that you helped people. I doubt that you know how much, and \"all staff\" is a very big word to put on ninety-seven volunteers. So, what could we both sign? Something like this: many staff want help, and those who completed this course said that they felt less stressed; whether the course caused it is the next question. It's not much of a headline. But it's true, and you could build on it.",
+    "followUps": [
+     "Should studies like this one be published at all?",
+     "What would you ask the 115 who left?",
+     "Which paper in your own field would you like to put on that chair?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "Both voices sounded honest.",
+      "es": "Ambas voces sonaron honestas."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The final claim was one that the data warrant.",
+      "es": "La afirmación final la justifican los datos."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "\"Pretender\" (tener como objetivo) =",
+     "options": [
+      "to aim to",
+      "to pretend to",
+      "to attend to"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Pretend = act as if; aim to = have the goal.",
+      "es": "Pretend = fingir; aim to = tener como objetivo."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "Don't take the abstract at face ___.",
+     "accept": [
+      "value"
+     ],
+     "vocab": "w22-take-at-face-value"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "A hidden third variable that explains the link:",
+     "options": [
+      "a confounder",
+      "a caveat",
+      "a baseline"
+     ],
+     "answer": 0,
+     "vocab": "w22-confounder"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "The study fails to account ___ the season.",
+     "accept": [
+      "for"
+     ],
+     "explanation": {
+      "en": "Account for = explain.",
+      "es": "Account for = explicar."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "To",
+      "what",
+      "extent",
+      "do",
+      "these",
+      "results",
+      "apply",
+      "to",
+      "night",
+      "staff?"
+     ],
+     "accept": [
+      "To what extent do these results apply to night staff?"
+     ]
+    }
+   ]
+  }
+ ]
+}

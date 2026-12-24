@@ -1,0 +1,445 @@
+{
+ "id": "w24-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Persuasion",
+ "level": "C1",
+ "week": 24,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can persuade honestly by fitting reasons, evidence and stories to a particular audience.",
+   "es": "Puedo persuadir con honestidad ajustando razones, pruebas e historias a un público concreto."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w24-appeal-to",
+  "w24-compelling",
+  "w24-sway",
+  "w24-credibility",
+  "w24-resonate-with",
+  "w24-vested-interest",
+  "w24-gloss-over",
+  "w24-strike-a-chord",
+  "w24-win-someone-over"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Before your next request, write down what the other person is afraid of losing. Start there, not with what you want to gain.",
+  "es": "Antes de tu próxima petición, escribe qué teme perder la otra persona. Empieza por ahí, no por lo que tú quieres ganar."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "The machinery of persuasion",
+   "items": [
+    "w24-appeal-to",
+    "w24-compelling",
+    "w24-sway",
+    "w24-credibility",
+    "w24-resonate-with",
+    "w24-vested-interest",
+    "w24-gloss-over",
+    "w24-strike-a-chord",
+    "w24-win-someone-over"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "The shop that sells the medicine also paid for the study. It has a…",
+     "options": [
+      "vested interest.",
+      "compelling chord.",
+      "lost credibility."
+     ],
+     "answer": 0,
+     "vocab": "w24-vested-interest"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "The leaflet mentions the benefits in detail and glosses ___ the side effects.",
+     "accept": [
+      "over"
+     ],
+     "vocab": "w24-gloss-over"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"I'd planned to vote no. Her speech changed my mind.\" She…",
+     "options": [
+      "swayed the voter.",
+      "abstained from voting.",
+      "demanded another vote."
+     ],
+     "answer": 0,
+     "vocab": "w24-sway"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "His honesty about the first failure gave him real ___ with the audience.",
+     "accept": [
+      "credibility"
+     ],
+     "vocab": "w24-credibility"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "A story that listeners recognise from their own lives…",
+     "options": [
+      "resonates with them.",
+      "sways over them.",
+      "glosses them."
+     ],
+     "answer": 0,
+     "vocab": "w24-resonate-with"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "Three letters about a bridge",
+   "text": "In a village with a broken footbridge, three people wrote to the council in the same week. The clerk who opened the letters kept copies, and years later she showed them to me.\n\nThe first was from a retired engineer. It ran to four pages. It explained, correctly, why the wood had rotted, compared three replacement materials and included a table. It didn't say why anybody might want to cross the stream.\n\nThe second was from a poet. \"What is a village,\" it began, \"without its crossings?\" It mentioned the mist, first kisses and somebody's grandfather. It was beautiful, and the clerk read it aloud to her colleagues, who were moved, and who then went to lunch. It didn't say what the council should do.\n\nThe third was from a childminder called Bev Oakes, and it was eleven lines long. \"Since the bridge closed in October I've taken five children to school by the main road. There's no pavement for three hundred metres. I count them before the bend and I count them after it. I know that you've got a budget meeting on the 14th and that the bridge isn't on the list, because I rang and asked. I also know that Mr Tate at the sawmill will give the wood if the council pays for the labour, because I asked him as well. That's about £2,400. I'll be at the meeting. I'd be very glad to answer questions, and I'll have the children with me, because it's a Thursday.\"\n\nThe bridge was repaired in March.\n\nIt's tempting to say that Bev won because she appealed to emotion, but the poet had done that, and more skilfully. Nor was it the evidence; the engineer had far more of it. What she'd understood was who would be reading. A council is a small group of tired people who need to know what's wrong, what it costs, and whether they can say yes before nine o'clock. She'd also, very politely, let them imagine saying no in front of five children.",
+   "glossary": {
+    "footbridge": "pasarela",
+    "stream": "arroyo",
+    "rot": "pudrirse",
+    "mist": "neblina",
+    "childminder": "niñera",
+    "bend": "curva",
+    "sawmill": "aserradero"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What was missing from the engineer's letter?",
+     "options": [
+      "Any human reason for having a bridge",
+      "Accurate technical information about the wood",
+      "A comparison between different materials"
+     ],
+     "answer": 0,
+     "quote": [
+      "The first was from a retired engineer. It ran to four pages. It explained, correctly, why the wood had rotted, compared three replacement materials and included a table. It didn't say why anybody might want to cross the stream."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why did the poet's letter fail to produce a result?",
+     "options": [
+      "It asked for nothing specific.",
+      "It was too long for a meeting.",
+      "Nobody there enjoyed poetry."
+     ],
+     "answer": 0,
+     "quote": [
+      "The second was from a poet. \"What is a village,\" it began, \"without its crossings?\" It mentioned the mist, first kisses and somebody's grandfather. It was beautiful, and the clerk read it aloud to her colleagues, who were moved, and who then went to lunch. It didn't say what the council should do."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "How did Bev make it easy to say yes?",
+     "options": [
+      "She had already found a solution.",
+      "She offered to pay for the labour.",
+      "She threatened to call the press."
+     ],
+     "answer": 0,
+     "quote": [
+      "The third was from a childminder called Bev Oakes, and it was eleven lines long. \"Since the bridge closed in October I've taken five children to school by the main road. There's no pavement for three hundred metres. I count them before the bend and I count them after it. I know that you've got a budget meeting on the 14th and that the bridge isn't on the list, because I rang and asked. I also know that Mr Tate at the sawmill will give the wood if the council pays for the labour, because I asked him as well. That's about £2,400. I'll be at the meeting. I'd be very glad to answer questions, and I'll have the children with me, because it's a Thursday.\""
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "\"I count them before the bend and I count them after it\" works because it…",
+     "options": [
+      "makes the danger visible without stating it.",
+      "proves that she's good at counting.",
+      "exaggerates the number of the children."
+     ],
+     "answer": 0,
+     "quote": [
+      "The third was from a childminder called Bev Oakes, and it was eleven lines long. \"Since the bridge closed in October I've taken five children to school by the main road. There's no pavement for three hundred metres. I count them before the bend and I count them after it. I know that you've got a budget meeting on the 14th and that the bridge isn't on the list, because I rang and asked. I also know that Mr Tate at the sawmill will give the wood if the council pays for the labour, because I asked him as well. That's about £2,400. I'll be at the meeting. I'd be very glad to answer questions, and I'll have the children with me, because it's a Thursday.\""
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "What does the last sentence suggest about Bev?",
+     "options": [
+      "She applied pressure while seeming only polite.",
+      "She hadn't thought about the effect of the children.",
+      "She expected the council to refuse."
+     ],
+     "answer": 0,
+     "quote": [
+      "It's tempting to say that Bev won because she appealed to emotion, but the poet had done that, and more skilfully. Nor was it the evidence; the engineer had far more of it. What she'd understood was who would be reading. A council is a small group of tired people who need to know what's wrong, what it costs, and whether they can say yes before nine o'clock. She'd also, very politely, let them imagine saying no in front of five children."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Rhythm and emphasis: parallelism, fronting, end weight",
+   "explanation": {
+    "en": "Persuasive sentences are built, not decorated. Parallelism: the same structure repeated: We asked, we waited, and we were ignored. Keep the parts equal: to listen, to learn and to act (not \"to listen, learning and action\"). Fronting moves something to the start for emphasis: This I can promise. What it costs, we know. End weight: put the important word last: What we need now is time. The more…, the more… links two changes: The longer we wait, the more it costs.",
+    "es": "Las frases persuasivas se construyen, no se decoran. Paralelismo: la misma estructura repetida: We asked, we waited, and we were ignored. Mantén iguales las partes: to listen, to learn and to act (no «to listen, learning and action»). La anteposición lleva algo al inicio para dar énfasis: This I can promise. What it costs, we know. Peso final: lo importante al final: What we need now is time. The more…, the more… une dos cambios: The longer we wait, the more it costs."
+   },
+   "table": {
+    "head": [
+     "Device",
+     "Example"
+    ],
+    "rows": [
+     [
+      "parallel verbs",
+      "They came, they measured, they left."
+     ],
+     [
+      "fronted object",
+      "The wood we can get for nothing."
+     ],
+     [
+      "end weight",
+      "It isn't money that we lack. It's courage."
+     ],
+     [
+      "double comparative",
+      "The sooner we start, the less we'll pay."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The risks they mention on page forty. The benefits they mention everywhere.",
+     "es": "Los riesgos los mencionan en la página cuarenta. Los beneficios, en todas partes."
+    },
+    {
+     "en": "The more he explained, the less I believed him.",
+     "es": "Cuanto más explicaba, menos le creía."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Cuanto antes, mejor\" = The sooner, the better. Both halves need the: not \"More he explains, less I believe\".",
+    "es": "«Cuanto antes, mejor» = The sooner, the better. Las dos mitades llevan the: no «More he explains, less I believe»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "The longer we wait, ___ more expensive it becomes.",
+     "accept": [
+      "the"
+     ],
+     "explanation": {
+      "en": "The + comparative in both halves.",
+      "es": "The + comparativo en ambas mitades."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Which list is parallel?",
+     "options": [
+      "We need to plan, to pay and to begin.",
+      "We need to plan, paying and a beginning.",
+      "We need planning, to pay and begin."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Same form three times.",
+      "es": "La misma forma tres veces."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Which sentence puts the weight on \"trust\"?",
+     "options": [
+      "What this company has lost is trust.",
+      "Trust has been lost by this company, I think.",
+      "This company has lost trust in some ways."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The end of the sentence is the strongest place.",
+      "es": "El final de la frase es el lugar más fuerte."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "\"Cuanto antes, mejor\": the ___, the better.",
+     "accept": [
+      "sooner"
+     ],
+     "explanation": {
+      "en": "Sooner = antes, más pronto.",
+      "es": "Sooner = antes, más pronto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Eleven lines, out loud",
+   "repeat": [
+    {
+     "text": "The longer we wait, the more it costs.",
+     "es": "Cuanto más esperemos, más cuesta."
+    },
+    {
+     "text": "I know it isn't on the list, because I rang and asked.",
+     "es": "Sé que no está en la lista porque llamé y pregunté."
+    },
+    {
+     "text": "What we need now is a decision.",
+     "es": "Lo que necesitamos ahora es una decisión."
+    }
+   ],
+   "challenge": {
+    "prompt": "Choose something small and real that you'd like to change: a timetable, a dangerous corner, a rule at work. Persuade the exact people who can decide. Include one concrete image, the cost, what you've already done, an honest weakness of your proposal and a request that they can say yes to today.",
+    "promptEs": "Elige algo pequeño y real que quieras cambiar: un horario, una esquina peligrosa, una norma. Persuade a quienes pueden decidir. Incluye una imagen concreta, el costo, lo que ya has hecho, una debilidad sincera de tu propuesta y una petición a la que puedan decir sí hoy.",
+    "seconds": [
+     90,
+     130
+    ],
+    "think": "See their faces. It's ten to nine. What do they need from you?",
+    "prepare": [
+     "who decides",
+     "an image",
+     "cost",
+     "what I've done",
+     "a weakness",
+     "the request"
+    ],
+    "model": "You'll have seen the line of people outside the clinic at half past six in the morning. Last Tuesday there were thirty-one, and the third one was a woman who'd brought her own chair. They aren't there because we open early. They're there because we give out the numbers at seven, and by ten past, there aren't any left. I'd like to try giving out half of them by telephone the evening before. I've spoken to reception; they can do it with the staff we've got, from five to six. It'd cost us one telephone line, which is about eleven euros a month, and I'm prepared to pay for the first two myself. Now, there's a problem that I don't want to gloss over: some of our oldest patients hate the phone. That's why I'm saying half and not all of them. I'm not asking you to change the system. I'm asking for four weeks, starting on Monday. If the queue's still there in a month, I'll bring the woman with the chair a coffee, and I'll stop talking about it.",
+    "followUps": [
+     "What if they say that there's no money at all?",
+     "Where's the line between persuading and manipulating?",
+     "Which of the three letters would you have written ten years ago?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My request was specific enough to accept today.",
+      "es": "Mi petición era lo bastante concreta para aceptarla hoy."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I admitted a weakness and explained how I'd handle it.",
+      "es": "Admití una debilidad y expliqué cómo la trataría."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "The ___ I learn, the less I'm sure of.",
+     "accept": [
+      "more"
+     ],
+     "explanation": {
+      "en": "The + comparative in both halves.",
+      "es": "The + comparativo en las dos mitades."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"The report glosses over the delays\" means that it…",
+     "options": [
+      "hides or minimises them.",
+      "explains them in detail.",
+      "celebrates them."
+     ],
+     "answer": 0,
+     "vocab": "w24-gloss-over"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "Someone who will gain from the decision has a…",
+     "options": [
+      "vested interest.",
+      "compelling interest.",
+      "swaying interest."
+     ],
+     "answer": 0,
+     "vocab": "w24-vested-interest"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "What",
+      "we",
+      "need",
+      "now",
+      "is",
+      "time."
+     ],
+     "accept": [
+      "What we need now is time."
+     ]
+    },
+    {
+     "id": "q5",
+     "type": "gap",
+     "prompt": "Her speech ___ a chord with the nurses. (past of \"strike\")",
+     "accept": [
+      "struck"
+     ],
+     "vocab": "w24-strike-a-chord"
+    }
+   ]
+  }
+ ]
+}

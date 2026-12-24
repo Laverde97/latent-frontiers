@@ -1,0 +1,601 @@
+{
+ "id": "w21-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Semantic nuance",
+ "level": "C1",
+ "week": 21,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can hear and choose between words that mean almost the same but feel different.",
+   "es": "Puedo percibir y elegir entre palabras que significan casi lo mismo pero transmiten algo distinto."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w21-thrifty",
+  "w21-stingy",
+  "w21-assertive",
+  "w21-pushy",
+  "w21-naive",
+  "w21-notorious",
+  "w21-euphemism"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Learn near-synonyms in pairs, with one question: who would say this, and about whom?",
+  "es": "Aprende los casi sinónimos por parejas, con una pregunta: ¿quién diría esto y de quién?"
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Same fact, different light",
+   "items": [
+    "w21-thrifty",
+    "w21-stingy",
+    "w21-assertive",
+    "w21-pushy",
+    "w21-naive",
+    "w21-notorious",
+    "w21-euphemism"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "You want to thank a colleague who defended the team in a meeting. You call them…",
+     "options": [
+      "assertive",
+      "pushy",
+      "notorious"
+     ],
+     "answer": 0,
+     "vocab": "w21-assertive"
+    },
+    {
+     "id": "v2",
+     "type": "mcq",
+     "prompt": "\"She became ___ for sending emails at three in the morning.\" People…",
+     "options": [
+      "notorious – complained",
+      "thrifty – admired it",
+      "naive – ignored it"
+     ],
+     "answer": 0,
+     "vocab": "w21-notorious"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "A company says it is \"rightsizing\". This is…",
+     "options": [
+      "a euphemism for cutting jobs.",
+      "an assertive way to hire.",
+      "a naive description of growth."
+     ],
+     "answer": 0,
+     "vocab": "w21-euphemism"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "He earns a fortune, but he never leaves a tip. He's so ___!",
+     "accept": [
+      "stingy",
+      "mean",
+      "tight",
+      "tight-fisted"
+     ],
+     "vocab": "w21-stingy"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "Which sentence is a compliment?",
+     "options": [
+      "She's thrifty: she repairs everything.",
+      "She's stingy: she repairs everything.",
+      "She's pushy: she repairs everything."
+     ],
+     "answer": 0,
+     "vocab": "w21-thrifty"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Two references",
+   "lines": [
+    {
+     "speaker": "Fiona",
+     "text": "Listen to this. \"Daniel is meticulous, speaks his mind and is not easily persuaded.\"",
+     "es": "Escucha esto. «Daniel es meticuloso, dice lo que piensa y no se deja convencer fácilmente».",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Arjun",
+     "text": "Sounds promising. And the other one?",
+     "es": "Suena prometedor. ¿Y la otra?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Fiona",
+     "text": "\"Daniel is fussy, outspoken and rather stubborn.\"",
+     "es": "«Daniel es quisquilloso, demasiado franco y bastante terco».",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Arjun",
+     "text": "Ouch. Did they work with the same man?",
+     "es": "Ay. ¿Trabajaron con el mismo hombre?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Fiona",
+     "text": "The same man, the same year. I rang them both. They told me the very same story, about a report he refused to sign.",
+     "es": "El mismo hombre, el mismo año. Llamé a los dos. Me contaron exactamente la misma historia, sobre un informe que se negó a firmar.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Arjun",
+     "text": "Refused to sign, or declined to sign?",
+     "es": "¿Se negó o declinó firmar?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Fiona",
+     "text": "Ha! One said \"refused\", the other said \"wasn't prepared to\". Guess which.",
+     "es": "¡Ja! Uno dijo «refused» y el otro «wasn't prepared to». Adivina cuál.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Arjun",
+     "text": "And was the report wrong?",
+     "es": "¿Y el informe estaba mal?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Fiona",
+     "text": "Badly. Which is the one thing neither of them put in writing.",
+     "es": "Muy mal. Y eso es justo lo que ninguno de los dos puso por escrito.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "A manager compares two references for the same candidate. The facts are identical. Listen to what the words do.",
+    "es": "Una directora compara dos referencias del mismo candidato. Los hechos son idénticos. Fíjate en lo que hacen las palabras."
+   },
+   "shadow": [
+    0,
+    2,
+    8
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What differs between the two references?",
+     "options": [
+      "The attitude, not the facts",
+      "The year when they were written",
+      "The events they describe"
+     ],
+     "answer": 0,
+     "quote": [
+      "The same man, the same year. I rang them both. They told me the very same story, about a report he refused to sign."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Which pair has the same fact with a positive and a negative view?",
+     "options": [
+      "meticulous / fussy",
+      "outspoken / stubborn",
+      "promising / meticulous"
+     ],
+     "answer": 0,
+     "quote": [
+      "Listen to this. \"Daniel is meticulous, speaks his mind and is not easily persuaded.\"",
+      "\"Daniel is fussy, outspoken and rather stubborn.\""
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Who most likely said \"refused\"?",
+     "options": [
+      "The person who called him stubborn",
+      "The person who called him meticulous",
+      "Daniel himself"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Refused\" is confrontational and fits the critical reference.",
+      "es": "«Refused» suena a enfrentamiento y encaja con la referencia crítica."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What does the last line suggest about Daniel?",
+     "options": [
+      "He was right about the report.",
+      "He made a mistake and hid it.",
+      "He wrote the report himself."
+     ],
+     "answer": 0,
+     "quote": [
+      "Badly. Which is the one thing neither of them put in writing."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "He speaks his mind and is not easily persuaded.",
+     "accept": [
+      "He speaks his mind and is not easily persuaded."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Small words, big attitude",
+   "explanation": {
+    "en": "Nuance also lives in grammar. The present continuous with always complains: \"He's always losing his keys.\" Quite changes with the adjective: quite good (fairly) but quite brilliant (completely). Rather often adds a surprise or a reservation: \"It's rather good, actually.\" The passive can hide responsibility: \"Mistakes were made.\" And would can complain: \"He would say that, wouldn't he?\"",
+    "es": "El matiz también vive en la gramática. El presente continuo con always se queja: «He's always losing his keys». Quite cambia según el adjetivo: quite good (bastante) pero quite brilliant (totalmente). Rather suele añadir sorpresa o reserva: «It's rather good, actually». La pasiva puede esconder al responsable: «Mistakes were made». Y would puede criticar: «He would say that, wouldn't he?»"
+   },
+   "table": {
+    "head": [
+     "Neutral",
+     "With attitude"
+    ],
+    "rows": [
+     [
+      "He often interrupts.",
+      "He's always interrupting."
+     ],
+     [
+      "We made mistakes.",
+      "Mistakes were made."
+     ],
+     [
+      "It's difficult.",
+      "It's rather difficult, I'm afraid."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "She's always giving me advice I haven't asked for.",
+     "es": "Siempre me está dando consejos que no le he pedido."
+    },
+    {
+     "en": "You're quite right, and I was quite tired.",
+     "es": "Tienes toda la razón, y yo estaba bastante cansado."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Quite good\" from a British boss may be less enthusiastic than you think; in American English quite usually means \"very\".",
+    "es": "«Quite good» en boca de un jefe británico puede ser menos entusiasta de lo que crees; en inglés americano quite suele significar «muy»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "\"Your cousin's always borrowing my car.\" The speaker is probably…",
+     "options": [
+      "annoyed",
+      "proud",
+      "neutral"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "always + continuous = repeated and irritating.",
+      "es": "always + continuo = repetido e irritante."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"The film was quite extraordinary.\" Here quite means…",
+     "options": [
+      "completely",
+      "fairly",
+      "not very"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Extraordinary is an extreme adjective, so quite = completely.",
+      "es": "Extraordinary es un adjetivo extremo: quite = totalmente."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Which sentence hides who was responsible?",
+     "options": [
+      "The files were accidentally deleted.",
+      "I accidentally deleted the files.",
+      "Our team accidentally deleted the files."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The passive has no agent here.",
+      "es": "La pasiva aquí no tiene agente."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "She's ___ complaining about the coffee, but she drinks four cups a day. (irritated tone)",
+     "accept": [
+      "always",
+      "constantly",
+      "forever",
+      "continually"
+     ],
+     "explanation": {
+      "en": "always / constantly / forever + -ing.",
+      "es": "always / constantly / forever + -ing."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "A politician denies an accusation. A sceptical journalist replies:",
+     "options": [
+      "Well, he would say that, wouldn't he?",
+      "Well, he will say that, won't he?",
+      "Well, he says that, doesn't he?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "This would means: it's typical and predictable, so it proves nothing.",
+      "es": "Este would significa: es típico y previsible, así que no prueba nada."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "Two portraits of one place",
+   "prompt": "Describe the same place or person twice, in 70–90 words each time (140–180 in total). The facts must not change. The first text should make the reader want to visit or meet them; the second should make the reader hesitate.",
+   "promptEs": "Describe dos veces el mismo lugar o la misma persona, en 70–90 palabras cada vez (140–180 en total). Los hechos no deben cambiar. El primer texto debe dar ganas de visitarlo o conocerla; el segundo, hacer dudar.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 140,
+     "label": {
+      "en": "At least 140 words",
+      "es": "Al menos 140 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 200,
+     "label": {
+      "en": "No more than 200 words",
+      "es": "No más de 200 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(always|constantly|forever)\\s+\\w+ing\\b|\\brather\\b|\\bquite\\b"
+     ],
+     "label": {
+      "en": "Uses always + -ing, rather or quite",
+      "es": "Usa always + -ing, rather o quite"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "excludes",
+     "patterns": [
+      "\\b(good|bad|nice)\\b"
+     ],
+     "label": {
+      "en": "Avoids good, bad and nice",
+      "es": "Evita good, bad y nice"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "A reader could match every fact in the two texts.",
+      "es": "Un lector podría emparejar cada hecho en los dos textos."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The attitude comes from word choice, not from new information.",
+      "es": "La actitud viene de las palabras, no de información nueva."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "The Lantern is a cosy, unhurried café tucked away behind the station. The furniture has history, the music is lively, and the owner, a spirited woman in her seventies, greets everyone by name and speaks her mind about politics. Dishes arrive when they are ready. Portions are delicate, the menu is reassuringly short, and regulars linger for hours over a single coffee, deep in conversation.\n\nThe Lantern is a cramped, slow café hidden behind the station. The furniture is worn, the music is loud, and the owner, an opinionated woman in her seventies, is always lecturing customers about politics, whether or not they've asked. You may wait rather a long time for your food. When it comes, there isn't much of it, or much to choose from, and the best tables are usually occupied by people who finished their coffee hours ago."
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Choosing the word",
+   "repeat": [
+    {
+     "text": "I wouldn't say stubborn. I'd say determined.",
+     "es": "Yo no diría terco. Diría decidido."
+    },
+    {
+     "text": "\"Cheap\" isn't quite the word I'm looking for.",
+     "es": "«Cheap» no es exactamente la palabra que busco."
+    }
+   ],
+   "challenge": {
+    "prompt": "Describe someone you find difficult, first as a critic and then as a loyal friend, using the same three facts. Then say which description is more honest, and why.",
+    "promptEs": "Describe a alguien que te resulta difícil, primero como crítico y luego como amigo leal, con los mismos tres hechos. Después di qué descripción es más honesta y por qué.",
+    "seconds": [
+     90,
+     130
+    ],
+    "think": "Take one adjective about yourself. Find its unkind twin and its kind twin in English.",
+    "prepare": [
+     "three facts",
+     "three critical words",
+     "three generous words",
+     "verdict"
+    ],
+    "model": "The facts first: my uncle talks for hours, he never throws anything away, and he checks every bill twice. As a critic, I'd say he's long-winded, a hoarder and frankly rather suspicious. He's always cornering people at weddings to explain how the restaurant has overcharged us. As a friend, I'd say he's a born storyteller, he can't bear waste, and he's careful with other people's money as well as his own. So which one's more honest? I'm tempted to say the truth lies in the middle, but I don't think it does. Both are accurate. What changes is how much time I've got. When I'm in a hurry, he's long-winded; on a Sunday, he's a storyteller. So perhaps the adjective says more about me than about him.",
+    "followUps": [
+     "\"Childish\" or \"childlike\"? Explain the difference.",
+     "Give a euphemism that annoys you, and say it plainly.",
+     "How would you describe your country kindly and unkindly with the same fact?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The facts stayed the same; only the attitude changed.",
+      "es": "Los hechos no cambiaron; solo la actitud."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I corrected or refined at least one word choice aloud.",
+      "es": "Corregí o precisé en voz alta al menos una palabra."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "Famous for something bad: ___",
+     "accept": [
+      "notorious",
+      "infamous"
+     ],
+     "vocab": "w21-notorious"
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "Critical twin of \"assertive\":",
+     "options": [
+      "pushy",
+      "thrifty",
+      "naive"
+     ],
+     "answer": 0,
+     "vocab": "w21-pushy"
+    },
+    {
+     "id": "q3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "He's",
+      "always",
+      "telling",
+      "me",
+      "what",
+      "to",
+      "do."
+     ],
+     "accept": [
+      "He's always telling me what to do.",
+      "He is always telling me what to do."
+     ]
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "\"Passed away\" is a ___ for \"died\".",
+     "accept": [
+      "euphemism"
+     ],
+     "vocab": "w21-euphemism"
+    },
+    {
+     "id": "q5",
+     "type": "mcq",
+     "prompt": "\"It's quite perfect\" means it's…",
+     "options": [
+      "completely perfect.",
+      "fairly perfect.",
+      "not really perfect."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Perfect is an extreme adjective: quite = completely.",
+      "es": "Perfect es un adjetivo extremo: quite = totalmente."
+     }
+    }
+   ]
+  }
+ ]
+}

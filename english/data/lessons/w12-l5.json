@@ -1,0 +1,656 @@
+{
+ "id": "w12-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Solving a problem together",
+ "level": "B1",
+ "week": 12,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can solve a problem with other people: define it, share ideas, test them and agree.",
+   "es": "Puedo resolver un problema con otras personas: definirlo, compartir ideas, probarlas y acordar."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w12-figure-out",
+  "w12-come-up-with",
+  "w12-give-it-a-try",
+  "w12-get-stuck",
+  "w12-work",
+  "w12-fix",
+  "w12-get-in-the-way",
+  "w12-point-out",
+  "w12-on-second-thoughts"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Build on ideas before you attack them: \"Yes, and…\" keeps a team thinking; \"No, but…\" makes it stop.",
+  "es": "Construye sobre las ideas antes de atacarlas: «Yes, and…» mantiene pensando al equipo; «No, but…» lo detiene."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Working it out",
+   "items": [
+    "w12-figure-out",
+    "w12-come-up-with",
+    "w12-give-it-a-try",
+    "w12-get-stuck",
+    "w12-work",
+    "w12-fix",
+    "w12-get-in-the-way",
+    "w12-point-out",
+    "w12-on-second-thoughts"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"I've ___ an idea!\" — \"Go on, tell us.\"",
+     "options": [
+      "come up with",
+      "got stuck with",
+      "pointed out"
+     ],
+     "answer": 0,
+     "vocab": "w12-come-up-with"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "The key won't turn. I can't figure ___ why.",
+     "accept": [
+      "out"
+     ],
+     "vocab": "w12-figure-out"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"It may not be perfect, but let's ___.\"",
+     "options": [
+      "give it a try",
+      "get in the way",
+      "point it out"
+     ],
+     "answer": 0,
+     "vocab": "w12-give-it-a-try"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "\"El plan no funcionó.\" The plan didn't ___.",
+     "accept": [
+      "work"
+     ],
+     "vocab": "w12-work"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "She ___ out that the shop closes at two on Saturdays.",
+     "accept": [
+      "pointed"
+     ],
+     "vocab": "w12-point-out"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "The sofa and the stairs",
+   "lines": [
+    {
+     "speaker": "Bex",
+     "text": "OK, stop, stop. We're stuck.",
+     "es": "Ya, paren, paren. Estamos atascados.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Tunde",
+     "text": "So what exactly is the problem? Is it too long or too wide?",
+     "es": "A ver, ¿cuál es exactamente el problema? ¿Es demasiado largo o demasiado ancho?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bex",
+     "text": "Too long. It won't go round the corner.",
+     "es": "Demasiado largo. No pasa por la esquina.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rhona",
+     "text": "What if we stood it up, like a person?",
+     "es": "¿Y si lo ponemos de pie, como una persona?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Tunde",
+     "text": "We could, but then the lamp would get in the way.",
+     "es": "Podríamos, pero entonces estorbaría la lámpara.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rhona",
+     "text": "True. And if we took the lamp down first?",
+     "es": "Cierto. ¿Y si quitamos primero la lámpara?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bex",
+     "text": "It's not my lamp! It belongs to the building.",
+     "es": "¡La lámpara no es mía! Es del edificio.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Tunde",
+     "text": "Hang on. Has this thing got feet?",
+     "es": "Un momento. ¿Esta cosa tiene patas?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bex",
+     "text": "Yes, but they're only ten centimetres.",
+     "es": "Sí, pero son solo diez centímetros.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Tunde",
+     "text": "And how much space do we need?",
+     "es": "¿Y cuánto espacio necesitamos?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rhona",
+     "text": "About… ten centimetres.",
+     "es": "Unos… diez centímetros.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bex",
+     "text": "I hate you both. Who's got a screwdriver?",
+     "es": "Los odio a los dos. ¿Quién tiene un destornillador?",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Three friends try to get a sofa up a narrow staircase. Listen without the text. What finally works?",
+    "es": "Tres amigos intentan subir un sofá por una escalera estrecha. Escucha sin texto. ¿Qué funciona al final?"
+   },
+   "shadow": [
+    1,
+    3,
+    9
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What is Tunde's most useful contribution at the beginning?",
+     "options": [
+      "He asks what the problem is.",
+      "He gives the first solution.",
+      "He finds the screwdriver for them."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"What exactly is the problem?\"",
+      "es": "«What exactly is the problem?»."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Why do they reject taking the lamp down?",
+     "options": [
+      "It isn't theirs.",
+      "It is too heavy.",
+      "It is in another room."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It belongs to the building.",
+      "es": "Pertenece al edificio."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What is the solution?",
+     "options": [
+      "Remove the sofa's feet.",
+      "Turn off the lamp.",
+      "Cut the sofa in two."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The feet are ten centimetres: exactly the space they need.",
+      "es": "Las patas miden diez centímetros: justo lo que falta."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "Why does Bex say \"I hate you both\"?",
+     "options": [
+      "The answer was so simple.",
+      "They have broken her sofa.",
+      "They don't want to help her."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It's a joke between friends.",
+      "es": "Es una broma entre amigos."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "What if we took the lamp down first?",
+     "accept": [
+      "What if we took the lamp down first?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "What if…? How would that work?",
+   "explanation": {
+    "en": "To explore ideas without commitment, use What if + past: What if we stood it up? For a more probable plan, use What if + present: What if we start at six? To test an idea, ask: How would that work? What would happen if…? To accept with a doubt: That could work, as long as… (= only if).",
+    "es": "Para explorar ideas sin compromiso, usa What if + pasado: What if we stood it up? Para un plan más probable, What if + presente: What if we start at six? Para comprobar una idea: How would that work? What would happen if…? Para aceptar con una duda: That could work, as long as… (= solo si)."
+   },
+   "table": {
+    "head": [
+     "Step",
+     "Useful language"
+    ],
+    "rows": [
+     [
+      "define",
+      "What exactly is the problem?"
+     ],
+     [
+      "explore",
+      "What if we stood it up?"
+     ],
+     [
+      "test",
+      "How would that work?"
+     ],
+     [
+      "agree",
+      "That could work, as long as we ask first."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "What if we asked the neighbours for help?",
+     "es": "¿Y si pidiéramos ayuda a los vecinos?"
+    },
+    {
+     "en": "You can use it as long as you clean it afterwards.",
+     "es": "Puedes usarlo siempre que lo limpies después."
+    }
+   ],
+   "watchOut": {
+    "en": "\"What if we stood it up?\" is not about the past. It makes the suggestion softer, like \"¿y si lo pusiéramos…?\"",
+    "es": "«What if we stood it up?» no habla del pasado. Suaviza la propuesta, como «¿y si lo pusiéramos…?»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "What if we ___ (ask) an expert? (a soft, open idea)",
+     "accept": [
+      "asked",
+      "ask"
+     ],
+     "explanation": {
+      "en": "Asked is softer; ask sounds more probable. Both are correct.",
+      "es": "Asked es más suave; ask suena más probable. Ambas son correctas."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "I'll lend you the car as long ___ you drive slowly.",
+     "accept": [
+      "as"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "than"
+       ],
+       "feedback": {
+        "en": "As long as = only if.",
+        "es": "As long as = solo si."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "As long as + present.",
+      "es": "As long as + presente."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Your colleague's idea isn't clear. Which question tests it politely?",
+     "options": [
+      "How would that work?",
+      "Why did you say that?",
+      "Is that all?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It asks for detail without rejecting the idea.",
+      "es": "Pide detalle sin rechazar la idea."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"What would happen ___ the rope broke?\"",
+     "options": [
+      "if",
+      "unless",
+      "as long as"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Imagined situation: if + past.",
+      "es": "Situación imaginada: if + pasado."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "reading",
+   "title": "The escape that failed",
+   "text": "Last Saturday five clever people paid twenty-five pounds each to be locked in a room. There was a doctor, a teacher, an accountant, me and my aunt Peggy, who had come by mistake because she'd thought it was a tea room.\n\nThe idea of an escape room is simple. You have an hour to find clues, open the locks and get out. We started well. The doctor came up with a system. The accountant wrote everything down. The teacher explained everything twice.\n\nAfter forty minutes we'd got stuck. There was one last box with a four-number lock, and we'd tried the date on the newspaper, the time on the clock and the number of candles. Everybody was talking, and nobody was listening. The doctor blamed the accountant. The accountant blamed the candles.\n\n\"Excuse me,\" said Peggy, for the third time. \"What if it isn't locked?\"\n\nThere was a silence. The doctor pulled the lid. It opened.\n\n\"I did point it out twenty minutes ago,\" said Peggy, \"but you were all being so clever.\"\n\nWe got out with two minutes left. On the wall of the café there's a photo of our team, holding a sign that says WE DID IT. Peggy is in the middle, drinking tea.",
+   "glossary": {
+    "lid": "tapa",
+    "candle": "vela",
+    "clue": "pista",
+    "blame": "culpar",
+    "lock": "cerradura"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "Why was Peggy there?",
+     "options": [
+      "She went there by mistake.",
+      "She loves difficult games.",
+      "The team needed a fifth person."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She thought it was a tea room.",
+      "es": "Pensó que era un salón de té."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What was the team's real problem?",
+     "options": [
+      "They weren't listening.",
+      "They didn't have enough clues.",
+      "They started too late."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Everybody was talking, and nobody was listening.\"",
+      "es": "«Everybody was talking, and nobody was listening»."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What had they all assumed about the last box?",
+     "options": [
+      "That it was locked",
+      "That it was empty",
+      "That it was dangerous"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Nobody had checked.",
+      "es": "Nadie lo había comprobado."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What does the last image suggest?",
+     "options": [
+      "The real hero is the quiet one.",
+      "Peggy didn't enjoy the game.",
+      "The photo was a mistake."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She is in the middle, with her tea.",
+      "es": "Está en el centro, con su té."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "pronunciation",
+   "title": "What if we…? Saying half-ideas",
+   "focus": "Rising, open intonation in suggestions; linking in \"what if we\"",
+   "tip": {
+    "en": "The words run together: /wɒtɪfwi/. Let your voice rise at the end to show that the idea is unfinished and others can add to it. A falling voice sounds like a decision.",
+    "es": "Las palabras se unen: /wɒtɪfwi/. Deja que la voz suba al final para mostrar que la idea está abierta. Una voz que baja suena a decisión."
+   },
+   "repeat": [
+    {
+     "text": "What if we stood it up?",
+     "es": "¿Y si lo ponemos de pie?",
+     "ipa": "ˈwɒt ɪf wi ˈstʊd ɪt ˈʌp"
+    },
+    {
+     "text": "What if we asked first?",
+     "es": "¿Y si preguntamos antes?",
+     "ipa": "ˈwɒt ɪf wi ˈɑːskt ˈfɜːst"
+    },
+    {
+     "text": "How would that work?",
+     "es": "¿Cómo funcionaría eso?",
+     "ipa": "ˈhaʊ wəd ˈðæt ˈwɜːk"
+    },
+    {
+     "text": "That could work, as long as we ask.",
+     "es": "Podría funcionar, siempre que preguntemos.",
+     "ipa": "ˈðæt kəd ˈwɜːk əz ˈlɒŋ əz wi ˈɑːsk"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "dictation",
+     "audio": "What if we asked the neighbours for help?",
+     "accept": [
+      "What if we asked the neighbours for help?"
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "How can your voice show that \"What if we asked?\" is still open?",
+     "options": [
+      "It rises a little at the end.",
+      "It falls quickly at the end.",
+      "It gets louder on every word."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A small rise leaves the idea open for others.",
+      "es": "Una pequeña subida deja la idea abierta a los demás."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "speaking",
+   "title": "Solve it out loud",
+   "repeat": [
+    {
+     "text": "What exactly is the problem?",
+     "es": "¿Cuál es exactamente el problema?"
+    },
+    {
+     "text": "What if we took the feet off?",
+     "es": "¿Y si quitamos las patas?"
+    },
+    {
+     "text": "That could work, as long as it doesn't rain.",
+     "es": "Podría funcionar, siempre que no llueva."
+    }
+   ],
+   "challenge": {
+    "prompt": "You and two friends must feed thirty people in two hours. The oven has just broken. Think out loud: define the problem, suggest two ideas, test one of them, change your mind about something and agree on a plan.",
+    "promptEs": "Dos amigos y tú tienen que dar de comer a treinta personas en dos horas. Se acaba de romper el horno. Piensa en voz alta: define el problema, propón dos ideas, prueba una, cambia de opinión en algo y acuerden un plan.",
+    "seconds": [
+     75,
+     110
+    ],
+    "prepare": [
+     "what exactly…",
+     "what if…",
+     "that would mean…",
+     "on second thoughts…",
+     "so, the plan is…"
+    ],
+    "model": "OK, let's not panic. What exactly is the problem? We've got food, but nothing to cook it in. What if we asked the neighbours? There are six kitchens in this building. How would that work? We'd need somebody to run up and down the stairs, and we'd lose half the chicken to Mr Park on the fourth floor. Another idea: what if we forgot about hot food? We could make salads, cut the chicken into thin pieces and cook it in the pan. That could work, as long as we start now. On second thoughts, let's do both. The potatoes go to Mrs Lee, because she's got a huge oven and she likes us. So the plan is this: Sam cuts, I cook and you're the lift.",
+    "followUps": [
+     "What would you do if Mrs Lee wasn't at home?",
+     "Who in your group usually has the best ideas? Why?",
+     "What do you do when a group gets stuck?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I defined the problem before suggesting solutions.",
+      "es": "Definí el problema antes de proponer soluciones."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I tested an idea instead of just accepting it.",
+      "es": "Puse a prueba una idea en lugar de solo aceptarla."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Se le ocurrió una idea.\" He came ___ with an idea.",
+     "accept": [
+      "up"
+     ],
+     "vocab": "w12-come-up-with"
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"Pensándolo bien, vamos andando.\"",
+     "options": [
+      "On second thoughts, let's walk.",
+      "On the other thoughts, let's walk.",
+      "In second thinking, let's walk."
+     ],
+     "answer": 0,
+     "vocab": "w12-on-second-thoughts"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Puedes venir siempre que no hables.\" You can come as ___ as you don't talk.",
+     "accept": [
+      "long"
+     ],
+     "explanation": {
+      "en": "As long as = only if.",
+      "es": "As long as = siempre que."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "It might work. Let's give it a ___.",
+     "accept": [
+      "try",
+      "go",
+      "shot"
+     ],
+     "vocab": "w12-give-it-a-try"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "What",
+      "if",
+      "we",
+      "took",
+      "the",
+      "big",
+      "table",
+      "outside?"
+     ],
+     "accept": [
+      "What if we took the big table outside?"
+     ]
+    }
+   ]
+  }
+ ]
+}

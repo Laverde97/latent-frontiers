@@ -1,0 +1,569 @@
+{
+ "id": "w22-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Synthesis",
+ "level": "C1",
+ "week": 22,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can synthesise several sources into one argument instead of listing them one by one.",
+   "es": "Puedo sintetizar varias fuentes en un argumento en lugar de enumerarlas."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w22-corroborate",
+  "w22-be-at-odds-with",
+  "w22-reconcile",
+  "w22-a-growing-body-of-evidence",
+  "w22-seminal",
+  "w22-nuanced",
+  "w22-scarce",
+  "w22-converge",
+  "w22-a-strand"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "If every paragraph of your review begins with an author's name, you've written a list. Begin with ideas and let the authors support them.",
+  "es": "Si cada párrafo de tu revisión empieza con el nombre de un autor, has escrito una lista. Empieza por ideas y que los autores las apoyen."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Making sources talk to each other",
+   "items": [
+    "w22-corroborate",
+    "w22-be-at-odds-with",
+    "w22-reconcile",
+    "w22-a-growing-body-of-evidence",
+    "w22-seminal",
+    "w22-nuanced",
+    "w22-scarce",
+    "w22-converge",
+    "w22-a-strand"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "One study says yes, another says no. Their findings are…",
+     "options": [
+      "at odds.",
+      "seminal.",
+      "scarce."
+     ],
+     "answer": 0,
+     "vocab": "w22-be-at-odds-with"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "How can we ___ these two results? They seem to contradict each other.",
+     "accept": [
+      "reconcile"
+     ],
+     "vocab": "w22-reconcile"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Everybody who works on this topic still cites that 1986 paper.\" It's…",
+     "options": [
+      "seminal.",
+      "spurious.",
+      "tentative."
+     ],
+     "answer": 0,
+     "vocab": "w22-seminal"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "Three different methods all ___ on the same answer.",
+     "accept": [
+      "converge",
+      "agree"
+     ],
+     "vocab": "w22-converge"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"Yes, but only for beginners, and only in the short term.\" This view is…",
+     "options": [
+      "nuanced.",
+      "scarce.",
+      "overstated."
+     ],
+     "answer": 0,
+     "vocab": "w22-nuanced"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "Four studies and a question",
+   "text": "**Question: does spreading out study sessions help people to remember?** (The four studies below are invented for practice.)\n\n**A (2006).** Laboratory, 80 students, word lists. Those who studied in four short sessions on different days remembered 30 per cent more after a week than those who studied for the same time in one session.\n\n**B (2013).** Two schools, 600 pupils, a full year of history lessons. Classes that returned to old topics every few weeks did slightly better in the final exam. The difference was small, and it varied greatly between teachers.\n\n**C (2017).** Laboratory, 45 adults learning to play a short melody. No clear advantage was found for spaced practice after one day. The authors did not test them later.\n\n**D (2021).** An app with 11,000 users, languages. People who reviewed words at growing intervals remembered more after three months. However, users chose their own schedule, so the most disciplined ones may simply have been better learners.\n\n**A list.** \"A found that spacing helps. B found that spacing helps a little. C found that spacing doesn't help. D found that spacing helps.\"\n\n**A synthesis.** \"Studies in quite different settings converge on the idea that spreading out practice improves memory, although the size of the benefit seems to shrink as conditions become more realistic: it was large with word lists in a laboratory (A) and modest across a school year (B). The largest study is consistent with this, but its users selected their own schedules, so motivation can't be ruled out (D). One small experiment found no advantage (C). That result isn't necessarily at odds with the others, since it measured memory after a single day, and the benefit of spacing may only appear once some forgetting has taken place. What remains scarce is evidence from ordinary classrooms in which the schedule is assigned rather than chosen.\"",
+   "glossary": {
+    "spacing": "espaciado",
+    "interval": "intervalo",
+    "schedule": "calendario",
+    "shrink": "reducirse",
+    "rule out": "descartar",
+    "setting": "entorno"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What makes the second version a synthesis?",
+     "options": [
+      "It is organised by ideas and relations.",
+      "It gives more details about each study.",
+      "It includes the writer's personal opinion."
+     ],
+     "answer": 0,
+     "quote": [
+      "**A synthesis.** \"Studies in quite different settings converge on the idea that spreading out practice improves memory, although the size of the benefit seems to shrink as conditions become more realistic: it was large with word lists in a laboratory (A) and modest across a school year (B). The largest study is consistent with this, but its users selected their own schedules, so motivation can't be ruled out (D). One small experiment found no advantage (C). That result isn't necessarily at odds with the others, since it measured memory after a single day, and the benefit of spacing may only appear once some forgetting has taken place. What remains scarce is evidence from ordinary classrooms in which the schedule is assigned rather than chosen.\""
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "How does it reconcile study C with the others?",
+     "options": [
+      "C measured memory too soon to see the effect.",
+      "C used too many participants.",
+      "C was carried out by less experienced authors."
+     ],
+     "answer": 0,
+     "quote": [
+      "**A synthesis.** \"Studies in quite different settings converge on the idea that spreading out practice improves memory, although the size of the benefit seems to shrink as conditions become more realistic: it was large with word lists in a laboratory (A) and modest across a school year (B). The largest study is consistent with this, but its users selected their own schedules, so motivation can't be ruled out (D). One small experiment found no advantage (C). That result isn't necessarily at odds with the others, since it measured memory after a single day, and the benefit of spacing may only appear once some forgetting has taken place. What remains scarce is evidence from ordinary classrooms in which the schedule is assigned rather than chosen.\""
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What pattern does the synthesis find across A and B?",
+     "options": [
+      "The more realistic the setting, the smaller the effect",
+      "The older the study, the more reliable the result",
+      "The larger the sample, the larger the effect"
+     ],
+     "answer": 0,
+     "quote": [
+      "**A synthesis.** \"Studies in quite different settings converge on the idea that spreading out practice improves memory, although the size of the benefit seems to shrink as conditions become more realistic: it was large with word lists in a laboratory (A) and modest across a school year (B). The largest study is consistent with this, but its users selected their own schedules, so motivation can't be ruled out (D). One small experiment found no advantage (C). That result isn't necessarily at odds with the others, since it measured memory after a single day, and the benefit of spacing may only appear once some forgetting has taken place. What remains scarce is evidence from ordinary classrooms in which the schedule is assigned rather than chosen.\""
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "Why isn't D the strongest evidence, in spite of its size?",
+     "options": [
+      "Users chose their own schedule.",
+      "Eleven thousand isn't enough.",
+      "Languages are easier than history."
+     ],
+     "answer": 0,
+     "quote": [
+      "**D (2021).** An app with 11,000 users, languages. People who reviewed words at growing intervals remembered more after three months. However, users chose their own schedule, so the most disciplined ones may simply have been better learners.",
+      "**A synthesis.** \"Studies in quite different settings converge on the idea that spreading out practice improves memory, although the size of the benefit seems to shrink as conditions become more realistic: it was large with word lists in a laboratory (A) and modest across a school year (B). The largest study is consistent with this, but its users selected their own schedules, so motivation can't be ruled out (D). One small experiment found no advantage (C). That result isn't necessarily at odds with the others, since it measured memory after a single day, and the benefit of spacing may only appear once some forgetting has taken place. What remains scarce is evidence from ordinary classrooms in which the schedule is assigned rather than chosen.\""
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "What would fill the gap identified at the end?",
+     "options": [
+      "A school study in which schedules are assigned",
+      "Another laboratory study with word lists",
+      "A survey asking teachers for their opinion"
+     ],
+     "answer": 0,
+     "quote": [
+      "**A synthesis.** \"Studies in quite different settings converge on the idea that spreading out practice improves memory, although the size of the benefit seems to shrink as conditions become more realistic: it was large with word lists in a laboratory (A) and modest across a school year (B). The largest study is consistent with this, but its users selected their own schedules, so motivation can't be ruled out (D). One small experiment found no advantage (C). That result isn't necessarily at odds with the others, since it measured memory after a single day, and the benefit of spacing may only appear once some forgetting has taken place. What remains scarce is evidence from ordinary classrooms in which the schedule is assigned rather than chosen.\""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Reporting relations between sources",
+   "explanation": {
+    "en": "Synthesis lives in its connectors and verbs. Agreement: Similarly, …; This is consistent with…; X corroborates Y. Contrast: By contrast, …; whereas; This is at odds with… Reconciling: One explanation for this discrepancy is…; The difference may lie in… Citing style: put the idea first and the source in brackets (Smith, 2019), unless the author matters. Present tense for what studies say, past for what they did.",
+    "es": "La síntesis vive en conectores y verbos. Acuerdo: Similarly, …; This is consistent with…; X corroborates Y. Contraste: By contrast, …; whereas; This is at odds with… Conciliar: One explanation for this discrepancy is…; The difference may lie in… Al citar, pon la idea primero y la fuente entre paréntesis (Smith, 2019), salvo que importe el autor. Presente para lo que dicen los estudios, pasado para lo que hicieron."
+   },
+   "table": {
+    "head": [
+     "Relation",
+     "Language"
+    ],
+    "rows": [
+     [
+      "same direction",
+      "This is consistent with later work."
+     ],
+     [
+      "opposite",
+      "These findings are at odds with…"
+     ],
+     [
+      "why they differ",
+      "The discrepancy may lie in the age of the pupils."
+     ],
+     [
+      "what's missing",
+      "What remains unclear is whether…"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Whereas laboratory studies report large effects, classroom studies find modest ones.",
+     "es": "Mientras los estudios de laboratorio muestran efectos grandes, los de aula los hallan modestos."
+    },
+    {
+     "en": "The difference may lie in how memory was measured.",
+     "es": "La diferencia puede estar en cómo se midió la memoria."
+    }
+   ],
+   "watchOut": {
+    "en": "\"According to me\" doesn't exist in English. Say in my view. According to is for other people.",
+    "es": "«According to me» no existe en inglés. Di in my view. According to es para otras personas."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "These results are consistent ___ earlier studies.",
+     "accept": [
+      "with"
+     ],
+     "explanation": {
+      "en": "Consistent with.",
+      "es": "Consistent with."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Choose the synthesis.",
+     "options": [
+      "Whereas A finds a large effect, B doesn't.",
+      "A reports an effect, and B reports one too.",
+      "A is about an effect. B is about it too."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It states the relation.",
+      "es": "Expresa la relación."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"Según yo, el efecto es pequeño.\"",
+     "options": [
+      "In my view, the effect is small.",
+      "According to me, the effect is small.",
+      "Following me, the effect is small."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "In my view / in my opinion.",
+      "es": "In my view / in my opinion."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "The discrepancy may ___ in the size of the sample. (= be found)",
+     "accept": [
+      "lie"
+     ],
+     "explanation": {
+      "en": "Lie in = consist in, be found in.",
+      "es": "Lie in = residir en."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "Four sources, one paragraph",
+   "prompt": "Write a synthesis of 170–210 words on this question: \"Does music help people to concentrate while they work?\" Use these invented studies. E (2008): 30 students, silence v. songs with words; reading was worse with songs. F (2015): 200 office workers, own music; they reported better mood, output not measured. G (2019): 60 programmers, music without words; no difference. H (2022): 900 people, simple repetitive tasks; slightly faster with music. Organise by ideas, explain at least one discrepancy and name the gap.",
+   "promptEs": "Escribe una síntesis de 170–210 palabras sobre: «Does music help people to concentrate while they work?». Usa estos estudios inventados: E, F, G y H. Organiza por ideas, explica al menos una discrepancia y señala la laguna.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 155,
+     "label": {
+      "en": "At least 155 words",
+      "es": "Al menos 155 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 225,
+     "label": {
+      "en": "No more than 225 words",
+      "es": "No más de 225 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(whereas|by contrast|in contrast|at odds|however|although|while)\\b"
+     ],
+     "label": {
+      "en": "Contrast between sources",
+      "es": "Contraste entre fuentes"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(similarly|consistent with|corroborate|converge|both|in line with)\\b"
+     ],
+     "label": {
+      "en": "Agreement between sources",
+      "es": "Acuerdo entre fuentes"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(discrepancy|difference|explanation|lie in|depends? on)\\b"
+     ],
+     "label": {
+      "en": "Explains a difference",
+      "es": "Explica una diferencia"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(remains?|scarce|little is known|no study|none of|gap)\\b"
+     ],
+     "label": {
+      "en": "Names the gap",
+      "es": "Señala la laguna"
+     }
+    },
+    {
+     "id": "k7",
+     "type": "includesAny",
+     "patterns": [
+      "\\((E|F|G|H)[^)]*\\)"
+     ],
+     "label": {
+      "en": "A source in brackets",
+      "es": "Una fuente entre paréntesis"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "No paragraph simply lists the studies one by one.",
+      "es": "Ningún párrafo enumera los estudios uno por uno."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I weighed the studies; I didn't just count them.",
+      "es": "Sopesé los estudios; no solo los conté."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Whether music helps people to work seems to depend less on the music than on the task. When the work itself involves language, songs with words appear to interfere: students read less effectively with them than in silence (E, 2008). By contrast, a much larger study of simple, repetitive tasks found that people worked slightly faster with music (H, 2022). These findings aren't necessarily at odds. One explanation for the discrepancy is that lyrics compete with reading, whereas repetitive work leaves attention free.\n\nProgramming, which demands concentration but isn't quite reading, falls between the two. Music without words made no difference to the programmers' performance (G, 2019), which is consistent with the idea that it is language, rather than sound, that disturbs us.\n\nOffice workers who chose their own music reported feeling better (F, 2015), and it's easy to assume that happier people produce more. However, that study didn't measure output, so the assumption remains untested.\n\nThe evidence therefore supports a modest recommendation: no songs with words while reading, and personal choice for routine work. What remains scarce is research that compares the same people across different tasks, over months rather than minutes. None of them covers a colleague's favourite song, played for the fortieth time."
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "The review, told to a friend",
+   "repeat": [
+    {
+     "text": "These findings aren't necessarily at odds.",
+     "es": "Estos hallazgos no se contradicen necesariamente."
+    },
+    {
+     "text": "The difference may lie in the task.",
+     "es": "La diferencia puede estar en la tarea."
+    },
+    {
+     "text": "In my view, the evidence is still thin.",
+     "es": "En mi opinión, las pruebas aún son escasas."
+    }
+   ],
+   "challenge": {
+    "prompt": "A friend asks, \"So, should I study with music or not?\" Answer from the four studies without naming letters or years. Give the main pattern, explain why studies seem to disagree, say what nobody knows yet and give advice that fits the evidence.",
+    "promptEs": "Un amigo pregunta: «¿Entonces estudio con música o no?». Responde a partir de los cuatro estudios sin nombrar letras ni años. Da el patrón principal, explica por qué parecen discrepar, di qué no se sabe aún y aconseja según los datos.",
+    "seconds": [
+     80,
+     120
+    ],
+    "prepare": [
+     "the pattern",
+     "why they disagree",
+     "what nobody knows",
+     "advice"
+    ],
+    "model": "Annoyingly, the answer's that it depends, but I can tell you what on. If you're reading, turn off anything with words in it. Your brain can't really listen to two sentences at once, and in one study people read worse with songs than in silence. If you're doing something repetitive, like copying references, music might even make you a bit quicker. And for things in the middle, there was a study with programmers, and music without words did nothing at all, neither good nor bad. So the studies look as if they disagree, but I think that they were just asking about different jobs. What nobody's really checked is the thing you actually care about, whether it helps you over a whole term. There's one that says office workers feel happier with their own music, which I believe, but nobody measured whether they did any work. So: silence for the difficult chapter, your playlist for the bibliography, and please don't tell me that the choir counts as \"no words\" just because it's in Latin.",
+    "followUps": [
+     "What if she says that she can't concentrate in silence?",
+     "Which of the four studies would you trust most, and why?",
+     "How do you decide when experts disagree?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I gave the pattern, not a list of studies.",
+      "es": "Di el patrón, no una lista de estudios."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My advice was no stronger than the evidence.",
+      "es": "Mi consejo no fue más fuerte que los datos."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "\"Según yo\":",
+     "options": [
+      "in my view",
+      "according to me",
+      "after me"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "According to is for other people.",
+      "es": "According to se usa para otras personas."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "This is at ___ with earlier work.",
+     "accept": [
+      "odds"
+     ],
+     "vocab": "w22-be-at-odds-with"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "A synthesis is organised by…",
+     "options": [
+      "ideas.",
+      "authors.",
+      "dates."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Ideas first; the source goes in brackets.",
+      "es": "Primero las ideas; la fuente, entre paréntesis."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "A growing ___ of evidence supports this view.",
+     "accept": [
+      "body"
+     ],
+     "vocab": "w22-a-growing-body-of-evidence"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "These",
+      "findings",
+      "are",
+      "not",
+      "necessarily",
+      "at",
+      "odds."
+     ],
+     "accept": [
+      "These findings are not necessarily at odds."
+     ]
+    }
+   ]
+  }
+ ]
+}

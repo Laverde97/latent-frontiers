@@ -1,0 +1,529 @@
+{
+ "id": "w15-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Expressing complex opinions",
+ "level": "B2",
+ "week": 15,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can express a complex opinion with conditions and reservations, not only \"for\" or \"against\".",
+   "es": "Puedo expresar una opinión compleja con condiciones y reservas, no solo «a favor» o «en contra»."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w15-broadly-in-favour",
+  "w15-have-reservations-about",
+  "w15-draw-the-line-at",
+  "w15-in-principle",
+  "w15-provided-that",
+  "w15-outweigh",
+  "w15-undermine"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "A complex opinion has a shape: position, condition, limit. \"I'm broadly in favour, provided that…, although I'd draw the line at…\"",
+  "es": "Una opinión compleja tiene forma: posición, condición, límite. «I'm broadly in favour, provided that…, although I'd draw the line at…»."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Positions with small print",
+   "items": [
+    "w15-broadly-in-favour",
+    "w15-have-reservations-about",
+    "w15-draw-the-line-at",
+    "w15-in-principle",
+    "w15-provided-that",
+    "w15-outweigh",
+    "w15-undermine"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"I like the idea of free buses, but who would pay for them?\" The speaker…",
+     "options": [
+      "agrees, but has doubts.",
+      "draws the line at buses.",
+      "wants free cars instead."
+     ],
+     "answer": 0,
+     "vocab": "w15-have-reservations-about"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I'm happy to share the data, ___ that no names are included.",
+     "accept": [
+      "provided",
+      "providing",
+      "on condition",
+      "so long"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "if"
+       ],
+       "feedback": {
+        "en": "\"If\" can't be followed by \"that\" here. Use provided that.",
+        "es": "Aquí «if» no puede ir con «that». Usa provided that."
+       }
+      }
+     ],
+     "vocab": "w15-provided-that"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"The advantages are greater than the problems.\" In one verb: the advantages ___ the problems.",
+     "options": [
+      "outweigh",
+      "undermine",
+      "draw"
+     ],
+     "answer": 0,
+     "vocab": "w15-outweigh"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "I don't mind cameras in shops, but I draw the ___ at cameras in changing rooms.",
+     "accept": [
+      "line"
+     ],
+     "vocab": "w15-draw-the-line-at"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "If a manager checks every email, this can ___ trust.",
+     "options": [
+      "undermine",
+      "outweigh",
+      "favour"
+     ],
+     "answer": 0,
+     "vocab": "w15-undermine"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "Should cities ban private cars?",
+   "text": "Three readers respond to last week's article on banning private cars from city centres.\n\nGrace Oyelaran, paediatric nurse. In principle, I couldn't be more in favour: I treat children with asthma whose symptoms ease the moment they leave town for the summer. That said, my shift ends at 2 a.m., when there isn't a bus for miles. I'd support a ban provided that night transport came first, not five years later.\n\nTom Hartigan, electrician. Everyone assumes that tradespeople are against this. Actually, congestion costs me two jobs a day. What I'd draw the line at is a permit scheme so complicated that only large companies can afford someone to fill in the forms. Exempt the van, not the paperwork.\n\nDr Lena Fischer, transport economist. The evidence from cities that have tried it is encouraging, but let's not overstate it. Traffic inside the zone falls; some of it simply reappears on the ring road, where poorer families tend to live. Do the benefits outweigh the costs? Probably. Are they shared equally? Not unless we plan for it. I'm wary of any policy whose success is measured only where the cameras are.",
+   "glossary": {
+    "congestion": "trancones, tráfico",
+    "tradespeople": "profesionales de oficios (plomeros, electricistas…)",
+    "ring road": "carretera de circunvalación",
+    "permit": "permiso"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What do all three writers have in common?",
+     "options": [
+      "They support the idea under certain conditions.",
+      "They oppose the ban for practical reasons.",
+      "They think that the evidence is weak."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Each one is broadly in favour and names a condition or a limit.",
+      "es": "Cada uno está en general a favor y nombra una condición o un límite."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What does Tom mean by \"Exempt the van, not the paperwork\"?",
+     "options": [
+      "Let vans in without complex forms.",
+      "Make vans show more documents.",
+      "Let big companies do his forms."
+     ],
+     "answer": 0,
+     "quote": [
+      "Tom Hartigan, electrician. Everyone assumes that tradespeople are against this. Actually, congestion costs me two jobs a day. What I'd draw the line at is a permit scheme so complicated that only large companies can afford someone to fill in the forms. Exempt the van, not the paperwork."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What is Lena's warning?",
+     "options": [
+      "Some problems may simply move.",
+      "Traffic will increase in the zone.",
+      "Cameras threaten people's privacy."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Success is measured only where the cameras are\": the ring road stays invisible.",
+      "es": "«Success is measured only where the cameras are»: la circunvalación queda invisible."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "\"I'm wary of…\" is closest to…",
+     "options": [
+      "I'm cautious about",
+      "I'm tired of",
+      "I'm strongly against"
+     ],
+     "answer": 0,
+     "quote": [
+      "Dr Lena Fischer, transport economist. The evidence from cities that have tried it is encouraging, but let's not overstate it. Traffic inside the zone falls; some of it simply reappears on the ring road, where poorer families tend to live. Do the benefits outweigh the costs? Probably. Are they shared equally? Not unless we plan for it. I'm wary of any policy whose success is measured only where the cameras are."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "Why does Grace mention the time her shift ends?",
+     "options": [
+      "To show who a ban could hurt",
+      "To complain about night work",
+      "To explain why she drives fast"
+     ],
+     "answer": 0,
+     "quote": [
+      "Grace Oyelaran, paediatric nurse. In principle, I couldn't be more in favour: I treat children with asthma whose symptoms ease the moment they leave town for the summer. That said, my shift ends at 2 a.m., when there isn't a bus for miles. I'd support a ban provided that night transport came first, not five years later."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Conditions beyond if",
+   "explanation": {
+    "en": "Several expressions set conditions more exactly than if. Provided (that) and as long as mean \"only if\". Unless means \"if… not\". Even if says that the condition changes nothing. Otherwise introduces what happens if the condition fails. After the first four, use a present tense for the future, or a past tense for a hypothetical idea: I'd support it provided that buses came first.",
+    "es": "Varias expresiones marcan condiciones con más exactitud que if. Provided (that) y as long as significan «solo si». Unless significa «a no ser que». Even if indica que la condición no cambia nada. Otherwise introduce lo que pasa si la condición no se cumple. Con las cuatro primeras, usa presente para hablar del futuro, o pasado para algo hipotético: I'd support it provided that buses came first."
+   },
+   "table": {
+    "head": [
+     "Expression",
+     "Meaning",
+     "Example"
+    ],
+    "rows": [
+     [
+      "provided that / as long as",
+      "only if",
+      "You can use it as long as you credit it."
+     ],
+     [
+      "unless",
+      "if not",
+      "It won't work unless we test it."
+     ],
+     [
+      "even if",
+      "it makes no difference",
+      "I'd say no even if it were free."
+     ],
+     [
+      "otherwise",
+      "if not (new sentence)",
+      "Label it. Otherwise, people will complain."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I'll sign, provided that the second clause is removed.",
+     "es": "Firmaré, siempre que se elimine la segunda cláusula."
+    },
+    {
+     "en": "Unless we act now, prices will keep rising.",
+     "es": "Si no actuamos ya, los precios seguirán subiendo."
+    }
+   ],
+   "watchOut": {
+    "en": "Unless is already negative: \"unless you pay\", not \"unless you don't pay\".",
+    "es": "Unless ya es negativo: «unless you pay», no «unless you don't pay»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "Which sentence means \"Only if they publish the results will I trust them\"?",
+     "options": [
+      "I'll trust them provided that they publish the results.",
+      "I'll trust them even if they publish the results.",
+      "I'll trust them unless they publish the results."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Provided that = only if.",
+      "es": "Provided that = solo si."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "The scheme will fail ___ local people are consulted.",
+     "accept": [
+      "unless"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "if",
+        "if not"
+       ],
+       "feedback": {
+        "en": "Consulting people prevents the failure: unless = if… not.",
+        "es": "Consultar a la gente evita el fracaso: unless = if… not."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Fail, except if they are consulted.",
+      "es": "Fracasará, salvo que se consulte a la gente."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "I wouldn't take that job even ___ they doubled the salary.",
+     "accept": [
+      "if"
+     ],
+     "explanation": {
+      "en": "Even if: the condition changes nothing.",
+      "es": "Even if: la condición no cambia nada."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "As long as you're careful, it's safe.",
+      "As long as you'll be careful, it's safe.",
+      "As long as you would careful, it's safe."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Present tense after as long as.",
+      "es": "Presente después de as long as."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "gap",
+     "prompt": "We need clear rules. ___, everyone will invent their own.",
+     "accept": [
+      "Otherwise",
+      "If not"
+     ],
+     "explanation": {
+      "en": "Otherwise starts a new sentence and gives the bad result.",
+      "es": "Otherwise abre una frase nueva y da la consecuencia negativa."
+     }
+    },
+    {
+     "id": "g6",
+     "type": "gap",
+     "prompt": "I'd support the reform provided that it ___ (protect) small shops.",
+     "accept": [
+      "protected",
+      "protects"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "will protect"
+       ],
+       "feedback": {
+        "en": "No will after provided that: protected (hypothetical) or protects.",
+        "es": "Sin will después de provided that: protected (hipotético) o protects."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "would + past, as in a second conditional.",
+      "es": "would + pasado, como en el segundo condicional."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Yes, but on three conditions",
+   "repeat": [
+    {
+     "text": "I'm broadly in favour, provided that it's voluntary.",
+     "es": "En general estoy a favor, siempre que sea voluntario."
+    },
+    {
+     "text": "In principle it's a great idea; in practice I have reservations.",
+     "es": "En teoría es una gran idea; en la práctica tengo reservas."
+    },
+    {
+     "text": "I'd draw the line at making it compulsory.",
+     "es": "Pondría el límite en hacerlo obligatorio."
+    }
+   ],
+   "challenge": {
+    "prompt": "Choose one proposal: a four-day working week, exams without books or phones, or a ban on private cars in your city. State your position, set two conditions, admit one weakness of your own view and say where you would draw the line.",
+    "promptEs": "Elige una propuesta: semana laboral de cuatro días, exámenes sin libros ni celulares, o prohibir los carros privados en tu ciudad. Expón tu posición, pon dos condiciones, admite un punto débil de tu postura y di dónde pondrías el límite.",
+    "seconds": [
+     80,
+     120
+    ],
+    "think": "Picture three people affected in different ways by the proposal. What would each of them say in one English sentence?",
+    "prepare": [
+     "position",
+     "condition 1",
+     "condition 2",
+     "weakness",
+     "limit"
+    ],
+    "model": "I'm broadly in favour of a four-day week. People who are rested make fewer mistakes, and in my field one mistake can cost a month. That said, I'd support it only under two conditions. First, provided that salaries stay the same; otherwise it's simply part-time work with a nicer name. And second, as long as each team can choose its free day, because a hospital is not a bank. I admit there's a weak point: we have limited evidence from small companies. So I'd suggest a one-year trial. Where I'd draw the line is squeezing fifty hours into four days. Even if people agreed to it, I think it would undermine the whole idea.",
+    "followUps": [
+     "Who would lose out if your proposal went ahead?",
+     "What evidence would make you change your mind?",
+     "Someone says: \"That's just a way of not deciding.\" Respond."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My position was clear in the first twenty seconds.",
+      "es": "Mi posición quedó clara en los primeros veinte segundos."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used at least two condition expressions other than if.",
+      "es": "Usé al menos dos expresiones de condición distintas de if."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Siempre que sea gratis\": provided that it ___ free",
+     "accept": [
+      "is"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "be",
+        "will be"
+       ],
+       "feedback": {
+        "en": "Present tense: provided that it is free.",
+        "es": "Presente: provided that it is free."
+       }
+      }
+     ],
+     "vocab": "w15-provided-that"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"En principio estoy de acuerdo.\" I agree in ___.",
+     "accept": [
+      "principle"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "principal"
+       ],
+       "feedback": {
+        "en": "Principle = idea or rule. Principal = main, or head of a school.",
+        "es": "Principle = idea o norma. Principal = principal, o director."
+       }
+      }
+     ],
+     "vocab": "w15-in-principle"
+    },
+    {
+     "id": "q3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "The",
+      "benefits",
+      "clearly",
+      "outweigh",
+      "the",
+      "risks."
+     ],
+     "accept": [
+      "The benefits clearly outweigh the risks."
+     ],
+     "vocab": "w15-outweigh"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"I won't go unless you come\" means…",
+     "options": [
+      "I'll only go if you come.",
+      "I'll go if you don't come.",
+      "I won't go even if you come."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Unless = if not.",
+      "es": "Unless = si no."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "I'd draw the line at making it compulsory.",
+     "accept": [
+      "I'd draw the line at making it compulsory.",
+      "I would draw the line at making it compulsory"
+     ],
+     "vocab": "w15-draw-the-line-at"
+    }
+   ]
+  }
+ ]
+}

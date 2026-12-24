@@ -1,0 +1,473 @@
+{
+ "id": "w03-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Jobs and workplaces",
+ "level": "A1",
+ "week": 3,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can say what people do and where they work.",
+   "es": "Puedo decir a qué se dedica la gente y dónde trabaja."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w03-job",
+  "w03-nurse",
+  "w03-engineer",
+  "w03-waiter",
+  "w03-farmer",
+  "w03-hospital",
+  "w03-office",
+  "w03-factory"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "\"What do you do?\" is a question about your job, not about this moment.",
+  "es": "«What do you do?» pregunta por tu trabajo, no por lo que haces ahora."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Jobs and places",
+   "items": [
+    "w03-job",
+    "w03-nurse",
+    "w03-engineer",
+    "w03-waiter",
+    "w03-farmer",
+    "w03-hospital",
+    "w03-office",
+    "w03-factory"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "She helps sick people in a hospital. She is a…",
+     "options": [
+      "nurse",
+      "farmer",
+      "waiter"
+     ],
+     "answer": 0,
+     "vocab": "w03-nurse"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "My father makes shoes in a big ___ with 200 workers.",
+     "accept": [
+      "factory"
+     ],
+     "vocab": "w03-factory"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "The menu, please! You ask the…",
+     "options": [
+      "waiter",
+      "engineer",
+      "nurse"
+     ],
+     "answer": 0,
+     "vocab": "w03-waiter"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "My cousin is an engineer.",
+      "My cousin is engineer.",
+      "My cousin is a engineer."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Jobs take a or an: an engineer.",
+      "es": "Las profesiones llevan a o an: an engineer."
+     },
+     "vocab": "w03-engineer"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "He has cows and grows corn. He is a ___.",
+     "accept": [
+      "farmer"
+     ],
+     "vocab": "w03-farmer"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "Three people, three clocks",
+   "text": "It is 4:30 in the morning. Rosa Méndez is a baker. She has a small shop on Pine Street. She makes bread before sunrise, and she sells it at six. Her hands are always warm.\n\nAt 6:00, Kofi goes home. He is a nurse at City Hospital, and he works at night. He wears a green uniform and very soft shoes. He buys bread from Rosa, eats it on the bus and goes to bed.\n\nAt 8:00, Lucy opens her computer. She is an engineer, but she doesn't work in an office. She works in her kitchen, and her cat sits on the keyboard. She buys Rosa's bread too. Rosa knows Kofi and Lucy. Kofi and Lucy don't know each other.",
+   "glossary": {
+    "uniform": "uniforme",
+    "sunrise": "amanecer",
+    "keyboard": "teclado"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "When does Kofi work?",
+     "options": [
+      "At night",
+      "In the morning",
+      "In the afternoon"
+     ],
+     "answer": 0,
+     "quote": [
+      "At 6:00, Kofi goes home. He is a nurse at City Hospital, and he works at night. He wears a green uniform and very soft shoes. He buys bread from Rosa, eats it on the bus and goes to bed."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Where does Lucy work?",
+     "options": [
+      "At home",
+      "In an office",
+      "At a hospital"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She works in her kitchen.",
+      "es": "Trabaja en su cocina."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What do Kofi and Lucy have in common?",
+     "options": [
+      "They buy Rosa's bread.",
+      "They wear a uniform.",
+      "They work together."
+     ],
+     "answer": 0,
+     "quote": [
+      "At 6:00, Kofi goes home. He is a nurse at City Hospital, and he works at night. He wears a green uniform and very soft shoes. He buys bread from Rosa, eats it on the bus and goes to bed.",
+      "At 8:00, Lucy opens her computer. She is an engineer, but she doesn't work in an office. She works in her kitchen, and her cat sits on the keyboard. She buys Rosa's bread too. Rosa knows Kofi and Lucy. Kofi and Lucy don't know each other."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "Which sentence is true?",
+     "options": [
+      "Rosa starts work early.",
+      "Lucy sells bread.",
+      "Kofi knows Lucy."
+     ],
+     "answer": 0,
+     "quote": [
+      "It is 4:30 in the morning. Rosa Méndez is a baker. She has a small shop on Pine Street. She makes bread before sunrise, and she sells it at six. Her hands are always warm."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Where does she work?",
+   "explanation": {
+    "en": "You know \"He works\" and \"She doesn't work\". Now ask for information: put the question word first, then do or does, the person and the verb without -s: What does she do? Where does he work? When do they start? With jobs, use be + a / an: She is a nurse.",
+    "es": "Ya conoces «He works» y «She doesn't work». Ahora pide información: primero la palabra interrogativa, luego do o does, la persona y el verbo sin -s: What does she do? Where does he work? When do they start? Con profesiones, usa be + a / an: She is a nurse."
+   },
+   "table": {
+    "head": [
+     "Question word",
+     "do / does",
+     "Person",
+     "Verb"
+    ],
+    "rows": [
+     [
+      "Where",
+      "does",
+      "he",
+      "work?"
+     ],
+     [
+      "What",
+      "does",
+      "your mother",
+      "do?"
+     ],
+     [
+      "When",
+      "do",
+      "they",
+      "start?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "What does your mother do? — She's a teacher.",
+     "es": "¿A qué se dedica tu madre? — Es profesora."
+    },
+    {
+     "en": "My brother doesn't like his job.",
+     "es": "A mi hermano no le gusta su trabajo."
+    }
+   ],
+   "watchOut": {
+    "en": "One -s is enough: \"Where does he work?\", not \"Where does he works?\"",
+    "es": "Una sola -s basta: «Where does he work?», no «Where does he works?»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "My aunt ___ (teach) music.",
+     "accept": [
+      "teaches"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "teachs",
+        "teach"
+       ],
+       "feedback": {
+        "en": "Verbs in -ch add -es: teaches.",
+        "es": "Los verbos en -ch añaden -es: teaches."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "teach → teaches.",
+      "es": "teach → teaches."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Choose the correct question.",
+     "options": [
+      "Where does your friend work?",
+      "Where your friend works?",
+      "Where does your friend works?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "does + friend + work (no -s).",
+      "es": "does + friend + work (sin -s)."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "He ___ (not / drive) to work. He walks.",
+     "accept": [
+      "doesn't drive",
+      "does not drive"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "don't drive",
+        "doesn't drives"
+       ],
+       "feedback": {
+        "en": "He → doesn't, and the verb has no -s.",
+        "es": "He → doesn't, y el verbo va sin -s."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "doesn't + drive.",
+      "es": "doesn't + drive."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"What does she do?\" The best answer:",
+     "options": [
+      "She's a doctor.",
+      "She's reading a book now.",
+      "She does fine, thanks."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The question is about her job.",
+      "es": "La pregunta es por su trabajo."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Does",
+      "your",
+      "sister",
+      "work",
+      "in",
+      "a",
+      "hospital?"
+     ],
+     "accept": [
+      "Does your sister work in a hospital?"
+     ],
+     "explanation": {
+      "en": "Does + subject + verb + place.",
+      "es": "Does + sujeto + verbo + lugar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "What do they do?",
+   "repeat": [
+    {
+     "text": "My father is a farmer.",
+     "es": "Mi padre es agricultor."
+    },
+    {
+     "text": "She works in a big office downtown.",
+     "es": "Ella trabaja en una oficina grande en el centro."
+    },
+    {
+     "text": "What does your brother do?",
+     "es": "¿A qué se dedica tu hermano?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Talk about the jobs of three people you know. Say what they do, where they work, when they start and one thing they don't like.",
+    "promptEs": "Habla del trabajo de tres personas que conoces. Di qué hacen, dónde trabajan, cuándo empiezan y algo que no les gusta.",
+    "seconds": [
+     30,
+     60
+    ],
+    "think": "On the street or in your building, look at people working. Say in your head: He is a… She works in…",
+    "prepare": [
+     "person 1, 2, 3",
+     "job",
+     "place",
+     "hours",
+     "doesn't like"
+    ],
+    "model": "My sister is a nurse. She works in a children's hospital, and she starts at seven in the evening. She doesn't like coffee, but she drinks it! My neighbor Paul is a bus driver. He works from six to two. He doesn't like the rain. And my friend Eva is a server in a Greek restaurant. She works on the weekend because she studies from Monday to Friday.",
+    "followUps": [
+     "What do you do?",
+     "What does your best friend do?",
+     "Which job is very difficult? Why?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I said works, starts and doesn't.",
+      "es": "Dije works, starts y doesn't."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used a or an before the job.",
+      "es": "Usé a o an antes de la profesión."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"¿A qué te dedicas?\" What ___ you do?",
+     "accept": [
+      "do"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "are",
+        "does"
+       ],
+       "feedback": {
+        "en": "What do you do?",
+        "es": "What do you do?"
+       }
+      }
+     ],
+     "vocab": "w03-job"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Es enfermera.\" She is ___ nurse.",
+     "accept": [
+      "a"
+     ],
+     "vocab": "w03-nurse"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Mi tío no trabaja aquí.\"",
+     "options": [
+      "My uncle doesn't work here.",
+      "My uncle don't work here.",
+      "My uncle doesn't works here."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Uncle = he: doesn't + work, with no -s on work.",
+      "es": "Uncle = he: doesn't + work, sin -s en work."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "dictation",
+     "audio": "She works in an office.",
+     "accept": [
+      "She works in an office."
+     ],
+     "vocab": "w03-office"
+    }
+   ]
+  }
+ ]
+}

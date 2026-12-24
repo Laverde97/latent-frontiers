@@ -1,0 +1,484 @@
+{
+ "id": "w18-review",
+ "kind": "review",
+ "structure": 2,
+ "title": "Week 18 check: grammar in use",
+ "level": "B2",
+ "week": 18,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can combine passives, reported speech, relatives, conditionals and markers in one fluent account.",
+   "es": "Puedo combinar pasivas, estilo indirecto, relativas, condicionales y marcadores en un relato fluido."
+  }
+ ],
+ "prerequisites": [
+  "w18-l1",
+  "w18-l2",
+  "w18-l3",
+  "w18-l4",
+  "w18-l5"
+ ],
+ "vocabIds": [],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Grammar becomes fluent when you need it to tell a story you care about. Retell this week's story to a real person.",
+  "es": "La gramática se vuelve fluida cuando la necesitas para contar algo que te importa. Cuéntale la historia de esta semana a una persona real."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "The night the archive flooded",
+   "lines": [
+    {
+     "speaker": "Presenter",
+     "text": "Take us back to that night. How did you find out?",
+     "es": "Llévenos a esa noche. ¿Cómo se enteró?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Dr Iyer",
+     "text": "I was rung at three by the security guard, who told me, very calmly, that the maps were swimming.",
+     "es": "A las tres me llamó el guardia de seguridad, que me dijo, muy tranquilo, que los mapas estaban nadando.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Presenter",
+     "text": "Swimming!",
+     "es": "¡Nadando!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Dr Iyer",
+     "text": "A pipe had burst in the room above. If he'd done his round an hour later, we'd have lost everything on the lower shelves.",
+     "es": "Había reventado una tubería en la sala de arriba. Si hubiera hecho la ronda una hora más tarde, habríamos perdido todo lo de los estantes bajos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Presenter",
+     "text": "So what do you do with four thousand wet documents?",
+     "es": "¿Y qué se hace con cuatro mil documentos mojados?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Dr Iyer",
+     "text": "You freeze them. Honestly. If paper's left wet for two days, it goes mouldy, whereas frozen paper can wait for years. The trouble was, we hadn't got a freezer that was big enough.",
+     "es": "Se congelan. En serio. Si el papel sigue mojado dos días, sale moho; congelado, puede esperar años. El problema es que no teníamos un congelador bastante grande.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Presenter",
+     "text": "Who had?",
+     "es": "¿Quién lo tenía?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Dr Iyer",
+     "text": "A fish company. I rang them at five in the morning. The owner asked me whether it was a joke. I said I wished it were.",
+     "es": "Una empresa de pescado. Los llamé a las cinco de la mañana. El dueño preguntó si era broma. Le dije que ojalá lo fuera.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Presenter",
+     "text": "And he agreed?",
+     "es": "¿Y aceptó?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Dr Iyer",
+     "text": "He refused at first. Then he asked what was in the boxes, and I mentioned the harbour records from the 1890s. It turned out his great-grandfather was in them.",
+     "es": "Al principio se negó. Luego preguntó qué había en las cajas y mencioné los registros del puerto de la década de 1890. Resulta que su bisabuelo aparecía en ellos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Presenter",
+     "text": "So the documents were saved by fish.",
+     "es": "O sea, que los documentos se salvaron gracias al pescado.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Dr Iyer",
+     "text": "They were. Mind you, on warm days you can still tell.",
+     "es": "Así fue. Eso sí, en los días de calor aún se nota.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Dr Iyer, an archivist, tells a local radio station how a flood changed her work. Listen for what was done, what people said and what would have happened otherwise.",
+    "es": "La Dra. Iyer, archivera, cuenta en una radio local cómo una inundación cambió su trabajo. Escucha qué se hizo, qué dijeron y qué habría pasado de otro modo."
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why is the time of the guard's round important?",
+     "options": [
+      "Later would have been worse.",
+      "He should have been asleep.",
+      "The pipe burst because of him."
+     ],
+     "answer": 0,
+     "quote": [
+      "A pipe had burst in the room above. If he'd done his round an hour later, we'd have lost everything on the lower shelves."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Why were the documents frozen?",
+     "options": [
+      "To stop the damage",
+      "To make the paper stronger",
+      "To hide them from visitors"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Wet paper goes mouldy in two days; frozen paper can wait.",
+      "es": "El papel mojado cría moho en dos días; congelado puede esperar."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What made the owner change his mind?",
+     "options": [
+      "A family connection",
+      "A large sum of money",
+      "An order from the council"
+     ],
+     "answer": 0,
+     "quote": [
+      "He refused at first. Then he asked what was in the boxes, and I mentioned the harbour records from the 1890s. It turned out his great-grandfather was in them."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "\"On warm days you can still tell\" suggests that…",
+     "options": [
+      "the papers smell of fish.",
+      "the archive is too hot.",
+      "the documents are getting wet again."
+     ],
+     "answer": 0,
+     "quote": [
+      "They were. Mind you, on warm days you can still tell."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "gap",
+     "prompt": "If the guard had come later, they would ___ lost the lower shelves.",
+     "accept": [
+      "have"
+     ],
+     "explanation": {
+      "en": "Third conditional.",
+      "es": "Tercer condicional."
+     }
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "The owner asked me whether it was a joke.",
+     "accept": [
+      "The owner asked me whether it was a joke."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "Correction, page two",
+   "text": "On Tuesday this newspaper announced that Mr Leonard Bascombe, who had run the bicycle shop in Fore Street for forty-four years, had died peacefully at home. We have since been informed by Mr Bascombe that this is not the case.\n\nThe mistake was ours. The notice had been written in advance, as is normal with well-known people, and it was printed instead of an article about drains. If it had been checked by a second editor, it would have been stopped. It wasn't, and we apologise to Mr Bascombe, to his family and to the florist.\n\nMr Bascombe, who is eighty-six, told us that he had read the article with interest. He pointed out two errors. He was described as \"a quiet man\", which he denies, and it was claimed that he had once repaired a bicycle for a king. \"It was a duke,\" he said, \"and he never paid.\"\n\nHe added that the day had been one of the best he'd had for years. By noon eleven people had come to the shop. A former employee, who had not spoken to him since an argument in 1997, had walked in with flowers, seen him behind the counter and sat down on the floor. They have now arranged to have lunch. A woman who had bought her first bicycle from him cried so much that he gave her a bell.\n\nAsked whether he would like the article to be removed from our website, Mr Bascombe said that he would rather it were kept. \"Most people never find out what would have been said,\" he explained. \"You might correct the bit about the duke.\"",
+   "glossary": {
+    "apology": "disculpa",
+    "notice": "esquela, anuncio",
+    "drains": "desagües",
+    "florist": "florista",
+    "duke": "duque"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What caused the error?",
+     "options": [
+      "A text prepared earlier was printed by accident.",
+      "A relative of Mr Bascombe gave false information.",
+      "The editor wanted to sell more newspapers."
+     ],
+     "answer": 0,
+     "quote": [
+      "The mistake was ours. The notice had been written in advance, as is normal with well-known people, and it was printed instead of an article about drains. If it had been checked by a second editor, it would have been stopped. It wasn't, and we apologise to Mr Bascombe, to his family and to the florist."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why does the newspaper apologise to the florist?",
+     "options": [
+      "People had ordered flowers.",
+      "The florist wrote the notice.",
+      "The article mentioned the shop."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It's a light joke: people had bought funeral flowers.",
+      "es": "Es una broma suave: la gente había comprado flores de funeral."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "Which detail does Mr Bascombe correct?",
+     "options": [
+      "Who the customer was",
+      "How long he had the shop",
+      "The year of an argument"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It was a duke, not a king.",
+      "es": "Era un duque, no un rey."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What good result did the mistake have?",
+     "options": [
+      "It ended a long silence.",
+      "It made the shop famous.",
+      "It helped him to sell the shop."
+     ],
+     "answer": 0,
+     "quote": [
+      "He added that the day had been one of the best he'd had for years. By noon eleven people had come to the shop. A former employee, who had not spoken to him since an argument in 1997, had walked in with flowers, seen him behind the counter and sat down on the floor. They have now arranged to have lunch. A woman who had bought her first bicycle from him cried so much that he gave her a bell."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "Why does he want the article to be kept?",
+     "options": [
+      "Few people can read theirs.",
+      "He hopes to be paid for it.",
+      "He thinks no one will read it."
+     ],
+     "answer": 0,
+     "quote": [
+      "Asked whether he would like the article to be removed from our website, Mr Bascombe said that he would rather it were kept. \"Most people never find out what would have been said,\" he explained. \"You might correct the bit about the duke.\""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "interaction",
+   "title": "The article that must be corrected",
+   "dialogue": "d-w18-the-article-that-must-be-corrected",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "A correction with a story inside",
+   "prompt": "Write 150–190 words for a newspaper: correct a mistake it made (real or invented). Explain what was printed, how it happened, what the person said about it and what would have been different if it had been checked. Use passives, reported speech, one relative clause with commas and one third or mixed conditional.",
+   "promptEs": "Escribe 150–190 palabras para un periódico: corrige un error suyo (real o inventado). Explica qué se publicó, cómo ocurrió, qué dijo la persona y qué habría sido distinto si se hubiera revisado. Usa pasivas, estilo indirecto, una relativa con comas y un condicional tercero o mixto.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 135,
+     "label": {
+      "en": "At least 135 words",
+      "es": "Al menos 135 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 205,
+     "label": {
+      "en": "No more than 205 words",
+      "es": "No más de 205 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(was|were|been|being) \\w+(ed|en|nt|wn|lt|ld|de|id)\\b"
+     ],
+     "label": {
+      "en": "A passive verb",
+      "es": "Un verbo en pasiva"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      ", (who|which|whose)\\b"
+     ],
+     "label": {
+      "en": "A relative clause with a comma",
+      "es": "Una relativa con coma"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\bif\\b[^.]*\\b(had|hadn't|'d|weren't|were)\\b"
+     ],
+     "label": {
+      "en": "An unreal condition",
+      "es": "Una condición irreal"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(told|admitted|denied|claimed|explained|pointed out|insisted|asked|added)\\b"
+     ],
+     "label": {
+      "en": "A reporting verb",
+      "es": "Un verbo de estilo indirecto"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The reader understands who made the mistake.",
+      "es": "Se entiende quién cometió el error."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The tone is serious enough to apologise and light enough to enjoy.",
+      "es": "El tono es lo bastante serio para disculparse y lo bastante ligero para disfrutar."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "On Saturday's cookery page, readers were told to add \"two cups of salt\" to Mrs Yelland's lemon cake. The recipe should have said \"two cups of sugar\".\n\nThe mistake was made in this office and not by Mrs Yelland, who has baked the same cake every week since 1971. Her handwritten card was copied at the end of a long day, and it wasn't read again before the page was printed. If somebody had tasted the result, forty-six families would have had a pleasanter Sunday.\n\nMrs Yelland told us that her telephone had been ringing since breakfast. One caller, whose guests included his future mother-in-law, asked her whether she had something against marriage. Another claimed that he had eaten two slices out of politeness. She insisted on speaking to all of them herself.\n\nShe has also pointed out that the oven temperature was wrong. We apologise for this as well. A corrected version, which has been tested by the whole team, can be found on page nine. That said, there isn't any cake left."
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "The story with all the tools",
+   "repeat": [
+    {
+     "text": "If he'd come an hour later, we'd have lost everything.",
+     "es": "Si hubiera venido una hora más tarde, lo habríamos perdido todo."
+    },
+    {
+     "text": "The owner, who had refused at first, asked what was in the boxes.",
+     "es": "El dueño, que al principio se había negado, preguntó qué había en las cajas."
+    },
+    {
+     "text": "Mind you, on warm days you can still tell.",
+     "es": "Eso sí, en días de calor aún se nota."
+    }
+   ],
+   "challenge": {
+    "prompt": "Tell the story of something that was lost, broken or nearly destroyed, and how it was saved. Include what was done (passives), what people said (reporting verbs), a description with relative clauses, a \"what if\" and at least three discourse markers.",
+    "promptEs": "Cuenta la historia de algo perdido, roto o casi destruido, y cómo se salvó. Incluye qué se hizo (pasivas), qué dijo la gente (verbos de estilo indirecto), una descripción con relativas, un «¿y si…?» y al menos tres marcadores.",
+    "seconds": [
+     120,
+     170
+    ],
+    "think": "Run the story like a film: four scenes, no words. Then give each scene one sentence.",
+    "prepare": [
+     "the object",
+     "what was done",
+     "who said what",
+     "what if…",
+     "how it ended"
+    ],
+    "model": "My grandmother's recipe book was nearly thrown away last spring. It's a thing that you wouldn't look at twice: a blue notebook whose cover's been eaten by something, probably a goat. When her house was being emptied, everything was put into boxes, and the boxes were labelled \"keep\" and \"rubbish\" by my cousin, who can't read his own handwriting. On the Sunday, my aunt asked him where the blue book was. He insisted that it had been packed. She pointed out that the rubbish had been collected on Friday. Well, it turned out that the lorry hadn't come, because of the holiday. If it hadn't been a holiday, the whole of my childhood would be under a hill somewhere. So there we were, five adults, in the rain, opening forty black bags. It was found in the last one, of course. Mind you, that's always true: you stop looking. Anyway, it's been photographed now, every page, and I make her soup on Sundays. It isn't right yet. Page twelve just says \"until it's enough\". I asked my aunt what that meant, and she told me I'd know. On the whole, I think I'm getting closer.",
+    "followUps": [
+     "What would you save first in a fire?",
+     "Who was responsible, in your opinion?",
+     "Which sentence would you change if this were a formal report?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used at least four of the five tools without stopping.",
+      "es": "Usé al menos cuatro de las cinco herramientas sin pararme."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The grammar served the story, not the opposite.",
+      "es": "La gramática sirvió a la historia, no al revés."
+     }
+    },
+    {
+     "id": "c3",
+     "label": {
+      "en": "I answered one follow-up without preparing.",
+      "es": "Respondí a una pregunta sin preparación."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  }
+ ]
+}

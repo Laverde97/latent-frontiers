@@ -1,0 +1,609 @@
+{
+ "id": "w08-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Present Perfect: Have you ever…?",
+ "level": "A2",
+ "week": 8,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can ask and answer \"Have you ever…?\" about life experience.",
+   "es": "Puedo preguntar y responder «Have you ever…?» sobre experiencias de vida."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w08-ever",
+  "w08-been",
+  "w08-try",
+  "w08-climb",
+  "w08-abroad",
+  "w08-twice",
+  "w08-yet"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Have you ever…? opens the door. The past simple goes through it: \"Have you ever been to Peru?\" \"Yes, I went in 2019.\"",
+  "es": "Have you ever…? abre la puerta. El pasado simple la cruza: «Have you ever been to Peru?» «Yes, I went in 2019»."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Experiences",
+   "items": [
+    "w08-ever",
+    "w08-been",
+    "w08-try",
+    "w08-climb",
+    "w08-abroad",
+    "w08-twice",
+    "w08-yet"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"¿Alguna vez has comido insectos?\"",
+     "options": [
+      "Have you ever eaten insects?",
+      "Have you never eaten insects?",
+      "Did you have ever eat insects?"
+     ],
+     "answer": 0,
+     "vocab": "w08-ever"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I've never lived ___. I've always lived in my country.",
+     "accept": [
+      "abroad",
+      "overseas"
+     ],
+     "vocab": "w08-abroad"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Where's Marta?\" \"She's ___ to the supermarket. She'll be back at six.\"",
+     "options": [
+      "gone",
+      "been",
+      "went"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She is there now: gone.",
+      "es": "Está allí ahora: gone."
+     },
+     "vocab": "w08-been"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "\"Have you finished?\" — \"No, not ___.\"",
+     "accept": [
+      "yet"
+     ],
+     "vocab": "w08-yet"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "One time = once. Two times = …",
+     "options": [
+      "twice",
+      "second",
+      "two"
+     ],
+     "answer": 0,
+     "vocab": "w08-twice"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "Present perfect: have + participle",
+   "explanation": {
+    "en": "Use have / has + past participle for experiences in your life, when the exact time isn't important: I've ridden a horse. She has never flown. Regular participles end in -ed (tried, visited); irregular ones you learn: be–been, see–seen, eat–eaten, do–done, go–gone, meet–met. If you say when, change to the past simple: I saw it yesterday.",
+    "es": "Usa have / has + participio para experiencias de tu vida cuando no importa el momento exacto: I've ridden a horse. She has never flown. Los participios regulares terminan en -ed (tried, visited); los irregulares se aprenden: be–been, see–seen, eat–eaten, do–done, go–gone, meet–met. Si dices cuándo, cambia al pasado simple: I saw it yesterday."
+   },
+   "table": {
+    "head": [
+     "Experience (no time)",
+     "Story (time)"
+    ],
+    "rows": [
+     [
+      "I've been to Rome.",
+      "I went to Rome in 2020."
+     ],
+     [
+      "Have you ever met a star?",
+      "When did you meet her?"
+     ],
+     [
+      "She's never seen snow.",
+      "She saw snow last winter."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Have you ever slept in a tent? — Yes, I have.",
+     "es": "¿Has dormido alguna vez en una tienda? — Sí."
+    },
+    {
+     "en": "We've never tried Korean food.",
+     "es": "Nunca hemos probado comida coreana."
+    }
+   ],
+   "watchOut": {
+    "en": "Not \"I have been in Rome in 2020\" or \"I've seen him yesterday\". Finished time → past simple.",
+    "es": "No «I have been in Rome in 2020» ni «I've seen him yesterday». Tiempo terminado → pasado simple."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "___ you ever driven a truck?",
+     "accept": [
+      "Have"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "Did"
+       ],
+       "feedback": {
+        "en": "With ever + participle: Have you ever driven…?",
+        "es": "Con ever + participio: Have you ever driven…?"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Have + you + ever + participle.",
+      "es": "Have + you + ever + participio."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "I saw that film last week.",
+      "I've seen that film last week.",
+      "I have saw that film last week."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Last week is a finished time: past simple.",
+      "es": "Last week es tiempo terminado: pasado simple."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "My brother has never ___ (eat) sushi.",
+     "accept": [
+      "eaten"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "ate",
+        "eated"
+       ],
+       "feedback": {
+        "en": "After has, use the participle: eaten.",
+        "es": "Después de has, el participio: eaten."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "eat – ate – eaten.",
+      "es": "eat – ate – eaten."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "She ___ been to Japan three times.",
+     "accept": [
+      "has",
+      "'s"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "have"
+       ],
+       "feedback": {
+        "en": "She → has.",
+        "es": "She → has."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "she has been.",
+      "es": "she has been."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"Have you ever met a famous person?\" A good answer:",
+     "options": [
+      "Yes, I have. I met a singer in 2018.",
+      "Yes, I have met a singer in 2018.",
+      "Yes, I did. I have met a singer."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Short answer with have, then the story in the past simple.",
+      "es": "Respuesta corta con have; luego la historia en pasado simple."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "listening",
+   "title": "Have you ever eaten a scorpion?",
+   "lines": [
+    {
+     "speaker": "Grace",
+     "text": "So, Theo, have you ever eaten anything really strange?",
+     "es": "Bueno, Theo, ¿has comido alguna vez algo muy raro?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Theo",
+     "text": "Yes, I have. I ate a scorpion in Thailand.",
+     "es": "Sí. Me comí un escorpión en Tailandia.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Grace",
+     "text": "You didn't! What was it like?",
+     "es": "¡No me digas! ¿Y cómo estaba?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Theo",
+     "text": "Crunchy. Like an old potato chip.",
+     "es": "Crujiente. Como una papa frita vieja.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Grace",
+     "text": "And have you ever been in danger?",
+     "es": "¿Y has estado alguna vez en peligro?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Theo",
+     "text": "Only once. I got lost in a desert for six hours, with one apple.",
+     "es": "Solo una vez. Me perdí en un desierto seis horas, con una manzana.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Grace",
+     "text": "Goodness. Have you ever thought, \"I want to stop traveling\"?",
+     "es": "Madre mía. ¿Alguna vez has pensado: «Quiero dejar de viajar»?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Theo",
+     "text": "Never. But my mother has. Many times!",
+     "es": "Nunca. Pero mi madre sí. ¡Muchas veces!",
+     "lang": "en-US"
+    }
+   ],
+   "intro": {
+    "en": "Grace interviews Theo for a travel podcast. Listen: which answers are \"yes\"?",
+    "es": "Grace entrevista a Theo para un pódcast de viajes. Escucha: ¿a qué responde «sí»?"
+   },
+   "shadow": [
+    0,
+    4,
+    5
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What did the scorpion taste like?",
+     "options": [
+      "An old chip",
+      "Chicken",
+      "An apple"
+     ],
+     "answer": 0,
+     "quote": [
+      "Crunchy. Like an old potato chip."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What did Theo have in the desert?",
+     "options": [
+      "One piece of fruit",
+      "A lot of water",
+      "A phone"
+     ],
+     "answer": 0,
+     "quote": [
+      "Only once. I got lost in a desert for six hours, with one apple."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Who has thought that Theo should stop?",
+     "options": [
+      "His mother",
+      "Theo himself",
+      "Grace"
+     ],
+     "answer": 0,
+     "quote": [
+      "Goodness. Have you ever thought, \"I want to stop traveling\"?",
+      "Never. But my mother has. Many times!"
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "\"You didn't!\" here means…",
+     "options": [
+      "I can't believe it!",
+      "I know you're lying.",
+      "Please don't do it."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It shows surprise in a friendly way.",
+      "es": "Muestra sorpresa de forma amistosa."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "Have you ever been in danger?",
+     "accept": [
+      "Have you ever been in danger?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "pronunciation",
+   "title": "The small sound of have",
+   "focus": "I've BEEN · have you EVER → \"həv-jə-ˈɛvər\"",
+   "tip": {
+    "en": "Have is weak in questions and almost disappears in 've. If you don't say the 've, \"I've been\" becomes \"I been\". Touch your lip with your teeth for the v.",
+    "es": "Have es débil en las preguntas y casi desaparece en 've. Si no dices la 've, «I've been» se queda en «I been». Toca el labio con los dientes para la v."
+   },
+   "repeat": [
+    {
+     "text": "Have you ever been there?",
+     "es": "¿Has estado allí alguna vez?",
+     "ipa": "/həv jə ˈɛvər ˈbɪn ðɛr/"
+    },
+    {
+     "text": "I've never seen it.",
+     "es": "Nunca lo he visto.",
+     "ipa": "/aɪv ˈnɛvər ˈsiːn ɪt/"
+    },
+    {
+     "text": "Yes, I have.",
+     "es": "Sí.",
+     "ipa": "/ˈjɛs aɪ ˈhæv/"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "mcq",
+     "prompt": "In which sentence is \"have\" strong?",
+     "options": [
+      "Yes, I have.",
+      "Have you ever tried it?",
+      "They have been there."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "At the end of a short answer, have is strong.",
+      "es": "Al final de una respuesta corta, have es fuerte."
+     }
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "Listen. What do you hear?",
+     "options": [
+      "I've never seen it.",
+      "I never see it.",
+      "I've never been in it."
+     ],
+     "answer": 0,
+     "audio": "I've never seen it.",
+     "explanation": {
+      "en": "The 've is very short, but \"seen\" tells you it's there: have + participle.",
+      "es": "El 've es muy corto, pero «seen» te dice que está ahí: have + participio."
+     }
+    },
+    {
+     "id": "p3",
+     "type": "minimalPair",
+     "pair": [
+      "I lived",
+      "I've lived"
+     ],
+     "say": "I've lived"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Ten questions, one story",
+   "repeat": [
+    {
+     "text": "Have you ever been on a boat?",
+     "es": "¿Has ido alguna vez en barco?"
+    },
+    {
+     "text": "I've never broken a bone.",
+     "es": "Nunca me he roto un hueso."
+    },
+    {
+     "text": "I've been there twice.",
+     "es": "He estado allí dos veces."
+    }
+   ],
+   "challenge": {
+    "prompt": "Ask yourself five \"Have you ever…?\" questions and answer them quickly. Choose one \"yes\" and tell the story in the past simple: when, where, what happened.",
+    "promptEs": "Hazte cinco preguntas con «Have you ever…?» y respóndelas rápido. Elige un «sí» y cuenta la historia en pasado simple: cuándo, dónde y qué pasó.",
+    "seconds": [
+     45,
+     80
+    ],
+    "think": "Go back through your life: childhood, school, last year. Stop at one thing you've done only once.",
+    "prepare": [
+     "five questions",
+     "Yes, I have / No, I haven't",
+     "the story: when, where, what"
+    ],
+    "model": "Have you ever slept outside? Yes, I have. Have you ever flown in a helicopter? No, never. Have you ever won a prize? Yes, once! Have you ever lost your passport? No, thank goodness. Have you ever cooked for twenty people? Yes! That was in 2021, at my brother's wedding. The cook got sick in the morning, so my mother and I went to the market and bought forty chickens. We cooked for nine hours. The food was good, but I didn't dance: I slept on a chair in my best clothes!",
+    "followUps": [
+     "What have you never tried?",
+     "How many times have you been abroad?",
+     "Have you ever helped a stranger? What happened?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I asked with Have you ever + participle.",
+      "es": "Pregunté con Have you ever + participio."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I told the story in the past simple.",
+      "es": "Conté la historia en pasado simple."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Nunca he visto nieve.\" I've never ___ snow.",
+     "accept": [
+      "seen"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "saw"
+       ],
+       "feedback": {
+        "en": "After have, the participle: seen.",
+        "es": "Después de have, el participio: seen."
+       }
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"He estado en Perú dos veces.\" I've ___ to Peru twice.",
+     "accept": [
+      "been"
+     ],
+     "vocab": "w08-been"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Fui a Perú en 2019.\"",
+     "options": [
+      "I went to Peru in 2019.",
+      "I've been to Peru in 2019.",
+      "I have gone to Peru in 2019."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "With a date, use the past simple.",
+      "es": "Con una fecha, usa el pasado simple."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Have",
+      "you",
+      "ever",
+      "climbed",
+      "a",
+      "mountain?"
+     ],
+     "accept": [
+      "Have you ever climbed a mountain?"
+     ],
+     "vocab": "w08-climb"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "She hasn't called me yet.",
+     "accept": [
+      "She hasn't called me yet.",
+      "She has not called me yet"
+     ],
+     "vocab": "w08-yet"
+    }
+   ]
+  }
+ ]
+}

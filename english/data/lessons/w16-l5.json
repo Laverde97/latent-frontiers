@@ -1,0 +1,526 @@
+{
+ "id": "w16-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Advanced job interviews",
+ "level": "B2",
+ "week": 16,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can handle a demanding interview: structure my answers, talk about failure and discuss my own field.",
+   "es": "Puedo afrontar una entrevista exigente: estructurar respuestas, hablar de fracasos y tratar mi propio campo."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w16-track-record",
+  "w16-hands-on",
+  "w16-steep-learning-curve",
+  "w16-thrive",
+  "w16-shortcoming",
+  "w16-transferable-skills",
+  "w16-in-hindsight",
+  "w16-own-up-to",
+  "w16-set-someone-apart"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Good interviewers don't look for people without failures. They look for people who can describe one without blaming the furniture.",
+  "es": "Los buenos entrevistadores no buscan personas sin fracasos, sino personas capaces de contar uno sin culpar a los muebles."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Saying what you're worth",
+   "items": [
+    "w16-track-record",
+    "w16-hands-on",
+    "w16-steep-learning-curve",
+    "w16-thrive",
+    "w16-shortcoming",
+    "w16-transferable-skills",
+    "w16-in-hindsight",
+    "w16-own-up-to",
+    "w16-set-someone-apart"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"I'd never managed anyone, and in one week I had a team of nine.\" It was…",
+     "options": [
+      "a steep learning curve.",
+      "a strong track record.",
+      "a transferable skill."
+     ],
+     "answer": 0,
+     "vocab": "w16-steep-learning-curve"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "In ___, I would have checked the data first.",
+     "accept": [
+      "hindsight",
+      "retrospect"
+     ],
+     "vocab": "w16-in-hindsight"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"What sets you apart?\" is asking for…",
+     "options": [
+      "something few others have.",
+      "your physical description.",
+      "your worst quality."
+     ],
+     "answer": 0,
+     "vocab": "w16-set-someone-apart"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "She owned up ___ the mistake before anyone noticed.",
+     "accept": [
+      "to"
+     ],
+     "vocab": "w16-own-up-to"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "Which example shows a transferable skill?",
+     "options": [
+      "A waiter who can calm angry people",
+      "A pilot who knows one type of plane",
+      "A baker who has a secret recipe"
+     ],
+     "answer": 0,
+     "vocab": "w16-transferable-skills"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "The model that nobody used",
+   "lines": [
+    {
+     "speaker": "Interviewer",
+     "text": "Could you tell us about a project that didn't go well?",
+     "es": "¿Podría hablarnos de un proyecto que no salió bien?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Yewande",
+     "text": "Yes. Two years ago I built a model to predict which patients would miss their appointments. Technically, it was the best thing I'd ever done. And nobody used it.",
+     "es": "Sí. Hace dos años construí un modelo para predecir qué pacientes faltarían a su cita. Técnicamente era lo mejor que había hecho. Y nadie lo usó.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Why was that?",
+     "es": "¿Y eso por qué?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Yewande",
+     "text": "At the time I blamed the receptionists. In hindsight, it was my mistake. I hadn't asked them a single question.",
+     "es": "En su momento culpé a las recepcionistas. Visto con el tiempo, fue error mío. No les había hecho ni una pregunta.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Yewande",
+     "text": "So I spent a week sitting at the front desk. It turned out they already knew who wouldn't come. What they needed was time to ring them.",
+     "es": "Así que pasé una semana en recepción. Resultó que ya sabían quién no vendría. Lo que necesitaban era tiempo para llamar.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "So what did you do?",
+     "es": "¿Y qué hizo?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Yewande",
+     "text": "I threw away most of the model and built a list. A list! Ten names every morning, in order of urgency. Missed appointments went down by almost a fifth in four months.",
+     "es": "Tiré casi todo el modelo y construí una lista. ¡Una lista! Diez nombres cada mañana por orden de urgencia. Las citas perdidas bajaron casi una quinta parte en cuatro meses.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "How do you know it was the list?",
+     "es": "¿Cómo sabe que fue la lista?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Yewande",
+     "text": "That's a fair question. I can't be certain. Two clinics started later than the others, and the drop came later there as well, which makes me fairly confident. But I'd want a proper trial before I promised anything.",
+     "es": "Es una pregunta justa. No puedo estar segura. Dos clínicas empezaron más tarde y allí la bajada también llegó más tarde, lo que me da bastante confianza. Pero querría un ensayo en condiciones antes de prometer nada.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Yewande is interviewed for a post as a data analyst in a public health institute. Listen to how she answers a question about failure.",
+    "es": "Entrevistan a Yewande para un puesto de analista de datos en un instituto de salud pública. Atiende a cómo responde a la pregunta sobre un fracaso."
+   },
+   "shadow": [
+    1,
+    3,
+    8
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What was the real reason for the failure?",
+     "options": [
+      "She solved a problem the staff didn't have.",
+      "The model made too many mistakes.",
+      "The receptionists refused to use computers."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "They already knew who would be absent; they lacked time.",
+      "es": "Ya sabían quién faltaría; les faltaba tiempo."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What makes her answer convincing?",
+     "options": [
+      "She takes responsibility.",
+      "She proves the staff were wrong.",
+      "She describes the technology well."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"It was my mistake\", then a week at the desk, then a result.",
+      "es": "«It was my mistake», una semana en recepción y un resultado."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How does she support the idea that the list worked?",
+     "options": [
+      "Later start, later effect.",
+      "All the receptionists agreed.",
+      "A proper trial confirmed it."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The timing in the two late clinics matches.",
+      "es": "El momento coincide en las dos clínicas tardías."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What attitude does her last answer show?",
+     "options": [
+      "Honest confidence",
+      "Lack of preparation",
+      "Fear of the question"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Fairly confident\", but no promise without a trial.",
+      "es": "«Fairly confident», pero sin promesas sin ensayo."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "In hindsight, I should have asked them first.",
+     "accept": [
+      "In hindsight, I should have asked them first."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Regret and lessons: should have, could have, would have",
+   "explanation": {
+    "en": "Should have + participle says that the right action didn't happen: I should have asked earlier. Could have shows a possibility that wasn't used: I could have rung them. Would have is the imagined result: It would have saved us a month. The third conditional joins them: If I had asked, I would have saved a month. In speech, have becomes /əv/.",
+    "es": "Should have + participio dice que no se hizo lo correcto: I should have asked earlier. Could have muestra una posibilidad no aprovechada: I could have rung them. Would have es el resultado imaginado: It would have saved us a month. El tercer condicional los une: If I had asked, I would have saved a month. Al hablar, have suena /əv/."
+   },
+   "table": {
+    "head": [
+     "Meaning",
+     "Example"
+    ],
+    "rows": [
+     [
+      "mistake",
+      "I should have listened."
+     ],
+     [
+      "missed chance",
+      "We could have tested it earlier."
+     ],
+     [
+      "imagined result",
+      "It would have saved us a month."
+     ],
+     [
+      "both",
+      "If I'd listened, we'd have saved a month."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "You shouldn't have sent it without checking.",
+     "es": "No deberías haberlo enviado sin revisar."
+    },
+    {
+     "en": "If we had known, we'd have waited.",
+     "es": "Si lo hubiéramos sabido, habríamos esperado."
+    }
+   ],
+   "watchOut": {
+    "en": "\"If I would have known\" is heard in informal American English, but avoid it in an interview or in writing: If I had known.",
+    "es": "«If I would have known» se oye en inglés estadounidense informal, pero evítalo en entrevistas o por escrito: If I had known."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "I made that decision alone. I ___ have asked my team. (It was a mistake not to.)",
+     "accept": [
+      "should"
+     ],
+     "explanation": {
+      "en": "Should have = it was the right thing, and I didn't do it.",
+      "es": "Should have = era lo correcto y no lo hice."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "If I had read the report, I would ___ noticed the error.",
+     "accept": [
+      "have",
+      "'ve"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "of"
+       ],
+       "feedback": {
+        "en": "It sounds like \"of\", but it is have.",
+        "es": "Suena como «of», pero es have."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Would have + participle.",
+      "es": "Would have + participio."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Which sentence describes something that really happened?",
+     "options": [
+      "We tested it in May.",
+      "We should have tested it in May.",
+      "We could have tested it in May."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The others say that it didn't happen.",
+      "es": "Las otras dicen que no ocurrió."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "If we ___ (start) earlier, we'd have finished on time.",
+     "accept": [
+      "had started",
+      "'d started"
+     ],
+     "explanation": {
+      "en": "If + past perfect.",
+      "es": "If + past perfect."
+     },
+     "nearMiss": [
+      {
+       "answers": [
+        "would have started"
+       ],
+       "feedback": {
+        "en": "Would doesn't go next to if: if we had started.",
+        "es": "Would no va junto a if: if we had started."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Failure, without furniture",
+   "repeat": [
+    {
+     "text": "In hindsight, it was my mistake.",
+     "es": "Visto con el tiempo, fue error mío."
+    },
+    {
+     "text": "I should have asked them first.",
+     "es": "Debería haberles preguntado antes."
+    },
+    {
+     "text": "That's a fair question. I can't be certain.",
+     "es": "Es una pregunta justa. No puedo estar seguro."
+    }
+   ],
+   "challenge": {
+    "prompt": "Answer three interview questions in a row: Tell us about a project that didn't go well. What would you do differently? What sets you apart from other candidates? Use one figure, one regret with should have and one honest limit.",
+    "promptEs": "Responde a tres preguntas seguidas: háblenos de un proyecto que no salió bien; ¿qué haría distinto?; ¿qué le distingue? Usa una cifra, un arrepentimiento con should have y un límite sincero.",
+    "seconds": [
+     100,
+     150
+    ],
+    "think": "Which failure still makes you a little warm in the face? Use that one.",
+    "prepare": [
+     "situation",
+     "my mistake",
+     "what I changed",
+     "result",
+     "should have",
+     "what sets me apart"
+    ],
+    "model": "Three years ago I organised a survey about sleep for my master's. I wrote sixty questions, because I wanted to know everything. Four hundred people started it, and thirty-one finished. At the time I told everybody that people had no patience. In hindsight, I should have tried it on my mother first, because when she finally saw it, she gave up on question nine. So I cut it to eleven questions and sent it again, and this time roughly seventy per cent finished. What would I do differently? If I had asked what I really needed to know, I'd have saved two months. As for what sets me apart, I'm not the strongest programmer you'll meet today, and I'd be learning some of your tools from scratch. But I'm unusually good at noticing when a clever thing isn't being used. I've got a track record there, mostly with my own clever things.",
+    "followUps": [
+     "How do you react when a colleague's idea isn't working?",
+     "What would your harshest critic say about you?",
+     "Why should a public institute hire you rather than someone with more experience?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I owned the mistake without blaming others.",
+      "es": "Asumí el error sin culpar a otros."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The listener could check my result.",
+      "es": "Quien escucha podría comprobar mi resultado."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Debería haber preguntado.\" I should ___ asked.",
+     "accept": [
+      "have"
+     ],
+     "explanation": {
+      "en": "Should + have + participle.",
+      "es": "Should + have + participio."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"She thrives under pressure\" means that pressure…",
+     "options": [
+      "helps her to do well.",
+      "makes her ill.",
+      "is something she avoids."
+     ],
+     "answer": 0,
+     "vocab": "w16-thrive"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "If I'd known, I ___ have told you.",
+     "accept": [
+      "would",
+      "'d",
+      "could",
+      "might"
+     ],
+     "explanation": {
+      "en": "If + past perfect, would have + participle.",
+      "es": "If + past perfect, would have + participio."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "I've got a ___ record of finishing projects on time.",
+     "accept": [
+      "track"
+     ],
+     "vocab": "w16-track-record"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "In",
+      "hindsight",
+      "we",
+      "should",
+      "have",
+      "tested",
+      "it",
+      "earlier."
+     ],
+     "accept": [
+      "In hindsight we should have tested it earlier."
+     ],
+     "vocab": "w16-in-hindsight"
+    }
+   ]
+  }
+ ]
+}

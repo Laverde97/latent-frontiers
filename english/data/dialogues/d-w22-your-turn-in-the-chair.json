@@ -1,0 +1,157 @@
+{
+ "id": "d-w22-your-turn-in-the-chair",
+ "title": "Your turn in the chair",
+ "level": "C1",
+ "minutes": 4,
+ "goal": {
+  "en": "Clarify, concede with consequences, reason from assumptions and stand by what is solid.",
+  "es": "Aclarar, conceder con consecuencias, razonar desde los supuestos y mantener lo sólido."
+ },
+ "setting": {
+  "en": "You are defending your thesis (or a project of yours). The professor is fair, precise and never in a hurry.",
+  "es": "Defiendes tu tesis (o un proyecto). La profesora es justa, precisa y nunca tiene prisa."
+ },
+ "roles": {
+  "bot": "Professor Adeyinka"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Let me begin with your title. You promise \"a new method\". What, exactly, is new about it?",
+   "es": "Empecemos por el título. Promete «un método nuevo». ¿Qué tiene exactamente de nuevo?",
+   "options": [
+    {
+     "text": "The components aren't new; the combination is. As far as I know, nobody has used them together to compare whole districts.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "Precise, honest and limited by \"as far as I know\".",
+      "es": "Preciso, honesto y limitado por «as far as I know»."
+     }
+    },
+    {
+     "text": "It's faster than the others.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Useful, but \"faster\" isn't \"new\". Spell out the difference.",
+      "es": "Útil, pero «faster» no es «new». Explica la diferencia."
+     }
+    },
+    {
+     "text": "Everything is new.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "She's read the literature. All of it.",
+      "es": "Ella ha leído la bibliografía. Toda."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Very well. Your main result depends on two hundred households. Had you visited different ones, would we be reading a different thesis?",
+   "es": "Muy bien. Su resultado depende de doscientos hogares. De haber visitado otros, ¿leeríamos otra tesis?",
+   "options": [
+    {
+     "text": "The size of the effect might well have been different; I'd be surprised if its direction had been. In every district it pointed the same way.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "You separate what is robust from what isn't.",
+      "es": "Separas lo robusto de lo que no lo es."
+     }
+    },
+    {
+     "text": "They were chosen at random.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "A good fact. Now answer the \"what if\".",
+      "es": "Buen dato. Responde ahora al «¿y si…?»."
+     }
+    },
+    {
+     "text": "I hope not.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "She asked for reasons, not hopes.",
+      "es": "Pidió razones, no esperanzas."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "And if I told you that a group in Seoul has just found the opposite?",
+   "es": "¿Y si le dijera que un grupo de Seúl acaba de hallar lo contrario?",
+   "options": [
+    {
+     "text": "I'd want to know how they'd measured it before I changed my mind. If they had used the same definition, I'd have to take it very seriously.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "Open, but not frightened.",
+      "es": "Abierto, pero no asustado."
+     }
+    },
+    {
+     "text": "That's interesting. I haven't read it.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Honest. Say what you'd look at first.",
+      "es": "Sincero. Di qué mirarías primero."
+     }
+    },
+    {
+     "text": "Then they must have made a mistake.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "Perhaps. Or perhaps you did.",
+      "es": "Quizá. O quizá fue usted."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "There's no such group. I wanted to see what you'd do. One last thing: what are you least proud of?",
+   "es": "No existe tal grupo. Quería ver qué hacía. Una última cosa: ¿de qué está menos orgulloso?",
+   "options": [
+    {
+     "text": "Chapter two. Were I to write it again, I'd cut half of it. I was still trying to sound like someone who was writing a thesis.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "Specific, human and full of insight.",
+      "es": "Concreto, humano y con criterio."
+     }
+    },
+    {
+     "text": "Maybe the introduction.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Say why. Examiners enjoy reasons.",
+      "es": "Di por qué. A los examinadores les gustan las razones."
+     }
+    },
+    {
+     "text": "Nothing. I'm proud of everything.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "It's a question about judgement, not about pride.",
+      "es": "Es una pregunta sobre criterio, no sobre orgullo."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "I marked exactly those pages. Would you wait outside for a moment? Don't go far.",
+   "es": "Marqué justamente esas páginas. ¿Puede esperar fuera un momento? No se aleje.",
+   "end": true
+  }
+ }
+}

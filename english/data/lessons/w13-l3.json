@@ -1,0 +1,521 @@
+{
+ "id": "w13-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Phrasal verbs for daily life",
+ "level": "B1",
+ "week": 13,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can use everyday phrasal verbs and put the object in the right place.",
+   "es": "Puedo usar verbos frasales cotidianos y colocar bien el objeto."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w13-turn-down",
+  "w13-put-off",
+  "w13-give-up",
+  "w13-look-forward-to",
+  "w13-look-after",
+  "w13-run-into",
+  "w13-get-on-with",
+  "w13-pick-up",
+  "w13-end-up"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Learn each verb with its favourite object: turn down the music, put off a meeting. The object is half of the meaning.",
+  "es": "Aprende cada verbo con su objeto favorito: turn down the music, put off a meeting. El objeto es la mitad del significado."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "A day in phrasal verbs",
+   "items": [
+    "w13-turn-down",
+    "w13-put-off",
+    "w13-give-up",
+    "w13-look-forward-to",
+    "w13-look-after",
+    "w13-run-into",
+    "w13-get-on-with",
+    "w13-pick-up",
+    "w13-end-up"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"They offered me the job, but I ___ it ___. The pay was awful.\"",
+     "options": [
+      "turned / down",
+      "gave / up",
+      "put / off"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Turn down = say no to an offer.",
+      "es": "Turn down = rechazar una oferta."
+     },
+     "vocab": "w13-turn-down"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I'm looking forward to ___ (meet) your parents.",
+     "accept": [
+      "meeting"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "meet"
+       ],
+       "feedback": {
+        "en": "To is a preposition here: looking forward to meeting.",
+        "es": "Aquí to es preposición: looking forward to meeting."
+       }
+      }
+     ],
+     "vocab": "w13-look-forward-to"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Stop ___ it off! Do your homework now.\"",
+     "options": [
+      "putting",
+      "turning",
+      "giving"
+     ],
+     "answer": 0,
+     "vocab": "w13-put-off"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "We missed the last train, so we ended ___ sleeping at the station.",
+     "accept": [
+      "up"
+     ],
+     "vocab": "w13-end-up"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"She never studied Italian. She just ___ in Rome.\"",
+     "options": [
+      "picked it up",
+      "looked it after",
+      "ran into it"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Pick up a language = learn it by living with it.",
+      "es": "Pick up a language = aprenderlo sin estudiar."
+     },
+     "vocab": "w13-pick-up"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "Where does the object go?",
+   "explanation": {
+    "en": "Some phrasal verbs can be separated: turn the music down or turn down the music. If the object is a pronoun, it must go in the middle: turn it down, never \"turn down it\". Others can't be separated: look after him, run into her. Verbs with two particles never separate: look forward to it, get on with them.",
+    "es": "Algunos verbos frasales se separan: turn the music down o turn down the music. Si el objeto es pronombre, va en medio: turn it down, nunca «turn down it». Otros no se separan: look after him, run into her. Los de dos partículas nunca se separan: look forward to it, get on with them."
+   },
+   "table": {
+    "head": [
+     "Type",
+     "With a noun",
+     "With a pronoun"
+    ],
+    "rows": [
+     [
+      "separable",
+      "pick the kids up / pick up the kids",
+      "pick them up"
+     ],
+     [
+      "not separable",
+      "look after the kids",
+      "look after them"
+     ],
+     [
+      "three parts",
+      "look forward to the party",
+      "look forward to it"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "It's too loud. Could you turn it down?",
+     "es": "Está muy alto. ¿Puedes bajarlo?"
+    },
+    {
+     "en": "He's my best friend. I ran into him by chance.",
+     "es": "Es mi mejor amigo. Me lo encontré por casualidad."
+    }
+   ],
+   "watchOut": {
+    "en": "With a long object, don't separate: She turned down the job that her uncle had offered her.",
+    "es": "Con un objeto largo, no separes: She turned down the job that her uncle had offered her."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "\"Your coat's on the floor. ___, please.\"",
+     "options": [
+      "Pick it up",
+      "Pick up it",
+      "Pick up him"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Separable + pronoun: in the middle.",
+      "es": "Separable + pronombre: en medio."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"My cat's ill. I have to ___.\"",
+     "options": [
+      "look after it",
+      "look it after",
+      "look after"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Look after can't be separated.",
+      "es": "Look after no se separa."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "The meeting is on Monday, but we can put ___ off until Tuesday.",
+     "accept": [
+      "it"
+     ],
+     "explanation": {
+      "en": "Put it off: pronoun in the middle.",
+      "es": "Put it off: el pronombre en medio."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "The party's on Saturday. I'm looking forward ___ it.",
+     "accept": [
+      "to"
+     ],
+     "explanation": {
+      "en": "Three parts, together: look forward to it.",
+      "es": "Tres partes juntas: look forward to it."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "Choose the most natural sentence.",
+     "options": [
+      "He gave up the job that he'd had for thirty years.",
+      "He gave the job that he'd had for thirty years up.",
+      "He gave up it after thirty years."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Long object: keep the verb together.",
+      "es": "Objeto largo: mantén el verbo unido."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "listening",
+   "title": "Grandad moves in",
+   "lines": [
+    {
+     "speaker": "Hui",
+     "text": "So how's it going with your grandad?",
+     "es": "¿Y qué tal con tu abuelo?",
+     "lang": "en-AU"
+    },
+    {
+     "speaker": "Zara",
+     "text": "Better than I expected! I thought I'd be looking after him, but he ends up looking after me.",
+     "es": "¡Mejor de lo que esperaba! Pensaba que lo cuidaría yo, pero acaba cuidándome él.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Hui",
+     "text": "Really? And do you two get on?",
+     "es": "¿En serio? ¿Y se llevan bien?",
+     "lang": "en-AU"
+    },
+    {
+     "speaker": "Zara",
+     "text": "We do, except for the television. I turn it down, he turns it up. I've given up.",
+     "es": "Sí, menos por la tele. Yo la bajo, él la sube. Me he rendido.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Hui",
+     "text": "Ha! Does he go out much?",
+     "es": "¡Ja! ¿Sale mucho?",
+     "lang": "en-AU"
+    },
+    {
+     "speaker": "Zara",
+     "text": "More than I do. Last week I ran into him in a café. He was with somebody called Dolores, and he pretended not to see me.",
+     "es": "Más que yo. La semana pasada me lo encontré en un café. Estaba con una tal Dolores e hizo como que no me veía.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Hui",
+     "text": "No! Did you ask him about it?",
+     "es": "¡No! ¿Le preguntaste?",
+     "lang": "en-AU"
+    },
+    {
+     "speaker": "Zara",
+     "text": "I keep putting it off. But he's picked up some Spanish, and he's bought a new shirt.",
+     "es": "Lo voy aplazando. Pero ha aprendido algo de español y se ha comprado una camisa nueva.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Zara tells a friend about living with her grandfather. Listen for ten phrasal verbs.",
+    "es": "Zara le cuenta a una amiga cómo es vivir con su abuelo. Busca diez verbos frasales."
+   },
+   "shadow": [
+    1,
+    3,
+    5
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Who takes care of whom?",
+     "options": [
+      "Mostly, he takes care of her.",
+      "She takes care of him all day.",
+      "A nurse takes care of both."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"He ends up looking after me.\"",
+      "es": "«He ends up looking after me»."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What have they not agreed about?",
+     "options": [
+      "The volume of the television",
+      "The food he likes to cook",
+      "The colour of his new shirt"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She turns it down; he turns it up.",
+      "es": "Ella la baja; él la sube."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does Zara probably think about Dolores?",
+     "options": [
+      "She may be his girlfriend.",
+      "She is his Spanish teacher from school.",
+      "She is a danger to him."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The café, the Spanish and the new shirt are clues.",
+      "es": "El café, el español y la camisa son pistas."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "\"I keep putting it off\" refers to…",
+     "options": [
+      "asking her grandfather.",
+      "learning Spanish.",
+      "buying a television."
+     ],
+     "answer": 0,
+     "quote": [
+      "I keep putting it off. But he's picked up some Spanish, and he's bought a new shirt."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "I turn it down and he turns it up.",
+     "accept": [
+      "I turn it down and he turns it up."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Good at starting, bad at finishing",
+   "repeat": [
+    {
+     "text": "I keep putting it off.",
+     "es": "Lo voy dejando para después."
+    },
+    {
+     "text": "I ended up walking home.",
+     "es": "Acabé volviendo a pie."
+    },
+    {
+     "text": "I'm looking forward to seeing you.",
+     "es": "Tengo ganas de verte."
+    }
+   ],
+   "challenge": {
+    "prompt": "Talk about a habit or activity in your life: how you started, what you gave up, what you keep putting off and what you're looking forward to. Use at least five phrasal verbs.",
+    "promptEs": "Habla de un hábito o actividad: cómo empezaste, qué dejaste, qué sigues aplazando y qué te hace ilusión. Usa al menos cinco verbos frasales.",
+    "seconds": [
+     60,
+     90
+    ],
+    "think": "Go through your morning in English, using only phrasal verbs: wake up, get up, put on…",
+    "prepare": [
+     "take up",
+     "give up",
+     "put off",
+     "end up",
+     "look forward to"
+    ],
+    "model": "I took up running in January because my friend Ines ran into me outside a bakery for the third time that week. She offered to train with me, and I couldn't turn her down. I nearly gave up after two days. Everything hurt, even my hair. But we get on really well, and while we run we talk, so I ended up enjoying it. What I keep putting off is buying proper shoes. I'm still running in the ones I wear to paint the house. Anyway, there's a race in June, just five kilometres, and I'm really looking forward to it. Well, I'm looking forward to the breakfast afterwards.",
+    "followUps": [
+     "What did you give up as a child?",
+     "Who do you get along with best in your family?",
+     "What have you been putting off this month?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "Every pronoun was in the right place.",
+      "es": "Todos los pronombres estaban en su sitio."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The phrasal verbs belonged to the story.",
+      "es": "Los verbos frasales pertenecían a la historia."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Bájala, por favor.\" (the music) Turn ___ down, please.",
+     "accept": [
+      "it"
+     ],
+     "vocab": "w13-turn-down"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Acabamos comiendo en casa.\" We ended up ___ at home.",
+     "accept": [
+      "eating"
+     ],
+     "vocab": "w13-end-up"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Se lleva bien con todos.\"",
+     "options": [
+      "He gets on with everybody.",
+      "He gets on everybody.",
+      "He takes on with everybody."
+     ],
+     "answer": 0,
+     "vocab": "w13-get-on-with"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "\"Dejé el azúcar.\" I gave ___ sugar.",
+     "accept": [
+      "up"
+     ],
+     "vocab": "w13-give-up"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Who",
+      "is",
+      "going",
+      "to",
+      "look",
+      "after",
+      "the",
+      "children?"
+     ],
+     "accept": [
+      "Who is going to look after the children?"
+     ],
+     "vocab": "w13-look-after"
+    }
+   ]
+  }
+ ]
+}

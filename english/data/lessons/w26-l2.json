@@ -1,0 +1,549 @@
+{
+ "id": "w26-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Extended oral presentation",
+ "level": "C1",
+ "week": 26,
+ "minutes": 70,
+ "objectives": [
+  {
+   "en": "I can give an extended presentation without reading: a clear line, linked sections and a memorable close.",
+   "es": "Puedo hacer una presentación larga sin leer: una línea clara, partes enlazadas y un cierre memorable."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w26-throughline",
+  "w26-rehearse",
+  "w26-cue-card",
+  "w26-pace",
+  "w26-digress",
+  "w26-come-full-circle",
+  "w26-drive-home",
+  "w26-take-home-message",
+  "w26-stage-fright"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Rehearse the first minute and the last one ten times each. The middle can breathe on its own.",
+  "es": "Ensaya diez veces el primer minuto y otras diez el último. El centro puede respirar solo."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Holding a room",
+   "items": [
+    "w26-throughline",
+    "w26-rehearse",
+    "w26-cue-card",
+    "w26-pace",
+    "w26-digress",
+    "w26-come-full-circle",
+    "w26-drive-home",
+    "w26-take-home-message",
+    "w26-stage-fright"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "The talk begins with an empty chair and ends with the same chair, now with someone in it. It…",
+     "options": [
+      "comes full circle.",
+      "digresses.",
+      "loses its pace."
+     ],
+     "answer": 0,
+     "vocab": "w26-come-full-circle"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "That's another story, and I ___. Let me return to the timetable.",
+     "accept": [
+      "digress"
+     ],
+     "vocab": "w26-digress"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "One idea that connects all of the parts:",
+     "options": [
+      "the throughline",
+      "the cue card",
+      "the pace"
+     ],
+     "answer": 0,
+     "vocab": "w26-throughline"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "The story of the nine alarms really drove the point ___.",
+     "accept": [
+      "home"
+     ],
+     "vocab": "w26-drive-home"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "Your hands are cold and your mouth is dry before a talk. You've got…",
+     "options": [
+      "stage fright.",
+      "a take-home message.",
+      "a slow pace."
+     ],
+     "answer": 0,
+     "vocab": "w26-stage-fright"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Two minutes with the lights on",
+   "lines": [
+    {
+     "speaker": "Speaker",
+     "text": "I'd like you to look at your watch, and then I'd like you to stop looking at it. Whatever you do in the next few minutes, someone has decided whether it counts as waste.",
+     "es": "Quiero que miren el reloj y luego dejen de mirarlo. Hagan lo que hagan en los próximos minutos, alguien ha decidido si cuenta como desperdicio.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Speaker",
+     "text": "I drove a bus for eleven years. Between two shifts at our depot there were seven minutes. Nobody had planned them. You came in, someone else was going out, and there was a kettle.",
+     "es": "Conduje un autobús once años. Entre dos turnos en nuestra cochera había siete minutos. Nadie los había planeado. Tú entrabas, otro salía y había un hervidor.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Speaker",
+     "text": "That was the first thing I wanted to understand: what happened in those seven minutes? So I asked twenty-two drivers. They told me about football, naturally. But they also told me about a bridge that freezes before the others, a passenger who shouldn't be left alone, and a colleague who had stopped sleeping.",
+     "es": "Era lo primero que quería entender: ¿qué pasaba en esos siete minutos? Pregunté a veintidós conductores. Me hablaron de fútbol, claro. Pero también de un puente que se hiela antes que los demás, de un pasajero al que no hay que dejar solo y de un compañero que había dejado de dormir.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Speaker",
+     "text": "Which brings me to the second thing: where did they go? In 2021 a new program began to write our timetables. It's very good. It saved the company four per cent. And the way that it did so was by finding every minute in which nobody was driving.",
+     "es": "Lo que me lleva a lo segundo: ¿adónde fueron? En 2021 un programa nuevo empezó a hacer los horarios. Es muy bueno. Ahorró a la empresa un cuatro por ciento. Y lo hizo encontrando cada minuto en que nadie conducía.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Speaker",
+     "text": "Now, it'd be easy at this point to be angry with a machine. But the machine did exactly what it had been asked to. Somebody had given it a word, \"waste\", and hadn't told it what the word meant. That somebody could have been me.",
+     "es": "Aquí sería fácil enojarse con una máquina. Pero hizo exactamente lo que le pidieron. Alguien le había dado una palabra, «desperdicio», y no le había dicho qué significaba. Ese alguien podría haber sido yo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Speaker",
+     "text": "So what am I asking for? Not for the old timetables. I'm asking that before we tell a system what to remove, we spend one week finding out what it's for. In our depot, that would've cost less than the kettle.",
+     "es": "¿Qué pido entonces? No los horarios antiguos. Pido que antes de decirle a un sistema qué quitar, dediquemos una semana a averiguar para qué sirve. En nuestra cochera habría costado menos que el hervidor.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Speaker",
+     "text": "You can look at your watches again now. That took about two minutes. Imagine what you could say in seven.",
+     "es": "Ya pueden mirar el reloj. Han sido unos dos minutos. Imaginen lo que se puede decir en siete.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "A complete short presentation. Follow its throughline: write down one word for every section, and notice how the speaker moves from one to the next.",
+    "es": "Una presentación breve completa. Sigue el hilo conductor: anota una palabra por sección y fíjate en cómo pasa de una a otra."
+   },
+   "shadow": [
+    1,
+    4,
+    6
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What is the throughline of the talk?",
+     "options": [
+      "Time that looks wasted may have a hidden purpose.",
+      "Machines should not be used to write timetables.",
+      "Bus drivers need longer breaks to make tea."
+     ],
+     "answer": 0,
+     "quote": [
+      "That was the first thing I wanted to understand: what happened in those seven minutes? So I asked twenty-two drivers. They told me about football, naturally. But they also told me about a bridge that freezes before the others, a passenger who shouldn't be left alone, and a colleague who had stopped sleeping.",
+      "So what am I asking for? Not for the old timetables. I'm asking that before we tell a system what to remove, we spend one week finding out what it's for. In our depot, that would've cost less than the kettle."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How does the speaker move from the first section to the second?",
+     "options": [
+      "With a linking question",
+      "With a joke about football",
+      "With a new slide and title"
+     ],
+     "answer": 0,
+     "quote": [
+      "Which brings me to the second thing: where did they go? In 2021 a new program began to write our timetables. It's very good. It saved the company four per cent. And the way that it did so was by finding every minute in which nobody was driving."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why does the speaker say, \"That somebody could have been me\"?",
+     "options": [
+      "To share the responsibility and avoid an easy enemy",
+      "To confess that he designed the program himself",
+      "To apologise to the company for his study"
+     ],
+     "answer": 0,
+     "quote": [
+      "Now, it'd be easy at this point to be angry with a machine. But the machine did exactly what it had been asked to. Somebody had given it a word, \"waste\", and hadn't told it what the word meant. That somebody could have been me."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What exactly does the speaker ask for?",
+     "options": [
+      "A short study of what something does before it's removed",
+      "A return to the timetables that existed before 2021",
+      "A kettle in every depot of the company"
+     ],
+     "answer": 0,
+     "quote": [
+      "So what am I asking for? Not for the old timetables. I'm asking that before we tell a system what to remove, we spend one week finding out what it's for. In our depot, that would've cost less than the kettle."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "How does the ending come full circle?",
+     "options": [
+      "It returns to the watches and to the seven minutes.",
+      "It repeats the first sentence word for word.",
+      "It returns to the story of the frozen bridge."
+     ],
+     "answer": 0,
+     "quote": [
+      "You can look at your watches again now. That took about two minutes. Imagine what you could say in seven."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "But the machine did exactly what it had been asked to.",
+     "accept": [
+      "But the machine did exactly what it had been asked to."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Cohesion: this + noun, which brings me to, the former and the latter",
+   "explanation": {
+    "en": "In a long talk, listeners need handrails. This/these + summarising noun looks back and labels: They removed the break. This decision… (this what? decision, problem, silence). Which + verb comments on the whole sentence: Nobody asked, which is strange. Moving on: Which brings me to… / That leaves one question. The former… the latter for two items (more in writing). Such + noun: Such mistakes are common. Avoid a lonely \"this\": This shows… what shows it?",
+    "es": "En una charla larga, el público necesita pasamanos. This/these + sustantivo resumen mira atrás y etiqueta: They removed the break. This decision… (this ¿qué?). Which + verbo comenta toda la frase: Nobody asked, which is strange. Avanzar: Which brings me to… / That leaves one question. The former… the latter para dos elementos (más en escrito). Such + sustantivo: Such mistakes are common. Evita un «this» solo: This shows… ¿qué lo muestra?"
+   },
+   "table": {
+    "head": [
+     "Handrail",
+     "Example"
+    ],
+    "rows": [
+     [
+      "label",
+      "This silence cost them more than the break."
+     ],
+     [
+      "comment",
+      "He'd never asked, which surprised me."
+     ],
+     [
+      "transition",
+      "Which brings me to my second point."
+     ],
+     [
+      "two items",
+      "We need speed and care; the latter is rarer."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "They cut the breaks and lost the conversations. Such losses are hard to measure.",
+     "es": "Recortaron las pausas y perdieron las conversaciones. Tales pérdidas son difíciles de medir."
+    },
+    {
+     "en": "That leaves one question: who decides?",
+     "es": "Queda una pregunta: ¿quién decide?"
+    }
+   ],
+   "watchOut": {
+    "en": "\"What\" can't comment on a previous sentence: \"Nobody asked, what is strange\" ✗. Use which.",
+    "es": "«What» no puede comentar la frase anterior: «Nobody asked, what is strange» ✗. Usa which."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "He didn't apologise, ___ made things worse.",
+     "accept": [
+      "which"
+     ],
+     "explanation": {
+      "en": "Which comments on the whole clause.",
+      "es": "Which comenta toda la oración."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"They removed the break without asking anyone. ___ cost them the drivers' trust.\"",
+     "options": [
+      "This decision",
+      "Such decision",
+      "What"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "This + noun labels the idea before it; such needs a: such a decision.",
+      "es": "This + sustantivo etiqueta la idea anterior; such necesita a: such a decision."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "\"We need speed and care.\" The ___ is harder to measure. (= care)",
+     "accept": [
+      "latter"
+     ],
+     "explanation": {
+      "en": "The latter = the second of two.",
+      "es": "The latter = el segundo de dos."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "You finish one section and start the next.",
+     "options": [
+      "Which brings me to my next question.",
+      "What brings me to my next question.",
+      "That it brings me to the next question."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Which refers back to everything before.",
+      "es": "Which remite a todo lo anterior."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "pronunciation",
+   "title": "Speaking in paragraphs",
+   "focus": "Pitch reset, pace and silence across a long turn",
+   "tip": {
+    "en": "A paragraph has a melody. Begin a new section HIGH and a little louder; finish it LOW and slower; then wait for two full seconds. Within a section, group words into phrases of five to eight syllables with one strong stress. Slow down for names and numbers. The last sentence of the talk should be the slowest of all, and then don't fill the silence with \"So… yeah\".",
+    "es": "Un párrafo tiene melodía. Empieza cada sección ALTO y algo más fuerte; termínala BAJO y más lento; luego espera dos segundos enteros. Dentro, agrupa palabras en frases de cinco a ocho sílabas con un acento fuerte. Baja el ritmo en nombres y cifras. La última frase debe ser la más lenta, y luego no llenes el silencio con «So… yeah»."
+   },
+   "repeat": [
+    {
+     "text": "Which brings me to the second thing.",
+     "es": "Lo que me lleva a lo segundo.",
+     "ipa": "ˈwɪtʃ ˈbrɪŋz mi tə ðə ˈsekənd θɪŋ"
+    },
+    {
+     "text": "It did exactly what it had been asked to.",
+     "es": "Hizo exactamente lo que le habían pedido.",
+     "ipa": "ɪt ˈdɪd ɪɡˈzæktli wɒt ɪt əd bɪn ˈɑːskt tə"
+    },
+    {
+     "text": "You can look at your watches again now.",
+     "es": "Ya pueden mirar el reloj otra vez.",
+     "ipa": "ju kən ˈlʊk ət jə ˈwɒtʃɪz əˈɡen ˈnaʊ"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "dictation",
+     "audio": "Which brings me to the second thing.",
+     "accept": [
+      "Which brings me to the second thing."
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "You start a new section. Your voice should usually…",
+     "options": [
+      "begin higher than the last sentence.",
+      "begin lower than the last sentence.",
+      "stay completely flat."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A pitch reset tells listeners that something new begins.",
+      "es": "Una subida de tono avisa de que empieza algo nuevo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Rehearsal",
+   "repeat": [
+    {
+     "text": "That leaves one question: who decides?",
+     "es": "Queda una pregunta: ¿quién decide?"
+    },
+    {
+     "text": "So what am I asking for?",
+     "es": "¿Qué pido entonces?"
+    },
+    {
+     "text": "But I digress. Back to the kettle.",
+     "es": "Pero me desvío. Volvamos al hervidor."
+    }
+   ],
+   "challenge": {
+    "prompt": "Give the first complete rehearsal of your final presentation in about three minutes. Use only six words as notes. Open without greeting or outline, link the sections with questions, include one image that returns at the end and stop with silence. Record it twice; the second time, change only one thing.",
+    "promptEs": "Haz el primer ensayo completo de tu presentación final en unos tres minutos. Usa solo seis palabras como notas. Abre sin saludo ni índice, enlaza las partes con preguntas, incluye una imagen que vuelva al final y termina en silencio. Grábalo dos veces; la segunda, cambia una sola cosa.",
+    "seconds": [
+     150,
+     220
+    ],
+    "think": "What's the last sentence? Now work backwards from there.",
+    "prepare": [
+     "six words only",
+     "opening image",
+     "section 1 → question → section 2",
+     "what I ask for",
+     "the image returns"
+    ],
+    "model": "The lady in green cried at number twelve, and so did I. I found that sentence in a visitors' book from 1994. The lady in green was a museum guide, number twelve's a painting of a boat, and I've no idea who \"I\" was. So what happens to that sentence when the lady is replaced by a machine? I spent three mornings finding out. In the museum I chose, you can take a tour with a person or with a voice in your ear, and I sat on a bench and wrote down every question. With the guide, forty-one questions in three mornings. With the voice, there's a button that says \"Ask me\", and it was used six times, twice by the same boy, who wanted to know if it could swear. Now, you might say that people simply learn more from the voice and so they don't need to ask. That's a fair objection, and it brings me to what they asked. With the guide, about half of the questions weren't about the painting. \"Was he happy?\" \"Would you have it in your house?\" \"Do you ever get tired of it?\" They aren't requests for information. Nobody's confused. They're trying to find out how to stand in front of something. I'm not asking for the machines to be taken away. My mother's deaf in one ear, and she loves hers. I'm asking museums to keep one person in the room, and to let that person say \"I don't know\". I went back last week, by the way, to look at number twelve. It's a boat. That's all it is. I stood there for quite some time. And then I looked round for somebody in green.",
+    "followUps": [
+     "Which one thing did you change the second time?",
+     "Where did you digress, and was it worth it?",
+     "What does your last silence say?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I spoke from six words, not from a text.",
+      "es": "Hablé con seis palabras, no con un texto."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The image at the beginning returned at the end.",
+      "es": "La imagen del inicio volvió al final."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "Nobody had asked them, ___ is strange.",
+     "accept": [
+      "which"
+     ],
+     "explanation": {
+      "en": "Which comments on the whole clause.",
+      "es": "Which comenta toda la frase."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "The main idea that listeners should remember:",
+     "options": [
+      "the take-home message",
+      "the opening question",
+      "the final cue card"
+     ],
+     "answer": 0,
+     "vocab": "w26-take-home-message"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "The talk comes ___ circle.",
+     "accept": [
+      "full"
+     ],
+     "vocab": "w26-come-full-circle"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"Pero me estoy desviando.\"",
+     "options": [
+      "But I digress.",
+      "But I rehearse.",
+      "But I come round."
+     ],
+     "answer": 0,
+     "vocab": "w26-digress"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "That",
+      "leaves",
+      "one",
+      "question",
+      "who",
+      "decides?"
+     ],
+     "accept": [
+      "That leaves one question who decides?",
+      "That leaves one question: who decides?"
+     ]
+    }
+   ]
+  }
+ ]
+}

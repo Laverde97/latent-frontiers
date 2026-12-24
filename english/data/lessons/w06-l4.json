@@ -1,0 +1,519 @@
+{
+ "id": "w06-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Making arrangements",
+ "level": "A2",
+ "week": 6,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can agree on a time and place and change an arrangement.",
+   "es": "Puedo acordar una hora y un lugar, y cambiar una cita."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w06-meet",
+  "w06-free",
+  "w06-appointment",
+  "w06-cancel",
+  "w06-on-time",
+  "w06-instead",
+  "w06-calendar"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "\"I'm meeting Ana at six\" = it's in my calendar. The present continuous + a future time shows a fixed arrangement.",
+  "es": "«I'm meeting Ana at six» = está en mi agenda. El presente continuo + una hora futura expresa algo ya acordado."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Fixing a time",
+   "items": [
+    "w06-meet",
+    "w06-free",
+    "w06-appointment",
+    "w06-cancel",
+    "w06-on-time",
+    "w06-instead",
+    "w06-calendar"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "You have a problem with a tooth. You call the dentist and make…",
+     "options": [
+      "an appointment",
+      "a date",
+      "a calendar"
+     ],
+     "answer": 0,
+     "vocab": "w06-appointment"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "Six o'clock is difficult. Can we meet at seven ___?",
+     "accept": [
+      "instead"
+     ],
+     "vocab": "w06-instead"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "The movie starts at 8:00, and you arrive at 8:00. You are…",
+     "options": [
+      "on time",
+      "late",
+      "free"
+     ],
+     "answer": 0,
+     "vocab": "w06-on-time"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "\"I can't come tomorrow. I'm sick.\" You have to ___ the meeting.",
+     "options": [
+      "cancel",
+      "meet",
+      "free"
+     ],
+     "answer": 0,
+     "vocab": "w06-cancel"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "Are you ___ on Tuesday, or do you have plans?",
+     "accept": [
+      "free"
+     ],
+     "vocab": "w06-free"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Changing the plan",
+   "lines": [
+    {
+     "speaker": "Paul",
+     "text": "Hi, Emma. I'm really sorry, but I can't make it tonight. I'm working late.",
+     "es": "Hola, Emma. Lo siento mucho, pero esta noche no puedo. Trabajo hasta tarde.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Emma",
+     "text": "Oh, that's a shame! Don't worry. Are you free tomorrow instead?",
+     "es": "¡Vaya, qué pena! No te preocupes. ¿Estás libre mañana?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Paul",
+     "text": "Let me check… No, I'm taking my son to the doctor. What about Friday?",
+     "es": "Déjame ver… No, llevo a mi hijo al médico. ¿Y el viernes?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Emma",
+     "text": "I'm playing tennis at five, but I'm free after that. Half seven?",
+     "es": "Juego al tenis a las cinco, pero después estoy libre. ¿Siete y media?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Paul",
+     "text": "Half seven? Is that six thirty or seven thirty?",
+     "es": "¿Half seven? ¿Eso son las seis y media o las siete y media?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Emma",
+     "text": "Seven thirty! Sorry. Same place?",
+     "es": "¡Las siete y media! Perdona. ¿En el mismo sitio?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Paul",
+     "text": "The Italian place is closed on Fridays. Let's try the Thai one next door.",
+     "es": "El italiano cierra los viernes. Probemos el tailandés de al lado.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Emma",
+     "text": "Brilliant. Friday, half past seven, Thai. See you there!",
+     "es": "Estupendo. Viernes, siete y media, tailandés. ¡Nos vemos allí!",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Paul (American) and Emma (British) try to change a dinner. Write down the final day, time and place.",
+    "es": "Paul (estadounidense) y Emma (británica) intentan cambiar una cena. Anota el día, la hora y el lugar finales."
+   },
+   "shadow": [
+    0,
+    3,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "When are they going to meet?",
+     "options": [
+      "Friday at 7:30",
+      "Friday at 6:30",
+      "Tomorrow at 7:30"
+     ],
+     "answer": 0,
+     "quote": [
+      "I'm playing tennis at five, but I'm free after that. Half seven?",
+      "Brilliant. Friday, half past seven, Thai. See you there!"
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Why can't Paul meet tomorrow?",
+     "options": [
+      "His son has a doctor's visit.",
+      "He's working late in the office.",
+      "He's playing tennis at five."
+     ],
+     "answer": 0,
+     "quote": [
+      "Let me check… No, I'm taking my son to the doctor. What about Friday?"
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "In British English, \"half seven\" is…",
+     "options": [
+      "7:30",
+      "6:30",
+      "3:30"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Half seven = half past seven. In some other languages it means 6:30, so check!",
+      "es": "Half seven = half past seven. En otros idiomas puede ser 6:30: ¡compruébalo!"
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "\"I can't make it\" means…",
+     "options": [
+      "I can't come.",
+      "I can't cook it.",
+      "I can't repair it."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Make it\" to a plan = come.",
+      "es": "«Make it» con un plan = poder ir."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "Are you free tomorrow instead?",
+     "accept": [
+      "Are you free tomorrow instead?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "I'm meeting her at six",
+   "explanation": {
+    "en": "For something fixed in your calendar, use the present continuous with a future time: I'm seeing the doctor on Monday. We're having dinner at eight. Use going to for an intention without a fixed time. For timetables of trains, films and classes, use the present simple: The train leaves at 9:10.",
+    "es": "Para algo ya fijado en tu agenda, usa el presente continuo con una expresión de futuro: I'm seeing the doctor on Monday. We're having dinner at eight. Usa going to para una intención sin hora fija. Para horarios de trenes, películas y clases, usa el presente simple: The train leaves at 9:10."
+   },
+   "table": {
+    "head": [
+     "Meaning",
+     "Example"
+    ],
+    "rows": [
+     [
+      "arrangement with someone",
+      "I'm meeting Leo at five."
+     ],
+     [
+      "intention",
+      "I'm going to call Leo."
+     ],
+     [
+      "timetable",
+      "The class starts at five."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "What are you doing on Sunday? — I'm visiting my aunt.",
+     "es": "¿Qué haces el domingo? — Visito a mi tía."
+    },
+    {
+     "en": "What time does the film start?",
+     "es": "¿A qué hora empieza la película?"
+    }
+   ],
+   "watchOut": {
+    "en": "Spanish uses the simple present: \"Mañana ceno con Ana\". English: \"I'm having dinner with Ana tomorrow\", not \"I have dinner\".",
+    "es": "El español usa el presente: «Mañana ceno con Ana». En inglés: «I'm having dinner with Ana tomorrow», no «I have dinner»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "What ___ you doing on Saturday night?",
+     "accept": [
+      "are"
+     ],
+     "explanation": {
+      "en": "are + you + doing + future time.",
+      "es": "are + you + doing + expresión de futuro."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"Mañana voy al dentista a las diez\" (it's in your calendar).",
+     "options": [
+      "I'm seeing the dentist at ten tomorrow.",
+      "I see the dentist at ten tomorrow.",
+      "I'll seeing the dentist at ten tomorrow."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A fixed appointment: present continuous.",
+      "es": "Cita fijada: presente continuo."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "The bus leaves at 6:15 tomorrow.",
+      "The bus is leave at 6:15 tomorrow.",
+      "The bus leaving at 6:15 tomorrow."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Timetable: present simple.",
+      "es": "Horario: presente simple."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "We ___ (have) lunch with Sam on Friday. It's in the calendar.",
+     "accept": [
+      "'re having",
+      "are having",
+      "are going to have",
+      "'re going to have",
+      "will be having",
+      "'ll be having"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "have"
+       ],
+       "feedback": {
+        "en": "An arrangement: we're having lunch.",
+        "es": "Algo acordado: we're having lunch."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "are + having.",
+      "es": "are + having."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I'm",
+      "meeting",
+      "my",
+      "sister",
+      "at",
+      "the",
+      "station",
+      "at",
+      "six."
+     ],
+     "accept": [
+      "I'm meeting my sister at the station at six.",
+      "I'm meeting my sister at six at the station.",
+      "At six I'm meeting my sister at the station."
+     ],
+     "explanation": {
+      "en": "I'm meeting + person + place + time.",
+      "es": "I'm meeting + persona + lugar + hora."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Two busy calendars",
+   "repeat": [
+    {
+     "text": "Let me check my calendar.",
+     "es": "Déjame mirar mi agenda."
+    },
+    {
+     "text": "I'm sorry, I can't make it on Tuesday.",
+     "es": "Lo siento, el martes no puedo."
+    },
+    {
+     "text": "How about Thursday instead?",
+     "es": "¿Qué tal el jueves?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Call a friend to change a plan. Say sorry and why, offer two other times, say no to one because of an arrangement, and finish by repeating the day, the time and the place.",
+    "promptEs": "Llama a un amigo para cambiar un plan. Discúlpate y explica por qué, ofrece otros dos momentos, rechaza uno porque tienes algo acordado y termina repitiendo día, hora y lugar.",
+    "seconds": [
+     45,
+     75
+    ],
+    "think": "Read your real calendar aloud in your head: On Monday I'm… On Tuesday I'm…",
+    "prepare": [
+     "I'm sorry, but…",
+     "I'm working…",
+     "Are you free…?",
+     "How about…instead?",
+     "So, …"
+    ],
+    "model": "Hi, Nico. I'm really sorry, but I can't make it tomorrow. My mother is arriving from Chile! Are you free on Wednesday? — Let me check. No, on Wednesday I'm seeing the dentist. How about Thursday at six? — On Thursday I'm having dinner with my mother's friends. What about Saturday morning instead? — Saturday is perfect. Where? — At the market, next to the flower shop. — Great. So, Saturday, ten o'clock, at the market. — And I'll bring my mother! — Excellent!",
+    "followUps": [
+     "What are you doing tomorrow evening?",
+     "When is your next appointment?",
+     "Are you usually on time?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used I'm + -ing for arrangements.",
+      "es": "Usé I'm + -ing para lo acordado."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I repeated the final day, time and place.",
+      "es": "Repetí el día, la hora y el lugar finales."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"No puedo ir.\" (to a plan) I can't ___ it.",
+     "accept": [
+      "make"
+     ],
+     "explanation": {
+      "en": "I can't make it = I can't come.",
+      "es": "I can't make it = no puedo ir."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"¿Estás libre el lunes?\" Are you ___ on Monday?",
+     "accept": [
+      "free"
+     ],
+     "vocab": "w06-free"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Cita con el médico\" =",
+     "options": [
+      "a doctor's appointment",
+      "a date with the doctor",
+      "a doctor's quotation"
+     ],
+     "answer": 0,
+     "vocab": "w06-appointment"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"Half eight\" in Britain is…",
+     "options": [
+      "8:30",
+      "7:30",
+      "4:00"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Half eight = half past eight.",
+      "es": "Half eight = las ocho y media."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "How about Saturday instead?",
+     "accept": [
+      "How about Saturday instead?"
+     ],
+     "vocab": "w06-instead"
+    }
+   ]
+  }
+ ]
+}

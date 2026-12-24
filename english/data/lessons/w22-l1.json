@@ -1,0 +1,502 @@
+{
+ "id": "w22-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Following lectures",
+ "level": "C1",
+ "week": 22,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can follow a lecture by recognising its structure and take notes I can use a month later.",
+   "es": "Puedo seguir una clase magistral reconociendo su estructura y tomar apuntes que me sirvan un mes después."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w22-by-way-of-illustration",
+  "w22-underlie",
+  "w22-caveat",
+  "w22-tentative",
+  "w22-aside",
+  "w22-the-crux-of",
+  "w22-recap",
+  "w22-account-for",
+  "w22-conversely"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Tomorrow, without looking at your notes, write the lecture's argument in five lines. Then compare. The gaps are what you need to study.",
+  "es": "Mañana, sin mirar los apuntes, escribe el argumento de la clase en cinco líneas. Luego compara. Los huecos son lo que debes estudiar."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Signals in a lecture",
+   "items": [
+    "w22-by-way-of-illustration",
+    "w22-underlie",
+    "w22-caveat",
+    "w22-tentative",
+    "w22-aside",
+    "w22-the-crux-of",
+    "w22-recap",
+    "w22-account-for",
+    "w22-conversely"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"If you remember only one thing from today, make it this.\" The lecturer is introducing…",
+     "options": [
+      "the crux.",
+      "an aside.",
+      "a caveat."
+     ],
+     "answer": 0,
+     "vocab": "w22-the-crux-of"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "\"This only applies to adults, and that's an important ___.\"",
+     "accept": [
+      "caveat"
+     ],
+     "vocab": "w22-caveat"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Incidentally, he kept his notes in the fridge.\" In your notes you should…",
+     "options": [
+      "leave it out: it's an aside.",
+      "copy it in full, in capitals.",
+      "mark it as the conclusion."
+     ],
+     "answer": 0,
+     "vocab": "w22-aside"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "A tentative conclusion is one that…",
+     "options": [
+      "may still change later.",
+      "attracts many readers.",
+      "has finally been proved."
+     ],
+     "answer": 0,
+     "vocab": "w22-tentative"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "What assumption ___ this argument? (= is at its base)",
+     "accept": [
+      "underlies",
+      "underpins"
+     ],
+     "vocab": "w22-underlie"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Why maps lie, and why we need them to",
+   "lines": [
+    {
+     "speaker": "Lecturer",
+     "text": "Good morning. I'd like to begin with something that sounds like an insult. Every map you've ever used has lied to you.",
+     "es": "Buenos días. Quiero empezar con algo que suena a insulto. Todos los mapas que han usado les han mentido.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lecturer",
+     "text": "Now, I don't mean mistakes. A mistake can be corrected. I mean that a map has to leave things out, because a map that showed everything would be the size of the country, and rather hard to fold.",
+     "es": "No me refiero a errores. Un error se corrige. Me refiero a que un mapa tiene que omitir cosas, porque uno que lo mostrara todo tendría el tamaño del país y sería difícil de plegar.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lecturer",
+     "text": "So the question for today isn't whether a map leaves things out. It's who decides what. And that, really, is the crux of this whole course.",
+     "es": "Así que la pregunta de hoy no es si un mapa omite cosas. Es quién decide cuáles. Y ese es, en realidad, el quid de todo el curso.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lecturer",
+     "text": "By way of illustration, take the map of the London Underground. The distances are wrong. The river's the wrong shape. And it's one of the most useful maps ever drawn, precisely because its designer asked what a passenger needs, and threw away the rest.",
+     "es": "A modo de ejemplo, el mapa del metro de Londres. Las distancias están mal. El río tiene mal la forma. Y es uno de los mapas más útiles jamás dibujados, precisamente porque su diseñador preguntó qué necesita un pasajero y descartó lo demás.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lecturer",
+     "text": "He was, incidentally, an electrical draughtsman, which may explain why it looks like a circuit. But that's by the by.",
+     "es": "Por cierto, era delineante de electricidad, lo que quizá explique que parezca un circuito. Pero eso es un inciso.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lecturer",
+     "text": "One caveat before we go any further. I've just said \"useful\", and you should immediately ask: useful to whom? A map that's perfect for a passenger may be dangerous for an engineer.",
+     "es": "Una salvedad antes de seguir. Acabo de decir «útil» y deberíais preguntar enseguida: ¿útil para quién? Un mapa perfecto para un pasajero puede ser peligroso para un ingeniero.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lecturer",
+     "text": "So, to recap: every model omits; the omission is a choice; and the choice serves somebody. Next, we'll turn to statistical models, where, as you'll see, exactly the same three things are true, and are considerably better hidden.",
+     "es": "Recapitulando: todo modelo omite; la omisión es una elección; y la elección sirve a alguien. A continuación pasaremos a los modelos estadísticos, donde verán que las mismas tres cosas son ciertas y están bastante mejor escondidas.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "The opening of a university lecture. Don't write sentences. Draw the structure: question, claim, example, caveat, what comes next.",
+    "es": "El inicio de una clase universitaria. No escribas frases. Dibuja la estructura: pregunta, tesis, ejemplo, salvedad y lo que sigue."
+   },
+   "shadow": [
+    2,
+    5,
+    6
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What is the lecturer's central claim?",
+     "options": [
+      "Every model leaves things out, and somebody chooses what.",
+      "Most maps contain errors that should be corrected.",
+      "The Underground map is the best in the world."
+     ],
+     "answer": 0,
+     "quote": [
+      "So, to recap: every model omits; the omission is a choice; and the choice serves somebody. Next, we'll turn to statistical models, where, as you'll see, exactly the same three things are true, and are considerably better hidden."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Which part would you leave out of your notes?",
+     "options": [
+      "The designer's profession",
+      "The question \"useful to whom?\"",
+      "The three points of the recap"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"But that's by the by\" marks an aside.",
+      "es": "«But that's by the by» marca un inciso."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What is the function of the Underground example?",
+     "options": [
+      "To show that leaving things out can be useful",
+      "To prove that passengers are badly informed",
+      "To criticise the work of its designer"
+     ],
+     "answer": 0,
+     "quote": [
+      "By way of illustration, take the map of the London Underground. The distances are wrong. The river's the wrong shape. And it's one of the most useful maps ever drawn, precisely because its designer asked what a passenger needs, and threw away the rest."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What does \"considerably better hidden\" suggest about statistical models?",
+     "options": [
+      "Their choices are harder to notice.",
+      "They are more accurate than maps.",
+      "They are kept secret by governments."
+     ],
+     "answer": 0,
+     "quote": [
+      "So, to recap: every model omits; the omission is a choice; and the choice serves somebody. Next, we'll turn to statistical models, where, as you'll see, exactly the same three things are true, and are considerably better hidden."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "What will the lecturer talk about next?",
+     "options": [
+      "Choices in statistical models",
+      "The history of the Underground",
+      "How to draw a map without lies"
+     ],
+     "answer": 0,
+     "quote": [
+      "So, to recap: every model omits; the omission is a choice; and the choice serves somebody. Next, we'll turn to statistical models, where, as you'll see, exactly the same three things are true, and are considerably better hidden."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "Every map you've ever used has lied to you.",
+     "accept": [
+      "Every map you've ever used has lied to you."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Noun phrases: how academic English packs ideas",
+   "explanation": {
+    "en": "Academic English turns verbs and clauses into nouns: They decided to omit it > The decision to omit it. This lets a sentence build on the last one: Prices rose sharply. This rise led to… The head noun carries the verb: The choice of variables affects the result (choice… affects). In lectures speakers unpack; in writing they pack. Too much packing suffocates the reader: \"the implementation of the evaluation of the reduction\".",
+    "es": "El inglés académico convierte verbos y oraciones en sustantivos: They decided to omit it > The decision to omit it. Así una frase se apoya en la anterior: Prices rose sharply. This rise led to… El núcleo manda sobre el verbo: The choice of variables affects the result (choice… affects). Al hablar se desempaqueta; al escribir se empaqueta. En exceso, ahoga al lector: «the implementation of the evaluation of the reduction»."
+   },
+   "table": {
+    "head": [
+     "Unpacked",
+     "Packed"
+    ],
+    "rows": [
+     [
+      "They chose these variables.",
+      "the choice of these variables"
+     ],
+     [
+      "Temperatures rose quickly.",
+      "the rapid rise in temperatures"
+     ],
+     [
+      "People failed to reply.",
+      "the failure to reply"
+     ],
+     [
+      "We assumed that it was linear.",
+      "the assumption of linearity"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The refusal of two centres to share their data delayed the analysis.",
+     "es": "La negativa de dos centros a compartir sus datos retrasó el análisis."
+    },
+    {
+     "en": "The growing number of retractions suggests that checking has improved.",
+     "es": "El creciente número de retractaciones sugiere que la verificación ha mejorado."
+    }
+   ],
+   "watchOut": {
+    "en": "Rise in, decrease in, change in (what changes): a rise in prices, not \"a rise of prices\". But: a rise of 5 per cent (how much).",
+    "es": "Rise in, decrease in, change in (lo que cambia): a rise in prices, no «of prices». Pero: a rise of 5 per cent (cuánto)."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "The ___ (refuse) of the committee to answer surprised us.",
+     "accept": [
+      "refusal"
+     ],
+     "explanation": {
+      "en": "Refuse > refusal.",
+      "es": "Refuse > refusal."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "The analysis of these three datasets ___ that the effect is small.",
+     "options": [
+      "suggests",
+      "suggest",
+      "suggesting"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The head noun is analysis: singular.",
+      "es": "El núcleo es analysis: singular."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "There has been a sharp fall ___ the number of applications.",
+     "accept": [
+      "in"
+     ],
+     "explanation": {
+      "en": "Fall in + what falls.",
+      "es": "Fall in + lo que baja."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Which is easier to follow in a talk?",
+     "options": [
+      "We measured it twice because the first sensor failed.",
+      "The failure of the first sensor necessitated a repetition of the measurement.",
+      "A repetition of measurement resulted from sensor failure."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "In speech, unpack.",
+      "es": "Al hablar, desempaqueta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "The lecture in ninety seconds",
+   "repeat": [
+    {
+     "text": "And that, really, is the crux of the matter.",
+     "es": "Y ese es, en realidad, el quid de la cuestión."
+    },
+    {
+     "text": "One caveat before we go any further.",
+     "es": "Una salvedad antes de seguir."
+    },
+    {
+     "text": "To recap: every model omits, and the omission is a choice.",
+     "es": "Recapitulando: todo modelo omite, y la omisión es una elección."
+    }
+   ],
+   "challenge": {
+    "prompt": "Using only your notes, give the lecture to a colleague who missed it. State the question, the claim, the example with its purpose and the caveat, and leave out the asides. Then add an example of your own from your field: a model, a map or a chart that omits something important, and whom it serves.",
+    "promptEs": "Solo con tus apuntes, da la clase a un colega que faltó. Expón la pregunta, la tesis, el ejemplo con su propósito y la salvedad, sin los incisos. Añade un ejemplo de tu campo: un modelo, mapa o gráfico que omite algo importante, y a quién sirve.",
+    "seconds": [
+     100,
+     150
+    ],
+    "prepare": [
+     "question",
+     "claim",
+     "example and why",
+     "caveat",
+     "my own example",
+     "whom it serves"
+    ],
+    "model": "The question wasn't whether maps leave things out, because obviously they do, but who decides what gets left out. That was the crux of it. Her claim is that every omission's a choice, and that the choice serves somebody. The example was the Underground map, where the distances are wrong and even the river's wrong, and it works beautifully, because the designer thought about what a passenger needs. The caveat came straight afterwards: useful to whom? For an engineer the same map would be a disaster. Then she promised that statistical models do exactly the same and hide it better. Now, I've been thinking about this in my own work. We've got a dashboard that shows how many patients we see per hour, in green and red. What it omits is whether anybody got better. It serves the person who has to defend the budget, and I don't say that with contempt; somebody has to. But I've noticed that we've started to talk faster on red days. So the map's changing the country.",
+    "followUps": [
+     "Who would draw that dashboard differently, and how?",
+     "Which asides did you enjoy, although you left them out?",
+     "Can a model ever be neutral?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I kept the structure and left out the asides.",
+      "es": "Conservé la estructura y omití los incisos."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My own example showed an omission and whom it serves.",
+      "es": "Mi ejemplo mostró una omisión y a quién sirve."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "Tentative means…",
+     "options": [
+      "provisional.",
+      "tempting.",
+      "tense."
+     ],
+     "answer": 0,
+     "vocab": "w22-tentative"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "There was a rise ___ temperature.",
+     "accept": [
+      "in"
+     ],
+     "explanation": {
+      "en": "Rise in + what rises.",
+      "es": "Rise in + lo que sube."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"El quid de la cuestión\": the ___ of the matter",
+     "accept": [
+      "crux"
+     ],
+     "vocab": "w22-the-crux-of"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"The choice of methods ___ the results.\"",
+     "options": [
+      "affects",
+      "affect",
+      "affecting"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The head noun is choice: singular.",
+      "es": "El núcleo es choice: singular."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "One",
+      "caveat",
+      "before",
+      "we",
+      "go",
+      "any",
+      "further."
+     ],
+     "accept": [
+      "One caveat before we go any further."
+     ],
+     "vocab": "w22-caveat"
+    }
+   ]
+  }
+ ]
+}

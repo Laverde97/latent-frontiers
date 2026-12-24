@@ -1,0 +1,1787 @@
+{
+ "id": "c1",
+ "level": "C1",
+ "title": "C1 English exam (Assessment Center)",
+ "accent": "en-GB",
+ "note": "Original items. Indicative result, not a certification or an official level.",
+ "passRule": {
+  "autoMin": 0.6,
+  "selfMin": 2.5
+ },
+ "review": {
+  "status": "pending-human-review"
+ },
+ "sections": [
+  {
+   "id": "reading",
+   "skill": "reading",
+   "title": {
+    "en": "Reading",
+    "es": "Comprensión lectora"
+   },
+   "intro": {
+    "en": "Read the texts and answer.",
+    "es": "Lee los textos y responde."
+   },
+   "forms": [
+    {
+     "id": "A",
+     "passages": [
+      {
+       "id": "p1",
+       "text": "The department of lost causes\n\nFor most of its history the small institute where I work has been asked one question by those who pay for it: what is it for? We study languages with fewer than a hundred speakers. By the time a grant is approved, the number has usually fallen. A former minister, visiting us on a wet Tuesday, called us the department of lost causes, and was so pleased with the phrase that he used it twice.\n\nOur directors have traditionally replied with the argument from usefulness. A plant known only to the speakers of one such language led to a medicine; a way of counting recorded on an island changed a theory about children. These cases are real, and we've grown tired of them. There are two, perhaps three. To defend a library by pointing to the book that once stopped a bullet is to suggest that the others should have been thicker.\n\nOur present director, Oluwaseun Marr, has stopped giving that answer. Asked by a committee last spring what the public had received for its money, she played them eleven seconds of an old man laughing. He'd just told a joke. She explained that the joke depended on a verb ending which means \"I know this because I was there, and I wish I hadn't been.\" English needs twelve words for it. \"There are four people left who find that funny,\" she said. \"I'd like there to be a record that it was.\"\n\nI was sitting behind her, and I'd be lying if I claimed that the committee was converted. They cut us by nine per cent rather than fifteen. But something had shifted in the room. Until then we'd been asking them to believe that we might one day be useful. She had invited them to consider that the people round that table might, one day, be missed as well.",
+       "items": [
+        {
+         "id": "ra11",
+         "type": "mcq",
+         "prompt": "What is the writer's view of the argument from usefulness?",
+         "options": [
+          "It's true but weak, because it rests on very few cases.",
+          "It's false, and the institute should be ashamed of it.",
+          "It's convincing, although ministers fail to understand it."
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "\"These cases are real… There are two, perhaps three.\"",
+          "es": "«These cases are real… There are two, perhaps three»."
+         },
+         "lesson": "w22-l3"
+        },
+        {
+         "id": "ra12",
+         "type": "mcq",
+         "prompt": "What does the comparison with the library suggest?",
+         "options": [
+          "That a defence based on rare accidents devalues the rest",
+          "That libraries deserve more public money than institutes do",
+          "That thick books are more useful than thin ones in a war"
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "Praising the exception implies that the other books have failed.",
+          "es": "Elogiar la excepción implica que los demás libros han fallado."
+         },
+         "lesson": "w23-l2"
+        },
+        {
+         "id": "ra13",
+         "type": "mcq",
+         "prompt": "Why did Marr play the recording of the laugh?",
+         "options": [
+          "To make the committee feel what would disappear",
+          "To prove that the language had a complex grammar",
+          "To show how the money for equipment had been spent"
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "She replaces a promise of use with an experience of loss.",
+          "es": "Sustituye una promesa de utilidad por una experiencia de pérdida."
+         },
+         "lesson": "w24-l1"
+        },
+        {
+         "id": "ra14",
+         "type": "mcq",
+         "prompt": "What does the last sentence add to Marr's argument?",
+         "options": [
+          "The committee, too, belongs to something that can vanish.",
+          "The four speakers should have been invited to the meeting.",
+          "The institute's directors will soon have to be replaced."
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "\"The people round that table\" are the listeners themselves.",
+          "es": "«The people round that table» son los propios oyentes."
+         },
+         "lesson": "w26-l4"
+        }
+       ]
+      },
+      {
+       "id": "p2",
+       "text": "Three per cent\n\nWhen a hospital in the north introduced a program to predict which patients would miss their appointments, it worked rather well, and that was the beginning of the trouble. The program found that people living in two particular streets were three times as likely not to come. The hospital, reasonably enough, began to book two patients for each of those slots.\n\nOn most days one of the two stayed at home, and nobody noticed anything. On the others, both came, and one waited for two hours. Word got round. People in the two streets concluded that the hospital didn't value their time, and more of them stopped coming. The program, which learned from new data every month, observed this and became more confident.\n\nIt would be a mistake to say that the prediction was wrong. It was becoming truer by the week. What nobody had asked was why these streets, and not others; and when Dr Imogen Slade finally walked there from the hospital to find out, it took her fifty minutes, because the bus had been withdrawn in 2017.\n\nThe hospital now sends a minibus on Tuesdays and Thursdays. Missed appointments in the two streets have fallen to three per cent, which is lower than anywhere else in the town. The program has not yet adjusted. It continues, with great certainty, to expect the worst of them.",
+       "items": [
+        {
+         "id": "ra21",
+         "type": "mcq",
+         "prompt": "What was the \"trouble\" that the program caused?",
+         "options": [
+          "Its predictions helped to bring about what they predicted.",
+          "Its predictions were wrong from the first month onwards.",
+          "Its predictions were kept secret from the hospital's staff."
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "Double booking → long waits → fewer patients → more confidence.",
+          "es": "Doble cita → esperas → menos pacientes → más confianza."
+         },
+         "lesson": "w26-l4"
+        },
+        {
+         "id": "ra22",
+         "type": "mcq",
+         "prompt": "What does the text imply about the hospital's original reaction?",
+         "options": [
+          "It was sensible given the figure, but the figure was all it looked at.",
+          "It was a deliberate way to punish the people of the two streets.",
+          "It was the only possible answer, because there was no more money."
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "\"Reasonably enough\", but \"what nobody had asked was why\".",
+          "es": "«Reasonably enough», pero «what nobody had asked was why»."
+         },
+         "lesson": "w22-l3"
+        },
+        {
+         "id": "ra23",
+         "type": "mcq",
+         "prompt": "What tone does the final sentence have?",
+         "options": [
+          "Ironic: the certainty is now plainly misplaced.",
+          "Hopeful: the program will soon correct itself.",
+          "Neutral: a technical limitation is described."
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "\"With great certainty\" contrasts with the three per cent.",
+          "es": "«With great certainty» contrasta con el tres por ciento."
+         },
+         "lesson": "w23-l4"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "passages": [
+      {
+       "id": "p1",
+       "text": "The man who gave the wrong directions\n\nThere's a bench outside the station in the town where I grew up, and for about fifteen years a retired surveyor called Lionel Achebe-Ward sat on it and gave directions to strangers. They were always correct, and they were hardly ever the shortest. If you asked for the castle, he'd send you by the canal. If you wanted the hospital, he would ask, with great delicacy, whether it was urgent, and if it wasn't, you'd find yourself going past the almond trees.\n\nThe council received complaints. One visitor had timed it. A young official was sent to explain to Lionel that people had telephones now, that these gave the fastest route, and that he was, in effect, misinforming the public. Lionel heard him out, agreed that the telephone was faster, and asked where he was going next. The official says that he realised only at the almond trees.\n\nIt would be easy to turn this into a story about the wisdom of the old, and Lionel, who was vain about his shoes and unbearable about cricket, would make a poor saint. What he had noticed was narrower. \"Fast\" had stopped being one of the things that a route might be and had become what the word \"best\" meant. Nobody had decided this. It had been built into a button.\n\nHe died in the spring. The bench has a small plate on it, paid for by the official, who is now rather senior. It gives his name and two dates, and beneath them, instead of the usual lines, a set of directions to the castle. I've followed them. They're entirely accurate. Allow about forty minutes.",
+       "items": [
+        {
+         "id": "rb11",
+         "type": "mcq",
+         "prompt": "What was unusual about Lionel's directions?",
+         "options": [
+          "They were accurate but chosen for something other than speed.",
+          "They were deliberately false, in order to annoy the visitors.",
+          "They were useful only to people who already knew the town."
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "\"Always correct… hardly ever the shortest.\"",
+          "es": "«Always correct… hardly ever the shortest»."
+         },
+         "lesson": "w22-l3"
+        },
+        {
+         "id": "rb12",
+         "type": "mcq",
+         "prompt": "What happened to the official who was sent to correct him?",
+         "options": [
+          "He was charmed by the very thing that he'd come to stop.",
+          "He lost his job because he had failed to convince Lionel.",
+          "He timed the route and found that it was the fastest one."
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "He only realised at the almond trees that he'd been sent the long way.",
+          "es": "Solo al llegar a los almendros notó que lo había mandado por el camino largo."
+         },
+         "lesson": "w23-l2"
+        },
+        {
+         "id": "rb13",
+         "type": "mcq",
+         "prompt": "Why does the writer mention Lionel's shoes and cricket?",
+         "options": [
+          "To resist presenting him as a wise and perfect old man",
+          "To explain why he had so few friends in the town",
+          "To show that he had been wealthy before he retired"
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "\"Would make a poor saint\": an ordinary man with one sharp observation.",
+          "es": "«Would make a poor saint»: un hombre corriente con una observación aguda."
+         },
+         "lesson": "w24-l1"
+        },
+        {
+         "id": "rb14",
+         "type": "mcq",
+         "prompt": "\"It had been built into a button\" means that…",
+         "options": [
+          "a choice of values had been hidden inside a technical design.",
+          "the council had installed a new machine near the station.",
+          "visitors could no longer find the canal on their telephones."
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "The button treats \"fastest\" as if it were the same as \"best\".",
+          "es": "El botón trata «más rápido» como si fuera «mejor»."
+         },
+         "lesson": "w26-l4"
+        }
+       ]
+      },
+      {
+       "id": "p2",
+       "text": "The control group\n\nIn 1987 two neighbouring schools agreed to take part in a study of music lessons. In one, every child would learn an instrument for three years. The other, which had similar pupils and similar results, would carry on as before. At the end, the researchers would compare them.\n\nThey never could. In the second year it was discovered that the headmistress of the other school, a Mrs Verity Lomax, had borrowed thirty violins from a closed orchestra and was teaching the children herself, badly, after lunch. Asked to stop, she replied that she'd understood perfectly well what a control group was, and that she had no objection to there being one, provided that it was somebody else's.\n\nIn the final report the affair takes up two lines: \"Data from School B were excluded owing to contamination.\" I came across those two lines thirty years later, and I've been unable to leave them alone. By the standards of research, she had ruined an important study, and it isn't a small thing: we still don't know the answer to its question, and other children may have gone without music as a result.\n\nI put this to her when I finally traced her. She was ninety. She thought about it for so long that I supposed she'd fallen asleep. \"I do see that,\" she said. \"I'd have liked to know too. But they were in the building.\"",
+       "items": [
+        {
+         "id": "rb21",
+         "type": "mcq",
+         "prompt": "What did Mrs Lomax do?",
+         "options": [
+          "She gave her pupils the very thing that they were supposed to lack.",
+          "She refused to let her school take part in the research project.",
+          "She falsified the results so that her school would look better."
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "The control group began to receive music lessons.",
+          "es": "El grupo de control empezó a recibir clases de música."
+         },
+         "lesson": "w22-l3"
+        },
+        {
+         "id": "rb22",
+         "type": "mcq",
+         "prompt": "What is the writer's attitude to what she did?",
+         "options": [
+          "Divided: her act was humane, and it had a real cost.",
+          "Hostile: she had no right to interfere with science.",
+          "Admiring: research with children should be forbidden."
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "The writer names the damage to knowledge and is still moved by her.",
+          "es": "Señala el daño al conocimiento y aun así le conmueve."
+         },
+         "lesson": "w23-l3"
+        },
+        {
+         "id": "rb23",
+         "type": "mcq",
+         "prompt": "What does \"But they were in the building\" express?",
+         "options": [
+          "The claim of real children in front of her over future ones",
+          "A complaint about the lack of space in her small school",
+          "A legal reason why the study couldn't have continued"
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "Presence weighed more than an abstract benefit.",
+          "es": "La presencia pesó más que un beneficio abstracto."
+         },
+         "lesson": "w23-l2"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "skill": "listening",
+   "title": {
+    "en": "Listening",
+    "es": "Comprensión auditiva"
+   },
+   "intro": {
+    "en": "Listen to six speakers with British, Irish, Indian, South African and Australian or New Zealand English. The browser's voices are synthetic, so the accent depends on your device. Attend to stance, irony and what is left unsaid. You can replay each recording.",
+    "es": "Escucha a seis hablantes con inglés británico, irlandés, indio, sudafricano y australiano o neozelandés. Las voces del navegador son sintéticas y el acento depende de tu dispositivo. Atiende a la postura, la ironía y lo que no se dice. Puedes repetir cada audio."
+   },
+   "forms": [
+    {
+     "id": "A",
+     "items": [
+      {
+       "id": "la1",
+       "type": "mcq",
+       "prompt": "What is the speaker's stance towards the new building?",
+       "options": [
+        "Critical, beneath a surface of praise",
+        "Enthusiastic, with one small reservation",
+        "Undecided, since it isn't finished yet"
+       ],
+       "answer": 0,
+       "audio": "Well, it's certainly a statement. I walked past it this morning and thought, somebody has really made a statement there. The glass is extraordinary. You can see right in, and, as the staff have been discovering, you can be seen right back. And I gather that the birds are getting used to it, those that are left. No, no, it'll win something. I've no doubt at all that it'll win something.",
+       "accent": "en-GB",
+       "explanation": {
+        "en": "\"A statement\", the birds \"that are left\": ironic praise.",
+        "es": "«A statement», los pájaros «that are left»: elogio irónico."
+       },
+       "lesson": "w23-l4"
+      },
+      {
+       "id": "la2",
+       "type": "mcq",
+       "prompt": "What does the speaker concede?",
+       "options": [
+        "That her own field shares the problem",
+        "That the new study was badly designed",
+        "That journalists read papers carefully"
+       ],
+       "answer": 0,
+       "audio": "Before we get too comfortable laughing at the psychologists, may I say something as a biologist? Yes, half of those famous experiments could not be repeated, and yes, it was embarrassing. But they went and checked. They published the list, with names on it. We have not made such a list. And when I ask my colleagues why, they tell me that in our case it is not necessary. I do not find that as reassuring as they seem to.",
+       "accent": "en-IN",
+       "explanation": {
+        "en": "\"We have not made such a list\": biologists haven't checked.",
+        "es": "«We have not made such a list»: los biólogos no lo han comprobado."
+       },
+       "lesson": "w23-l1"
+      },
+      {
+       "id": "la3",
+       "type": "mcq",
+       "prompt": "What does the caller really want?",
+       "options": [
+        "Someone to notice that he needs company",
+        "A new battery for his hearing aid",
+        "An appointment earlier in the month"
+       ],
+       "answer": 0,
+       "audio": "Hello, it's Mr Dunphy, it's about the hearing aid again. It's working grand now, so it is, there's no hurry on it at all. I just thought I'd let you know that it's working. I was going to say it to the girl who fitted it, only she's away till Thursday, they told me. So I'll maybe ring on Thursday. I'm here most days. Any time at all would suit me, morning or evening. It's very quiet, you'd be surprised how quiet. Well. The battery's fine and everything.",
+       "accent": "en-IE",
+       "explanation": {
+        "en": "Nothing is wrong with the aid; \"it's very quiet\", \"any time at all\".",
+        "es": "El audífono va bien; «it's very quiet», «any time at all»."
+       },
+       "lesson": "w23-l2"
+      },
+      {
+       "id": "la4",
+       "type": "mcq",
+       "prompt": "What change of mind does the speaker describe?",
+       "options": [
+        "He used to want a quick answer and now values the delay.",
+        "He used to trust committees and now decides on his own.",
+        "He used to enjoy meetings and now sends written reports."
+       ],
+       "answer": 0,
+       "audio": "When I started as a magistrate I couldn't stand the waiting. You'd hear the case, you'd know what you thought, and then the three of you had to go into a little room and talk. I used to look at the clock. It must've been five or six years before I noticed how often I came out of that room thinking something different from what I'd taken in. Not always better, mind you. But never quite the same. These days, if we all agree in the first minute, I ask someone to make the tea.",
+       "accent": "en-ZA",
+       "explanation": {
+        "en": "When everyone agrees at once, he deliberately creates a pause.",
+        "es": "Cuando todos coinciden enseguida, crea una pausa a propósito."
+       },
+       "lesson": "w23-l3"
+      },
+      {
+       "id": "la5",
+       "type": "mcq",
+       "prompt": "What is the speaker's main objection to the survey?",
+       "options": [
+        "Those most affected were unlikely to answer it.",
+        "Its questions were too personal for most people.",
+        "Its results were published too late to be useful."
+       ],
+       "answer": 0,
+       "audio": "So ninety-one per cent of residents are happy with the new online service. Fantastic. Can I just ask how we asked them? … Online. Right. So we've gone to the people who managed to get into the building and asked them whether the door's too heavy. I'm not saying throw the number out. I'm saying I'd like to meet the other lot. My guess is they're the ones standing in the post office on a Monday, and nobody's sent them a link.",
+       "accent": "en-AU",
+       "explanation": {
+        "en": "People who can't use the service couldn't reply online.",
+        "es": "Quien no puede usar el servicio no pudo responder en línea."
+       },
+       "lesson": "w22-l3"
+      },
+      {
+       "id": "la6",
+       "type": "mcq",
+       "prompt": "How does the speaker answer the question about regret?",
+       "options": [
+        "She regrets how the news came out.",
+        "She regrets that the school was closed.",
+        "She regrets having trusted the figures."
+       ],
+       "answer": 0,
+       "audio": "Do I regret closing the school? I've been asked that every week for three years, and I've noticed that people have usually decided what the answer is before I open my mouth. Here's what I'd say. There were nineteen children, and there was no way to keep it open, and if you gave me the same figures tomorrow I'd do the same thing. What I would give a great deal to change is that they heard it on the radio. It was going to be Monday, and somebody rang the station on the Friday. The decision I can live with. It's the Friday I can't.",
+       "accent": "en-GB",
+       "explanation": {
+        "en": "\"The decision I can live with. It's the Friday I can't.\"",
+        "es": "«The decision I can live with. It's the Friday I can't»."
+       },
+       "lesson": "w25-l1"
+      }
+     ],
+     "video": {
+      "media": {
+       "provider": "whole-video",
+       "videoTitle": "How to use data to make a hit TV show — Sebastian Wernicke",
+       "publisher": "TED",
+       "url": "https://www.ted.com/talks/sebastian_wernicke_how_to_use_data_to_make_a_hit_tv_show",
+       "checkedAt": "2026-12-23",
+       "embed": {
+        "kind": "ted",
+        "src": "https://embed.ted.com/talks/sebastian_wernicke_how_to_use_data_to_make_a_hit_tv_show"
+       },
+       "evidence": {
+        "method": "official-transcript",
+        "url": "https://www.ted.com/talks/sebastian_wernicke_how_to_use_data_to_make_a_hit_tv_show/transcript"
+       },
+       "playback": {
+        "status": "played",
+        "note": "Played in TED's official player on 2026-12-23: time advanced, not muted (automated browser). Nobody has confirmed the sound by ear yet."
+       },
+       "accentInfo": {
+        "value": null,
+        "basis": "TED does not document the speaker's accent."
+       },
+       "rights": {
+        "en": "© TED. Shown only in TED's own player; no text or video is copied.",
+        "es": "© TED. Solo se muestra en el reproductor de TED; no se copia ni el texto ni el vídeo."
+       },
+       "onScreenText": {
+        "en": "Switch subtitles off for the first viewing.",
+        "es": "Desactiva los subtítulos la primera vez."
+       }
+      },
+      "items": [
+       {
+        "id": "va1",
+        "type": "mcq",
+        "prompt": "What is the speaker's central claim?",
+        "options": [
+         "Data helps to understand a problem, but people must draw the conclusion.",
+         "Data should be kept away from artistic decisions such as television.",
+         "Companies with more data always make better decisions than others."
+        ],
+        "answer": 0,
+        "kind": "gist",
+        "explanation": {
+         "en": "Taking apart is data's job; putting together again needs the brain.",
+         "es": "Descomponer es tarea de los datos; recomponer necesita el cerebro."
+        },
+        "evidence": {
+         "en": "The section on the two parts of solving a problem",
+         "es": "La parte sobre las dos fases de resolver un problema"
+        },
+        "lesson": "w26-l4"
+       },
+       {
+        "id": "va2",
+        "type": "mcq",
+        "prompt": "What was the difference between the two companies?",
+        "options": [
+         "One followed data to the end; the other also took a risk.",
+         "One collected data from viewers; the other had no data.",
+         "One made comedies; the other only bought old programmes."
+        ],
+        "answer": 0,
+        "kind": "detail",
+        "explanation": {
+         "en": "The second used data for the pieces and judgement for the final choice.",
+         "es": "La segunda usó datos para las piezas y criterio para la elección final."
+        },
+        "evidence": {
+         "en": "Comparison of the two shows, first half",
+         "es": "Comparación de las dos series, primera mitad"
+        },
+        "lesson": "w22-l4"
+       },
+       {
+        "id": "va3",
+        "type": "mcq",
+        "prompt": "Why does he describe the first company's choice as \"very safe\"?",
+        "options": [
+         "They could always say that the data had decided.",
+         "The programme cost less than all the others.",
+         "Viewers had already seen the whole series."
+        ],
+        "answer": 0,
+        "kind": "inference",
+        "explanation": {
+         "en": "Pointing at the data protects the person who decides.",
+         "es": "Señalar los datos protege a quien decide."
+        },
+        "evidence": {
+         "en": "After the explanation of the two parts",
+         "es": "Tras la explicación de las dos partes"
+        },
+        "lesson": "w24-l1"
+       },
+       {
+        "id": "va4",
+        "type": "mcq",
+        "prompt": "He talks about \"data-savvy\" companies. What does \"savvy\" mean here?",
+        "options": [
+         "skilled and knowledgeable",
+         "careful and suspicious",
+         "large and very rich"
+        ],
+        "answer": 0,
+        "kind": "vocab",
+        "explanation": {
+         "en": "Savvy = with practical knowledge of something.",
+         "es": "Savvy = con conocimiento práctico de algo."
+        },
+        "evidence": {
+         "en": "The part about predicting flu",
+         "es": "La parte sobre la predicción de la gripe"
+        },
+        "lesson": "w25-l3"
+       },
+       {
+        "id": "va5",
+        "type": "mcq",
+        "prompt": "What is the purpose of the toy ball at the end?",
+        "options": [
+         "To show that even a clever device shouldn't decide for us",
+         "To prove that chance gives better results than data does",
+         "To make the audience vote on the next television show"
+        ],
+        "answer": 0,
+        "kind": "inference",
+        "explanation": {
+         "en": "The ball may become smarter, but the decision remains ours.",
+         "es": "La bola puede ser más lista, pero la decisión sigue siendo nuestra."
+        },
+        "evidence": {
+         "en": "Last two minutes",
+         "es": "Últimos dos minutos"
+        },
+        "lesson": "w25-l4"
+       }
+      ]
+     }
+    },
+    {
+     "id": "B",
+     "items": [
+      {
+       "id": "lb1",
+       "type": "mcq",
+       "prompt": "What is the speaker's stance towards the apology?",
+       "options": [
+        "She finds it empty, although she stays polite.",
+        "She's grateful, and she considers the matter closed.",
+        "She hasn't read it, so she'd rather not comment."
+       ],
+       "answer": 0,
+       "audio": "I have read the letter, yes. Twice, in fact, because the first time I thought that I'd missed a page. It's beautifully typed. I learned that the company is on a journey, and that it's listening, and that it has always valued customers like me. I was hoping to find out what had happened to my father's ashes. I expect that's in the next letter. I do look forward to it. They've enclosed a voucher.",
+       "accent": "en-GB",
+       "explanation": {
+        "en": "The letter says everything except what she needs to know.",
+        "es": "La carta dice de todo menos lo que necesita saber."
+       },
+       "lesson": "w23-l2"
+      },
+      {
+       "id": "lb2",
+       "type": "mcq",
+       "prompt": "What does the speaker admit about his own research?",
+       "options": [
+        "A key result depends on a choice that he made.",
+        "He invented some of the figures in the report.",
+        "His assistant collected the data without him."
+       ],
+       "answer": 0,
+       "audio": "People often ask me whether the effect is real, and I always say yes, and then I go home and I think about the word \"adult\". You see, we had to decide who counted as an adult. We chose sixteen. It was perfectly defensible, there is a table explaining it. If we had chosen eighteen, the effect would be about half as big. This is also in the table. It is in the appendix, on page two hundred and twelve, and in nine years not one person has asked me about page two hundred and twelve.",
+       "accent": "en-IN",
+       "explanation": {
+        "en": "Choosing 16 instead of 18 doubles the effect.",
+        "es": "Elegir 16 en vez de 18 duplica el efecto."
+       },
+       "lesson": "w22-l5"
+      },
+      {
+       "id": "lb3",
+       "type": "mcq",
+       "prompt": "What is the speaker really asking her neighbour?",
+       "options": [
+        "To do something about the noise at night",
+        "To lend her the machine for a few days",
+        "To come and help her with the garden"
+       ],
+       "answer": 0,
+       "audio": "Hiya, it's only Bríd from next door. Listen, that's a fierce powerful drill you have. I was only saying to himself last night, at, what was it, about ten to twelve, that's some drill. You must be nearly finished, are you? The baby's great, thanks, she's a great pair of lungs on her as well, she was nearly keeping up with you. Anyway, if you were ever thinking of doing the daytime, sure we'd hardly hear you at all.",
+       "accent": "en-IE",
+       "explanation": {
+        "en": "\"At about ten to twelve\", the baby, \"if you were ever thinking of doing the daytime\".",
+        "es": "«At about ten to twelve», la bebé, «if you were ever thinking of doing the daytime»."
+       },
+       "lesson": "w23-l2"
+      },
+      {
+       "id": "lb4",
+       "type": "mcq",
+       "prompt": "How did the speaker's idea of a good teacher change?",
+       "options": [
+        "From someone who explains well to someone who waits",
+        "From someone who is strict to someone who's friendly",
+        "From someone who knows a lot to someone who jokes"
+       ],
+       "answer": 0,
+       "audio": "My first few years I was brilliant. I'd explain a thing, and if they didn't get it I'd explain it another way, and another, I had about nine ways of explaining fractions. And one day I lost my voice. Completely. So I wrote the problem on the board and I sat down, and it was awful, it was the longest four minutes of my life. And then a kid who had not spoken since January said, \"Is it because the bottom number's how many you cut it into?\" I've still got the nine ways. I just start by losing my voice.",
+       "accent": "en-ZA",
+       "explanation": {
+        "en": "Silence gave the pupils time to think.",
+        "es": "El silencio dio tiempo a pensar."
+       },
+       "lesson": "w25-l4"
+      },
+      {
+       "id": "lb5",
+       "type": "mcq",
+       "prompt": "Why does the speaker doubt the success of the program?",
+       "options": [
+        "The easiest cases had been chosen for it.",
+        "The people in charge had no experience.",
+        "The money had been spent before it began."
+       ],
+       "answer": 0,
+       "audio": "Yeah, look, eighty-four per cent of the kids on the program finished school, and I'm not going to stand here and be miserable about eighty-four per cent. Good on them. But I was in the room when we picked the kids. We needed it to work, eh, because there was funding coming. So we picked the ones who'd turn up. And they turned up. What I'd love to know, and what I reckon we've been a bit careful not to ask, is how they'd have gone without us.",
+       "accent": "en-NZ",
+       "explanation": {
+        "en": "They chose those who \"would turn up\", with no comparison.",
+        "es": "Eligieron a quienes «would turn up», sin comparación."
+       },
+       "lesson": "w22-l3"
+      },
+      {
+       "id": "lb6",
+       "type": "mcq",
+       "prompt": "What does the speaker regret about the negotiation?",
+       "options": [
+        "Winning a point in a way that damaged the relationship",
+        "Accepting an offer that was lower than her limit",
+        "Leaving before the other side had made an offer"
+       ],
+       "answer": 0,
+       "audio": "Oh, we got the price. We got everything. I had a sheet of paper with nine things on it and I ticked every one, and I walked to the car like somebody in a film. It was the drive home that did it. He'd stopped arguing at about number six, and I'd thought, good, he's tired. He wasn't tired. He'd just decided that he wouldn't be doing this again with me. And he hasn't, and he was the best supplier we ever had. If I could have one of the nine back, I'd give him number six, and I'd let him see me do it.",
+       "accent": "en-GB",
+       "explanation": {
+        "en": "She got everything and lost her best supplier.",
+        "es": "Consiguió todo y perdió a su mejor proveedor."
+       },
+       "lesson": "w24-l2"
+      }
+     ],
+     "video": {
+      "media": {
+       "provider": "whole-video",
+       "videoTitle": "3 ways to spot a bad statistic — Mona Chalabi",
+       "publisher": "TED",
+       "url": "https://www.ted.com/talks/mona_chalabi_3_ways_to_spot_a_bad_statistic",
+       "checkedAt": "2026-12-23",
+       "embed": {
+        "kind": "ted",
+        "src": "https://embed.ted.com/talks/mona_chalabi_3_ways_to_spot_a_bad_statistic"
+       },
+       "evidence": {
+        "method": "official-transcript",
+        "url": "https://www.ted.com/talks/mona_chalabi_3_ways_to_spot_a_bad_statistic/transcript"
+       },
+       "playback": {
+        "status": "played",
+        "note": "Played in TED's official player on 2026-12-23: time advanced, not muted (automated browser). Nobody has confirmed the sound by ear yet."
+       },
+       "accentInfo": {
+        "value": null,
+        "basis": "TED does not document the speaker's accent."
+       },
+       "rights": {
+        "en": "© TED. Shown only in TED's own player; no text or video is copied.",
+        "es": "© TED. Solo se muestra en el reproductor de TED; no se copia ni el texto ni el vídeo."
+       },
+       "onScreenText": {
+        "en": "Switch subtitles off for the first viewing.",
+        "es": "Desactiva los subtítulos la primera vez."
+       }
+      },
+      "items": [
+       {
+        "id": "vb1",
+        "type": "mcq",
+        "prompt": "What is the speaker's central message?",
+        "options": [
+         "Question statistics, but don't reject them.",
+         "Trust private surveys, not official numbers.",
+         "Avoid numbers and use your own experience."
+        ],
+        "answer": 0,
+        "kind": "gist",
+        "explanation": {
+         "en": "Neither blind acceptance nor blind rejection: three questions to ask.",
+         "es": "Ni aceptación ni rechazo ciegos: tres preguntas que hacer."
+        },
+        "evidence": {
+         "en": "The introduction and the closing lines",
+         "es": "La introducción y las frases finales"
+        },
+        "lesson": "w22-l3"
+       },
+       {
+        "id": "vb2",
+        "type": "mcq",
+        "prompt": "Why does she draw her charts by hand?",
+        "options": [
+         "To make the uncertainty of the numbers visible",
+         "To save the time that a computer would need",
+         "To make her work look like that of an artist"
+        ],
+        "answer": 0,
+        "kind": "detail",
+        "explanation": {
+         "en": "Imprecise lines show that the figures are imprecise too.",
+         "es": "Las líneas imprecisas muestran que las cifras también lo son."
+        },
+        "evidence": {
+         "en": "The first question, about uncertainty",
+         "es": "La primera pregunta, sobre la incertidumbre"
+        },
+        "lesson": "w22-l2"
+       },
+       {
+        "id": "vb3",
+        "type": "mcq",
+        "prompt": "What does her example of the swimming pools explain?",
+        "options": [
+         "An average can hide very different individual cases.",
+         "Public pools in the country are extremely dangerous.",
+         "Small samples always produce the same average."
+        ],
+        "answer": 0,
+        "kind": "inference",
+        "explanation": {
+         "en": "The average doesn't mean that each pool contains that number.",
+         "es": "La media no significa que cada piscina contenga esa cifra."
+        },
+        "evidence": {
+         "en": "The end of the first question",
+         "es": "El final de la primera pregunta"
+        },
+        "lesson": "w24-l4"
+       },
+       {
+        "id": "vb4",
+        "type": "mcq",
+        "prompt": "She says that methods \"can be opaque\". What does \"opaque\" mean here?",
+        "options": [
+         "hard to understand",
+         "intended to deceive",
+         "no longer in use"
+        ],
+        "answer": 0,
+        "kind": "vocab",
+        "explanation": {
+         "en": "Opaque is the opposite of transparent.",
+         "es": "Opaque es lo contrario de transparente."
+        },
+        "evidence": {
+         "en": "The beginning of the third question",
+         "es": "El inicio de la tercera pregunta"
+        },
+        "lesson": "w25-l3"
+       },
+       {
+        "id": "vb5",
+        "type": "mcq",
+        "prompt": "What did she discover in the original questionnaire of the alarming poll?",
+        "options": [
+         "Most people had understood the key word in a peaceful sense.",
+         "Most people had refused to answer the most important question.",
+         "The poll had been carried out in a different country years before."
+        ],
+        "answer": 0,
+        "kind": "detail",
+        "explanation": {
+         "en": "Reports had ignored a question about how respondents defined the word.",
+         "es": "Las noticias omitieron una pregunta sobre cómo definían la palabra."
+        },
+        "evidence": {
+         "en": "The example in the third question, about collecting data",
+         "es": "El ejemplo de la tercera pregunta, sobre la recogida de datos"
+        },
+        "lesson": "w25-l3"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "skill": "grammar",
+   "title": {
+    "en": "Grammar",
+    "es": "Gramática"
+   },
+   "intro": {
+    "en": "Choose or write the correct words.",
+    "es": "Elige o escribe las palabras correctas."
+   },
+   "forms": [
+    {
+     "id": "A",
+     "items": [
+      {
+       "id": "ga1",
+       "type": "gap",
+       "prompt": "___ the committee refused, we would have used the public archive. (= if it had)",
+       "accept": [
+        "Had"
+       ],
+       "explanation": {
+        "en": "Formal inversion: Had + subject + participle = if it had refused.",
+        "es": "Inversión formal: Had + sujeto + participio = if it had refused."
+       },
+       "lesson": "w22-l5"
+      },
+      {
+       "id": "ga2",
+       "type": "mcq",
+       "prompt": "The author is believed ___ the letter in prison.",
+       "options": [
+        "to have written",
+        "to write it",
+        "that she wrote"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Is believed + to have + participle for the past.",
+        "es": "Is believed + to have + participio para el pasado."
+       },
+       "lesson": "w23-l3"
+      },
+      {
+       "id": "ga3",
+       "type": "mcq",
+       "prompt": "___ the data twice, she still wasn't satisfied.",
+       "options": [
+        "Having checked",
+        "Have checked",
+        "Being checked"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Earlier action, same subject: having + participle.",
+        "es": "Acción anterior, mismo sujeto: having + participio."
+       },
+       "lesson": "w24-l4"
+      },
+      {
+       "id": "ga4",
+       "type": "gap",
+       "prompt": "I'd rather you ___ (not / mention) this to anyone until Monday.",
+       "accept": [
+        "didn't mention"
+       ],
+       "explanation": {
+        "en": "Would rather + another subject + past.",
+        "es": "Would rather + otro sujeto + pasado."
+       },
+       "nearMiss": [
+        {
+         "answers": [
+          "don't mention",
+          "not mention"
+         ],
+         "feedback": {
+          "en": "After would rather + you: past form, didn't mention.",
+          "es": "Tras would rather + you: forma de pasado, didn't mention."
+         }
+        }
+       ],
+       "lesson": "w24-l2"
+      },
+      {
+       "id": "ga5",
+       "type": "mcq",
+       "prompt": "We interviewed forty teachers, most of ___ had never been asked before.",
+       "options": [
+        "whom",
+        "them",
+        "which"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "People, after a preposition: whom.",
+        "es": "Personas, tras preposición: whom."
+       },
+       "lesson": "w25-l3"
+      },
+      {
+       "id": "ga6",
+       "type": "gap",
+       "prompt": "By the time you read this, they ___ (already / leave) the country.",
+       "accept": [
+        "will already have left",
+        "will have already left",
+        "'ll already have left",
+        "'ll have already left"
+       ],
+       "explanation": {
+        "en": "Future perfect: finished before a future moment.",
+        "es": "Futuro perfecto: terminado antes de un momento futuro."
+       },
+       "lesson": "w25-l2"
+      },
+      {
+       "id": "ga7",
+       "type": "mcq",
+       "prompt": "___ expensive the repair may be, it's cheaper than an accident.",
+       "options": [
+        "However",
+        "Whatever",
+        "Although"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "However + adjective = no matter how.",
+        "es": "However + adjetivo = por muy."
+       },
+       "lesson": "w26-l3"
+      },
+      {
+       "id": "ga8",
+       "type": "mcq",
+       "prompt": "The use of such systems in schools ___ rapidly.",
+       "options": [
+        "is growing",
+        "are growing",
+        "grow"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "The head noun is \"use\": singular.",
+        "es": "El núcleo es «use»: singular."
+       },
+       "lesson": "w26-l4"
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "items": [
+      {
+       "id": "gb1",
+       "type": "gap",
+       "prompt": "___ I to begin again, I'd talk to the residents first. (= if I were)",
+       "accept": [
+        "Were"
+       ],
+       "explanation": {
+        "en": "Formal inversion: Were I to + verb = if I were to.",
+        "es": "Inversión formal: Were I to + verbo = if I were to."
+       },
+       "lesson": "w22-l5"
+      },
+      {
+       "id": "gb2",
+       "type": "mcq",
+       "prompt": "The painting is thought ___ during the war.",
+       "options": [
+        "to have been lost",
+        "to lose itself",
+        "that it was lost"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Is thought + to have been + participle: past and passive.",
+        "es": "Is thought + to have been + participio: pasado y pasivo."
+       },
+       "lesson": "w23-l3"
+      },
+      {
+       "id": "gb3",
+       "type": "mcq",
+       "prompt": "___ what to say, he simply shook her hand.",
+       "options": [
+        "Not knowing",
+        "No knowing",
+        "Not known"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Negative participle clause: not + -ing.",
+        "es": "Oración de participio negativa: not + -ing."
+       },
+       "lesson": "w24-l4"
+      },
+      {
+       "id": "gb4",
+       "type": "gap",
+       "prompt": "It's high time somebody ___ (tell) him the truth.",
+       "accept": [
+        "told"
+       ],
+       "explanation": {
+        "en": "It's high time + subject + past.",
+        "es": "It's high time + sujeto + pasado."
+       },
+       "nearMiss": [
+        {
+         "answers": [
+          "tells",
+          "will tell"
+         ],
+         "feedback": {
+          "en": "After it's high time: past form, told.",
+          "es": "Tras it's high time: forma de pasado, told."
+         }
+        }
+       ],
+       "lesson": "w24-l2"
+      },
+      {
+       "id": "gb5",
+       "type": "mcq",
+       "prompt": "The study used nine cameras, two of ___ stopped working.",
+       "options": [
+        "which",
+        "them",
+        "whom"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Things, after a preposition: which.",
+        "es": "Cosas, tras preposición: which."
+       },
+       "lesson": "w25-l3"
+      },
+      {
+       "id": "gb6",
+       "type": "gap",
+       "prompt": "We're ___ (have / the contract / check) by a lawyer tomorrow. (Write three or more words after \"We're\".)",
+       "accept": [
+        "having the contract checked",
+        "getting the contract checked",
+        "going to have the contract checked"
+       ],
+       "explanation": {
+        "en": "Causative: have + object + participle.",
+        "es": "Causativo: have + objeto + participio."
+       },
+       "lesson": "w25-l2"
+      },
+      {
+       "id": "gb7",
+       "type": "mcq",
+       "prompt": "___ carefully you plan, something will surprise you.",
+       "options": [
+        "No matter how",
+        "No matter what",
+        "Even although"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "No matter how + adverb = however.",
+        "es": "No matter how + adverbio = por muy."
+       },
+       "lesson": "w26-l3"
+      },
+      {
+       "id": "gb8",
+       "type": "mcq",
+       "prompt": "The quality of the interviews ___ from one city to another.",
+       "options": [
+        "varies",
+        "vary",
+        "are varying"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "The head noun is \"quality\": singular.",
+        "es": "El núcleo es «quality»: singular."
+       },
+       "lesson": "w26-l4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "skill": "vocabulary",
+   "title": {
+    "en": "Vocabulary",
+    "es": "Vocabulario"
+   },
+   "intro": {
+    "en": "Choose or write the best word.",
+    "es": "Elige o escribe la mejor palabra."
+   },
+   "forms": [
+    {
+     "id": "A",
+     "items": [
+      {
+       "id": "va1",
+       "type": "mcq",
+       "prompt": "The whole argument ___ one assumption: that people read the instructions.",
+       "options": [
+        "hinges on",
+        "glosses over",
+        "defers to"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Hinge on = depend entirely on.",
+        "es": "Hinge on = depender por completo de."
+       },
+       "lesson": "w24-l4"
+      },
+      {
+       "id": "va2",
+       "type": "gap",
+       "prompt": "The report describes the benefits at length and ___ over the risks. (= avoids them; it begins with gl-)",
+       "accept": [
+        "glosses",
+        "skates"
+       ],
+       "explanation": {
+        "en": "Gloss over = treat a problem as unimportant.",
+        "es": "Gloss over = pasar por alto."
+       },
+       "lesson": "w24-l1"
+      },
+      {
+       "id": "va3",
+       "type": "mcq",
+       "prompt": "\"Speed\" is a poor ___ for quality.",
+       "options": [
+        "proxy",
+        "premise",
+        "caveat"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Proxy = an indirect measure.",
+        "es": "Proxy = indicador indirecto."
+       },
+       "lesson": "w26-l4"
+      },
+      {
+       "id": "va4",
+       "type": "gap",
+       "prompt": "I meant the city and she meant the team. We were talking at cross ___.",
+       "accept": [
+        "purposes"
+       ],
+       "explanation": {
+        "en": "At cross purposes = about different things without noticing.",
+        "es": "At cross purposes = de cosas distintas sin notarlo."
+       },
+       "lesson": "w25-l3"
+      },
+      {
+       "id": "va5",
+       "type": "mcq",
+       "prompt": "The reviewer called the novel \"neatly printed\". She was ___.",
+       "options": [
+        "damning it with faint praise",
+        "being passive about its merits",
+        "playing it entirely by ear"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Faint praise = praise so small that it becomes criticism.",
+        "es": "Elogio tan pequeño que critica."
+       },
+       "lesson": "w23-l2"
+      },
+      {
+       "id": "va6",
+       "type": "mcq",
+       "prompt": "\"It's true, with one important ___: we only studied adults.\"",
+       "options": [
+        "caveat",
+        "premise",
+        "proxy"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Caveat = a warning that limits a claim.",
+        "es": "Caveat = salvedad."
+       },
+       "lesson": "w22-l1"
+      },
+      {
+       "id": "va7",
+       "type": "gap",
+       "prompt": "These findings are at ___ with everything published before. (= contradict)",
+       "accept": [
+        "odds",
+        "variance"
+       ],
+       "explanation": {
+        "en": "At odds with = in disagreement with.",
+        "es": "At odds with = en contradicción con."
+       },
+       "lesson": "w22-l4"
+      },
+      {
+       "id": "va8",
+       "type": "mcq",
+       "prompt": "He arrived, shouted at everybody and made things worse. He ___ the conflict.",
+       "options": [
+        "escalated",
+        "defused",
+        "mediated"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Escalate = make more intense.",
+        "es": "Escalate = intensificar."
+       },
+       "lesson": "w25-l1"
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "items": [
+      {
+       "id": "vb1",
+       "type": "mcq",
+       "prompt": "A single invented quotation ___ the whole article.",
+       "options": [
+        "undermined",
+        "mitigated",
+        "corroborated"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Undermine = weaken the basis of.",
+        "es": "Undermine = minar."
+       },
+       "lesson": "w24-l4"
+      },
+      {
+       "id": "vb2",
+       "type": "gap",
+       "prompt": "Don't take the abstract at face ___; read the methods.",
+       "accept": [
+        "value"
+       ],
+       "explanation": {
+        "en": "Take at face value = accept without question.",
+        "es": "Take at face value = aceptar sin cuestionar."
+       },
+       "lesson": "w22-l3"
+      },
+      {
+       "id": "vb3",
+       "type": "mcq",
+       "prompt": "Bonuses for speed made the drivers dangerous: a perverse ___.",
+       "options": [
+        "incentive",
+        "caveat",
+        "concession"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Perverse incentive = a reward that produces harm.",
+        "es": "Perverse incentive = incentivo perverso."
+       },
+       "lesson": "w26-l4"
+      },
+      {
+       "id": "vb4",
+       "type": "gap",
+       "prompt": "An apology was conspicuous by its ___. (= there wasn't one)",
+       "accept": [
+        "absence"
+       ],
+       "explanation": {
+        "en": "Conspicuous by its absence.",
+        "es": "Conspicuous by its absence = brilla por su ausencia."
+       },
+       "lesson": "w23-l2"
+      },
+      {
+       "id": "vb5",
+       "type": "mcq",
+       "prompt": "\"You asked for one example, and now you want ten!\" He's ___.",
+       "options": [
+        "shifting the goalposts",
+        "splitting the difference",
+        "playing devil's advocate"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Shift the goalposts = change the rules halfway.",
+        "es": "Shift the goalposts = cambiar las reglas a mitad."
+       },
+       "lesson": "w23-l1"
+      },
+      {
+       "id": "vb6",
+       "type": "mcq",
+       "prompt": "The evidence doesn't ___ such a strong conclusion.",
+       "options": [
+        "warrant",
+        "defer",
+        "rebut"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Warrant = justify.",
+        "es": "Warrant = justificar."
+       },
+       "lesson": "w22-l3"
+      },
+      {
+       "id": "vb7",
+       "type": "gap",
+       "prompt": "Two independent studies have ___ our results. (= confirmed them)",
+       "accept": [
+        "corroborated",
+        "confirmed",
+        "supported",
+        "replicated",
+        "validated"
+       ],
+       "explanation": {
+        "en": "Corroborate = support with further evidence.",
+        "es": "Corroborate = corroborar."
+       },
+       "lesson": "w22-l4"
+      },
+      {
+       "id": "vb8",
+       "type": "mcq",
+       "prompt": "She made a joke, everyone relaxed, and the tension was ___.",
+       "options": [
+        "defused",
+        "escalated",
+        "conflated"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Defuse = make a situation less tense.",
+        "es": "Defuse = calmar la tensión."
+       },
+       "lesson": "w25-l1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "skill": "writing",
+   "title": {
+    "en": "Writing",
+    "es": "Expresión escrita"
+   },
+   "intro": {
+    "en": "Recommended length: 220–280 words. The checks accept up to 320 without penalty and only look at form; then rate your text honestly with the rubric.",
+    "es": "Extensión recomendada: 220–280 palabras. Las comprobaciones aceptan hasta 320 sin penalización y solo miran la forma; después valora tu texto con sinceridad con la rúbrica."
+   },
+   "forms": [
+    {
+     "id": "A",
+     "prompt": "A university is considering whether examiners should be replaced by a program for first-year essays. Write an argumentative essay for its newsletter: present the strongest case for the change, give your position with a reason and a specific example, make one real concession, propose something limited that could be tested, and end without repeating yourself.",
+     "promptEs": "Una universidad estudia sustituir por un programa a quienes corrigen los ensayos de primer curso. Escribe un ensayo argumentativo para su boletín: presenta la mejor defensa del cambio, da tu postura con una razón y un ejemplo concreto, haz una concesión real, propón algo limitado que se pueda probar y termina sin repetirte.",
+     "checks": [
+      {
+       "id": "min",
+       "type": "minWords",
+       "n": 220,
+       "label": {
+        "en": "At least 220 words",
+        "es": "Al menos 220 palabras"
+       }
+      },
+      {
+       "id": "max",
+       "type": "maxWords",
+       "n": 320,
+       "label": {
+        "en": "No more than 320 words (recommended: 220–280)",
+        "es": "No más de 320 palabras (recomendado: 220–280)"
+       }
+      },
+      {
+       "id": "k1",
+       "type": "includesAny",
+       "patterns": [
+        "\\b(admittedly|granted|it is true that|it's true that|supporters|the case for|those who|to be fair)\\b"
+       ],
+       "label": {
+        "en": "The other view, fairly",
+        "es": "La otra opinión, con justicia"
+       }
+      },
+      {
+       "id": "k2",
+       "type": "includesAny",
+       "patterns": [
+        "\\b(for example|for instance|last (week|month|year|winter|spring|summer|autumn)|one (student|morning|evening|day|afternoon))\\b"
+       ],
+       "label": {
+        "en": "A specific example",
+        "es": "Un ejemplo concreto"
+       }
+      },
+      {
+       "id": "k3",
+       "type": "includesAny",
+       "patterns": [
+        "\\b(however|nevertheless|although|whereas|even so|by contrast|that said)\\b"
+       ],
+       "label": {
+        "en": "Contrast",
+        "es": "Contraste"
+       }
+      },
+      {
+       "id": "k4",
+       "type": "includesAny",
+       "patterns": [
+        "\\b(would|should|propose|suggest|recommend)\\b"
+       ],
+       "label": {
+        "en": "A proposal",
+        "es": "Una propuesta"
+       }
+      },
+      {
+       "id": "k5",
+       "type": "includesAny",
+       "patterns": [
+        "[;:]"
+       ],
+       "label": {
+        "en": "A colon or semicolon with a function",
+        "es": "Dos puntos o punto y coma con función"
+       }
+      },
+      {
+       "id": "capI",
+       "type": "capitalI",
+       "label": {
+        "en": "The pronoun I is a capital letter",
+        "es": "El pronombre I va en mayúscula"
+       }
+      },
+      {
+       "id": "caps",
+       "type": "sentenceCase",
+       "label": {
+        "en": "Sentences start with a capital letter",
+        "es": "Las frases empiezan con mayúscula"
+       }
+      }
+     ],
+     "rubric": [
+      {
+       "id": "c1",
+       "label": {
+        "en": "The other side is presented at its strongest.",
+        "es": "La otra parte aparece en su versión más fuerte."
+       }
+      },
+      {
+       "id": "c2",
+       "label": {
+        "en": "My proposal is limited, specific and could prove me wrong.",
+        "es": "Mi propuesta es limitada, concreta y podría quitarme la razón."
+       }
+      },
+      {
+       "id": "c3",
+       "label": {
+        "en": "Sentences vary in length, and each paragraph has one job.",
+        "es": "Las frases varían en longitud y cada párrafo tiene una función."
+       }
+      },
+      {
+       "id": "c4",
+       "label": {
+        "en": "The register is formal without being convoluted.",
+        "es": "El registro es formal sin ser enrevesado."
+       }
+      },
+      {
+       "id": "clarity",
+       "label": {
+        "en": "A listener who does not know me would understand every idea.",
+        "es": "Alguien que no me conoce entendería todas las ideas."
+       }
+      }
+     ],
+     "model": "The case for the program is easy to underestimate. It would mark nine hundred essays in an evening, in the same mood from the first to the last, and every student would have comments by the next morning rather than in three weeks. Those who defend it aren't enemies of education; most of them have marked nine hundred essays.\n\nI nevertheless believe that we'd be giving up something which doesn't appear in the budget. For many first-year students, the essay is the only occasion on which a member of this university pays attention to what they think. Last autumn, one student ended a dull paper on trade with a question that had nothing to do with it: was it normal, she asked, to feel that everyone else had been given a map? No program would have been wrong to ignore that line. It wasn't relevant. The tutor who read it rang her the same day.\n\nIt's true that this argument can be used to excuse bad marking. Some of our comments are late, short and impossible to read, and a student who receives \"Good!\" after three weeks hasn't been given much attention either. The program would do better than that.\n\nI would therefore suggest a trial with limits. For one term, in two courses, the program should mark structure and references, while a tutor reads each essay once, without a pen, and writes a single sentence about the idea. We could then ask students which of the two they had used. If they say the program, I'll accept it.\n\nWhat I wouldn't accept is that we decide without asking them. They've written to us nine hundred times. It would be polite to reply."
+    },
+    {
+     "id": "B",
+     "prompt": "A city is considering whether to replace the staff at its information desks with an automatic assistant. Write an argumentative essay for a local newspaper: present the strongest case for the change, give your position with a reason and a specific example, make one real concession, propose something limited that could be tested, and end without repeating yourself.",
+     "promptEs": "Una ciudad estudia sustituir al personal de sus oficinas de información por un asistente automático. Escribe un ensayo argumentativo para un periódico local: presenta la mejor defensa del cambio, da tu postura con una razón y un ejemplo concreto, haz una concesión real, propón algo limitado que se pueda probar y termina sin repetirte.",
+     "checks": [
+      {
+       "id": "min",
+       "type": "minWords",
+       "n": 220,
+       "label": {
+        "en": "At least 220 words",
+        "es": "Al menos 220 palabras"
+       }
+      },
+      {
+       "id": "max",
+       "type": "maxWords",
+       "n": 320,
+       "label": {
+        "en": "No more than 320 words (recommended: 220–280)",
+        "es": "No más de 320 palabras (recomendado: 220–280)"
+       }
+      },
+      {
+       "id": "k1",
+       "type": "includesAny",
+       "patterns": [
+        "\\b(admittedly|granted|it is true that|it's true that|supporters|the case for|those who|to be fair)\\b"
+       ],
+       "label": {
+        "en": "The other view, fairly",
+        "es": "La otra opinión, con justicia"
+       }
+      },
+      {
+       "id": "k2",
+       "type": "includesAny",
+       "patterns": [
+        "\\b(for example|for instance|last (week|month|year|winter|spring|summer|autumn)|one (man|woman|morning|evening|day|afternoon))\\b"
+       ],
+       "label": {
+        "en": "A specific example",
+        "es": "Un ejemplo concreto"
+       }
+      },
+      {
+       "id": "k3",
+       "type": "includesAny",
+       "patterns": [
+        "\\b(however|nevertheless|although|whereas|even so|by contrast|that said)\\b"
+       ],
+       "label": {
+        "en": "Contrast",
+        "es": "Contraste"
+       }
+      },
+      {
+       "id": "k4",
+       "type": "includesAny",
+       "patterns": [
+        "\\b(would|should|propose|suggest|recommend)\\b"
+       ],
+       "label": {
+        "en": "A proposal",
+        "es": "Una propuesta"
+       }
+      },
+      {
+       "id": "k5",
+       "type": "includesAny",
+       "patterns": [
+        "[;:]"
+       ],
+       "label": {
+        "en": "A colon or semicolon with a function",
+        "es": "Dos puntos o punto y coma con función"
+       }
+      },
+      {
+       "id": "capI",
+       "type": "capitalI",
+       "label": {
+        "en": "The pronoun I is a capital letter",
+        "es": "El pronombre I va en mayúscula"
+       }
+      },
+      {
+       "id": "caps",
+       "type": "sentenceCase",
+       "label": {
+        "en": "Sentences start with a capital letter",
+        "es": "Las frases empiezan con mayúscula"
+       }
+      }
+     ],
+     "rubric": [
+      {
+       "id": "c1",
+       "label": {
+        "en": "The other side is presented at its strongest.",
+        "es": "La otra parte aparece en su versión más fuerte."
+       }
+      },
+      {
+       "id": "c2",
+       "label": {
+        "en": "My proposal is limited, specific and could prove me wrong.",
+        "es": "Mi propuesta es limitada, concreta y podría quitarme la razón."
+       }
+      },
+      {
+       "id": "c3",
+       "label": {
+        "en": "Sentences vary in length, and each paragraph has one job.",
+        "es": "Las frases varían en longitud y cada párrafo tiene una función."
+       }
+      },
+      {
+       "id": "c4",
+       "label": {
+        "en": "The register is formal without being convoluted.",
+        "es": "El registro es formal sin ser enrevesado."
+       }
+      },
+      {
+       "id": "clarity",
+       "label": {
+        "en": "A listener who does not know me would understand every idea.",
+        "es": "Alguien que no me conoce entendería todas las ideas."
+       }
+      }
+     ],
+     "model": "Anyone who has stood in the queue on the ground floor of the town hall will understand the attraction of the new assistant. It answers at three in the morning. It speaks forty languages, it has never been on its lunch break, and for most questions, such as where to pay a fine or when the pool opens, it's simply better than what we have now. The case for it is strong, and I'd rather begin by admitting that.\n\nMy doubt concerns the people who don't know what their question is. Last month, while I was waiting to renew a parking permit, one man told the woman at the desk that he needed \"the paper for the house\". A machine would have offered him six kinds of paper. She asked who had died. It was his wife, and what he needed was not a document but somebody to tell him in which order to do things.\n\nIt's true that not everyone behind that desk is like her. Some are impatient; one, I remember, was asleep. To compare the best human being with an average machine is hardly fair, and the machine's worst day is probably better than ours.\n\nI would therefore propose an experiment rather than a war. For three months, the assistant should take every question first; however, one person should remain in the room, with a chair on both sides of the desk, for whoever leaves the screen without an answer. The city should count them, and ask each one what they had come for.\n\nIf hardly anyone sits down, I'll be glad to have been wrong, and the chair can be sold. I suspect that it'll be warm."
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "skill": "speaking",
+   "title": {
+    "en": "Speaking",
+    "es": "Expresión oral"
+   },
+   "intro": {
+    "en": "Record yourself (optional, saved only on this device) and rate yourself with the rubric. No speech recognition is used.",
+    "es": "Grábate (opcional, solo se guarda en este dispositivo) y valórate con la rúbrica. No se usa reconocimiento de voz."
+   },
+   "forms": [
+    {
+     "id": "A",
+     "challenge": {
+      "prompt": "\"The more information we have, the worse we decide.\" Give a structured talk of about three minutes: say what the statement gets right, define a key term, argue your position with evidence or a case, show the limits of your evidence, answer the strongest objection and close by returning to your opening.",
+      "promptEs": "«The more information we have, the worse we decide». Da una charla estructurada de unos tres minutos: di en qué acierta la frase, define un término clave, defiende tu postura con pruebas o un caso, muestra los límites de tus pruebas, responde a la objeción más fuerte y cierra volviendo al inicio.",
+      "seconds": [
+       150,
+       220
+      ],
+      "prepare": [
+       "opening scene",
+       "what it gets right",
+       "key term",
+       "my case + limits",
+       "strongest objection",
+       "return"
+      ],
+      "model": "My mother chose a house in four minutes. She walked in, she looked at the light on the kitchen floor, and she said yes. I've been trying to choose a mattress since February. So I've got a certain sympathy with this statement. What it gets right is that information costs something. Every review I read takes time, and after the thirtieth I know a great deal about other people's backs. But I think it depends on what we mean by \"worse\", by which I'd mean a decision that you'd want to undo a year later if you were honest. If that's the test, then I'm not sure that my mother won. The light was beautiful, and there was a river under the floor. We found that out in November. Let me take a case that matters more. Some years ago I worked with doctors who were choosing between two treatments. When we gave them three figures, they chose quickly, and they mostly agreed. When we gave them fifteen, they took longer, they disagreed, and they felt less sure. You could say that they'd got worse. But the disagreement was real. With three figures it had simply been invisible. Now, that's one hospital and eleven doctors, and I was the person who chose the three figures, so please don't build anything on it. The best objection, I think, is that nobody decides with fifteen. We say that we've considered everything, and then we choose the one we'd liked at the beginning, and use the rest as decoration. I've done that. I may be doing it at this moment. But that isn't an argument against information. It's an argument for writing down what you think before you look, so that you can catch yourself. So I'd change the statement slightly. The more information we have, the more we need to know what we were hoping to find. I bought the mattress yesterday. It was the first one I'd seen. My mother came to look at it, and she said that the light was lovely.",
+      "followUps": [
+       "Who should decide which three figures the doctors see?",
+       "Is there anything that you'd rather not know?",
+       "What would persuade you that you're wrong?"
+      ]
+     },
+     "rubric": [
+      {
+       "id": "c1",
+       "label": {
+        "en": "My talk had a clear line without announcing every step.",
+        "es": "Mi charla tuvo un hilo claro sin anunciar cada paso."
+       }
+      },
+      {
+       "id": "c2",
+       "label": {
+        "en": "I defined a key term and showed the limits of my evidence.",
+        "es": "Definí un término clave y mostré los límites de mis pruebas."
+       }
+      },
+      {
+       "id": "c3",
+       "label": {
+        "en": "I answered the strongest objection and returned to the opening.",
+        "es": "Respondí a la objeción más fuerte y volví al inicio."
+       }
+      },
+      {
+       "id": "fluency",
+       "label": {
+        "en": "I kept going without long pauses, and rephrased instead of stopping.",
+        "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+       }
+      },
+      {
+       "id": "clarity",
+       "label": {
+        "en": "A listener who does not know me would understand every idea.",
+        "es": "Alguien que no me conoce entendería todas las ideas."
+       }
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "challenge": {
+      "prompt": "\"A good leader never says 'I don't know'.\" Give a structured talk of about three minutes: say what the statement gets right, define a key term, argue your position with evidence or a case, show the limits of your evidence, answer the strongest objection and close by returning to your opening.",
+      "promptEs": "«A good leader never says \"I don't know\"». Da una charla estructurada de unos tres minutos: di en qué acierta la frase, define un término clave, defiende tu postura con pruebas o un caso, muestra los límites de tus pruebas, responde a la objeción más fuerte y cierra volviendo al inicio.",
+      "seconds": [
+       150,
+       220
+      ],
+      "prepare": [
+       "opening scene",
+       "what it gets right",
+       "key term",
+       "my case + limits",
+       "strongest objection",
+       "return"
+      ],
+      "model": "The engine stopped at about eleven at night, somewhere between two islands, and forty of us looked at the captain. He was perhaps twenty-six. I'd like you to keep him there for a moment, with everyone looking at him. The statement we've been given has something right in it, which is that people who are frightened aren't asking for information. If he'd said, \"I haven't the faintest idea,\" there'd have been forty people in the water. So I don't want to pretend that it's a stupid thing to believe. But it depends on what we mean by \"I don't know\". There's one kind that closes a door: I don't know, and that's that. And there's another that opens one, by which I mean, I don't know yet, and here's who's finding out. I'd argue that the second isn't the opposite of leading. It's most of the job. I worked for six years under a director who was never in doubt about anything, and it took us five of them to discover that everybody in the building knew about a certain problem, and that each of us had assumed that he knew too. Nobody had told him. Why would you tell someone like that? Now, that's one man, and I was glad when he retired, so you should probably take my evidence with some caution. The strongest objection, I think, is that this is a luxury. It's all very well in an office, but there are moments, in surgery, or in a storm, when a doubt spoken aloud can kill. I accept that there's a time for it, and that the time isn't always now. But the best surgeons I've met do say it. They say it before, in the corridor, to the whole team: \"Here's what I'm not sure about, so watch for it.\" So, back to the boat. He looked at us, and he said, \"I don't know what's wrong with it. Jonas does engines, and Jonas is already down there. What I do know is that we're not sinking, and that there's soup.\" I've forgotten what it was, with the engine. I'd follow that man anywhere.",
+      "followUps": [
+       "What if Jonas hadn't known either?",
+       "Do we forgive this sentence equally in men and in women?",
+       "When did you last pretend to know something?"
+      ]
+     },
+     "rubric": [
+      {
+       "id": "c1",
+       "label": {
+        "en": "My talk had a clear line without announcing every step.",
+        "es": "Mi charla tuvo un hilo claro sin anunciar cada paso."
+       }
+      },
+      {
+       "id": "c2",
+       "label": {
+        "en": "I defined a key term and showed the limits of my evidence.",
+        "es": "Definí un término clave y mostré los límites de mis pruebas."
+       }
+      },
+      {
+       "id": "c3",
+       "label": {
+        "en": "I answered the strongest objection and returned to the opening.",
+        "es": "Respondí a la objeción más fuerte y volví al inicio."
+       }
+      },
+      {
+       "id": "fluency",
+       "label": {
+        "en": "I kept going without long pauses, and rephrased instead of stopping.",
+        "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+       }
+      },
+      {
+       "id": "clarity",
+       "label": {
+        "en": "A listener who does not know me would understand every idea.",
+        "es": "Alguien que no me conoce entendería todas las ideas."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

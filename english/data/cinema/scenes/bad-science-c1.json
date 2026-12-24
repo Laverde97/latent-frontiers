@@ -1,0 +1,405 @@
+{
+ "id": "bad-science-c1",
+ "title": "How evidence gets distorted",
+ "level": "C1",
+ "week": 22,
+ "topic": "science",
+ "minutes": 65,
+ "register": "neutral",
+ "goal": {
+  "en": "Follow a very fast speaker through an argument about evidence, and evaluate his strongest claim.",
+  "es": "Seguir a un ponente muy rápido en un argumento sobre la evidencia y valorar su afirmación más fuerte."
+ },
+ "media": {
+  "provider": "whole-video",
+  "videoTitle": "Battling bad science — Ben Goldacre",
+  "publisher": "TED",
+  "url": "https://www.ted.com/talks/ben_goldacre_battling_bad_science",
+  "checkedAt": "2026-12-23",
+  "embed": {
+   "kind": "ted",
+   "src": "https://embed.ted.com/talks/ben_goldacre_battling_bad_science"
+  },
+  "evidence": {
+   "method": "official-transcript",
+   "url": "https://www.ted.com/talks/ben_goldacre_battling_bad_science/transcript"
+  },
+  "playback": {
+   "status": "played",
+   "note": "Played in TED's official player on 2026-12-23: time advanced, not muted (automated browser). Nobody has confirmed the sound by ear yet."
+  },
+  "accentInfo": {
+   "value": null,
+   "basis": "TED does not document the speaker's accent."
+  },
+  "rights": {
+   "en": "© TED. Shown only in TED's own player; no text or video is copied.",
+   "es": "© TED. Solo se muestra en el reproductor de TED; no se copia ni el texto ni el vídeo."
+  },
+  "onScreenText": {
+   "en": "The speaker is very fast, uses strong informal language and makes a couple of adult jokes. Slides with headlines and graphs carry part of the meaning. Figures and examples are from 2011.",
+   "es": "El ponente va muy rápido, usa lenguaje informal fuerte y hace un par de chistes para adultos. Las diapositivas con titulares y gráficos llevan parte del significado. Las cifras y ejemplos son de 2011."
+  }
+ },
+ "cues": [],
+ "expressions": [
+  {
+   "id": "a-foregone-conclusion",
+   "text": "a foregone conclusion",
+   "register": "neutral",
+   "meaning": {
+    "en": "a result that is certain before it happens",
+    "es": "un resultado cantado"
+   },
+   "example": "Her victory was a foregone conclusion."
+  },
+  {
+   "id": "ring-alarm-bells",
+   "text": "ring alarm bells",
+   "register": "neutral",
+   "meaning": {
+    "en": "make you suspect that something is wrong",
+    "es": "hacer saltar las alarmas"
+   },
+   "example": "That sentence should ring alarm bells."
+  },
+  {
+   "id": "rig",
+   "text": "rig",
+   "register": "informal",
+   "meaning": {
+    "en": "arrange something dishonestly to get the result you want",
+    "es": "amañar"
+   },
+   "example": "They rigged the vote."
+  },
+  {
+   "id": "in-plain-sight",
+   "text": "in plain sight",
+   "register": "neutral",
+   "meaning": {
+    "en": "easy to see, although nobody notices",
+    "es": "a la vista de todos"
+   },
+   "example": "The error had been in plain sight for years."
+  },
+  {
+   "id": "unpick",
+   "text": "unpick",
+   "register": "neutral",
+   "meaning": {
+    "en": "examine something carefully, part by part",
+    "es": "desentrañar, desmenuzar"
+   },
+   "example": "It took months to unpick the evidence."
+  }
+ ],
+ "watch": {
+  "intro": {
+   "en": "He moves from funny examples to a serious accusation. Where does the tone change, and what is the accusation?",
+   "es": "Pasa de ejemplos divertidos a una acusación seria. ¿Dónde cambia el tono y cuál es la acusación?"
+  }
+ },
+ "understand": {
+  "exercises": [
+   {
+    "id": "u1",
+    "type": "mcq",
+    "prompt": "What is the overall argument of the talk?",
+    "options": [
+     "Evidence is distorted in newspapers and, more seriously, by hiding trial results.",
+     "Newspapers should not be allowed to write about medicine.",
+     "Most medicines have no real effect on patients."
+    ],
+    "answer": 0,
+    "kind": "gist",
+    "explanation": {
+     "en": "The funny newspaper examples prepare the serious point about missing trials.",
+     "es": "Los ejemplos graciosos de prensa preparan el punto serio sobre los ensayos ocultos."
+    },
+    "evidence": {
+     "en": "The whole talk; the change comes when he turns to industry",
+     "es": "Toda la charla; el cambio llega al hablar de la industria"
+    }
+   },
+   {
+    "id": "u2",
+    "type": "mcq",
+    "prompt": "Why does he mention his dead cat?",
+    "options": [
+     "To show how worthless a certain title is",
+     "To explain why he became a doctor",
+     "To introduce a study about animals"
+    ],
+    "answer": 0,
+    "kind": "detail",
+    "explanation": {
+     "en": "The cat obtained the same certificate as a television expert, by post.",
+     "es": "La gata obtuvo por correo el mismo certificado que una experta de la tele."
+    },
+    "evidence": {
+     "en": "The section on authority as weak evidence",
+     "es": "La sección sobre la autoridad como prueba débil"
+    }
+   },
+   {
+    "id": "u3",
+    "type": "mcq",
+    "prompt": "What is wrong with the claim about olive oil and wrinkles?",
+    "options": [
+     "People who eat it differ in many other ways.",
+     "The researchers never measured the wrinkles.",
+     "Olive oil had been given in too high a dose."
+    ],
+    "answer": 0,
+    "kind": "inference",
+    "explanation": {
+     "en": "Wealth, outdoor work and smoking could explain the difference: confounders.",
+     "es": "Riqueza, trabajo al aire libre y tabaco pueden explicarlo: factores de confusión."
+    },
+    "evidence": {
+     "en": "The part about observational studies",
+     "es": "La parte sobre estudios observacionales"
+    }
+   },
+   {
+    "id": "u4",
+    "type": "mcq",
+    "prompt": "What was missing from the fish oil trial in schools?",
+    "options": [
+     "A group of pupils who didn't receive the pills",
+     "The permission of the pupils' parents",
+     "A test at the end of the year"
+    ],
+    "answer": 0,
+    "kind": "detail",
+    "explanation": {
+     "en": "Children improve as they get older, and expectations also have an effect.",
+     "es": "Los niños mejoran al crecer y las expectativas también influyen."
+    },
+    "evidence": {
+     "en": "The part about the 3,000 children",
+     "es": "La parte sobre los 3.000 niños"
+    }
+   },
+   {
+    "id": "u5",
+    "type": "mcq",
+    "prompt": "He says that a certain result was \"a foregone conclusion\". What does the phrase mean?",
+    "options": [
+     "It was certain from the beginning.",
+     "It was forgotten by everyone.",
+     "It was found by accident."
+    ],
+    "answer": 0,
+    "kind": "vocab",
+    "explanation": {
+     "en": "If you give the old drug in a huge dose, the new one must look better.",
+     "es": "Si das el fármaco viejo en dosis enorme, el nuevo por fuerza parece mejor."
+    },
+    "evidence": {
+     "en": "The part about comparing a new drug with an old one",
+     "es": "La parte sobre comparar un fármaco nuevo con uno antiguo"
+    }
+   },
+   {
+    "id": "u6",
+    "type": "mcq",
+    "prompt": "What does his example of tossing a coin explain?",
+    "options": [
+     "Hiding half of the results can make anything look true.",
+     "Medical trials depend mainly on luck.",
+     "Doctors choose treatments at random."
+    ],
+    "answer": 0,
+    "kind": "inference",
+    "explanation": {
+     "en": "If you only report heads, the coin seems to have two heads.",
+     "es": "Si solo cuentas las caras, la moneda parece tener dos caras."
+    },
+    "evidence": {
+     "en": "The part about the drug he prescribed himself",
+     "es": "La parte sobre el fármaco que él mismo recetó"
+    }
+   },
+   {
+    "id": "u7",
+    "type": "mcq",
+    "prompt": "What is his attitude in the last part of the talk?",
+    "options": [
+     "Indignant, but confident that openness can help",
+     "Resigned, because nothing can be done",
+     "Amused by the mistakes of his colleagues"
+    ],
+    "answer": 0,
+    "kind": "inference",
+    "explanation": {
+     "en": "He calls it a huge ethical problem and defends sunlight as the best remedy.",
+     "es": "Lo llama un enorme problema ético y defiende la transparencia como remedio."
+    },
+    "evidence": {
+     "en": "Closing minute",
+     "es": "Último minuto"
+    }
+   },
+   {
+    "id": "u8",
+    "type": "mcq",
+    "prompt": "What does the graph in the shape of a funnel show?",
+    "options": [
+     "Small studies with bad results are missing.",
+     "Large studies are more expensive than small ones.",
+     "The number of studies grows every year."
+    ],
+    "answer": 0,
+    "kind": "detail",
+    "explanation": {
+     "en": "There's an empty corner where small negative trials should be.",
+     "es": "Hay una esquina vacía donde deberían estar los ensayos pequeños negativos."
+    },
+    "evidence": {
+     "en": "The part about how to detect missing data",
+     "es": "La parte sobre cómo detectar datos ausentes"
+    }
+   }
+  ]
+ },
+ "repeat": {
+  "moment": {
+   "en": "Go to the coin example. He speaks at great speed, but he stops before the conclusion. Copy a single sentence at half speed, then at his speed, keeping the same stressed words.",
+   "es": "Ve al ejemplo de la moneda. Habla rapidísimo, pero se detiene antes de la conclusión. Imita una sola frase a media velocidad y luego a la suya, con las mismas palabras acentuadas."
+  },
+  "lines": [
+   {
+    "text": "We want to know your reasons for believing it.",
+    "es": "Queremos saber tus razones para creerlo."
+   },
+   {
+    "text": "What else could it possibly have been?",
+    "es": "¿Qué otra cosa pudo haber sido?"
+   },
+   {
+    "text": "If you hide half the data, you can prove anything.",
+    "es": "Si escondes la mitad de los datos, puedes probar cualquier cosa."
+   }
+  ]
+ },
+ "speak": {
+  "challenge": {
+   "prompt": "Explain the problem of missing trials to an intelligent friend who isn't a scientist, using an analogy of your own (not a coin). Then evaluate the talk itself: which of his rhetorical choices helps his case, which might damage it, and what evidence you'd ask him for.",
+   "promptEs": "Explica el problema de los ensayos ocultos a un amigo inteligente que no es científico, con una analogía propia (no la moneda). Luego valora la charla: qué recurso retórico le ayuda, cuál podría perjudicarle y qué pruebas le pedirías.",
+   "seconds": [
+    130,
+    190
+   ],
+   "think": "Look for the analogy in something you did this week: shopping, football, messages, cooking.",
+   "prepare": [
+    "my analogy",
+    "what it explains",
+    "a choice that helps",
+    "a choice that may hurt",
+    "what I'd ask him"
+   ],
+   "model": "Imagine that you're choosing a restaurant, and every review's wonderful. Forty reviews, five stars each. What you don't know is that the owner reads each one first and only posts the ones he likes. Nobody's lied to you. Every review is real. And you still get food poisoning. That's more or less what he says has happened with some medicines, and the frightening part is that he's a doctor, he read everything that he could, and he prescribed one of them. As for the talk, I think that the jokes are doing serious work. By the time he gets to the difficult part, you've already learned what a control group is from a story about fish oil, and you're on his side. But I can see how it might backfire. He's quite rude about one particular person, and if you happened to like her, you'd have stopped listening before the important bit. He also speaks so fast that you can't check anything as he goes, which is a little ironic, given the subject. What I'd ask him is how things have changed since then. The talk's from 2011, and before I repeated any of those figures in public, I'd want to know whether they're still true.",
+   "followUps": [
+    "Is ridicule ever a fair argument?",
+    "Who should pay to publish the uninteresting results?",
+    "Have you ever left your own \"negative trial\" in a drawer?"
+   ]
+  },
+  "rubric": [
+   {
+    "id": "c1",
+    "label": {
+     "en": "My analogy explained missing data accurately.",
+     "es": "Mi analogía explicó bien los datos ausentes."
+    }
+   },
+   {
+    "id": "c2",
+    "label": {
+     "en": "I evaluated the rhetoric as well as the content.",
+     "es": "Valoré la retórica además del contenido."
+    }
+   },
+   {
+    "id": "fluency",
+    "label": {
+     "en": "I kept going without long pauses, and rephrased instead of stopping.",
+     "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+    }
+   },
+   {
+    "id": "clarity",
+    "label": {
+     "en": "A listener who does not know me would understand every idea.",
+     "es": "Alguien que no me conoce entendería todas las ideas."
+    }
+   }
+  ]
+ },
+ "remember": {
+  "items": [
+   "a-foregone-conclusion",
+   "ring-alarm-bells",
+   "rig",
+   "in-plain-sight",
+   "unpick"
+  ],
+  "exercises": [
+   {
+    "id": "m1",
+    "type": "gap",
+    "prompt": "The result was a foregone ___.",
+    "accept": [
+     "conclusion"
+    ],
+    "expr": "a-foregone-conclusion"
+   },
+   {
+    "id": "m2",
+    "type": "mcq",
+    "prompt": "\"They ___ the competition so that his cousin would win.\"",
+    "options": [
+     "rigged",
+     "unpicked",
+     "rang"
+    ],
+    "answer": 0,
+    "expr": "rig"
+   },
+   {
+    "id": "m3",
+    "type": "gap",
+    "prompt": "A perfect result in a tiny study should ring alarm ___.",
+    "accept": [
+     "bells"
+    ],
+    "expr": "ring-alarm-bells"
+   },
+   {
+    "id": "m4",
+    "type": "order",
+    "prompt": "Put the words in order.",
+    "words": [
+     "The",
+     "error",
+     "had",
+     "been",
+     "in",
+     "plain",
+     "sight",
+     "for",
+     "years."
+    ],
+    "accept": [
+     "The error had been in plain sight for years."
+    ],
+    "expr": "in-plain-sight"
+   }
+  ]
+ },
+ "review": {
+  "status": "pending-human-review"
+ }
+}

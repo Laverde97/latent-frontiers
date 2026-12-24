@@ -1,0 +1,157 @@
+{
+ "id": "d-w26-the-conversation-that-matters",
+ "title": "The conversation that matters",
+ "level": "C1",
+ "minutes": 4,
+ "goal": {
+  "en": "Welcome a challenge, build on it, ask real questions and let the conversation take you somewhere new.",
+  "es": "Acoger un reto, construir sobre él, hacer preguntas de verdad y dejar que la conversación te lleve a un sitio nuevo."
+ },
+ "setting": {
+  "en": "After your final presentation, Professor Lindgren, whose work you've quoted, comes up to you with a cup of tea. There are no slides now.",
+  "es": "Tras tu presentación final, la profesora Lindgren, cuyo trabajo has citado, se te acerca con una taza de té. Ya no hay diapositivas."
+ },
+ "roles": {
+  "bot": "Professor Lindgren"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "You quoted me on slide four. I ought to warn you that I no longer believe it.",
+   "es": "Me citaste en la diapositiva cuatro. Debo advertirte de que ya no lo creo.",
+   "options": [
+    {
+     "text": "Don't you? I'd love to know what changed your mind.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "Real interest, and the auxiliary does the work.",
+      "es": "Interés real, y el auxiliar hace el trabajo."
+     }
+    },
+    {
+     "text": "Oh. Which part?",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "A useful question. Show that you're curious, not frightened.",
+      "es": "Pregunta útil. Muestra curiosidad, no miedo."
+     }
+    },
+    {
+     "text": "But it's in your book.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "She knows. She wrote it.",
+      "es": "Lo sabe. Lo escribió ella."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Twelve more years of data, mainly. And a student who asked me a question I couldn't answer. It rather spoiled my summer.",
+   "es": "Doce años más de datos, sobre todo. Y un estudiante que me hizo una pregunta que no supe responder. Me estropeó el verano.",
+   "options": [
+    {
+     "text": "What was the question? If you don't mind my asking; I may have the same problem on slide seven.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "You follow her, and you link it to your own work.",
+      "es": "La sigues y lo enlazas con tu trabajo."
+     }
+    },
+    {
+     "text": "That must have been difficult.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Warm. There's a door open here: go through it.",
+      "es": "Cálido. Hay una puerta abierta: cruza."
+     }
+    },
+    {
+     "text": "I'm sorry about your summer.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "She was joking. You've missed the interesting half.",
+      "es": "Bromeaba. Te perdiste la mitad interesante."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "He asked who'd been left out of my sample. I said \"nobody important\". And then I heard myself.",
+   "es": "Me preguntó a quién había dejado fuera de mi muestra. Dije «nadie importante». Y entonces me oí.",
+   "options": [
+    {
+     "text": "That's a frightening sentence, and I could easily have said it. I left out everyone who refused to be interviewed.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "You own up, and the conversation becomes real.",
+      "es": "Lo reconoces, y la conversación se vuelve de verdad."
+     }
+    },
+    {
+     "text": "And who had been left out?",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "A good question. She'll enjoy it.",
+      "es": "Buena pregunta. La disfrutará."
+     }
+    },
+    {
+     "text": "My sample was very good, I think.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "She's just told you how that sounds.",
+      "es": "Acaba de contarte cómo suena eso."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "The study I'd really like to read is always about the people who refused. What do you suppose they'd have told you?",
+   "es": "El estudio que de verdad quisiera leer trata siempre de quienes se negaron. ¿Qué crees que te habrían contado?",
+   "options": [
+    {
+     "text": "I can only guess, but one of them laughed before he hung up. I've been wondering about that laugh ever since.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "A concrete detail, honestly uncertain.",
+      "es": "Un detalle concreto y una duda sincera."
+     }
+    },
+    {
+     "text": "Perhaps that they were busy.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Possible. Go one step deeper.",
+      "es": "Posible. Da un paso más."
+     }
+    },
+    {
+     "text": "It doesn't matter now. The project's finished.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "The project is. The conversation isn't.",
+      "es": "El proyecto sí. La conversación no."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Then ring him again. Don't interview him. Ask him what was funny. And let me know. I'm rather serious about that.",
+   "es": "Entonces vuelve a llamarlo. No lo entrevistes. Pregúntale qué tenía gracia. Y cuéntamelo. Lo digo bastante en serio.",
+   "end": true
+  }
+ }
+}

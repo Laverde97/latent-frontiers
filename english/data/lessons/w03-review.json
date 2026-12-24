@@ -1,0 +1,418 @@
+{
+ "id": "w03-review",
+ "kind": "review",
+ "structure": 2,
+ "title": "Week 3 check: people and places",
+ "level": "A1",
+ "week": 3,
+ "minutes": 45,
+ "objectives": [
+  {
+   "en": "I can present a person and a place that I love, and ask about yours.",
+   "es": "Puedo presentar a una persona y un lugar que quiero, y preguntar por los tuyos."
+  }
+ ],
+ "prerequisites": [
+  "w03-l1",
+  "w03-l2",
+  "w03-l3",
+  "w03-l4",
+  "w03-l5"
+ ],
+ "vocabIds": [],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Today you can describe people and places. Send a voice message in English to someone this week: \"There is a great café on my street…\"",
+  "es": "Hoy ya puedes describir personas y lugares. Esta semana manda a alguien un mensaje de voz en inglés: «There is a great café on my street…»."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "The new roommate",
+   "lines": [
+    {
+     "speaker": "Grace",
+     "text": "So, what's he like?",
+     "es": "Bueno, ¿y cómo es?"
+    },
+    {
+     "speaker": "Liam",
+     "text": "His name is Hugo. He's 27, and he's a nurse at the children's hospital.",
+     "es": "Se llama Hugo. Tiene 27 años y es enfermero en el hospital infantil."
+    },
+    {
+     "speaker": "Grace",
+     "text": "Is he friendly?",
+     "es": "¿Es simpático?"
+    },
+    {
+     "speaker": "Liam",
+     "text": "Very. A little shy. And he has his grandmother's piano.",
+     "es": "Mucho. Un poco tímido. Y tiene el piano de su abuela."
+    },
+    {
+     "speaker": "Grace",
+     "text": "A piano? Where? There's a bed and a desk in that room.",
+     "es": "¿Un piano? ¿Dónde? En esa habitación hay una cama y un escritorio."
+    },
+    {
+     "speaker": "Liam",
+     "text": "Between the window and the door?",
+     "es": "¿Entre la ventana y la puerta?"
+    },
+    {
+     "speaker": "Grace",
+     "text": "Liam, there isn't any space between the window and the door!",
+     "es": "Liam, ¡no hay espacio entre la ventana y la puerta!"
+    },
+    {
+     "speaker": "Liam",
+     "text": "In the living room, then? He plays really well. And he makes his mother's soup every Sunday.",
+     "es": "¿En la sala, entonces? Toca muy bien. Y todos los domingos hace la sopa de su madre."
+    },
+    {
+     "speaker": "Grace",
+     "text": "Soup? OK. Call him.",
+     "es": "¿Sopa? Está bien. Llámalo."
+    }
+   ],
+   "intro": {
+    "en": "New situation: Liam and Grace have a free room. Liam met a person today.",
+    "es": "Situación nueva: Liam y Grace tienen una habitación libre. Liam conoció hoy a una persona."
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What does Hugo do?",
+     "options": [
+      "He's a nurse.",
+      "He's a piano teacher.",
+      "He's a cook."
+     ],
+     "answer": 0,
+     "quote": [
+      "His name is Hugo. He's 27, and he's a nurse at the children's hospital."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Whose piano is it?",
+     "options": [
+      "His grandmother's",
+      "His mother's",
+      "His neighbor's"
+     ],
+     "answer": 0,
+     "quote": [
+      "Very. A little shy. And he has his grandmother's piano."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What is Grace's first problem?",
+     "options": [
+      "The room has no space.",
+      "She doesn't like music.",
+      "Hugo is too shy."
+     ],
+     "answer": 0,
+     "quote": [
+      "Liam, there isn't any space between the window and the door!"
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "Why does Grace say yes at the end?",
+     "options": [
+      "She likes the soup idea.",
+      "She knows Hugo's mother.",
+      "The room is very big."
+     ],
+     "answer": 0,
+     "quote": [
+      "In the living room, then? He plays really well. And he makes his mother's soup every Sunday.",
+      "Soup? OK. Call him."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "There isn't any space in that room.",
+     "accept": [
+      "There isn't any space in that room."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "Welcome to my street",
+   "text": "Hi! I'm Bea, I'm 11, and this is my street. It's a short street with nineteen houses and one big tree.\n\nAt number 1 there is a bakery. Mr. Aldo is the baker. He is short and round, and he sings all day. My brother says he is noisy. I think he is happy.\n\nAcross from the bakery there is a yellow house. The Kim twins live there. They have the same hair, the same glasses and the same shoes, but they aren't the same: Joon is funny and Min is very quiet. Min is my best friend.\n\nI live at number 12, between a doctor and a dog. The dog's name is Mayor. He has an owner, of course, but nobody knows the owner's name. Everybody knows Mayor.\n\nThere isn't a park or a movie theater here. But at six o'clock there are always people under the tree. My grandmother is there too, with her chair. If you are lost, ask her. She knows where everything is.",
+   "glossary": {
+    "twins": "gemelos",
+    "owner": "dueño, dueña",
+    "round": "redondo",
+    "lost": "perdido"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "How are the Kim twins different?",
+     "options": [
+      "One is funny and the other is quiet.",
+      "One has glasses and the other doesn't.",
+      "One is tall and the other is short."
+     ],
+     "answer": 0,
+     "quote": [
+      "Across from the bakery there is a yellow house. The Kim twins live there. They have the same hair, the same glasses and the same shoes, but they aren't the same: Joon is funny and Min is very quiet. Min is my best friend."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Who lives next to Bea?",
+     "options": [
+      "A doctor",
+      "Mr. Aldo",
+      "Her grandmother"
+     ],
+     "answer": 0,
+     "quote": [
+      "I live at number 12, between a doctor and a dog. The dog's name is Mayor. He has an owner, of course, but nobody knows the owner's name. Everybody knows Mayor."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What do people do at six o'clock?",
+     "options": [
+      "They meet under the tree.",
+      "They go to the movies.",
+      "They buy bread."
+     ],
+     "answer": 0,
+     "quote": [
+      "There isn't a park or a movie theater here. But at six o'clock there are always people under the tree. My grandmother is there too, with her chair. If you are lost, ask her. She knows where everything is."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What does Bea think of Mr. Aldo?",
+     "options": [
+      "He sings because he's happy.",
+      "He is too noisy at night.",
+      "He isn't a good baker."
+     ],
+     "answer": 0,
+     "quote": [
+      "At number 1 there is a bakery. Mr. Aldo is the baker. He is short and round, and he sings all day. My brother says he is noisy. I think he is happy."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "interaction",
+   "title": "Tell me about them",
+   "dialogue": "d-w03-tell-me-about-them",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "A person and a place",
+   "prompt": "Write to a new friend. Describe one person in your life (job, look, personality) and the place where you live (two things there are, one thing there isn't). Write 40–70 words.",
+   "promptEs": "Escribe a un amigo nuevo. Describe a una persona de tu vida (trabajo, aspecto, carácter) y el lugar donde vives (dos cosas que hay y una que no). Escribe 40–70 palabras.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 40,
+     "label": {
+      "en": "At least 40 words",
+      "es": "Al menos 40 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 80,
+     "label": {
+      "en": "No more than 80 words",
+      "es": "No más de 80 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\bthere('s| is| are)\\b"
+     ],
+     "label": {
+      "en": "Uses there is or there are",
+      "es": "Usa there is o there are"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "there (isn't|aren't)"
+     ],
+     "label": {
+      "en": "Says what there isn't",
+      "es": "Dice qué no hay"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(has|have)\\b"
+     ],
+     "label": {
+      "en": "Uses have or has",
+      "es": "Usa have o has"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "excludes",
+     "patterns": [
+      "\\b(he|she)\\s+(have|work|live)\\b"
+     ],
+     "label": {
+      "en": "The verb has -s with he and she",
+      "es": "El verbo lleva -s con he y she"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My friend can imagine the person and the place.",
+      "es": "Mi amigo puede imaginar a la persona y el lugar."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The adjectives are before the nouns.",
+      "es": "Los adjetivos van antes de los sustantivos."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Hi Tom! My best friend is Inés. She is a nurse, and she works at night. She is short, with long black hair, and she is very funny. We live on the same street in Granada. There is a small market, and there are three cafés, but there isn't a park. Inés has a big garden, so that is our park! What is your neighborhood like?"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "A person I love, a place I love",
+   "repeat": [
+    {
+     "text": "She has a big heart and a very small car.",
+     "es": "Tiene un gran corazón y un carro muy pequeño."
+    },
+    {
+     "text": "There's a little café behind the station.",
+     "es": "Hay un café pequeño detrás de la estación."
+    }
+   ],
+   "challenge": {
+    "prompt": "Talk for about one minute about one person (who, job, look, personality) and one place near your home (where it is, what there is). Finish with a question.",
+    "promptEs": "Habla más o menos un minuto de una persona (quién es, trabajo, aspecto, carácter) y un lugar cerca de tu casa (dónde está, qué hay). Termina con una pregunta.",
+    "seconds": [
+     45,
+     75
+    ],
+    "think": "Start with the face. Then the street. Don't translate: look and name.",
+    "prepare": [
+     "person",
+     "job",
+     "hair, eyes",
+     "what is he or she like",
+     "the place",
+     "a question"
+    ],
+    "model": "I want to tell you about my grandfather. His name is Samuel. He's 82, and he's tall and thin. He has white hair and big black glasses. He's a little shy, but he's very funny with his family. He doesn't work now, but he has a small garden behind his house. There are tomatoes, there's an old chair under a tree, and there isn't any internet! It's my favorite place because it's quiet. On Sundays, I sit next to him, and we don't talk much. And you? What is your favorite place?",
+    "followUps": [
+     "What does your best friend do on Sundays?",
+     "Who is your favorite neighbor?",
+     "Is there a quiet place near your work?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I described a person and a place.",
+      "es": "Describí a una persona y un lugar."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I finished with a question.",
+      "es": "Terminé con una pregunta."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  }
+ ]
+}

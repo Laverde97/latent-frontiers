@@ -1,0 +1,630 @@
+{
+ "id": "w25-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Explaining complex topics",
+ "level": "C1",
+ "week": 25,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can explain a complex idea to a non-expert with analogy, scale and a check of understanding.",
+   "es": "Puedo explicar una idea compleja a alguien no experto con analogía, escala y comprobación de comprensión."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w25-analogy",
+  "w25-oversimplify",
+  "w25-boil-down-to",
+  "w25-get-your-head-round",
+  "w25-counterintuitive",
+  "w25-the-gist",
+  "w25-a-rule-of-thumb",
+  "w25-break-down",
+  "w25-tangible"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Explain one thing from your work to a ten-year-old this week. Their first question will show you what you don't understand yet.",
+  "es": "Esta semana explica algo de tu trabajo a alguien de diez años. Su primera pregunta te mostrará lo que tú aún no entiendes."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Making it clear",
+   "items": [
+    "w25-analogy",
+    "w25-oversimplify",
+    "w25-boil-down-to",
+    "w25-get-your-head-round",
+    "w25-counterintuitive",
+    "w25-the-gist",
+    "w25-a-rule-of-thumb",
+    "w25-break-down",
+    "w25-tangible"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"I didn't catch every word, but I understood the main idea.\" I got…",
+     "options": [
+      "the gist.",
+      "the analogy.",
+      "the rule of thumb."
+     ],
+     "answer": 0,
+     "vocab": "w25-the-gist"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "It's a long report, but it all boils ___ to one question.",
+     "accept": [
+      "down"
+     ],
+     "vocab": "w25-boil-down-to"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Adding a road can make traffic worse.\" This is…",
+     "options": [
+      "counterintuitive.",
+      "tangible.",
+      "oversimplified."
+     ],
+     "answer": 0,
+     "vocab": "w25-counterintuitive"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "I've read it three times and I still can't get my head ___ it.",
+     "accept": [
+      "round",
+      "around"
+     ],
+     "vocab": "w25-get-your-head-round"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"The brain's like a computer, but only up to a point.\" After that point, the analogy…",
+     "options": [
+      "breaks down.",
+      "boils down.",
+      "gets the gist."
+     ],
+     "answer": 0,
+     "vocab": "w25-break-down"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "How a vaccine gets out of a fridge",
+   "lines": [
+    {
+     "speaker": "Presenter",
+     "text": "So, \"cold chain logistics\". I'm already asleep. Wake me up.",
+     "es": "«Logística de la cadena de frío». Ya me he dormido. Despiérteme.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bex",
+     "text": "Have you ever bought ice cream on a hot day and lived too far from the shop?",
+     "es": "¿Alguna vez has comprado helado un día de calor y vivías demasiado lejos de la tienda?",
+     "lang": "en-AU"
+    },
+    {
+     "speaker": "Presenter",
+     "text": "Every summer of my life.",
+     "es": "Todos los veranos de mi vida.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bex",
+     "text": "That's my job. Except that my ice cream leaves a factory in Belgium and it's going to a village that's eleven hours from the nearest road. And if it melts, you can't tell. It looks exactly the same. It just doesn't work any more.",
+     "es": "Ese es mi trabajo. Solo que mi helado sale de una fábrica en Bélgica y va a un pueblo a once horas de la carretera más cercana. Y si se derrite, no se nota. Tiene el mismo aspecto. Simplemente ya no funciona.",
+     "lang": "en-AU"
+    },
+    {
+     "speaker": "Presenter",
+     "text": "So how do you know?",
+     "es": "¿Y cómo lo saben?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bex",
+     "text": "There's a small square on the label that gets darker with heat. It's as if the ice cream could blush. If the square's as dark as the circle round it, or darker, you throw it away.",
+     "es": "Hay un cuadradito en la etiqueta que se oscurece con el calor. Es como si el helado pudiera sonrojarse. Si el cuadrado está tan oscuro como el círculo, o más, se tira.",
+     "lang": "en-AU"
+    },
+    {
+     "speaker": "Presenter",
+     "text": "And how often does that happen?",
+     "es": "¿Y con qué frecuencia pasa?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bex",
+     "text": "It varies a lot by place, and I'd be oversimplifying if I gave you one number. What I can tell you is that most of the chain is fine. It nearly always breaks in the same place, which is the last bit, on the back of a motorbike.",
+     "es": "Depende mucho del lugar, y simplificaría demasiado si le diera una cifra. Lo que puedo decirle es que casi toda la cadena va bien. Casi siempre se rompe en el mismo sitio, el último tramo, en la parte de atrás de una moto.",
+     "lang": "en-AU"
+    },
+    {
+     "speaker": "Presenter",
+     "text": "So it isn't really about fridges.",
+     "es": "Entonces no va de neveras.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bex",
+     "text": "It's about motorbikes. That's the part where the ice cream stops helping me, by the way. Nobody's ever died because I dropped an ice cream.",
+     "es": "Va de motos. Y ahí es donde el helado deja de servirme, por cierto. Nadie ha muerto porque se me cayera un helado.",
+     "lang": "en-AU"
+    }
+   ],
+   "intro": {
+    "en": "Bex works in vaccine logistics. A radio presenter asks her to explain \"cold chain\" to listeners. Note her three tools: an image, a scale, a limit.",
+    "es": "Bex trabaja en logística de vacunas. Un presentador le pide que explique la «cadena de frío». Anota sus tres herramientas: una imagen, una escala y un límite."
+   },
+   "shadow": [
+    1,
+    3,
+    8
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What makes the ice cream a good starting point?",
+     "options": [
+      "Every listener has had the experience.",
+      "Vaccines are made in the same factories.",
+      "Ice cream is transported by the same people."
+     ],
+     "answer": 0,
+     "quote": [
+      "Have you ever bought ice cream on a hot day and lived too far from the shop?"
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does \"as if the ice cream could blush\" explain?",
+     "options": [
+      "The label's change of colour",
+      "A vaccine that turns red",
+      "A driver who feels guilty"
+     ],
+     "answer": 0,
+     "quote": [
+      "There's a small square on the label that gets darker with heat. It's as if the ice cream could blush. If the square's as dark as the circle round it, or darker, you throw it away."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why doesn't she give a single number?",
+     "options": [
+      "One figure would hide big differences between places.",
+      "She's afraid that the presenter will check it.",
+      "She's forgotten the results of the last report."
+     ],
+     "answer": 0,
+     "quote": [
+      "It varies a lot by place, and I'd be oversimplifying if I gave you one number. What I can tell you is that most of the chain is fine. It nearly always breaks in the same place, which is the last bit, on the back of a motorbike."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "Where does the chain usually break?",
+     "options": [
+      "On the last part of the journey",
+      "In the factory in Belgium",
+      "In the fridge of the village"
+     ],
+     "answer": 0,
+     "quote": [
+      "It varies a lot by place, and I'd be oversimplifying if I gave you one number. What I can tell you is that most of the chain is fine. It nearly always breaks in the same place, which is the last bit, on the back of a motorbike."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "What does she do at the end?",
+     "options": [
+      "She shows where her own analogy stops working.",
+      "She apologises for having used a silly example.",
+      "She asks listeners to send money for fridges."
+     ],
+     "answer": 0,
+     "quote": [
+      "It's about motorbikes. That's the part where the ice cream stops helping me, by the way. Nobody's ever died because I dropped an ice cream."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "That's the part where the ice cream stops helping me, by the way.",
+     "accept": [
+      "That's the part where the ice cream stops helping me, by the way."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Analogy and scale: as if, much as, the equivalent of, times as… as",
+   "explanation": {
+    "en": "Analogies need exact grammar. As if / as though + past: unreal: It's as if the label could blush. Like + noun; as + clause: It works like a filter; it works as a filter would. Much as / just as…, so…: Just as a map leaves things out, so does a model. Scale: three times as many as; half the size of; the equivalent of a full bath; one in every six. Limits: up to a point; that's where the analogy breaks down.",
+    "es": "Las analogías exigen gramática exacta. As if / as though + pasado: irreal: It's as if the label could blush. Like + sustantivo; as + oración: It works like a filter; it works as a filter would. Much as / just as…, so…: Just as a map leaves things out, so does a model. Escala: three times as many as; half the size of; the equivalent of a full bath; one in every six. Límites: up to a point; that's where the analogy breaks down."
+   },
+   "table": {
+    "head": [
+     "Tool",
+     "Example"
+    ],
+    "rows": [
+     [
+      "unreal image",
+      "He talks as if he owned the place."
+     ],
+     [
+      "parallel",
+      "Just as cars need oil, so do teams need rest."
+     ],
+     [
+      "scale",
+      "It's twice as heavy as a bus."
+     ],
+     [
+      "limit",
+      "The comparison holds up to a point."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "If the Earth were the size of an apple, the air would be thinner than its skin.",
+     "es": "Si la Tierra fuera del tamaño de una manzana, el aire sería más fino que la piel."
+    },
+    {
+     "en": "The new model needs a tenth of the data.",
+     "es": "El modelo nuevo necesita una décima parte de los datos."
+    }
+   ],
+   "watchOut": {
+    "en": "Like + noun, as + job or function: \"She works as a doctor\" (she is one); \"She talks like a doctor\" (perhaps she isn't).",
+    "es": "Like + sustantivo, as + profesión o función: «She works as a doctor» (lo es); «She talks like a doctor» (quizá no lo sea)."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "This cable's three times as long ___ the old one.",
+     "accept": [
+      "as"
+     ],
+     "explanation": {
+      "en": "Times + as + adjective + as.",
+      "es": "Times + as + adjetivo + as."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"Habla como si fuera el jefe\" (he isn't the boss).",
+     "options": [
+      "He talks as if he were the boss.",
+      "He talks as he is the boss.",
+      "He talks like he would be the boss."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "As if + past (were): unreal.",
+      "es": "As if + pasado (were): irreal."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "Just as a recipe can be followed badly, ___ can a protocol.",
+     "accept": [
+      "so"
+     ],
+     "explanation": {
+      "en": "Just as…, so + auxiliary + subject.",
+      "es": "Just as…, so + auxiliar + sujeto."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"She used the shoe ___ a hammer.\" (the function was real)",
+     "options": [
+      "as",
+      "like if",
+      "than"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "As = in the function of.",
+      "es": "As = en función de."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "The complicated thing, on one page",
+   "prompt": "Explain a complex idea from your work or studies to an intelligent reader who knows nothing about it, in 200–240 words. Begin with something familiar, use one main analogy, give one sense of scale, say where the analogy breaks down and finish with why it matters. No unexplained technical words.",
+   "promptEs": "Explica una idea compleja de tu trabajo o estudios a un lector inteligente que no sabe nada de ella, en 200–240 palabras. Empieza por algo conocido, usa una analogía principal, da una idea de escala, di dónde deja de servir la analogía y termina con por qué importa. Sin tecnicismos sin explicar.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 180,
+     "label": {
+      "en": "At least 180 words",
+      "es": "Al menos 180 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 255,
+     "label": {
+      "en": "No more than 255 words",
+      "es": "No más de 255 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(like|as if|as though|just as|imagine|suppose|think of)\\b"
+     ],
+     "label": {
+      "en": "An analogy",
+      "es": "Una analogía"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(times|half|twice|one in|a tenth|as many|as much|per cent|thousand|million|hundred)\\b"
+     ],
+     "label": {
+      "en": "A sense of scale",
+      "es": "Una idea de escala"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(breaks down|up to a point|unlike|doesn't quite|isn't quite|stops|the difference is|where the comparison)\\b"
+     ],
+     "label": {
+      "en": "The limit of the analogy",
+      "es": "El límite de la analogía"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(matters?|important|so what|which is why|that is why|that's why|means that)\\b"
+     ],
+     "label": {
+      "en": "Why it matters",
+      "es": "Por qué importa"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I'd be happy to read it to a neighbour.",
+      "es": "Se lo leería a un vecino sin problema."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The reader could now ask a good question.",
+      "es": "El lector podría hacer ahora una buena pregunta."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Suppose that you've lost your keys somewhere between your office and your home. You wouldn't search every centimetre of the street with the same attention. You'd look harder in the places where keys are usually lost: the pocket of the other coat, the café, the grass where you took off your shoes. And if you didn't find them in the café after a good search, the grass would begin to look more promising, although nothing about the grass had changed.\n\nThat's very nearly the whole of a method that statisticians use to find lost ships. They divide the sea into squares and give each one a chance, based on what's known: the last message, the wind, the habits of captains. They search the best square first. If it's empty, they don't simply cross it off. They raise the chances of all the others a little, and start again.\n\nThe comparison with keys breaks down in one respect: you can be fairly sure that you've searched a café, whereas a robot four thousand metres down can pass right over a wreck and miss it. So even an empty square keeps a small chance.\n\nWhy does this matter? Because it's a way of being wrong usefully. Each failure moves the map. Most of us, having searched the café twice, go back and search it a third time, simply because the light's better there."
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Explain it to the taxi driver",
+   "repeat": [
+    {
+     "text": "I'm oversimplifying, but not much.",
+     "es": "Simplifico, pero no mucho."
+    },
+    {
+     "text": "That's where the analogy breaks down.",
+     "es": "Ahí la analogía deja de servir."
+    },
+    {
+     "text": "It all boils down to one question.",
+     "es": "Todo se reduce a una pregunta."
+    }
+   ],
+   "challenge": {
+    "prompt": "You're in a taxi, and the driver asks what you do. You've got two minutes before the station. Explain one complex idea from your work with a familiar start, an analogy, a scale and a limit. Check that you've been understood without sounding like a teacher. Then the driver says, \"So basically it's just…\" and gets it slightly wrong. Correct it kindly.",
+    "promptEs": "Vas en taxi y te preguntan a qué te dedicas. Tienes dos minutos antes de la estación. Explica una idea compleja con un inicio conocido, una analogía, una escala y un límite. Comprueba que te entienden sin sonar a profesor. Luego la persona al volante dice «So basically it's just…» y se equivoca un poco. Corrígelo con amabilidad.",
+    "seconds": [
+     110,
+     160
+    ],
+    "think": "What has the driver done today that's a little like your work?",
+    "prepare": [
+     "familiar start",
+     "analogy",
+     "scale",
+     "limit",
+     "a natural check",
+     "kind correction"
+    ],
+    "model": "What do I do? I teach computers to notice when hospital patients are getting worse. You know how, after a few years, you can hear that something's wrong with the car before any light comes on? You couldn't say exactly how. Well, a good nurse has that with people. The trouble is that at night there's one nurse for about twenty beds, so it's as if you were driving twenty cars at the same time, in the dark. The program listens to all twenty, and it says, \"Go and have a look at number seven.\" That's all. Where the car stops being a good example is that a car can't tell you it's frightened, and a patient can, and the program doesn't hear that. Does that happen to you, by the way, that a light comes on and there's nothing wrong? … Exactly, and what do you do the tenth time? You ignore it. That's the hardest part of my job, it's not finding sick people, it's not crying wolf. \"So basically it's just a robot nurse.\" Ha, my sister says that. It's closer to the light on your dashboard, I'd say. It's still you who has to stop the car. This is me, just by the clock. What's that noise, though? No, I'm joking.",
+    "followUps": [
+     "What does the driver know that you don't?",
+     "Which part of your work can't be explained to anyone?",
+     "When does simplifying become lying?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My analogy had a clear limit.",
+      "es": "Mi analogía tuvo un límite claro."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I corrected the summary without humiliating anyone.",
+      "es": "Corregí el resumen sin humillar a nadie."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "It's twice ___ big as I'd expected.",
+     "accept": [
+      "as"
+     ],
+     "explanation": {
+      "en": "Twice as + adjective + as.",
+      "es": "Twice as + adjetivo + as."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"Como si lo supiera todo\" (he doesn't):",
+     "options": [
+      "as if he knew everything",
+      "as he knows everything",
+      "like knowing he everything"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "As if + past: unreal.",
+      "es": "As if + pasado: irreal."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "I got the ___ of the lecture, but not the details.",
+     "accept": [
+      "gist"
+     ],
+     "vocab": "w25-the-gist"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"A rule of thumb\" is…",
+     "options": [
+      "practical, not exact.",
+      "strict and official.",
+      "old and forgotten."
+     ],
+     "answer": 0,
+     "vocab": "w25-a-rule-of-thumb"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "That",
+      "is",
+      "where",
+      "the",
+      "analogy",
+      "breaks",
+      "down."
+     ],
+     "accept": [
+      "That is where the analogy breaks down."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,569 @@
+{
+ "id": "w26-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Planning the final project",
+ "level": "C1",
+ "week": 26,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can plan a substantial project in English: a question worth answering, sources, risks and a realistic schedule.",
+   "es": "Puedo planificar un proyecto amplio en inglés: una pregunta que merezca respuesta, fuentes, riesgos y un calendario realista."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w26-narrow-down",
+  "w26-feasible",
+  "w26-milestone",
+  "w26-contingency-plan",
+  "w26-bite-off-more-than-you-can-chew",
+  "w26-deliverable",
+  "w26-hindsight",
+  "w26-loose-end",
+  "w26-set-out-to"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Say your question to three different people this week. If all three nod politely, it isn't sharp enough yet. If one of them argues, you've got a project.",
+  "es": "Di tu pregunta a tres personas esta semana. Si las tres asienten con educación, aún no es lo bastante afilada. Si una discute, tienes proyecto."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "reading",
+   "title": "The question that shrank",
+   "text": "Every year I ask my students to bring me the question for their final project, and every year the first version is enormous. \"How is artificial intelligence changing society?\" I've learned not to laugh. I ask them to put it on the table, where it sits like a whale, and we walk round it with a knife.\n\nLast autumn's whale belonged to Ferdinand, who'd worked as a bus driver before he came to us. \"Which society?\" I asked. The city, he said. \"Who in the city?\" Drivers. \"What's changed for them?\" He thought about it. There was a new program that decided the timetables. \"Since when?\" Since 2021. \"And what don't you know about it that you'd really like to know?\" There was a long pause, of the kind that supervisors are paid to survive. \"I'd like to know why nobody talks at the depot any more,\" he said.\n\nIt's hard to describe how much better that is. The first question could only have been answered by a library. The second could be answered by Ferdinand. The program, it turned out, had removed the seven minutes between shifts during which two drivers would be in the same room. It had been designed to avoid waste, and it had correctly identified those seven minutes as waste.\n\nHe interviewed twenty-two people. He'd planned thirty; I tell everyone to plan for a third less than they hope for, and nobody believes me. He nearly gave up in February, when the company stopped answering his emails, and he was saved by a retired driver with a box of old timetables.\n\nThe finished project was forty pages long. It never says that artificial intelligence is good or bad. In fact, the phrase appears twice. But I've read a great many bolder titles since, and I can't remember any of them. I remember the seven minutes.",
+   "glossary": {
+    "supervisor": "tutor, director",
+    "depot": "cochera",
+    "shift": "turno",
+    "timetable": "horario",
+    "waste": "desperdicio",
+    "bold": "audaz"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What does the image of the whale and the knife describe?",
+     "options": [
+      "Making a question smaller and more precise",
+      "Removing weak students from the course",
+      "Choosing a subject that's connected with nature"
+     ],
+     "answer": 0,
+     "quote": [
+      "Every year I ask my students to bring me the question for their final project, and every year the first version is enormous. \"How is artificial intelligence changing society?\" I've learned not to laugh. I ask them to put it on the table, where it sits like a whale, and we walk round it with a knife.",
+      "Last autumn's whale belonged to Ferdinand, who'd worked as a bus driver before he came to us. \"Which society?\" I asked. The city, he said. \"Who in the city?\" Drivers. \"What's changed for them?\" He thought about it. There was a new program that decided the timetables. \"Since when?\" Since 2021. \"And what don't you know about it that you'd really like to know?\" There was a long pause, of the kind that supervisors are paid to survive. \"I'd like to know why nobody talks at the depot any more,\" he said."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What makes the second question better, according to the writer?",
+     "options": [
+      "It's specific, and he's in a position to answer it.",
+      "It's more emotional, so readers will enjoy it.",
+      "It needs no interviews and no documents."
+     ],
+     "answer": 0,
+     "quote": [
+      "It's hard to describe how much better that is. The first question could only have been answered by a library. The second could be answered by Ferdinand. The program, it turned out, had removed the seven minutes between shifts during which two drivers would be in the same room. It had been designed to avoid waste, and it had correctly identified those seven minutes as waste."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What had the timetable program eliminated?",
+     "options": [
+      "A short time when drivers could talk",
+      "The jobs of some of the older drivers",
+      "The need for a depot in the city"
+     ],
+     "answer": 0,
+     "quote": [
+      "It's hard to describe how much better that is. The first question could only have been answered by a library. The second could be answered by Ferdinand. The program, it turned out, had removed the seven minutes between shifts during which two drivers would be in the same room. It had been designed to avoid waste, and it had correctly identified those seven minutes as waste."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What is implied by \"it had correctly identified those seven minutes as waste\"?",
+     "options": [
+      "The definition of waste was the problem.",
+      "The program had made a technical error.",
+      "The drivers had been wasting too much time."
+     ],
+     "answer": 0,
+     "quote": [
+      "It's hard to describe how much better that is. The first question could only have been answered by a library. The second could be answered by Ferdinand. The program, it turned out, had removed the seven minutes between shifts during which two drivers would be in the same room. It had been designed to avoid waste, and it had correctly identified those seven minutes as waste."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "What practical advice does the writer give?",
+     "options": [
+      "Plan to achieve less than you hope for.",
+      "Avoid contacting companies by email.",
+      "Choose a title which is as bold as possible."
+     ],
+     "answer": 0,
+     "quote": [
+      "He interviewed twenty-two people. He'd planned thirty; I tell everyone to plan for a third less than they hope for, and nobody believes me. He nearly gave up in February, when the company stopped answering his emails, and he was saved by a retired driver with a box of old timetables."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "vocab",
+   "title": "Planning something that lasts",
+   "items": [
+    "w26-narrow-down",
+    "w26-feasible",
+    "w26-milestone",
+    "w26-contingency-plan",
+    "w26-bite-off-more-than-you-can-chew",
+    "w26-deliverable",
+    "w26-hindsight",
+    "w26-loose-end",
+    "w26-set-out-to"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Three continents, five centuries, two weeks.\" You've…",
+     "options": [
+      "bitten off more than you can chew.",
+      "tied up nearly all the loose ends.",
+      "reached an early milestone already."
+     ],
+     "answer": 0,
+     "vocab": "w26-bite-off-more-than-you-can-chew"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "What if the company refuses? You need a ___ plan.",
+     "accept": [
+      "contingency",
+      "back-up",
+      "backup",
+      "fallback"
+     ],
+     "vocab": "w26-contingency-plan"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"How does music affect people?\" is too wide. You should…",
+     "options": [
+      "narrow it down.",
+      "set it out.",
+      "tie it up."
+     ],
+     "answer": 0,
+     "vocab": "w26-narrow-down"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "With ___, I'd have asked the drivers first.",
+     "accept": [
+      "hindsight"
+     ],
+     "vocab": "w26-hindsight"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"Can it really be done in the time we've got?\" Is it…",
+     "options": [
+      "feasible?",
+      "deliverable?",
+      "loose?"
+     ],
+     "answer": 0,
+     "vocab": "w26-feasible"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Purpose and precaution: so that, with a view to, in case, for fear of",
+   "explanation": {
+    "en": "Plans need purposes. To / in order to + verb: same subject. So that / in order that + subject + can/will/could/would: a different subject or a result you want: Record it so that others can check it. In order for + person + to: In order for the plan to work… With a view to + -ing (formal): with a view to publishing it. Precaution: in case + present (never \"in case that\"): Keep a copy in case the file is lost. For fear of + -ing. So as not to: so as not to lose time.",
+    "es": "Los planes necesitan propósitos. To / in order to + verbo: mismo sujeto. So that / in order that + sujeto + can/will/could/would: otro sujeto o resultado deseado: Record it so that others can check it. In order for + persona + to: In order for the plan to work… With a view to + -ing (formal): with a view to publishing it. Precaución: in case + presente (nunca «in case that»): Keep a copy in case the file is lost. For fear of + -ing. So as not to: so as not to lose time."
+   },
+   "table": {
+    "head": [
+     "Purpose",
+     "Example"
+    ],
+    "rows": [
+     [
+      "same subject",
+      "I went to the archive to check the dates."
+     ],
+     [
+      "another subject",
+      "I wrote it down so that he could read it."
+     ],
+     [
+      "formal goal",
+      "with a view to improving safety"
+     ],
+     [
+      "precaution",
+      "Take two pens in case one stops working."
+     ],
+     [
+      "negative",
+      "so as not to wake them"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "She numbered the interviews so that nobody could be identified.",
+     "es": "Numeró las entrevistas para que nadie pudiera ser identificado."
+    },
+    {
+     "en": "They kept quiet for fear of losing their jobs.",
+     "es": "Callaron por miedo a perder el empleo."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Para que yo pueda…\" = so that I can…, not \"for that I can\" or \"for I can\".",
+    "es": "«Para que yo pueda…» = so that I can…, no «for that I can» ni «for I can»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "\"Lo grabé para que pudieras oírlo.\"",
+     "options": [
+      "I recorded it so that you could hear it.",
+      "I recorded it for that you could hear it.",
+      "I recorded it for you could hear it."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "So that + subject + could.",
+      "es": "So that + sujeto + could."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "The study was designed with a view to ___ (improve) the timetable.",
+     "accept": [
+      "improving"
+     ],
+     "explanation": {
+      "en": "With a view to + -ing.",
+      "es": "With a view to + -ing."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "Take the number of the archive in ___ the company says no.",
+     "accept": [
+      "case"
+     ],
+     "explanation": {
+      "en": "In case + present: a precaution.",
+      "es": "In case + presente: precaución."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Which is correct?",
+     "options": [
+      "She whispered so as not to wake the baby.",
+      "She whispered for not wake the baby.",
+      "She whispered to don't wake the baby."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "So as not to + base form.",
+      "es": "So as not to + forma base."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "The one-page plan",
+   "prompt": "Write a one-page proposal (190–230 words) for your final project: the question, why it matters and to whom, what you'll read, whom you'll talk to, three milestones with dates, the greatest risk and your contingency plan. Public or invented information only: no confidential data.",
+   "promptEs": "Escribe una propuesta de una página (190–230 palabras) para tu proyecto final: la pregunta, por qué importa y a quién, qué leerás, con quién hablarás, tres hitos con fechas, el mayor riesgo y tu plan alternativo. Solo información pública o inventada: nada confidencial.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 170,
+     "label": {
+      "en": "At least 170 words",
+      "es": "Al menos 170 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 250,
+     "label": {
+      "en": "No more than 250 words",
+      "es": "No más de 250 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\?"
+     ],
+     "label": {
+      "en": "A real question",
+      "es": "Una pregunta de verdad"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(so that|in order to|with a view to|in case|so as)\\b"
+     ],
+     "label": {
+      "en": "Purpose or precaution",
+      "es": "Propósito o precaución"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(January|February|March|April|May|June|July|August|September|October|November|December|week \\w+|by the end of)\\b"
+     ],
+     "label": {
+      "en": "Milestones with dates",
+      "es": "Hitos con fechas"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(risk|if .{3,60} (refuse|refuses|fail|fails|say no|says no)|contingency|otherwise)\\b"
+     ],
+     "label": {
+      "en": "A risk and an alternative",
+      "es": "Un riesgo y una alternativa"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My question can be answered by me, in the time I've got.",
+      "es": "Puedo responder mi pregunta en el tiempo que tengo."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "Somebody would be glad to know the answer.",
+      "es": "A alguien le alegraría conocer la respuesta."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "My question is this: when a museum uses an automatic voice instead of a guide, what do visitors stop asking? It matters to small museums, which are being offered these systems at low prices, and it matters to me, because I worked as a guide for four summers and I remember the questions better than the answers.\n\nI'll read recent studies on audio guides and two public reports by the city's museums. I'll then spend three mornings in a museum which has both kinds of tour, listening to what people ask, and interview two guides and ten visitors. Nobody will be named, and I won't record children.\n\nThere are three milestones. By the end of January I'll have agreed the visits and written the interview questions. By the end of February I'll have finished the observations. The first draft will be ready on 20 March, so that a colleague can attack it before I present it in April.\n\nThe greatest risk is that the museum says no, for fear of appearing in a critical study. I'll therefore send them my questions in advance. If they still refuse, I'll use the visitors' books, which are public and go back to 1987, and compare what people wrote before and after the machines arrived. It would be a different project, but perhaps not a worse one."
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Pitch the plan",
+   "repeat": [
+    {
+     "text": "I've narrowed it down to one question.",
+     "es": "Lo he acotado a una pregunta."
+    },
+    {
+     "text": "I'll record it so that others can check it.",
+     "es": "Lo grabaré para que otros puedan comprobarlo."
+    },
+    {
+     "text": "With hindsight, I'd have begun earlier.",
+     "es": "A posteriori, habría empezado antes."
+    }
+   ],
+   "challenge": {
+    "prompt": "Explain your plan to a supervisor who's kind and very busy. Give the question in one sentence, how it got smaller, why you're the right person, what might go wrong and what you need from them this week. Then answer the worst question they could ask: \"So what?\"",
+    "promptEs": "Explica tu plan a una tutora amable y muy ocupada. Da la pregunta en una frase, cómo la acotaste, por qué eres la persona adecuada, qué puede salir mal y qué necesitas de ella esta semana. Luego responde a la peor pregunta posible: «So what?».",
+    "seconds": [
+     100,
+     150
+    ],
+    "think": "Say your question silently. Now take three words out.",
+    "prepare": [
+     "the question",
+     "how it shrank",
+     "why me",
+     "risk + plan B",
+     "what I need",
+     "so what?"
+    ],
+    "model": "It started as \"machines and culture\", which I realise is a library and not a question. I've narrowed it down to this: when a museum replaces a guide with a recorded voice, what do visitors stop asking? I noticed it because I used to be the guide. People would ask me where the painter was buried, and then, if I waited, they'd ask what they really wanted to know, which was usually about themselves. You can't do that with a button. What might go wrong is that the museum refuses, and in that case I'll go to the visitors' books. I've already seen one. In 1994 somebody wrote, \"The lady in green cried at number twelve and so did I.\" What I need from you this week's a letter with the university's name on it, so that they take me seriously, and ten minutes to tear my interview questions to pieces. And if you're going to ask me \"so what?\", I'd say this. We tend to measure what a new system answers. Nobody's writing down what people no longer ask it. If I can count that in one small museum, then somebody else could count it in a hospital.",
+    "followUps": [
+     "Isn't ten visitors too few?",
+     "What would make you change the question?",
+     "What will you do if you find that visitors prefer the machine?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My question fitted into one sentence.",
+      "es": "Mi pregunta cabía en una frase."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I answered \"So what?\" with something concrete.",
+      "es": "Respondí «So what?» con algo concreto."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "I'll send it today so ___ you can read it on the train.",
+     "accept": [
+      "that"
+     ],
+     "explanation": {
+      "en": "So that + subject + can.",
+      "es": "So that + sujeto + can."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"Con la perspectiva del tiempo…\"",
+     "options": [
+      "With hindsight…",
+      "With a view to…",
+      "In case…"
+     ],
+     "answer": 0,
+     "vocab": "w26-hindsight"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "Bring an umbrella in ___ it rains.",
+     "accept": [
+      "case"
+     ],
+     "explanation": {
+      "en": "In case + present: a precaution.",
+      "es": "In case + presente: precaución."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "To make a question smaller and more precise:",
+     "options": [
+      "to narrow it down",
+      "to bite it off",
+      "to tie it up"
+     ],
+     "answer": 0,
+     "vocab": "w26-narrow-down"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I",
+      "have",
+      "bitten",
+      "off",
+      "more",
+      "than",
+      "I",
+      "can",
+      "chew."
+     ],
+     "accept": [
+      "I have bitten off more than I can chew."
+     ]
+    }
+   ]
+  }
+ ]
+}

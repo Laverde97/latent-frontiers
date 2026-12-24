@@ -1,0 +1,615 @@
+{
+ "id": "w10-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Past Continuous vs Simple Past",
+ "level": "B1",
+ "week": 10,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can explain what interrupted an action and what I did next.",
+   "es": "Puedo explicar qué interrumpió una acción y qué hice después."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w10-slip",
+  "w10-trip-over",
+  "w10-spill",
+  "w10-drop",
+  "w10-bump-into",
+  "w10-burst",
+  "w10-rush",
+  "w10-all-of-a-sudden"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "The long action is the river; the short action is the stone that falls in. Use was/were + -ing for the river and the simple past for the stone.",
+  "es": "La acción larga es el río; la corta, la piedra que cae. Usa was/were + -ing para el río y el pasado simple para la piedra."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Small accidents",
+   "items": [
+    "w10-slip",
+    "w10-trip-over",
+    "w10-spill",
+    "w10-drop",
+    "w10-bump-into",
+    "w10-burst",
+    "w10-rush",
+    "w10-all-of-a-sudden"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "The floor was wet, and I…",
+     "options": [
+      "slipped.",
+      "tripped.",
+      "bumped."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "You slip on a wet surface.",
+      "es": "Se resbala (slip) en una superficie mojada."
+     },
+     "vocab": "w10-slip"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "\"Se me cayó el vaso.\" I ___ the glass.",
+     "accept": [
+      "dropped"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "fell",
+        "fall"
+       ],
+       "feedback": {
+        "en": "Fall has no object. You let the glass go: dropped.",
+        "es": "Fall no lleva objeto. Tú soltaste el vaso: dropped."
+       }
+      }
+     ],
+     "vocab": "w10-drop"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Guess who I ___ in the supermarket! My first teacher!\"",
+     "options": [
+      "bumped into",
+      "tripped over",
+      "rushed to"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Bump into someone = meet by chance.",
+      "es": "Bump into someone = encontrarse por casualidad."
+     },
+     "vocab": "w10-bump-into"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "Somebody left a bag on the stairs, and I tripped ___ it.",
+     "accept": [
+      "over"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "with",
+        "on"
+       ],
+       "feedback": {
+        "en": "In English you trip over something.",
+        "es": "En inglés se tropieza «over» algo."
+       }
+      }
+     ],
+     "vocab": "w10-trip-over"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "He told the joke, and everyone ___ out laughing.",
+     "options": [
+      "burst",
+      "bursted",
+      "was bursting"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Burst – burst – burst.",
+      "es": "Burst – burst – burst."
+     },
+     "vocab": "w10-burst"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "The river and the stone",
+   "explanation": {
+    "en": "Use the past continuous for the longer action in progress and the simple past for the short action that interrupts it. When usually goes before the short action; while goes before the long one. If the actions happen one after another, both are simple past: When the phone rang, I answered it.",
+    "es": "Usa el pasado continuo para la acción larga en curso y el pasado simple para la acción corta que la interrumpe. When suele ir antes de la corta; while, antes de la larga. Si las acciones van una tras otra, ambas van en pasado simple: When the phone rang, I answered it."
+   },
+   "table": {
+    "head": [
+     "Sentence",
+     "What it means"
+    ],
+    "rows": [
+     [
+      "When she arrived, we were eating.",
+      "We started before she arrived."
+     ],
+     [
+      "When she arrived, we ate.",
+      "She arrived first; then we ate."
+     ],
+     [
+      "While we were eating, she arrived.",
+      "Same as the first, other order."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I was crossing the road when I heard my name.",
+     "es": "Estaba cruzando la calle cuando oí mi nombre."
+    },
+    {
+     "en": "He broke his arm while he was painting the ceiling.",
+     "es": "Se rompió el brazo mientras pintaba el techo."
+    }
+   ],
+   "watchOut": {
+    "en": "\"While\" needs a verb after it; \"during\" needs a noun: while I was sleeping, during the night.",
+    "es": "«While» lleva un verbo detrás; «during», un sustantivo: while I was sleeping, during the night."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "I ___ (walk) home when I found this ring.",
+     "accept": [
+      "was walking"
+     ],
+     "explanation": {
+      "en": "Walking is the river; finding the ring is the stone.",
+      "es": "Caminar es el río; encontrar el anillo, la piedra."
+     },
+     "nearMiss": [
+      {
+       "answers": [
+        "walked"
+       ],
+       "feedback": {
+        "en": "The walk was in progress when you found it: was walking.",
+        "es": "El paseo estaba en curso: was walking."
+       }
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "While she was having a shower, somebody ___ (ring) the bell.",
+     "accept": [
+      "rang"
+     ],
+     "explanation": {
+      "en": "The short action: ring – rang.",
+      "es": "La acción corta: ring – rang."
+     },
+     "nearMiss": [
+      {
+       "answers": [
+        "ringed",
+        "rung"
+       ],
+       "feedback": {
+        "en": "Ring – rang – rung: here you need rang.",
+        "es": "Ring – rang – rung: aquí va rang."
+       }
+      }
+     ]
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"When the film finished, we ___ home.\"",
+     "options": [
+      "went",
+      "were going",
+      "have gone"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "One action after the other: two simple pasts.",
+      "es": "Una acción tras otra: dos pasados simples."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"I fell asleep ___ the concert.\"",
+     "options": [
+      "during",
+      "while",
+      "when"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The concert is a noun, so during.",
+      "es": "The concert es un sustantivo: during."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"When I got to the office, they were having a meeting.\" What came first?",
+     "options": [
+      "The meeting started.",
+      "I got to the office.",
+      "The two things started together."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The meeting was already in progress.",
+      "es": "La reunión ya estaba en curso."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "listening",
+   "title": "The ring in the soup",
+   "lines": [
+    {
+     "speaker": "Femi",
+     "text": "So I had this perfect plan to propose to my girlfriend. A nice restaurant, a violin, the ring in my pocket.",
+     "es": "Tenía un plan perfecto para pedirle matrimonio a mi novia. Un buen restaurante, un violín, el anillo en el bolsillo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Orla",
+     "text": "Oh, how romantic!",
+     "es": "¡Ay, qué romántico!",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Femi",
+     "text": "We were having the soup, and I was looking for the right words, when a waiter tripped over somebody's bag.",
+     "es": "Estábamos tomando la sopa y yo buscaba las palabras, cuando un camarero tropezó con un bolso.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Orla",
+     "text": "Oh no.",
+     "es": "Ay, no.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Femi",
+     "text": "He spilled a whole jug of water on me. I jumped up, slipped, and hit my head on the table.",
+     "es": "Me tiró encima una jarra entera de agua. Me levanté de un salto, resbalé y me di con la cabeza en la mesa.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Orla",
+     "text": "You're joking! And the ring?",
+     "es": "¡Estás de broma! ¿Y el anillo?",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Femi",
+     "text": "It flew out of my pocket. She found it in her soup while the waiter was calling an ambulance.",
+     "es": "Salió volando del bolsillo. Ella lo encontró en la sopa mientras el camarero llamaba a una ambulancia.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Orla",
+     "text": "So where did you ask her?",
+     "es": "¿Y dónde se lo pediste?",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Femi",
+     "text": "In A and E. I was holding ice on my head. She said yes before I finished the question.",
+     "es": "En urgencias. Yo sujetaba hielo en la cabeza. Dijo que sí antes de que acabara la pregunta.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Femi tells a colleague why he proposed in a hospital. Listen for the exact moment when things went wrong.",
+    "es": "Femi le cuenta a una compañera por qué pidió matrimonio en un hospital. Busca el momento exacto en que todo salió mal."
+   },
+   "shadow": [
+    2,
+    4,
+    6
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What was Femi doing when the waiter tripped?",
+     "options": [
+      "Thinking about what to say",
+      "Listening to the violin",
+      "Looking for the ring"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"I was looking for the right words.\"",
+      "es": "«I was looking for the right words»."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How did he hurt his head?",
+     "options": [
+      "He hit it on the table.",
+      "The jug fell on it.",
+      "The waiter fell on him."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "He jumped up, slipped and hit the table.",
+      "es": "Se levantó, resbaló y se dio con la mesa."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What is \"A and E\" in the UK?",
+     "options": [
+      "A hospital emergency unit",
+      "A large restaurant chain",
+      "A place for weddings"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Accident and Emergency. In the US it is the ER.",
+      "es": "Accident and Emergency (urgencias). En EE. UU. es the ER."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "I was looking for the right words when a waiter tripped.",
+     "accept": [
+      "I was looking for the right words when a waiter tripped."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "pronunciation",
+   "title": "Was and were almost disappear",
+   "focus": "Weak forms of was /wəz/ and were /wə/ in the middle of a sentence",
+   "tip": {
+    "en": "In the middle of a sentence was and were are short and weak. The listener hears the important words: LOOKing, WORDS, TRIPPED. At the end of a sentence, or in a short answer, they are strong: Yes, I was /wɒz/.",
+    "es": "En mitad de la frase, was y were son cortos y débiles. Se oyen las palabras importantes: LOOKing, WORDS, TRIPPED. Al final o en una respuesta corta son fuertes: Yes, I was /wɒz/."
+   },
+   "repeat": [
+    {
+     "text": "I was having a shower.",
+     "es": "Me estaba duchando.",
+     "ipa": "aɪ wəz ˈhævɪŋ ə ˈʃaʊə"
+    },
+    {
+     "text": "They were waiting outside.",
+     "es": "Estaban esperando fuera.",
+     "ipa": "ðeɪ wə ˈweɪtɪŋ aʊtˈsaɪd"
+    },
+    {
+     "text": "What was she doing?",
+     "es": "¿Qué estaba haciendo?",
+     "ipa": "wɒt wəz ʃi ˈduːɪŋ"
+    },
+    {
+     "text": "Were you asleep? Yes, I was.",
+     "es": "¿Dormías? Sí.",
+     "ipa": "wə ju əˈsliːp jes aɪ ˈwɒz"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "dictation",
+     "audio": "They were waiting for the bus when it started to snow.",
+     "accept": [
+      "They were waiting for the bus when it started to snow."
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "In which sentence is \"was\" strong?",
+     "options": [
+      "Yes, I was.",
+      "I was sleeping.",
+      "It was raining."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "At the end of the sentence nothing follows it, so it is strong.",
+      "es": "Al final no le sigue nada, así que es fuerte."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "It all went wrong",
+   "repeat": [
+    {
+     "text": "I was carrying six glasses when somebody opened the door.",
+     "es": "Llevaba seis vasos cuando alguien abrió la puerta."
+    },
+    {
+     "text": "All of a sudden, the lights went out.",
+     "es": "De repente se fue la luz."
+    },
+    {
+     "text": "While I was apologising, I dropped the cake.",
+     "es": "Mientras me disculpaba, se me cayó el pastel."
+    }
+   ],
+   "challenge": {
+    "prompt": "Tell a colleague about a small accident or an embarrassing moment, yours or invented. Say what you were doing, what interrupted you, what you did next and how it ended.",
+    "promptEs": "Cuéntale a un compañero un pequeño accidente o un momento embarazoso, tuyo o inventado. Di qué estabas haciendo, qué te interrumpió, qué hiciste después y cómo acabó.",
+    "seconds": [
+     60,
+     90
+    ],
+    "prepare": [
+     "I was …ing when…",
+     "all of a sudden",
+     "so I…",
+     "while I was…",
+     "in the end"
+    ],
+    "model": "Last year I was giving a talk at work, online, from my bedroom. I was wearing a nice shirt and, well, pyjama trousers. Everything was going perfectly. I was explaining the last slide when the bell rang, and my dog went crazy. I stood up to close the door and tripped over the cable. The laptop fell, but the camera didn't stop. So while I was lying on the floor, forty people were looking at my pyjamas, which had little ducks on them. There was a silence, and then my boss burst out laughing. In the end, it was the only talk that year that everybody remembered.",
+    "followUps": [
+     "What did people say afterwards?",
+     "What would you do differently now?",
+     "Has anything similar happened to a friend of yours?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used was/were + -ing for the background and the simple past for the events.",
+      "es": "Usé was/were + -ing para el fondo y el pasado simple para los sucesos."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The moment of the interruption was easy to notice.",
+      "es": "El momento de la interrupción quedó claro."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Estaba durmiendo cuando sonó el teléfono.\" I was sleeping when the phone ___.",
+     "accept": [
+      "rang"
+     ],
+     "explanation": {
+      "en": "Ring – rang – rung.",
+      "es": "Ring – rang – rung."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Mientras cocinábamos, se fue la luz.\" ___ we were cooking, the lights went out.",
+     "accept": [
+      "While",
+      "As",
+      "When"
+     ],
+     "explanation": {
+      "en": "While or as introduces the long action.",
+      "es": "While o as introducen la acción larga."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Se me cayó la cartera en el tren.\"",
+     "options": [
+      "I dropped my wallet on the train.",
+      "My wallet fell me on the train.",
+      "I fell my wallet on the train."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "You drop something; you don't \"fall\" it.",
+      "es": "Se dice drop something, no «fall» something."
+     },
+     "vocab": "w10-drop"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "All of a ___, it started to snow.",
+     "accept": [
+      "sudden"
+     ],
+     "vocab": "w10-all-of-a-sudden"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I",
+      "bumped",
+      "into",
+      "her",
+      "while",
+      "I",
+      "was",
+      "buying",
+      "bread."
+     ],
+     "accept": [
+      "I bumped into her while I was buying bread."
+     ]
+    }
+   ]
+  }
+ ]
+}

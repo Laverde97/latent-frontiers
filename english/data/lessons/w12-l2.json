@@ -1,0 +1,549 @@
+{
+ "id": "w12-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Zero and first conditionals",
+ "level": "B1",
+ "week": 12,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can explain consequences: what always happens, and what will happen if we don't act.",
+   "es": "Puedo explicar consecuencias: qué ocurre siempre y qué pasará si no actuamos."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w12-lead-to",
+  "w12-cause",
+  "w12-unless",
+  "w12-in-case",
+  "w12-otherwise",
+  "w12-prevent",
+  "w12-warn",
+  "w12-run-out-of"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "A consequence convinces when it is specific. Not \"it will be bad\", but \"we'll lose the room\".",
+  "es": "Una consecuencia convence cuando es concreta. No «it will be bad», sino «we'll lose the room»."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Cause and effect",
+   "items": [
+    "w12-lead-to",
+    "w12-cause",
+    "w12-unless",
+    "w12-in-case",
+    "w12-otherwise",
+    "w12-prevent",
+    "w12-warn",
+    "w12-run-out-of"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Take some cash ___ they don't accept cards.\"",
+     "options": [
+      "in case",
+      "unless",
+      "otherwise"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "You take it before, as a precaution.",
+      "es": "Lo llevas antes, por precaución."
+     },
+     "vocab": "w12-in-case"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "We can't have coffee. We've ___ out of milk.",
+     "accept": [
+      "run"
+     ],
+     "vocab": "w12-run-out-of"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"I'll say no ___ you give me a good reason.\"",
+     "options": [
+      "unless",
+      "if",
+      "in case"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Unless = if you don't.",
+      "es": "Unless = si no."
+     },
+     "vocab": "w12-unless"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "\"La lluvia provocó un retraso.\" The rain ___ a delay.",
+     "accept": [
+      "caused",
+      "led to"
+     ],
+     "vocab": "w12-cause"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"Te lo advertí.\"",
+     "options": [
+      "I warned you.",
+      "I prevented you.",
+      "I caused you."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Warn = tell someone about a danger.",
+      "es": "Warn = avisar de un peligro."
+     },
+     "vocab": "w12-warn"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "If: always, and probably",
+   "explanation": {
+    "en": "Zero conditional: if + present, present. It is always true or an instruction. First conditional: if + present, will + verb. It is a real possibility and its result. Don't use will to talk about the condition: If it rains, not \"if it will rain\". You can also use can, might or an order in the result: If you see her, tell her to ring me.",
+    "es": "Condicional cero: if + presente, presente. Siempre es cierto, o es una instrucción. Primer condicional: if + presente, will + verbo. Es una posibilidad real y su resultado. No uses will para hablar de la condición: If it rains, no «if it will rain». En el resultado también caben can, might o una orden: If you see her, tell her to ring me."
+   },
+   "table": {
+    "head": [
+     "Type",
+     "If…",
+     "Result"
+    ],
+    "rows": [
+     [
+      "always true",
+      "If you mix blue and yellow,",
+      "you get green."
+     ],
+     [
+      "real possibility",
+      "If we leave now,",
+      "we'll catch the bus."
+     ],
+     [
+      "less sure result",
+      "If we leave at six,",
+      "we might catch the bus."
+     ],
+     [
+      "instruction",
+      "If the alarm rings,",
+      "leave the building."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "If I don't write things down, I forget them.",
+     "es": "Si no apunto las cosas, se me olvidan."
+    },
+    {
+     "en": "We won't get a table unless we book.",
+     "es": "No conseguiremos mesa si no reservamos."
+    }
+   ],
+   "watchOut": {
+    "en": "No comma when the result comes first: We'll be late if you don't hurry. If the condition comes first, use a comma.",
+    "es": "Sin coma cuando el resultado va primero: We'll be late if you don't hurry. Si la condición va primero, lleva coma."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "If it ___ (rain) tomorrow, we'll eat inside.",
+     "accept": [
+      "rains"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "will rain"
+       ],
+       "feedback": {
+        "en": "No will after if: if it rains.",
+        "es": "Sin will tras if: if it rains."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "If + present.",
+      "es": "If + presente."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "You'll feel better if you ___ (not work) so late.",
+     "accept": [
+      "don't work",
+      "do not work"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "won't work"
+       ],
+       "feedback": {
+        "en": "The condition is in the present: if you don't work.",
+        "es": "La condición va en presente: if you don't work."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "If + present, also in the negative.",
+      "es": "If + presente, también en negativo."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"If you heat ice, it ___.\"",
+     "options": [
+      "melts",
+      "would melt",
+      "will to melt"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Always true: present and present.",
+      "es": "Siempre es cierto: presente y presente."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "The deposit is lost on Friday. We'll lose it ___ we cancel before then.",
+     "accept": [
+      "unless"
+     ],
+     "explanation": {
+      "en": "Unless we cancel = if we don't cancel.",
+      "es": "Unless we cancel = si no cancelamos."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"If you see Dana, ___ her I'm looking for her.\"",
+     "options": [
+      "tell",
+      "you'll tell to",
+      "told"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The result can be an order.",
+      "es": "El resultado puede ser una orden."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "listening",
+   "title": "The bridge meeting",
+   "lines": [
+    {
+     "speaker": "Councillor",
+     "text": "Ms Adeyemi, people love that bridge. Do we really have to close it?",
+     "es": "Señora Adeyemi, a la gente le encanta ese puente. ¿De verdad hay que cerrarlo?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Engineer",
+     "text": "Let me show you. If water gets into the wood, the wood swells. If it freezes, it cracks. That happens every winter.",
+     "es": "Déjeme mostrarles. Si entra agua en la madera, se hincha. Si se congela, se agrieta. Pasa todos los inviernos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Councillor",
+     "text": "And this winter?",
+     "es": "¿Y este invierno?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Engineer",
+     "text": "There are eleven cracks. If we repair them now, it'll take three weeks and cost about nine thousand pounds.",
+     "es": "Hay once grietas. Si las reparamos ahora, tardaremos tres semanas y costará unas nueve mil libras.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Councillor",
+     "text": "And if we wait until spring?",
+     "es": "¿Y si esperamos a la primavera?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Engineer",
+     "text": "Then we'll need a new bridge, unless we're very lucky. That's a hundred and twenty thousand.",
+     "es": "Entonces necesitaremos un puente nuevo, a menos que tengamos mucha suerte. Son ciento veinte mil.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Councillor",
+     "text": "Couldn't we just put up a sign?",
+     "es": "¿No podríamos poner un cartel y ya está?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Engineer",
+     "text": "We could. But if forty children cross it at half past eight, they won't stop to read a sign.",
+     "es": "Podríamos. Pero si cuarenta niños lo cruzan a las ocho y media, no se pararán a leer un cartel.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Councillor",
+     "text": "Right. When can you start?",
+     "es": "De acuerdo. ¿Cuándo pueden empezar?",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "An engineer explains to a town council why a footbridge must close. Listen for every \"if\".",
+    "es": "Una ingeniera explica al ayuntamiento por qué hay que cerrar un puente peatonal. Atiende a cada «if»."
+   },
+   "shadow": [
+    1,
+    3,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Which sentences describe something that is always true?",
+     "options": [
+      "The ones about water and ice",
+      "The ones about the money",
+      "The ones about the children"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Zero conditional: if it freezes, it cracks.",
+      "es": "Condicional cero: if it freezes, it cracks."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What is the engineer's strongest argument in the end?",
+     "options": [
+      "The safety of the children",
+      "The price of the wood",
+      "The opinion of the town"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "After the sentence about the children, the councillor agrees.",
+      "es": "Tras la frase sobre los niños, el concejal acepta."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What happens if they wait until spring?",
+     "options": [
+      "They'll need a new bridge.",
+      "The repair will be cheaper.",
+      "The cracks will probably close."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"We'll need a new bridge, unless we're very lucky.\"",
+      "es": "«We'll need a new bridge, unless we're very lucky»."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "Why doesn't she think a sign is enough?",
+     "options": [
+      "Children won't read it.",
+      "Signs are expensive.",
+      "Nobody uses the bridge."
+     ],
+     "answer": 0,
+     "quote": [
+      "We could. But if forty children cross it at half past eight, they won't stop to read a sign."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "If we repair them now, it will take three weeks.",
+     "accept": [
+      "If we repair them now, it will take three weeks."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "If we don't do anything",
+   "repeat": [
+    {
+     "text": "If we wait, it'll get worse.",
+     "es": "Si esperamos, empeorará."
+    },
+    {
+     "text": "We'll run out of time unless we start today.",
+     "es": "Nos quedaremos sin tiempo a menos que empecemos hoy."
+    },
+    {
+     "text": "Take a photo, in case they ask for proof.",
+     "es": "Toma una foto, por si piden pruebas."
+    }
+   ],
+   "challenge": {
+    "prompt": "Choose a small problem in your home, street or workplace. Explain what causes it, what will happen if nobody acts, what will happen if you act now and what people should do in case it happens again.",
+    "promptEs": "Elige un problema pequeño de tu casa, calle o trabajo. Explica qué lo causa, qué pasará si nadie actúa, qué pasará si actúan ahora y qué hacer por si vuelve a ocurrir.",
+    "seconds": [
+     60,
+     90
+    ],
+    "think": "Finish in your head: If I don't sleep enough, … If I sleep well, …",
+    "prepare": [
+     "the cause",
+     "if nobody acts",
+     "if we act now",
+     "unless",
+     "in case"
+    ],
+    "model": "In my building there's a problem with the front door. If you don't push it hard, it doesn't close. People are in a hurry, so it stays open all day. If we don't fix it, somebody will walk in and take a bike, or worse. Last month we found a very confused tourist asleep by the lift. If we call a locksmith this week, it'll cost each of us about eight euros. That's two coffees. We won't get the money, though, unless somebody knocks on every door, so I'm going to do it on Saturday. And until then, please lock your bikes, in case another tourist needs transport.",
+    "followUps": [
+     "What will you do if your neighbours say no?",
+     "What causes most arguments in your building?",
+     "What do you always carry in case something goes wrong?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I never put will next to if.",
+      "es": "Nunca puse will junto a if."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The consequences were specific.",
+      "es": "Las consecuencias eran concretas."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Si llueve, nos quedamos en casa.\" If it ___, we'll stay at home.",
+     "accept": [
+      "rains"
+     ],
+     "explanation": {
+      "en": "If + present, will + verb.",
+      "es": "If + presente, will + verbo."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Lleva agua por si tienes sed.\" Take some water in ___ you get thirsty.",
+     "accept": [
+      "case"
+     ],
+     "vocab": "w12-in-case"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"I won't go unless you come\" means…",
+     "options": [
+      "I'll go only if you come.",
+      "I'll go if you don't come.",
+      "I won't go if you come."
+     ],
+     "answer": 0,
+     "vocab": "w12-unless"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "Stress can lead ___ health problems.",
+     "accept": [
+      "to"
+     ],
+     "vocab": "w12-lead-to"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Write",
+      "the",
+      "number",
+      "down",
+      "otherwise",
+      "you",
+      "will",
+      "forget",
+      "it."
+     ],
+     "accept": [
+      "Write the number down otherwise you will forget it.",
+      "Write down the number otherwise you will forget it."
+     ],
+     "vocab": "w12-otherwise"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,537 @@
+{
+ "id": "w12-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Making decisions",
+ "level": "B1",
+ "week": 12,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can compare options, explain my criteria and reach a decision.",
+   "es": "Puedo comparar opciones, explicar mis criterios y llegar a una decisión."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w12-pros-and-cons",
+  "w12-on-the-one-hand",
+  "w12-make-up-your-mind",
+  "w12-change-your-mind",
+  "w12-take-into-account",
+  "w12-go-for",
+  "w12-rather-than",
+  "w12-a-compromise"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Say what matters to you before you compare. Without criteria, a comparison is only a list.",
+  "es": "Di qué te importa antes de comparar. Sin criterios, una comparación es solo una lista."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Choosing",
+   "items": [
+    "w12-pros-and-cons",
+    "w12-on-the-one-hand",
+    "w12-make-up-your-mind",
+    "w12-change-your-mind",
+    "w12-take-into-account",
+    "w12-go-for",
+    "w12-rather-than",
+    "w12-a-compromise"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"I've said yes, then no, then yes. I can't ___!\"",
+     "options": [
+      "make up my mind",
+      "change my mind",
+      "take into account"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Make up your mind = decide.",
+      "es": "Make up your mind = decidirse."
+     },
+     "vocab": "w12-make-up-your-mind"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "\"Tuve en cuenta el precio.\" I took the price into ___.",
+     "accept": [
+      "account",
+      "consideration"
+     ],
+     "vocab": "w12-take-into-account"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Tengo un compromiso con mis alumnos.\" The best translation uses the word…",
+     "options": [
+      "commitment.",
+      "compromise.",
+      "appointment."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Compromise = each side gives up something.",
+      "es": "Compromise = cada parte cede algo."
+     },
+     "vocab": "w12-a-compromise"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "Let's take the train rather ___ the bus.",
+     "accept": [
+      "than"
+     ],
+     "vocab": "w12-rather-than"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "On the one hand it's near; on the other ___, it's very noisy.",
+     "accept": [
+      "hand"
+     ],
+     "vocab": "w12-on-the-one-hand"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Two flats",
+   "lines": [
+    {
+     "speaker": "Leila",
+     "text": "Right. The agent wants an answer by nine. Station Road or the hill?",
+     "es": "Bueno. La agente quiere una respuesta antes de las nueve. ¿Station Road o la colina?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Marcus",
+     "text": "Station Road's cheaper, and it's five minutes from work.",
+     "es": "Station Road es más barato y está a cinco minutos del trabajo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Leila",
+     "text": "It is. On the other hand, the trains go through the living room.",
+     "es": "Sí. Por otro lado, los trenes pasan por el salón.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Marcus",
+     "text": "They stop at midnight! The hill's lovely, but it's nearly two hundred a month more.",
+     "es": "¡Paran a medianoche! La colina es preciosa, pero son casi doscientas más al mes.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Leila",
+     "text": "What matters most to you? Honestly.",
+     "es": "¿Qué es lo que más te importa? Con sinceridad.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Marcus",
+     "text": "Honestly? Not being tired. I'm fed up with getting up at six.",
+     "es": "¿Con sinceridad? No estar cansado. Estoy harto de levantarme a las seis.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Leila",
+     "text": "And for me it's light. I work at home, so I'd be in that dark kitchen all day.",
+     "es": "Y para mí es la luz. Trabajo en casa, así que estaría todo el día en esa cocina oscura.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Marcus",
+     "text": "I hadn't taken that into account.",
+     "es": "No lo había tenido en cuenta.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Leila",
+     "text": "What if we went for the hill and sold the car? You could cycle. It's downhill!",
+     "es": "¿Y si elegimos la colina y vendemos el carro? Podrías ir en bici. ¡Es cuesta abajo!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Marcus",
+     "text": "Downhill in the morning. And in the evening?",
+     "es": "Cuesta abajo por la mañana. ¿Y por la tarde?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Leila",
+     "text": "In the evening you'd get fit.",
+     "es": "Por la tarde te pondrías en forma.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Leila and Marcus have to choose a flat tonight. Before you listen, decide what matters most to you in a flat.",
+    "es": "Leila y Marcus tienen que elegir apartamento esta noche. Antes de escuchar, decide qué te importa más a ti."
+   },
+   "shadow": [
+    2,
+    7,
+    8
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What does \"the trains go through the living room\" mean?",
+     "options": [
+      "They sound very close.",
+      "The flat is inside the station.",
+      "There is a problem with the wall."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It's an exaggeration about the noise.",
+      "es": "Es una exageración sobre el ruido."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does Marcus learn during the conversation?",
+     "options": [
+      "How much the light matters to Leila",
+      "That the rent is higher on the hill",
+      "That the trains stop at midnight"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"I hadn't taken that into account.\"",
+      "es": "«I hadn't taken that into account»."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How does Leila try to solve the price problem?",
+     "options": [
+      "By selling the car",
+      "By working more hours",
+      "By asking for a lower rent"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Without the car, the hill is affordable, and he could cycle.",
+      "es": "Sin carro, la colina es asequible y él podría ir en bici."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What do we know at the end?",
+     "options": [
+      "They may choose the hill.",
+      "They have signed the contract.",
+      "They have chosen Station Road."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Nothing is signed, but they are discussing details of life on the hill.",
+      "es": "Nada está firmado, pero ya hablan de detalles de vivir en la colina."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "What if we went for the hill and sold the car?",
+     "accept": [
+      "What if we went for the hill and sold the car?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Comparing with precision",
+   "explanation": {
+    "en": "Say how big the difference is: much, far or a lot cheaper; slightly or a bit cheaper. Use as… as for equality and not as… as for difference: The hill isn't as noisy as Station Road. The more…, the more… shows two things that change together: The nearer it is, the more it costs.",
+    "es": "Di cuánta diferencia hay: much, far o a lot cheaper; slightly o a bit cheaper. Usa as… as para igualdad y not as… as para diferencia: The hill isn't as noisy as Station Road. The more…, the more… muestra dos cosas que cambian juntas: The nearer it is, the more it costs."
+   },
+   "table": {
+    "head": [
+     "Difference",
+     "Example"
+    ],
+    "rows": [
+     [
+      "big",
+      "It's far more expensive."
+     ],
+     [
+      "small",
+      "It's slightly smaller."
+     ],
+     [
+      "none",
+      "It's as big as the old one."
+     ],
+     [
+      "less",
+      "It isn't as quiet as I expected."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "This one is a lot easier to clean.",
+     "es": "Este es mucho más fácil de limpiar."
+    },
+    {
+     "en": "The longer we wait, the harder it gets.",
+     "es": "Cuanto más esperamos, más difícil se pone."
+    }
+   ],
+   "watchOut": {
+    "en": "Very doesn't go with comparatives: \"very cheaper\" is wrong; say much cheaper.",
+    "es": "Very no va con comparativos: «very cheaper» es incorrecto; di much cheaper."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "\"The second flat is ___ bigger than the first: 80 square metres and 40.\"",
+     "options": [
+      "much",
+      "very",
+      "slightly"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A big difference: much, far, a lot.",
+      "es": "Diferencia grande: much, far, a lot."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "This chair isn't as comfortable ___ it looks.",
+     "accept": [
+      "as"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "than"
+       ],
+       "feedback": {
+        "en": "Not as … as.",
+        "es": "Not as … as."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "As + adjective + as.",
+      "es": "As + adjetivo + as."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "The more you practise, the ___ (easy) it gets.",
+     "accept": [
+      "easier"
+     ],
+     "explanation": {
+      "en": "The + comparative, the + comparative.",
+      "es": "The + comparativo, the + comparativo."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"It's £2.00 and the other one is £1.95.\" The other one is…",
+     "options": [
+      "slightly cheaper.",
+      "far more expensive.",
+      "much cheaper."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A very small difference.",
+      "es": "Una diferencia muy pequeña."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Thinking out loud",
+   "repeat": [
+    {
+     "text": "What matters most to me is the light.",
+     "es": "Lo que más me importa es la luz."
+    },
+    {
+     "text": "On the other hand, it's far more expensive.",
+     "es": "Por otro lado, es mucho más caro."
+    },
+    {
+     "text": "In the end, I'd go for the hill.",
+     "es": "Al final, me quedaría con el de la colina."
+    }
+   ],
+   "challenge": {
+    "prompt": "You have to choose between two jobs: one is well paid but far away and boring; the other is badly paid but near and exciting. Say what matters most to you, compare the options, take one risk into account and decide.",
+    "promptEs": "Tienes que elegir entre dos trabajos: uno bien pagado pero lejos y aburrido; otro mal pagado pero cerca y apasionante. Di qué te importa más, compara, ten en cuenta un riesgo y decide.",
+    "seconds": [
+     70,
+     100
+    ],
+    "prepare": [
+     "what matters most",
+     "on the one hand",
+     "on the other hand",
+     "a risk",
+     "I'd go for…"
+    ],
+    "model": "Well, what matters most to me right now is having energy at the end of the day, because I've got two small children. On the one hand, the first job is far better paid. With that money we could move to a bigger flat. On the other hand, it's an hour and a half away, and I was already yawning during the interview. The second one isn't as well paid, but I could walk there, and I'd learn something new every week. I have to take one risk into account: it's a small company, so it might not exist in two years. Still, if it closed, I'd have more experience than I have now. So in the end I'd go for the second one, rather than spend my life on a motorway.",
+    "followUps": [
+     "What would make you change your mind?",
+     "How big would the difference in salary have to be?",
+     "Who would you ask for advice?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I named my criteria before comparing.",
+      "es": "Nombré mis criterios antes de comparar."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I reached a clear decision.",
+      "es": "Llegué a una decisión clara."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Cambió de opinión.\" She ___ her mind.",
+     "accept": [
+      "changed"
+     ],
+     "vocab": "w12-change-your-mind"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Es mucho más barato.\" It's ___ cheaper.",
+     "accept": [
+      "much",
+      "far",
+      "a lot",
+      "way"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "very"
+       ],
+       "feedback": {
+        "en": "Very doesn't go with comparatives: much cheaper.",
+        "es": "Very no va con comparativos: much cheaper."
+       }
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"We met in the middle: I cook, you wash up.\" They reached a…",
+     "options": [
+      "compromise.",
+      "commitment.",
+      "promise."
+     ],
+     "answer": 0,
+     "vocab": "w12-a-compromise"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "It isn't as cold ___ yesterday.",
+     "accept": [
+      "as"
+     ],
+     "explanation": {
+      "en": "Not as + adjective + as.",
+      "es": "Not as + adjetivo + as."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Let's",
+      "go",
+      "for",
+      "the",
+      "train",
+      "rather",
+      "than",
+      "the",
+      "plane."
+     ],
+     "accept": [
+      "Let's go for the train rather than the plane."
+     ],
+     "vocab": "w12-go-for"
+    }
+   ]
+  }
+ ]
+}

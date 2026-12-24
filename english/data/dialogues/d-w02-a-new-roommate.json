@@ -1,0 +1,124 @@
+{
+ "id": "d-w02-a-new-roommate",
+ "title": "A new roommate",
+ "level": "A1",
+ "minutes": 4,
+ "goal": {
+  "en": "Answer questions about your habits and ask one question.",
+  "es": "Responder preguntas sobre tus hábitos y hacer una pregunta."
+ },
+ "setting": {
+  "en": "Chris wants to share your apartment. You talk about habits.",
+  "es": "Chris quiere compartir tu apartamento. Hablan de sus hábitos."
+ },
+ "roles": {
+  "bot": "Chris"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Hi! Thanks for meeting me. Do you work in the morning?",
+   "es": "¡Hola! Gracias por recibirme. ¿Trabajas por la mañana?",
+   "options": [
+    {
+     "text": "Yes, I do. I work from eight to four.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "A complete, friendly answer.",
+      "es": "Una respuesta completa y amable."
+     }
+    },
+    {
+     "text": "Yes.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Correct, but add one detail so the conversation continues.",
+      "es": "Correcto, pero añade un detalle para que la conversación siga."
+     }
+    },
+    {
+     "text": "Yes, I am.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "The question starts with Do, so the answer needs do: Yes, I do.",
+      "es": "La pregunta empieza con Do, así que la respuesta lleva do: Yes, I do."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Me too. I don't cook a lot. Do you cook?",
+   "es": "Yo también. No cocino mucho. ¿Tú cocinas?",
+   "options": [
+    {
+     "text": "Yes, I do. I cook on weekends. Do you clean?",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "You answer and you ask. That is a real conversation.",
+      "es": "Respondes y preguntas. Eso es una conversación de verdad."
+     }
+    },
+    {
+     "text": "I cook on weekends.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good information. You can also ask something back.",
+      "es": "Buena información. También puedes devolver una pregunta."
+     }
+    },
+    {
+     "text": "I no cook.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "Say \"I don't cook\".",
+      "es": "Di «I don't cook»."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "I clean on Saturdays, no problem! Do you listen to loud music?",
+   "es": "¡Limpio los sábados, sin problema! ¿Escuchas música alta?",
+   "options": [
+    {
+     "text": "No, I don't. I listen to music with headphones.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "Clear and polite.",
+      "es": "Claro y amable."
+     }
+    },
+    {
+     "text": "No, never loud.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "He understands you. The full answer is \"No, I don't.\"",
+      "es": "Te entiende. La respuesta completa es «No, I don't»."
+     }
+    },
+    {
+     "text": "No, I'm not listen.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "With an action verb use don't: \"No, I don't.\"",
+      "es": "Con un verbo de acción usa don't: «No, I don't»."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "Perfect. I think we can be good roommates!",
+   "es": "Perfecto. ¡Creo que podemos ser buenos compañeros!",
+   "end": true
+  }
+ }
+}

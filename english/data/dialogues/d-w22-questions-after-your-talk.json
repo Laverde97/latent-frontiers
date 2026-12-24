@@ -1,0 +1,124 @@
+{
+ "id": "d-w22-questions-after-your-talk",
+ "title": "Questions after your talk",
+ "level": "C1",
+ "minutes": 4,
+ "goal": {
+  "en": "Handle a clarification, a challenge about missing data and a question beyond your scope.",
+  "es": "Gestionar una aclaración, un reto sobre datos ausentes y una pregunta fuera de tu alcance."
+ },
+ "setting": {
+  "en": "You've just presented a review of the evidence on a topic of your choice. The first question comes from the front row.",
+  "es": "Acabas de presentar una revisión de la evidencia sobre un tema que elijas. La primera pregunta llega de la primera fila."
+ },
+ "roles": {
+  "bot": "Dr Lindqvist"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Fascinating. So, if I've understood you correctly, you've proved that it works?",
+   "es": "Fascinante. Entonces, si he entendido bien, ¿ha demostrado que funciona?",
+   "options": [
+    {
+     "text": "I wouldn't go as far as \"proved\". The studies converge on a modest benefit, mostly in the short term.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "You scale the claim down without losing it.",
+      "es": "Reduces la afirmación sin perderla."
+     }
+    },
+    {
+     "text": "There's a lot of evidence for it.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "True, but you've let \"proved\" pass.",
+      "es": "Cierto, pero dejaste pasar «proved»."
+     }
+    },
+    {
+     "text": "Yes, exactly.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "Someone in the third row is already smiling.",
+      "es": "Alguien de la tercera fila ya sonríe."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "I see. And how do you know that the unsuccessful studies weren't simply never published?",
+   "es": "Ya veo. ¿Y cómo sabe que los estudios sin éxito no quedaron simplemente sin publicar?",
+   "options": [
+    {
+     "text": "I don't, and it worries me. I wrote to twenty groups; six had unpublished results. When I include them, the effect shrinks by about a third.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "Concession, action, consequence. Superb.",
+      "es": "Concesión, acción, consecuencia. Excelente."
+     }
+    },
+    {
+     "text": "That's a limitation of my review.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good. What effect might it have?",
+      "es": "Bien. ¿Qué efecto podría tener?"
+     }
+    },
+    {
+     "text": "They were peer-reviewed.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "Peer review can't see what nobody sent.",
+      "es": "La revisión por pares no ve lo que nadie envió."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "That's more than most people do. Would you recommend it to our government, then?",
+   "es": "Es más de lo que hace la mayoría. ¿Lo recomendaría entonces a nuestro gobierno?",
+   "options": [
+    {
+     "text": "I'd be reluctant to. None of these studies looks at cost, and that's beyond the scope of what I've done. A trial in one region, though, I'd happily defend.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "You know where your evidence ends, and offer a next step.",
+      "es": "Sabes dónde acaban tus datos y ofreces un paso."
+     }
+    },
+    {
+     "text": "It depends on the cost.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Right. Say what you would support today.",
+      "es": "Correcto. Di qué apoyarías hoy."
+     }
+    },
+    {
+     "text": "Yes, for everybody, immediately.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "From a modest benefit to everybody, immediately?",
+      "es": "¿De un beneficio modesto a todos y ya?"
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "Then we should talk at lunch. I'm the government, I'm afraid.",
+   "es": "Entonces deberíamos hablar en la comida. Me temo que yo soy el gobierno.",
+   "end": true
+  }
+ }
+}

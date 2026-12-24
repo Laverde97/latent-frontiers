@@ -1,0 +1,400 @@
+{
+ "id": "safer-ai-c1",
+ "title": "Machines that aren't sure what we want",
+ "level": "C1",
+ "week": 26,
+ "topic": "ai",
+ "minutes": 70,
+ "register": "neutral",
+ "goal": {
+  "en": "Follow a technical argument about AI, explain its three principles in plain words and question it.",
+  "es": "Seguir un argumento técnico sobre IA, explicar sus tres principios con palabras sencillas y cuestionarlo."
+ },
+ "media": {
+  "provider": "whole-video",
+  "videoTitle": "3 principles for creating safer AI — Stuart Russell",
+  "publisher": "TED",
+  "url": "https://www.ted.com/talks/stuart_russell_3_principles_for_creating_safer_ai",
+  "checkedAt": "2026-12-23",
+  "embed": {
+   "kind": "ted",
+   "src": "https://embed.ted.com/talks/stuart_russell_3_principles_for_creating_safer_ai"
+  },
+  "evidence": {
+   "method": "official-transcript",
+   "url": "https://www.ted.com/talks/stuart_russell_3_principles_for_creating_safer_ai/transcript"
+  },
+  "playback": {
+   "status": "played",
+   "note": "Played in TED's official player on 2026-12-23: time advanced, not muted (automated browser). Nobody has confirmed the sound by ear yet."
+  },
+  "accentInfo": {
+   "value": null,
+   "basis": "TED does not document the speaker's accent."
+  },
+  "rights": {
+   "en": "© TED. Shown only in TED's own player; no text or video is copied.",
+   "es": "© TED. Solo se muestra en el reproductor de TED; no se copia ni el texto ni el vídeo."
+  },
+  "onScreenText": {
+   "en": "Slides show quotations and short dialogues that are also read aloud. A few dark jokes. The talk is from 2017, so its predictions belong to that moment. A short question session follows at the end.",
+   "es": "Las diapositivas muestran citas y diálogos breves que también se leen en voz alta. Algún chiste negro. La charla es de 2017, así que sus predicciones son de ese momento. Al final hay unas preguntas."
+  }
+ },
+ "cues": [],
+ "expressions": [
+  {
+   "id": "be-in-dire-straits",
+   "text": "be in dire straits",
+   "register": "neutral",
+   "meaning": {
+    "en": "be in a very serious, difficult situation",
+    "es": "estar en una situación crítica"
+   },
+   "example": "The company's in dire straits."
+  },
+  {
+   "id": "nail-something-down",
+   "text": "nail something down",
+   "register": "neutral",
+   "meaning": {
+    "en": "define something exactly",
+    "es": "concretar, precisar"
+   },
+   "example": "We need to nail down the problem first."
+  },
+  {
+   "id": "outwit",
+   "text": "outwit",
+   "register": "neutral",
+   "meaning": {
+    "en": "defeat someone by being cleverer",
+    "es": "ser más listo que, burlar"
+   },
+   "example": "The fox outwitted the farmer."
+  },
+  {
+   "id": "scratch-your-head",
+   "text": "scratch your head",
+   "register": "informal",
+   "meaning": {
+    "en": "be puzzled about something",
+    "es": "rascarse la cabeza, no entenderlo"
+   },
+   "example": "The results left us scratching our heads."
+  },
+  {
+   "id": "get-something-right",
+   "text": "get something right",
+   "register": "neutral",
+   "meaning": {
+    "en": "do something correctly",
+    "es": "hacer algo bien, acertar"
+   },
+   "example": "There's a lot of pressure to get it right."
+  }
+ ],
+ "watch": {
+  "intro": {
+   "en": "He describes a danger, and then a solution that sounds strange. Why would a machine be safer if it knew less?",
+   "es": "Describe un peligro y luego una solución que suena rara. ¿Por qué sería más segura una máquina que supiera menos?"
+  }
+ },
+ "understand": {
+  "exercises": [
+   {
+    "id": "u1",
+    "type": "mcq",
+    "prompt": "What is the central proposal of the talk?",
+    "options": [
+     "Machines should serve our aims while being uncertain about them.",
+     "Research on artificial intelligence should stop for a time.",
+     "Machines should be given one clear objective each."
+    ],
+    "answer": 0,
+    "kind": "gist",
+    "explanation": {
+     "en": "Altruism, humility and learning from our choices: the three principles.",
+     "es": "Altruismo, humildad y aprender de nuestras decisiones: los tres principios."
+    },
+    "evidence": {
+     "en": "The middle section on the three principles; summary at the end",
+     "es": "La parte central sobre los tres principios; resumen al final"
+    }
+   },
+   {
+    "id": "u2",
+    "type": "mcq",
+    "prompt": "Why does he mention King Midas?",
+    "options": [
+     "He got exactly what he asked for, not what he wanted.",
+     "He refused to share his gold with anyone else.",
+     "He was the first to imagine an intelligent machine."
+    ],
+    "answer": 0,
+    "kind": "inference",
+    "explanation": {
+     "en": "It illustrates an objective that isn't aligned with our true wishes.",
+     "es": "Ilustra un objetivo no alineado con nuestros deseos reales."
+    },
+    "evidence": {
+     "en": "The part on stating the wrong objective",
+     "es": "La parte sobre dar un objetivo equivocado"
+    }
+   },
+   {
+    "id": "u3",
+    "type": "mcq",
+    "prompt": "Why would a robot told to fetch the coffee disable its own switch?",
+    "options": [
+     "It couldn't complete its task if it were switched off.",
+     "It would be afraid of dying, as people are.",
+     "It would have been damaged by the coffee."
+    ],
+    "answer": 0,
+    "kind": "detail",
+    "explanation": {
+     "en": "No fear is needed; the objective is enough.",
+     "es": "No hace falta miedo; basta el objetivo."
+    },
+    "evidence": {
+     "en": "The coffee example, first half",
+     "es": "El ejemplo del café, primera mitad"
+    }
+   },
+   {
+    "id": "u4",
+    "type": "mcq",
+    "prompt": "In his joke about the gorillas' meeting, they decide that their species is \"in dire straits\". What does the phrase mean?",
+    "options": [
+     "in a very serious situation",
+     "in a narrow place by the sea",
+     "in a state of great excitement"
+    ],
+    "answer": 0,
+    "kind": "vocab",
+    "explanation": {
+     "en": "The gorillas' future depends on us.",
+     "es": "El futuro de los gorilas depende de nosotros."
+    },
+    "evidence": {
+     "en": "The \"gorilla problem\", near the beginning",
+     "es": "El «problema del gorila», cerca del inicio"
+    }
+   },
+   {
+    "id": "u5",
+    "type": "mcq",
+    "prompt": "Why does an uncertain robot allow itself to be switched off?",
+    "options": [
+     "Being switched off tells it that it was doing something wrong.",
+     "It has been built with a weaker battery than others.",
+     "It has been ordered to obey every human being."
+    ],
+    "answer": 0,
+    "kind": "inference",
+    "explanation": {
+     "en": "It wants to avoid harm but doesn't know exactly what harm is.",
+     "es": "Quiere evitar el daño, pero no sabe exactamente qué es."
+    },
+    "evidence": {
+     "en": "The return to the switch, after the principles",
+     "es": "La vuelta al interruptor, tras los principios"
+    }
+   },
+   {
+    "id": "u6",
+    "type": "mcq",
+    "prompt": "What does the story of the robot and the cat show?",
+    "options": [
+     "A machine may miss a value that we never thought of stating.",
+     "Domestic robots will always be dangerous to animals.",
+     "Children should not be left alone with machines."
+    ],
+    "answer": 0,
+    "kind": "inference",
+    "explanation": {
+     "en": "It compares food values and doesn't know what a pet means.",
+     "es": "Compara valores nutritivos y no sabe qué significa una mascota."
+    },
+    "evidence": {
+     "en": "Near the end, on reasons for optimism",
+     "es": "Cerca del final, en los motivos para el optimismo"
+    }
+   },
+   {
+    "id": "u7",
+    "type": "mcq",
+    "prompt": "Why does he reject a simple rule of \"always let humans switch you off\"?",
+    "options": [
+     "Some people, such as a small child in a car, shouldn't be able to.",
+     "It would be too expensive to build into every machine.",
+     "Machines would learn to ignore a rule so simple."
+    ],
+    "answer": 0,
+    "kind": "detail",
+    "explanation": {
+     "en": "The answer depends on how sensible the person is.",
+     "es": "La respuesta depende de lo sensata que sea la persona."
+    },
+    "evidence": {
+     "en": "Questions after the talk",
+     "es": "Preguntas tras la charla"
+    }
+   },
+   {
+    "id": "u8",
+    "type": "mcq",
+    "prompt": "What does he see as the most difficult part of the problem?",
+    "options": [
+     "People differ, and their wishes have to be balanced.",
+     "Computers aren't fast enough to observe us.",
+     "Philosophers refuse to work with engineers."
+    ],
+    "answer": 0,
+    "kind": "detail",
+    "explanation": {
+     "en": "There are many of us, with different preferences.",
+     "es": "Somos muchos y con preferencias distintas."
+    },
+    "evidence": {
+     "en": "The part before the dialogues with the assistant",
+     "es": "La parte anterior a los diálogos con el asistente"
+    }
+   }
+  ]
+ },
+ "repeat": {
+  "moment": {
+   "en": "Go to the coffee example. He gives the robot a voice: logical, calm and slightly absurd. Copy that voice, and notice how the stress falls on the word that changes the meaning.",
+   "es": "Ve al ejemplo del café. Le da voz al robot: lógica, tranquila y algo absurda. Imita esa voz y fíjate en cómo el acento cae en la palabra que cambia el sentido."
+  },
+  "lines": [
+   {
+    "text": "What exactly is the problem?",
+    "es": "¿Cuál es exactamente el problema?"
+   },
+   {
+    "text": "It doesn't know what we really want.",
+    "es": "No sabe lo que de verdad queremos."
+   },
+   {
+    "text": "Only if I'm doing something wrong.",
+    "es": "Solo si estoy haciendo algo mal."
+   }
+  ]
+ },
+ "speak": {
+  "challenge": {
+   "prompt": "Explain the three principles to someone who's afraid of AI and to someone who isn't afraid at all, in a minute each, changing your examples and tone. Then raise the objection that you find strongest (for example: whose choices will it learn from?), and say what you'd need to see before trusting such a machine with one decision of your own.",
+   "promptEs": "Explica los tres principios a alguien que teme la IA y a alguien que no la teme nada, un minuto cada uno, cambiando ejemplos y tono. Luego plantea la objeción que te parezca más fuerte (por ejemplo: ¿de quién aprenderá?) y di qué necesitarías ver antes de confiarle una decisión tuya.",
+   "seconds": [
+    160,
+    230
+   ],
+   "think": "Which decision of today's would you have handed over? Which one not?",
+   "prepare": [
+    "to the frightened one",
+    "to the fearless one",
+    "strongest objection",
+    "what I'd need to see"
+   ],
+   "model": "To my aunt, who's frightened. Auntie, imagine that you've got a new helper at home. The dangerous one isn't the stupid one. It's the one who's certain. You say, \"Keep the house clean,\" and he throws out Grandfather's letters. What this man wants to build is a helper who thinks, \"She said clean, but I'm not sure what she'd mind, so I'll ask before I throw anything away, and if she tells me to stop, I'll stop, because she must know something that I don't.\" That's nearly the whole idea. Now, to my brother, who isn't afraid of anything. You think it's enough to give it a goal and a good engineer. Fine. Write down your goal. \"Make me rich.\" Have you mentioned that it should be legal? That you'd like to keep your friends? You haven't, because it was obvious, and that's precisely the list that nobody can finish. So the uncertainty isn't a weakness in the design. It is the design. As for me, what I'd object to is the third part, learning from what we do. I've eaten standing up all week. If you studied my choices, you'd conclude that I hate tables. And whose choices? Mostly those of people who own the devices. He does say that it's difficult. What would I need to see? I'd want to watch it be wrong about something small, be told so by somebody who isn't an engineer, and change. After that I might let it book a dentist. I wouldn't let it choose the dentist.",
+   "followUps": [
+    "Is a machine that doubts really useful?",
+    "Who should decide when people's wishes conflict?",
+    "What has changed since this talk was given?"
+   ]
+  },
+  "rubric": [
+   {
+    "id": "c1",
+    "label": {
+     "en": "I adapted examples and tone to two different listeners.",
+     "es": "Adapté ejemplos y tono a dos oyentes distintos."
+    }
+   },
+   {
+    "id": "c2",
+    "label": {
+     "en": "My objection addressed the strongest version of the idea.",
+     "es": "Mi objeción respondió a la versión más fuerte de la idea."
+    }
+   },
+   {
+    "id": "fluency",
+    "label": {
+     "en": "I kept going without long pauses, and rephrased instead of stopping.",
+     "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+    }
+   },
+   {
+    "id": "clarity",
+    "label": {
+     "en": "A listener who does not know me would understand every idea.",
+     "es": "Alguien que no me conoce entendería todas las ideas."
+    }
+   }
+  ]
+ },
+ "remember": {
+  "items": [
+   "be-in-dire-straits",
+   "nail-something-down",
+   "outwit",
+   "scratch-your-head",
+   "get-something-right"
+  ],
+  "exercises": [
+   {
+    "id": "m1",
+    "type": "gap",
+    "prompt": "Before we solve it, we need to nail ___ the problem.",
+    "accept": [
+     "down"
+    ],
+    "expr": "nail-something-down"
+   },
+   {
+    "id": "m2",
+    "type": "mcq",
+    "prompt": "\"The charity has no money and no staff.\" It's…",
+    "options": [
+     "in dire straits.",
+     "outwitting everyone.",
+     "getting it right."
+    ],
+    "answer": 0,
+    "expr": "be-in-dire-straits"
+   },
+   {
+    "id": "m3",
+    "type": "gap",
+    "prompt": "The old player ___ the computer by doing something absurd. (= was cleverer than)",
+    "accept": [
+     "outwitted"
+    ],
+    "expr": "outwit"
+   },
+   {
+    "id": "m4",
+    "type": "order",
+    "prompt": "Put the words in order.",
+    "words": [
+     "Everyone",
+     "was",
+     "scratching",
+     "their",
+     "heads."
+    ],
+    "accept": [
+     "Everyone was scratching their heads."
+    ],
+    "expr": "scratch-your-head"
+   }
+  ]
+ },
+ "review": {
+  "status": "pending-human-review"
+ }
+}

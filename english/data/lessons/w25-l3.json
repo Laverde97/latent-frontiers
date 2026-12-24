@@ -1,0 +1,450 @@
+{
+ "id": "w25-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Multidisciplinary discussions",
+ "level": "C1",
+ "week": 25,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can work across disciplines by checking definitions, translating terms and finding a shared question.",
+   "es": "Puedo trabajar entre disciplinas comprobando definiciones, traduciendo términos y encontrando una pregunta común."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w25-common-ground",
+  "w25-talk-at-cross-purposes",
+  "w25-in-laymans-terms",
+  "w25-silo",
+  "w25-shorthand",
+  "w25-bridge-the-gap",
+  "w25-overlap",
+  "w25-outsider",
+  "w25-hold-sway"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Make a list of five words that your field uses in a special way. For each one, write what your neighbour thinks it means.",
+  "es": "Haz una lista de cinco palabras que tu campo usa de modo especial. Al lado, escribe lo que entendería tu vecino."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "reading",
+   "title": "What do you mean by \"significant\"?",
+   "text": "The project was to design a chair. It had been funded for three years, and by the end of the first one, the team, which consisted of a physiotherapist, a statistician, an engineer and a philosopher, was hardly on speaking terms.\n\nThe trouble had begun with a table of results. The statistician had written that the new chair produced \"a significant improvement in comfort\". The engineer ordered materials for five hundred. The physiotherapist, who had tried it, was astonished: her patients had hardly noticed. It turned out that \"significant\" meant, for one of them, that so large a difference would be surprising if the chair had made none, and for the other two that it was large enough to matter. The improvement was quite real. It was also about as big as a cushion.\n\nThen there was \"bias\". To the statistician it was a property of a measurement, with no blame attached. To the philosopher it was a moral failing. For six weeks he believed that she'd accused him of prejudice, in a footnote.\n\nIt was the philosopher, nevertheless, who found the way out, by doing something that he described as childish. At the start of each meeting anyone could hold up a red card and ask, \"What do you mean by that?\" The person asked had one minute, and wasn't allowed to use any other technical words. They laughed at first. By the summer the cards had produced a glossary of sixty-one terms, eleven of which, it was agreed, nobody really needed.\n\nMore surprisingly, they'd changed the question. \"Comfort\", when it was somebody's turn to define it, fell to pieces. What the patients wanted, the physiotherapist said, hesitating, wasn't comfort at all. It was to be able to get up without having to ask.\n\nThe chair which was finally made is rather hard. It tips forward slightly, like someone about to say something. It's in use in two hundred hospitals, and as far as I know nobody has ever called it comfortable.",
+   "glossary": {
+    "footnote": "nota al pie",
+    "cushion": "cojín",
+    "blame": "culpa",
+    "glossary": "glosario",
+    "tip forward": "inclinarse hacia delante"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What caused the first misunderstanding?",
+     "options": [
+      "One word had two meanings in different fields.",
+      "The engineer hadn't read the results at all.",
+      "The statistician had made an error in the table."
+     ],
+     "answer": 0,
+     "quote": [
+      "The trouble had begun with a table of results. The statistician had written that the new chair produced \"a significant improvement in comfort\". The engineer ordered materials for five hundred. The physiotherapist, who had tried it, was astonished: her patients had hardly noticed. It turned out that \"significant\" meant, for one of them, that so large a difference would be surprising if the chair had made none, and for the other two that it was large enough to matter. The improvement was quite real. It was also about as big as a cushion."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why was the philosopher offended?",
+     "options": [
+      "He took a technical term as a personal criticism.",
+      "He'd been left out of an important meeting.",
+      "His own footnotes had been removed from the report."
+     ],
+     "answer": 0,
+     "quote": [
+      "Then there was \"bias\". To the statistician it was a property of a measurement, with no blame attached. To the philosopher it was a moral failing. For six weeks he believed that she'd accused him of prejudice, in a footnote."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What rule made the red cards useful?",
+     "options": [
+      "Explanations couldn't contain more technical words.",
+      "Only the philosopher was allowed to use them.",
+      "Every word had to be looked up in a dictionary."
+     ],
+     "answer": 0,
+     "quote": [
+      "It was the philosopher, nevertheless, who found the way out, by doing something that he described as childish. At the start of each meeting anyone could hold up a red card and ask, \"What do you mean by that?\" The person asked had one minute, and wasn't allowed to use any other technical words. They laughed at first. By the summer the cards had produced a glossary of sixty-one terms, eleven of which, it was agreed, nobody really needed."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What did defining \"comfort\" reveal?",
+     "options": [
+      "The real need was independence.",
+      "The patients preferred softer chairs.",
+      "The physiotherapist had tested the wrong patients."
+     ],
+     "answer": 0,
+     "quote": [
+      "More surprisingly, they'd changed the question. \"Comfort\", when it was somebody's turn to define it, fell to pieces. What the patients wanted, the physiotherapist said, hesitating, wasn't comfort at all. It was to be able to get up without having to ask."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "What does the final sentence suggest?",
+     "options": [
+      "The chair succeeded by answering a different question.",
+      "The chair failed, because people dislike it.",
+      "The writer hasn't checked how the chair is used."
+     ],
+     "answer": 0,
+     "quote": [
+      "More surprisingly, they'd changed the question. \"Comfort\", when it was somebody's turn to define it, fell to pieces. What the patients wanted, the physiotherapist said, hesitating, wasn't comfort at all. It was to be able to get up without having to ask.",
+      "The chair which was finally made is rather hard. It tips forward slightly, like someone about to say something. It's in use in two hundred hospitals, and as far as I know nobody has ever called it comfortable."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "vocab",
+   "title": "Across the border",
+   "items": [
+    "w25-common-ground",
+    "w25-talk-at-cross-purposes",
+    "w25-in-laymans-terms",
+    "w25-silo",
+    "w25-shorthand",
+    "w25-bridge-the-gap",
+    "w25-overlap",
+    "w25-outsider",
+    "w25-hold-sway"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "You mean the city; I mean the football team. We're…",
+     "options": [
+      "at cross purposes.",
+      "bridging the gap.",
+      "on common ground."
+     ],
+     "answer": 0,
+     "vocab": "w25-talk-at-cross-purposes"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "Could you explain that in layman's ___?",
+     "accept": [
+      "terms"
+     ],
+     "vocab": "w25-in-laymans-terms"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "The two teams never share data or lunch. They work in…",
+     "options": [
+      "silos.",
+      "shorthand.",
+      "overlaps."
+     ],
+     "answer": 0,
+     "vocab": "w25-silo"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "We disagree about almost everything, but we did find some common ___.",
+     "accept": [
+      "ground"
+     ],
+     "vocab": "w25-common-ground"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"Quality\" is ___ for at least four different measures.",
+     "options": [
+      "shorthand",
+      "overlap",
+      "outsider"
+     ],
+     "answer": 0,
+     "vocab": "w25-shorthand"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Defining with precision: by which, the extent to which, whatever",
+   "explanation": {
+    "en": "Precise definitions use relatives with prepositions. By X, we mean…; X, by which we mean Y, …; a process in which…; the extent to which… (= how much); the point at which…; a case where… Quantifiers: sixty-one terms, eleven of which were useless; ten patients, two of whom left. Whatever/whichever/whoever = any… that: Whichever definition you choose, state it.",
+    "es": "Las definiciones precisas usan relativos con preposición. By X, we mean…; X, by which we mean Y, …; a process in which…; the extent to which… (= hasta qué punto); the point at which…; a case where… Cuantificadores: sixty-one terms, eleven of which were useless; ten patients, two of whom left. Whatever/whichever/whoever = cualquiera que: Whichever definition you choose, state it."
+   },
+   "table": {
+    "head": [
+     "Pattern",
+     "Example"
+    ],
+    "rows": [
+     [
+      "X, by which…",
+      "\"comfort\", by which they meant independence"
+     ],
+     [
+      "the extent to which",
+      "the extent to which patients can move alone"
+     ],
+     [
+      "numbers",
+      "four experts, none of whom agreed"
+     ],
+     [
+      "any",
+      "Whoever defines the word wins the argument."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Bias, by which I mean a systematic error, isn't an insult.",
+     "es": "El sesgo, con lo que me refiero a un error sistemático, no es un insulto."
+    },
+    {
+     "en": "We interviewed thirty nurses, most of whom work at night.",
+     "es": "Entrevistamos a treinta enfermeras, la mayoría de las cuales trabaja de noche."
+    }
+   ],
+   "watchOut": {
+    "en": "People: of whom. Things: of which. \"Thirty nurses, most of them work at night\" joins two sentences with a comma; use of whom, or a full stop.",
+    "es": "Personas: of whom. Cosas: of which. «Thirty nurses, most of them work at night» une dos frases con coma; usa of whom o un punto."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "We tested nine chairs, three of ___ broke.",
+     "accept": [
+      "which"
+     ],
+     "explanation": {
+      "en": "Things: of which.",
+      "es": "Cosas: of which."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "She studies the extent ___ which noise affects sleep.",
+     "accept": [
+      "to"
+     ],
+     "explanation": {
+      "en": "The extent to which.",
+      "es": "The extent to which."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Choose the correct one.",
+     "options": [
+      "We asked ten doctors, none of whom agreed.",
+      "We asked ten doctors, none of which agreed.",
+      "We asked ten doctors, none of them agreed."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "People: whom, and no comma splice.",
+      "es": "Personas: whom, y sin unir frases con coma."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "___ method you choose, describe it in detail. (= any method)",
+     "accept": [
+      "Whichever",
+      "Whatever"
+     ],
+     "explanation": {
+      "en": "Whichever / whatever + noun.",
+      "es": "Whichever / whatever + sustantivo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "interaction",
+   "title": "The red card",
+   "dialogue": "d-w25-the-red-card",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "One minute without jargon",
+   "repeat": [
+    {
+     "text": "What do you mean by that?",
+     "es": "¿Qué quieres decir con eso?"
+    },
+    {
+     "text": "I think we're talking at cross purposes.",
+     "es": "Creo que hablamos de cosas distintas."
+    },
+    {
+     "text": "Bias, by which I mean a systematic error, isn't an insult.",
+     "es": "El sesgo, o sea, un error sistemático, no es un insulto."
+    }
+   ],
+   "challenge": {
+    "prompt": "Choose a word that your field uses in a special way (significant, model, culture, value, risk, theory…). Explain it to a team from three other disciplines without using any other technical word. Give a case in which the word has caused confusion, say what each discipline can see that yours can't and propose a question you could all work on.",
+    "promptEs": "Elige una palabra que tu campo use de modo especial (significant, model, culture, value, risk, theory…). Explícala a un equipo de otras tres disciplinas sin usar otra palabra técnica. Da un caso en que causó confusión, di qué ve cada disciplina que la tuya no ve y propón una pregunta en la que todos podríais trabajar.",
+    "seconds": [
+     110,
+     160
+    ],
+    "prepare": [
+     "the word",
+     "plain definition",
+     "confusion",
+     "what others see",
+     "the shared question"
+    ],
+    "model": "My word's \"normal\". When I say that a result is normal, all I mean is that most people have something similar. That's it. It doesn't mean good, and it doesn't mean healthy. I once told a man that his hearing was normal for his age, and he went home delighted. His wife rang me. \"Normal for his age\" meant that he couldn't hear her. We'd been talking at cross purposes: I was comparing him with other men of eighty, and he thought that I was telling him he was fine. Now, if there's an architect in the room, I imagine that she hears \"normal\" and thinks of a door that's ninety centimetres wide, which somebody decided was enough. A historian would ask, \"Normal since when?\" And a lawyer would want to know what happens to people who aren't. I can't answer any of those with my machine. So here's a question that we could work on together: who loses something when a building, a school or a hospital is designed for normal people? I could tell you how many there are. I couldn't tell you what they've stopped going to.",
+    "followUps": [
+     "Which word from another field annoys you most, and why?",
+     "Have you ever pretended to understand a term?",
+     "Is there such a thing as too many disciplines in one room?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used no unexplained technical words.",
+      "es": "No usé tecnicismos sin explicar."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I said what another discipline sees that mine can't.",
+      "es": "Dije qué ve otra disciplina que la mía no ve."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "We interviewed forty people, most of ___ were retired.",
+     "accept": [
+      "whom"
+     ],
+     "explanation": {
+      "en": "People: of whom.",
+      "es": "Personas: of whom."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"In layman's terms\" introduces…",
+     "options": [
+      "a simple explanation.",
+      "a legal condition.",
+      "a religious idea."
+     ],
+     "answer": 0,
+     "vocab": "w25-in-laymans-terms"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Hasta qué punto…\": the ___ to which",
+     "accept": [
+      "extent"
+     ],
+     "explanation": {
+      "en": "The extent to which = how much.",
+      "es": "The extent to which = hasta qué punto."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "You think that you disagree, but you're discussing two different things. You're…",
+     "options": [
+      "at cross purposes.",
+      "on common ground.",
+      "holding sway."
+     ],
+     "answer": 0,
+     "vocab": "w25-talk-at-cross-purposes"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "What",
+      "do",
+      "you",
+      "mean",
+      "by",
+      "that?"
+     ],
+     "accept": [
+      "What do you mean by that?"
+     ]
+    }
+   ]
+  }
+ ]
+}

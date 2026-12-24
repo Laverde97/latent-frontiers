@@ -1,0 +1,658 @@
+{
+ "id": "w10-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Sequencing and connectors",
+ "level": "B1",
+ "week": 10,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can put events in order and link them so that a listener never gets lost.",
+   "es": "Puedo ordenar los hechos y enlazarlos para que nadie se pierda."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w10-at-first",
+  "w10-eventually",
+  "w10-meanwhile",
+  "w10-as-soon-as",
+  "w10-although",
+  "w10-however",
+  "w10-therefore",
+  "w10-in-the-meantime"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Not every sentence needs a connector. Use one when the time jumps, when there is a surprise or when you explain a reason.",
+  "es": "No todas las frases necesitan conector. Úsalo cuando salta el tiempo, cuando hay una sorpresa o cuando explicas una causa."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Signposts in a story",
+   "items": [
+    "w10-at-first",
+    "w10-eventually",
+    "w10-meanwhile",
+    "w10-as-soon-as",
+    "w10-although",
+    "w10-however",
+    "w10-therefore",
+    "w10-in-the-meantime"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"___ I hated the job, but after a month I loved it.\"",
+     "options": [
+      "At first",
+      "Firstly",
+      "Eventually"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The feeling changed: at first.",
+      "es": "El sentimiento cambió: at first."
+     },
+     "vocab": "w10-at-first"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "After three hours of looking, we ___ found the dog in the bath.",
+     "accept": [
+      "eventually",
+      "finally"
+     ],
+     "explanation": {
+      "en": "Eventually = after a long time.",
+      "es": "Eventually = al cabo de mucho tiempo."
+     },
+     "vocab": "w10-eventually"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"___ she was tired, she stayed until the end.\"",
+     "options": [
+      "Although",
+      "However",
+      "Therefore"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Although joins two ideas inside one sentence. However starts a new one.",
+      "es": "Although une dos ideas en una frase. However empieza una nueva."
+     },
+     "vocab": "w10-although"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "I'll text you as soon ___ I know.",
+     "accept": [
+      "as"
+     ],
+     "vocab": "w10-as-soon-as"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "You are talking to a friend. Which one sounds natural?",
+     "options": [
+      "It was raining, so we stayed in.",
+      "It was raining. Therefore, we stayed in.",
+      "It was raining; thus, we stayed in."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Therefore and thus are for formal writing.",
+      "es": "Therefore y thus son para textos formales."
+     },
+     "vocab": "w10-therefore"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Lost in the Lake District",
+   "lines": [
+    {
+     "speaker": "Presenter",
+     "text": "Winnie, you're on the air. What happened?",
+     "es": "Winnie, estás en antena. ¿Qué pasó?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Winnie",
+     "text": "Well, my husband and I went walking in the Lake District last spring. At first, it was glorious. Sunshine, sheep, everything.",
+     "es": "Bueno, mi marido y yo fuimos a caminar por el Distrito de los Lagos la primavera pasada. Al principio era maravilloso. Sol, ovejas, de todo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Winnie",
+     "text": "Then the fog came down, and we couldn't see our own feet. We'd left the map in the car, of course.",
+     "es": "Luego bajó la niebla y no nos veíamos ni los pies. Habíamos dejado el mapa en el carro, claro.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Presenter",
+     "text": "Of course you had!",
+     "es": "¡Cómo no!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Winnie",
+     "text": "We walked in circles for about three hours. Although we were cold, we were still laughing at that point.",
+     "es": "Caminamos en círculos unas tres horas. Aunque teníamos frío, en ese momento aún nos reíamos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Winnie",
+     "text": "Meanwhile, our daughter had called mountain rescue, because we weren't answering the phone.",
+     "es": "Mientras tanto, nuestra hija había llamado al rescate de montaña, porque no contestábamos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Presenter",
+     "text": "So they found you?",
+     "es": "¿Y los encontraron?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Winnie",
+     "text": "No! Eventually we found them. They were lost as well.",
+     "es": "¡No! Al final los encontramos nosotros. Ellos también se habían perdido.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Winnie",
+     "text": "So we all sat down, shared our sandwiches and, as soon as the fog lifted, we saw the car. It was about fifty metres away.",
+     "es": "Así que nos sentamos todos, compartimos los sándwiches y, en cuanto se levantó la niebla, vimos el carro. Estaba a unos cincuenta metros.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "A radio programme asks listeners for true stories. This is Winnie's. Put the events in order in your head while you listen.",
+    "es": "Un programa de radio pide historias reales a los oyentes. Esta es la de Winnie. Ordena mentalmente los hechos mientras escuchas."
+   },
+   "shadow": [
+    2,
+    5,
+    8
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why couldn't they check the route?",
+     "options": [
+      "The map was in the car.",
+      "The phone had no signal.",
+      "They had lost the map."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"We'd left the map in the car, of course.\"",
+      "es": "«We'd left the map in the car, of course»."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What was the daughter doing while they were walking in circles?",
+     "options": [
+      "Asking for help",
+      "Looking for the car",
+      "Making sandwiches"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She called mountain rescue.",
+      "es": "Llamó al rescate de montaña."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What is the surprise near the end?",
+     "options": [
+      "The rescuers needed help too.",
+      "The car had disappeared.",
+      "The daughter was in the group."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"They were lost as well.\"",
+      "es": "«They were lost as well»."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "\"The fog lifted\" means that the fog…",
+     "options": [
+      "went away.",
+      "got thicker.",
+      "turned into rain."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Fog lifts when it disappears.",
+      "es": "La niebla «lifts» cuando desaparece."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "Eventually we found them.",
+     "accept": [
+      "Eventually we found them."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Joining ideas: time, contrast, reason",
+   "explanation": {
+    "en": "Time: when, while, as soon as, until, by the time. Contrast: although + sentence, or However, + new sentence. Reason and result: because, so, that's why. Time words are followed by the present when you talk about the future: I'll wait until you come back.",
+    "es": "Tiempo: when, while, as soon as, until, by the time. Contraste: although + frase, o However, + frase nueva. Causa y resultado: because, so, that's why. Los conectores de tiempo van con presente cuando hablas del futuro: I'll wait until you come back."
+   },
+   "table": {
+    "head": [
+     "I want to…",
+     "One sentence",
+     "Two sentences"
+    ],
+    "rows": [
+     [
+      "contrast",
+      "Although it was cold, we swam.",
+      "It was cold. However, we swam."
+     ],
+     [
+      "give a reason",
+      "We left because we were bored.",
+      "We were bored. That's why we left."
+     ],
+     [
+      "show the result",
+      "It was late, so we got a taxi.",
+      "It was late. Therefore, we got a taxi."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "We stayed until the music stopped.",
+     "es": "Nos quedamos hasta que paró la música."
+    },
+    {
+     "en": "He'd missed the last bus. That's why he was walking.",
+     "es": "Había perdido el último autobús. Por eso iba andando."
+    }
+   ],
+   "watchOut": {
+    "en": "Spanish \"aunque… pero\" doesn't work in English either. One connector is enough: Although I was tired, I went. Or: I was tired, but I went.",
+    "es": "Basta un conector: Although I was tired, I went. O bien: I was tired, but I went. No juntes although y but."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "Although he's rich, he drives an old car.",
+      "Although he's rich, but he drives an old car.",
+      "However he's rich, he drives an old car."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "One connector per contrast.",
+      "es": "Un solo conector por contraste."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "I won't start until you ___ (be) ready.",
+     "accept": [
+      "are",
+      "'re"
+     ],
+     "explanation": {
+      "en": "After until, the present talks about the future.",
+      "es": "Tras until, el presente habla del futuro."
+     },
+     "nearMiss": [
+      {
+       "answers": [
+        "will be",
+        "'ll be"
+       ],
+       "feedback": {
+        "en": "No will after until: until you are ready.",
+        "es": "Sin will tras until: until you are ready."
+       }
+      }
+     ]
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "The tickets were too expensive. That's ___ we watched it at home.",
+     "accept": [
+      "why"
+     ],
+     "explanation": {
+      "en": "That's why + result.",
+      "es": "That's why + resultado."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"I'll call you as soon as I ___ the results.\"",
+     "options": [
+      "get",
+      "will get",
+      "got"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Future meaning, present form.",
+      "es": "Significado futuro, forma de presente."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "Choose the best link: \"The food was cold. ___, the waiter was charming.\"",
+     "options": [
+      "However",
+      "Although",
+      "Because"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A new sentence with a contrast: However, …",
+      "es": "Frase nueva con contraste: However, …"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "Five lines, one clear order",
+   "prompt": "Write a true or invented story of 90–120 words about a journey that didn't go to plan. Use at least three time connectors and one contrast.",
+   "promptEs": "Escribe una historia real o inventada de 90–120 palabras sobre un viaje que no salió como estaba previsto. Usa al menos tres conectores de tiempo y uno de contraste.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 85,
+     "label": {
+      "en": "At least 85 words",
+      "es": "Al menos 85 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 135,
+     "label": {
+      "en": "No more than 135 words",
+      "es": "No más de 135 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(at first|then|after that|as soon as|while|meanwhile|eventually|by the time|until)\\b"
+     ],
+     "label": {
+      "en": "A time connector",
+      "es": "Un conector de tiempo"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(although|however|but|though)\\b"
+     ],
+     "label": {
+      "en": "A contrast",
+      "es": "Un contraste"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(was|were) \\w+ing\\b"
+     ],
+     "label": {
+      "en": "An action in progress in the past",
+      "es": "Una acción en curso en el pasado"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "A reader can follow the order without effort.",
+      "es": "Se sigue el orden sin esfuerzo."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "Every connector is there for a reason.",
+      "es": "Cada conector está por algún motivo."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Last July we decided to cycle to my aunt's village, forty kilometres away. At first, it was easy. The sun was shining, and the road went down through the fields.\n\nThen my brother's tyre burst. While he was repairing it, I ate all the biscuits. That was a mistake, because an hour later we were completely lost and very hungry. Although we had a map on the phone, the battery had died. Eventually an old man in a tractor stopped and offered us a lift.\n\nBy the time we arrived, it was dark, and my aunt had given our dinner to the dogs. We laughed about it, but not until the next day."
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "From sentence to sentence",
+   "repeat": [
+    {
+     "text": "At first, I thought it was a joke.",
+     "es": "Al principio pensé que era una broma."
+    },
+    {
+     "text": "As soon as the fog lifted, we saw the car.",
+     "es": "En cuanto se levantó la niebla, vimos el carro."
+    },
+    {
+     "text": "Although we were cold, we were still laughing.",
+     "es": "Aunque teníamos frío, seguíamos riendo."
+    }
+   ],
+   "challenge": {
+    "prompt": "Tell your story from the writing step without reading it. Look away from the text. If you forget a detail, change it and carry on.",
+    "promptEs": "Cuenta la historia que has escrito sin leerla. Aparta la vista del texto. Si olvidas un detalle, cámbialo y sigue.",
+    "seconds": [
+     60,
+     90
+    ],
+    "prepare": [
+     "at first",
+     "then",
+     "while",
+     "although",
+     "eventually"
+    ],
+    "model": "So, last July my brother and I had a brilliant idea: cycling to my aunt's village. At first, it was lovely. Then, of course, his tyre burst. While he was fixing it, I sort of ate all the biscuits. Not my best moment. After that we got lost, and although I had a map on my phone, the battery was dead. Eventually this old man in a tractor picked us up. By the time we got there, it was dark, and my aunt had given our dinner to the dogs. Two very happy dogs.",
+    "followUps": [
+     "What did you learn from that trip?",
+     "Who was the most annoyed?",
+     "Would you do it again?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I linked the parts without repeating \"and then\".",
+      "es": "Enlacé las partes sin repetir «and then»."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I didn't read; I told it.",
+      "es": "No leí; lo conté."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Al final encontramos un hotel.\" ___ we found a hotel.",
+     "accept": [
+      "Eventually",
+      "In the end",
+      "Finally",
+      "At last"
+     ],
+     "explanation": {
+      "en": "All of these work; eventually says it took a long time.",
+      "es": "Todas valen; eventually dice que se tardó mucho."
+     },
+     "vocab": "w10-eventually"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"En cuanto llegue, te llamo.\" I'll call you as soon as I ___.",
+     "accept": [
+      "arrive",
+      "get there"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "will arrive"
+       ],
+       "feedback": {
+        "en": "No will after as soon as.",
+        "es": "Sin will tras as soon as."
+       }
+      }
+     ],
+     "vocab": "w10-as-soon-as"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Aunque estaba cansado, salí.\"",
+     "options": [
+      "Although I was tired, I went out.",
+      "Although I was tired, but I went out.",
+      "However I was tired, I went out."
+     ],
+     "answer": 0,
+     "vocab": "w10-although"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "We were waiting outside. ___, they were waiting inside!",
+     "accept": [
+      "Meanwhile",
+      "In the meantime"
+     ],
+     "vocab": "w10-meanwhile"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "She",
+      "had",
+      "missed",
+      "the",
+      "bus",
+      "and",
+      "that's",
+      "why",
+      "she",
+      "was",
+      "late."
+     ],
+     "accept": [
+      "She had missed the bus and that's why she was late."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "id": "d-w02-changing-a-work-shift",
+ "title": "Changing a work shift",
+ "level": "A1",
+ "minutes": 4,
+ "goal": {
+  "en": "Explain what you usually do and agree on a time.",
+  "es": "Explicar lo que haces normalmente y acordar una hora."
+ },
+ "setting": {
+  "en": "You work in a store. Your manager needs help with the schedule.",
+  "es": "Trabajas en una tienda. Tu jefa necesita ayuda con el horario."
+ },
+ "roles": {
+  "bot": "Ms. Reed"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Good morning. I need someone on Saturday. Do you usually work on Saturdays?",
+   "es": "Buenos días. Necesito a alguien el sábado. ¿Sueles trabajar los sábados?",
+   "options": [
+    {
+     "text": "No, I don't. I usually work from Monday to Friday.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "A clear answer with the adverb in the right place.",
+      "es": "Respuesta clara, con el adverbio en su sitio."
+     }
+    },
+    {
+     "text": "No, Monday to Friday.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "She understands. Add a verb: \"I work from Monday to Friday.\"",
+      "es": "Te entiende. Añade un verbo: «I work from Monday to Friday»."
+     }
+    },
+    {
+     "text": "No, I'm not work.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "Say \"No, I don't.\" With work, use do, not be.",
+      "es": "Di «No, I don't». Con work usa do, no be."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "I see. The store opens at nine on Saturday. Is that a problem for you?",
+   "es": "Ya veo. La tienda abre a las nueve el sábado. ¿Es un problema para ti?",
+   "options": [
+    {
+     "text": "I have a class from nine to eleven. Can I start at half past eleven?",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "You explain the problem and offer a solution.",
+      "es": "Explicas el problema y ofreces una solución."
+     }
+    },
+    {
+     "text": "I have a class at nine.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good reason. You can also offer another time.",
+      "es": "Buena razón. También puedes ofrecer otra hora."
+     }
+    },
+    {
+     "text": "Yes, is problem.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "Say \"Yes, it is\" and give the reason. English needs it.",
+      "es": "Di «Yes, it is» y da la razón. El inglés necesita it."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Half past eleven is fine. How often can you help on Saturdays?",
+   "es": "A las once y media está bien. ¿Con qué frecuencia puedes ayudar los sábados?",
+   "options": [
+    {
+     "text": "Twice a month is OK for me.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "Exact and polite.",
+      "es": "Exacto y educado."
+     }
+    },
+    {
+     "text": "Sometimes.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Correct. A number is more useful here: once or twice a month.",
+      "es": "Correcto. Aquí ayuda más un número: once or twice a month."
+     }
+    },
+    {
+     "text": "Every Saturdays.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "After every, the word is singular: \"every Saturday\".",
+      "es": "Después de every va singular: «every Saturday»."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "Great. Thank you for your help. See you on Saturday!",
+   "es": "Genial. Gracias por tu ayuda. ¡Nos vemos el sábado!",
+   "end": true
+  }
+ }
+}

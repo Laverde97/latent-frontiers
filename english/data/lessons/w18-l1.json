@@ -1,0 +1,450 @@
+{
+ "id": "w18-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Passive voice",
+ "level": "B2",
+ "week": 18,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can use the passive to describe a process or a result, and decide when the active is better.",
+   "es": "Puedo usar la pasiva para describir un proceso o resultado y decidir cuándo conviene la activa."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w18-pour",
+  "w18-remove",
+  "w18-stage",
+  "w18-undergo",
+  "w18-thoroughly",
+  "w18-by-hand"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Take a paragraph from your own field. Underline each passive and ask: do I hide who did it on purpose, or by accident?",
+  "es": "Toma un párrafo de tu campo. Subraya cada pasiva y pregúntate: ¿oculto quién lo hizo a propósito o por accidente?"
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "reading",
+   "title": "How a bell is made",
+   "text": "Nobody at the foundry will tell you exactly how long it takes, because nobody hurries a bell. First, the shape is built in clay around a core of brick. The inscription is pressed into the outer mould letter by letter, backwards, so that it will read correctly on the finished metal. More than one village has owned a bell with a spelling mistake that can be heard for five kilometres.\n\nThe mould is then buried in a pit. This looks like a funeral, and people tend to lower their voices, but there's a practical reason: the earth holds the clay together when the metal arrives. Copper and tin are melted at over a thousand degrees and poured in a single, unbroken movement. If the flow is interrupted, even for a second, the bell may crack years later, usually on a wedding day.\n\nWhat follows is the hardest part: nothing. A large bell is left to cool for up to two weeks. Visitors always ask whether it could be cooled faster with water. It could, and then it would have to be melted again.\n\nWhen it has finally been dug out and cleaned, it's struck for the first time. The tuner listens with her eyes closed. Tiny amounts of metal are removed from the inside, because metal can be taken away but can't be put back. \"I've been asked if I sign them,\" she says. \"I don't. But I know each one when I hear it, the way you know who's coming up the stairs.\"",
+   "glossary": {
+    "clay": "arcilla",
+    "mould": "molde",
+    "pour": "verter",
+    "melt": "fundir",
+    "bury": "enterrar",
+    "crack": "agrietarse"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "Why is the text pressed into the mould backwards?",
+     "options": [
+      "So that people can read it",
+      "Because it is a tradition",
+      "So that nobody can copy it"
+     ],
+     "answer": 0,
+     "quote": [
+      "Nobody at the foundry will tell you exactly how long it takes, because nobody hurries a bell. First, the shape is built in clay around a core of brick. The inscription is pressed into the outer mould letter by letter, backwards, so that it will read correctly on the finished metal. More than one village has owned a bell with a spelling mistake that can be heard for five kilometres."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why is the mould buried?",
+     "options": [
+      "To support the clay",
+      "To keep visitors away",
+      "To cool the metal faster"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"The earth holds the clay together.\"",
+      "es": "«The earth holds the clay together»."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What can happen if the metal doesn't flow without a stop?",
+     "options": [
+      "A weakness that appears much later",
+      "An immediate explosion in the pit",
+      "A change in the colour of the bell"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"The bell may crack years later.\"",
+      "es": "«The bell may crack years later»."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What does the tuner mean by the comparison with the stairs?",
+     "options": [
+      "She recognises each bell by its character.",
+      "She can hear people from a long way off.",
+      "She prefers bells to visitors."
+     ],
+     "answer": 0,
+     "quote": [
+      "When it has finally been dug out and cleaned, it's struck for the first time. The tuner listens with her eyes closed. Tiny amounts of metal are removed from the inside, because metal can be taken away but can't be put back. \"I've been asked if I sign them,\" she says. \"I don't. But I know each one when I hear it, the way you know who's coming up the stairs.\""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "The passive: who cares who did it?",
+   "explanation": {
+    "en": "Use the passive (be + participle) when the action or result matters more than the person: The metal is poured in one movement. Use it also when you don't know who did it, or when the topic of the paragraph receives the action. The tense is carried by be: is made, was made, has been made, is being made, will be made, can be made. Add by only when the agent is news: It was designed by a nurse.",
+    "es": "Usa la pasiva (be + participio) cuando la acción o el resultado importa más que la persona: The metal is poured in one movement. También si no sabes quién lo hizo o si el tema del párrafo recibe la acción. El tiempo lo lleva be: is made, was made, has been made, is being made, will be made, can be made. Añade by solo si el agente es noticia: It was designed by a nurse."
+   },
+   "table": {
+    "head": [
+     "Tense",
+     "Passive"
+    ],
+    "rows": [
+     [
+      "present simple",
+      "It is tested every day."
+     ],
+     [
+      "present continuous",
+      "It is being tested now."
+     ],
+     [
+      "present perfect",
+      "It has been tested twice."
+     ],
+     [
+      "past simple",
+      "It was tested in 2019."
+     ],
+     [
+      "modal",
+      "It must be tested again."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The samples were kept at four degrees.",
+     "es": "Las muestras se conservaron a cuatro grados."
+    },
+    {
+     "en": "My flat is being painted, so I'm staying with a friend.",
+     "es": "Están pintando mi apartamento, así que estoy en casa de una amiga."
+    }
+   ],
+   "watchOut": {
+    "en": "Spanish uses \"se\" (se hizo, se vende). In English use the passive or you/they/people: It was sold; you can't park here.",
+    "es": "El español usa «se» (se hizo, se vende). En inglés usa la pasiva o you/they/people: It was sold; you can't park here."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "The bridge ___ (build) in 1932.",
+     "accept": [
+      "was built"
+     ],
+     "explanation": {
+      "en": "Past passive: was + participle.",
+      "es": "Pasiva pasada: was + participio."
+     },
+     "nearMiss": [
+      {
+       "answers": [
+        "built"
+       ],
+       "feedback": {
+        "en": "\"The bridge built\" means that the bridge did the work. Add was.",
+        "es": "«The bridge built» diría que el puente construyó algo. Añade was."
+       }
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "You can't use lift two. It ___ (repair) at the moment.",
+     "accept": [
+      "is being repaired",
+      "'s being repaired"
+     ],
+     "explanation": {
+      "en": "Present continuous passive: is being + participle.",
+      "es": "Pasiva continua: is being + participio."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"This is my favourite picture.\" Continue with a passive that keeps the picture as the topic.",
+     "options": [
+      "It was painted by a prisoner.",
+      "A prisoner painted it.",
+      "A prisoner has a painting of it."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The topic (it) stays first, and the news (a prisoner) comes last.",
+      "es": "El tema (it) va primero y la novedad (a prisoner), al final."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "\"Se habla español.\" Spanish ___ spoken here.",
+     "accept": [
+      "is"
+     ],
+     "explanation": {
+      "en": "Se + verb = passive in English.",
+      "es": "Se + verbo = pasiva en inglés."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "Which sentence hides responsibility?",
+     "options": [
+      "Mistakes were made.",
+      "I made two mistakes.",
+      "Ann and I made mistakes."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Nobody knows who made them.",
+      "es": "No se sabe quién los cometió."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "vocab",
+   "title": "Describing a process",
+   "items": [
+    "w18-pour",
+    "w18-remove",
+    "w18-stage",
+    "w18-undergo",
+    "w18-thoroughly",
+    "w18-by-hand"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Remove the soup from the heat\" means…",
+     "options": [
+      "take it off the cooker.",
+      "stir it very slowly.",
+      "make it much hotter."
+     ],
+     "answer": 0,
+     "vocab": "w18-remove"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "The equipment must be ___ cleaned after each use. (= completely, with care)",
+     "accept": [
+      "thoroughly"
+     ],
+     "vocab": "w18-thoroughly"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"The hospital has ___ several changes since 2020.\"",
+     "options": [
+      "undergone",
+      "poured",
+      "undertaken"
+     ],
+     "answer": 0,
+     "vocab": "w18-undergo"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "These letters aren't printed. They're written by ___.",
+     "accept": [
+      "hand"
+     ],
+     "vocab": "w18-by-hand"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Explain it without \"I\"",
+   "repeat": [
+    {
+     "text": "First, the shape is built in clay.",
+     "es": "Primero, se construye la forma en arcilla."
+    },
+    {
+     "text": "It's left to cool for two weeks.",
+     "es": "Se deja enfriar dos semanas."
+    },
+    {
+     "text": "It can be taken away, but it can't be put back.",
+     "es": "Se puede quitar, pero no volver a poner."
+    }
+   ],
+   "challenge": {
+    "prompt": "Describe a process you know well in at least five stages: a recipe, an experiment, a repair, how a decision is made at work. Use mostly passives, say what goes wrong if a stage is skipped and mention the one moment when the person matters, in the active.",
+    "promptEs": "Describe un proceso que conozcas bien en al menos cinco etapas: una receta, un experimento, una reparación o cómo se decide algo en el trabajo. Usa sobre todo pasivas, di qué falla si se salta una etapa y menciona, en activa, el momento en que la persona importa.",
+    "seconds": [
+     80,
+     120
+    ],
+    "prepare": [
+     "stages 1–5",
+     "if it's skipped…",
+     "it must be…",
+     "the human moment"
+    ],
+    "model": "Let me explain how blood is tested in the lab where I trained. First, the sample's taken, usually by somebody very tired, and a label's printed. That label's more important than the blood, because if two of them are mixed up, two people get the wrong news. Next, the tube's spun very fast, so that the red cells are pushed to the bottom. If this stage is skipped, the machine can't read anything. The clear part is then removed and put into the analyser, and about forty results are produced in ten minutes. Most of them are checked automatically. But if a number looks strange, everything stops, and a person reads it. My supervisor once looked at a perfect result for a long time, and then she rang the ward. \"This can't be the same patient as yesterday,\" she said. And she was right. The labels had been changed. No machine had noticed.",
+    "followUps": [
+     "Which stage could be done by a machine in the future?",
+     "Tell me the same process as a personal story. What changes?",
+     "When do institutions use the passive to hide something?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The passive verbs had a form of be and a participle.",
+      "es": "Las pasivas llevaban be y participio."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used the active when the person mattered.",
+      "es": "Usé la activa cuando importaba la persona."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Se fundó en 1890.\" It ___ founded in 1890.",
+     "accept": [
+      "was"
+     ],
+     "explanation": {
+      "en": "Past passive: was + participle.",
+      "es": "Pasiva en pasado: was + participio."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "My car ___ being repaired this week.",
+     "accept": [
+      "is",
+      "'s"
+     ],
+     "explanation": {
+      "en": "Present continuous passive: is being + participle.",
+      "es": "Pasiva en presente continuo: is being + participio."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "Tense: \"It has been tested.\"",
+     "options": [
+      "present perfect passive",
+      "past simple passive",
+      "present continuous passive"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Has been + participle.",
+      "es": "Has been + participio."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"By\" is useful when…",
+     "options": [
+      "the agent is important.",
+      "the sentence is long.",
+      "the verb is irregular."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It was designed by a nurse: that's the news.",
+      "es": "It was designed by a nurse: esa es la noticia."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "The",
+      "samples",
+      "were",
+      "kept",
+      "at",
+      "four",
+      "degrees."
+     ],
+     "accept": [
+      "The samples were kept at four degrees."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,465 @@
+{
+ "id": "w21-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Paraphrasing and reformulation",
+ "level": "C1",
+ "week": 21,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can say the same idea in different ways, for a different listener or purpose, without changing the meaning.",
+   "es": "Puedo decir la misma idea de maneras distintas, según el oyente o el propósito, sin cambiar el significado."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w21-put-simply",
+  "w21-the-gist",
+  "w21-convey",
+  "w21-distort",
+  "w21-gloss-over",
+  "w21-layperson",
+  "w21-verbatim"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "To paraphrase, close the original and explain it to a person. If you change one word at a time, you are only decorating somebody else's sentence.",
+  "es": "Para parafrasear, cierra el original y explícaselo a alguien. Si cambias palabra por palabra, solo decoras la frase de otro."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Saying it again, differently",
+   "items": [
+    "w21-put-simply",
+    "w21-the-gist",
+    "w21-convey",
+    "w21-distort",
+    "w21-gloss-over",
+    "w21-layperson",
+    "w21-verbatim"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "A company's press release mentions a data leak in half a sentence on page nine. It ___ the leak.",
+     "options": [
+      "glosses over",
+      "fully conveys",
+      "quotes from"
+     ],
+     "answer": 0,
+     "vocab": "w21-gloss-over"
+    },
+    {
+     "id": "v2",
+     "type": "mcq",
+     "prompt": "\"I didn't understand every word, but I got the ___.\"",
+     "options": [
+      "gist",
+      "layperson",
+      "verbatim"
+     ],
+     "answer": 0,
+     "vocab": "w21-the-gist"
+    },
+    {
+     "id": "v3",
+     "type": "gap",
+     "prompt": "If you copy it word for word, you are quoting it ___.",
+     "accept": [
+      "verbatim"
+     ],
+     "vocab": "w21-verbatim"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "Study: \"coffee drinkers were slightly less likely to report headaches.\" Headline: \"Coffee cures migraines!\" The headline…",
+     "options": [
+      "distorts the study.",
+      "conveys the study in lay terms.",
+      "gives the gist of the study."
+     ],
+     "answer": 0,
+     "vocab": "w21-distort"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "___ simply, the more you test, the more false alarms you will get.",
+     "accept": [
+      "Put",
+      "Putting it"
+     ],
+     "vocab": "w21-put-simply"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "One finding, four audiences",
+   "text": "The original (journal article). \"At a prevalence of 0.5%, a test with 95% sensitivity and 95% specificity yields a positive predictive value of approximately 9%, implying that population-wide deployment may generate substantial unnecessary follow-up.\"\n\nTo the health minister. The test is good, but the disease is rare. If we screen everyone, roughly ten out of every eleven people we call back will be healthy. We would need clinics for all of them. We recommend testing only people with symptoms or a family history.\n\nTo a frightened friend. A positive result here isn't a diagnosis. Honestly, most people who get this letter turn out to be fine. It means one more test, not that you're ill. Do you want me to come with you?\n\nTo a class of fifteen-year-olds. Imagine 1,000 people. Five have the disease, and the test catches nearly all of them. But it also gets 5% of the healthy ones wrong, and that's about fifty people. So you've got a room with fifty-five worried people in it, and only five of them are actually ill.\n\nFrom a newspaper. \"NEW TEST WRONG NINE TIMES OUT OF TEN, SAY SCIENTISTS.\"",
+   "glossary": {
+    "prevalence": "prevalencia",
+    "yield": "dar (un resultado)",
+    "deployment": "despliegue",
+    "follow-up": "seguimiento",
+    "screen": "hacer pruebas de detección"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What does the newspaper get wrong?",
+     "options": [
+      "It mixes up two percentages.",
+      "It invents all of its numbers.",
+      "It exaggerates the disease."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The test is right for about 95% of people; the 9% applies only to those who test positive.",
+      "es": "La prueba acierta en torno al 95 % de las personas; el 9 % se refiere solo a quienes dan positivo."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What does the version for the friend leave out, and why?",
+     "options": [
+      "The numbers, to reassure",
+      "The word \"test\", to avoid fear",
+      "The truth, because it would hurt"
+     ],
+     "answer": 0,
+     "quote": [
+      "To a frightened friend. A positive result here isn't a diagnosis. Honestly, most people who get this letter turn out to be fine. It means one more test, not that you're ill. Do you want me to come with you?"
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "Which version adds a recommendation that is not in the original sentence?",
+     "options": [
+      "The one for the minister",
+      "The one for the class",
+      "The one for the friend"
+     ],
+     "answer": 0,
+     "quote": [
+      "To the health minister. The test is good, but the disease is rare. If we screen everyone, roughly ten out of every eleven people we call back will be healthy. We would need clinics for all of them. We recommend testing only people with symptoms or a family history."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What technique makes the class version easy to follow?",
+     "options": [
+      "It turns percentages into people.",
+      "It removes all of the numbers.",
+      "It describes a different disease."
+     ],
+     "answer": 0,
+     "quote": [
+      "To a class of fifteen-year-olds. Imagine 1,000 people. Five have the disease, and the test catches nearly all of them. But it also gets 5% of the healthy ones wrong, and that's about fifty people. So you've got a room with fifty-five worried people in it, and only five of them are actually ill."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "\"Yields\" in the original is closest in meaning to…",
+     "options": [
+      "produces",
+      "surrenders",
+      "delays"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "In academic English, yield means to give a result.",
+      "es": "En inglés académico, yield significa dar un resultado."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Four ways to reformulate",
+   "explanation": {
+    "en": "Change the structure, not only the words. 1 Noun to verb: \"the introduction of fees led to a decline in applications\" → \"fees put people off applying\". 2 Change of subject: \"the drug reduced pain in most patients\" → \"most patients felt less pain\". 3 Opposite plus negative: \"it is rare\" → \"it isn't common\". 4 Split a long sentence into two. Then check three things: who, how much and how certain. Those must not change.",
+    "es": "Cambia la estructura, no solo las palabras. 1 De sustantivo a verbo: «the introduction of fees led to a decline in applications» → «fees put people off applying». 2 Cambio de sujeto: «the drug reduced pain in most patients» → «most patients felt less pain». 3 Contrario más negación: «it is rare» → «it isn't common». 4 Divide en dos una frase larga. Luego comprueba tres cosas: quién, cuánto y con qué certeza. Eso no debe cambiar."
+   },
+   "table": {
+    "head": [
+     "Written, dense",
+     "Spoken, open"
+    ],
+    "rows": [
+     [
+      "There was a marked rise in demand.",
+      "Far more people wanted it."
+     ],
+     [
+      "The failure to consult staff caused resentment.",
+      "Nobody asked the staff, and they resented it."
+     ],
+     [
+      "Participation is not compulsory.",
+      "You don't have to take part."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "In other words, the average hides more than it shows.",
+     "es": "En otras palabras, la media esconde más de lo que muestra."
+    },
+    {
+     "en": "To put it another way, we were right for the wrong reasons.",
+     "es": "Dicho de otro modo, acertamos por razones equivocadas."
+    }
+   ],
+   "watchOut": {
+    "en": "Watch the certainty. \"May reduce\" is not \"reduces\", and \"some\" is not \"most\". This is where paraphrases usually become false.",
+    "es": "Cuida la certeza. «May reduce» no es «reduces», ni «some» es «most». Ahí es donde las paráfrasis suelen volverse falsas."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "\"The evidence does not support the claim.\" Which paraphrase keeps the meaning?",
+     "options": [
+      "The claim isn't backed up by the evidence.",
+      "The evidence shows that the claim is false.",
+      "There is no evidence about the claim."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Not supported is weaker than proved false.",
+      "es": "No respaldado es más débil que demostrado falso."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"Few participants completed the course.\" Which one distorts it?",
+     "options": [
+      "A few people managed to finish the course.",
+      "Most people did not finish the course.",
+      "Not many people finished the course."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Few = not many (negative). A few = some (positive).",
+      "es": "Few = no muchos (negativo). A few = algunos (positivo)."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "\"Her refusal to answer surprised us.\" → We were surprised when she ___ to answer.",
+     "accept": [
+      "refused",
+      "had refused"
+     ],
+     "explanation": {
+      "en": "Noun to verb: refusal → refused.",
+      "es": "De sustantivo a verbo: refusal → refused."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "\"The number of complaints fell sharply.\" → There ___ a sharp fall in complaints.",
+     "accept": [
+      "was",
+      "has been"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "were"
+       ],
+       "feedback": {
+        "en": "A sharp fall is singular: was.",
+        "es": "A sharp fall es singular: was."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Verb to noun: fell sharply → a sharp fall.",
+      "es": "De verbo a sustantivo: fell sharply → a sharp fall."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"Attendance is not compulsory, although it is strongly recommended.\" In friendly speech:",
+     "options": [
+      "You don't have to come, but you really should.",
+      "You mustn't come, but we recommend it.",
+      "You can't miss it, although it's your choice."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Not compulsory = don't have to. Mustn't would be a prohibition.",
+      "es": "No obligatorio = don't have to. Mustn't sería una prohibición."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "One idea, three listeners",
+   "repeat": [
+    {
+     "text": "Put simply, most of those alarms will be false.",
+     "es": "Dicho de forma sencilla, la mayoría de esas alarmas serán falsas."
+    },
+    {
+     "text": "To put it another way, being rare changes everything.",
+     "es": "Dicho de otro modo, que sea raro lo cambia todo."
+    },
+    {
+     "text": "Let me rephrase that.",
+     "es": "Déjame decirlo de otra manera."
+    }
+   ],
+   "challenge": {
+    "prompt": "Choose an idea from your own field or studies. Explain it to an expert in thirty seconds, to a curious neighbour in sixty seconds and to an eight-year-old in thirty seconds. Keep the claim equally true in the three versions.",
+    "promptEs": "Elige una idea de tu campo o tus estudios. Explícasela a un experto en treinta segundos, a un vecino curioso en sesenta y a un niño de ocho años en treinta. Que la afirmación sea igual de cierta en las tres versiones.",
+    "seconds": [
+     110,
+     150
+    ],
+    "think": "Look at the neighbour in your mind. Which word made them stop listening?",
+    "prepare": [
+     "the claim in ten words",
+     "the technical word to avoid",
+     "an everyday comparison"
+    ],
+    "model": "For an expert: we used multiple imputation because the missing values were clearly related to age, so dropping incomplete cases would have biased the estimates. For my neighbour: you know those forms where people leave boxes empty? In our survey, it was mostly older people who skipped the question about income. If we'd thrown away every form with a gap, we'd have thrown away most of the older people, and then our average would describe a much younger town than the real one. So instead we make several sensible guesses for each gap, and we check whether the answer changes. For a child: imagine a class photo, but the tall children were out playing. If you look at the photo, you think that everybody is short! So we try to remember who's missing before we say how tall the class is.",
+    "followUps": [
+     "Which version was hardest, and why?",
+     "Rephrase this for a tired nurse: \"Hand hygiene compliance was suboptimal.\"",
+     "Someone quotes you verbatim but out of context. What do you say?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The three versions make the same claim with the same certainty.",
+      "es": "Las tres versiones hacen la misma afirmación con igual certeza."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I changed structures, not just words.",
+      "es": "Cambié estructuras, no solo palabras."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "\"Few people agreed\" means…",
+     "options": [
+      "hardly anyone agreed.",
+      "some people agreed.",
+      "most people agreed."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Few, without a, is negative.",
+      "es": "Few, sin a, es negativo."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Captar la idea general\": to get the ___",
+     "accept": [
+      "gist"
+     ],
+     "vocab": "w21-the-gist"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Dicho de otro modo\": to put it ___ way",
+     "accept": [
+      "another"
+     ],
+     "vocab": "w21-put-simply"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "A graph that starts at 90 instead of 0 may ___ the difference.",
+     "options": [
+      "distort",
+      "convey",
+      "gloss"
+     ],
+     "answer": 0,
+     "vocab": "w21-distort"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "The",
+      "summary",
+      "glosses",
+      "over",
+      "the",
+      "main",
+      "problem."
+     ],
+     "accept": [
+      "The summary glosses over the main problem."
+     ],
+     "vocab": "w21-gloss-over"
+    }
+   ]
+  }
+ ]
+}

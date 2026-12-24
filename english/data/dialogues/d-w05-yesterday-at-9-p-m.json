@@ -1,0 +1,124 @@
+{
+ "id": "d-w05-yesterday-at-9-p-m",
+ "title": "Yesterday at 9 p.m.",
+ "level": "A2",
+ "minutes": 4,
+ "goal": {
+  "en": "Say what you did, saw and heard.",
+  "es": "Decir qué hiciste, viste y oíste."
+ },
+ "setting": {
+  "en": "Last night someone broke a store window near your home. A police officer asks you some questions.",
+  "es": "Anoche alguien rompió el escaparate de una tienda cerca de tu casa. Una agente te hace unas preguntas."
+ },
+ "roles": {
+  "bot": "Officer Lane"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Good afternoon. Did you go out last night?",
+   "es": "Buenas tardes. ¿Salió anoche?",
+   "options": [
+    {
+     "text": "No, I didn't. I stayed at home and watched a movie.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "Clear answer, correct past verbs.",
+      "es": "Respuesta clara y verbos en pasado correctos."
+     }
+    },
+    {
+     "text": "No, I was at home.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good. Add what you did there.",
+      "es": "Bien. Añade qué hiciste allí."
+     }
+    },
+    {
+     "text": "No, I didn't went out.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "After didn't use the base form: \"I didn't go out.\"",
+      "es": "Después de didn't usa la forma base: «I didn't go out»."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Did you hear anything at about nine?",
+   "es": "¿Oyó algo sobre las nueve?",
+   "options": [
+    {
+     "text": "Yes, I did. I heard a loud noise and went to the window.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "You answer and give useful information.",
+      "es": "Respondes y das información útil."
+     }
+    },
+    {
+     "text": "Yes. A noise.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "She understands. A full sentence helps more: \"I heard a loud noise.\"",
+      "es": "Te entiende. Una frase completa ayuda más: «I heard a loud noise»."
+     }
+    },
+    {
+     "text": "Yes, I heared.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "Hear is irregular: heard.",
+      "es": "Hear es irregular: heard."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "And what did you see?",
+   "es": "¿Y qué vio?",
+   "options": [
+    {
+     "text": "I saw two people on a motorcycle, but I didn't see their faces.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "Very useful: what you saw and what you didn't.",
+      "es": "Muy útil: lo que viste y lo que no."
+     }
+    },
+    {
+     "text": "Two people.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good. Where were they? What did they do?",
+      "es": "Bien. ¿Dónde estaban? ¿Qué hicieron?"
+     }
+    },
+    {
+     "text": "I didn't see nothing.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "Use one negative: \"I didn't see anything.\"",
+      "es": "Usa una sola negación: «I didn't see anything»."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "Thank you. That helps us a lot.",
+   "es": "Gracias. Eso nos ayuda mucho.",
+   "end": true
+  }
+ }
+}

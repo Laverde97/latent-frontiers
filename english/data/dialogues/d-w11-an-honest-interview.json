@@ -1,0 +1,157 @@
+{
+ "id": "d-w11-an-honest-interview",
+ "title": "An honest interview",
+ "level": "B1",
+ "minutes": 4,
+ "goal": {
+  "en": "Prove your experience with facts, be honest about a gap and ask an indirect question.",
+  "es": "Demostrar tu experiencia con hechos, ser sincero sobre una carencia y hacer una pregunta indirecta."
+ },
+ "setting": {
+  "en": "You are being interviewed for a job in a language school. You have most of the skills, but not all of them.",
+  "es": "Te entrevistan para un puesto en una escuela de idiomas. Tienes casi todas las habilidades, pero no todas."
+ },
+ "roles": {
+  "bot": "Mr Okafor"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Thanks for coming. How long have you worked with students?",
+   "es": "Gracias por venir. ¿Cuánto tiempo lleva trabajando con estudiantes?",
+   "options": [
+    {
+     "text": "I've taught adults for three years, mostly in the evenings.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "For + present perfect, with a useful detail.",
+      "es": "For + present perfect, con un detalle útil."
+     }
+    },
+    {
+     "text": "Three years.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Correct but short. Which students? Where?",
+      "es": "Correcto pero breve. ¿Qué estudiantes? ¿Dónde?"
+     }
+    },
+    {
+     "text": "I work with students since three years.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "I've worked with students for three years.",
+      "es": "I've worked with students for three years."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Good. We use a booking system called Planit. Have you used it?",
+   "es": "Bien. Usamos un sistema de reservas llamado Planit. ¿Lo ha usado?",
+   "options": [
+    {
+     "text": "Not yet, but I learned a similar one in a week at my last school.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "Honest, and you prove that you learn fast.",
+      "es": "Sincero, y demuestras que aprendes rápido."
+     }
+    },
+    {
+     "text": "No, I haven't.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Honest. Add how you would learn it.",
+      "es": "Sincero. Añade cómo lo aprenderías."
+     }
+    },
+    {
+     "text": "Yes, of course, I'm an expert.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "Risky. They may ask you to use it now!",
+      "es": "Arriesgado. ¡Podrían pedirte que lo uses ahora!"
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Fair enough. Tell me about a difficult student.",
+   "es": "Me parece bien. Hábleme de un estudiante difícil.",
+   "options": [
+    {
+     "text": "One man never spoke in class. I found out he was a cook, so I asked him to teach us a recipe. After that he didn't stop talking!",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "Situation, action, result, and a smile.",
+      "es": "Situación, acción, resultado y una sonrisa."
+     }
+    },
+    {
+     "text": "Some students don't do their homework.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "That's a general problem. Choose one person and one moment.",
+      "es": "Es un problema general. Elige una persona y un momento."
+     }
+    },
+    {
+     "text": "I've never had difficult students.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "Hard to believe, and it proves nothing.",
+      "es": "Difícil de creer, y no demuestra nada."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "I like that. Any questions for me?",
+   "es": "Me gusta. ¿Alguna pregunta para mí?",
+   "options": [
+    {
+     "text": "Could you tell me what the biggest challenge is for new teachers here?",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "Indirect word order and an intelligent question.",
+      "es": "Orden indirecto y una pregunta inteligente."
+     }
+    },
+    {
+     "text": "What is the salary?",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "A fair question, but perhaps not the first one. Try \"Could you tell me what the salary is?\"",
+      "es": "Pregunta justa, pero quizá no la primera. Prueba «Could you tell me what the salary is?»."
+     }
+    },
+    {
+     "text": "Could you tell me what is the challenge?",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "In indirect questions: what the challenge is.",
+      "es": "En indirectas: what the challenge is."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Learning everybody's name by Friday! We'll be in touch tomorrow. It was a pleasure.",
+   "es": "¡Aprenderse los nombres de todos antes del viernes! Le diremos algo mañana. Ha sido un placer.",
+   "end": true
+  }
+ }
+}

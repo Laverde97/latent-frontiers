@@ -1,0 +1,556 @@
+{
+ "id": "w06-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Going to: plans",
+ "level": "A2",
+ "week": 6,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can talk about my plans with going to.",
+   "es": "Puedo hablar de mis planes con going to."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w06-plan",
+  "w06-tonight",
+  "w06-next-week",
+  "w06-save",
+  "w06-move",
+  "w06-get-married",
+  "w06-hope"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "If you decided before you spoke, use going to. \"I'm going to call her\" = the plan is already in my head.",
+  "es": "Si lo decidiste antes de hablar, usa going to. «I'm going to call her» = el plan ya estaba en mi cabeza."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Plans",
+   "items": [
+    "w06-plan",
+    "w06-tonight",
+    "w06-next-week",
+    "w06-save",
+    "w06-move",
+    "w06-get-married",
+    "w06-hope"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Esta noche\" in English:",
+     "options": [
+      "tonight",
+      "this night",
+      "today night"
+     ],
+     "answer": 0,
+     "vocab": "w06-tonight"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I want a bicycle, so I'm going to ___ ten dollars every week.",
+     "accept": [
+      "save"
+     ],
+     "vocab": "w06-save"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"I ___ it doesn't rain on Sunday!\"",
+     "options": [
+      "hope",
+      "wait",
+      "expect to"
+     ],
+     "answer": 0,
+     "vocab": "w06-hope"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "She is going to get married ___ Daniel in June.",
+     "options": [
+      "to",
+      "with",
+      "by"
+     ],
+     "answer": 0,
+     "vocab": "w06-get-married"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "We don't like this apartment. We're going to ___ to a bigger one.",
+     "accept": [
+      "move"
+     ],
+     "vocab": "w06-move"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "Be going to",
+   "explanation": {
+    "en": "Use am / is / are + going to + verb for a plan or intention: I'm going to paint the kitchen. For no, add not: She isn't going to come. For questions, change the order: Are you going to study tonight? You can also use it when you see now that something will happen: Look at those clouds! It's going to rain.",
+    "es": "Usa am / is / are + going to + verbo para un plan o intención: I'm going to paint the kitchen. Para negar, añade not: She isn't going to come. Para preguntar, cambia el orden: Are you going to study tonight? También sirve cuando ves ahora que algo va a pasar: Look at those clouds! It's going to rain."
+   },
+   "table": {
+    "head": [
+     "Yes",
+     "No",
+     "Question"
+    ],
+    "rows": [
+     [
+      "I'm going to cook.",
+      "I'm not going to cook.",
+      "Are you going to cook?"
+     ],
+     [
+      "He's going to call.",
+      "He isn't going to call.",
+      "Is he going to call?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "What are you going to do this weekend?",
+     "es": "¿Qué vas a hacer este fin de semana?"
+    },
+    {
+     "en": "Careful! You're going to fall!",
+     "es": "¡Cuidado! ¡Te vas a caer!"
+    }
+   ],
+   "watchOut": {
+    "en": "Don't forget be: \"I'm going to eat\", not \"I going to eat\".",
+    "es": "No olvides be: «I'm going to eat», no «I going to eat»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "My parents ___ going to visit us in May.",
+     "accept": [
+      "are",
+      "'re"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "is",
+        "going"
+       ],
+       "feedback": {
+        "en": "My parents = they: are going to.",
+        "es": "My parents = they: are going to."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "they + are + going to.",
+      "es": "they + are + going to."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Choose the correct question.",
+     "options": [
+      "Is your sister going to come?",
+      "Does your sister going to come?",
+      "Your sister is going to come?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Is + subject + going to + verb.",
+      "es": "Is + sujeto + going to + verbo."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "I'm tired. I ___ (not / go out; use going to) tonight.",
+     "accept": [
+      "'m not going to go out",
+      "am not going to go out",
+      "'m not going out",
+      "am not going out"
+     ],
+     "explanation": {
+      "en": "am not + going to + verb.",
+      "es": "am not + going to + verbo."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "You see black clouds. You say:",
+     "options": [
+      "It's going to rain!",
+      "It rains every day!",
+      "It rained a lot!"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "You can see the evidence now.",
+      "es": "Ves la señal ahora."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "What",
+      "are",
+      "you",
+      "going",
+      "to",
+      "do",
+      "after",
+      "class?"
+     ],
+     "accept": [
+      "What are you going to do after class?"
+     ],
+     "explanation": {
+      "en": "Question word + are + you + going to + verb.",
+      "es": "Palabra interrogativa + are + you + going to + verbo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "pronunciation",
+   "title": "Going to, gonna",
+   "focus": "going to → \"gonna\" /ˈɡʌnə/",
+   "tip": {
+    "en": "In fast, informal speech, going to + verb sounds like \"gonna\". Understand it always; write it only in very informal messages. Never use it before a place: \"I'm going to Paris\".",
+    "es": "En el habla rápida e informal, going to + verbo suena «gonna». Entiéndelo siempre; escríbelo solo en mensajes muy informales. Nunca antes de un lugar: «I'm going to Paris»."
+   },
+   "repeat": [
+    {
+     "text": "I'm going to call you later.",
+     "es": "Te voy a llamar luego.",
+     "ipa": "/aɪm ˈɡʌnə ˈkɔːl jə/"
+    },
+    {
+     "text": "What are you going to do?",
+     "es": "¿Qué vas a hacer?",
+     "ipa": "/ˌwʌtʃə ˈɡʌnə ˈduː/"
+    },
+    {
+     "text": "I'm going to Paris.",
+     "es": "Voy a París.",
+     "ipa": "/ˈɡoʊɪŋ tə/"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "mcq",
+     "prompt": "In which sentence can you NOT say \"gonna\"?",
+     "options": [
+      "I'm going to the bank.",
+      "I'm going to sleep early.",
+      "She's going to be late."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The bank is a place, not a verb.",
+      "es": "The bank es un lugar, no un verbo."
+     }
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "You hear \"He's gonna quit.\" What did you hear in full?",
+     "options": [
+      "He's going to quit.",
+      "He's going too quick.",
+      "He has gone to quit."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "gonna + verb = going to + verb.",
+      "es": "gonna + verbo = going to + verbo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "listening",
+   "title": "The big change",
+   "lines": [
+    {
+     "speaker": "Omar",
+     "text": "You look different today. What's happening?",
+     "es": "Hoy te veo distinta. ¿Qué pasa?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Kate",
+     "text": "I'm going to leave my job in January.",
+     "es": "Voy a dejar mi trabajo en enero.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Omar",
+     "text": "What? But you love your job!",
+     "es": "¿Qué? ¡Pero si te encanta!",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Kate",
+     "text": "I like it. But I'm going to study to be a chef.",
+     "es": "Me gusta. Pero voy a estudiar para ser chef.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Omar",
+     "text": "Wow! Are you going to move?",
+     "es": "¡Guau! ¿Te vas a mudar?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Kate",
+     "text": "No, there's a school here. I'm going to sell my car to pay for it.",
+     "es": "No, hay una escuela aquí. Voy a vender el carro para pagarla.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Omar",
+     "text": "And who is going to eat all your homework?",
+     "es": "¿Y quién se va a comer toda tu tarea?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Kate",
+     "text": "You are! Every Friday.",
+     "es": "¡Tú! Todos los viernes.",
+     "lang": "en-US"
+    }
+   ],
+   "intro": {
+    "en": "Kate tells Omar about next year. How many changes is she going to make?",
+    "es": "Kate le cuenta a Omar sus planes para el próximo año. ¿Cuántos cambios va a hacer?"
+   },
+   "shadow": [
+    1,
+    3,
+    5
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why is Kate going to leave her job?",
+     "options": [
+      "To study cooking",
+      "To move to another city",
+      "Because she hates it"
+     ],
+     "answer": 0,
+     "quote": [
+      "I like it. But I'm going to study to be a chef."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How is she going to get the money?",
+     "options": [
+      "She's going to sell her car.",
+      "She's going to work on Fridays.",
+      "Omar is going to pay."
+     ],
+     "answer": 0,
+     "quote": [
+      "No, there's a school here. I'm going to sell my car to pay for it."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What is Omar going to do every Friday?",
+     "options": [
+      "Eat Kate's food",
+      "Study with Kate",
+      "Drive her to school"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Her \"homework\" is food!",
+      "es": "¡Su «tarea» es comida!"
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "Who is going to eat all your homework?",
+     "accept": [
+      "Who is going to eat all your homework?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "My next three months",
+   "repeat": [
+    {
+     "text": "I'm going to save some money this year.",
+     "es": "Voy a ahorrar dinero este año."
+    },
+    {
+     "text": "We aren't going to travel in December.",
+     "es": "No vamos a viajar en diciembre."
+    },
+    {
+     "text": "Are you going to learn to drive?",
+     "es": "¿Vas a aprender a manejar?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Talk about three plans for the next three months: one for your work or studies, one for your home or family, and one only for you. Say why, and say one thing you are not going to do.",
+    "promptEs": "Habla de tres planes para los próximos tres meses: uno de trabajo o estudios, uno de tu casa o familia y uno solo para ti. Di por qué y di algo que no vas a hacer.",
+    "seconds": [
+     45,
+     75
+    ],
+    "think": "Look at tomorrow morning in your head. \"First I'm going to… then I'm going to…\"",
+    "prepare": [
+     "I'm going to… because…",
+     "We're going to…",
+     "I'm not going to…"
+    ],
+    "model": "In the next three months, I'm going to finish my English course, because I want a better job. My brother and I are going to paint our parents' house. It's a surprise, so please don't tell them! And for me, I'm going to learn to swim. I'm 34, and I'm a little scared of water, but I'm going to start in a small pool with children! I'm not going to buy any more clothes. I have too many.",
+    "followUps": [
+     "What are you going to eat tonight?",
+     "Are you going to see your friends this week?",
+     "What are you never going to do again?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I said am / is / are before going to.",
+      "es": "Dije am / is / are antes de going to."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I gave a reason for my plans.",
+      "es": "Di una razón para mis planes."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Voy a llamarte.\" I'm ___ call you.",
+     "accept": [
+      "going to",
+      "gonna"
+     ],
+     "explanation": {
+      "en": "Going to + verb. In fast speech you hear \"gonna\".",
+      "es": "Going to + verbo. Al hablar rápido se oye «gonna»."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Esta noche no vamos a salir.\" We ___ going to go out tonight.",
+     "accept": [
+      "aren't",
+      "are not",
+      "'re not"
+     ],
+     "vocab": "w06-tonight"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "Which \"esperar\"? \"I'm ___ for the bus.\"",
+     "options": [
+      "waiting",
+      "hoping",
+      "expecting"
+     ],
+     "answer": 0,
+     "vocab": "w06-hope"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "They",
+      "are",
+      "going",
+      "to",
+      "get",
+      "married",
+      "next",
+      "year."
+     ],
+     "accept": [
+      "They are going to get married next year.",
+      "They're going to get married next year.",
+      "Next year they are going to get married."
+     ],
+     "vocab": "w06-get-married"
+    }
+   ]
+  }
+ ]
+}

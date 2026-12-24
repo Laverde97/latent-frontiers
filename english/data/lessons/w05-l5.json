@@ -1,0 +1,641 @@
+{
+ "id": "w05-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Telling a short story",
+ "level": "A2",
+ "week": 5,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can tell a short story in order and make it interesting.",
+   "es": "Puedo contar una historia corta en orden y hacerla interesante."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w05-one-day",
+  "w05-suddenly",
+  "w05-so",
+  "w05-because",
+  "w05-luckily",
+  "w05-in-the-end",
+  "w05-scared",
+  "w05-fall"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "A good short story has four parts: place, problem, what you did, and how it ended. Tell the same story to three people. It gets better each time.",
+  "es": "Una buena historia corta tiene cuatro partes: lugar, problema, qué hiciste y cómo terminó. Cuenta la misma historia a tres personas. Mejora cada vez."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Story words",
+   "items": [
+    "w05-one-day",
+    "w05-suddenly",
+    "w05-so",
+    "w05-because",
+    "w05-luckily",
+    "w05-in-the-end",
+    "w05-scared",
+    "w05-fall"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"We had no money, ___ we walked home.\"",
+     "options": [
+      "so",
+      "because",
+      "but"
+     ],
+     "answer": 0,
+     "vocab": "w05-so"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I was late ___ I missed the bus.",
+     "accept": [
+      "because",
+      "as",
+      "since"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "so"
+       ],
+       "feedback": {
+        "en": "Missing the bus is the reason, so use because.",
+        "es": "Perder el bus es la razón: usa because."
+       }
+      }
+     ],
+     "vocab": "w05-because"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "Everything was quiet. ___, a dog jumped on the table!",
+     "options": [
+      "Suddenly",
+      "Luckily",
+      "In the end"
+     ],
+     "answer": 0,
+     "vocab": "w05-suddenly"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "The best phrase to finish a story with a problem:",
+     "options": [
+      "In the end, everything was fine.",
+      "One day, everything was fine.",
+      "Because everything was fine."
+     ],
+     "answer": 0,
+     "vocab": "w05-in-the-end"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "My phone fell in the river. ___, my friend had his.",
+     "accept": [
+      "Luckily",
+      "Fortunately"
+     ],
+     "vocab": "w05-luckily"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "The bear and the sandwich",
+   "lines": [
+    {
+     "speaker": "Emma",
+     "text": "So, three years ago I was in Canada with my friend Jo.",
+     "es": "Bueno, hace tres años estaba en Canadá con mi amiga Jo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Emma",
+     "text": "One day, we stopped by a lake to have lunch. It was so quiet.",
+     "es": "Un día paramos junto a un lago para comer. Había mucho silencio.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Emma",
+     "text": "Suddenly, Jo stopped talking. Her face went white.",
+     "es": "De repente, Jo dejó de hablar. Se puso pálida.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Emma",
+     "text": "I turned round, and there was a bear. A real bear, ten metres away!",
+     "es": "Me giré y había un oso. ¡Un oso de verdad, a diez metros!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mike",
+     "text": "No way! What did you do?",
+     "es": "¡No me digas! ¿Qué hicieron?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Emma",
+     "text": "We were really scared, so we didn't run. We walked back to the car, very, very slowly.",
+     "es": "Estábamos muy asustadas, así que no corrimos. Volvimos al carro muy, muy despacio.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mike",
+     "text": "And the bear?",
+     "es": "¿Y el oso?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Emma",
+     "text": "It wasn't interested in us at all. It sat down and ate my sandwich!",
+     "es": "No le interesábamos nada. ¡Se sentó y se comió mi sándwich!",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Emma tells a true story about a trip to Canada. Listen for the four parts: place, problem, action, end.",
+    "es": "Emma cuenta una historia real sobre un viaje a Canadá. Busca las cuatro partes: lugar, problema, acción y final."
+   },
+   "shadow": [
+    2,
+    3,
+    5
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What did Emma and Jo do when they saw the bear?",
+     "options": [
+      "They walked away slowly.",
+      "They ran to the car.",
+      "They gave it their food."
+     ],
+     "answer": 0,
+     "quote": [
+      "We were really scared, so we didn't run. We walked back to the car, very, very slowly."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What did the bear want?",
+     "options": [
+      "Their lunch",
+      "Their car",
+      "To play"
+     ],
+     "answer": 0,
+     "quote": [
+      "It wasn't interested in us at all. It sat down and ate my sandwich!"
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "\"No way!\" What does Mike mean?",
+     "options": [
+      "He is very surprised.",
+      "He wants Emma to stop.",
+      "The road was closed."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"No way!\" shows surprise: that's hard to believe!",
+      "es": "«No way!» muestra sorpresa: ¡cuesta creerlo!"
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "Her face went white.",
+     "accept": [
+      "Her face went white."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Build a story: because, so, but, then",
+   "explanation": {
+    "en": "Join short sentences to make a story. Because introduces the reason, so introduces the result, but introduces a contrast. Use then or after that for the next action, and suddenly for a surprise. Do not use because and so together for the same idea.",
+    "es": "Une frases cortas para hacer una historia. Because introduce la razón, so el resultado, but un contraste. Usa then o after that para la acción siguiente y suddenly para una sorpresa. No uses because y so juntos para la misma idea."
+   },
+   "table": {
+    "head": [
+     "Word",
+     "What it does",
+     "Example"
+    ],
+    "rows": [
+     [
+      "because",
+      "reason",
+      "I ran because I was late."
+     ],
+     [
+      "so",
+      "result",
+      "I was late, so I ran."
+     ],
+     [
+      "but",
+      "contrast",
+      "I ran, but I missed the train."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "We were hungry, but the restaurant was closed, so we cooked at home.",
+     "es": "Teníamos hambre, pero el restaurante estaba cerrado, así que cocinamos en casa."
+    },
+    {
+     "en": "She was sad because her friend didn't call.",
+     "es": "Estaba triste porque su amigo no llamó."
+    }
+   ],
+   "watchOut": {
+    "en": "\"By\" does not mean \"por\" as a reason: not \"by the rain\". Say \"because of the rain\" or \"because it rained\".",
+    "es": "«By» no es «por» como razón: no «by the rain». Di «because of the rain» o «because it rained»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "The door was open, ___ I went in.",
+     "accept": [
+      "so",
+      "and"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "because"
+       ],
+       "feedback": {
+        "en": "Going in is the result: so.",
+        "es": "Entrar es el resultado: so."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "The open door is the reason; \"I went in\" is the result.",
+      "es": "La puerta abierta es la razón; «I went in», el resultado."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "I called him three times, ___ he didn't answer.",
+     "accept": [
+      "but"
+     ],
+     "explanation": {
+      "en": "But shows that the result was not what you wanted.",
+      "es": "But muestra que el resultado no fue el esperado."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Choose the best sentence.",
+     "options": [
+      "The flight was late because of the snow.",
+      "The flight was late by the snow.",
+      "The flight was late because the snow."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "because of + noun; because + sentence.",
+      "es": "because of + sustantivo; because + oración."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Put the story in order: 1 Luckily, a man found it. 2 One day, I lost my passport. 3 I was scared, so I called the hotel.",
+     "options": [
+      "2, 3, 1",
+      "1, 2, 3",
+      "3, 1, 2"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Situation first, then what you did, then the good end.",
+      "es": "Primero la situación, luego lo que hiciste y al final el buen desenlace."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I",
+      "laughed",
+      "because",
+      "the",
+      "story",
+      "was",
+      "so",
+      "funny."
+     ],
+     "accept": [
+      "I laughed because the story was so funny."
+     ],
+     "explanation": {
+      "en": "Because comes before the reason.",
+      "es": "Because va delante de la razón."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "A story in a message",
+   "prompt": "Write a message to a friend about a funny, strange or difficult day. Include the place, the problem, what you did and the end. Write 50–80 words.",
+   "promptEs": "Escribe un mensaje a un amigo sobre un día divertido, raro o difícil. Incluye el lugar, el problema, qué hiciste y el final. Escribe 50–80 palabras.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 50,
+     "label": {
+      "en": "At least 50 words",
+      "es": "Al menos 50 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 90,
+     "label": {
+      "en": "No more than 90 words",
+      "es": "No más de 90 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(suddenly|luckily|in the end|then|after that|one day)\\b"
+     ],
+     "label": {
+      "en": "Uses a story word",
+      "es": "Usa una palabra para contar historias"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(because|so)\\b"
+     ],
+     "label": {
+      "en": "Gives a reason or a result",
+      "es": "Da una razón o un resultado"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(was|were)\\b"
+     ],
+     "label": {
+      "en": "Sets the scene with was or were",
+      "es": "Sitúa la escena con was o were"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "excludes",
+     "patterns": [
+      "\\bdidn't\\s+(went|saw|had|took|came|bought|found|told|made)\\b"
+     ],
+     "label": {
+      "en": "No past form after didn't",
+      "es": "Sin pasado después de didn't"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My friend can see the place and the problem.",
+      "es": "Mi amigo puede imaginar el lugar y el problema."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The end is clear.",
+      "es": "El final queda claro."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Hi Nora! You won't believe my Monday. I was in the elevator at work when suddenly it stopped between two floors. There were four of us, and one man was scared, so we told him jokes. I called the reception, but nobody answered! After forty minutes, the doors opened, and all our co-workers were there with cake. It was my birthday, and I forgot!"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Tell your story",
+   "repeat": [
+    {
+     "text": "One day, I was alone at home.",
+     "es": "Un día estaba solo en casa."
+    },
+    {
+     "text": "Suddenly, I heard a noise.",
+     "es": "De repente oí un ruido."
+    },
+    {
+     "text": "In the end, it was only the cat.",
+     "es": "Al final, solo era el gato."
+    }
+   ],
+   "challenge": {
+    "prompt": "Tell a true story from your life in about one minute: place, problem, what you did, how it ended. Tell it as if a friend is in front of you.",
+    "promptEs": "Cuenta una historia real de tu vida en un minuto más o menos: lugar, problema, qué hiciste y cómo terminó. Cuéntala como si un amigo estuviera delante.",
+    "seconds": [
+     50,
+     90
+    ],
+    "think": "See the story as four photos. Give each photo one sentence in English.",
+    "prepare": [
+     "One day…",
+     "Suddenly…",
+     "so…",
+     "In the end…"
+    ],
+    "model": "One day, when I was ten, I was at the beach with my family. I went for a walk alone. The beach was very long, and all the umbrellas were blue. Suddenly, I didn't know where I was! I was scared, so I asked a woman for help. She took my hand, and we walked and called my mother's name. Luckily, my brother saw us. In the end, my mother was not angry. She cried, and then she bought us ice cream.",
+    "followUps": [
+     "Tell the end of your story in a different way.",
+     "What did you learn from that day?",
+     "Did you tell your parents? What did they say?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My story has place, problem, action and end.",
+      "es": "Mi historia tiene lugar, problema, acción y final."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used so, because or suddenly.",
+      "es": "Usé so, because o suddenly."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Por suerte\" in English: ___",
+     "accept": [
+      "luckily",
+      "fortunately"
+     ],
+     "vocab": "w05-luckily"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Me caí.\" in English: I ___.",
+     "accept": [
+      "fell",
+      "fell down",
+      "fell over"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "falled",
+        "fell me"
+       ],
+       "feedback": {
+        "en": "Fall → fell, with no me.",
+        "es": "Fall → fell, sin me."
+       }
+      }
+     ],
+     "vocab": "w05-fall"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"At the end\" or \"in the end\"? \"We had many problems, but ___ we got home.\"",
+     "options": [
+      "in the end",
+      "at the end",
+      "on the end"
+     ],
+     "answer": 0,
+     "vocab": "w05-in-the-end"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "The",
+      "children",
+      "were",
+      "scared",
+      "of",
+      "the",
+      "dog."
+     ],
+     "accept": [
+      "The children were scared of the dog."
+     ],
+     "vocab": "w05-scared"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "It was late, so we took a taxi.",
+     "accept": [
+      "It was late, so we took a taxi."
+     ],
+     "vocab": "w05-so"
+    }
+   ]
+  }
+ ]
+}

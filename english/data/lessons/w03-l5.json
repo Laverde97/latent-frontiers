@@ -1,0 +1,560 @@
+{
+ "id": "w03-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Where is it? Prepositions of place",
+ "level": "A1",
+ "week": 3,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can say where things and places are.",
+   "es": "Puedo decir dónde están las cosas y los lugares."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w03-next-to",
+  "w03-between",
+  "w03-across-from",
+  "w03-behind",
+  "w03-in-front-of",
+  "w03-under",
+  "w03-corner",
+  "w03-key"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "In = inside. On = touching a surface. At = a point, a place where you do something.",
+  "es": "In = dentro. On = tocando una superficie. At = un punto, un lugar donde haces algo."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Where is it?",
+   "items": [
+    "w03-next-to",
+    "w03-between",
+    "w03-across-from",
+    "w03-behind",
+    "w03-in-front-of",
+    "w03-under",
+    "w03-corner",
+    "w03-key"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "Seat A – Seat B – Seat C. B is ___ A and C.",
+     "options": [
+      "between",
+      "under",
+      "behind"
+     ],
+     "answer": 0,
+     "vocab": "w03-between"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "The shoes are ___ the bed, on the floor, in the dark.",
+     "accept": [
+      "under",
+      "underneath"
+     ],
+     "vocab": "w03-under"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "The school is on one side of the street, and my house is on the other. My house is…",
+     "options": [
+      "across from the school.",
+      "in front of the school's garden.",
+      "under the school."
+     ],
+     "answer": 0,
+     "vocab": "w03-across-from"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "The pharmacy is next to the bank.",
+      "The pharmacy is next the bank.",
+      "The pharmacy is near to next bank."
+     ],
+     "answer": 0,
+     "vocab": "w03-next-to"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "There is a café on the ___ of King Street and First Avenue.",
+     "accept": [
+      "corner"
+     ],
+     "vocab": "w03-corner"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "In, on, at",
+   "explanation": {
+    "en": "In for spaces with limits: in the bag, in the kitchen, in Mexico. On for surfaces and streets: on the table, on the wall, on Main Street. At for points and activities: at the door, at work, at home, at the bus stop. In American English, an address with a number takes at: at 20 Main Street.",
+    "es": "In para espacios con límites: in the bag, in the kitchen, in Mexico. On para superficies y calles: on the table, on the wall, on Main Street. At para puntos y actividades: at the door, at work, at home, at the bus stop. En inglés americano, una dirección con número lleva at: at 20 Main Street."
+   },
+   "table": {
+    "head": [
+     "in",
+     "on",
+     "at"
+    ],
+    "rows": [
+     [
+      "in the box",
+      "on the box",
+      "at the door"
+     ],
+     [
+      "in the city",
+      "on the street",
+      "at the bus stop"
+     ],
+     [
+      "in bed",
+      "on the sofa",
+      "at home, at work"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The keys are on the table, next to the lamp.",
+     "es": "Las llaves están en la mesa, al lado de la lámpara."
+    },
+    {
+     "en": "I'm at the station. Where are you?",
+     "es": "Estoy en la estación. ¿Dónde estás?"
+    }
+   ],
+   "watchOut": {
+    "en": "Spanish \"en\" can be in, on or at. Ask yourself: inside, on top, or a point?",
+    "es": "El «en» español puede ser in, on o at. Pregúntate: ¿dentro, encima o un punto?"
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "Your phone isn't in your bag. It's ___ the table. (= encima de)",
+     "accept": [
+      "on"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "in",
+        "at"
+       ],
+       "feedback": {
+        "en": "The table is a surface: on.",
+        "es": "La mesa es una superficie: on."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "surface → on.",
+      "es": "superficie → on."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "My mother isn't here. She's ___ work.",
+     "accept": [
+      "at"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "in",
+        "on"
+       ],
+       "feedback": {
+        "en": "At work, at home, at school.",
+        "es": "At work, at home, at school."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "At work is a fixed phrase.",
+      "es": "At work es una frase hecha."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"The milk is ___ the fridge.\"",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Inside the fridge: in.",
+      "es": "Dentro del refrigerador: in."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"I'm ___ the bus stop.\"",
+     "options": [
+      "at",
+      "in",
+      "under"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The bus stop is a point: at.",
+      "es": "La parada es un punto: at."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "The",
+      "museum",
+      "is",
+      "behind",
+      "the",
+      "train",
+      "station."
+     ],
+     "accept": [
+      "The museum is behind the train station."
+     ],
+     "explanation": {
+      "en": "Place + is + preposition + reference.",
+      "es": "Lugar + is + preposición + referencia."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "pronunciation",
+   "title": "Linking small words",
+   "focus": "next to = \"NEKS-tu\" · in a = \"ina\" · on it = \"onit\"",
+   "tip": {
+    "en": "The end of one word joins the beginning of the next. In \"next to\", you hear only one t.",
+    "es": "El final de una palabra se une al principio de la siguiente. En «next to» se oye una sola t."
+   },
+   "repeat": [
+    {
+     "text": "It's next to the bank.",
+     "es": "Está al lado del banco.",
+     "ipa": "/ˈnɛks tə/"
+    },
+    {
+     "text": "It's in a box.",
+     "es": "Está en una caja.",
+     "ipa": "/ɪnə/"
+    },
+    {
+     "text": "It's on it, not under it.",
+     "es": "Está encima, no debajo.",
+     "ipa": "/ˈɑːnɪt/"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "mcq",
+     "prompt": "Listen. What do you hear?",
+     "options": [
+      "It's in a box.",
+      "It's a box.",
+      "It's on a box."
+     ],
+     "answer": 0,
+     "audio": "It's in a box.",
+     "explanation": {
+      "en": "\"In a\" sounds like one word: \"ina\".",
+      "es": "«In a» suena como una sola palabra: «ina»."
+     }
+    },
+    {
+     "id": "p2",
+     "type": "minimalPair",
+     "pair": [
+      "leave",
+      "live"
+     ],
+     "say": "leave"
+    },
+    {
+     "id": "p3",
+     "type": "minimalPair",
+     "pair": [
+      "sheep",
+      "ship"
+     ],
+     "say": "sheep"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "listening",
+   "title": "Where are you?",
+   "lines": [
+    {
+     "speaker": "Ben",
+     "text": "Hi, Mia! I'm in the square. Where are you?",
+     "es": "¡Hola, Mia! Estoy en la plaza. ¿Dónde estás?"
+    },
+    {
+     "speaker": "Mia",
+     "text": "I'm here too! I'm in front of the bank.",
+     "es": "¡Yo también! Estoy delante del banco."
+    },
+    {
+     "speaker": "Ben",
+     "text": "I'm at the bus stop, across from the bank. I can't see you.",
+     "es": "Yo estoy en la parada, enfrente del banco. No te veo."
+    },
+    {
+     "speaker": "Mia",
+     "text": "There's a big truck between us! Walk to the corner.",
+     "es": "¡Hay un camión grande entre nosotros! Camina hasta la esquina."
+    },
+    {
+     "speaker": "Ben",
+     "text": "OK, I'm on the corner, next to a flower shop.",
+     "es": "Bien, estoy en la esquina, al lado de una floristería."
+    },
+    {
+     "speaker": "Mia",
+     "text": "A flower shop? There isn't a flower shop here. Ben, which square are you in?",
+     "es": "¿Una floristería? Aquí no hay ninguna floristería. Ben, ¿en qué plaza estás?"
+    }
+   ],
+   "intro": {
+    "en": "Two friends try to meet in a big square. They talk on the phone. Draw a small map while you listen.",
+    "es": "Dos amigos intentan encontrarse en una plaza grande. Hablan por teléfono. Dibuja un mapa pequeño mientras escuchas."
+   },
+   "shadow": [
+    1,
+    2,
+    4
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Where is Mia?",
+     "options": [
+      "In front of a bank",
+      "Next to a flower shop",
+      "Behind a truck"
+     ],
+     "answer": 0,
+     "quote": [
+      "I'm here too! I'm in front of the bank."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What is really the problem?",
+     "options": [
+      "They are in different squares.",
+      "The truck is too big to pass.",
+      "Ben doesn't know the bank."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "There is no flower shop near Mia, so Ben is in another place.",
+      "es": "Cerca de Mia no hay floristería: Ben está en otro lugar."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "dictation",
+     "audio": "I'm on the corner, next to a flower shop.",
+     "accept": [
+      "I'm on the corner, next to a flower shop.",
+      "I am on the corner, next to a flower shop"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "interaction",
+   "title": "Lost keys",
+   "dialogue": "d-w03-lost-keys",
+   "difficulty": "guided",
+   "followUp": {
+    "en": "Ask a friend: \"Where is my phone?\" and answer with three different places.",
+    "es": "Pregunta a un amigo: «Where is my phone?» y responde con tres lugares distintos."
+   }
+  },
+  {
+   "id": "s6",
+   "type": "speaking",
+   "title": "Guide me",
+   "repeat": [
+    {
+     "text": "The library is between the bank and the park.",
+     "es": "La biblioteca está entre el banco y el parque."
+    },
+    {
+     "text": "It's on the corner, across from the hotel.",
+     "es": "Está en la esquina, enfrente del hotel."
+    },
+    {
+     "text": "Your glasses are on your head!",
+     "es": "¡Tus gafas están en tu cabeza!"
+    }
+   ],
+   "challenge": {
+    "prompt": "Choose five objects in your room and say where they are. Then say where three places in your neighborhood are. Use at least five different prepositions.",
+    "promptEs": "Elige cinco objetos de tu habitación y di dónde están. Luego di dónde están tres lugares de tu barrio. Usa al menos cinco preposiciones distintas.",
+    "seconds": [
+     35,
+     60
+    ],
+    "think": "Close your eyes. Where is your phone? And your shoes? And your cup? Say it in English.",
+    "prepare": [
+     "on",
+     "in",
+     "under",
+     "next to",
+     "between",
+     "across from"
+    ],
+    "model": "I'm in my bedroom. My computer is on the desk, and my coffee is next to the computer. My shoes are under the bed. There is a chair between the desk and the window, and my cat is on the chair! My bag is behind the door. My apartment is on Lake Street. The bakery is on the corner, the school is across from the bakery, and the bus stop is in front of the school.",
+    "followUps": [
+     "Where is your phone now?",
+     "What is there behind you?",
+     "Where is the supermarket?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used five different prepositions.",
+      "es": "Usé cinco preposiciones distintas."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I chose in, on and at carefully.",
+      "es": "Elegí bien in, on y at."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Al lado de la puerta\": next ___ the door",
+     "accept": [
+      "to"
+     ],
+     "vocab": "w03-next-to"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"En casa\": ___ home",
+     "accept": [
+      "at"
+     ],
+     "explanation": {
+      "en": "\"At home\" is a fixed phrase: at.",
+      "es": "«At home» es una frase hecha: at."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Delante de la casa\" =",
+     "options": [
+      "in front of the house",
+      "across from the house",
+      "behind the house"
+     ],
+     "answer": 0,
+     "vocab": "w03-in-front-of"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "My",
+      "keys",
+      "are",
+      "under",
+      "the",
+      "bed."
+     ],
+     "accept": [
+      "My keys are under the bed."
+     ],
+     "vocab": "w03-key"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "The café is between the bank and the hotel.",
+     "accept": [
+      "The café is between the bank and the hotel."
+     ],
+     "vocab": "w03-between"
+    }
+   ]
+  }
+ ]
+}

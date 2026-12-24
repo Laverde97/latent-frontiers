@@ -1,0 +1,157 @@
+{
+ "id": "d-w11-your-first-team-meeting",
+ "title": "Your first team meeting",
+ "level": "B1",
+ "minutes": 4,
+ "goal": {
+  "en": "Give an update, make a suggestion, disagree politely and confirm your task.",
+  "es": "Informar, proponer, discrepar con cortesía y confirmar tu tarea."
+ },
+ "setting": {
+  "en": "You are new in a team that is preparing an open day. Hannah is leading the meeting.",
+  "es": "Eres nuevo en un equipo que prepara una jornada de puertas abiertas. Hannah dirige la reunión."
+ },
+ "roles": {
+  "bot": "Hannah"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Let's start with the invitations. How are we doing?",
+   "es": "Empecemos por las invitaciones. ¿Cómo vamos?",
+   "options": [
+    {
+     "text": "We've sent about eighty so far, and we'll finish the rest by Wednesday.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "A number, the present perfect and a date. A perfect update.",
+      "es": "Una cifra, present perfect y una fecha. Informe perfecto."
+     }
+    },
+    {
+     "text": "Good. We are sending.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Positive but vague. How many? By when?",
+      "es": "Positivo pero vago. ¿Cuántas? ¿Para cuándo?"
+     }
+    },
+    {
+     "text": "We have sent eighty yesterday.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "With yesterday use the simple past: we sent eighty yesterday.",
+      "es": "Con yesterday, pasado simple: we sent eighty yesterday."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Great. Now, the main talk is at nine in the morning.",
+   "es": "Muy bien. La charla principal es a las nueve de la mañana.",
+   "options": [
+    {
+     "text": "Could I just say something? I suggest starting at ten. Some people are travelling from far away.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "Polite entry, clear suggestion, reason.",
+      "es": "Entrada educada, propuesta clara y motivo."
+     }
+    },
+    {
+     "text": "Nine is early.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "True, but what do you suggest?",
+      "es": "Cierto, pero ¿qué propones?"
+     }
+    },
+    {
+     "text": "I suggest you to change it.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "I suggest changing it, or I suggest that we change it.",
+      "es": "I suggest changing it, o I suggest that we change it."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Hmm, but then lunch would be late. I'd rather keep it at nine.",
+   "es": "Mmm, pero entonces se retrasa la comida. Prefiero dejarlo a las nueve.",
+   "options": [
+    {
+     "text": "I see your point. How about half past nine, with coffee before it?",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "You accept part and offer a middle way.",
+      "es": "Aceptas una parte y ofreces un punto medio."
+     }
+    },
+    {
+     "text": "OK, no problem.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Polite, but you gave up quickly. You could offer a compromise.",
+      "es": "Amable, pero cediste pronto. Podrías ofrecer un punto medio."
+     }
+    },
+    {
+     "text": "No, ten is better.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "Too direct in a first meeting. Start with \"I see your point\".",
+      "es": "Demasiado directo en una primera reunión. Empieza con «I see your point»."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "Half past nine could work, actually. Who can tell the speaker?",
+   "es": "Pues a las nueve y media podría funcionar. ¿Quién avisa a la ponente?",
+   "options": [
+    {
+     "text": "I'll sort that out today and let you all know.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "A clear offer with a time.",
+      "es": "Un ofrecimiento claro y con plazo."
+     }
+    },
+    {
+     "text": "I can do it.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good. Say when, and people will relax.",
+      "es": "Bien. Di cuándo y la gente se quedará tranquila."
+     }
+    },
+    {
+     "text": "I do it.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "For an offer made now, use will: I'll do it.",
+      "es": "Para un ofrecimiento en el momento usa will: I'll do it."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Brilliant. So, to sum up: half past nine, coffee first, and you're ringing the speaker. Thanks, everyone.",
+   "es": "Genial. En resumen: nueve y media, café antes y tú llamas a la ponente. Gracias a todos.",
+   "end": true
+  }
+ }
+}

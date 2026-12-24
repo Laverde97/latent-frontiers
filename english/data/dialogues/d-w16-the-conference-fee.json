@@ -1,0 +1,157 @@
+{
+ "id": "d-w16-the-conference-fee",
+ "title": "The conference fee",
+ "level": "B2",
+ "minutes": 4,
+ "goal": {
+  "en": "Find out the interest behind the figure, trade and reach an agreement without giving something for nothing.",
+  "es": "Averiguar el interés detrás de la cifra, intercambiar y acordar sin ceder nada gratis."
+ },
+ "setting": {
+  "en": "A conference wants you to give a two-day workshop. They offer 600 euros. You had thought of 1,000, and you'd love your workshop to be recorded.",
+  "es": "Un congreso quiere que des un taller de dos días. Ofrecen 600 euros. Pensabas en 1.000 y te encantaría que lo grabaran."
+ },
+ "roles": {
+  "bot": "Anneliese"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "We'd love to have you. The fee for workshops is six hundred euros, I'm afraid.",
+   "es": "Nos encantaría contar con usted. Los honorarios de los talleres son seiscientos euros, me temo.",
+   "options": [
+    {
+     "text": "Thank you, I'm keen to come. Can I ask how you arrived at that figure?",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "Warm, and you look for the reason behind the number.",
+      "es": "Cordial, y buscas el motivo de la cifra."
+     }
+    },
+    {
+     "text": "I was thinking of a thousand.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Clear. But you've shown your number before learning theirs.",
+      "es": "Claro. Pero mostraste tu cifra antes de conocer sus motivos."
+     }
+    },
+    {
+     "text": "That's an insult.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "You may be right, but the door is closing.",
+      "es": "Quizá tengas razón, pero se cierra la puerta."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "It's the budget line for speakers. It can't be changed this year, honestly.",
+   "es": "Es la partida para ponentes. Este año no se puede cambiar, de verdad.",
+   "options": [
+    {
+     "text": "I see. So the fee's fixed, but supposing it were one day rather than two, would that be possible?",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "You accept the limit and change another variable.",
+      "es": "Aceptas el límite y cambias otra variable."
+     }
+    },
+    {
+     "text": "OK, six hundred then.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "You gave in without asking for anything in return.",
+      "es": "Cediste sin pedir nada a cambio."
+     }
+    },
+    {
+     "text": "If you will pay more, I'll come.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "In a condition like this, no will after if; and she has just said that she can't.",
+      "es": "Sin will tras if; y acaba de decir que no puede."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "One day would be a pity. People have been asking for the full version.",
+   "es": "Un día sería una pena. La gente ha pedido la versión completa.",
+   "options": [
+    {
+     "text": "Then what if you recorded it? If I could use the film afterwards, I'd be happy to do both days.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "A trade: their need for your need.",
+      "es": "Un intercambio: su necesidad por la tuya."
+     }
+    },
+    {
+     "text": "I could do two days if you paid the hotel.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "A fair trade. You've got something even more valuable to ask for.",
+      "es": "Trato justo. Puedes pedir algo aún más valioso."
+     }
+    },
+    {
+     "text": "It's one day or nothing.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "A threat too early. Explore first.",
+      "es": "Una amenaza demasiado pronto. Explora antes."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "Oh! We've got a camera team there anyway. I don't see why not.",
+   "es": "¡Ah! De todos modos tenemos un equipo de cámara. No veo por qué no.",
+   "options": [
+    {
+     "text": "Great. So: two days, six hundred euros and the recording, provided that I approve the final version. Could you put that in writing?",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "Summary, condition and record. Very professional.",
+      "es": "Resumen, condición y constancia. Muy profesional."
+     }
+    },
+    {
+     "text": "Great, thank you!",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good result. Now fix the details in writing.",
+      "es": "Buen resultado. Ahora fija los detalles por escrito."
+     }
+    },
+    {
+     "text": "And also a thousand euros.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "Reopening a closed point damages trust.",
+      "es": "Reabrir un punto cerrado daña la confianza."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "You drive a hard bargain! I'll send it this afternoon.",
+   "es": "¡Negocia usted duro! Se lo envío esta tarde.",
+   "end": true
+  }
+ }
+}

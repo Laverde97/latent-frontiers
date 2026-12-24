@@ -1,0 +1,489 @@
+{
+ "id": "w07-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Services and appointments",
+ "level": "A2",
+ "week": 7,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can make an appointment and explain what I need at the doctor's, the pharmacy or the bank.",
+   "es": "Puedo pedir una cita y explicar lo que necesito en el médico, la farmacia o el banco."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w07-headache",
+  "w07-fever",
+  "w07-sore-throat",
+  "w07-prescription",
+  "w07-pill",
+  "w07-hurt",
+  "w07-form"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Prepare the first sentence before you go in. If you begin well, the rest is easier.",
+  "es": "Prepara la primera frase antes de entrar. Si empiezas bien, el resto es más fácil."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Health and services",
+   "items": [
+    "w07-headache",
+    "w07-fever",
+    "w07-sore-throat",
+    "w07-prescription",
+    "w07-pill",
+    "w07-hurt",
+    "w07-form"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "Your temperature is 39 degrees. You have a…",
+     "options": [
+      "fever",
+      "sore throat",
+      "pill"
+     ],
+     "answer": 0,
+     "vocab": "w07-fever"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "My knee ___ when I run.",
+     "accept": [
+      "hurts"
+     ],
+     "vocab": "w07-hurt"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "The doctor writes the name of the medicine on a…",
+     "options": [
+      "prescription",
+      "cooking recipe",
+      "receipt"
+     ],
+     "answer": 0,
+     "vocab": "w07-prescription"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "Please ___ this form with your name and address.",
+     "accept": [
+      "fill in",
+      "fill out",
+      "complete"
+     ],
+     "vocab": "w07-form"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"Take ___ after breakfast.\"",
+     "options": [
+      "one pill",
+      "one form",
+      "one fever"
+     ],
+     "answer": 0,
+     "vocab": "w07-pill"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Doctor Patel can see you",
+   "lines": [
+    {
+     "speaker": "Receptionist",
+     "text": "Good morning, Park Surgery.",
+     "es": "Buenos días, consulta Park.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Hannah",
+     "text": "Hi. I'd like to make an appointment, please.",
+     "es": "Hola. Quisiera pedir una cita, por favor.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Receptionist",
+     "text": "Is it urgent?",
+     "es": "¿Es urgente?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Hannah",
+     "text": "Not really. I've got a sore throat, and my ears hurt. It started three days ago.",
+     "es": "No mucho. Me duele la garganta y también los oídos. Empezó hace tres días.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Receptionist",
+     "text": "Doctor Patel can see you on Thursday at ten past nine, or this afternoon at quarter to five.",
+     "es": "La doctora Patel puede verla el jueves a las nueve y diez o esta tarde a las cinco menos cuarto.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Hannah",
+     "text": "This afternoon, please.",
+     "es": "Esta tarde, por favor.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Receptionist",
+     "text": "Lovely. Can I take your name and date of birth?",
+     "es": "Muy bien. ¿Me da su nombre y fecha de nacimiento?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Hannah",
+     "text": "Hannah Reed. May second, 1990. Do I have to bring anything?",
+     "es": "Hannah Reed. Dos de mayo de 1990. ¿Tengo que llevar algo?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Receptionist",
+     "text": "Just some ID. And please come ten minutes early to fill in a form.",
+     "es": "Solo un documento. Y venga diez minutos antes para rellenar un formulario.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Hannah phones a doctor's office in Manchester. Write down the day and the time.",
+    "es": "Hannah llama a una consulta médica en Mánchester. Anota el día y la hora."
+   },
+   "shadow": [
+    1,
+    3,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What time does Hannah have to arrive?",
+     "options": [
+      "4:35",
+      "4:45",
+      "5:15"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The appointment is at 4:45, and she has to come ten minutes early.",
+      "es": "La cita es a las 4:45 y debe llegar diez minutos antes."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What are her symptoms?",
+     "options": [
+      "Throat and ears",
+      "Head and stomach",
+      "Back and ears"
+     ],
+     "answer": 0,
+     "quote": [
+      "Not really. I've got a sore throat, and my ears hurt. It started three days ago."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "In Britain, a doctor's \"surgery\" is usually…",
+     "options": [
+      "the doctor's office.",
+      "a small operation.",
+      "a big pharmacy."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A surgery is the place; in American English, surgery is only an operation.",
+      "es": "Surgery es el lugar; en inglés estadounidense es solo una operación."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "I'd like to make an appointment.",
+     "accept": [
+      "I'd like to make an appointment.",
+      "I would like to make an appointment"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Should: giving and asking for advice",
+   "explanation": {
+    "en": "Use should + verb to say what is a good idea: You should drink more water. Shouldn't says what is a bad idea: You shouldn't work today. Ask: What should I do? Should I take this with food? It is softer than have to: You have to = it's a rule; You should = it's my advice.",
+    "es": "Usa should + verbo para decir qué es buena idea: You should drink more water. Shouldn't dice qué es mala idea: You shouldn't work today. Pregunta: What should I do? Should I take this with food? Es más suave que have to: You have to = es una regla; You should = es mi consejo."
+   },
+   "table": {
+    "head": [
+     "Advice",
+     "Rule"
+    ],
+    "rows": [
+     [
+      "You should rest.",
+      "You have to wear a mask here."
+     ],
+     [
+      "You shouldn't run.",
+      "You can't smoke here."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "You should see a doctor about that cough.",
+     "es": "Deberías ver a un médico por esa tos."
+    },
+    {
+     "en": "Should I call an ambulance?",
+     "es": "¿Debería llamar a una ambulancia?"
+    }
+   ],
+   "watchOut": {
+    "en": "No \"to\" after should: \"You should go\", not \"You should to go\".",
+    "es": "Sin «to» después de should: «You should go», no «You should to go»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "You have a fever. My advice: you ___ go to work today.",
+     "accept": [
+      "shouldn't",
+      "should not"
+     ],
+     "explanation": {
+      "en": "A bad idea: shouldn't.",
+      "es": "Mala idea: shouldn't."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "You should drink some water.",
+      "You should to drink some water.",
+      "You should drinking some water."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "should + verb, no to.",
+      "es": "should + verbo, sin to."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "I can't sleep. What ___ I do?",
+     "accept": [
+      "should",
+      "can"
+     ],
+     "explanation": {
+      "en": "Ask for advice: What should I do?",
+      "es": "Pide consejo: What should I do?"
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"The museum is free, but they ask for ID at the door.\" So:",
+     "options": [
+      "You have to bring your ID.",
+      "You should bring your ID, maybe.",
+      "You shouldn't bring your ID."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It's a rule, not only advice.",
+      "es": "Es una regla, no solo un consejo."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Should",
+      "I",
+      "take",
+      "this",
+      "pill",
+      "with",
+      "food?"
+     ],
+     "accept": [
+      "Should I take this pill with food?"
+     ],
+     "explanation": {
+      "en": "Should + I + verb.",
+      "es": "Should + I + verbo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "At the pharmacy",
+   "repeat": [
+    {
+     "text": "I have a headache, and my eyes hurt.",
+     "es": "Me duele la cabeza y también los ojos."
+    },
+    {
+     "text": "How often should I take it?",
+     "es": "¿Cada cuánto debo tomarlo?"
+    },
+    {
+     "text": "Do I need a prescription?",
+     "es": "¿Necesito receta?"
+    }
+   ],
+   "challenge": {
+    "prompt": "You're on vacation and you feel sick. Go to a pharmacy: explain two symptoms and when they started, ask three questions about the medicine, and repeat the instructions.",
+    "promptEs": "Estás de vacaciones y te sientes mal. Ve a una farmacia: explica dos síntomas y cuándo empezaron, haz tres preguntas sobre el medicamento y repite las instrucciones.",
+    "seconds": [
+     45,
+     80
+    ],
+    "think": "Go from your head to your feet and name each part of your body in English.",
+    "prepare": [
+     "I have a…",
+     "My … hurts",
+     "It started…",
+     "How often should I…?",
+     "So, one pill…"
+    ],
+    "model": "Good afternoon. I don't feel well. I have a headache and a sore throat. — When did it start? — Yesterday evening, after a boat trip. — Do you have a fever? — I don't think so. — You should drink a lot of water and rest. You can take these for the pain. — Do I need a prescription? — No, you don't. — How often should I take them? — One every eight hours, with food. — Can I drink wine with dinner? — You shouldn't, not with this medicine. — OK. So, one pill every eight hours, with food, and no alcohol. Thank you!",
+    "followUps": [
+     "What should you do for a cold?",
+     "When did you last see a doctor?",
+     "Your friend can't sleep. Give some advice."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I explained my symptoms clearly.",
+      "es": "Expliqué bien mis síntomas."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I repeated the instructions.",
+      "es": "Repetí las instrucciones."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Me duele la espalda.\" My back ___.",
+     "accept": [
+      "hurts"
+     ],
+     "vocab": "w07-hurt"
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"Receta médica\" =",
+     "options": [
+      "prescription",
+      "cooking recipe",
+      "shop receipt"
+     ],
+     "answer": 0,
+     "vocab": "w07-prescription"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Deberías descansar.\" You ___ rest.",
+     "accept": [
+      "should",
+      "ought to"
+     ],
+     "explanation": {
+      "en": "Should + verb = advice.",
+      "es": "Should + verbo = consejo."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"Tomar una pastilla\" =",
+     "options": [
+      "take a pill",
+      "drink a pill",
+      "eat a pill"
+     ],
+     "answer": 0,
+     "vocab": "w07-pill"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "She has a fever and a sore throat.",
+     "accept": [
+      "She has a fever and a sore throat."
+     ],
+     "vocab": "w07-fever"
+    }
+   ]
+  }
+ ]
+}

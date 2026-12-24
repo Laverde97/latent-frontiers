@@ -1,0 +1,655 @@
+{
+ "id": "w02-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Days, times and schedules",
+ "level": "A1",
+ "week": 2,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can understand and give days, times and schedules.",
+   "es": "Puedo entender y dar días, horas y horarios."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w02-monday",
+  "w02-tuesday",
+  "w02-wednesday",
+  "w02-thursday",
+  "w02-friday",
+  "w02-saturday",
+  "w02-sunday",
+  "w02-weekend",
+  "w02-half-past",
+  "w02-quarter",
+  "w02-noon",
+  "w02-open",
+  "w02-schedule"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Three small words do a lot of work: at for the clock, on for days, from…to for a schedule.",
+  "es": "Tres palabras pequeñas hacen mucho trabajo: at para la hora, on para los días, from…to para un horario."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "The clock and the week",
+   "items": [
+    "w02-monday",
+    "w02-tuesday",
+    "w02-wednesday",
+    "w02-thursday",
+    "w02-friday",
+    "w02-saturday",
+    "w02-sunday",
+    "w02-weekend",
+    "w02-half-past",
+    "w02-quarter",
+    "w02-noon",
+    "w02-open",
+    "w02-schedule"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "8:45 is…",
+     "options": [
+      "a quarter to nine",
+      "a quarter past eight",
+      "half past eight"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "15 minutes before nine: a quarter to nine.",
+      "es": "Faltan 15 minutos para las nueve: a quarter to nine."
+     },
+     "vocab": "w02-quarter"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "2:30 is ___ past two.",
+     "accept": [
+      "half"
+     ],
+     "vocab": "w02-half-past"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "12:00 in the day is…",
+     "options": [
+      "noon",
+      "midnight",
+      "a quarter to one"
+     ],
+     "answer": 0,
+     "vocab": "w02-noon"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "The day after Tuesday is ___.",
+     "accept": [
+      "Wednesday"
+     ],
+     "vocab": "w02-wednesday"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"Here is my class ___: math on Monday, art on Friday.\"",
+     "options": [
+      "schedule",
+      "weekend",
+      "quarter"
+     ],
+     "answer": 0,
+     "vocab": "w02-schedule"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "A call to the pool",
+   "lines": [
+    {
+     "speaker": "Clerk",
+     "text": "City Pool, good morning.",
+     "es": "Piscina municipal, buenos días."
+    },
+    {
+     "speaker": "Omar",
+     "text": "Hi. What time do you open?",
+     "es": "Hola. ¿A qué hora abren?"
+    },
+    {
+     "speaker": "Clerk",
+     "text": "From Monday to Friday, we open at six thirty.",
+     "es": "De lunes a viernes abrimos a las seis y media."
+    },
+    {
+     "speaker": "Omar",
+     "text": "And on Saturday?",
+     "es": "¿Y el sábado?"
+    },
+    {
+     "speaker": "Clerk",
+     "text": "On Saturday, from nine to five. We don't open on Sunday.",
+     "es": "El sábado, de nueve a cinco. El domingo no abrimos."
+    },
+    {
+     "speaker": "Omar",
+     "text": "OK. Do you have classes for beginners?",
+     "es": "Bien. ¿Tienen clases para principiantes?"
+    },
+    {
+     "speaker": "Clerk",
+     "text": "Yes. On Tuesday and Thursday, at a quarter past seven in the evening.",
+     "es": "Sí. Los martes y jueves, a las siete y cuarto de la tarde."
+    },
+    {
+     "speaker": "Omar",
+     "text": "A quarter past seven. Great, thank you.",
+     "es": "Siete y cuarto. Genial, gracias."
+    }
+   ],
+   "intro": {
+    "en": "A man calls a swimming pool. Write the times you hear on paper.",
+    "es": "Un hombre llama a una piscina. Escribe en un papel las horas que oigas."
+   },
+   "shadow": [
+    2,
+    4,
+    6
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What time does the pool open on Wednesday?",
+     "options": [
+      "6:30",
+      "9:00",
+      "7:15"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Wednesday is between Monday and Friday, so it opens at six thirty.",
+      "es": "El miércoles está entre lunes y viernes, así que abre a las seis y media."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "When is the pool closed all day?",
+     "options": [
+      "On Sunday",
+      "On Saturday",
+      "On Thursday"
+     ],
+     "answer": 0,
+     "quote": [
+      "On Saturday, from nine to five. We don't open on Sunday."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "When are the classes for beginners?",
+     "options": [
+      "Tuesday and Thursday at 7:15 p.m.",
+      "Tuesday and Thursday at 6:45 p.m.",
+      "Monday to Friday at 7:15 a.m."
+     ],
+     "answer": 0,
+     "quote": [
+      "Yes. On Tuesday and Thursday, at a quarter past seven in the evening."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "On Saturday, from nine to five.",
+     "accept": [
+      "On Saturday, from nine to five.",
+      "On Saturday from 9 to 5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "At, on, from…to",
+   "explanation": {
+    "en": "Use at with the clock (at six), at night and at noon. Use on with days and dates (on Friday, on weekends). Use in with parts of the day (in the morning, in the evening). For a schedule use from…to: from nine to five.",
+    "es": "Usa at con la hora (at six), at night y at noon. Usa on con días y fechas (on Friday, on weekends). Usa in con las partes del día (in the morning, in the evening). Para un horario usa from…to: from nine to five."
+   },
+   "table": {
+    "head": [
+     "at",
+     "on",
+     "in"
+    ],
+    "rows": [
+     [
+      "at 6:30",
+      "on Monday",
+      "in the morning"
+     ],
+     [
+      "at noon",
+      "on Friday night",
+      "in the afternoon"
+     ],
+     [
+      "at night",
+      "on weekends",
+      "in the evening"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The class is on Tuesday at seven.",
+     "es": "La clase es el martes a las siete."
+    },
+    {
+     "en": "I work from Monday to Friday.",
+     "es": "Trabajo de lunes a viernes."
+    }
+   ],
+   "watchOut": {
+    "en": "Spanish says \"el lunes\" and \"los lunes\". English says \"on Monday\" and \"on Mondays\", with no \"the\".",
+    "es": "El español dice «el lunes» y «los lunes». El inglés dice «on Monday» y «on Mondays», sin «the»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "The movie is ___ Friday.",
+     "accept": [
+      "on"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "in",
+        "the",
+        "at"
+       ],
+       "feedback": {
+        "en": "Days take on.",
+        "es": "Los días llevan on."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "on + day: on Friday, on Friday night.",
+      "es": "on + día: on Friday, on Friday night."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "I study ___ the morning.",
+     "accept": [
+      "in"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "at",
+        "on"
+       ],
+       "feedback": {
+        "en": "Morning, afternoon and evening take in.",
+        "es": "Morning, afternoon y evening llevan in."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "in the morning, but at night.",
+      "es": "in the morning, pero at night."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "The bank opens from nine to four.",
+      "The bank opens of nine to four.",
+      "The bank opens since nine to four."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "from + start, to + end.",
+      "es": "from + inicio, to + final."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"I sleep ___ night and work ___ the day.\"",
+     "options": [
+      "at / in",
+      "in / at",
+      "on / on"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "At night is a fixed phrase; in the day follows the general rule.",
+      "es": "At night es una frase fija; in the day sigue la regla general."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "We",
+      "have",
+      "class",
+      "on",
+      "Mondays",
+      "at",
+      "half",
+      "past",
+      "six."
+     ],
+     "accept": [
+      "We have class on Mondays at half past six.",
+      "On Mondays we have class at half past six."
+     ],
+     "explanation": {
+      "en": "The day and the time can change places, but on and at stay with their word.",
+      "es": "El día y la hora pueden cambiar de lugar, pero on y at van con su palabra."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Your week",
+   "repeat": [
+    {
+     "text": "I work from Monday to Friday.",
+     "es": "Trabajo de lunes a viernes."
+    },
+    {
+     "text": "On Thursday, I finish at a quarter to six.",
+     "es": "El jueves termino a un cuarto para las seis."
+    },
+    {
+     "text": "The gym opens at half past six in the morning.",
+     "es": "El gimnasio abre a las seis y media de la mañana."
+    }
+   ],
+   "challenge": {
+    "prompt": "A friend wants to visit you this week. Explain your schedule: what you do, on which days and at what time. Say one good moment to meet.",
+    "promptEs": "Un amigo quiere visitarte esta semana. Explica tu horario: qué haces, qué días y a qué hora. Di un buen momento para verse.",
+    "seconds": [
+     40,
+     70
+    ],
+    "think": "Say the days of the week. Stop at each one and see where you are at six in the evening.",
+    "prepare": [
+     "workdays and hours",
+     "one activity with a day and a time",
+     "a free moment"
+    ],
+    "model": "I work from Monday to Friday, from eight to five. On Tuesday, I have an English class at half past six. On Thursday, I play basketball at seven. I don't work on weekends, but on Saturday morning I clean the house. Sunday at noon is a good time. We can have lunch together.",
+    "followUps": [
+     "What time do you have lunch on Wednesdays?",
+     "Is Friday night a good time?",
+     "What time do stores close in your city?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used on with days and at with times.",
+      "es": "Usé on con los días y at con las horas."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I gave one clear day and time to meet.",
+      "es": "Di un día y una hora claros para vernos."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "writing",
+   "title": "A message about a time",
+   "prompt": "A classmate writes: \"Hi! When can we study together this week?\" Answer in 25–50 words. Give two possible days and times, and say one time that is not possible.",
+   "promptEs": "Un compañero escribe: «Hi! When can we study together this week?». Responde en 25–50 palabras. Da dos días y horas posibles, y di una hora que no puedes.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 25,
+     "label": {
+      "en": "At least 25 words",
+      "es": "Al menos 25 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 60,
+     "label": {
+      "en": "No more than 60 words",
+      "es": "No más de 60 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(on)\\s+(mon|tues|wednes|thurs|fri|satur|sun)day"
+     ],
+     "label": {
+      "en": "Says \"on\" before a day",
+      "es": "Pone «on» delante de un día"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\bat\\s+(\\d|noon|half|a quarter|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)"
+     ],
+     "label": {
+      "en": "Says \"at\" before a time",
+      "es": "Pone «at» delante de una hora"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "(don't|do not|can't|cannot)"
+     ],
+     "label": {
+      "en": "Includes a negative",
+      "es": "Incluye una negación"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My classmate knows exactly when I am free.",
+      "es": "Mi compañero sabe exactamente cuándo estoy libre."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I greet the person and close the message politely.",
+      "es": "Saludo y cierro el mensaje con amabilidad."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Hi Laura! I have two good times this week. We can study on Tuesday at half past five or on Saturday at ten in the morning. I can't meet on Thursday because I work from two to nine. Is Tuesday OK for you? See you soon!"
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"El jueves por la noche\" in English: ___ night",
+     "accept": [
+      "on Thursday",
+      "Thursday"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "the Thursday",
+        "in Thursday"
+       ],
+       "feedback": {
+        "en": "Days take on, with no the.",
+        "es": "Los días llevan on, sin the."
+       }
+      }
+     ],
+     "vocab": "w02-thursday"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Es un cuarto para las nueve.\" It's a quarter ___ nine.",
+     "accept": [
+      "to",
+      "before",
+      "of"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "past",
+        "less"
+       ],
+       "feedback": {
+        "en": "8:45 is a quarter to nine.",
+        "es": "Las 8:45 son a quarter to nine."
+       }
+      }
+     ],
+     "vocab": "w02-quarter"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "The store ___ at ten and closes at six.",
+     "accept": [
+      "opens"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "open"
+       ],
+       "feedback": {
+        "en": "The store is it, so add -s: opens.",
+        "es": "The store es it, así que lleva -s: opens."
+       }
+      }
+     ],
+     "vocab": "w02-open"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I",
+      "don't",
+      "work",
+      "on",
+      "weekends."
+     ],
+     "accept": [
+      "I don't work on weekends.",
+      "On weekends I don't work."
+     ],
+     "vocab": "w02-weekend"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "The library opens at noon on Monday.",
+     "accept": [
+      "The library opens at noon on Monday."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,365 @@
+{
+ "id": "seafood-market-a1",
+ "title": "Fifty dollars for dinner",
+ "level": "A1",
+ "week": 4,
+ "topic": "food",
+ "minutes": 25,
+ "register": "neutral",
+ "goal": {
+  "en": "Follow a conversation at a market: quantities, prices and payment.",
+  "es": "Seguir una conversación en un mercado: cantidades, precios y pago."
+ },
+ "media": {
+  "provider": "whole-video",
+  "videoTitle": "Let's Learn English — Lesson 30: Rolling on the River",
+  "publisher": "VOA Learning English",
+  "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-30-rolling-river/3522798.html",
+  "checkedAt": "2026-12-23",
+  "embed": {
+   "kind": "voa",
+   "src": "https://learningenglish.voanews.com/embed/player/0/5780927.html?type=video"
+  },
+  "evidence": {
+   "method": "official-transcript",
+   "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-30-rolling-river/3522798.html"
+  },
+  "playback": {
+   "status": "unverified",
+   "note": "The lesson's main video played on VOA's own page on 2026-12-23 (automated browser). The embedded player has not been opened automatically, because VOA's robots.txt excludes it. Nobody has confirmed the sound by ear yet."
+  },
+  "accentInfo": {
+   "value": null,
+   "basis": "The publisher teaches American English; the accent of each speaker is not documented."
+  },
+  "rights": {
+   "en": "VOA states that its Learning English texts and videos are in the public domain, except agency material. Credit: learningenglish.voanews.com.",
+   "es": "VOA indica que sus textos y vídeos de Learning English son de dominio público, salvo material de agencias. Crédito: learningenglish.voanews.com."
+  }
+ },
+ "cues": [],
+ "expressions": [
+  {
+   "id": "sure-thing",
+   "text": "Sure thing.",
+   "register": "informal",
+   "meaning": {
+    "en": "yes, of course",
+    "es": "Claro que sí."
+   },
+   "example": "\"Can I have a bag?\" \"Sure thing.\""
+  },
+  {
+   "id": "thatll-be",
+   "text": "That'll be…",
+   "register": "neutral",
+   "meaning": {
+    "en": "the total price is…",
+    "es": "Son… (precio)"
+   },
+   "example": "That'll be twelve dollars, please."
+  },
+  {
+   "id": "cash-or-credit",
+   "text": "Cash or credit?",
+   "register": "neutral",
+   "meaning": {
+    "en": "how do you want to pay?",
+    "es": "¿Efectivo o tarjeta?"
+   },
+   "example": "That's $20. Cash or credit?"
+  },
+  {
+   "id": "a-dozen",
+   "text": "a dozen",
+   "register": "neutral",
+   "meaning": {
+    "en": "twelve",
+    "es": "una docena"
+   },
+   "example": "A dozen eggs, please."
+  }
+ ],
+ "watch": {
+  "intro": {
+   "en": "Anna needs food for a dinner. Who helps her, and is $50 enough?",
+   "es": "Anna necesita comida para una cena. ¿Quién la ayuda? ¿Bastan 50 dólares?"
+  }
+ },
+ "understand": {
+  "exercises": [
+   {
+    "id": "u1",
+    "type": "mcq",
+    "prompt": "What is Anna doing at the market?",
+    "options": [
+     "Buying food for a dinner with friends",
+     "Looking for a new job",
+     "Selling fish"
+    ],
+    "answer": 0,
+    "kind": "gist",
+    "explanation": {
+     "en": "She is having a dinner party, so she buys seafood.",
+     "es": "Da una cena y compra mariscos."
+    },
+    "evidence": {
+     "en": "Anna explains her plan to Pete",
+     "es": "Anna le explica su plan a Pete"
+    }
+   },
+   {
+    "id": "u2",
+    "type": "mcq",
+    "prompt": "Why is Anna surprised to see Pete?",
+    "options": [
+     "She doesn't know that he works there.",
+     "He is angry with her.",
+     "He is on a boat."
+    ],
+    "answer": 0,
+    "kind": "detail",
+    "explanation": {
+     "en": "She asks what he is doing there, and he says that he works there.",
+     "es": "Ella le pregunta qué hace allí y él dice que trabaja allí."
+    },
+    "evidence": {
+     "en": "The meeting at the counter",
+     "es": "El encuentro en el mostrador"
+    }
+   },
+   {
+    "id": "u3",
+    "type": "mcq",
+    "prompt": "How many crabs does she want? \"A dozen\" is…",
+    "options": [
+     "12",
+     "10",
+     "20"
+    ],
+    "answer": 0,
+    "kind": "vocab",
+    "explanation": {
+     "en": "A dozen = twelve.",
+     "es": "A dozen = doce."
+    },
+    "evidence": {
+     "en": "When Pete asks \"How many crabs…?\"",
+     "es": "Cuando Pete pregunta «How many crabs…?»"
+    }
+   },
+   {
+    "id": "u4",
+    "type": "mcq",
+    "prompt": "Pete says that she should get the larger crabs. Why?",
+    "options": [
+     "There is more to eat in them.",
+     "They are cheaper.",
+     "They are easier to cook."
+    ],
+    "answer": 0,
+    "kind": "detail",
+    "explanation": {
+     "en": "The big ones have more meat.",
+     "es": "Los grandes tienen más carne."
+    },
+    "evidence": {
+     "en": "Just after \"a dozen\"",
+     "es": "Justo después de «a dozen»"
+    }
+   },
+   {
+    "id": "u5",
+    "type": "mcq",
+    "prompt": "Does Anna have enough money?",
+    "options": [
+     "Yes, but only just.",
+     "No, she needs more.",
+     "Yes, she has $25 left."
+    ],
+    "answer": 0,
+    "kind": "inference",
+    "explanation": {
+     "en": "She can spend $50, and the price is five cents less.",
+     "es": "Puede gastar 50 $ y el precio es cinco centavos menos."
+    },
+    "evidence": {
+     "en": "The total price near the end",
+     "es": "El precio total, casi al final"
+    }
+   },
+   {
+    "id": "u6",
+    "type": "mcq",
+    "prompt": "Pete thinks that Anna is a sailor. Why?",
+    "options": [
+     "She is going on a boat in the afternoon.",
+     "She works on the river.",
+     "She grew up near the sea."
+    ],
+    "answer": 0,
+    "kind": "inference",
+    "explanation": {
+     "en": "She talks about a boat, but she doesn't explain it.",
+     "es": "Habla de un barco, pero no lo explica."
+    },
+    "evidence": {
+     "en": "The end of the conversation",
+     "es": "El final de la conversación"
+    }
+   }
+  ]
+ },
+ "repeat": {
+  "moment": {
+   "en": "Go to the moment when Pete asks \"How much shrimp…?\" and then \"How many crabs…?\" Listen to the difference, and repeat both questions.",
+   "es": "Ve al momento en que Pete pregunta «How much shrimp…?» y luego «How many crabs…?». Escucha la diferencia y repite las dos preguntas."
+  },
+  "lines": [
+   {
+    "text": "How much money can you spend?",
+    "es": "¿Cuánto dinero puedes gastar?"
+   },
+   {
+    "text": "Is that everything you need?",
+    "es": "¿Es todo lo que necesitas?"
+   },
+   {
+    "text": "Cash or credit?",
+    "es": "¿Efectivo o tarjeta?"
+   }
+  ]
+ },
+ "speak": {
+  "challenge": {
+   "prompt": "You have $30 and three friends are coming for dinner. Buy the food at a market. Play the seller too: ask how much and how many, say the prices and pay.",
+   "promptEs": "Tienes 30 $ y vienen tres amigos a cenar. Compra la comida en un mercado. Haz también de vendedor: pregunta how much y how many, di los precios y paga.",
+   "seconds": [
+    40,
+    65
+   ],
+   "think": "Think of the food first, then of the quantity: two pounds, a bag, six…",
+   "prepare": [
+    "How much…?",
+    "How many…?",
+    "I can only spend…",
+    "That'll be…",
+    "cash or credit"
+   ],
+   "model": "Hi! I'm making dinner for four people, and I can only spend thirty dollars. — No problem. What do you need? — Some chicken, please. — How much chicken? — Two pounds. — And vegetables? — Yes, some tomatoes. — How many? — Six, please. And a bag of rice. — Is that everything? — Yes, thank you. — That'll be twenty-seven fifty. Cash or credit? — Cash. Here you are. — Enjoy your dinner!",
+   "followUps": [
+    "How much money do you spend on food in a week?",
+    "What do you cook for friends?",
+    "Do you like seafood?"
+   ]
+  },
+  "rubric": [
+   {
+    "id": "c1",
+    "label": {
+     "en": "I used how much and how many.",
+     "es": "Usé how much y how many."
+    }
+   },
+   {
+    "id": "c2",
+    "label": {
+     "en": "I said a total price.",
+     "es": "Dije un precio total."
+    }
+   },
+   {
+    "id": "fluency",
+    "label": {
+     "en": "I kept going without long pauses, and rephrased instead of stopping.",
+     "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+    }
+   },
+   {
+    "id": "clarity",
+    "label": {
+     "en": "A listener who does not know me would understand every idea.",
+     "es": "Alguien que no me conoce entendería todas las ideas."
+    }
+   }
+  ]
+ },
+ "remember": {
+  "items": [
+   "sure-thing",
+   "thatll-be",
+   "cash-or-credit",
+   "a-dozen"
+  ],
+  "exercises": [
+   {
+    "id": "m1",
+    "type": "gap",
+    "prompt": "\"Una docena de huevos\": a ___ eggs",
+    "accept": [
+     "dozen"
+    ],
+    "nearMiss": [
+     {
+      "answers": [
+       "dozen of"
+      ],
+      "feedback": {
+       "en": "A dozen eggs, with no \"of\".",
+       "es": "A dozen eggs, sin «of»."
+      }
+     }
+    ],
+    "expr": "a-dozen"
+   },
+   {
+    "id": "m2",
+    "type": "mcq",
+    "prompt": "The seller tells you the total:",
+    "options": [
+     "That'll be nine dollars.",
+     "Sure thing nine dollars.",
+     "How many nine dollars?"
+    ],
+    "answer": 0,
+    "expr": "thatll-be"
+   },
+   {
+    "id": "m3",
+    "type": "mcq",
+    "prompt": "\"Can you help me?\" — friendly and informal:",
+    "options": [
+     "Sure thing.",
+     "That'll be.",
+     "Cash or credit."
+    ],
+    "answer": 0,
+    "expr": "sure-thing"
+   },
+   {
+    "id": "m4",
+    "type": "order",
+    "prompt": "Put the words in order.",
+    "words": [
+     "Would",
+     "you",
+     "like",
+     "to",
+     "pay",
+     "by",
+     "cash",
+     "or",
+     "credit?"
+    ],
+    "accept": [
+     "Would you like to pay by cash or credit?",
+     "Cash or credit, would you like to pay by?"
+    ],
+    "expr": "cash-or-credit"
+   }
+  ]
+ },
+ "review": {
+  "status": "pending-human-review"
+ }
+}

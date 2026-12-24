@@ -1,0 +1,547 @@
+{
+ "id": "w04-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Can / can't and polite requests",
+ "level": "A1",
+ "week": 4,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can say what I can do, ask for help and ask permission.",
+   "es": "Puedo decir qué sé hacer, pedir ayuda y pedir permiso."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w04-help",
+  "w04-speak",
+  "w04-slowly",
+  "w04-repeat",
+  "w04-understand",
+  "w04-borrow",
+  "w04-window",
+  "w04-swim"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Can never changes: I can, she can, they can. And it has no \"to\": \"I can swim\".",
+  "es": "Can nunca cambia: I can, she can, they can. Y no lleva «to»: «I can swim»."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Asking for help",
+   "items": [
+    "w04-help",
+    "w04-speak",
+    "w04-slowly",
+    "w04-repeat",
+    "w04-understand",
+    "w04-borrow",
+    "w04-window",
+    "w04-swim"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "A person speaks very fast. You say: \"Can you speak ___, please?\"",
+     "options": [
+      "slowly",
+      "window",
+      "borrow"
+     ],
+     "answer": 0,
+     "vocab": "w04-slowly"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I don't ___ this word. What does it mean?",
+     "accept": [
+      "understand"
+     ],
+     "vocab": "w04-understand"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "You don't have a pen. You ask:",
+     "options": [
+      "Can I borrow your pen?",
+      "Can I lend your pen?",
+      "Can you borrow me your pen?"
+     ],
+     "answer": 0,
+     "vocab": "w04-borrow"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "Can you ___ that, please? I didn't hear you.",
+     "accept": [
+      "repeat",
+      "say"
+     ],
+     "vocab": "w04-repeat"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"Do you ___ Spanish?\"",
+     "options": [
+      "speak",
+      "swim",
+      "help"
+     ],
+     "answer": 0,
+     "vocab": "w04-speak"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "Can and can't",
+   "explanation": {
+    "en": "Use can for ability: I can cook. Use can't for no: She can't drive. For permission: Can I sit here? For a request: Can you help me? Could you help me? is more polite. Short answers: Yes, I can. / No, I can't. For permission: Sure. / Of course. / Sorry, no.",
+    "es": "Usa can para capacidad: I can cook. Usa can't para negar: She can't drive. Para pedir permiso: Can I sit here? Para pedir un favor: Can you help me? Could you help me? es más educado. Respuestas cortas: Yes, I can. / No, I can't. Para dar permiso: Sure. / Of course. / Sorry, no."
+   },
+   "table": {
+    "head": [
+     "Use",
+     "Example"
+    ],
+    "rows": [
+     [
+      "ability",
+      "I can play the guitar."
+     ],
+     [
+      "permission",
+      "Can I use your phone?"
+     ],
+     [
+      "request",
+      "Can you open the door, please?"
+     ],
+     [
+      "polite request",
+      "Could you repeat that, please?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "My son can read, but he can't write yet.",
+     "es": "Mi hijo sabe leer, pero todavía no sabe escribir."
+    },
+    {
+     "en": "Could you speak more slowly, please?",
+     "es": "¿Podría hablar más despacio, por favor?"
+    }
+   ],
+   "watchOut": {
+    "en": "\"Sé nadar\" = I can swim, or I know how to swim. Not \"I know swim\".",
+    "es": "«Sé nadar» = I can swim, o I know how to swim. No «I know swim»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "She can speak three languages.",
+      "She cans speak three languages.",
+      "She can to speak three languages."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "can + verb, with no -s and no to.",
+      "es": "can + verbo, sin -s y sin to."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "I'm sorry, I ___ come tonight. I have to work.",
+     "accept": [
+      "can't",
+      "cannot",
+      "can not"
+     ],
+     "explanation": {
+      "en": "can't = no puedo.",
+      "es": "can't = no puedo."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"Sé cocinar.\"",
+     "options": [
+      "I can cook.",
+      "I know cook.",
+      "I can to cook."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Ability: can + verb.",
+      "es": "Capacidad: can + verbo."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Could",
+      "you",
+      "help",
+      "me",
+      "with",
+      "this",
+      "bag?"
+     ],
+     "accept": [
+      "Could you help me with this bag?"
+     ],
+     "explanation": {
+      "en": "Could you + verb.",
+      "es": "Could you + verbo."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"Can I sit here?\" You answer yes.",
+     "options": [
+      "Sure, go ahead.",
+      "Yes, you sit.",
+      "Yes, I can."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Give permission with Sure or Of course.",
+      "es": "Da permiso con Sure u Of course."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "pronunciation",
+   "title": "Can or can't?",
+   "focus": "I c'n SWIM · I CAN'T swim",
+   "tip": {
+    "en": "In a sentence, can is short and weak: \"kn\". Can't is long and strong, and the final t almost disappears in American English. Listen to the length, not to the t.",
+    "es": "En la frase, can es corto y débil: «kn». Can't es largo y fuerte, y la t final casi desaparece en inglés americano. Fíjate en la duración, no en la t."
+   },
+   "repeat": [
+    {
+     "text": "I can swim.",
+     "es": "Sé nadar.",
+     "ipa": "/aɪ kən ˈswɪm/"
+    },
+    {
+     "text": "I can't swim.",
+     "es": "No sé nadar.",
+     "ipa": "/aɪ ˈkænt ˈswɪm/"
+    },
+    {
+     "text": "Yes, I can!",
+     "es": "¡Sí, puedo!",
+     "ipa": "/ˈkæn/"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "mcq",
+     "prompt": "You hear a short, weak \"kn\" before the verb. The person…",
+     "options": [
+      "can do it.",
+      "can't do it.",
+      "doesn't know."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Weak = can. Strong = can't.",
+      "es": "Débil = can. Fuerte = can't."
+     }
+    },
+    {
+     "id": "p2",
+     "type": "minimalPair",
+     "pair": [
+      "can",
+      "can't"
+     ],
+     "say": "can"
+    },
+    {
+     "id": "p3",
+     "type": "minimalPair",
+     "pair": [
+      "walk",
+      "work"
+     ],
+     "say": "walk"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "listening",
+   "title": "First day of class",
+   "lines": [
+    {
+     "speaker": "Teacher",
+     "text": "Good morning, everybody. Please open your books to page fifteen and look at the second picture.",
+     "es": "Buenos días a todos. Por favor, abran el libro en la página quince y miren la segunda imagen."
+    },
+    {
+     "speaker": "Lena",
+     "text": "Sorry, could you repeat the page, please?",
+     "es": "Perdón, ¿podría repetir la página, por favor?"
+    },
+    {
+     "speaker": "Teacher",
+     "text": "Of course. Page fifteen. One five.",
+     "es": "Por supuesto. Página quince. Uno cinco."
+    },
+    {
+     "speaker": "Lena",
+     "text": "Thank you. Sam, can I look at your book? I don't have one.",
+     "es": "Gracias. Sam, ¿puedo mirar tu libro? No tengo."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Sure! Can you see it?",
+     "es": "¡Claro! ¿Lo ves?"
+    },
+    {
+     "speaker": "Lena",
+     "text": "Yes. What does \"neighbor\" mean?",
+     "es": "Sí. ¿Qué significa «neighbor»?"
+    },
+    {
+     "speaker": "Sam",
+     "text": "It's a person who lives next to you.",
+     "es": "Es una persona que vive a tu lado."
+    },
+    {
+     "speaker": "Lena",
+     "text": "Ah! Then today you're my neighbor.",
+     "es": "¡Ah! Entonces hoy eres mi vecino."
+    }
+   ],
+   "intro": {
+    "en": "Lena is new in an English class. She uses four survival phrases. Can you find them?",
+    "es": "Lena es nueva en una clase de inglés. Usa cuatro frases de supervivencia. ¿Las encuentras?"
+   },
+   "shadow": [
+    1,
+    3,
+    5
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What page is it?",
+     "options": [
+      "15",
+      "50",
+      "5"
+     ],
+     "answer": 0,
+     "quote": [
+      "Of course. Page fifteen. One five."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Why does Lena need Sam's book?",
+     "options": [
+      "She doesn't have a book.",
+      "She can't read.",
+      "Her book is in Spanish."
+     ],
+     "answer": 0,
+     "quote": [
+      "Thank you. Sam, can I look at your book? I don't have one."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How does Sam explain \"neighbor\"?",
+     "options": [
+      "In easy English",
+      "In his language",
+      "With a picture"
+     ],
+     "answer": 0,
+     "quote": [
+      "It's a person who lives next to you."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "Can I look at your book?",
+     "accept": [
+      "Can I look at your book?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "I can, I can't, can you?",
+   "repeat": [
+    {
+     "text": "I can cook, but I can't dance.",
+     "es": "Sé cocinar, pero no sé bailar."
+    },
+    {
+     "text": "Could you speak more slowly, please?",
+     "es": "¿Podría hablar más despacio, por favor?"
+    },
+    {
+     "text": "What does this word mean?",
+     "es": "¿Qué significa esta palabra?"
+    }
+   ],
+   "challenge": {
+    "prompt": "First, say three things you can do and two you can't. Then you are lost in a hospital: ask a person for help with three polite questions.",
+    "promptEs": "Primero di tres cosas que sabes hacer y dos que no. Luego estás perdido en un hospital: pide ayuda a alguien con tres preguntas educadas.",
+    "seconds": [
+     35,
+     65
+    ],
+    "think": "What did you do this morning? For every action, say: I can…",
+    "prepare": [
+     "I can…",
+     "I can't…",
+     "Could you…?",
+     "Can I…?",
+     "What does … mean?"
+    ],
+    "model": "I can swim, I can make very good rice, and I can drive. I can't sing, and I can't play the guitar. My neighbors know that! … Excuse me, could you help me, please? I'm lost. Can you tell me where Room 210 is? Sorry, I don't understand. Could you speak more slowly? Second floor, on the left. Great! And can I use the elevator? Thank you very much!",
+    "followUps": [
+     "Can you speak another language?",
+     "What can your best friend do very well?",
+     "What do you say if you don't understand?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I said can weakly and can't strongly.",
+      "es": "Dije can débil y can't fuerte."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My questions were polite.",
+      "es": "Mis preguntas fueron educadas."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"¿Puede repetir eso?\" Could you ___ that, please?",
+     "accept": [
+      "repeat",
+      "say"
+     ],
+     "vocab": "w04-repeat"
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"¿Me prestas tu lápiz?\"",
+     "options": [
+      "Can I borrow your pencil?",
+      "Can I lend your pencil?",
+      "Do you borrow your pencil?"
+     ],
+     "answer": 0,
+     "vocab": "w04-borrow"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"No entiendo.\" I ___ understand.",
+     "accept": [
+      "don't",
+      "do not"
+     ],
+     "vocab": "w04-understand"
+    },
+    {
+     "id": "q4",
+     "type": "dictation",
+     "audio": "Can you speak more slowly, please?",
+     "accept": [
+      "Can you speak more slowly, please?"
+     ],
+     "vocab": "w04-slowly"
+    },
+    {
+     "id": "q5",
+     "type": "mcq",
+     "prompt": "Which one is correct?",
+     "options": [
+      "He can drive.",
+      "He cans drive.",
+      "He can drives."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Can never changes, and the verb after it has no -s.",
+      "es": "Can nunca cambia, y el verbo que sigue no lleva -s."
+     }
+    }
+   ]
+  }
+ ]
+}

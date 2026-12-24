@@ -1,0 +1,401 @@
+{
+ "id": "w02-review",
+ "kind": "review",
+ "structure": 2,
+ "title": "Week 2 check: my daily routine",
+ "level": "A1",
+ "week": 2,
+ "minutes": 45,
+ "objectives": [
+  {
+   "en": "I can explain my daily routine and understand another person's routine without help.",
+   "es": "Puedo explicar mi rutina diaria y entender la de otra persona sin ayuda."
+  }
+ ],
+ "prerequisites": [
+  "w02-l1",
+  "w02-l2",
+  "w02-l3",
+  "w02-l4",
+  "w02-l5"
+ ],
+ "vocabIds": [],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Compare this recording with your week 1 recording. Are your sentences longer? Do you hear the -s?",
+  "es": "Compara esta grabación con la de la semana 1. ¿Tus frases son más largas? ¿Oyes la -s?"
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "A lighthouse keeper",
+   "lines": [
+    {
+     "speaker": "Host",
+     "text": "Today we talk to Frank. He lives on a small island. Frank, are you alone there?",
+     "es": "Hoy hablamos con Frank. Vive en una isla pequeña. Frank, ¿estás solo allí?"
+    },
+    {
+     "speaker": "Frank",
+     "text": "No, I live with my wife and two dogs.",
+     "es": "No, vivo con mi esposa y dos perros."
+    },
+    {
+     "speaker": "Host",
+     "text": "What does a normal day look like?",
+     "es": "¿Cómo es un día normal?"
+    },
+    {
+     "speaker": "Frank",
+     "text": "I get up at four thirty and check the weather. I send the information to the city at five.",
+     "es": "Me levanto a las cuatro y media y reviso el clima. Mando la información a la ciudad a las cinco."
+    },
+    {
+     "speaker": "Host",
+     "text": "Every day?",
+     "es": "¿Todos los días?"
+    },
+    {
+     "speaker": "Frank",
+     "text": "Every day, Sundays too. Then I sleep again!",
+     "es": "Todos los días, también los domingos. ¡Luego vuelvo a dormir!"
+    },
+    {
+     "speaker": "Host",
+     "text": "And how do you buy food?",
+     "es": "¿Y cómo compran la comida?"
+    },
+    {
+     "speaker": "Frank",
+     "text": "A boat comes twice a month. My wife usually goes to the city with it. I never go. I don't like the city.",
+     "es": "Viene un barco dos veces al mes. Mi esposa suele ir a la ciudad en él. Yo nunca voy. No me gusta la ciudad."
+    }
+   ],
+   "intro": {
+    "en": "This is new: a radio interview with a man who has an unusual job. Listen without the text.",
+    "es": "Esto es nuevo: una entrevista de radio con un hombre que tiene un trabajo poco común. Escucha sin leer."
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What does Frank do at five in the morning?",
+     "options": [
+      "He sends the weather report.",
+      "He gets up and makes coffee.",
+      "He takes the dogs out."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "He gets up at four thirty and sends the information at five.",
+      "es": "Se levanta a las cuatro y media y manda la información a las cinco."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How often does the boat come?",
+     "options": [
+      "Two times a month",
+      "Two times a week",
+      "Every Sunday"
+     ],
+     "answer": 0,
+     "quote": [
+      "A boat comes twice a month. My wife usually goes to the city with it. I never go. I don't like the city."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Who usually goes to the city?",
+     "options": [
+      "His wife",
+      "Frank",
+      "Nobody"
+     ],
+     "answer": 0,
+     "quote": [
+      "A boat comes twice a month. My wife usually goes to the city with it. I never go. I don't like the city."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What does Frank do after his early work?",
+     "options": [
+      "He goes back to sleep.",
+      "He cooks.",
+      "He drives to the city."
+     ],
+     "answer": 0,
+     "quote": [
+      "Every day, Sundays too. Then I sleep again!"
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "I don't like the city.",
+     "accept": [
+      "I don't like the city."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "Which roommate?",
+   "text": "Room 1. Hi! We are three students. We go to class in the morning and study at night. We don't watch TV, and we never have parties. We clean the kitchen every Sunday. No pets, please.\n\nRoom 2. I'm Bea. I work in a restaurant, so I get home at one in the morning and I sleep until ten. I have a cat. I'm usually out in the evening, and I cook great food once a week for the house!\n\nRoom 3. Two brothers, 24 and 27. We play in a band. We practice at home from six to eight in the evening. We love people and music. We clean… sometimes.",
+   "glossary": {
+    "pets": "mascotas",
+    "parties": "fiestas",
+    "band": "banda, grupo de música"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "You get up at five and need silence at night. Which room is best?",
+     "options": [
+      "Room 1",
+      "Room 2",
+      "Room 3"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The students are quiet. Bea gets home at one, and the brothers play music.",
+      "es": "Los estudiantes son tranquilos. Bea llega a la una y los hermanos tocan música."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "You have a small dog. Which room is not possible?",
+     "options": [
+      "Room 1",
+      "Room 2",
+      "Room 3"
+     ],
+     "answer": 0,
+     "quote": [
+      "Room 1. Hi! We are three students. We go to class in the morning and study at night. We don't watch TV, and we never have parties. We clean the kitchen every Sunday. No pets, please."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What do we understand about the brothers?",
+     "options": [
+      "They don't always clean.",
+      "They work in a restaurant.",
+      "They never have visitors."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"We clean… sometimes\" is a joke with real information.",
+      "es": "«We clean… sometimes» es una broma con información real."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "When is Bea at home and awake?",
+     "options": [
+      "At eleven in the morning",
+      "At nine in the evening",
+      "At midnight"
+     ],
+     "answer": 0,
+     "quote": [
+      "Room 2. I'm Bea. I work in a restaurant, so I get home at one in the morning and I sleep until ten. I have a cat. I'm usually out in the evening, and I cook great food once a week for the house!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "interaction",
+   "title": "Changing a work shift",
+   "dialogue": "d-w02-changing-a-work-shift",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "My week for a new friend",
+   "prompt": "Write to a person who wants to live in your house for one month. Describe a normal weekday and the weekend: times, food, noise and cleaning. Write 45–80 words.",
+   "promptEs": "Escribe a una persona que quiere vivir en tu casa un mes. Describe un día normal y el fin de semana: horas, comida, ruido y limpieza. Escribe 45–80 palabras.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 45,
+     "label": {
+      "en": "At least 45 words",
+      "es": "Al menos 45 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 90,
+     "label": {
+      "en": "No more than 90 words",
+      "es": "No más de 90 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(always|usually|often|sometimes|rarely|never)\\b"
+     ],
+     "label": {
+      "en": "Uses an adverb of frequency",
+      "es": "Usa un adverbio de frecuencia"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(he|she|my \\w+|it)\\s+(\\w+\\s)?\\w+s\\b"
+     ],
+     "label": {
+      "en": "Says what another person does",
+      "es": "Dice qué hace otra persona"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "(don't|doesn't)"
+     ],
+     "label": {
+      "en": "Includes don't or doesn't",
+      "es": "Incluye don't o doesn't"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The person can imagine a real day in my house.",
+      "es": "La persona puede imaginar un día real en mi casa."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "Days and times have the right word: on, at, from…to.",
+      "es": "Los días y las horas llevan la palabra correcta: on, at, from…to."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Hello Ana! I live with my mother. We get up at six from Monday to Friday. I have breakfast at home, but my mother usually has breakfast at work. In the evening we cook together at seven, and we never watch TV. On weekends we get up late. My mother cleans on Saturday and I cook on Sunday. We don't have loud parties. Do you like dogs? We have two!"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "My daily routine",
+   "repeat": [
+    {
+     "text": "On weekdays, I usually get up at six.",
+     "es": "Entre semana, normalmente me levanto a las seis."
+    },
+    {
+     "text": "My sister doesn't work on Fridays.",
+     "es": "Mi hermana no trabaja los viernes."
+    }
+   ],
+   "challenge": {
+    "prompt": "Explain your routine to someone who is going to live with you: a weekday, the weekend, and the habits of another person in your house. Speak without reading.",
+    "promptEs": "Explica tu rutina a alguien que va a vivir contigo: un día entre semana, el fin de semana y los hábitos de otra persona de tu casa. Habla sin leer.",
+    "seconds": [
+     60,
+     90
+    ],
+    "think": "Make a short film in your head: Monday morning, Monday night, Sunday. Narrate it in English.",
+    "prepare": [
+     "weekday",
+     "weekend",
+     "another person",
+     "one question for the visitor"
+    ],
+    "model": "On weekdays, I get up at six and take a shower. I usually have breakfast alone because my sister works at night. She gets home at seven and goes to bed. I work from eight to five. In the evening, I cook and we eat together. On weekends, we clean the house on Saturday morning. My sister never cooks, but she always washes the dishes. On Sunday, I sometimes play soccer. What time do you usually get up?",
+    "followUps": [
+     "What time do you have dinner on Fridays?",
+     "What do you do when it rains on a Sunday?",
+     "What does your best friend do in the evening?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I talked about myself and about another person.",
+      "es": "Hablé de mí y de otra persona."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I said when and how often.",
+      "es": "Dije cuándo y con qué frecuencia."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,528 @@
+{
+ "id": "w07-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "At the hotel",
+ "level": "A2",
+ "week": 7,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can check in to a hotel, ask for what I need and complain politely.",
+   "es": "Puedo registrarme en un hotel, pedir lo que necesito y quejarme con educación."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w07-reservation",
+  "w07-single-room",
+  "w07-towel",
+  "w07-floor",
+  "w07-include",
+  "w07-air-conditioning",
+  "w07-complain"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "A good complaint is short: the fact, not the emotion. \"The shower doesn't work\" gets help faster than \"This is terrible!\"",
+  "es": "Una buena queja es corta: el hecho, no la emoción. «The shower doesn't work» consigue ayuda antes que «This is terrible!»."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "At the hotel",
+   "items": [
+    "w07-reservation",
+    "w07-single-room",
+    "w07-towel",
+    "w07-floor",
+    "w07-include",
+    "w07-air-conditioning",
+    "w07-complain"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "You travel alone. You need a…",
+     "options": [
+      "single room",
+      "double room",
+      "second floor"
+     ],
+     "answer": 0,
+     "vocab": "w07-single-room"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "\"Is breakfast ___ in the price?\" — \"Yes, it is.\"",
+     "accept": [
+      "included"
+     ],
+     "vocab": "w07-include"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "In London, your room is on the first floor. Do you need the stairs?",
+     "options": [
+      "Yes, one floor up.",
+      "No, it's at street level.",
+      "Yes, one floor down."
+     ],
+     "answer": 0,
+     "vocab": "w07-floor"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "After a shower, you need a dry ___.",
+     "accept": [
+      "towel"
+     ],
+     "vocab": "w07-towel"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"He complained ___ the food ___ the manager.\"",
+     "options": [
+      "about / to",
+      "of / at",
+      "for / with"
+     ],
+     "answer": 0,
+     "vocab": "w07-complain"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "The room with no window",
+   "lines": [
+    {
+     "speaker": "Clerk",
+     "text": "Good evening! Do you have a reservation?",
+     "es": "¡Buenas noches! ¿Tiene reserva?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Emma",
+     "text": "Yes, under Emma Clarke. Two nights.",
+     "es": "Sí, a nombre de Emma Clarke. Dos noches.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Clerk",
+     "text": "Here you are. Room 108, on the first floor.",
+     "es": "Aquí tiene. Habitación 108, en la primera planta.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Emma",
+     "text": "The first floor. So, up the stairs?",
+     "es": "La primera planta. ¿Entonces, por las escaleras?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Clerk",
+     "text": "No, it's just behind you!",
+     "es": "¡No, justo detrás de usted!",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Emma",
+     "text": "Hello again. I'm sorry to bother you, but there isn't a window in my room.",
+     "es": "Hola otra vez. Perdone la molestia, pero en mi habitación no hay ventana.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Clerk",
+     "text": "Oh, I apologize. That's a mistake. I can give you 512. It has a view of the river.",
+     "es": "Ay, le pido disculpas. Es un error. Puedo darle la 512. Tiene vista al río.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Emma",
+     "text": "That would be lovely. Is it more expensive?",
+     "es": "Sería estupendo. ¿Es más cara?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Clerk",
+     "text": "Not for you. And breakfast is included.",
+     "es": "Para usted, no. Y el desayuno está incluido.",
+     "lang": "en-US"
+    }
+   ],
+   "intro": {
+    "en": "Emma arrives at a hotel in Boston. What was wrong, and what does she get?",
+    "es": "Emma llega a un hotel de Boston. ¿Qué estaba mal y qué consigue?"
+   },
+   "shadow": [
+    1,
+    5,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why was Emma confused about the first floor?",
+     "options": [
+      "In Britain, it's one level up.",
+      "She doesn't like the stairs.",
+      "The clerk said the wrong floor."
+     ],
+     "answer": 0,
+     "quote": [
+      "The first floor. So, up the stairs?",
+      "No, it's just behind you!"
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What was the problem with room 108?",
+     "options": [
+      "No window",
+      "No bed",
+      "Too much noise"
+     ],
+     "answer": 0,
+     "quote": [
+      "Hello again. I'm sorry to bother you, but there isn't a window in my room."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How much more does she pay for the new room?",
+     "options": [
+      "Nothing",
+      "The price of breakfast",
+      "A little more"
+     ],
+     "answer": 0,
+     "quote": [
+      "Not for you. And breakfast is included."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "How does Emma begin her complaint?",
+     "options": [
+      "She says sorry first.",
+      "She asks for her money.",
+      "She says it's terrible."
+     ],
+     "answer": 0,
+     "quote": [
+      "Hello again. I'm sorry to bother you, but there isn't a window in my room."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "There isn't a window in my room.",
+     "accept": [
+      "There isn't a window in my room."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Something is wrong: polite problems",
+   "explanation": {
+    "en": "To report a problem: There's a problem with the shower. / The TV doesn't work. / There isn't any hot water. / The room is too noisy. Too + adjective means more than you want: too hot, too small. Enough goes after adjectives and before nouns: not big enough, not enough towels. Then ask: Could you send someone? Could I change rooms?",
+    "es": "Para informar de un problema: There's a problem with the shower. / The TV doesn't work. / There isn't any hot water. / The room is too noisy. Too + adjetivo = más de lo que quieres: too hot, too small. Enough va después del adjetivo y antes del sustantivo: not big enough, not enough towels. Luego pide: Could you send someone? Could I change rooms?"
+   },
+   "table": {
+    "head": [
+     "Problem",
+     "Request"
+    ],
+    "rows": [
+     [
+      "The room is too noisy.",
+      "Could I change rooms?"
+     ],
+     [
+      "There aren't enough towels.",
+      "Could I have two more?"
+     ],
+     [
+      "The heating doesn't work.",
+      "Could you send someone?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The bed isn't long enough for him.",
+     "es": "La cama no es lo bastante larga para él."
+    },
+    {
+     "en": "It's too hot. Could you help me with the air conditioning?",
+     "es": "Hace demasiado calor. ¿Me ayuda con el aire?"
+    }
+   ],
+   "watchOut": {
+    "en": "\"Too\" is not \"very\": \"The view is very beautiful\" is good; \"too beautiful\" is strange.",
+    "es": "«Too» no es «very»: «The view is very beautiful» es bueno; «too beautiful» suena raro."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "This room is ___ small for four people. We need a bigger one.",
+     "accept": [
+      "too"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "very",
+        "so"
+       ],
+       "feedback": {
+        "en": "It's more than a problem of size: too small for four people.",
+        "es": "Supera lo aceptable: too small for four people."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "too + adjective = a problem.",
+      "es": "too + adjetivo = un problema."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "The water isn't hot enough.",
+      "The water isn't enough hot.",
+      "The water isn't too much hot."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "adjective + enough.",
+      "es": "adjetivo + enough."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "There ___ enough chairs. We are six, and there are four.",
+     "accept": [
+      "aren't",
+      "are not"
+     ],
+     "explanation": {
+      "en": "chairs is plural: aren't enough chairs.",
+      "es": "chairs es plural: aren't enough chairs."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "The best way to complain at reception:",
+     "options": [
+      "I'm sorry, but my lamp doesn't work.",
+      "I want that you repair my lamp now.",
+      "You have to give me a new lamp."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Polite start + fact.",
+      "es": "Inicio amable + hecho."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Could",
+      "you",
+      "send",
+      "someone",
+      "to",
+      "my",
+      "room,",
+      "please?"
+     ],
+     "accept": [
+      "Could you send someone to my room, please?"
+     ],
+     "explanation": {
+      "en": "Could you + verb + person + place.",
+      "es": "Could you + verbo + persona + lugar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "interaction",
+   "title": "Front desk, 11 p.m.",
+   "dialogue": "d-w07-front-desk-11-p-m",
+   "difficulty": "guided",
+   "followUp": {
+    "en": "Write a three-sentence review of the hotel after your night.",
+    "es": "Escribe una reseña de tres frases sobre el hotel después de tu noche."
+   }
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "A night to remember",
+   "repeat": [
+    {
+     "text": "I have a reservation under the name of Ortiz.",
+     "es": "Tengo una reserva a nombre de Ortiz."
+    },
+    {
+     "text": "I'm sorry to bother you, but the heating doesn't work.",
+     "es": "Perdone la molestia, pero la calefacción no funciona."
+    },
+    {
+     "text": "Could I have a quieter room, please?",
+     "es": "¿Podría darme una habitación más tranquila?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Check in to a hotel, ask three questions (breakfast, internet, check-out time), and then come back to reception with two problems. Play both voices.",
+    "promptEs": "Regístrate en un hotel, haz tres preguntas (desayuno, internet, hora de salida) y luego vuelve a recepción con dos problemas. Haz las dos voces.",
+    "seconds": [
+     50,
+     85
+    ],
+    "think": "Open the door of the room in your mind. What is the first thing that is wrong?",
+    "prepare": [
+     "reservation under…",
+     "Is … included?",
+     "What time…?",
+     "I'm sorry, but…",
+     "Could I…?"
+    ],
+    "model": "Good evening. I have a reservation under the name of Vega, for three nights. — Welcome, Ms. Vega. Room 215. — Thank you. Is breakfast included? — Yes, from seven to ten. — And what time is check-out? — At eleven. … — Hello again. I'm sorry to bother you, but there's a problem with the window. It doesn't close, and the street is too noisy. — I'm sorry. I'll send someone. — And there aren't enough towels. There are two of us. — I'll bring them now. — Thanks. Oh, and one more thing: there's a cat on the bed. — Ah, that's Oscar. He's included.",
+    "followUps": [
+     "What do you always ask in a hotel?",
+     "What makes a hotel bad for you?",
+     "Do you usually complain or stay quiet?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I explained facts, not feelings.",
+      "es": "Expliqué hechos, no emociones."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used too or enough.",
+      "es": "Usé too o enough."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Demasiado frío\": ___ cold",
+     "accept": [
+      "too"
+     ],
+     "explanation": {
+      "en": "Too + adjective = more than you want.",
+      "es": "Too + adjetivo = más de lo que quieres."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"No hay suficientes toallas.\" There aren't ___ towels.",
+     "accept": [
+      "enough"
+     ],
+     "vocab": "w07-towel"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Tengo una reserva a nombre de Díaz.\"",
+     "options": [
+      "I have a reservation under Díaz.",
+      "I have a reserve to Díaz's name.",
+      "I am a reservation of Díaz."
+     ],
+     "answer": 0,
+     "vocab": "w07-reservation"
+    },
+    {
+     "id": "q4",
+     "type": "dictation",
+     "audio": "Is breakfast included in the price?",
+     "accept": [
+      "Is breakfast included in the price?"
+     ],
+     "vocab": "w07-include"
+    },
+    {
+     "id": "q5",
+     "type": "mcq",
+     "prompt": "\"The door isn't ___.\"",
+     "options": [
+      "wide enough",
+      "enough wide",
+      "too enough wide"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Adjective + enough.",
+      "es": "Adjetivo + enough."
+     }
+    }
+   ]
+  }
+ ]
+}

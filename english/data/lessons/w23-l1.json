@@ -1,0 +1,547 @@
+{
+ "id": "w23-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Complex talks and debates",
+ "level": "C1",
+ "week": 23,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can follow a dense debate by mapping claims, assumptions and turning points instead of words.",
+   "es": "Puedo seguir un debate denso trazando tesis, supuestos y puntos de giro en lugar de palabras."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w23-premise",
+  "w23-crux",
+  "w23-conflate",
+  "w23-tangential",
+  "w23-shift-the-goalposts",
+  "w23-beg-the-question",
+  "w23-unpack",
+  "w23-a-non-sequitur",
+  "w23-tacit"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Don't listen harder. Listen for fewer things: who claims what, on what assumption, and where the ground shifts.",
+  "es": "No escuches con más esfuerzo. Busca menos cosas: quién afirma qué, con qué supuesto y dónde se mueve el terreno."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Mapping an argument",
+   "items": [
+    "w23-premise",
+    "w23-crux",
+    "w23-conflate",
+    "w23-tangential",
+    "w23-shift-the-goalposts",
+    "w23-beg-the-question",
+    "w23-unpack",
+    "w23-a-non-sequitur",
+    "w23-tacit"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Rich people are happy, so money makes people good.\" You could object that the speaker ___ two things.",
+     "options": [
+      "conflates",
+      "unpacks",
+      "begs"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Happy isn't the same as good.",
+      "es": "Feliz no es lo mismo que bueno."
+     },
+     "vocab": "w23-conflate"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "\"You asked for one example. I gave you one, and now you want three!\" You're shifting the ___.",
+     "accept": [
+      "goalposts"
+     ],
+     "vocab": "w23-shift-the-goalposts"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"He's the best candidate because nobody is better.\" This…",
+     "options": [
+      "begs the question.",
+      "is tangential to the question.",
+      "unpacks the claim."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It assumes what it should prove.",
+      "es": "Supone lo que debería probar."
+     },
+     "vocab": "w23-beg-the-question"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "I don't accept your ___. The city isn't getting poorer. (= starting assumption)",
+     "accept": [
+      "premise",
+      "assumption"
+     ],
+     "vocab": "w23-premise"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"It's raining, so we should buy a piano.\"",
+     "options": [
+      "a non sequitur",
+      "a tacit agreement",
+      "a premise"
+     ],
+     "answer": 0,
+     "vocab": "w23-a-non-sequitur"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Who owns a story?",
+   "lines": [
+    {
+     "speaker": "Presenter",
+     "text": "Constance Fell, your new novel retells the stories of a fishing village you lived in for a summer. The village isn't happy. Did you steal them?",
+     "es": "Constance Fell, su nueva novela cuenta las historias de un pueblo pesquero donde vivió un verano. El pueblo no está contento. ¿Las robó?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Fell",
+     "text": "\"Steal\" rather begs the question, doesn't it? You can only steal what somebody owns, and nobody owns a story. The moment you tell it, it's loose in the world.",
+     "es": "«Robar» ya da por hecho la respuesta, ¿no? Solo se roba lo que tiene dueño, y nadie es dueño de una historia. En cuanto la cuentas, anda suelta por el mundo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Presenter",
+     "text": "Professor Mbeki?",
+     "es": "¿Profesor Mbeki?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mbeki",
+     "text": "That's elegantly put, and I think that it conflates two things. A folk tale about a talking fish may well belong to everybody. What a widow told you in her kitchen about the night her husband didn't come back is not a folk tale.",
+     "es": "Está dicho con elegancia y creo que mezcla dos cosas. Un cuento popular de un pez que habla quizá sea de todos. Lo que una viuda le contó en su cocina sobre la noche en que su marido no volvió no es un cuento popular.",
+     "lang": "en-ZA"
+    },
+    {
+     "speaker": "Fell",
+     "text": "I changed the names.",
+     "es": "Cambié los nombres.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mbeki",
+     "text": "In a village of two hundred people?",
+     "es": "¿En un pueblo de doscientas personas?",
+     "lang": "en-ZA"
+    },
+    {
+     "speaker": "Fell",
+     "text": "Fair enough. But may I ask what follows from that? If I need permission from everyone who recognises themselves, there'd be no novels at all. Half of literature is somebody's aunt.",
+     "es": "Es justo. Pero ¿qué se deduce de eso? Si necesito permiso de cada persona que se reconozca, no habría novelas. Media literatura es la tía de alguien.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mbeki",
+     "text": "Nobody's asking you for permission from everyone. That's a rather larger claim than mine. I'm asking whether you went back.",
+     "es": "Nadie le pide permiso de todos. Esa es una afirmación bastante mayor que la mía. Pregunto si usted volvió.",
+     "lang": "en-ZA"
+    },
+    {
+     "speaker": "Presenter",
+     "text": "Did you?",
+     "es": "¿Volvió?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Fell",
+     "text": "… No. I meant to. I sent her a copy.",
+     "es": "… No. Quise hacerlo. Le mandé un ejemplar.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mbeki",
+     "text": "You see, for me the crux isn't ownership. We've spent five minutes on ownership, and lawyers can have it. It's whether the person who gave you something would still open the door.",
+     "es": "Mire, para mí lo decisivo no es la propiedad. Llevamos cinco minutos con la propiedad; que se la queden los abogados. Es si la persona que le dio algo aún le abriría la puerta.",
+     "lang": "en-ZA"
+    },
+    {
+     "speaker": "Fell",
+     "text": "That isn't an argument against the book.",
+     "es": "Eso no es un argumento contra el libro.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mbeki",
+     "text": "No. It's an argument about the summer.",
+     "es": "No. Es un argumento sobre el verano.",
+     "lang": "en-ZA"
+    }
+   ],
+   "intro": {
+    "en": "A radio debate between a novelist and an anthropologist, with a presenter who interrupts. Draw a map while you listen: claims in boxes, assumptions underneath, an arrow where somebody moves.",
+    "es": "Debate de radio entre una novelista y un antropólogo, con un presentador que interrumpe. Dibuja un mapa: tesis en cajas, supuestos debajo y una flecha donde alguien se mueve."
+   },
+   "shadow": [
+    1,
+    3,
+    9
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What does Fell object to in the presenter's first question?",
+     "options": [
+      "It assumes something that hasn't been shown.",
+      "It is too personal for a radio programme.",
+      "It mentions the wrong village."
+     ],
+     "answer": 0,
+     "quote": [
+      "\"Steal\" rather begs the question, doesn't it? You can only steal what somebody owns, and nobody owns a story. The moment you tell it, it's loose in the world."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What distinction does Mbeki introduce?",
+     "options": [
+      "Shared tales v. private ones",
+      "Good novels v. bad novels",
+      "Spoken stories v. written ones"
+     ],
+     "answer": 0,
+     "quote": [
+      "That's elegantly put, and I think that it conflates two things. A folk tale about a talking fish may well belong to everybody. What a widow told you in her kitchen about the night her husband didn't come back is not a folk tale."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "When Fell says that there'd be \"no novels at all\", Mbeki replies that she…",
+     "options": [
+      "is answering a stronger claim than his.",
+      "is right about the history of literature.",
+      "has misunderstood the law."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A polite way of saying \"straw man\".",
+      "es": "Forma cortés de decir «hombre de paja»."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "Where does the ground of the debate shift?",
+     "options": [
+      "From ownership to conduct",
+      "From literature to privacy law",
+      "From the village to the city"
+     ],
+     "answer": 0,
+     "quote": [
+      "You see, for me the crux isn't ownership. We've spent five minutes on ownership, and lawyers can have it. It's whether the person who gave you something would still open the door."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "What does the last exchange suggest?",
+     "options": [
+      "Mbeki criticises her conduct, not the book itself.",
+      "Fell has decided to withdraw the book.",
+      "They've discovered that they agree on everything."
+     ],
+     "answer": 0,
+     "quote": [
+      "No. It's an argument about the summer."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "You can only steal what somebody owns, and nobody owns a story.",
+     "accept": [
+      "You can only steal what somebody owns, and nobody owns a story."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Conceding in order to counter: may well, that's not to say, granted that",
+   "explanation": {
+    "en": "Skilled debaters concede with precision. May well + verb = probably, and I accept it: It may well be true. That's not to say (that) limits what you've just said: The book is honest. That's not to say it's harmless. Granted (that)… accepts a step in order to question the next: Granted that nobody owns stories, what follows? Not that… rejects a wrong inference: Not that I'd ban it.",
+    "es": "Quien debate bien concede con precisión. May well + verbo = probablemente, y lo acepto: It may well be true. That's not to say (that) limita lo que acabas de decir: The book is honest. That's not to say it's harmless. Granted (that)… acepta un paso para cuestionar el siguiente: Granted that nobody owns stories, what follows? Not that… rechaza una inferencia errónea: Not that I'd ban it."
+   },
+   "table": {
+    "head": [
+     "Move",
+     "Example"
+    ],
+    "rows": [
+     [
+      "probable concession",
+      "You may well be right about the names."
+     ],
+     [
+      "block an inference",
+      "That's not to say that it should be banned."
+     ],
+     [
+      "accept and go on",
+      "Granted that it's legal, is it kind?"
+     ],
+     [
+      "reject a reading",
+      "Not that I dislike novels."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "It may well be legal. That's not to say it's right.",
+     "es": "Puede que sea legal. Eso no quiere decir que esté bien."
+    },
+    {
+     "en": "I left early. Not that I was bored; I had a train.",
+     "es": "Me fui pronto. No es que me aburriera: tenía un tren."
+    }
+   ],
+   "watchOut": {
+    "en": "\"It may be well\" isn't the same as \"it may well be\". Well goes between the modal and the verb.",
+    "es": "«It may be well» no es lo mismo que «it may well be». Well va entre el modal y el verbo."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "She may ___ be right, but that doesn't answer my question.",
+     "accept": [
+      "well",
+      "indeed"
+     ],
+     "explanation": {
+      "en": "May well be = is quite probably.",
+      "es": "May well be = es bastante probable."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"The study is honest. ___ it's correct.\"",
+     "options": [
+      "That's not to say",
+      "Granted that",
+      "Not that to say"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It blocks a possible inference.",
+      "es": "Bloquea una posible inferencia."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"I didn't call him. Not that I was angry.\" The speaker wants to say:",
+     "options": [
+      "Don't think that I was angry.",
+      "I was extremely angry with him.",
+      "I'm angry with you now."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Not that… rejects a reading.",
+      "es": "Not that… rechaza una lectura."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "___ that the costs are high, what is the alternative? (= accepting)",
+     "accept": [
+      "Granted",
+      "Given"
+     ],
+     "explanation": {
+      "en": "Granted that = I accept that.",
+      "es": "Granted that = acepto que."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "The map, out loud",
+   "repeat": [
+    {
+     "text": "That's a rather larger claim than mine.",
+     "es": "Esa es una afirmación bastante mayor que la mía."
+    },
+    {
+     "text": "It may well be legal. That's not to say it's right.",
+     "es": "Quizá sea legal. Eso no significa que esté bien."
+    },
+    {
+     "text": "You're conflating two things.",
+     "es": "Está mezclando dos cosas."
+    }
+   ],
+   "challenge": {
+    "prompt": "Explain the debate to someone who has five minutes before going on air. Give each speaker's main claim, the assumption beneath it, the place where the ground shifted and why. Then say what question you'd have asked next, and to whom.",
+    "promptEs": "Explica el debate a alguien que entra en antena en cinco minutos. Da la tesis de cada uno, el supuesto que hay debajo, dónde cambió el terreno y por qué. Luego di qué habrías preguntado y a quién.",
+    "seconds": [
+     110,
+     160
+    ],
+    "think": "Close your eyes and place the two speakers in a room. What's on the table between them?",
+    "prepare": [
+     "Fell: claim + assumption",
+     "Mbeki: claim + assumption",
+     "the shift",
+     "my question"
+    ],
+    "model": "Fell's position is that nobody owns a story: once it's been told, it's free. Underneath that there's an assumption, which is that all stories are the same kind of thing. That's where Mbeki comes in. He grants that a folk tale may well belong to everybody, but what a widow says in her kitchen isn't a folk tale. She tries to make him defend something bigger, that novelists should ask everyone for permission, and he simply refuses to pick it up. Then he asks a very small question: did you go back? And that's the turning point, because up to then they'd been talking about property, and suddenly they're talking about manners, or perhaps loyalty. She answers honestly, I'll give her that. There's a silence, and then she says no. It's worth noticing that he never says the book's bad. He even accepts that he hasn't got an argument against it. If I'd been in the presenter's chair, I'd have asked Fell what she'd written on the first page of the copy that she sent to the widow. I suspect that the answer would tell you more than the book.",
+    "followUps": [
+     "Is there a story that you'd never allow anybody to use?",
+     "Which of the two would you rather have as a neighbour?",
+     "Where do you draw the line in your own work with other people's data?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I identified the assumption, not only the claim.",
+      "es": "Identifiqué el supuesto, no solo la tesis."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I explained where and why the ground shifted.",
+      "es": "Expliqué dónde y por qué cambió el terreno."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "\"To beg the question\", in its traditional sense, is…",
+     "options": [
+      "to assume your conclusion.",
+      "to ask something politely.",
+      "to repeat a question."
+     ],
+     "answer": 0,
+     "vocab": "w23-beg-the-question"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "It may ___ be true. (= quite probably)",
+     "accept": [
+      "well"
+     ],
+     "explanation": {
+      "en": "May well + verb = quite probably.",
+      "es": "May well + verbo = muy probablemente."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "To treat two different things as one:",
+     "options": [
+      "to conflate them",
+      "to unpack them",
+      "to concede them"
+     ],
+     "answer": 0,
+     "vocab": "w23-conflate"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "The colour is ___ to the argument. It isn't the main point.",
+     "accept": [
+      "tangential",
+      "incidental",
+      "peripheral",
+      "marginal"
+     ],
+     "vocab": "w23-tangential"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "That",
+      "is",
+      "a",
+      "rather",
+      "larger",
+      "claim",
+      "than",
+      "mine."
+     ],
+     "accept": [
+      "That is a rather larger claim than mine."
+     ]
+    }
+   ]
+  }
+ ]
+}

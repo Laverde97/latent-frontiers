@@ -1,0 +1,640 @@
+{
+ "id": "w07-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Phone conversations",
+ "level": "A2",
+ "week": 7,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can handle a simple phone call: open, leave a message, check and close.",
+   "es": "Puedo manejar una llamada sencilla: abrir, dejar un mensaje, comprobar y cerrar."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w07-call-back",
+  "w07-leave-a-message",
+  "w07-hold-on",
+  "w07-hang-up",
+  "w07-wrong-number",
+  "w07-available",
+  "w07-battery"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "On the phone, you can't use your hands or your face. So say less, more slowly, and check numbers twice.",
+  "es": "Por teléfono no puedes usar las manos ni la cara. Di menos, más despacio, y comprueba los números dos veces."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "On the phone",
+   "items": [
+    "w07-call-back",
+    "w07-leave-a-message",
+    "w07-hold-on",
+    "w07-hang-up",
+    "w07-wrong-number",
+    "w07-available",
+    "w07-battery"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "The secretary says: \"Mr. Hill is in a meeting. He isn't ___.\"",
+     "options": [
+      "available",
+      "wrong",
+      "holding on"
+     ],
+     "answer": 0,
+     "vocab": "w07-available"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "\"I'll ___ you back in ten minutes, OK?\"",
+     "accept": [
+      "call",
+      "phone",
+      "ring"
+     ],
+     "vocab": "w07-call-back"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Would you like to ___ a message?\" (You are calling.)",
+     "options": [
+      "leave",
+      "take",
+      "hold"
+     ],
+     "answer": 0,
+     "vocab": "w07-leave-a-message"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "Please don't ___ up! I have one more question.",
+     "accept": [
+      "hang"
+     ],
+     "vocab": "w07-hang-up"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"Is that the Blue Door Café?\" \"No, this is a bank.\" You have the…",
+     "options": [
+      "wrong number",
+      "wrong battery",
+      "wrong message"
+     ],
+     "answer": 0,
+     "vocab": "w07-wrong-number"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Can I take a message?",
+   "lines": [
+    {
+     "speaker": "Assistant",
+     "text": "Good afternoon, Murray and Sons. Fiona speaking.",
+     "es": "Buenas tardes, Murray and Sons. Habla Fiona.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ruth",
+     "text": "Hello, this is Ruth Alvarez. Could I speak to Mr. Murray, please?",
+     "es": "Hola, soy Ruth Álvarez. ¿Podría hablar con el señor Murray, por favor?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Assistant",
+     "text": "I'm afraid he's not available at the moment. Can I take a message?",
+     "es": "Me temo que ahora no está disponible. ¿Quiere dejar un mensaje?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ruth",
+     "text": "Yes, please. Could you ask him to call me back before five? It's about the wedding cake.",
+     "es": "Sí, por favor. ¿Puede pedirle que me llame antes de las cinco? Es por el pastel de bodas.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Assistant",
+     "text": "Of course. What's your number?",
+     "es": "Por supuesto. ¿Cuál es su número?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ruth",
+     "text": "It's oh seven seven double oh, nine hundred, four one three.",
+     "es": "Es cero siete siete cero cero, novecientos, cuatro uno tres.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Assistant",
+     "text": "So that's oh seven seven double oh, nine hundred, four one three.",
+     "es": "Entonces es cero siete siete cero cero, novecientos, cuatro uno tres.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ruth",
+     "text": "That's right. And it's Alvarez with a \"z\" at the end.",
+     "es": "Correcto. Y es Alvarez, con zeta al final.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Assistant",
+     "text": "With a zed. Lovely. I'll give him the message.",
+     "es": "Con zeta. Perfecto. Le daré el mensaje.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Ruth calls a company in Edinburgh. The line isn't good. How does she check the information?",
+    "es": "Ruth llama a una empresa de Edimburgo. La línea no es buena. ¿Cómo comprueba la información?"
+   },
+   "shadow": [
+    1,
+    2,
+    3
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What does Ruth want Mr. Murray to do?",
+     "options": [
+      "Call her before five",
+      "Bring her a cake",
+      "Send her an email"
+     ],
+     "answer": 0,
+     "quote": [
+      "Yes, please. Could you ask him to call me back before five? It's about the wedding cake."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How does Fiona check the number?",
+     "options": [
+      "She repeats all of it.",
+      "She asks for an email.",
+      "She writes it in a letter."
+     ],
+     "answer": 0,
+     "quote": [
+      "So that's oh seven seven double oh, nine hundred, four one three."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "\"Double oh\" means…",
+     "options": [
+      "00",
+      "0",
+      "88"
+     ],
+     "answer": 0,
+     "quote": [
+      "It's oh seven seven double oh, nine hundred, four one three."
+     ],
+     "explanation": {
+      "en": "The British often say \"oh\" for 0, and \"double\" for two the same.",
+      "es": "Los británicos suelen decir «oh» para el 0 y «double» para dos cifras iguales."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "How do British people say the letter Z?",
+     "options": [
+      "Zed",
+      "Zee",
+      "Seta"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "British: zed. American: zee.",
+      "es": "Británico: zed. Estadounidense: zee."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "Could you ask him to call me back?",
+     "accept": [
+      "Could you ask him to call me back?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Phone English and asking people to do things",
+   "explanation": {
+    "en": "On the phone, say \"This is Ruth\" or \"It's Ruth\", not \"I am Ruth\". Ask \"Who's calling, please?\" and \"Is that Fiona?\" (US: \"Is this Fiona?\"). To pass on a request, use ask + person + to + verb: Could you ask him to call me? To pass on information, use tell + person + (that): Could you tell her that I'm late?",
+    "es": "Por teléfono di «This is Ruth» o «It's Ruth», no «I am Ruth». Pregunta «Who's calling, please?» e «Is that Fiona?» (EE. UU.: «Is this Fiona?»). Para pasar una petición: ask + persona + to + verbo: Could you ask him to call me? Para pasar información: tell + persona + (that): Could you tell her that I'm late?"
+   },
+   "table": {
+    "head": [
+     "Message",
+     "How to say it"
+    ],
+    "rows": [
+     [
+      "a request",
+      "Please ask Tom to bring the keys."
+     ],
+     [
+      "information",
+      "Please tell Tom that the train is late."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Could you ask her to send me the address?",
+     "es": "¿Puede pedirle que me mande la dirección?"
+    },
+    {
+     "en": "Please tell him I called.",
+     "es": "Por favor, dígale que llamé."
+    }
+   ],
+   "watchOut": {
+    "en": "Not \"Could you say him…\": say hello, but tell him.",
+    "es": "No «Could you say him…»: say hello, pero tell him."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "You start a call:",
+     "options": [
+      "Hello, this is Carlos.",
+      "Hello, I am Carlos who speaks.",
+      "Hello, here is Carlos."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "This is + name.",
+      "es": "This is + nombre."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "Could you ___ her that I'll be late?",
+     "accept": [
+      "tell"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "say",
+        "ask"
+       ],
+       "feedback": {
+        "en": "Information for a person: tell her that…",
+        "es": "Información para alguien: tell her that…"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "tell + person + that.",
+      "es": "tell + persona + that."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "Can you ask him ___ call me tomorrow?",
+     "accept": [
+      "to"
+     ],
+     "explanation": {
+      "en": "ask + person + to + verb.",
+      "es": "ask + persona + to + verbo."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "You don't know who is calling. You ask:",
+     "options": [
+      "Who's calling, please?",
+      "Who are you?",
+      "What person is it?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Who are you?\" sounds rude on the phone.",
+      "es": "«Who are you?» suena maleducado por teléfono."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Could",
+      "you",
+      "ask",
+      "Maria",
+      "to",
+      "bring",
+      "the",
+      "tickets?"
+     ],
+     "accept": [
+      "Could you ask Maria to bring the tickets?"
+     ],
+     "explanation": {
+      "en": "ask + Maria + to + bring.",
+      "es": "ask + Maria + to + bring."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "A telephone message",
+   "prompt": "You answered the phone for your roommate Jo. Read the notes and write her a clear message (40–70 words): Dr. Khan's office called / Thursday appointment not possible / Friday 11:30 instead? / call back before 4 today / 0161 496 0135.",
+   "promptEs": "Contestaste el teléfono por tu compañera Jo. Lee las notas y escríbele un mensaje claro (40–70 palabras): consulta del Dr. Khan / cita del jueves imposible / ¿viernes 11:30? / devolver la llamada antes de las 4 / 0161 496 0135.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 40,
+     "label": {
+      "en": "At least 40 words",
+      "es": "Al menos 40 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 80,
+     "label": {
+      "en": "No more than 80 words",
+      "es": "No más de 80 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "0161 ?496 ?0135"
+     ],
+     "label": {
+      "en": "Includes the exact number",
+      "es": "Incluye el número exacto"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "(friday)"
+     ],
+     "label": {
+      "en": "Says the new day",
+      "es": "Dice el nuevo día"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "(call (them |him |her )?back|call them|phone them|ring them)"
+     ],
+     "label": {
+      "en": "Asks Jo to call back",
+      "es": "Pide a Jo que devuelva la llamada"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "(before (four|4)|by (four|4))"
+     ],
+     "label": {
+      "en": "Says before when",
+      "es": "Dice antes de cuándo"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "Jo knows who called, why, and what to do.",
+      "es": "Jo sabe quién llamó, por qué y qué hacer."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "There is nothing unnecessary.",
+      "es": "No sobra nada."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Hi Jo, Dr. Khan's office called at two o'clock. I'm afraid they can't see you on Thursday because the doctor is away. They have a free appointment on Friday at 11:30 instead. Can you call them back before four today? The number is 0161 496 0135. Ask for Beth. I'm at work until six. See you later! Pau"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Two calls",
+   "repeat": [
+    {
+     "text": "Hello, this is Laura. Could I speak to Mr. Grant, please?",
+     "es": "Hola, soy Laura. ¿Podría hablar con el señor Grant?"
+    },
+    {
+     "text": "Hold on a second, please.",
+     "es": "Espere un segundo, por favor."
+    },
+    {
+     "text": "Could you tell him that I called?",
+     "es": "¿Puede decirle que llamé?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Make two calls and play both voices. First: call a restaurant to change your reservation. Second: call a friend's office; your friend isn't there, so leave a message with a phone number.",
+    "promptEs": "Haz dos llamadas con las dos voces. Primero: llama a un restaurante para cambiar tu reserva. Segundo: llama a la oficina de un amigo; no está, así que deja un mensaje con un número.",
+    "seconds": [
+     55,
+     90
+    ],
+    "think": "Say your own phone number in English, two times. Which number is difficult?",
+    "prepare": [
+     "This is…",
+     "I'd like to change…",
+     "Could I speak to…?",
+     "Could you ask/tell…?",
+     "my number is…"
+    ],
+    "model": "Hello, this is Sofía Rey. I have a table for tonight at eight, and I'd like to change it to half past eight, please. — Hold on a second. Yes, that's fine. For four people? — For five now. — No problem. See you at half past eight. — Thank you, goodbye! … Good morning, could I speak to Ben, please? — I'm afraid he's not available. Can I take a message? — Yes, please. This is Sofía. Could you ask him to call me back? And could you tell him that dinner is at half past eight, not eight? My number is five five five, oh one two three. — Five five five, oh one two three. — That's right. Thanks for your help!",
+    "followUps": [
+     "How do you end a call politely?",
+     "What do you do when you don't understand a number?",
+     "Leave me a message in fifteen seconds."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I said \"This is…\" and not \"I am…\".",
+      "es": "Dije «This is…» y no «I am…»."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I checked times and numbers.",
+      "es": "Comprobé horas y números."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Dígale que llamé.\" ___ him that I called.",
+     "accept": [
+      "Tell",
+      "Please tell"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "Say"
+       ],
+       "feedback": {
+        "en": "Say has no person; tell does.",
+        "es": "Say va sin persona; tell con persona."
+       }
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"¿Puede pedirle que me llame?\" Can you ask him ___ me?",
+     "accept": [
+      "to call",
+      "to phone",
+      "to ring"
+     ],
+     "vocab": "w07-call-back"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Un momento, no cuelgue.\"",
+     "options": [
+      "Hold on, please.",
+      "Hang up, please.",
+      "Call back, please."
+     ],
+     "answer": 0,
+     "vocab": "w07-hold-on"
+    },
+    {
+     "id": "q4",
+     "type": "dictation",
+     "audio": "I'm afraid she's not available.",
+     "accept": [
+      "I'm afraid she's not available.",
+      "I'm afraid she is not available"
+     ],
+     "vocab": "w07-available"
+    },
+    {
+     "id": "q5",
+     "type": "mcq",
+     "prompt": "The letter Z in London is…",
+     "options": [
+      "zed",
+      "zee",
+      "zeta"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "British: zed. American: zee.",
+      "es": "Británico: zed. Estadounidense: zee."
+     }
+    }
+   ]
+  }
+ ]
+}

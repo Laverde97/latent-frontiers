@@ -1,0 +1,521 @@
+{
+ "id": "w06-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Agreeing and declining politely",
+ "level": "A2",
+ "week": 6,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can say yes with energy and say no without hurting anybody.",
+   "es": "Puedo decir que sí con energía y decir que no sin herir a nadie."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w06-id-love-to",
+  "w06-sounds-great",
+  "w06-im-afraid",
+  "w06-maybe",
+  "w06-another",
+  "w06-excuse",
+  "w06-pity"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "A polite \"no\" in English has three parts: thanks, reason, another idea. \"I'd love to, but I'm working. Maybe next week?\"",
+  "es": "Un «no» amable en inglés tiene tres partes: agradecer, dar una razón y ofrecer otra idea. «I'd love to, but I'm working. Maybe next week?»"
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Yes, no, maybe",
+   "items": [
+    "w06-id-love-to",
+    "w06-sounds-great",
+    "w06-im-afraid",
+    "w06-maybe",
+    "w06-another",
+    "w06-excuse",
+    "w06-pity"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Would you like to dance?\" The complete answer:",
+     "options": [
+      "I'd love to!",
+      "I'd love!",
+      "I love it to!"
+     ],
+     "answer": 0,
+     "vocab": "w06-id-love-to"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "\"How about a walk?\" — \"That ___ great!\"",
+     "accept": [
+      "sounds"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "sound"
+       ],
+       "feedback": {
+        "en": "That sounds…",
+        "es": "That sounds…"
+       }
+      }
+     ],
+     "vocab": "w06-sounds-great"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"I can't come. My fish has a birthday.\" This is a funny…",
+     "options": [
+      "excuse",
+      "pity",
+      "another"
+     ],
+     "answer": 0,
+     "vocab": "w06-excuse"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "\"I'm ___ I can't help you today.\" (polite)",
+     "options": [
+      "afraid",
+      "scared",
+      "sure"
+     ],
+     "answer": 0,
+     "vocab": "w06-im-afraid"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "I'm busy today. Can we do it ___ day?",
+     "accept": [
+      "another",
+      "some other"
+     ],
+     "vocab": "w06-another"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Saying no, five ways",
+   "lines": [
+    {
+     "speaker": "Greg",
+     "text": "Hey, everybody! My band is playing on Saturday. Would you like to come?",
+     "es": "¡Hola a todos! Mi banda toca el sábado. ¿Les gustaría venir?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Emma",
+     "text": "Oh, I'd love to, but I'm visiting my parents this weekend.",
+     "es": "Ay, me encantaría, pero este fin de semana visito a mis padres.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mike",
+     "text": "Sounds great, man! Let me check, and I'll tell you.",
+     "es": "¡Suena genial! Déjame mirar y te digo.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Priya",
+     "text": "Thanks, Greg. I'm afraid loud music gives me a headache.",
+     "es": "Gracias, Greg. Me temo que la música alta me da dolor de cabeza.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ana",
+     "text": "What time does it start? Can I bring my sister?",
+     "es": "¿A qué hora empieza? ¿Puedo llevar a mi hermana?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Greg",
+     "text": "Nine o'clock! And yes, bring everybody!",
+     "es": "¡A las nueve! ¡Y sí, trae a todos!",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Emma",
+     "text": "How about lunch on Monday instead? You can tell us all about it.",
+     "es": "¿Qué tal si comemos el lunes? Nos lo cuentas todo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Greg",
+     "text": "Deal.",
+     "es": "Trato hecho.",
+     "lang": "en-US"
+    }
+   ],
+   "intro": {
+    "en": "Greg invites his co-workers to his concert. Nobody says \"no\". Who is really going to come?",
+    "es": "Greg invita a sus compañeros a su concierto. Nadie dice «no». ¿Quién va a ir de verdad?"
+   },
+   "shadow": [
+    1,
+    3,
+    6
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Who is most interested in the concert?",
+     "options": [
+      "Ana",
+      "Mike",
+      "Priya"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She asks about the time and wants to bring someone.",
+      "es": "Pregunta la hora y quiere llevar a alguien."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "\"Let me check, and I'll tell you.\" Mike probably…",
+     "options": [
+      "isn't sure he wants to come.",
+      "is going to buy a ticket.",
+      "is angry with Greg."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "No question, no details: it may be a polite \"maybe not\".",
+      "es": "Sin preguntas ni detalles: puede ser un «quizá no» educado."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does Emma do after her \"no\"?",
+     "options": [
+      "She offers another plan.",
+      "She gives a second excuse.",
+      "She invites her parents."
+     ],
+     "answer": 0,
+     "quote": [
+      "How about lunch on Monday instead? You can tell us all about it."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "I'd love to, but I'm visiting my parents.",
+     "accept": [
+      "I'd love to, but I'm visiting my parents.",
+      "I would love to, but I'm visiting my parents"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Yes and no with to",
+   "explanation": {
+    "en": "Short answers with would love, want and have keep to at the end: I'd love to. I don't want to. I have to. To say no: I'd love to, but… / I'm sorry, but… / I'm afraid I can't. To give a reason, use have to: I have to work. To say yes: Sure! / That sounds great. / I'd love to.",
+    "es": "Las respuestas cortas con would love, want y have conservan to al final: I'd love to. I don't want to. I have to. Para decir que no: I'd love to, but… / I'm sorry, but… / I'm afraid I can't. Para dar la razón, usa have to: I have to work. Para decir que sí: Sure! / That sounds great. / I'd love to."
+   },
+   "table": {
+    "head": [
+     "Yes",
+     "No, politely"
+    ],
+    "rows": [
+     [
+      "I'd love to!",
+      "I'd love to, but I can't."
+     ],
+     [
+      "Sounds good.",
+      "That sounds good, but I have to study."
+     ],
+     [
+      "Sure, why not?",
+      "Maybe another time."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I'm afraid I have to leave early tonight.",
+     "es": "Me temo que hoy tengo que irme temprano."
+    },
+    {
+     "en": "We'd like to come, but we have to find a babysitter.",
+     "es": "Nos gustaría ir, pero tenemos que encontrar niñera."
+    }
+   ],
+   "watchOut": {
+    "en": "\"No, I don't want\" sounds incomplete and very direct. Say \"No, thank you\" or \"I'd rather not\".",
+    "es": "«No, I don't want» suena incompleto y muy directo. Di «No, thank you» o «I'd rather not»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "\"Would you like to see my 400 vacation photos?\" A polite no:",
+     "options": [
+      "Maybe another time!",
+      "No, I don't want.",
+      "No, they are boring."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A soft phrase and a reason.",
+      "es": "Una frase suave y una razón."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "I'm sorry, I ___ to finish this report tonight.",
+     "accept": [
+      "have",
+      "need"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "must"
+       ],
+       "feedback": {
+        "en": "Must has no to. Here: have to.",
+        "es": "Must no lleva to. Aquí: have to."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "have to + verb = obligation.",
+      "es": "have to + verbo = obligación."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "\"Do you want to come?\" — \"Yes, I'd love ___!\"",
+     "accept": [
+      "to"
+     ],
+     "explanation": {
+      "en": "I'd love to: keep the to.",
+      "es": "I'd love to: conserva el to."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "I'm afraid I can't make it.",
+      "I'm afraid for I can't make it.",
+      "I'm afraid to can't make it."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "I'm afraid + sentence.",
+      "es": "I'm afraid + oración."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I'd",
+      "love",
+      "to,",
+      "but",
+      "I",
+      "have",
+      "to",
+      "work",
+      "on",
+      "Sunday."
+     ],
+     "accept": [
+      "I'd love to, but I have to work on Sunday.",
+      "I'd love to, but on Sunday I have to work."
+     ],
+     "explanation": {
+      "en": "Wish, but, reason.",
+      "es": "Deseo, but, razón."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "interaction",
+   "title": "The karaoke night",
+   "dialogue": "d-w06-the-karaoke-night",
+   "difficulty": "guided",
+   "followUp": {
+    "en": "Now you invite Kim to something, and Kim says no politely.",
+    "es": "Ahora tú invitas a Kim a algo y ella dice que no con educación."
+   }
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Yes, please! No, thank you!",
+   "repeat": [
+    {
+     "text": "That sounds great! What time?",
+     "es": "¡Suena genial! ¿A qué hora?"
+    },
+    {
+     "text": "I'd love to, but I have to get up early.",
+     "es": "Me encantaría, pero tengo que madrugar."
+    },
+    {
+     "text": "Maybe another time?",
+     "es": "¿Quizás otro día?"
+    }
+   ],
+   "challenge": {
+    "prompt": "You receive four invitations: a soccer game, a poetry night, a free breakfast and help to move a piano. Say yes to two and no to two. Every \"no\" needs thanks, a reason and another idea.",
+    "promptEs": "Recibes cuatro invitaciones: un partido de fútbol, una noche de poesía, un desayuno gratis y ayudar a mover un piano. Di que sí a dos y que no a dos. Cada «no» lleva agradecimiento, razón y otra idea.",
+    "seconds": [
+     45,
+     80
+    ],
+    "think": "Hear the four invitations. For each one: is your face happy or worried? Start from there.",
+    "prepare": [
+     "I'd love to!",
+     "Sounds great",
+     "I'm afraid…",
+     "I have to…",
+     "How about…?"
+    ],
+    "model": "The soccer game? I'd love to! Who's playing? … A poetry night? Oh, thanks for thinking of me. I'm afraid I have to work on Wednesday evenings. But I'd like to read some of your poems. Can you send me one? … A free breakfast? Sounds great! What time, and what can I bring? … Your piano? Ah. I'd really like to help you, but I have a bad back, and I have to be careful. How about this: I'll make lunch for everybody instead!",
+    "followUps": [
+     "Invite me to something, and I'll say no. How do you feel?",
+     "What is the worst excuse you know?",
+     "Your friend cancels again. What do you say?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My \"no\" had thanks, a reason and another idea.",
+      "es": "Mi «no» llevaba agradecimiento, razón y otra idea."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My \"yes\" sounded happy.",
+      "es": "Mi «sí» sonó alegre."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Me encantaría.\" I'd love ___.",
+     "accept": [
+      "to"
+     ],
+     "vocab": "w06-id-love-to"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Me temo que no puedo.\" I'm ___ I can't.",
+     "accept": [
+      "afraid",
+      "sorry"
+     ],
+     "vocab": "w06-im-afraid"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Tengo que estudiar.\" I ___ study.",
+     "accept": [
+      "have to",
+      "need to",
+      "must"
+     ],
+     "explanation": {
+      "en": "Have to + verb shows an obligation.",
+      "es": "Have to + verbo expresa una obligación."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"¡Qué lástima!\"",
+     "options": [
+      "What a pity!",
+      "What pity!",
+      "How a pity!"
+     ],
+     "answer": 0,
+     "vocab": "w06-pity"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "Maybe we can do it another day.",
+     "accept": [
+      "Maybe we can do it another day."
+     ],
+     "vocab": "w06-another"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,588 @@
+{
+ "id": "w24-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Structured debates",
+ "level": "C1",
+ "week": 24,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can take part in a structured debate: open, rebut, answer a point of information and close.",
+   "es": "Puedo participar en un debate reglado: abrir, rebatir, responder a una interpelación y cerrar."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w24-motion",
+  "w24-rebut",
+  "w24-refute",
+  "w24-burden-of-proof",
+  "w24-have-the-floor",
+  "w24-abstain",
+  "w24-a-foregone-conclusion",
+  "w24-rest-ones-case",
+  "w24-devils-advocate"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Practise the side that you disagree with. If your opponent says \"I couldn't have put it better\", you're ready to argue your own.",
+  "es": "Practica el lado con el que no estás de acuerdo. Si tu rival dice «I couldn't have put it better», ya puedes defender el tuyo."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "This house would abolish homework",
+   "lines": [
+    {
+     "speaker": "Chair",
+     "text": "The motion before the house is that homework should be abolished in primary schools. Ms Adair, for the proposition, you have the floor.",
+     "es": "La moción es que los deberes se supriman en primaria. Señora Adair, por la proposición, tiene la palabra.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Adair",
+     "text": "Thank you, Madam Chair. We've made one central claim tonight and it hasn't been answered. For children under eleven, the measured benefit of homework is close to nothing. The measured cost is an evening. Every evening.",
+     "es": "Gracias, señora presidenta. Hemos hecho una afirmación central y no se ha respondido. En menores de once años, el beneficio medido de los deberes es casi nulo. El costo medido es una tarde. Todas las tardes.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Osborne",
+     "text": "On a point of information?",
+     "es": "¿Una interpelación?",
+     "lang": "en-AU"
+    },
+    {
+     "speaker": "Adair",
+     "text": "Go ahead.",
+     "es": "Adelante.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Osborne",
+     "text": "Does the honourable speaker accept that reading at home does make a difference?",
+     "es": "¿Acepta la oradora que leer en casa sí marca una diferencia?",
+     "lang": "en-AU"
+    },
+    {
+     "speaker": "Adair",
+     "text": "I do, gladly. Reading a book that you've chosen isn't homework. If the opposition would like to rename bedtime stories in order to win this debate, they're welcome to try.",
+     "es": "Lo acepto con gusto. Leer un libro elegido no son deberes. Si la oposición quiere rebautizar los cuentos de antes de dormir para ganar el debate, que lo intente.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Chair",
+     "text": "Mr Osborne, for the opposition. Two minutes.",
+     "es": "Señor Osborne, por la oposición. Dos minutos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Osborne",
+     "text": "The proposition tells us that the benefit's close to nothing. Close to nothing on average. An average can hide two children: one who has a desk, a quiet room and a parent with a degree, and one who hasn't. Abolish homework, and the first child will go on learning at home. The second one won't, and nobody will ever send her anything again.",
+     "es": "La proposición dice que el beneficio es casi nulo. Casi nulo en promedio. Una media puede esconder a dos niñas: una con escritorio, silencio y un padre con carrera, y otra que no los tiene. Supriman los deberes y la primera seguirá aprendiendo en casa. La segunda no, y nadie volverá a enviarle nada.",
+     "lang": "en-AU"
+    },
+    {
+     "speaker": "Adair",
+     "text": "On that point?",
+     "es": "¿Sobre ese punto?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Osborne",
+     "text": "Briefly.",
+     "es": "Brevemente.",
+     "lang": "en-AU"
+    },
+    {
+     "speaker": "Adair",
+     "text": "If the second child has no desk, how does sending her homework help?",
+     "es": "Si la segunda no tiene escritorio, ¿en qué le ayuda enviarle deberes?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Osborne",
+     "text": "It doesn't, by itself. That's an argument for homework clubs at school. It isn't an argument for silence.",
+     "es": "Por sí solo, en nada. Eso es un argumento a favor de clubes de deberes en la escuela. No es un argumento a favor del silencio.",
+     "lang": "en-AU"
+    }
+   ],
+   "intro": {
+    "en": "The last minutes of a university debate. The chair keeps time. Follow the argument on three levels: claim, attack, repair.",
+    "es": "Los últimos minutos de un debate universitario. La presidenta controla el tiempo. Sigue el argumento en tres niveles: tesis, ataque y reparación."
+   },
+   "shadow": [
+    1,
+    5,
+    11
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What is Adair's central claim?",
+     "options": [
+      "Small benefit, large cost, for young children",
+      "Homework is unfair to parents without a degree",
+      "Reading at home should be abolished too"
+     ],
+     "answer": 0,
+     "quote": [
+      "Thank you, Madam Chair. We've made one central claim tonight and it hasn't been answered. For children under eleven, the measured benefit of homework is close to nothing. The measured cost is an evening. Every evening."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does Osborne try to do with his question about reading?",
+     "options": [
+      "Make her admit that work at home can help",
+      "Show that he reads more than she does",
+      "Change the subject to school libraries"
+     ],
+     "answer": 0,
+     "quote": [
+      "Does the honourable speaker accept that reading at home does make a difference?"
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How does she defend herself?",
+     "options": [
+      "She rejects the label.",
+      "She denies the evidence.",
+      "She refuses to answer."
+     ],
+     "answer": 0,
+     "quote": [
+      "I do, gladly. Reading a book that you've chosen isn't homework. If the opposition would like to rename bedtime stories in order to win this debate, they're welcome to try."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What is Osborne's strongest point?",
+     "options": [
+      "Averages can hide differences.",
+      "All parents want homework.",
+      "The studies were done abroad."
+     ],
+     "answer": 0,
+     "quote": [
+      "The proposition tells us that the benefit's close to nothing. Close to nothing on average. An average can hide two children: one who has a desk, a quiet room and a parent with a degree, and one who hasn't. Abolish homework, and the first child will go on learning at home. The second one won't, and nobody will ever send her anything again."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "\"It isn't an argument for silence\" means that…",
+     "options": [
+      "stopping isn't the answer.",
+      "children should work quietly.",
+      "the audience should be quiet."
+     ],
+     "answer": 0,
+     "quote": [
+      "It doesn't, by itself. That's an argument for homework clubs at school. It isn't an argument for silence."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "Reading a book that you've chosen isn't homework.",
+     "accept": [
+      "Reading a book that you've chosen isn't homework."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "vocab",
+   "title": "Debate, properly",
+   "items": [
+    "w24-motion",
+    "w24-rebut",
+    "w24-refute",
+    "w24-burden-of-proof",
+    "w24-have-the-floor",
+    "w24-abstain",
+    "w24-a-foregone-conclusion",
+    "w24-rest-ones-case",
+    "w24-devils-advocate"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "She said it was false, but didn't show it. She ___ the claim.",
+     "options": [
+      "denied",
+      "refuted",
+      "abstained"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Refute = prove false; deny = say that it's not true.",
+      "es": "Refute = demostrar que es falso; deny = decir que no es cierto."
+     },
+     "vocab": "w24-refute"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "You made the claim, so the burden of ___ lies with you.",
+     "accept": [
+      "proof"
+     ],
+     "vocab": "w24-burden-of-proof"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"I don't believe this myself, but somebody should say it.\"",
+     "options": [
+      "I'll play devil's advocate.",
+      "I would like to rest my case.",
+      "I'm going to abstain tonight."
+     ],
+     "answer": 0,
+     "vocab": "w24-devils-advocate"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "Forty in favour, thirty against, and five members ___.",
+     "accept": [
+      "abstained"
+     ],
+     "vocab": "w24-abstain"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"Mr Lund has the floor\" means that he…",
+     "options": [
+      "may speak now.",
+      "must sit down.",
+      "owns the room."
+     ],
+     "answer": 0,
+     "vocab": "w24-have-the-floor"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Ellipsis and substitution: saying it once",
+   "explanation": {
+    "en": "Good debaters don't repeat; they replace. Do so / so do I / neither do they: She asked me to leave, and I did so; I accept it, and so should you. If so / if not: Is it unfair? If so, change it. I think so, I hope not, I doubt it (never \"I doubt so\"). One/ones, that of/those of: The cost is higher than that of last year. Leave out what's clear: She said she'd come, but she didn't. They asked me to stay, and I'd like to. (Keep the to.)",
+    "es": "Quien debate bien no repite: sustituye. Do so / so do I / neither do they: She asked me to leave, and I did so; I accept it, and so should you. If so / if not: Is it unfair? If so, change it. I think so, I hope not, I doubt it (nunca «I doubt so»). One/ones, that of/those of: The cost is higher than that of last year. Omite lo que está claro: She said she'd come, but she didn't. They asked me to stay, and I'd like to. (Conserva el to.)"
+   },
+   "table": {
+    "head": [
+     "Full",
+     "Economical"
+    ],
+    "rows": [
+     [
+      "If it is unfair, change it.",
+      "If so, change it."
+     ],
+     [
+      "I don't agree, and she doesn't agree.",
+      "I don't agree, and neither does she."
+     ],
+     [
+      "the results of this year and the results of 2020",
+      "this year's results and those of 2020"
+     ],
+     [
+      "I'd like to stay.",
+      "I'd like to."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Some of these claims are true; others aren't.",
+     "es": "Algunas de estas afirmaciones son ciertas; otras no."
+    },
+    {
+     "en": "Was the study flawed? If not, we should act on it.",
+     "es": "¿Era defectuoso el estudio? Si no, deberíamos actuar."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Espero que no\" = I hope not, not \"I don't hope so\". But: I don't think so.",
+    "es": "«Espero que no» = I hope not, no «I don't hope so». Pero: I don't think so."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "\"Will it rain?\" \"I hope ___.\" (You don't want rain.)",
+     "accept": [
+      "not"
+     ],
+     "explanation": {
+      "en": "I hope not = espero que no.",
+      "es": "I hope not = espero que no."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "This year's costs are lower than ___ of last year.",
+     "options": [
+      "those",
+      "that",
+      "ones"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Those of = the costs of.",
+      "es": "Those of = los costos de."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "The proposition hasn't answered, and ___ has the opposition. (= also not)",
+     "accept": [
+      "neither",
+      "nor"
+     ],
+     "explanation": {
+      "en": "Neither + auxiliary + subject.",
+      "es": "Neither + auxiliar + sujeto."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"Did they ask you to speak?\" \"Yes, and I'd ___.\"",
+     "options": [
+      "love to",
+      "love",
+      "love it to do"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Keep to when you leave out the verb.",
+      "es": "Conserva to al omitir el verbo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "pronunciation",
+   "title": "Contrast on your feet",
+   "focus": "Contrastive stress and the pause that lets it land",
+   "tip": {
+    "en": "In debate, stress shows what you're contrasting: \"The BENefit's close to nothing. The COST is an EVEning.\" In \"It isn't an argument for SIlence\", only the contrasted word rises and falls. Weaken everything repeated. Pause after the contrast, not before: silence is where the audience agrees.",
+    "es": "En un debate, el acento muestra el contraste: «The BENefit's close to nothing. The COST is an EVEning». En «It isn't an argument for SIlence» solo destaca la palabra contrastada. Debilita lo repetido. Haz la pausa después del contraste, no antes: en ese silencio el público asiente."
+   },
+   "repeat": [
+    {
+     "text": "The benefit's close to nothing. The cost is an evening.",
+     "es": "El beneficio es casi nulo. El costo es una tarde.",
+     "ipa": "ðə ˈbenɪfɪts ˈkləʊs tə ˈnʌθɪŋ"
+    },
+    {
+     "text": "Close to nothing on average.",
+     "es": "Casi nulo en promedio.",
+     "ipa": "ˈkləʊs tə ˈnʌθɪŋ ɒn ˈævrɪdʒ"
+    },
+    {
+     "text": "That's an argument for clubs. It isn't an argument for silence.",
+     "es": "Es un argumento para los clubes, no para el silencio.",
+     "ipa": "ˈðæts ən ˈɑːɡjumənt fə ˈklʌbz ɪt ˈɪznt ən ˈɑːɡjumənt fə ˈsaɪləns"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "dictation",
+     "audio": "It isn't an argument for silence.",
+     "accept": [
+      "It isn't an argument for silence."
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "You're answering \"Homework helps children.\" Which stress makes it a contrast of degree?",
+     "options": [
+      "It helps SOME children.",
+      "It helps some CHILdren.",
+      "IT helps some children."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Some v. all: stress the word that changes.",
+      "es": "Some frente a all: acentúa la palabra que cambia."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Both chairs",
+   "repeat": [
+    {
+     "text": "On a point of information?",
+     "es": "¿Una interpelación?"
+    },
+    {
+     "text": "I do, gladly. But that isn't what we're debating.",
+     "es": "Sí, con gusto. Pero no es eso lo que debatimos."
+    },
+    {
+     "text": "If so, the burden of proof lies with you.",
+     "es": "Si es así, la carga de la prueba es suya."
+    }
+   ],
+   "challenge": {
+    "prompt": "Motion: \"This house would ban phones in schools\", or one that you prefer. Give a one-minute opening for the side you disagree with, answer a point of information in one or two sentences, and then deliver a thirty-second closing for your own side that uses the strongest point of the other.",
+    "promptEs": "Moción: «This house would ban phones in schools», u otra que prefieras. Haz una apertura de un minuto por el lado con el que no estás de acuerdo, responde a una interpelación en una o dos frases y cierra treinta segundos por tu propio lado usando el mejor punto del otro.",
+    "seconds": [
+     120,
+     170
+    ],
+    "prepare": [
+     "the other side: one claim, one reason, one example",
+     "point of information",
+     "my side: concede the best point, then close"
+    ],
+    "model": "Thank you, Madam Chair. The motion is that phones should be banned in schools, and I'm proud to propose it. Our claim is simple. Attention's the only thing a school has to work with, and we've allowed it to be sold. A teacher has forty minutes. A telephone in a pocket has several hundred engineers. That isn't a fair fight, and we wouldn't accept it anywhere else. We don't let children bring a television into the exam room, however well they promise to behave. Yes, a point of information? \"What about a child with diabetes who uses the phone to check her sugar levels?\" She keeps it, of course. A ban that has no exceptions isn't strict. It's just badly written. Thank you. And now from my own chair, because I'd actually vote against. The proposition's right about attention, and I'll take that point home with me. But look where they've put the phone: at the school gate, at half past three, back in the hand of a child who has never once been taught how to put it down. If attention is what's being stolen, then teaching people to guard it is the school's job. You can ban the thief for six hours. I'd rather teach them to lock the door.",
+    "followUps": [
+     "Which side did you defend better, and why?",
+     "What question were you hoping that nobody would ask?",
+     "Has a debate ever truly changed your mind?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I defended a view that isn't mine, without caricature.",
+      "es": "Defendí una opinión que no es la mía, sin caricatura."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My closing used the other side's best point.",
+      "es": "Mi cierre usó el mejor punto del otro lado."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "\"Espero que no.\"",
+     "options": [
+      "I hope not.",
+      "I don't hope so.",
+      "I hope no."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Short negative: I hope not.",
+      "es": "Respuesta negativa breve: I hope not."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "I don't agree, and ___ does she.",
+     "accept": [
+      "neither",
+      "nor"
+     ],
+     "explanation": {
+      "en": "Neither / nor + auxiliary + subject.",
+      "es": "Neither / nor + auxiliar + sujeto."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Refute\" is stronger than \"deny\" because you must…",
+     "options": [
+      "prove it.",
+      "shout it.",
+      "write it."
+     ],
+     "answer": 0,
+     "vocab": "w24-refute"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "The burden of proof lies ___ you.",
+     "accept": [
+      "with",
+      "on"
+     ],
+     "vocab": "w24-burden-of-proof"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Is",
+      "it",
+      "unfair?",
+      "If",
+      "so",
+      "we",
+      "should",
+      "change",
+      "it."
+     ],
+     "accept": [
+      "Is it unfair? If so we should change it.",
+      "Is it unfair? If so, we should change it."
+     ]
+    }
+   ]
+  }
+ ]
+}

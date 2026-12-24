@@ -1,0 +1,583 @@
+{
+ "id": "w09-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Follow-up questions",
+ "level": "B1",
+ "week": 9,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can show interest with short reactions and follow-up questions.",
+   "es": "Puedo mostrar interés con reacciones cortas y preguntas de seguimiento."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w09-that-must-have-been",
+  "w09-how-come",
+  "w09-no-wonder",
+  "w09-gutted",
+  "w09-chuffed",
+  "w09-fair-enough",
+  "w09-go-on"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Listening is visible. A short \"Did you?\" at the right moment does more than a perfect long sentence.",
+  "es": "Escuchar se nota. Un «Did you?» breve en el momento justo hace más que una frase larga perfecta."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Reacting like a good listener",
+   "items": [
+    "w09-that-must-have-been",
+    "w09-how-come",
+    "w09-no-wonder",
+    "w09-gutted",
+    "w09-chuffed",
+    "w09-fair-enough",
+    "w09-go-on"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"I failed my driving test for the third time.\" Best reaction:",
+     "options": [
+      "Oh no, you must be gutted!",
+      "Oh, you must be chuffed!",
+      "Fair enough, no wonder!"
+     ],
+     "answer": 0,
+     "vocab": "w09-gutted"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "\"I walked twenty miles yesterday.\" — \"No ___ your feet hurt!\"",
+     "accept": [
+      "wonder"
+     ],
+     "vocab": "w09-no-wonder"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"I don't drink coffee any more.\" You want to know why, in a friendly way.",
+     "options": [
+      "Oh? How come?",
+      "Why not you drink?",
+      "How come don't you drink?"
+     ],
+     "answer": 0,
+     "vocab": "w09-how-come"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "\"I'd rather not talk about it.\" — \"___ enough. Shall we order?\"",
+     "accept": [
+      "Fair"
+     ],
+     "vocab": "w09-fair-enough"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"…and then the lift doors opened, and there was my old boss!\" — \"___!\"",
+     "options": [
+      "Go on",
+      "Fair enough",
+      "No wonder"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Go on asks for the rest of the story.",
+      "es": "«Go on» pide el resto de la historia."
+     },
+     "vocab": "w09-go-on"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "Echo questions and follow-ups",
+   "explanation": {
+    "en": "To react, repeat the auxiliary and the pronoun as a question: \"I've got a new job.\" — \"Have you?\" \"I went to Fiji.\" — \"Did you?\" With no auxiliary in the sentence, use do, does or did. Then ask an open question with a preposition at the end when the verb needs one: Who did you go with? What are you worried about?",
+    "es": "Para reaccionar, repite el auxiliar y el pronombre como pregunta: «I've got a new job.» — «Have you?» «I went to Fiji.» — «Did you?». Si no hay auxiliar en la frase, usa do, does o did. Después haz una pregunta abierta, con la preposición al final si el verbo la pide: Who did you go with? What are you worried about?"
+   },
+   "table": {
+    "head": [
+     "They say",
+     "You echo",
+     "You follow up"
+    ],
+    "rows": [
+     [
+      "I'm moving house.",
+      "Are you?",
+      "Where are you moving to?"
+     ],
+     [
+      "She hates flying.",
+      "Does she?",
+      "What is she afraid of?"
+     ],
+     [
+      "We've been arguing.",
+      "Have you?",
+      "What about?"
+     ],
+     [
+      "I can't come.",
+      "Can't you?",
+      "How come?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "\"He used to be a dancer.\" — \"Did he? What kind?\"",
+     "es": "«Fue bailarín.» — «¿Ah, sí? ¿De qué tipo?»"
+    },
+    {
+     "en": "What are you listening to?",
+     "es": "¿Qué estás escuchando?"
+    }
+   ],
+   "watchOut": {
+    "en": "Keep the preposition at the end: \"Who did you go with?\" \"With whom did you go?\" is correct but sounds formal in conversation.",
+    "es": "Deja la preposición al final: «Who did you go with?». «With whom did you go?» es correcto, pero suena formal al conversar."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "\"I've never seen the sea.\" — \"___ you? Really?\"",
+     "accept": [
+      "Haven't"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "Have",
+        "Did"
+       ],
+       "feedback": {
+        "en": "The sentence is negative in meaning (never), so a surprised echo is \"Haven't you?\"",
+        "es": "La frase es negativa (never), así que el eco de sorpresa es «Haven't you?»."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Never makes the sentence negative: Haven't you?",
+      "es": "«Never» hace negativa la frase: Haven't you?"
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "\"My brother speaks six languages.\" — \"___ he? Which ones?\"",
+     "accept": [
+      "Does"
+     ],
+     "explanation": {
+      "en": "Speaks has no auxiliary, so the echo uses does.",
+      "es": "Speaks no tiene auxiliar; el eco usa does."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"We went to a concert last night.\" Choose the best follow-up.",
+     "options": [
+      "Did you? Who did you see?",
+      "Went you? Who you saw?",
+      "Were you? Who did you saw?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Went → did; then did + base verb.",
+      "es": "Went → did; luego did + verbo base."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "You look worried. What are you thinking ___?",
+     "accept": [
+      "about",
+      "of"
+     ],
+     "explanation": {
+      "en": "Think about / think of keeps its preposition.",
+      "es": "Think about / think of conserva la preposición."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Who",
+      "did",
+      "you",
+      "go",
+      "on",
+      "holiday",
+      "with?"
+     ],
+     "accept": [
+      "Who did you go on holiday with?"
+     ],
+     "explanation": {
+      "en": "The preposition with stays at the end.",
+      "es": "La preposición with se queda al final."
+     }
+    },
+    {
+     "id": "g6",
+     "type": "mcq",
+     "prompt": "\"I'm not coming to the wedding.\" — \"___? Why not?\"",
+     "options": [
+      "Aren't you",
+      "Don't you",
+      "Isn't it"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Echo the same auxiliary: I'm not → Aren't you?",
+      "es": "Repite el mismo auxiliar: I'm not → Aren't you?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "pronunciation",
+   "title": "The music of interest",
+   "focus": "rising echo questions: DID you? ↗ HAVE you? ↗",
+   "tip": {
+    "en": "The auxiliary is strong and the voice goes up. With a flat voice, \"Did you\" sounds bored or even sarcastic.",
+    "es": "El auxiliar es fuerte y la voz sube. Con voz plana, «Did you» suena a aburrimiento o incluso a sarcasmo."
+   },
+   "repeat": [
+    {
+     "text": "Did you? How was it?",
+     "es": "¿Ah, sí? ¿Qué tal?",
+     "ipa": "/ˈdɪdʒu/"
+    },
+    {
+     "text": "Have you? Since when?",
+     "es": "¿Ah, sí? ¿Desde cuándo?",
+     "ipa": "/ˈhæv ju/"
+    },
+    {
+     "text": "Oh no! That must've been awful.",
+     "es": "¡Ay, no! Debió de ser horrible.",
+     "ipa": "/ˈmʌstəv/"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "mcq",
+     "prompt": "You hear \"must've been\". Which full form is it?",
+     "options": [
+      "must have been",
+      "must of been",
+      "must be in"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "'ve is always have.",
+      "es": "'ve siempre es have."
+     }
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "\"Did you.\" is flat and low, with no rise. How does the listener probably sound?",
+     "options": [
+      "Bored",
+      "Surprised",
+      "Excited"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A strong rise shows interest; a flat, low voice can close the conversation.",
+      "es": "La subida muestra interés; una voz plana y baja puede cerrar la conversación."
+     }
+    },
+    {
+     "id": "p3",
+     "type": "dictation",
+     "audio": "Have you? Since when?",
+     "accept": [
+      "Have you? Since when?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "listening",
+   "title": "Tell me more",
+   "lines": [
+    {
+     "speaker": "Rosa",
+     "text": "So I got stuck in a lift last night.",
+     "es": "Pues anoche me quedé encerrada en un ascensor.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Ian",
+     "text": "Did you? How long for?",
+     "es": "¿Ah, sí? ¿Cuánto tiempo?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rosa",
+     "text": "Three hours. With a man and his parrot.",
+     "es": "Tres horas. Con un hombre y su loro.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Ian",
+     "text": "You're joking. That must've been… noisy.",
+     "es": "Me tomas el pelo. Debió de ser… ruidoso.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rosa",
+     "text": "No, the parrot was fine. The man sang the whole time!",
+     "es": "No, el loro bien. ¡El hombre cantó todo el tiempo!",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Ian",
+     "text": "Oh, go on. What did he sing?",
+     "es": "Venga, sigue. ¿Qué cantaba?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rosa",
+     "text": "Opera. And he was good! It turns out he's performing at the City Hall on Friday. He gave me two tickets.",
+     "es": "Ópera. ¡Y cantaba bien! Resulta que actúa el viernes en el City Hall. Me dio dos entradas.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Ian",
+     "text": "Two? Well… who are you going with?",
+     "es": "¿Dos? Vaya… ¿y con quién vas?",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Rosa tells Ian about her evening. Ian is a good listener. Count his reactions.",
+    "es": "Rosa le cuenta su noche a Ian. Ian sabe escuchar. Cuenta sus reacciones."
+   },
+   "shadow": [
+    1,
+    3,
+    5
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Who made the most noise in the lift?",
+     "options": [
+      "The man",
+      "The parrot",
+      "Rosa"
+     ],
+     "answer": 0,
+     "quote": [
+      "Three hours. With a man and his parrot.",
+      "No, the parrot was fine. The man sang the whole time!"
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does Ian want when he asks his last question?",
+     "options": [
+      "He hopes she will invite him.",
+      "He wants to buy a ticket.",
+      "He is checking whether she is telling the truth."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "There are two tickets; \"Well… who are you going with?\" is a hint.",
+      "es": "Hay dos entradas; «Well… who are you going with?» es una indirecta."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "\"It turns out he's performing on Friday\" means…",
+     "options": [
+      "she found this out later.",
+      "he changed the date.",
+      "she knew this before."
+     ],
+     "answer": 0,
+     "quote": [
+      "Opera. And he was good! It turns out he's performing at the City Hall on Friday. He gave me two tickets."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "That must've been noisy.",
+     "accept": [
+      "That must've been noisy.",
+      "That must have been noisy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "The good listener",
+   "repeat": [
+    {
+     "text": "Did you? What was it like?",
+     "es": "¿Ah, sí? ¿Cómo fue?"
+    },
+    {
+     "text": "No wonder you're exhausted!",
+     "es": "¡Con razón estás agotado!"
+    },
+    {
+     "text": "Go on, then what happened?",
+     "es": "Sigue, ¿y qué pasó luego?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Play both people. A friend tells you, in four sentences, about a terrible or wonderful journey. After each sentence, react (echo, feeling or \"no wonder\") and ask one follow-up question.",
+    "promptEs": "Haz de las dos personas. Un amigo te cuenta en cuatro frases un viaje horrible o maravilloso. Tras cada frase, reacciona (eco, emoción o «no wonder») y haz una pregunta de seguimiento.",
+    "seconds": [
+     60,
+     95
+    ],
+    "think": "Imagine a friend's face as they speak. What feeling do you see? Name it before you ask anything.",
+    "prepare": [
+     "four sentences of the story",
+     "four reactions",
+     "four questions"
+    ],
+    "model": "\"I drove to the wedding on Saturday.\" Did you? How far was it? \"Two hundred miles, and the car broke down.\" Oh no! That must've been stressful. What did you do? \"I got a lift from a farmer, in his tractor.\" You're joking! So how fast does a tractor go? \"Fifteen miles an hour. I missed the ceremony.\" Oh, you must have been gutted. Did you at least get some cake?",
+    "followUps": [
+     "\"I've just been offered a job in Tokyo.\" React and ask.",
+     "\"I haven't spoken to my sister for two years.\" React with care.",
+     "\"I ran a marathon on Sunday, and I came last.\""
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My reactions matched the feeling of the story.",
+      "es": "Mis reacciones encajaban con la emoción de la historia."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My follow-up questions used the speaker's own words.",
+      "es": "Mis preguntas retomaban las palabras del otro."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"¿Con quién fuiste?\" Who did you ___?",
+     "accept": [
+      "go with"
+     ],
+     "vocab": "w09-go-on"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Con razón tienes hambre.\" No ___ you're hungry.",
+     "accept": [
+      "wonder"
+     ],
+     "vocab": "w09-no-wonder"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"I can play the harp.\" — \"___? Since when?\"",
+     "options": [
+      "Can you",
+      "Do you",
+      "Are you"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "I can → Can you?",
+      "es": "I can → Can you?"
+     }
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "British, informal: very pleased = ___",
+     "accept": [
+      "chuffed"
+     ],
+     "vocab": "w09-chuffed"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "How come you're late?",
+     "accept": [
+      "How come you're late?",
+      "How come you are late"
+     ],
+     "vocab": "w09-how-come"
+    }
+   ]
+  }
+ ]
+}

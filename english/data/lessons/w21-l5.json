@@ -1,0 +1,541 @@
+{
+ "id": "w21-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Argumentative fluency",
+ "level": "C1",
+ "week": 21,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can develop, defend and adapt an argument in real time while someone pushes back.",
+   "es": "Puedo desarrollar, defender y adaptar un argumento en tiempo real mientras alguien me presiona."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w21-granted",
+  "w21-by-the-same-token",
+  "w21-a-red-herring",
+  "w21-hold-water",
+  "w21-a-slippery-slope",
+  "w21-the-burden-of-proof",
+  "w21-tenuous"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "When a question surprises you, name its type first: \"That's a question about cost\", \"That's a question about fairness\". It gives you two seconds and a direction.",
+  "es": "Si una pregunta te sorprende, nombra primero su tipo: «That's a question about cost», «That's a question about fairness». Ganas dos segundos y una dirección."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Moves in a live argument",
+   "items": [
+    "w21-granted",
+    "w21-by-the-same-token",
+    "w21-a-red-herring",
+    "w21-hold-water",
+    "w21-a-slippery-slope",
+    "w21-the-burden-of-proof",
+    "w21-tenuous"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "You are discussing whether a drug is safe, and someone mentions the director's holidays. That's…",
+     "options": [
+      "a red herring",
+      "the burden of proof",
+      "a slippery slope"
+     ],
+     "answer": 0,
+     "vocab": "w21-a-red-herring"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "If you claim that it's safe, the ___ of proof is on you.",
+     "accept": [
+      "burden"
+     ],
+     "vocab": "w21-the-burden-of-proof"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"If we let staff leave at five on Friday, soon nobody will work at all!\" This is a…",
+     "options": [
+      "slippery slope argument.",
+      "well-supported argument.",
+      "balanced counterargument."
+     ],
+     "answer": 0,
+     "vocab": "w21-a-slippery-slope"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "\"Your story doesn't ___. The shop was closed that day.\"",
+     "options": [
+      "hold water",
+      "shed light",
+      "pose a threat"
+     ],
+     "answer": 0,
+     "vocab": "w21-hold-water"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"We trust doctors to admit doubt. ___, we should let politicians change their minds.\"",
+     "options": [
+      "By the same token",
+      "Granted",
+      "As a red herring"
+     ],
+     "answer": 0,
+     "vocab": "w21-by-the-same-token"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Should algorithms mark essays?",
+   "lines": [
+    {
+     "speaker": "Lindqvist",
+     "text": "My position is simple. A machine that marks consistently is fairer than a tired human at midnight.",
+     "es": "Mi postura es sencilla. Una máquina que corrige de forma constante es más justa que un humano cansado a medianoche.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Marcus",
+     "text": "Granted, I've marked essays at midnight, and I wouldn't defend all of those marks. But consistent isn't the same as fair. A clock that's always ten minutes slow is perfectly consistent.",
+     "es": "De acuerdo, he corregido a medianoche y no defendería todas esas notas. Pero constante no es lo mismo que justo. Un reloj que siempre atrasa diez minutos es perfectamente constante.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lindqvist",
+     "text": "A nice image, but a slow clock can be corrected. Can you correct a teacher who prefers neat handwriting?",
+     "es": "Bonita imagen, pero un reloj atrasado se puede corregir. ¿Puede corregir a un profesor que prefiere la letra bonita?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Marcus",
+     "text": "Often, yes, because the pupil can knock on the door and ask why. Who does she ask when it's the machine?",
+     "es": "A menudo sí, porque la alumna puede llamar a la puerta y preguntar por qué. ¿A quién pregunta si es la máquina?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lindqvist",
+     "text": "That's an argument for explanations, not against machines.",
+     "es": "Eso es un argumento a favor de las explicaciones, no en contra de las máquinas.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Marcus",
+     "text": "Fair. Then let me ask it differently. What is the essay for? If it's for a number, use your machine. If it's so that somebody, just once a week, takes a sixteen-year-old's ideas seriously, then I don't think speed is the point.",
+     "es": "Justo. Entonces lo planteo de otro modo. ¿Para qué es el ensayo? Si es para un número, use su máquina. Si es para que alguien, una vez por semana, se tome en serio las ideas de una persona de dieciséis años, no creo que la rapidez sea lo importante.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Lindqvist",
+     "text": "That's rather moving, and I'm not sure it scales.",
+     "es": "Eso es bastante conmovedor, y no estoy segura de que se pueda hacer a gran escala.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Marcus",
+     "text": "No. I'm not sure it should.",
+     "es": "No. No estoy seguro de que deba.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "A radio debate between Professor Lindqvist and a head teacher, Marcus Bell. Listen for concession, counterexample and the moment when one of them changes the question.",
+    "es": "Un debate de radio entre la profesora Lindqvist y un director de instituto, Marcus Bell. Busca la concesión, el contraejemplo y el momento en que uno cambia la pregunta."
+   },
+   "shadow": [
+    1,
+    4,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What does Marcus's clock show?",
+     "options": [
+      "Consistent can still be wrong.",
+      "Machines are slower than teachers.",
+      "Old technology is unreliable."
+     ],
+     "answer": 0,
+     "quote": [
+      "Granted, I've marked essays at midnight, and I wouldn't defend all of those marks. But consistent isn't the same as fair. A clock that's always ten minutes slow is perfectly consistent."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How does Lindqvist answer the point about knocking on the door?",
+     "options": [
+      "Machines should explain more.",
+      "Pupils never really ask why.",
+      "Teachers are fairer after all."
+     ],
+     "answer": 0,
+     "quote": [
+      "That's an argument for explanations, not against machines."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How does Marcus change the debate?",
+     "options": [
+      "He asks what essays are for.",
+      "He attacks her motives.",
+      "He proposes a cheaper machine."
+     ],
+     "answer": 0,
+     "quote": [
+      "Fair. Then let me ask it differently. What is the essay for? If it's for a number, use your machine. If it's so that somebody, just once a week, takes a sixteen-year-old's ideas seriously, then I don't think speed is the point."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What is the tone of \"That's rather moving, and I'm not sure it scales\"?",
+     "options": [
+      "Respectful but unconvinced",
+      "Bored and rather impatient",
+      "Fully persuaded by his words"
+     ],
+     "answer": 0,
+     "quote": [
+      "That's rather moving, and I'm not sure it scales."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "What does Marcus mean by \"I'm not sure it should\"?",
+     "options": [
+      "Bigger isn't always better.",
+      "He doubts his own argument.",
+      "Essays should disappear."
+     ],
+     "answer": 0,
+     "quote": [
+      "No. I'm not sure it should."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "A clock that's always ten minutes slow is perfectly consistent.",
+     "accept": [
+      "A clock that's always ten minutes slow is perfectly consistent."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Emphasis and inversion in argument",
+   "explanation": {
+    "en": "In careful speech and writing, a negative or limiting expression at the front causes inversion, as in a question: Not only did it fail, but it cost a fortune. Rarely have I heard a weaker excuse. Only when we asked did they admit it. Under no circumstances should you sign. Use it for one key sentence, not for every sentence.",
+    "es": "Al hablar o escribir con cuidado, una expresión negativa o restrictiva al principio provoca inversión, como en una pregunta: Not only did it fail, but it cost a fortune. Rarely have I heard a weaker excuse. Only when we asked did they admit it. Under no circumstances should you sign. Úsala en una frase clave, no en todas."
+   },
+   "table": {
+    "head": [
+     "Normal",
+     "Emphatic"
+    ],
+    "rows": [
+     [
+      "It not only failed, it cost a fortune.",
+      "Not only did it fail, but it cost a fortune."
+     ],
+     [
+      "I have rarely seen such care.",
+      "Rarely have I seen such care."
+     ],
+     [
+      "They admitted it only later.",
+      "Only later did they admit it."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "At no point did anyone ask the patients.",
+     "es": "En ningún momento preguntó nadie a los pacientes."
+    },
+    {
+     "en": "Only by comparing both groups can we know.",
+     "es": "Solo comparando ambos grupos podemos saberlo."
+    }
+   ],
+   "watchOut": {
+    "en": "The inversion is in the main clause: \"Only when she left did I understand\", not \"Only when did she leave I understood\".",
+    "es": "La inversión va en la oración principal: «Only when she left did I understand», no «Only when did she leave I understood»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "Not only ___ they lose the data, but they also hid it.",
+     "accept": [
+      "did"
+     ],
+     "explanation": {
+      "en": "Past simple needs did: not only did they lose…",
+      "es": "El pasado simple necesita did: not only did they lose…"
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "Rarely ___ (I / see) such a clear explanation. (present perfect)",
+     "accept": [
+      "have I seen"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "I have seen"
+       ],
+       "feedback": {
+        "en": "Rarely at the front: have I seen.",
+        "es": "Rarely al principio: have I seen."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Auxiliary before the subject.",
+      "es": "Auxiliar antes del sujeto."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "Only when the lights failed did we notice the smell.",
+      "Only when did the lights fail we noticed the smell.",
+      "Only when the lights failed we did notice the smell."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Inversion in the main clause only.",
+      "es": "Inversión solo en la oración principal."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Under",
+      "no",
+      "circumstances",
+      "should",
+      "you",
+      "share",
+      "this",
+      "password."
+     ],
+     "accept": [
+      "Under no circumstances should you share this password."
+     ],
+     "explanation": {
+      "en": "Negative phrase + modal + subject.",
+      "es": "Expresión negativa + modal + sujeto."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "Where does inversion fit best?",
+     "options": [
+      "In one line of a formal speech",
+      "In a text message to a friend",
+      "In every sentence of a report"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It is emphatic and formal, so use it rarely.",
+      "es": "Es enfática y formal: úsala poco."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "interaction",
+   "title": "The ethics panel",
+   "dialogue": "d-w21-the-ethics-panel",
+   "difficulty": "challenge",
+   "followUp": {
+    "en": "Take Dr Achterberg's place and ask yourself the hardest question about your own work.",
+    "es": "Ocupa el lugar de la Dra. Achterberg y hazte la pregunta más difícil sobre tu propio trabajo."
+   }
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Under pressure",
+   "repeat": [
+    {
+     "text": "Granted, but that's an argument for doing it carefully.",
+     "es": "De acuerdo, pero eso es un argumento para hacerlo con cuidado."
+    },
+    {
+     "text": "Not only is it slower, but it's also less reliable.",
+     "es": "No solo es más lento, sino también menos fiable."
+    },
+    {
+     "text": "Let me put the question differently.",
+     "es": "Permítame plantear la pregunta de otra manera."
+    }
+   ],
+   "challenge": {
+    "prompt": "Defend this for two and a half minutes: \"Universities should admit students partly by lottery.\" Every thirty seconds, stop and voice a strong objection to yourself; then concede, answer or change the question.",
+    "promptEs": "Defiende durante dos minutos y medio: «Las universidades deberían admitir a parte de los estudiantes por sorteo». Cada treinta segundos, detente y plantéate una objeción fuerte; luego concede, responde o cambia la pregunta.",
+    "seconds": [
+     140,
+     190
+    ],
+    "think": "Before you start, spend a minute as your own opponent. Speak in English inside your head, and don't be kind.",
+    "prepare": [
+     "core claim",
+     "objection 1",
+     "objection 2",
+     "the question behind the question"
+    ],
+    "model": "Suppose that a university has two hundred places and a thousand applicants who could all do the course. My claim is that, among those thousand, a lottery is more honest than pretending we can rank them. — But that's giving up on merit! — Granted, it would be, if we drew names from the whole country. But we'd only draw among people who have already met the standard. Above that line, the difference between number 199 and number 201 is, frankly, noise. — Try telling that to number 201. — I'd rather tell her \"you were unlucky\" than \"you weren't good enough\", because the first is true. By the same token, number 199 might be a little humbler. — So why not improve the exam instead? — Because an exam can only tell you so much about what someone will become. We've been improving exams for a century, and what we've mostly improved is the industry that prepares people for them. Let me put the question differently. We already have a lottery: it's called where you were born. All I'm suggesting is one where everyone gets a ticket. — And if it fails? — Then we'll see it. Try it with a tenth of the places for five years, follow both groups, and publish the results whatever they say. I'm not asking you to believe me. The burden of proof is mine.",
+    "followUps": [
+     "Which of your answers wouldn't hold water in front of an expert?",
+     "Someone calls your idea a slippery slope. Reply.",
+     "Change your conclusion after hearing one new fact. How do you say it?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I treated each objection as serious before answering it.",
+      "es": "Traté cada objeción como seria antes de responder."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My position became more precise under pressure.",
+      "es": "Mi posición se volvió más precisa bajo presión."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"No solo falló, sino que…\" Not only ___ it fail, but…",
+     "accept": [
+      "did"
+     ],
+     "explanation": {
+      "en": "Not only + did + subject.",
+      "es": "Not only + did + sujeto."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "An argument that works \"holds ___\".",
+     "accept": [
+      "water"
+     ],
+     "vocab": "w21-hold-water"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Granted\" is used to…",
+     "options": [
+      "concede a point.",
+      "refuse a request.",
+      "introduce a definition."
+     ],
+     "answer": 0,
+     "vocab": "w21-granted"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Rarely",
+      "have",
+      "I",
+      "heard",
+      "such",
+      "a",
+      "good",
+      "answer."
+     ],
+     "accept": [
+      "Rarely have I heard such a good answer."
+     ]
+    },
+    {
+     "id": "q5",
+     "type": "mcq",
+     "prompt": "A weak connection between two facts is…",
+     "options": [
+      "tenuous",
+      "granted",
+      "compelling"
+     ],
+     "answer": 0,
+     "vocab": "w21-tenuous"
+    }
+   ]
+  }
+ ]
+}

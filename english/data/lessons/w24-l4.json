@@ -1,0 +1,559 @@
+{
+ "id": "w24-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Arguments and counterarguments",
+ "level": "C1",
+ "week": 24,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can build a written argument in which the strongest counterargument makes my case better.",
+   "es": "Puedo construir un argumento escrito en el que la objeción más fuerte mejora mi tesis."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w24-counterexample",
+  "w24-concession",
+  "w24-mitigate",
+  "w24-unintended-consequence",
+  "w24-exempt",
+  "w24-trade-off",
+  "w24-undermine",
+  "w24-tenable",
+  "w24-hinge-on"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Look for the person who'd be hurt by your proposal, and write your next paragraph to them.",
+  "es": "Busca a la persona a la que perjudicaría tu propuesta y escríbele el siguiente párrafo."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "reading",
+   "title": "The case against my own idea",
+   "text": "For six years I argued that our city should charge cars for entering the centre. I gave talks. I had a slide with a lung on it. Then a man called Terrence, who cleans offices, stood up at the back of a library and asked me what time the first bus was.\n\nIt was 5:50. His shift began at five.\n\nI'd dealt with what I called \"the fairness objection\" many times. My usual answer was that poorer people drive less, so that a charge falls mostly on those who can afford it. This is true. I've checked it again since. It's also an average, and Terrence isn't an average. Having no bus, no colleague who lived near him and no way of changing his hours, he'd have paid the equivalent of a day's work every week for the privilege of emptying the bins of people who arrived at nine by train.\n\nThere are two bad ways of dealing with a counterexample. One is to dismiss it as an anecdote; the other is to give up the idea. I tried both, in that order. What I ought to have done at once was to ask what the objection was really an objection to. It wasn't an objection to clean air, or even to charging. It was an objection to charging at five in the morning, when the roads are empty and there's no alternative.\n\nRedesigned with this in mind, the proposal changed. The charge starts at seven. The first year's income goes to early buses. People who work nights are exempt until those buses exist. I'm told by an economist friend that this makes the scheme eleven per cent less efficient, and I've decided that I can live with that.\n\nIt's a better proposal than the one with the lung. It's also easier to defend, since the best argument against it is already inside it. I owe that to Terrence, who, when I rang to tell him, said that he was glad, and that he'd still be voting against.",
+   "glossary": {
+    "charge": "cobrar, tarifa",
+    "shift": "turno",
+    "afford": "poder pagar",
+    "bin": "cubo de basura",
+    "exempt": "exento",
+    "scheme": "plan"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What did Terrence's question reveal?",
+     "options": [
+      "Some workers had no alternative to the car.",
+      "The writer hadn't been to the library before.",
+      "Buses in the city were too expensive."
+     ],
+     "answer": 0,
+     "quote": [
+      "It was 5:50. His shift began at five.",
+      "I'd dealt with what I called \"the fairness objection\" many times. My usual answer was that poorer people drive less, so that a charge falls mostly on those who can afford it. This is true. I've checked it again since. It's also an average, and Terrence isn't an average. Having no bus, no colleague who lived near him and no way of changing his hours, he'd have paid the equivalent of a day's work every week for the privilege of emptying the bins of people who arrived at nine by train."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What was wrong with the writer's usual answer?",
+     "options": [
+      "It was true in general but ignored particular people.",
+      "It was based on false information about drivers.",
+      "It had been copied from another city."
+     ],
+     "answer": 0,
+     "quote": [
+      "I'd dealt with what I called \"the fairness objection\" many times. My usual answer was that poorer people drive less, so that a charge falls mostly on those who can afford it. This is true. I've checked it again since. It's also an average, and Terrence isn't an average. Having no bus, no colleague who lived near him and no way of changing his hours, he'd have paid the equivalent of a day's work every week for the privilege of emptying the bins of people who arrived at nine by train."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What should be done with a counterexample, according to the text?",
+     "options": [
+      "Ask exactly which part of the idea it damages.",
+      "Treat it as an exception with no importance.",
+      "Abandon the idea as quickly as possible."
+     ],
+     "answer": 0,
+     "quote": [
+      "There are two bad ways of dealing with a counterexample. One is to dismiss it as an anecdote; the other is to give up the idea. I tried both, in that order. What I ought to have done at once was to ask what the objection was really an objection to. It wasn't an objection to clean air, or even to charging. It was an objection to charging at five in the morning, when the roads are empty and there's no alternative."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What does the writer accept as the price of the new version?",
+     "options": [
+      "It's somewhat less efficient.",
+      "It can't start for six years.",
+      "It no longer reduces pollution."
+     ],
+     "answer": 0,
+     "quote": [
+      "Redesigned with this in mind, the proposal changed. The charge starts at seven. The first year's income goes to early buses. People who work nights are exempt until those buses exist. I'm told by an economist friend that this makes the scheme eleven per cent less efficient, and I've decided that I can live with that."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "What does the last line show?",
+     "options": [
+      "A good case may not persuade.",
+      "Terrence misunderstood the plan.",
+      "The writer is ready to give up."
+     ],
+     "answer": 0,
+     "quote": [
+      "It's a better proposal than the one with the lung. It's also easier to defend, since the best argument against it is already inside it. I owe that to Terrence, who, when I rang to tell him, said that he was glad, and that he'd still be voting against."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "Participle clauses: reasons and conditions in half a sentence",
+   "explanation": {
+    "en": "Participle clauses pack background into a sentence. Reason: Having no car, he walked (= because he had no car). Earlier action: Having checked the data, I changed my mind. Passive: Redesigned with this in mind, the scheme works. Negative: Not knowing what to say, I listened. The understood subject must be the subject of the main clause: Walking home, I saw the bridge (not \"Walking home, the bridge appeared\").",
+    "es": "Las oraciones de participio condensan el contexto. Razón: Having no car, he walked (= because he had no car). Acción anterior: Having checked the data, I changed my mind. Pasiva: Redesigned with this in mind, the scheme works. Negativa: Not knowing what to say, I listened. El sujeto sobreentendido debe ser el de la principal: Walking home, I saw the bridge (no «Walking home, the bridge appeared»)."
+   },
+   "table": {
+    "head": [
+     "Full clause",
+     "Participle"
+    ],
+    "rows": [
+     [
+      "Because I didn't know the answer, I asked.",
+      "Not knowing the answer, I asked."
+     ],
+     [
+      "After I had read it, I rang her.",
+      "Having read it, I rang her."
+     ],
+     [
+      "If it is seen from here, it looks small.",
+      "Seen from here, it looks small."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Having spent six years on the plan, I wasn't keen to change it.",
+     "es": "Tras dedicar seis años al plan, no tenía ganas de cambiarlo."
+    },
+    {
+     "en": "Asked for a single example, he couldn't give one.",
+     "es": "Cuando le pidieron un solo ejemplo, no pudo darlo."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Being a rainy day, we stayed in\" is loose in formal writing: we aren't a rainy day. Write: As it was a rainy day, we stayed in.",
+    "es": "«Being a rainy day, we stayed in» queda mal en un texto formal: nosotros no somos un día lluvioso. Escribe: As it was a rainy day, we stayed in."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "___ (read) the report twice, I still didn't understand it.",
+     "accept": [
+      "Having read"
+     ],
+     "explanation": {
+      "en": "Earlier action: having + participle.",
+      "es": "Acción anterior: having + participio."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "Not wanting to argue, she left.",
+      "Not wanting to argue, the room was left.",
+      "No wanting to argue, she left."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She didn't want to argue, and she left: same subject.",
+      "es": "Ella no quería discutir y ella se fue: mismo sujeto."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "___ (see) from a distance, the two ideas look the same.",
+     "accept": [
+      "Seen"
+     ],
+     "explanation": {
+      "en": "Passive meaning: they are seen.",
+      "es": "Sentido pasivo: son vistas."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"Looking out of the window, a horse ran past.\" The problem is that…",
+     "options": [
+      "the horse isn't looking out.",
+      "the horse should be plural.",
+      "the verb tense is wrong."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The subject of looking must be the main subject.",
+      "es": "El sujeto de looking debe ser el principal."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "vocab",
+   "title": "Answering the best objection",
+   "items": [
+    "w24-counterexample",
+    "w24-concession",
+    "w24-mitigate",
+    "w24-unintended-consequence",
+    "w24-exempt",
+    "w24-trade-off",
+    "w24-undermine",
+    "w24-tenable",
+    "w24-hinge-on"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "The new rule protects birds, but farmers now cut down trees before birds arrive. That's…",
+     "options": [
+      "an unintended consequence.",
+      "a concession.",
+      "a trade-off for birds."
+     ],
+     "answer": 0,
+     "vocab": "w24-unintended-consequence"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "Faster trains mean fewer stops. It's a trade-___.",
+     "accept": [
+      "off"
+     ],
+     "vocab": "w24-trade-off"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"If the first number is wrong, the whole argument falls.\" The argument ___ that number.",
+     "options": [
+      "hinges on",
+      "is exempt from",
+      "mitigates"
+     ],
+     "answer": 0,
+     "vocab": "w24-hinge-on"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "Night workers are exempt ___ the charge.",
+     "accept": [
+      "from"
+     ],
+     "vocab": "w24-exempt"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "His own emails ___ his defence. (= made it weaker)",
+     "options": [
+      "undermined",
+      "mitigated",
+      "hinged"
+     ],
+     "answer": 0,
+     "vocab": "w24-undermine"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "The paragraph that disagrees with you",
+   "prompt": "Write 190–230 words of an argument for a change that you believe in. State it, support it with one piece of evidence, present the strongest objection so fairly that its owner would sign it, change your proposal because of it and say what the change costs. Use at least one participle clause.",
+   "promptEs": "Escribe 190–230 palabras de un argumento a favor de un cambio en el que crees. Enúncialo, apóyalo con una prueba, presenta la objeción más fuerte con tanta justicia que su dueño la firmaría, cambia tu propuesta por ella y di cuánto cuesta el cambio. Usa al menos una oración de participio.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 175,
+     "label": {
+      "en": "At least 175 words",
+      "es": "Al menos 175 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 245,
+     "label": {
+      "en": "No more than 245 words",
+      "es": "No más de 245 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(objection|critics|opponents|someone might|some will|it might be said|those who)\\b"
+     ],
+     "label": {
+      "en": "Introduces the objection",
+      "es": "Introduce la objeción"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(having \\w+|not \\w+ing|given|seen|faced with|knowing|\\w+ing [^.]{3,40}, (I|we|they|it|he|she))\\b"
+     ],
+     "label": {
+      "en": "A participle clause",
+      "es": "Una oración de participio"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(therefore|for that reason|that is why|that's why|so I|I would now|I'd now|instead)\\b"
+     ],
+     "label": {
+      "en": "The objection changes something",
+      "es": "La objeción cambia algo"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(cost|costs|price|less efficient|slower|trade-off|lose|loses)\\b"
+     ],
+     "label": {
+      "en": "The cost of the change",
+      "es": "El costo del cambio"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The owner of the objection would sign my version of it.",
+      "es": "El dueño de la objeción firmaría mi versión."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My proposal is different at the end.",
+      "es": "Mi propuesta es distinta al final."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Our hospital should stop printing patients' results. We use about nine thousand sheets a month, most of which are thrown away within a day, and on two occasions last year confidential pages were found in the car park. Everything on them can be read on a telephone.\n\nThe strongest objection comes from those who work on the fourth floor. Many of their patients are over eighty. Some have no telephone; others have one that their grandchildren use for them, which means that a grandchild reads the diagnosis first. A sheet of paper can be folded, kept in a handbag and shown to a sister on Sunday. It's also, as one nurse put it, the only thing that we give them which they can hold.\n\nHaving spent a morning on that floor, I no longer think that this is a small exception. It's a different idea of what a result is for. I'd now propose, therefore, that nothing is printed automatically and that every patient is asked a single question: \"Would you like this on paper?\"\n\nThere's a trade-off. The question takes ten seconds, and with two hundred patients a day that's more than half an hour of somebody's time. We'd also save less than I had promised. But we'd lose fewer pages in the car park, and nobody would learn from a grandson what a doctor should have told them."
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Defending the new version",
+   "repeat": [
+    {
+     "text": "That's not an objection to the idea. It's an objection to the hours.",
+     "es": "No es una objeción a la idea, sino al horario."
+    },
+    {
+     "text": "Having listened to them, I changed the proposal.",
+     "es": "Tras escucharlos, cambié la propuesta."
+    },
+    {
+     "text": "There's a trade-off, and I can live with it.",
+     "es": "Tiene un costo, y puedo asumirlo."
+    }
+   ],
+   "challenge": {
+    "prompt": "Present your proposal from the writing task to a room which includes the person who made the objection. Speak to that person directly once. Show how the objection changed the plan, admit what the change costs and end by asking for something specific.",
+    "promptEs": "Presenta tu propuesta del texto ante una sala en la que está quien hizo la objeción. Dirígete a esa persona una vez. Muestra cómo cambió el plan, admite lo que cuesta y termina con una petición concreta.",
+    "seconds": [
+     90,
+     130
+    ],
+    "prepare": [
+     "the change",
+     "evidence",
+     "the objection, in their words",
+     "the new plan",
+     "the cost",
+     "my request"
+    ],
+    "model": "In September I stood here and told you that we should stop printing results. I had numbers, I had a photograph of the car park, and I was rather pleased with myself. Then Nurse Ibarra asked me when I'd last been on the fourth floor. So I went. Nurse Ibarra, you told me that a sheet of paper was the only thing we gave people that they could hold. I haven't been able to get rid of that sentence. I met a man there who keeps every result since 1998 in a biscuit tin. He can't read the numbers, he told me, but he likes to see that there are more of them. So this is a different proposal. Nothing's printed unless somebody wants it, and everybody's asked. It'll cost us half an hour a day, and it'll save about two thirds of the paper, not all of it, which is what I'd promised you. I can live with that. What I'm asking for is one month, on two floors, and I'd like the fourth to be one of them. And if the question turns out to be \"Would you like a tin?\", we'll budget for tins.",
+    "followUps": [
+     "What if the objection had destroyed the whole idea?",
+     "How do you know when to stop making concessions?",
+     "Whose objection have you never answered?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I presented the objection in its strongest form.",
+      "es": "Presenté la objeción en su forma más fuerte."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I said clearly what the change costs.",
+      "es": "Dije con claridad cuánto cuesta el cambio."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "___ (not / know) the answer, she asked.",
+     "accept": [
+      "Not knowing"
+     ],
+     "explanation": {
+      "en": "Not + -ing: negative participle clause.",
+      "es": "Not + -ing: oración de participio negativa."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"The plan hinges on one permit.\" Without it, the plan…",
+     "options": [
+      "fails.",
+      "improves.",
+      "is exempt."
+     ],
+     "answer": 0,
+     "vocab": "w24-hinge-on"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "It's a trade-off ___ speed and accuracy.",
+     "accept": [
+      "between"
+     ],
+     "vocab": "w24-trade-off"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "Which is correct?",
+     "options": [
+      "Having finished, we went home.",
+      "Having finish, we went home.",
+      "Have finished, we went home."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Having + participle: an earlier action.",
+      "es": "Having + participio: acción anterior."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Seen",
+      "from",
+      "a",
+      "distance",
+      "the",
+      "two",
+      "ideas",
+      "look",
+      "the",
+      "same."
+     ],
+     "accept": [
+      "Seen from a distance the two ideas look the same.",
+      "Seen from a distance, the two ideas look the same."
+     ]
+    }
+   ]
+  }
+ ]
+}

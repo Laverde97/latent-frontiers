@@ -1,0 +1,627 @@
+{
+ "id": "w26-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Complex listening and advanced reading",
+ "level": "C1",
+ "week": 26,
+ "minutes": 70,
+ "objectives": [
+  {
+   "en": "I can follow long, dense speech and prose and connect ideas across several sources.",
+   "es": "Puedo seguir discursos y textos largos y densos y conectar ideas de varias fuentes."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w26-accountability",
+  "w26-proxy",
+  "w26-perverse-incentive",
+  "w26-discretion",
+  "w26-infallible",
+  "w26-defer-to",
+  "w26-oversight",
+  "w26-cease",
+  "w26-at-stake"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Read one long article a week as an argument with someone. In the margin write only two words: \"really?\" and \"yes\".",
+  "es": "Lee un artículo largo a la semana como si discutieras con alguien. En el margen escribe solo dos palabras: «really?» y «yes»."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "reading",
+   "title": "What the machine is asked to want",
+   "text": "In the early 2000s, so the story goes, a government decided that no patient should wait longer than four hours in an emergency department. The objective was humane, the measure was clear, and the results improved at once. They improved, in some hospitals, because ambulances were asked to wait outside with the patients still in them, since the clock only started at the door.\n\nNobody who hears this story blames the clock. We understand immediately that a measure had been mistaken for the thing that it was supposed to measure, and that a number of intelligent people, under pressure, had gone where the number led them. The economist Charles Goodhart gave his name to a version of the idea, usually quoted in a later, simpler form: when a measure becomes a target, it ceases to be a good measure.\n\nWhat interests me is what happens when those who are pursuing the target aren't people. A nurse who's told to reduce waiting times knows a thousand things that nobody has written down: that a patient shouldn't be left in the rain, that a frightened person needs a word, that the rule is for the patients and not the other way round. If the rule becomes absurd, she'll bend it, or at least complain. A program has none of this. It isn't malicious. It's something that we have rather less experience of, which is perfectly obedient.\n\nOne answer is to write better objectives, and we should certainly try to. But the list of things that we'd forget to mention is, by its nature, a list that we can't write. (Did I say that the patient should be alive?) A second answer, which some researchers now favour, is stranger and, I think, wiser: to build systems that aren't sure what we want, that treat our instructions as evidence about our wishes and not as the wishes themselves, and that therefore ask, hesitate, and allow themselves to be stopped.\n\nIt's a curious ambition, when you think about it. For several thousand years we've been trying to teach the powerful to doubt themselves, with mixed results. It would be something if we managed it first with a machine.",
+   "glossary": {
+    "ambulance": "ambulancia",
+    "humane": "compasivo",
+    "target": "meta",
+    "malicious": "malintencionado",
+    "obedient": "obediente",
+    "cease": "dejar de"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What does the ambulance example illustrate?",
+     "options": [
+      "A target can be met in a way that defeats its purpose.",
+      "Governments should not try to measure hospitals.",
+      "Emergency departments lack enough ambulances."
+     ],
+     "answer": 0,
+     "quote": [
+      "In the early 2000s, so the story goes, a government decided that no patient should wait longer than four hours in an emergency department. The objective was humane, the measure was clear, and the results improved at once. They improved, in some hospitals, because ambulances were asked to wait outside with the patients still in them, since the clock only started at the door."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why does the writer say that nobody \"blames the clock\"?",
+     "options": [
+      "The fault lies in how the measure was used.",
+      "The clock in the hospital had stopped working.",
+      "Patients didn't know how long they'd waited."
+     ],
+     "answer": 0,
+     "quote": [
+      "In the early 2000s, so the story goes, a government decided that no patient should wait longer than four hours in an emergency department. The objective was humane, the measure was clear, and the results improved at once. They improved, in some hospitals, because ambulances were asked to wait outside with the patients still in them, since the clock only started at the door.",
+      "Nobody who hears this story blames the clock. We understand immediately that a measure had been mistaken for the thing that it was supposed to measure, and that a number of intelligent people, under pressure, had gone where the number led them. The economist Charles Goodhart gave his name to a version of the idea, usually quoted in a later, simpler form: when a measure becomes a target, it ceases to be a good measure."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What does the nurse have that a program lacks?",
+     "options": [
+      "A sense of what rules are for",
+      "Permission to break the law",
+      "More experience of measuring"
+     ],
+     "answer": 0,
+     "quote": [
+      "What interests me is what happens when those who are pursuing the target aren't people. A nurse who's told to reduce waiting times knows a thousand things that nobody has written down: that a patient shouldn't be left in the rain, that a frightened person needs a word, that the rule is for the patients and not the other way round. If the rule becomes absurd, she'll bend it, or at least complain. A program has none of this. It isn't malicious. It's something that we have rather less experience of, which is perfectly obedient."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What is the point of \"Did I say that the patient should be alive?\"",
+     "options": [
+      "We forget to state the obvious.",
+      "Hospitals make serious mistakes.",
+      "The writer has lost the thread."
+     ],
+     "answer": 0,
+     "quote": [
+      "One answer is to write better objectives, and we should certainly try to. But the list of things that we'd forget to mention is, by its nature, a list that we can't write. (Did I say that the patient should be alive?) A second answer, which some researchers now favour, is stranger and, I think, wiser: to build systems that aren't sure what we want, that treat our instructions as evidence about our wishes and not as the wishes themselves, and that therefore ask, hesitate, and allow themselves to be stopped."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "What tone does the final paragraph have?",
+     "options": [
+      "Wry: serious hope with irony about human history",
+      "Triumphant: the problem has now been solved",
+      "Hostile: machines will never learn anything"
+     ],
+     "answer": 0,
+     "quote": [
+      "It's a curious ambition, when you think about it. For several thousand years we've been trying to teach the powerful to doubt themselves, with mixed results. It would be something if we managed it first with a machine."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "The panel on who decides",
+   "lines": [
+    {
+     "speaker": "Moderator",
+     "text": "The question is whether a computer should ever have the last word. Judge Abara?",
+     "es": "La pregunta es si una computadora debería tener alguna vez la última palabra. ¿Jueza Abara?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Judge",
+     "text": "No. And I say that as someone who's been wrong more often than most computers. When I send a person to prison, they can look at me. It's a small thing, and it doesn't make me right. But somebody has to be looked at.",
+     "es": "No. Y lo digo habiéndome equivocado más que la mayoría de los computadoras. Cuando envío a alguien a prisión, puede mirarme. Es poca cosa y no me da la razón. Pero alguien tiene que ser mirado.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Programmer",
+     "text": "I find that moving, and I also find it a little convenient. There are studies in several countries showing that similar people receive very different sentences, depending on the judge. If my program did that, you would switch it off by lunchtime.",
+     "es": "Me conmueve y también me parece un poco cómodo. Hay estudios en varios países que muestran que personas parecidas reciben penas muy distintas según el juez. Si mi programa hiciera eso, lo apagarían antes de comer.",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Judge",
+     "text": "I'd hope so.",
+     "es": "Eso espero.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Programmer",
+     "text": "So we forgive in a person what we would never forgive in a machine. Why?",
+     "es": "Entonces perdonamos en una persona lo que nunca perdonaríamos en una máquina. ¿Por qué?",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Nurse",
+     "text": "Can I come in? Because I think you're both talking about the last word, and in my job the trouble's with the first one. We've got a program that tells us who looks sick. It's good. It's better than me at four in the morning. But since it came, the young ones look at the screen before they look at the patient.",
+     "es": "¿Puedo intervenir? Creo que ambos hablan de la última palabra, y en mi trabajo el problema es la primera. Tenemos un programa que dice quién parece enfermo. Es bueno. Es mejor que yo a las cuatro de la mañana. Pero desde que llegó, los jóvenes miran la pantalla antes que al paciente.",
+     "lang": "en-AU"
+    },
+    {
+     "speaker": "Judge",
+     "text": "So officially the last word's still yours.",
+     "es": "O sea, oficialmente la última palabra sigue siendo suya.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Nurse",
+     "text": "Officially. But you try disagreeing with a red light when you're twenty-three.",
+     "es": "Oficialmente. Pero intenta llevarle la contraria a una luz roja con veintitrés años.",
+     "lang": "en-AU"
+    },
+    {
+     "speaker": "Programmer",
+     "text": "That is a better argument against my program than anything the judge has said.",
+     "es": "Ese es mejor argumento contra mi programa que todo lo que ha dicho la jueza.",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Judge",
+     "text": "I was thinking the same thing.",
+     "es": "Estaba pensando lo mismo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Programmer",
+     "text": "What if it stayed silent until the nurse had written down her own opinion first?",
+     "es": "¿Y si se quedara callado hasta que la enfermera hubiera escrito antes su propia opinión?",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Nurse",
+     "text": "You'd have a slower ward and better nurses. I'd take that. I don't know that my manager would.",
+     "es": "Tendrías una planta más lenta y mejores enfermeras. Yo lo aceptaría. No sé si mi jefa también.",
+     "lang": "en-AU"
+    }
+   ],
+   "intro": {
+    "en": "A public discussion with a judge, a programmer and a nurse. It's long, with no summary at the end. Follow the changing alliances.",
+    "es": "Un debate público con una jueza, un programador y una enfermera. Es largo y no hay resumen final. Sigue las alianzas cambiantes."
+   },
+   "shadow": [
+    1,
+    5,
+    10
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What is the judge's main reason?",
+     "options": [
+      "Someone must be answerable.",
+      "Computers make more mistakes.",
+      "Prisoners want to see a judge."
+     ],
+     "answer": 0,
+     "quote": [
+      "No. And I say that as someone who's been wrong more often than most computers. When I send a person to prison, they can look at me. It's a small thing, and it doesn't make me right. But somebody has to be looked at."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does the programmer find \"a little convenient\"?",
+     "options": [
+      "It avoids the unfairness.",
+      "It makes prison sentences quicker.",
+      "It comes from other countries."
+     ],
+     "answer": 0,
+     "quote": [
+      "I find that moving, and I also find it a little convenient. There are studies in several countries showing that similar people receive very different sentences, depending on the judge. If my program did that, you would switch it off by lunchtime."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How does the nurse change the question?",
+     "options": [
+      "From the last word to who speaks first",
+      "From hospitals to prisons and courts",
+      "From the cost to the speed of programs"
+     ],
+     "answer": 0,
+     "quote": [
+      "Can I come in? Because I think you're both talking about the last word, and in my job the trouble's with the first one. We've got a program that tells us who looks sick. It's good. It's better than me at four in the morning. But since it came, the young ones look at the screen before they look at the patient."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What does \"you try disagreeing with a red light when you're twenty-three\" suggest?",
+     "options": [
+      "Formal authority may be empty in practice.",
+      "Young nurses don't respect traffic rules.",
+      "Older nurses refuse to use the program."
+     ],
+     "answer": 0,
+     "quote": [
+      "Officially. But you try disagreeing with a red light when you're twenty-three."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "What would the programmer's proposal protect?",
+     "options": [
+      "The nurses' own judgement",
+      "The speed of the ward",
+      "The privacy of the patients"
+     ],
+     "answer": 0,
+     "quote": [
+      "What if it stayed silent until the nurse had written down her own opinion first?"
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "mcq",
+     "prompt": "What doubt remains at the end?",
+     "options": [
+      "Whether managers would agree",
+      "Whether nurses can write quickly",
+      "Whether the judge is right"
+     ],
+     "answer": 0,
+     "quote": [
+      "You'd have a slower ward and better nurses. I'd take that. I don't know that my manager would."
+     ]
+    },
+    {
+     "id": "l7",
+     "type": "dictation",
+     "audio": "I find that moving, and I also find it a little convenient.",
+     "accept": [
+      "I find that moving, and I also find it a little convenient."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "vocab",
+   "title": "Ideas in tension",
+   "items": [
+    "w26-accountability",
+    "w26-proxy",
+    "w26-perverse-incentive",
+    "w26-discretion",
+    "w26-infallible",
+    "w26-defer-to",
+    "w26-oversight",
+    "w26-cease",
+    "w26-at-stake"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "Teachers are paid per student who passes, so they make the exams easier. That's…",
+     "options": [
+      "a perverse incentive.",
+      "human oversight.",
+      "judicial discretion."
+     ],
+     "answer": 0,
+     "vocab": "w26-perverse-incentive"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "The number of emails is a poor ___ for the quality of work.",
+     "accept": [
+      "proxy",
+      "measure",
+      "substitute"
+     ],
+     "vocab": "w26-proxy"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"By an oversight, your name was left out.\" It was…",
+     "options": [
+      "a careless mistake.",
+      "careful supervision.",
+      "a secret decision."
+     ],
+     "answer": 0,
+     "vocab": "w26-oversight"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "When it goes wrong, nobody has to answer for it. There's no ___.",
+     "accept": [
+      "accountability"
+     ],
+     "vocab": "w26-accountability"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"The young ones ___ the screen.\" (= accept its judgement over their own)",
+     "options": [
+      "defer to",
+      "cease to",
+      "stake to"
+     ],
+     "answer": 0,
+     "vocab": "w26-defer-to"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "grammar",
+   "title": "Reading dense sentences: apposition, embedded clauses, delayed subjects",
+   "explanation": {
+    "en": "To read a dense sentence, find its skeleton: subject + verb. Then hang the rest on it. The program, [which had been tested in two hospitals and praised in the press], failed. Apposition renames: Goodhart, an economist, … That-clauses as subjects are usually delayed: It's odd that nobody noticed. What-clauses can be long subjects: What the nurse knew couldn't be written down. When you write, keep subject and verb close if the reader may get lost.",
+    "es": "Para leer una frase densa, busca el esqueleto: sujeto + verbo. Luego cuelga lo demás. The program, [which had been tested in two hospitals and praised in the press], failed. La aposición renombra: Goodhart, an economist, … Las oraciones con that como sujeto suelen retrasarse: It's odd that nobody noticed. Las de what pueden ser sujetos largos: What the nurse knew couldn't be written down. Al escribir, mantén cerca sujeto y verbo si el lector puede perderse."
+   },
+   "table": {
+    "head": [
+     "Structure",
+     "Skeleton"
+    ],
+    "rows": [
+     [
+      "The rule, humane in intention, failed.",
+      "The rule failed."
+     ],
+     [
+      "What she had seen that night changed her.",
+      "[What…] changed her."
+     ],
+     [
+      "It surprised us that he'd resigned.",
+      "[That…] surprised us."
+     ],
+     [
+      "The idea, now widely accepted, that rest helps is recent.",
+      "The idea is recent."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The people whose work the program had replaced were never asked.",
+     "es": "Nunca se preguntó a las personas cuyo trabajo había sustituido el programa."
+    },
+    {
+     "en": "What nobody had foreseen was that the drivers would stop talking.",
+     "es": "Lo que nadie había previsto era que los conductores dejarían de hablar."
+    }
+   ],
+   "watchOut": {
+    "en": "The verb agrees with the head noun, not with the nearest one: The use of these programs is growing (not \"are\").",
+    "es": "El verbo concuerda con el núcleo, no con el sustantivo más cercano: The use of these programs is growing (no «are»)."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "\"The nurse, whose notes the doctors had lost, resigned.\" Who resigned?",
+     "options": [
+      "The nurse",
+      "The doctors",
+      "The notes"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Skeleton: The nurse resigned.",
+      "es": "Esqueleto: The nurse resigned."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "The effect of these changes ___ (be) hard to measure. (present)",
+     "accept": [
+      "is"
+     ],
+     "explanation": {
+      "en": "Head noun: effect (singular).",
+      "es": "Núcleo: effect (singular)."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"What the inspectors found in the files that the company had hidden was alarming.\" What was alarming?",
+     "options": [
+      "The inspectors' discovery",
+      "The hiding of the files",
+      "The company's behaviour"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The whole what-clause is the subject.",
+      "es": "Toda la oración de what es el sujeto."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "___ is odd that nobody noticed.",
+     "accept": [
+      "It"
+     ],
+     "explanation": {
+      "en": "It + adjective + that: the long subject waits.",
+      "es": "It + adjetivo + that: el sujeto largo espera."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Three sources, one voice",
+   "repeat": [
+    {
+     "text": "Somebody has to be looked at.",
+     "es": "Tiene que haber alguien a quien mirar a la cara."
+    },
+    {
+     "text": "When a measure becomes a target, it ceases to be a good measure.",
+     "es": "Cuando una medida se vuelve objetivo, deja de ser buena medida."
+    },
+    {
+     "text": "What's at stake here isn't speed.",
+     "es": "Lo que está en juego aquí no es la velocidad."
+    }
+   ],
+   "challenge": {
+    "prompt": "Connect the essay, the panel and the bus driver's talk (lesson 2) in a two-minute answer to the question: \"What should we never leave to a machine?\" Use one idea from each source, say where two of them pull in different directions, and give a position of your own that isn't in any of them.",
+    "promptEs": "Conecta el ensayo, el debate y la charla del conductor (lección 2) en una respuesta de dos minutos a: «What should we never leave to a machine?». Usa una idea de cada fuente, di dónde dos de ellas tiran en direcciones distintas y da una postura propia que no esté en ninguna.",
+    "seconds": [
+     120,
+     180
+    ],
+    "prepare": [
+     "essay: obedience, measures",
+     "panel: accountability, the first word",
+     "bus: hidden purpose",
+     "tension",
+     "my own position"
+    ],
+    "model": "I'd start with the bus driver, because his is the smallest story. A program removes seven minutes, and nobody finds out what they were for until they've gone. The essay explains why: the program did what it was told, perfectly, and nobody had told it about the kettle. So one answer might be, never leave a machine to decide what counts as waste. Then there's the judge, and she says something different. For her it isn't about knowledge at all. Even if the machine were right, somebody has to be looked at. I think those two pull against each other. If the trouble's only missing information, then one day, with enough information, you could let go. If it's the judge's reason, then you never could, however good the machine got. And the nurse makes it worse, because she says that you can keep the last word officially and lose it in practice, simply by getting used to the light. My own answer would be a bit different from all of them. I don't think that there's a list of decisions we should keep. I think there's a skill we should keep, and it's disagreeing. I'd let a machine tell me almost anything, as long as I'd met somebody that week who had told it that it was wrong, and had been listened to. If a month goes by in which nobody has said no, then whatever that machine's deciding, I'd want it back.",
+    "followUps": [
+     "Which of the three voices would you trust in a hospital?",
+     "Is there a decision that you've already handed over without noticing?",
+     "What would the bus driver say to the judge?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used and connected all three sources.",
+      "es": "Usé y conecté las tres fuentes."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I gave a position of my own.",
+      "es": "Di una postura propia."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "When a measure becomes a target, it ___ to be a good measure.",
+     "accept": [
+      "ceases"
+     ],
+     "vocab": "w26-cease"
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"Speed is a proxy for quality\" means that speed is used…",
+     "options": [
+      "in place of a direct measure.",
+      "in order to improve quality.",
+      "against the wishes of quality."
+     ],
+     "answer": 0,
+     "vocab": "w26-proxy"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "The use of these tools ___ growing. (be)",
+     "accept": [
+      "is"
+     ],
+     "explanation": {
+      "en": "Head noun: use (singular).",
+      "es": "Núcleo: use (singular)."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"A person's freedom is at stake.\" It…",
+     "options": [
+      "could be lost.",
+      "has been guaranteed.",
+      "costs too much."
+     ],
+     "answer": 0,
+     "vocab": "w26-at-stake"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "It",
+      "is",
+      "odd",
+      "that",
+      "nobody",
+      "noticed."
+     ],
+     "accept": [
+      "It is odd that nobody noticed."
+     ]
+    }
+   ]
+  }
+ ]
+}

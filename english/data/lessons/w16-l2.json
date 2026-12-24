@@ -1,0 +1,517 @@
+{
+ "id": "w16-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Presentations at work",
+ "level": "B2",
+ "week": 16,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can present data to people who are not specialists and handle the question behind the question.",
+   "es": "Puedo presentar datos a no especialistas y responder a la pregunta que hay detrás de la pregunta."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w16-roughly",
+  "w16-level-off",
+  "w16-peak",
+  "w16-steady",
+  "w16-outlier",
+  "w16-account-for",
+  "w16-misleading",
+  "w16-in-terms-of",
+  "w16-takeaway"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Say what the chart means before you say what it shows. Then stay silent while people look at it.",
+  "es": "Di qué significa el gráfico antes de decir qué muestra. Luego guarda silencio mientras lo miran."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Talking about figures",
+   "items": [
+    "w16-roughly",
+    "w16-level-off",
+    "w16-peak",
+    "w16-steady",
+    "w16-outlier",
+    "w16-account-for",
+    "w16-misleading",
+    "w16-in-terms-of",
+    "w16-takeaway"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"It went up for months, and since May it's been more or less flat.\" The line has…",
+     "options": [
+      "levelled off.",
+      "peaked twice.",
+      "become an outlier."
+     ],
+     "answer": 0,
+     "vocab": "w16-level-off"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "Two products ___ for 70 per cent of our income.",
+     "accept": [
+      "account"
+     ],
+     "vocab": "w16-account-for"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "Nine people earn 1,000 and one earns 100,000. The average income is…",
+     "options": [
+      "misleading.",
+      "steady.",
+      "roughly the same as everybody's."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "One outlier pulls the average up: 10,900 describes nobody.",
+      "es": "Un valor atípico sube la media: 10.900 no describe a nadie."
+     },
+     "vocab": "w16-misleading"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "Calls ___ at nine in the morning, and then the number goes down.",
+     "accept": [
+      "peak"
+     ],
+     "vocab": "w16-peak"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "The most careful statement:",
+     "options": [
+      "Roughly a third of users left.",
+      "Exactly 33.3 per cent of users left, more or less.",
+      "Users left in terms of a third."
+     ],
+     "answer": 0,
+     "vocab": "w16-roughly"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "One slide too many",
+   "lines": [
+    {
+     "speaker": "Ngozi",
+     "text": "Before I show you this, here's the takeaway: we're reaching more people, but we're losing them faster.",
+     "es": "Antes de enseñarles esto, la idea clave: llegamos a más gente, pero la perdemos más rápido.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ngozi",
+     "text": "The blue line is new members. As you can see, it climbs steadily until March and then levels off.",
+     "es": "La línea azul son los socios nuevos. Como veis, sube de forma constante hasta marzo y luego se estabiliza.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ngozi",
+     "text": "The grey line is people who leave within three months. I'll give you a moment to look at that one.",
+     "es": "La línea gris es la gente que se va antes de tres meses. Les doy un momento para mirarla.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Board member",
+     "text": "With respect, a friend of mine works for a much smaller charity, and they never lose anyone.",
+     "es": "Con todo respeto, un amigo trabaja en una ONG mucho más pequeña y nunca pierden a nadie.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ngozi",
+     "text": "I'd love to know how they do it! Seriously, though, how many members have they got?",
+     "es": "¡Me encantaría saber cómo lo hacen! En serio, ¿cuántos socios tienen?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Board member",
+     "text": "Forty, I think.",
+     "es": "Cuarenta, creo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ngozi",
+     "text": "Right. We lose about forty a week, out of nine thousand. So perhaps the question isn't why we lose people, but which people we lose.",
+     "es": "Claro. Nosotros perdemos unos cuarenta a la semana, de nueve mil. Quizá la pregunta no es por qué perdemos gente, sino a quién perdemos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Board member",
+     "text": "And do we know that?",
+     "es": "¿Y lo sabemos?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ngozi",
+     "text": "We do now. Two thirds of them never got a phone call. Those who did are twice as likely to stay. I can't prove that the call is the reason, but it's worth testing.",
+     "es": "Ahora sí. A dos tercios nunca se les llamó. Los que recibieron una llamada tienen el doble de probabilidad de quedarse. No puedo demostrar que la llamada sea la causa, pero vale la pena probarlo.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Ngozi shows a chart to the board of a charity. Listen for what she says before the chart, during it and after a hostile question.",
+    "es": "Ngozi enseña un gráfico a la junta de una ONG. Escucha qué dice antes, durante y tras una pregunta hostil."
+   },
+   "shadow": [
+    0,
+    6,
+    8
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why does she give the takeaway first?",
+     "options": [
+      "To guide the board's attention",
+      "Because the chart isn't ready",
+      "To avoid difficult questions"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The message guides the reading of the chart.",
+      "es": "El mensaje guía la lectura del gráfico."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What is the weakness in the board member's comparison?",
+     "options": [
+      "The other charity is tiny.",
+      "His friend is not reliable.",
+      "The two charities are in different countries."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Forty members against nine thousand.",
+      "es": "Cuarenta socios frente a nueve mil."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How does she reply to the hostile comment?",
+     "options": [
+      "She asks for the missing number.",
+      "She ignores it and changes the slide.",
+      "She proves that he is lying."
+     ],
+     "answer": 0,
+     "quote": [
+      "I'd love to know how they do it! Seriously, though, how many members have they got?"
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What does she admit about the phone calls?",
+     "options": [
+      "They may not be the cause.",
+      "They are too expensive to repeat.",
+      "They were made to the wrong people."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She separates correlation from cause.",
+      "es": "Distingue correlación de causa."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "Those who did are twice as likely to stay.",
+     "accept": [
+      "Those who did are twice as likely to stay."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Comparing data: twice as likely, half as many, the number of",
+   "explanation": {
+    "en": "Use multiples with as…as: twice as likely (as), three times as many people (as), half as much money (as). Use fewer with things you count and less with quantities: fewer calls, less time. \"The number of\" takes a singular verb: The number of members has grown. \"A number of\" (= several) takes a plural: A number of members have left.",
+    "es": "Usa múltiplos con as…as: twice as likely (as), three times as many people (as), half as much money (as). Fewer con lo contable y less con cantidades: fewer calls, less time. «The number of» lleva verbo singular: The number of members has grown. «A number of» (= varios) lleva plural: A number of members have left."
+   },
+   "table": {
+    "head": [
+     "Relation",
+     "Pattern"
+    ],
+    "rows": [
+     [
+      "40 v. 20 people",
+      "twice as many people as"
+     ],
+     [
+      "5 v. 10 hours",
+      "half as much time as"
+     ],
+     [
+      "30 v. 10 % risk",
+      "three times as likely"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Members who get a call are twice as likely to stay.",
+     "es": "Quienes reciben una llamada tienen el doble de probabilidad de quedarse."
+    },
+    {
+     "en": "The number of complaints has fallen since March.",
+     "es": "El número de quejas ha bajado desde marzo."
+    }
+   ],
+   "watchOut": {
+    "en": "Per cent and percentage points are different. From 10 % to 15 % is five percentage points, but a rise of 50 per cent.",
+    "es": "Por ciento y puntos porcentuales no son lo mismo. De 10 % a 15 % son cinco puntos porcentuales, pero un aumento del 50 %."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "We've got 600 members and they've got 200. We've got three times as ___ members as they have.",
+     "accept": [
+      "many"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "much",
+        "more"
+       ],
+       "feedback": {
+        "en": "Members can be counted: three times as many.",
+        "es": "Los socios se cuentan: three times as many."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "As many + plural noun + as.",
+      "es": "As many + sustantivo plural + as."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"The number of errors ___ gone down.\"",
+     "options": [
+      "has",
+      "have",
+      "are"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The number of + singular verb.",
+      "es": "The number of + verbo singular."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "The rate rose from 4 % to 6 %. That's two percentage ___.",
+     "accept": [
+      "points"
+     ],
+     "explanation": {
+      "en": "The difference between two percentages.",
+      "es": "La diferencia entre dos porcentajes."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "There were fewer calls this week.",
+      "There were less calls this week.",
+      "There was fewer calls this week."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Calls can be counted: fewer. Many people say \"less\", but in a report use fewer.",
+      "es": "Las llamadas se cuentan: fewer. Mucha gente dice «less», pero en un informe usa fewer."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Make one number human",
+   "repeat": [
+    {
+     "text": "Here's the main takeaway.",
+     "es": "Esta es la idea clave."
+    },
+    {
+     "text": "I'll give you a moment to look at the chart.",
+     "es": "Les doy un momento para mirar el gráfico."
+    },
+    {
+     "text": "I can't prove that it's the reason, but it's worth testing.",
+     "es": "No puedo demostrar que sea la causa, pero vale la pena probarlo."
+    }
+   ],
+   "challenge": {
+    "prompt": "Describe a chart, real or invented, to people who hate numbers. Give the takeaway first, describe the shape of the line, turn one figure into an image, admit one limit of the data and propose one next step.",
+    "promptEs": "Describe un gráfico, real o inventado, a personas que odian los números. Da primero la idea clave, describe la forma de la línea, convierte una cifra en imagen, admite un límite de los datos y propón un paso.",
+    "seconds": [
+     80,
+     120
+    ],
+    "think": "Draw the line in the air with your finger. Describe it silently in English.",
+    "prepare": [
+     "takeaway",
+     "shape",
+     "one human figure",
+     "limit",
+     "next step"
+    ],
+    "model": "Here's the takeaway: our town throws away good bread, and most of it on Mondays. If you look at the orange line, it's fairly steady from Tuesday to Sunday, and then it jumps. On a normal Monday, roughly three hundred kilos go in the bin. That's a breakfast for every pupil in the two schools next door. I'll let you look at that for a second. Why Monday? Bakers told us that they bake for the weekend and guess. I should say that we've only got six weeks of data, and one shop accounts for a third of it, so I'd be careful about the exact number. But the pattern's the same in every shop. So what I'd suggest is a small test: for four Mondays, one van, two schools and somebody who counts the loaves.",
+    "followUps": [
+     "Isn't one shop an outlier that spoils your data?",
+     "What would make you change your conclusion?",
+     "Explain the difference between \"per cent\" and \"percentage points\" to a teenager."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The takeaway came before the details.",
+      "es": "La idea clave llegó antes que los detalles."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I was honest about what the data can't show.",
+      "es": "Fui sincero sobre lo que los datos no pueden mostrar."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"El doble de probable\" = ___ as likely",
+     "accept": [
+      "twice"
+     ],
+     "explanation": {
+      "en": "Twice as + adjective + as.",
+      "es": "Twice as + adjetivo + as."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "A ___ of people have complained. (= several)",
+     "accept": [
+      "number"
+     ],
+     "explanation": {
+      "en": "A number of = several, with a plural verb.",
+      "es": "A number of = varios, con verbo en plural."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "The line stops rising and stays flat. It…",
+     "options": [
+      "levels off.",
+      "peaks.",
+      "accounts for."
+     ],
+     "answer": 0,
+     "vocab": "w16-level-off"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "From 20 % to 30 % is…",
+     "options": [
+      "ten percentage points.",
+      "ten per cent.",
+      "thirty per cent more."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It is ten points, and a rise of 50 per cent.",
+      "es": "Son diez puntos y un aumento del 50 %."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Three",
+      "clinics",
+      "account",
+      "for",
+      "half",
+      "of",
+      "the",
+      "delays."
+     ],
+     "accept": [
+      "Three clinics account for half of the delays."
+     ],
+     "vocab": "w16-account-for"
+    }
+   ]
+  }
+ ]
+}
