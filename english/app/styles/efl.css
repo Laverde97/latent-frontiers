@@ -24,11 +24,12 @@
 .efl-hero__pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; padding: 0; margin: 0.8rem 0 0; list-style: none; }
 .efl-hero__pills li { border: 1px solid var(--lf-line, #E2E8F0); border-radius: 999px; padding: 0.15rem 0.7rem; font-size: 0.85rem; background: var(--lf-surface, #F7F9FC); }
 
-@media (max-width: 640px) {
-  .efl-inside .efl-hero { margin: 0 auto 0.5rem; }
-  .efl-inside .efl-hero__title { font-size: 1.25rem; }
-  .efl-inside .efl-hero__eyebrow, .efl-inside .efl-hero__motto, .efl-inside .efl-hero__lead, .efl-inside .efl-hero__beta, .efl-inside .efl-hero__pills { display: none; }
-}
+.efl-hero__beta p:last-child { margin-bottom: 0; }
+
+/* the presentation belongs to the front page; every other screen starts with its activity */
+.efl-inside .efl-hero { margin: 0 auto 0.5rem; }
+.efl-inside .efl-hero__title { font-size: 1.25rem; }
+.efl-inside .efl-hero__eyebrow, .efl-inside .efl-hero__motto, .efl-inside .efl-hero__lead, .efl-inside .efl-hero__beta, .efl-inside .efl-hero__pills { display: none; }
 
 #efl-app {
   --efl-ok: #116329;
@@ -39,6 +40,7 @@
   --efl-bad-bg: #fdecee;
   --efl-radius: 10px;
   max-width: 72rem;
+  min-height: 100vh; /* the footer doesn't jump while the course loads */
   margin: 0 auto 3rem;
   color: var(--lf-body, #33333A);
   font-size: 1rem;

@@ -162,7 +162,7 @@ export function renderPath(ctx) {
   const cur = ctx.data.curriculum;
   const root = h('div', { class: 'efl-path' });
   root.append(h('h2', { class: 'efl-h2', tabindex: '-1' }, t('nav.path')), h('p', null, t('path.intro')),
-    h('ul', { class: 'efl-legend', 'aria-label': t('path.legend') }, ['available', 'in_progress', 'completed', 'locked', 'review', 'planned'].map((s) => h('li', null, h('span', { class: `efl-status efl-status--${s}` }, t(`status.${s}`))))));
+    h('ul', { class: 'efl-legend', 'aria-label': t('path.legend') }, ['available', 'in_progress', 'completed', 'locked', 'review', ...(cur.lessons.some((l) => l.status !== 'available') ? ['planned'] : [])].map((s) => h('li', null, h('span', { class: `efl-status efl-status--${s}` }, t(`status.${s}`))))));
   const levels = ['A1', 'A2', 'B1', 'B2', 'C1'];
   const next = nextLesson(st, cur);
   for (const lv of levels) {

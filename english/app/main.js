@@ -225,6 +225,10 @@ async function boot(container) {
       '👤 ', prof.name, h('span', { class: 'efl-small efl-muted' }, syncLabel));
     who.addEventListener('click', () => ctx.go('account'));
     nav.append(h('div', { class: 'efl-nav__tools' }, who, esToggle));
+    /* phones scroll the menu sideways: keep the current section in view */
+    const list = nav.firstElementChild;
+    const on = list.querySelector('[aria-current]');
+    if (on) { const a = on.getBoundingClientRect(); const b = list.getBoundingClientRect(); list.scrollLeft += a.left - b.left - (b.width - a.width) / 2; }
   };
 
   const drawNotices = () => {
@@ -238,7 +242,7 @@ async function boot(container) {
   async function render(moveFocus) {
     const token = ++renderToken;
     timer.flush();
-    /* on a phone the page header would fill the screen before every activity */
+    /* the page header would fill the screen before every activity (index.qmd sets it before the first paint) */
     document.documentElement.classList.toggle('efl-inside', route.view !== 'dashboard');
     timer.setPaused(NON_STUDY_VIEWS.has(route.view));
     drawNav();

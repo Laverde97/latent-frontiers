@@ -11,6 +11,8 @@ resources:
 
 ```{=html}
 <link rel="stylesheet" href="app/styles/efl.css">
+<script>/* same rule as main.js, before the first paint: no jump on load */
+document.documentElement.classList.toggle('efl-inside', !/^(dashboard)?$/.test(new URLSearchParams(location.search).get('view') || ''));</script>
 ```
 
 ::: {.efl-hero}
