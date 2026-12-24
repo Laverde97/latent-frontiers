@@ -170,9 +170,29 @@ toc: false
   color: var(--lf-ink, #1A1A1A);
 }
 .lf-efl-promo__meta { font-size: 0.88rem; color: var(--lf-muted, #6B7280); }
+.lf-efl-promo__badge {
+  display: inline-block;
+  margin-left: 0.4rem;
+  padding: 0.05rem 0.6rem;
+  border: 1px solid var(--lf-line, #E2E8F0);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--lf-ink, #1A1A1A);
+  font-size: 0.78rem;
+  vertical-align: 0.12em;
+}
+.lf-efl-promo ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 0.1rem 1.5rem;
+  margin: 0.4rem 0;
+  padding-left: 1.1rem;
+}
+.lf-efl-promo ul li { margin: 0; }
+.lf-efl-promo__links p { display: grid; gap: 0.6rem; margin: 0; text-align: center; }
 .lf-efl-promo .lf-btn { margin: 0; white-space: nowrap; }
 @media (max-width: 575.98px) {
-  .lf-efl-promo { grid-template-columns: 1fr; }
+  .lf-efl-promo { grid-template-columns: minmax(0, 1fr); }
 }
 </style>
 
@@ -183,16 +203,32 @@ Artículos extensos sobre inteligencia artificial, aprendizaje automático, inve
 Long-form articles on artificial intelligence, machine learning, doctoral research, data science, and medicine — published here as each piece is completed. Articles are written in Spanish.
 :::
 
-::: {.lf-efl-promo}
+::: {.lf-efl-promo role="region" aria-label="English Fluency Lab"}
 ::: {}
-[English Fluency Lab — Learn English from A1 to C1 (beta)]{.lf-efl-promo__title}
+[English Fluency Lab]{.lf-efl-promo__title} [Beta 1.0]{.lf-efl-promo__badge}
 
-[Curso interactivo de inglés para hispanohablantes, de A1 a C1, con prioridad en **hablar y escuchar**: grabación de voz, shadowing, conversaciones guiadas y repaso espaciado, todo en el navegador.]{data-lang="es"}[Interactive English course for Spanish speakers, A1 to C1, prioritising **speaking and listening**: voice recording, shadowing, guided conversations and spaced review, all in the browser.]{data-lang="en" hidden="hidden"}
+[Proyecto independiente de tecnología educativa desarrollado por Juan Sebastián Laverde Chunza. Curso interactivo y gratuito de inglés para hispanohablantes, centrado en **hablar y escuchar**.]{data-lang="es"}[An independent educational technology project developed by Juan Sebastián Laverde Chunza. A free, interactive English course for Spanish speakers, centred on **speaking and listening**.]{data-lang="en" hidden="hidden"}
 
-[[Beta experimental, pendiente de revisión por un docente.]{data-lang="es"}[Experimental beta, pending review by a teacher.]{data-lang="en" hidden="hidden"}]{.lf-efl-promo__meta}
+[**Ruta completa de A1 a C1:** A1 → A2 → B1 → B2 → C1]{data-lang="es"}[**Complete A1–C1 pathway:** A1 → A2 → B1 → B2 → C1]{data-lang="en" hidden="hidden"}
 
-[A1 · A2 · B1 · B2 · C1 — Speaking 40 % · Listening 35 % · Reading 15 % · Writing 10 %]{.lf-efl-promo__meta}
+::: {data-lang="es"}
+- 130 lecciones interactivas
+- 26 retos semanales
+- 36 vídeos auténticos
+- Aprendizaje adaptativo y repaso de vocabulario
+:::
+::: {data-lang="en" hidden="hidden"}
+- 130 interactive lessons
+- 26 weekly challenges
+- 36 authentic videos
+- Adaptive learning and vocabulary review
 :::
 
-[[Abrir English Fluency Lab]{data-lang="es"}[Open English Fluency Lab]{data-lang="en" hidden="hidden"}](english/index.qmd){.lf-btn .lf-btn--primary}
+[[Versión beta, pendiente de revisión por un docente.]{data-lang="es"}[Beta version, pending review by a teacher.]{data-lang="en" hidden="hidden"}]{.lf-efl-promo__meta}
+:::
+
+::: {.lf-efl-promo__links}
+[[Abrir la plataforma]{data-lang="es"}[Open the platform]{data-lang="en" hidden="hidden"}](https://laverde97.github.io/english-fluency-lab/){.lf-btn .lf-btn--primary}
+[[Ver en GitHub]{data-lang="es"}[View on GitHub]{data-lang="en" hidden="hidden"}](https://github.com/Laverde97/english-fluency-lab){.lf-btn}
+:::
 :::

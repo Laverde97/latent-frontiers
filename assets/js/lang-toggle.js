@@ -17,7 +17,8 @@
     'writings.html': { es: 'Escritos', en: 'Writings' },
     'about.html': { es: 'Acerca de', en: 'About' },
     'cv.html': { es: 'CV', en: 'CV' },
-    'english/index.html': { es: 'Inglés', en: 'English Lab' }
+    'english/index.html': { es: 'Inglés', en: 'English Lab' },
+    'english-fluency-lab/index.html': { es: 'Inglés', en: 'English Lab' }
   };
 
   function getStoredLang() {
