@@ -1,0 +1,157 @@
+{
+ "id": "d-w16-the-delayed-report",
+ "title": "The delayed report",
+ "level": "B2",
+ "minutes": 4,
+ "goal": {
+  "en": "Own the problem, find out what she really needs and agree on something precise.",
+  "es": "Asumir el problema, averiguar qué necesita de verdad y acordar algo preciso."
+ },
+ "setting": {
+  "en": "You promised a report to a research partner in Stockholm by today. Two figures are wrong, and you need five more days.",
+  "es": "Prometiste hoy un informe a una colaboradora de Estocolmo. Dos cifras están mal y necesitas cinco días más."
+ },
+ "roles": {
+  "bot": "Dr Lindgren"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Hello! I've been looking forward to your report. Is it on its way?",
+   "es": "¡Hola! Tenía ganas de recibir su informe. ¿Está en camino?",
+   "options": [
+    {
+     "text": "I'm afraid not. We found two errors this morning, and I'd rather be late than wrong. I should have checked earlier.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "Clear, honest, and you own it.",
+      "es": "Claro, sincero y lo asumes."
+     }
+    },
+    {
+     "text": "There's a small delay.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Say how long and why. Vague news worries people.",
+      "es": "Di cuánto y por qué. Lo vago preocupa."
+     }
+    },
+    {
+     "text": "My colleague made some mistakes.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "Blaming someone else costs trust.",
+      "es": "Culpar a otro resta confianza."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "I see. I appreciate your honesty, but I'm presenting to our funders on Thursday.",
+   "es": "Entiendo. Le agradezco la sinceridad, pero el jueves presento a nuestros financiadores.",
+   "options": [
+    {
+     "text": "What exactly will they need to see on Thursday?",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "You look for the interest behind the deadline.",
+      "es": "Buscas el interés tras el plazo."
+     }
+    },
+    {
+     "text": "I'll work at night.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Generous, but do you know what she needs?",
+      "es": "Generoso, pero ¿sabes qué necesita ella?"
+     }
+    },
+    {
+     "text": "Can't you change the date?",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "You're giving her your problem.",
+      "es": "Le pasas tu problema."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Mostly the main chart and one paragraph that I can defend.",
+   "es": "Sobre todo el gráfico principal y un párrafo que pueda defender.",
+   "options": [
+    {
+     "text": "The chart isn't affected. If I sent you those two things tomorrow, could the full report wait until Monday?",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "A conditional trade that meets her real need.",
+      "es": "Un intercambio condicionado que cubre su necesidad real."
+     }
+    },
+    {
+     "text": "I can send you the chart.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good. When? And what about the rest?",
+      "es": "Bien. ¿Cuándo? ¿Y el resto?"
+     }
+    },
+    {
+     "text": "If you will wait, I send everything.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "If you wait / waited…, and use will or would in the other half.",
+      "es": "If you wait / waited…, y will o would en la otra mitad."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "That could work. But how sure are you about the chart?",
+   "es": "Podría funcionar. ¿Pero está seguro del gráfico?",
+   "options": [
+    {
+     "text": "Fairly sure. Two of us checked it independently. I'll mark anything that might still change.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "Confidence with its limits: exactly what a scientist wants.",
+      "es": "Confianza con sus límites: lo que quiere una científica."
+     }
+    },
+    {
+     "text": "Very sure.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "On what basis? Give her a reason.",
+      "es": "¿Con qué base? Dale un motivo."
+     }
+    },
+    {
+     "text": "I hope.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "That won't help her on Thursday.",
+      "es": "Eso no le ayudará el jueves."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Good. Chart and paragraph tomorrow, full report on Monday. Would you mind confirming that by email?",
+   "es": "Bien. Gráfico y párrafo mañana, informe completo el lunes. ¿Le importaría confirmarlo por correo?",
+   "end": true
+  }
+ }
+}

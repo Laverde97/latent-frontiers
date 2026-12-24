@@ -1,0 +1,554 @@
+{
+ "id": "w23-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Recognising stance",
+ "level": "C1",
+ "week": 23,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can recognise a speaker's stance: how certain, how committed and how distant they are.",
+   "es": "Puedo reconocer la postura de un hablante: su certeza, su implicación y su distancia."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w23-sceptical",
+  "w23-non-committal",
+  "w23-scathing",
+  "w23-ambivalent",
+  "w23-dismissive",
+  "w23-grudging",
+  "w23-impartial",
+  "w23-allegedly",
+  "w23-so-called"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Next time you quote someone, choose the reporting verb last. It's where your own opinion hides.",
+  "es": "La próxima vez que cites a alguien, elige el verbo al final. Ahí se esconde tu opinión."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Naming a stance",
+   "items": [
+    "w23-sceptical",
+    "w23-non-committal",
+    "w23-scathing",
+    "w23-ambivalent",
+    "w23-dismissive",
+    "w23-grudging",
+    "w23-impartial",
+    "w23-allegedly",
+    "w23-so-called"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"I suppose he deserves some credit. Unfortunately.\" This praise is…",
+     "options": [
+      "grudging.",
+      "scathing.",
+      "impartial."
+     ],
+     "answer": 0,
+     "vocab": "w23-grudging"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "\"We'll look into it in due course.\" A non-___ answer.",
+     "accept": [
+      "committal"
+     ],
+     "vocab": "w23-non-committal"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Half of me wants to go, and half of me wants to hide.\" She's…",
+     "options": [
+      "ambivalent.",
+      "dismissive.",
+      "sceptical."
+     ],
+     "answer": 0,
+     "vocab": "w23-ambivalent"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "\"This so-called expert…\" shows that the writer…",
+     "options": [
+      "doesn't accept the title.",
+      "admires the person.",
+      "doesn't know the name."
+     ],
+     "answer": 0,
+     "vocab": "w23-so-called"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "The newspaper can't prove it, so it writes that he ___ took the money.",
+     "accept": [
+      "allegedly",
+      "reportedly",
+      "supposedly"
+     ],
+     "vocab": "w23-allegedly"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Four reactions to one announcement",
+   "lines": [
+    {
+     "speaker": "Councillor",
+     "text": "This is, quite simply, the most exciting step this city has ever taken, and I'm immensely proud to have played my own small part in it.",
+     "es": "Es, sencillamente, el paso más ilusionante que ha dado esta ciudad, y estoy inmensamente orgulloso de haber aportado mi granito de arena.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Teacher",
+     "text": "Well, it's certainly an announcement. We heard about it on the radio, like everyone else. I'm told there'll be training. I look forward to finding out when.",
+     "es": "Bueno, desde luego es un anuncio. Nos enteramos por la radio, como todos. Me dicen que habrá formación. Estoy deseando saber cuándo.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Linguist",
+     "text": "The research on this is mixed. Some programmes have done well, though they tended to be small, voluntary and well paid. It would be unwise to assume that the results transfer. I should perhaps add that I went to such a school myself, and I would not have missed it.",
+     "es": "La investigación es contradictoria. Algunos programas han funcionado, aunque solían ser pequeños, voluntarios y bien pagados. Sería imprudente suponer que los resultados se trasladan. Quizá deba añadir que yo fui a una escuela así y no me la habría perdido.",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Parent",
+     "text": "I've got two at school. One of them's thrilled. The other has only just learned to read, in the language he actually speaks. So ask me in a year. Ask him, better still.",
+     "es": "Tengo dos en el colegio. Una está encantada. El otro acaba de aprender a leer en la lengua que habla de verdad. Pregúnteme en un año. O mejor, pregúntele a él.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "A city has announced that all its schools will teach in English from next year. Four people react. Don't note what they say about schools; note their stance and the words that reveal it.",
+    "es": "Una ciudad anuncia que todas sus escuelas enseñarán en inglés desde el año próximo. Cuatro personas reaccionan. No anotes lo que dicen de las escuelas: anota su postura y las palabras que la revelan."
+   },
+   "shadow": [
+    1,
+    2,
+    3
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Which phrase shows that the councillor is praising himself?",
+     "options": [
+      "\"My own small part\"",
+      "\"The most exciting step\"",
+      "\"Quite simply\""
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "False modesty: he draws attention to his role.",
+      "es": "Falsa modestia: llama la atención sobre su papel."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What is the teacher's stance?",
+     "options": [
+      "Sceptical but controlled",
+      "Enthusiastic and optimistic",
+      "Neutral and uninformed"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"It's certainly an announcement\"; \"I look forward to finding out when.\"",
+      "es": "«It's certainly an announcement»; «I look forward to finding out when»."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does the linguist do that makes her trustworthy?",
+     "options": [
+      "She declares her own experience.",
+      "She supports the plan completely.",
+      "She refuses to give an opinion."
+     ],
+     "answer": 0,
+     "quote": [
+      "The research on this is mixed. Some programmes have done well, though they tended to be small, voluntary and well paid. It would be unwise to assume that the results transfer. I should perhaps add that I went to such a school myself, and I would not have missed it."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What is the parent's stance?",
+     "options": [
+      "Ambivalent and worried",
+      "Dismissive of languages",
+      "Certain that it will fail"
+     ],
+     "answer": 0,
+     "quote": [
+      "I've got two at school. One of them's thrilled. The other has only just learned to read, in the language he actually speaks. So ask me in a year. Ask him, better still."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "\"In the language he actually speaks\": the word actually suggests that…",
+     "options": [
+      "the child's own language is being ignored.",
+      "the child speaks several languages badly.",
+      "the parent doesn't speak English."
+     ],
+     "answer": 0,
+     "quote": [
+      "I've got two at school. One of them's thrilled. The other has only just learned to read, in the language he actually speaks. So ask me in a year. Ask him, better still."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "It would be unwise to assume that the results transfer.",
+     "accept": [
+      "It would be unwise to assume that the results transfer."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Stance in small words: adverbs, tense and distance",
+   "explanation": {
+    "en": "Speakers mark distance in small ways. Adverbs: frankly, admittedly, supposedly, arguably, predictably. Passive reports: She is said to be brilliant; it is believed that… (= not my claim). Continuous for politeness: I was wondering… Past for distance: I thought we agreed. Do for insistence: I do like it, but… Quotation marks and so-called push a word away. Compare: He is said to have left (reported); He has left (fact).",
+    "es": "La distancia se marca con detalles. Adverbios: frankly, admittedly, supposedly, arguably, predictably. Pasivas de información: She is said to be brilliant; it is believed that… (= no lo afirmo yo). Continuo por cortesía: I was wondering… Pasado como distancia: I thought we agreed. Do para insistir: I do like it, but… Las comillas y so-called alejan una palabra. Compara: He is said to have left (dicen); He has left (hecho)."
+   },
+   "table": {
+    "head": [
+     "Commitment",
+     "Example"
+    ],
+    "rows": [
+     [
+      "full",
+      "The plan failed."
+     ],
+     [
+      "reported",
+      "The plan is said to have failed."
+     ],
+     [
+      "doubtful",
+      "The plan supposedly failed."
+     ],
+     [
+      "conceded",
+      "Admittedly, the plan failed."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The painting is believed to be a copy.",
+     "es": "Se cree que el cuadro es una copia."
+    },
+    {
+     "en": "Admittedly, I wasn't there.",
+     "es": "Hay que admitir que yo no estaba allí."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Se dice que es rico\" = He is said to be rich, or People say that he's rich. Not \"It is said him to be rich\".",
+    "es": "«Se dice que es rico» = He is said to be rich, o People say that he's rich. No «It is said him to be rich»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "The house is believed to ___ (be) built in 1640.",
+     "accept": [
+      "have been"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "be"
+       ],
+       "feedback": {
+        "en": "It was built in the past: to have been built.",
+        "es": "Se construyó en el pasado: to have been built."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Past fact after a present report: to have been + participle.",
+      "es": "Hecho pasado tras informe presente: to have been + participio."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Which one shows that the speaker doubts it?",
+     "options": [
+      "She supposedly speaks nine languages.",
+      "She certainly speaks nine languages.",
+      "She admittedly speaks nine languages."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Supposedly = that's what is claimed.",
+      "es": "Supposedly = eso dicen."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"Se cree que huyó.\"",
+     "options": [
+      "He is believed to have escaped.",
+      "It is believed him to escape.",
+      "He believes to have escaped."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Subject + is believed + to have + participle.",
+      "es": "Sujeto + is believed + to have + participio."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "___, I was wrong about the date, but not about the place. (= I admit)",
+     "accept": [
+      "Admittedly",
+      "Granted"
+     ],
+     "explanation": {
+      "en": "Admittedly introduces a concession.",
+      "es": "Admittedly introduce una concesión."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "pronunciation",
+   "title": "The melody of doubt",
+   "focus": "Intonation as stance: the same words, four attitudes",
+   "tip": {
+    "en": "\"That's interesting\" can praise, dismiss or doubt. High fall = real interest: \"That's ↘INteresting!\" Low fall and flat = boredom. Fall-rise = reservation: \"It's ↘IN↗teresting… (but)\". A long vowel with a rise = disbelief: \"Reeeally↗?\" In British English, very flat enthusiasm (\"How lovely.\") is often the opposite of enthusiasm.",
+    "es": "«That's interesting» puede elogiar, despachar o dudar. Caída alta = interés real: «That's ↘INteresting!». Caída baja y plana = aburrimiento. Caída-subida = reserva: «It's ↘IN↗teresting… (but)». Vocal larga con subida = incredulidad: «Reeeally↗?». En inglés británico, un entusiasmo muy plano («How lovely.») suele ser lo contrario."
+   },
+   "repeat": [
+    {
+     "text": "That's interesting.",
+     "es": "Qué interesante (di las tres actitudes).",
+     "ipa": "ðæts ˈɪntrəstɪŋ"
+    },
+    {
+     "text": "I'm told there'll be training.",
+     "es": "Me dicen que habrá formación.",
+     "ipa": "aɪm ˈtəʊld ðəl bi ˈtreɪnɪŋ"
+    },
+    {
+     "text": "Well, it's certainly an announcement.",
+     "es": "Bueno, desde luego es un anuncio.",
+     "ipa": "wel ɪts ˈsɜːtnli ən əˈnaʊnsmənt"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "dictation",
+     "audio": "I'm told there will be training.",
+     "accept": [
+      "I'm told there will be training."
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "\"It's a nice i↘DE↗a…\" with a fall-rise probably continues…",
+     "options": [
+      "\"but will it work?\"",
+      "\"and I love it!\"",
+      "\"so let's start now.\""
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The fall-rise announces a reservation.",
+      "es": "La caída-subida anuncia una reserva."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "One sentence, four stances",
+   "repeat": [
+    {
+     "text": "He is said to have refused.",
+     "es": "Se dice que se negó."
+    },
+    {
+     "text": "I'm ambivalent about it, to be frank.",
+     "es": "La verdad, tengo sentimientos encontrados."
+    },
+    {
+     "text": "Admittedly, I wasn't there.",
+     "es": "Hay que admitir que yo no estaba."
+    }
+   ],
+   "challenge": {
+    "prompt": "Choose a real public decision or change at work. Report it four times in one or two sentences each: enthusiastic, sceptical, scrupulously neutral and grudgingly positive. Then give your honest stance, name something personal that may influence you and say what would change your mind.",
+    "promptEs": "Elige una decisión pública o un cambio en el trabajo. Cuéntala cuatro veces en una o dos frases: con entusiasmo, con escepticismo, con neutralidad escrupulosa y con elogio a regañadientes. Luego da tu postura sincera, nombra algo personal que pueda influirte y di qué te haría cambiar.",
+    "seconds": [
+     110,
+     160
+    ],
+    "prepare": [
+     "enthusiastic",
+     "sceptical",
+     "neutral",
+     "grudging",
+     "my stance + what influences me"
+    ],
+    "model": "The decision: our library's getting rid of its librarians' desk. One, enthusiastic. At last, no more barriers! From Monday the staff will be right there among the shelves, where the readers are. Two, sceptical. Apparently, we no longer need a desk. The staff will be \"circulating\", I'm told, so if you want help, you'll supposedly just have to catch one. Three, neutral. The central library will remove its information desk on Monday. Staff will be available on all three floors. The change is expected to be reviewed in June. Four, grudging. I'll admit that it looks better than I'd expected, and I did find somebody eventually. As for me, I'm ambivalent, and I should say why: I got my first job because a woman behind that desk noticed what I was reading. So I'm hardly impartial. I do see that people are shy of desks. If it turns out in June that more shy people are asking more questions, I'll change my mind and I'll write to the director to say so. Admittedly, I'd have to find her first.",
+    "followUps": [
+     "Which of the four versions was the most honest?",
+     "How do newspapers in your country hide their stance?",
+     "Can anybody be neutral about something that they love?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The four versions differed in words and in melody.",
+      "es": "Las cuatro versiones diferían en palabras y melodía."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I disclosed what may influence my opinion.",
+      "es": "Revelé lo que puede influir en mi opinión."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "\"A scathing review\" is…",
+     "options": [
+      "extremely critical.",
+      "extremely short.",
+      "extremely kind."
+     ],
+     "answer": 0,
+     "vocab": "w23-scathing"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "She is ___ to be the best surgeon in the country. (= people say)",
+     "accept": [
+      "said",
+      "believed",
+      "reputed",
+      "thought",
+      "considered",
+      "reported"
+     ],
+     "explanation": {
+      "en": "Said / believed to be: reported, not my own claim.",
+      "es": "Said / believed to be: lo dicen otros, no lo afirmo yo."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "She wouldn't say yes or no. Her answer was…",
+     "options": [
+      "non-committal.",
+      "rather grudging.",
+      "quite scathing."
+     ],
+     "answer": 0,
+     "vocab": "w23-non-committal"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "\"Se cree que lo robaron.\" It is believed to ___ been stolen.",
+     "accept": [
+      "have"
+     ],
+     "explanation": {
+      "en": "Past fact after a present report: to have been + participle.",
+      "es": "Hecho pasado tras una información presente: to have been + participio."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Admittedly",
+      "I",
+      "was",
+      "not",
+      "there",
+      "at",
+      "the",
+      "time."
+     ],
+     "accept": [
+      "Admittedly I was not there at the time."
+     ]
+    }
+   ]
+  }
+ ]
+}

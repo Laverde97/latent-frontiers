@@ -1,0 +1,124 @@
+{
+ "id": "d-w17-the-dinner-invitation",
+ "title": "The dinner invitation",
+ "level": "B2",
+ "minutes": 4,
+ "goal": {
+  "en": "Discover the implicit request, respond with tact and separate real invitations from polite noise.",
+  "es": "Descubrir la petición implícita, responder con tacto y distinguir invitaciones reales de cortesía."
+ },
+ "setting": {
+  "en": "Your new British neighbour, Penelope, is talking to you by the lift. She wants something, but she won't say it directly.",
+  "es": "Tu nueva vecina británica, Penelope, te habla junto al ascensor. Quiere algo, pero no lo dirá directamente."
+ },
+ "roles": {
+  "bot": "Penelope"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Hello! You play the piano, don't you? One can hear it beautifully. Every note.",
+   "es": "¡Hola! Toca el piano, ¿verdad? Se oye de maravilla. Cada nota.",
+   "options": [
+    {
+     "text": "Oh dear, I hope it isn't too loud. What time does it bother you most?",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "You heard \"every note\", and you make it easy to answer.",
+      "es": "Captaste «every note» y se lo pones fácil."
+     }
+    },
+    {
+     "text": "Thank you! Do you like music?",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "She praised the sound and hinted at the volume.",
+      "es": "Elogió el sonido e insinuó el volumen."
+     }
+    },
+    {
+     "text": "You're welcome to listen for free.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "Funny, but the hint has gone past you.",
+      "es": "Gracioso, pero se te escapó la indirecta."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Oh, not at all! I mean, I do tend to go to bed rather early. But please don't change anything for me.",
+   "es": "¡No, para nada! O sea, suelo acostarme bastante temprano. Pero no cambie nada por mí.",
+   "options": [
+    {
+     "text": "It's no trouble. Would it help if I stopped at nine?",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "A clear offer that rescues her from having to ask.",
+      "es": "Una oferta clara que le evita tener que pedirlo."
+     }
+    },
+    {
+     "text": "What time do you go to bed?",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good question. Offer something as well.",
+      "es": "Buena pregunta. Ofrece algo también."
+     }
+    },
+    {
+     "text": "Great, then I won't change anything.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "\"Don't change anything\" was the polite wrapper.",
+      "es": "«Don't change anything» era el envoltorio cortés."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Nine would be marvellous. You're very kind. You must come up for a drink some time.",
+   "es": "A las nueve sería estupendo. Es muy amable. Tiene que subir un día a tomar algo.",
+   "options": [
+    {
+     "text": "I'd love to. I'm free on Thursday, if that suits you?",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "You turn a vague invitation into a real one, politely.",
+      "es": "Conviertes una invitación vaga en real, con cortesía."
+     }
+    },
+    {
+     "text": "Thank you, that'd be nice.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Perfect if you don't mind waiting for years.",
+      "es": "Perfecto si no te importa esperar años."
+     }
+    },
+    {
+     "text": "When? You didn't say when.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "The idea is right, but the tone is blunt.",
+      "es": "La idea es buena; el tono, brusco."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "Thursday! Yes, why not? Seven o'clock. And you could bring some music. Something… quiet.",
+   "es": "¡El jueves! Sí, ¿por qué no? A las siete. Y podría traer música. Algo… tranquilo.",
+   "end": true
+  }
+ }
+}

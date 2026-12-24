@@ -1,0 +1,527 @@
+{
+ "id": "w12-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Second conditional",
+ "level": "B1",
+ "week": 12,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can imagine a different situation and say what I would do.",
+   "es": "Puedo imaginar una situación distinta y decir qué haría."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w12-suppose",
+  "w12-win-the-lottery",
+  "w12-afford",
+  "w12-regret",
+  "w12-be-tempted-to",
+  "w12-honest",
+  "w12-fair",
+  "w12-get-into-trouble"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "The past form here is not about time. It tells the listener: this isn't real, we're imagining.",
+  "es": "La forma de pasado aquí no habla de tiempo. Avisa a quien escucha: no es real, estamos imaginando."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Hard choices",
+   "items": [
+    "w12-suppose",
+    "w12-win-the-lottery",
+    "w12-afford",
+    "w12-regret",
+    "w12-be-tempted-to",
+    "w12-honest",
+    "w12-fair",
+    "w12-get-into-trouble"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "gap",
+     "prompt": "I'd love to live by the sea, but I can't ___ it.",
+     "accept": [
+      "afford"
+     ],
+     "vocab": "w12-afford"
+    },
+    {
+     "id": "v2",
+     "type": "mcq",
+     "prompt": "\"___ you found a wallet in a taxi. What would you do?\"",
+     "options": [
+      "Suppose",
+      "Regret",
+      "Afford"
+     ],
+     "answer": 0,
+     "vocab": "w12-suppose"
+    },
+    {
+     "id": "v3",
+     "type": "gap",
+     "prompt": "I'd be ___ to eat the whole cake.",
+     "accept": [
+      "tempted"
+     ],
+     "vocab": "w12-be-tempted-to"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "Which one is correct?",
+     "options": [
+      "She's an honest person.",
+      "She's a honest person.",
+      "She's honest person."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The h is silent, so we say an.",
+      "es": "La h es muda: an."
+     },
+     "vocab": "w12-honest"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "If you don't go, you'll ___ it later.",
+     "accept": [
+      "regret"
+     ],
+     "vocab": "w12-regret"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "The unreal present",
+   "explanation": {
+    "en": "Second conditional: if + past, would + verb. It talks about now or the future, but imagines something unreal or unlikely. With be, both was and were are used: If I were you is the fixed phrase for advice; were is also preferred in careful English. Could means \"would be able to\": If I had a car, I could drive you.",
+    "es": "Segundo condicional: if + pasado, would + verbo. Habla del presente o del futuro, pero imagina algo irreal o poco probable. Con be se usan was y were: If I were you es la fórmula fija para aconsejar; were se prefiere en inglés cuidado. Could significa «podría»: If I had a car, I could drive you."
+   },
+   "table": {
+    "head": [
+     "Real or possible",
+     "Imagined or unlikely"
+    ],
+    "rows": [
+     [
+      "If I find it, I'll call you.",
+      "If I found a wallet, I'd call the owner."
+     ],
+     [
+      "If she has time, she'll help.",
+      "If she had time, she'd help. (She hasn't.)"
+     ],
+     [
+      "—",
+      "If I were you, I'd say sorry."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "If I didn't have to work, I'd learn to sail.",
+     "es": "Si no tuviera que trabajar, aprendería a navegar."
+    },
+    {
+     "en": "What would you say if she asked you?",
+     "es": "¿Qué dirías si te lo preguntara?"
+    }
+   ],
+   "watchOut": {
+    "en": "Spanish \"si tendría\" sounds wrong to many speakers, and so does \"if I would have\" in English. Would goes in the result, not next to if.",
+    "es": "«Si tendría» suena mal a muchos hablantes, y «if I would have» también en inglés. Would va en el resultado, no junto a if."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "If I ___ (have) more time, I'd learn Japanese.",
+     "accept": [
+      "had"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "would have",
+        "have"
+       ],
+       "feedback": {
+        "en": "Next to if use the past: if I had.",
+        "es": "Junto a if va el pasado: if I had."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "If + past; would in the result.",
+      "es": "If + pasado; would en el resultado."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "What ___ you do if you saw a thief?",
+     "accept": [
+      "would"
+     ],
+     "explanation": {
+      "en": "Would + you + base verb.",
+      "es": "Would + you + verbo base."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "You are sure your friend will come tonight. Which one do you say?",
+     "options": [
+      "When she comes, I'll tell her.",
+      "If she came, I'd tell her.",
+      "If she would come, I'd tell her."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It's certain, so not a second conditional.",
+      "es": "Es seguro: no es segundo condicional."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "If I ___ you, I'd apologise.",
+     "accept": [
+      "were",
+      "was"
+     ],
+     "explanation": {
+      "en": "If I were you is the usual phrase; was is common in informal speech.",
+      "es": "Lo habitual es If I were you; was es común en el habla informal."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"If we lived nearer, we ___ walk to work.\"",
+     "options": [
+      "could",
+      "can",
+      "will can"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Could = would be able to.",
+      "es": "Could = podríamos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "listening",
+   "title": "Finders, keepers?",
+   "lines": [
+    {
+     "speaker": "Host",
+     "text": "Suppose you found an envelope on the bus with two thousand pounds in it. No name. Morag, what would you do?",
+     "es": "Supón que encuentras en el autobús un sobre con dos mil libras. Sin nombre. Morag, ¿qué harías?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Morag",
+     "text": "I'd take it to the police, of course. If it were mine, I'd want somebody to do the same.",
+     "es": "Lo llevaría a la policía, claro. Si fuera mío, querría que alguien hiciera lo mismo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Host",
+     "text": "And if nobody asked for it after a month?",
+     "es": "¿Y si nadie lo reclamara en un mes?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Morag",
+     "text": "Then I'd give half to the food bank and keep half. I'm not a saint!",
+     "es": "Entonces daría la mitad al banco de alimentos y me quedaría la mitad. ¡No soy una santa!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Host",
+     "text": "Winston?",
+     "es": "¿Winston?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Winston",
+     "text": "To be honest, I'd be tempted. If I were alone on that bus, I'd probably put it in my pocket and feel terrible for a week.",
+     "es": "Sinceramente, estaría tentado. Si estuviera solo en ese autobús, probablemente me lo guardaría y me sentiría fatal una semana.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Host",
+     "text": "And then?",
+     "es": "¿Y después?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Winston",
+     "text": "Then I'd take it to the police, and they'd ask me why I'd waited seven days.",
+     "es": "Entonces lo llevaría a la policía y me preguntarían por qué había esperado siete días.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Morag",
+     "text": "You'd get into trouble for being honest too late!",
+     "es": "¡Te meterías en un lío por ser honrado demasiado tarde!",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "A radio host asks two people the same question. Listen: what would each of them do, and who is more honest about it?",
+    "es": "Una locutora hace la misma pregunta a dos personas. ¿Qué haría cada una y quién es más sincera?"
+   },
+   "shadow": [
+    1,
+    5,
+    8
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What is Morag's reason for returning the money?",
+     "options": [
+      "She imagines being the owner.",
+      "She is afraid of the police.",
+      "She doesn't need money."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"If it were mine…\"",
+      "es": "«If it were mine…»."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does \"I'm not a saint\" tell us?",
+     "options": [
+      "She would keep some of it.",
+      "She doesn't believe in charity.",
+      "She is joking about the police."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She would keep half after a month.",
+      "es": "Se quedaría la mitad tras un mes."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What would finally make Winston return the money?",
+     "options": [
+      "His conscience",
+      "The host",
+      "The reward"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "He'd \"feel terrible for a week\".",
+      "es": "«Feel terrible for a week»."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "gap",
+     "prompt": "If it ___ mine, I'd want somebody to do the same.",
+     "accept": [
+      "were",
+      "was"
+     ],
+     "explanation": {
+      "en": "Imagined situation: were (or was).",
+      "es": "Situación imaginada: were (o was)."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "If it were mine, I'd want somebody to do the same.",
+     "accept": [
+      "If it were mine, I'd want somebody to do the same."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "What would you do?",
+   "repeat": [
+    {
+     "text": "If I were you, I'd tell her the truth.",
+     "es": "Yo que tú le diría la verdad."
+    },
+    {
+     "text": "To be honest, I'd be tempted to keep it.",
+     "es": "Sinceramente, estaría tentado de quedármelo."
+    },
+    {
+     "text": "It wouldn't be fair to the others.",
+     "es": "No sería justo para los demás."
+    }
+   ],
+   "challenge": {
+    "prompt": "Your best friend is going to marry someone, and you've just seen that person kissing somebody else. Say what you would be tempted to do, what you would really do, and what might happen. Then say what would change your mind.",
+    "promptEs": "Tu mejor amigo va a casarse y acabas de ver a su pareja besando a otra persona. Di qué estarías tentado de hacer, qué harías de verdad y qué podría pasar. Luego di qué te haría cambiar de opinión.",
+    "seconds": [
+     60,
+     95
+    ],
+    "think": "Imagine the scene for ten seconds. What is the first thing you feel? Say it in English.",
+    "prepare": [
+     "I'd be tempted to…",
+     "I'd…",
+     "if I told…, …would",
+     "if it were…"
+    ],
+    "model": "That's horrible. To be honest, I'd be tempted to say nothing and hope that I was wrong. It could be a brother with a very strange way of saying goodbye. But if I kept quiet, I'd regret it on the wedding day, and I'm the one who's giving the speech. So I'd talk to that person first, not to my friend. I'd say, \"I saw you. You've got until Friday to tell him, or I will.\" That would be fair, I think. If my friend got angry with me, I'd understand. I'd wait. What would change my mind? If they told me it was a photo for a theatre poster, I'd apologise and buy everybody a drink.",
+    "followUps": [
+     "Would you want your friends to tell you?",
+     "What if your friend didn't believe you?",
+     "Is it ever fair to keep a secret like that?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used the past next to if and would in the result.",
+      "es": "Usé el pasado junto a if y would en el resultado."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I separated what tempts me from what I'd do.",
+      "es": "Distinguí lo que me tienta de lo que haría."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Yo que tú, esperaría.\" If I were you, I'd ___.",
+     "accept": [
+      "wait"
+     ],
+     "explanation": {
+      "en": "If I were you, I'd + base verb.",
+      "es": "If I were you, I'd + verbo base."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Si tuviera dinero, viajaría.\" If I ___ money, I'd travel.",
+     "accept": [
+      "had"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "would have"
+       ],
+       "feedback": {
+        "en": "Would goes in the result: If I had money, I'd travel.",
+        "es": "Would va en el resultado: If I had money, I'd travel."
+       }
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"I'd help you if I could\" means that…",
+     "options": [
+      "I can't help you.",
+      "I helped you.",
+      "I'll help you tomorrow."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It's imagined: in reality I can't.",
+      "es": "Es imaginado: en realidad no puedo."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "We can't ___ to buy a house in this city.",
+     "accept": [
+      "afford"
+     ],
+     "vocab": "w12-afford"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "What",
+      "would",
+      "you",
+      "do",
+      "if",
+      "you",
+      "lost",
+      "your",
+      "passport?"
+     ],
+     "accept": [
+      "What would you do if you lost your passport?"
+     ]
+    }
+   ]
+  }
+ ]
+}

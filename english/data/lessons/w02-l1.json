@@ -1,0 +1,538 @@
+{
+ "id": "w02-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Daily verbs and routines",
+ "level": "A1",
+ "week": 2,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can say what I do in the morning and in the evening.",
+   "es": "Puedo decir qué hago por la mañana y por la noche."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w02-wake-up",
+  "w02-get-up",
+  "w02-take-a-shower",
+  "w02-get-dressed",
+  "w02-have-breakfast",
+  "w02-go-to-work",
+  "w02-get-home",
+  "w02-go-to-bed"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Say your routine in the order it happens. If a verb does not come, use \"have\": have breakfast, have a shower, have lunch.",
+  "es": "Cuenta tu rutina en el orden en que ocurre. Si no te sale un verbo, usa «have»: have breakfast, have a shower, have lunch."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "A normal day",
+   "items": [
+    "w02-wake-up",
+    "w02-get-up",
+    "w02-take-a-shower",
+    "w02-get-dressed",
+    "w02-have-breakfast",
+    "w02-go-to-work",
+    "w02-get-home",
+    "w02-go-to-bed"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "You open your eyes. It is 6:00. What do you do?",
+     "options": [
+      "You wake up.",
+      "You get dressed.",
+      "You get home."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "First you wake up. After that, you get up and get dressed.",
+      "es": "Primero te despiertas. Después te levantas y te vistes."
+     },
+     "vocab": "w02-wake-up"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I ___ breakfast at seven, and then I go to work.",
+     "accept": [
+      "have",
+      "eat"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "take"
+       ],
+       "feedback": {
+        "en": "\"Take breakfast\" is not usual in American English. Use have or eat.",
+        "es": "«Take breakfast» no es habitual en inglés estadounidense. Usa have o eat."
+       }
+      }
+     ],
+     "vocab": "w02-have-breakfast"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"I'm tired. It's eleven at night.\" What is the best answer?",
+     "options": [
+      "Go to bed.",
+      "Get up.",
+      "Go to work."
+     ],
+     "answer": 0,
+     "vocab": "w02-go-to-bed"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "After work, I get ___ at half past six.",
+     "accept": [
+      "home"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "to home",
+        "at home"
+       ],
+       "feedback": {
+        "en": "Get home needs no preposition.",
+        "es": "Get home no lleva preposición."
+       }
+      }
+     ],
+     "vocab": "w02-get-home"
+    },
+    {
+     "id": "v5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I",
+      "take",
+      "a",
+      "shower",
+      "before",
+      "breakfast."
+     ],
+     "accept": [
+      "I take a shower before breakfast.",
+      "Before breakfast I take a shower."
+     ],
+     "vocab": "w02-take-a-shower"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Two mornings",
+   "lines": [
+    {
+     "speaker": "Maya",
+     "text": "Daniel, you look tired! What time do you wake up?",
+     "es": "¡Daniel, te ves cansado! ¿A qué hora te despiertas?"
+    },
+    {
+     "speaker": "Daniel",
+     "text": "At five. I live far from the office.",
+     "es": "A las cinco. Vivo lejos de la oficina."
+    },
+    {
+     "speaker": "Maya",
+     "text": "Five? Wow. I wake up at seven.",
+     "es": "¿A las cinco? Vaya. Yo me despierto a las siete."
+    },
+    {
+     "speaker": "Daniel",
+     "text": "Seven! Do you have breakfast at home?",
+     "es": "¡A las siete! ¿Desayunas en casa?"
+    },
+    {
+     "speaker": "Maya",
+     "text": "No, I have coffee here at work. And you?",
+     "es": "No, tomo café aquí en el trabajo. ¿Y tú?"
+    },
+    {
+     "speaker": "Daniel",
+     "text": "I have a big breakfast with my kids. Eggs, bread and fruit.",
+     "es": "Desayuno bastante con mis hijos. Huevos, pan y fruta."
+    },
+    {
+     "speaker": "Maya",
+     "text": "That sounds nice. What time do you go to bed?",
+     "es": "Qué bien suena. ¿A qué hora te acuestas?"
+    },
+    {
+     "speaker": "Daniel",
+     "text": "At nine thirty. My kids go to bed at eight.",
+     "es": "A las nueve y media. Mis hijos se acuestan a las ocho."
+    }
+   ],
+   "intro": {
+    "en": "Maya and Daniel work together. Listen twice before you answer.",
+    "es": "Maya y Daniel trabajan juntos. Escucha dos veces antes de responder."
+   },
+   "shadow": [
+    2,
+    5,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why does Daniel wake up at five?",
+     "options": [
+      "He lives far from work.",
+      "He works at night.",
+      "He runs in the morning."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "He says: \"I live far from the office.\"",
+      "es": "Dice: «I live far from the office»."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Where does Maya have her coffee?",
+     "options": [
+      "At home",
+      "At the office",
+      "On the bus"
+     ],
+     "answer": 1,
+     "quote": [
+      "No, I have coffee here at work. And you?"
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Who does Daniel have breakfast with?",
+     "options": [
+      "His children",
+      "Maya",
+      "He eats alone."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Kids\" is a common, informal word for children.",
+      "es": "«Kids» es una palabra común e informal para niños o hijos."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "I live far from the office.",
+     "accept": [
+      "I live far from the office.",
+      "I live far from the office"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Tell your day in order",
+   "explanation": {
+    "en": "Use the base form of the verb with I: I wake up, I have breakfast. Join the actions with first, then, after that and finally. A clock time takes \"at\": at seven.",
+    "es": "Con «I» usa el verbo sin cambios: I wake up, I have breakfast. Une las acciones con first (primero), then (luego), after that (después) y finally (por último). La hora lleva «at»: at seven."
+   },
+   "table": {
+    "head": [
+     "Order",
+     "Example"
+    ],
+    "rows": [
+     [
+      "First,",
+      "I wake up at six."
+     ],
+     [
+      "Then",
+      "I take a shower."
+     ],
+     [
+      "After that,",
+      "I have breakfast."
+     ],
+     [
+      "Finally,",
+      "I go to work at eight."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "First, I get up. Then I make coffee.",
+     "es": "Primero me levanto. Luego hago café."
+    },
+    {
+     "en": "I have lunch at one o'clock.",
+     "es": "Almuerzo a la una."
+    }
+   ],
+   "watchOut": {
+    "en": "Always say the person: \"I get up at six.\" In Spanish you can say only \"me levanto\"; in English \"Get up at six\" is an order.",
+    "es": "Di siempre la persona: «I get up at six». En español basta «me levanto»; en inglés «Get up at six» es una orden."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "I get up at six.",
+      "I get up in six.",
+      "I get up at the six."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "English needs the subject I, and \"at\" before a clock time.",
+      "es": "El inglés necesita el sujeto I y «at» delante de la hora."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "I have lunch ___ one o'clock.",
+     "accept": [
+      "at"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "in",
+        "to"
+       ],
+       "feedback": {
+        "en": "Clock times take at.",
+        "es": "Las horas llevan at."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Use at with clock times: at one, at half past two.",
+      "es": "Usa at con las horas: at one, at half past two."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "First, I wake up. ___ I take a shower.",
+     "accept": [
+      "Then",
+      "After that",
+      "Next"
+     ],
+     "explanation": {
+      "en": "Then, next and after that all show the second action.",
+      "es": "Then, next y after that sirven para la segunda acción."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "After",
+      "that,",
+      "I",
+      "go",
+      "to",
+      "work",
+      "by",
+      "bus."
+     ],
+     "accept": [
+      "After that, I go to work by bus.",
+      "I go to work by bus after that."
+     ],
+     "explanation": {
+      "en": "\"After that\" can go first or last. \"By bus\" has no \"the\".",
+      "es": "«After that» puede ir al principio o al final. «By bus» no lleva «the»."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "gap",
+     "prompt": "My day is long. The last thing I do: ___, I go to bed at midnight. (= por último)",
+     "accept": [
+      "Finally",
+      "Lastly"
+     ],
+     "explanation": {
+      "en": "Finally introduces the last action of the day.",
+      "es": "Finally introduce la última acción del día."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Your morning in one minute",
+   "repeat": [
+    {
+     "text": "First, I wake up at six thirty.",
+     "es": "Primero me despierto a las seis y media."
+    },
+    {
+     "text": "Then I take a shower and get dressed.",
+     "es": "Luego me ducho y me visto."
+    },
+    {
+     "text": "After that, I have breakfast and go to work.",
+     "es": "Después desayuno y voy al trabajo."
+    }
+   ],
+   "challenge": {
+    "prompt": "Describe your morning, from the moment you wake up to the moment you start work or class. Say at least five actions and two times.",
+    "promptEs": "Describe tu mañana, desde que te despiertas hasta que empiezas a trabajar o a estudiar. Di al menos cinco acciones y dos horas.",
+    "seconds": [
+     30,
+     60
+    ],
+    "think": "Close your eyes. Watch yourself this morning. Name each action in English: wake up… get up…",
+    "prepare": [
+     "the time you wake up",
+     "what you have for breakfast",
+     "how you go to work or class"
+    ],
+    "model": "First, I wake up at six fifteen. I get up at six thirty. Then I take a shower and get dressed. After that, I have breakfast with my sister. We have coffee, bread and cheese. Finally, I go to work by bus. I start work at eight.",
+    "followUps": [
+     "What do you do first on Sundays?",
+     "Do you have breakfast alone?",
+     "What time do you go to bed on Fridays?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I said at least five actions.",
+      "es": "Dije al menos cinco acciones."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used first, then, after that or finally.",
+      "es": "Usé first, then, after that o finally."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Levantarse\" in English: ___",
+     "accept": [
+      "get up"
+     ],
+     "vocab": "w02-get-up"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Vestirse\" in English: ___",
+     "accept": [
+      "get dressed",
+      "dress"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "dress me",
+        "get dress"
+       ],
+       "feedback": {
+        "en": "It is \"get dressed\". No \"me\", and the word ends in -ed.",
+        "es": "Es «get dressed». Sin «me» y con -ed al final."
+       }
+      }
+     ],
+     "vocab": "w02-get-dressed"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "I ___ to work at seven thirty by car.",
+     "accept": [
+      "go"
+     ],
+     "vocab": "w02-go-to-work"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Finally,",
+      "I",
+      "go",
+      "to",
+      "bed",
+      "at",
+      "eleven."
+     ],
+     "accept": [
+      "Finally, I go to bed at eleven.",
+      "I finally go to bed at eleven."
+     ]
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "We have breakfast at seven.",
+     "accept": [
+      "We have breakfast at seven."
+     ]
+    }
+   ]
+  }
+ ]
+}

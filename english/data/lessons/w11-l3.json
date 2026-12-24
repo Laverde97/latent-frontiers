@@ -1,0 +1,532 @@
+{
+ "id": "w11-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Job interviews: the basics",
+ "level": "B1",
+ "week": 11,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can answer the most common interview questions with a short, real example.",
+   "es": "Puedo responder a las preguntas más comunes de una entrevista con un ejemplo breve y real."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w11-apply-for",
+  "w11-cv",
+  "w11-strength",
+  "w11-weakness",
+  "w11-experience",
+  "w11-team-player",
+  "w11-hire",
+  "w11-salary",
+  "w11-available"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "An example of thirty seconds is stronger than ten adjectives. Situation, action, result.",
+  "es": "Un ejemplo de treinta segundos pesa más que diez adjetivos. Situación, acción, resultado."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Getting the job",
+   "items": [
+    "w11-apply-for",
+    "w11-cv",
+    "w11-strength",
+    "w11-weakness",
+    "w11-experience",
+    "w11-team-player",
+    "w11-hire",
+    "w11-salary",
+    "w11-available"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "gap",
+     "prompt": "\"Me postulé a ese trabajo.\" I applied ___ that job.",
+     "accept": [
+      "for"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "to"
+       ],
+       "feedback": {
+        "en": "You apply for a job; you apply to a company.",
+        "es": "Se dice apply for a job; apply to a company."
+       }
+      }
+     ],
+     "vocab": "w11-apply-for"
+    },
+    {
+     "id": "v2",
+     "type": "mcq",
+     "prompt": "\"What are your ___?\" — \"I'm patient and I learn fast.\"",
+     "options": [
+      "strengths",
+      "weaknesses",
+      "experiences"
+     ],
+     "answer": 0,
+     "vocab": "w11-strength"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "I have a lot of experience with children.",
+      "I have many experiences with children.",
+      "I have much experiences with children."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Work experience has no plural.",
+      "es": "La experiencia laboral no tiene plural."
+     },
+     "vocab": "w11-experience"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "Good news! They're going to ___ me. I start on Monday.",
+     "accept": [
+      "hire",
+      "employ",
+      "take on"
+     ],
+     "vocab": "w11-hire"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "I can start next week. I'm ___ from Monday.",
+     "accept": [
+      "available",
+      "free"
+     ],
+     "vocab": "w11-available"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "The interview at the animal shelter",
+   "lines": [
+    {
+     "speaker": "Mr Bell",
+     "text": "Thanks for coming in, Josie. So, tell me a bit about yourself.",
+     "es": "Gracias por venir, Josie. Cuéntame un poco sobre ti.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Josie",
+     "text": "Well, I've worked in a busy café for three years, and at weekends I help at my aunt's farm.",
+     "es": "Pues llevo tres años en una cafetería con mucho movimiento y los fines de semana ayudo en la granja de mi tía.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mr Bell",
+     "text": "And why do you want to work with us?",
+     "es": "¿Y por qué quieres trabajar con nosotros?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Josie",
+     "text": "I adopted my dog from here. I saw how carefully your staff dealt with him, and I thought, I'd like to be part of that.",
+     "es": "Adopté aquí a mi perro. Vi con qué cuidado lo trataba el personal y pensé: me gustaría formar parte de eso.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mr Bell",
+     "text": "Can you give me an example of a difficult situation at work?",
+     "es": "¿Puedes ponerme un ejemplo de una situación difícil en el trabajo?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Josie",
+     "text": "Sure. Last summer a customer started shouting because his order was wrong. The café was packed. I asked him to sit down with me, I listened, and I made the drink again myself. He came back the next day with flowers.",
+     "es": "Claro. El verano pasado un cliente empezó a gritar porque su pedido estaba mal. El café estaba abarrotado. Le pedí que se sentara conmigo, lo escuché y le preparé la bebida yo misma. Al día siguiente volvió con flores.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mr Bell",
+     "text": "Impressive. And a weakness?",
+     "es": "Impresionante. ¿Y un punto débil?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Josie",
+     "text": "I used to find it hard to ask for help. Now I tell my manager early, before a small problem becomes a big one.",
+     "es": "Antes me costaba pedir ayuda. Ahora se lo digo pronto a mi encargada, antes de que un problema pequeño se haga grande.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mr Bell",
+     "text": "Have you got any questions for us?",
+     "es": "¿Tienes alguna pregunta para nosotros?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Josie",
+     "text": "Yes. What does a really good first month look like in this job?",
+     "es": "Sí. ¿Cómo sería un primer mes realmente bueno en este puesto?",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Josie wants a job at an animal shelter. Listen: does she prove what she says, or does she only say it?",
+    "es": "Josie quiere trabajar en un refugio de animales. Escucha: ¿demuestra lo que dice o solo lo dice?"
+   },
+   "shadow": [
+    3,
+    7,
+    9
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "How does Josie answer \"why us?\"",
+     "options": [
+      "With something she saw herself",
+      "With information from the website",
+      "With the salary she wants"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She adopted her dog there and watched the staff.",
+      "es": "Adoptó allí a su perro y observó al personal."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What is the order of her café story?",
+     "options": [
+      "The problem, what she did, the result",
+      "The result, the problem, her feelings",
+      "What she did, the problem, the lesson"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Situation, action, result: the classic structure.",
+      "es": "Situación, acción, resultado: la estructura clásica."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why is her weakness a good answer?",
+     "options": [
+      "She explains how she manages it.",
+      "It isn't really a weakness at all.",
+      "It shows that she never needs help."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She says what she does about it now.",
+      "es": "Dice qué hace ahora para manejarlo."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What does her question at the end show?",
+     "options": [
+      "She wants to do the job well.",
+      "She doesn't understand the job.",
+      "She wants a holiday very soon."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It is about success in the job, not about benefits.",
+      "es": "Trata de hacerlo bien, no de beneficios."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "Can you give me an example of a difficult situation?",
+     "accept": [
+      "Can you give me an example of a difficult situation?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Questions that begin politely",
+   "explanation": {
+    "en": "In interviews, direct questions often become indirect: Could you tell me…? I'd like to know… Do you know…? After these beginnings the word order is the same as in a statement, and do, does and did disappear: Where is the office? > Could you tell me where the office is? What does the job involve? > Could you tell me what the job involves?",
+    "es": "En las entrevistas, las preguntas directas suelen hacerse indirectas: Could you tell me…? I'd like to know… Do you know…? Tras estos comienzos el orden es el de una afirmación, y do, does y did desaparecen: Where is the office? > Could you tell me where the office is? What does the job involve? > Could you tell me what the job involves?"
+   },
+   "table": {
+    "head": [
+     "Direct",
+     "Indirect"
+    ],
+    "rows": [
+     [
+      "What are the hours?",
+      "Could you tell me what the hours are?"
+     ],
+     [
+      "When did you leave?",
+      "I'd like to know when you left."
+     ],
+     [
+      "Is there a training period?",
+      "Could you tell me if there is a training period?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Do you know how many people applied?",
+     "es": "¿Sabe cuántas personas se postularon?"
+    },
+    {
+     "en": "Could you tell me when you'll make a decision?",
+     "es": "¿Podría decirme cuándo tomarán una decisión?"
+    }
+   ],
+   "watchOut": {
+    "en": "For yes/no questions use if or whether: Could you tell me if I need a car?",
+    "es": "Para preguntas de sí o no usa if o whether: Could you tell me if I need a car?"
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "Choose the correct question.",
+     "options": [
+      "Could you tell me what the salary is?",
+      "Could you tell me what is the salary?",
+      "Could you tell me what does the salary?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Statement order after \"tell me what\".",
+      "es": "Orden de afirmación tras «tell me what»."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "Do you know where the interview ___ (take) place?",
+     "accept": [
+      "takes",
+      "will take",
+      "is taking"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "does take"
+       ],
+       "feedback": {
+        "en": "No does in an indirect question: where it takes place.",
+        "es": "Sin does en la pregunta indirecta: where it takes place."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "The verb goes back to normal: takes.",
+      "es": "El verbo vuelve a su forma normal: takes."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "Could you tell me ___ I have to work at weekends?",
+     "accept": [
+      "if",
+      "whether"
+     ],
+     "explanation": {
+      "en": "A yes/no question: if or whether.",
+      "es": "Pregunta de sí o no: if o whether."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"Why did you leave your last job?\" becomes…",
+     "options": [
+      "I'd like to know why you left your last job.",
+      "I'd like to know why did you leave your last job.",
+      "I'd like to know why you did leave your last job."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Did disappears and leave becomes left.",
+      "es": "Did desaparece y leave pasa a left."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Tell me about a time when…",
+   "repeat": [
+    {
+     "text": "I've worked in a busy café for three years.",
+     "es": "Llevo tres años en una cafetería con mucho movimiento."
+    },
+    {
+     "text": "I used to find it hard to ask for help.",
+     "es": "Antes me costaba pedir ayuda."
+    },
+    {
+     "text": "Could you tell me what a normal day looks like?",
+     "es": "¿Podría decirme cómo es un día normal?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Answer three interview questions without stopping: tell me about yourself; give me an example of a problem you solved; what is your weakness? Finish with one question for the interviewer.",
+    "promptEs": "Responde a tres preguntas de entrevista sin parar: cuéntame sobre ti; ponme un ejemplo de un problema que resolviste; ¿cuál es tu punto débil? Termina con una pregunta para quien entrevista.",
+    "seconds": [
+     90,
+     130
+    ],
+    "think": "Choose the job first. Imagine the person in front of you: what do they need?",
+    "prepare": [
+     "who I am in two sentences",
+     "situation",
+     "action",
+     "result",
+     "weakness + what I do about it",
+     "my question"
+    ],
+    "model": "Of course. I'm a primary school teacher, and I've taught in the same school for five years. Before that I worked as a tour guide, so I'm used to large groups that don't listen! A problem I solved? Last year half of my class stopped doing homework. Instead of sending letters home, I asked the children why. It turned out that many of them shared one computer with their brothers and sisters. So I changed the tasks, and I opened the classroom for half an hour after lessons. In two months almost everybody was doing it again. As for a weakness, I find it hard to say no. I've started to answer \"let me check\" before I say yes, and it helps. And could I ask you something? What would you like the new teacher to change first?",
+    "followUps": [
+     "What would your last manager say about you?",
+     "Why should we choose you?",
+     "What did you learn from a mistake?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My example had a situation, an action and a result.",
+      "es": "Mi ejemplo tenía situación, acción y resultado."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My weakness was real and I said how I manage it.",
+      "es": "Mi punto débil era real y dije cómo lo manejo."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Solicité una beca.\" I applied ___ a scholarship.",
+     "accept": [
+      "for"
+     ],
+     "vocab": "w11-apply-for"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "Could you tell me where ___? (the office / be)",
+     "accept": [
+      "the office is"
+     ],
+     "explanation": {
+      "en": "Could you tell me + where + subject + verb.",
+      "es": "Could you tell me + where + sujeto + verbo."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Tengo mucha experiencia en ventas.\"",
+     "options": [
+      "I have a lot of experience in sales.",
+      "I have many experiences in sales.",
+      "I have a big experience of sales."
+     ],
+     "answer": 0,
+     "vocab": "w11-experience"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "Everybody has strengths and ___.",
+     "accept": [
+      "weaknesses"
+     ],
+     "vocab": "w11-weakness"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Do",
+      "you",
+      "know",
+      "how",
+      "many",
+      "people",
+      "they",
+      "are",
+      "going",
+      "to",
+      "hire?"
+     ],
+     "accept": [
+      "Do you know how many people they are going to hire?"
+     ],
+     "vocab": "w11-hire"
+    }
+   ]
+  }
+ ]
+}

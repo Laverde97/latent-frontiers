@@ -1,0 +1,531 @@
+{
+ "id": "w13-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Spontaneous responses",
+ "level": "B1",
+ "week": 13,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can react at once: gain time, show feeling and answer unexpected questions.",
+   "es": "Puedo reaccionar al instante: ganar tiempo, mostrar emoción y responder a preguntas inesperadas."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w13-off-the-top-of-my-head",
+  "w13-let-me-think",
+  "w13-its-hard-to-say",
+  "w13-good-for-you",
+  "w13-no-way",
+  "w13-never-mind",
+  "w13-what-a-shame",
+  "w13-id-rather-not-say"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Silence is not the enemy. A short sound such as \"Hmm, good question\" holds your turn while you think.",
+  "es": "El silencio no es el enemigo. Un sonido breve como «Hmm, good question» mantiene tu turno mientras piensas."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Buying time and reacting",
+   "items": [
+    "w13-off-the-top-of-my-head",
+    "w13-let-me-think",
+    "w13-its-hard-to-say",
+    "w13-good-for-you",
+    "w13-no-way",
+    "w13-never-mind",
+    "w13-what-a-shame",
+    "w13-id-rather-not-say"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "Someone asks how many people live in your city. You aren't sure.",
+     "options": [
+      "Off the top of my head, half a million.",
+      "Never mind, about half a million.",
+      "What a shame, about half a million."
+     ],
+     "answer": 0,
+     "vocab": "w13-off-the-top-of-my-head"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "\"How much do you earn?\" — \"I'd ___ not say, if you don't mind.\"",
+     "accept": [
+      "rather"
+     ],
+     "vocab": "w13-id-rather-not-say"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"My dog's run away.\"",
+     "options": [
+      "Oh no! When was that?",
+      "Good for you! Is it big?",
+      "Never mind. Buy another."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Never mind is too light for a real worry.",
+      "es": "Never mind es demasiado ligero para una preocupación real."
+     },
+     "vocab": "w13-never-mind"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "\"I've finally passed my driving test!\"",
+     "options": [
+      "Good for you!",
+      "What a shame!",
+      "It's hard to say."
+     ],
+     "answer": 0,
+     "vocab": "w13-good-for-you"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "What a ___! The concert's been cancelled.",
+     "accept": [
+      "shame",
+      "pity"
+     ],
+     "vocab": "w13-what-a-shame"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Ninety seconds on the spot",
+   "lines": [
+    {
+     "speaker": "Host",
+     "text": "Ready? No thinking! What's the best smell in the world?",
+     "es": "¿Listo? ¡Sin pensar! ¿Cuál es el mejor olor del mundo?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ambrose",
+     "text": "Ooh, let me think… Rain on a hot road.",
+     "es": "Uy, déjame pensar… Lluvia sobre una carretera caliente.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Host",
+     "text": "Nice. What would you save from a fire? People and pets are safe.",
+     "es": "Bonito. ¿Qué salvarías de un incendio? Personas y mascotas están a salvo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ambrose",
+     "text": "Hmm, good question. My grandmother's recipe book. She can't spell, and it's hilarious.",
+     "es": "Mmm, buena pregunta. El libro de recetas de mi abuela. No sabe ortografía y es graciosísimo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Host",
+     "text": "How many teeth has a cat got?",
+     "es": "¿Cuántos dientes tiene un gato?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ambrose",
+     "text": "Off the top of my head… thirty? It's hard to say. Mine doesn't open its mouth for me.",
+     "es": "Así, de memoria… ¿treinta? Es difícil decirlo. El mío no me abre la boca.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Host",
+     "text": "It is thirty! What's the last lie you told?",
+     "es": "¡Son treinta! ¿Cuál es la última mentira que has dicho?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ambrose",
+     "text": "I'd rather not say. Oh, all right. I told my wife that I'd be home by now.",
+     "es": "Prefiero no decirlo. Bueno, está bien. Le dije a mi mujer que a estas horas estaría en casa.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Host",
+     "text": "She's on line two!",
+     "es": "¡Está en la línea dos!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ambrose",
+     "text": "No way!",
+     "es": "¡No puede ser!",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "On a radio game, a guest must answer strange questions without preparing. How does he gain time?",
+    "es": "En un juego de radio, un invitado responde preguntas raras sin prepararse. ¿Cómo gana tiempo?"
+   },
+   "shadow": [
+    1,
+    3,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Which phrase shows that his answer about the cat is a guess?",
+     "options": [
+      "Off the top of my head",
+      "Mine doesn't open its mouth",
+      "It is thirty"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It means without checking.",
+      "es": "Significa sin comprobarlo."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How does he answer the question about the lie?",
+     "options": [
+      "He refuses, then answers.",
+      "He tells another lie.",
+      "He changes the subject."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"I'd rather not say. Oh, all right.\"",
+      "es": "«I'd rather not say. Oh, all right»."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why does he say \"No way!\" at the end?",
+     "options": [
+      "He is really surprised.",
+      "He doesn't want to talk.",
+      "He doesn't agree."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Here it shows surprise, not refusal.",
+      "es": "Aquí muestra sorpresa, no negativa."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What does he add to most of his answers?",
+     "options": [
+      "A personal detail",
+      "A correct fact",
+      "A long pause"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "His grandmother, his cat and his wife all appear.",
+      "es": "Aparecen su abuela, su gato y su mujer."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "Off the top of my head, I'd say thirty.",
+     "accept": [
+      "Off the top of my head, I'd say thirty."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Reacting with so, neither and short questions",
+   "explanation": {
+    "en": "To say \"me too\", repeat the auxiliary: I love it. So do I. I can't swim. Neither can I. To disagree lightly: I don't like it. Oh, I do. To show interest: I've sold my car. Have you? The auxiliary always comes from the first sentence; if there isn't one, use do, does or did.",
+    "es": "Para decir «yo también», repite el auxiliar: I love it. So do I. I can't swim. Neither can I. Para discrepar suavemente: I don't like it. Oh, I do. Para mostrar interés: I've sold my car. Have you? El auxiliar siempre sale de la primera frase; si no hay, usa do, does o did."
+   },
+   "table": {
+    "head": [
+     "They say",
+     "The same for you",
+     "Different for you"
+    ],
+    "rows": [
+     [
+      "I'm tired.",
+      "So am I.",
+      "I'm not."
+     ],
+     [
+      "I went to bed late.",
+      "So did I.",
+      "I didn't."
+     ],
+     [
+      "I haven't got a car.",
+      "Neither have I.",
+      "I have."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "\"I can't stand hospitals.\" \"Neither can my mum.\"",
+     "es": "«No soporto los hospitales.» «Mi madre tampoco.»"
+    },
+    {
+     "en": "\"I've never been there.\" \"Haven't you? It's lovely.\"",
+     "es": "«Nunca he estado allí.» «¿No? Es precioso.»"
+    }
+   ],
+   "watchOut": {
+    "en": "\"Me too\" and \"me neither\" are always possible in conversation. \"Neither do I\" is already negative: don't say \"neither don't I\".",
+    "es": "«Me too» y «me neither» siempre valen en conversación. «Neither do I» ya es negativo: no digas «neither don't I»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "\"I'm really hungry.\" — \"So ___ I.\"",
+     "accept": [
+      "am"
+     ],
+     "explanation": {
+      "en": "I'm = am.",
+      "es": "I'm = am."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "\"I didn't sleep well.\" — \"Neither ___ I.\"",
+     "accept": [
+      "did"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "didn't"
+       ],
+       "feedback": {
+        "en": "Neither is already negative: neither did I.",
+        "es": "Neither ya es negativo: neither did I."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Didn't sleep: the auxiliary is did.",
+      "es": "Didn't sleep: el auxiliar es did."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "A friend says: \"I love cold pizza.\" You don't. Disagree lightly:",
+     "options": [
+      "Oh, I don't.",
+      "Neither do I.",
+      "So don't I."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Light disagreement with the auxiliary.",
+      "es": "Desacuerdo suave con el auxiliar."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"We've bought a farm!\" — Show interest.",
+     "options": [
+      "Have you? Where?",
+      "Did you have? Where?",
+      "Do you? Where?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The auxiliary is have.",
+      "es": "El auxiliar es have."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "gap",
+     "prompt": "\"My brother works nights.\" — \"So ___ mine.\"",
+     "accept": [
+      "does"
+     ],
+     "explanation": {
+      "en": "Works: does.",
+      "es": "Works: does."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "interaction",
+   "title": "The surprise phone-in",
+   "dialogue": "d-w13-the-surprise-phone-in",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "No preparation",
+   "repeat": [
+    {
+     "text": "Hmm, good question. Let me think.",
+     "es": "Mmm, buena pregunta. Déjame pensar."
+    },
+    {
+     "text": "Off the top of my head, I'd say twenty.",
+     "es": "Así, sin pensarlo, diría que veinte."
+    },
+    {
+     "text": "Neither do I, to be honest.",
+     "es": "Yo tampoco, la verdad."
+    }
+   ],
+   "challenge": {
+    "prompt": "Answer these questions one after another, without notes and without stopping: What is the best smell in the world? What would you save from a fire? What's something that everyone loves and you don't? What did you want to be when you were seven?",
+    "promptEs": "Responde a estas preguntas seguidas, sin notas y sin parar: ¿cuál es el mejor olor del mundo?, ¿qué salvarías de un incendio?, ¿qué le gusta a todos menos a ti?, ¿qué querías ser a los siete años?",
+    "seconds": [
+     60,
+     100
+    ],
+    "think": "Don't prepare. Take one breath and start.",
+    "prepare": [
+     "let me think",
+     "off the top of my head",
+     "to be honest",
+     "it's hard to say"
+    ],
+    "model": "The best smell? Ooh, let me think. Bread, obviously, but everybody says bread. I'd say a new book in an old library. What would I save from a fire? Hmm. Off the top of my head, my hard drive, which is a bit sad. No, wait, my grandfather's hat. Something everyone loves and I don't: beaches. I know, I know! I'm sorry! It's the sand. It gets everywhere, and I find it in my shoes in December. And when I was seven… that's easy, I wanted to be a traffic light. Not a police officer, a traffic light. I liked the idea of people waiting for me.",
+    "followUps": [
+     "What's the strangest food you've eaten?",
+     "Convince me to visit your street.",
+     "If you could ask an animal one question, what would it be?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I started each answer within three seconds.",
+      "es": "Empecé cada respuesta en menos de tres segundos."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I added one personal detail to every answer.",
+      "es": "Añadí un detalle personal a cada respuesta."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"I can't dance.\" — \"Neither ___ I.\"",
+     "accept": [
+      "can"
+     ],
+     "explanation": {
+      "en": "Can't is negative: neither can I.",
+      "es": "Can't es negativo: neither can I."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Déjalo, no importa.\" Never ___.",
+     "accept": [
+      "mind"
+     ],
+     "vocab": "w13-never-mind"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"¡Bien hecho!\" after good news:",
+     "options": [
+      "Good for you!",
+      "Well for you!",
+      "What a shame!"
+     ],
+     "answer": 0,
+     "vocab": "w13-good-for-you"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "\"Prefiero no decirlo.\" I'd ___ not say.",
+     "accept": [
+      "rather"
+     ],
+     "vocab": "w13-id-rather-not-say"
+    },
+    {
+     "id": "q5",
+     "type": "mcq",
+     "prompt": "\"I had eggs for breakfast.\" — Same for you:",
+     "options": [
+      "So did I.",
+      "So had I.",
+      "So I did."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Had is the main verb here, so the auxiliary is did.",
+      "es": "Had es el verbo principal: el auxiliar es did."
+     }
+    }
+   ]
+  }
+ ]
+}

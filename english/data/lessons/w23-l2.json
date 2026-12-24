@@ -1,0 +1,579 @@
+{
+ "id": "w23-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Implicit language",
+ "level": "C1",
+ "week": 23,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can work out what is presupposed, implied and deliberately left unsaid.",
+   "es": "Puedo deducir lo que se presupone, se insinúa y se calla a propósito."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w23-presuppose",
+  "w23-insinuate",
+  "w23-a-loaded-question",
+  "w23-conspicuous-by-its-absence",
+  "w23-damn-with-faint-praise",
+  "w23-to-be-economical-with-the-truth",
+  "w23-read-into"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Take one headline a day and write what it presupposes. \"Minister finally tells truth\" says at least three things.",
+  "es": "Toma un titular al día y escribe qué presupone. «Minister finally tells truth» dice al menos tres cosas."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "reading",
+   "title": "What a sentence carries in its pockets",
+   "text": "\"Has your brother stopped drinking?\" There's no safe answer to this question. Yes means that he used to; no means that he still does. The sentence has carried something in its pocket, past the customs officer, and by answering at all you've accepted the goods. Linguists call this a presupposition, and the language is full of small words that carry them: *stop, again, even, still, only, manage, realise*. \"Even Paul understood it\" insults Paul without touching him.\n\nImplication works in another way. It depends on what one might have expected to be said. The classic case is the reference letter. \"Mr Dawes was punctual, and his handwriting is excellent.\" Nobody has said a word against Mr Dawes, and he won't get the job. The reader assumes that whoever wrote the letter knew what was wanted, and is telling us, by omission, that there was nothing else.\n\nWhat makes implication so useful, and so irritating, is that it can be denied. \"I only said that he was punctual.\" This is why people who fear lawyers, voters or their mothers-in-law become masters of it. A presupposition is harder to take back; an insult, once it has been said plainly, is impossible to.\n\nSilence can carry as much as either. A notice in the village where I grew up said, \"The beach is clean again. The council thanks all visitors for their help.\" My grandfather, who lived two hundred metres from the sand, stood in front of it for a long time. \"Visitors,\" he said at last. It hadn't occurred to him before that the sign, in its polite way, was talking about us.",
+   "glossary": {
+    "customs": "aduana",
+    "goods": "mercancía",
+    "reference letter": "carta de recomendación",
+    "punctual": "puntual",
+    "omission": "omisión"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "Why is there \"no safe answer\" to the first question?",
+     "options": [
+      "Both answers accept that he used to drink.",
+      "The question is grammatically wrong.",
+      "The brother may be listening to them."
+     ],
+     "answer": 0,
+     "quote": [
+      "\"Has your brother stopped drinking?\" There's no safe answer to this question. Yes means that he used to; no means that he still does. The sentence has carried something in its pocket, past the customs officer, and by answering at all you've accepted the goods. Linguists call this a presupposition, and the language is full of small words that carry them: *stop, again, even, still, only, manage, realise*. \"Even Paul understood it\" insults Paul without touching him."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What does \"Even Paul understood it\" presuppose?",
+     "options": [
+      "Paul wasn't expected to.",
+      "Paul is an excellent teacher.",
+      "Nobody else understood it."
+     ],
+     "answer": 0,
+     "quote": [
+      "\"Has your brother stopped drinking?\" There's no safe answer to this question. Yes means that he used to; no means that he still does. The sentence has carried something in its pocket, past the customs officer, and by answering at all you've accepted the goods. Linguists call this a presupposition, and the language is full of small words that carry them: *stop, again, even, still, only, manage, realise*. \"Even Paul understood it\" insults Paul without touching him."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "How does the reference letter communicate a criticism?",
+     "options": [
+      "By leaving out what a reader would expect",
+      "By using words with a double meaning",
+      "By describing his handwriting as bad"
+     ],
+     "answer": 0,
+     "quote": [
+      "Implication works in another way. It depends on what one might have expected to be said. The classic case is the reference letter. \"Mr Dawes was punctual, and his handwriting is excellent.\" Nobody has said a word against Mr Dawes, and he won't get the job. The reader assumes that whoever wrote the letter knew what was wanted, and is telling us, by omission, that there was nothing else."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "Why do some people prefer implication to plain statement?",
+     "options": [
+      "They can deny it later.",
+      "It is easier to translate.",
+      "It needs fewer words."
+     ],
+     "answer": 0,
+     "quote": [
+      "What makes implication so useful, and so irritating, is that it can be denied. \"I only said that he was punctual.\" This is why people who fear lawyers, voters or their mothers-in-law become masters of it. A presupposition is harder to take back; an insult, once it has been said plainly, is impossible to."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "What did the grandfather realise about the notice?",
+     "options": [
+      "It criticised locals by silence.",
+      "It had been written by a visitor.",
+      "It invited locals to clean the beach."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Only visitors are thanked, so the silence suggests that the locals didn't help.",
+      "es": "Solo se agradece a los visitantes: el silencio sugiere que los vecinos no ayudaron."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "vocab",
+   "title": "Saying without saying",
+   "items": [
+    "w23-presuppose",
+    "w23-insinuate",
+    "w23-a-loaded-question",
+    "w23-conspicuous-by-its-absence",
+    "w23-damn-with-faint-praise",
+    "w23-to-be-economical-with-the-truth",
+    "w23-read-into"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"The costumes were clean, and the interval was the right length.\" The critic is…",
+     "options": [
+      "damning the play with faint praise.",
+      "being economical with the truth.",
+      "asking a loaded question."
+     ],
+     "answer": 0,
+     "vocab": "w23-damn-with-faint-praise"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "She only said \"fine\". Don't read too much ___ it.",
+     "accept": [
+      "into"
+     ],
+     "vocab": "w23-read-into"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Why do you always spoil everything?\" is…",
+     "options": [
+      "a loaded question.",
+      "an example of faint praise.",
+      "a polite euphemism."
+     ],
+     "answer": 0,
+     "vocab": "w23-a-loaded-question"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "The report describes every success. The failures are conspicuous by their ___.",
+     "accept": [
+      "absence"
+     ],
+     "vocab": "w23-conspicuous-by-its-absence"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"The witness was economical with the truth\" is a careful way to say that she…",
+     "options": [
+      "lied, or hid something.",
+      "spoke very briefly.",
+      "saved some money."
+     ],
+     "answer": 0,
+     "vocab": "w23-to-be-economical-with-the-truth"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "listening",
+   "title": "Three voicemails and a will",
+   "lines": [
+    {
+     "speaker": "Hilary",
+     "text": "Hello, it's only me. I just wondered whether the oven at your new flat has the same sort of door as mine had. And do you still have the number of that glass man?",
+     "es": "Hola, soy yo. Solo me preguntaba si el horno de tu departamento nuevo tiene la misma clase de puerta que tenía el mío. ¿Y todavía tienes el número del señor de los vidrios?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Coach",
+     "text": "About Saturday. Look, the lads all turned up, which was great, and the weather was kind to us. And nobody was sent off this time.",
+     "es": "Sobre el sábado. Mira, los chicos vinieron todos, genial, y el tiempo acompañó. Y esta vez no expulsaron a nadie.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Neighbour",
+     "text": "Just to let you know that your cat has settled in beautifully. We've bought her a little basket. She's called Duchess now.",
+     "es": "Solo para decirte que tu gata se ha adaptado de maravilla. Le hemos comprado una cestita. Ahora se llama Duchess.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Solicitor",
+     "text": "Your aunt has left you the piano, Mr Trelawney. She asked me to add that you'd know why.",
+     "es": "Su tía le ha dejado el piano, señor Trelawney. Me pidió que añadiera que usted sabría por qué.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Four short recordings. In each one the important information is not stated. Pause after each and say in one sentence what really happened.",
+    "es": "Cuatro grabaciones breves. En cada una lo importante no se dice. Haz pausa tras cada una y di en una frase qué pasó de verdad."
+   },
+   "shadow": [
+    0,
+    1,
+    3
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What do we infer about Hilary's oven?",
+     "options": [
+      "Something has happened to its door.",
+      "It is exactly the same as the new one.",
+      "She wants to sell it to her friend."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Mine had\", in the past, and the number of the glass man give it away.",
+      "es": "«Mine had», en pasado, y el número del señor de los vidrios lo delatan."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does the coach avoid saying?",
+     "options": [
+      "They lost the match.",
+      "Two players were sent off.",
+      "The match was cancelled."
+     ],
+     "answer": 0,
+     "quote": [
+      "About Saturday. Look, the lads all turned up, which was great, and the weather was kind to us. And nobody was sent off this time."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "\"Nobody was sent off this time\" presupposes that…",
+     "options": [
+      "somebody was sent off before.",
+      "the referee was very strict.",
+      "nobody played well."
+     ],
+     "answer": 0,
+     "quote": [
+      "About Saturday. Look, the lads all turned up, which was great, and the weather was kind to us. And nobody was sent off this time."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What has the neighbour done, without admitting it?",
+     "options": [
+      "Kept the cat as her own",
+      "Found the cat a new home far away",
+      "Given the cat a bath"
+     ],
+     "answer": 0,
+     "quote": [
+      "Just to let you know that your cat has settled in beautifully. We've bought her a little basket. She's called Duchess now."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "What makes the solicitor's message so powerful?",
+     "options": [
+      "It hints at a private story.",
+      "The piano is very valuable.",
+      "The aunt disliked music."
+     ],
+     "answer": 0,
+     "quote": [
+      "Your aunt has left you the piano, Mr Trelawney. She asked me to add that you'd know why."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "Just to let you know that your cat has settled in beautifully.",
+     "accept": [
+      "Just to let you know that your cat has settled in beautifully."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "grammar",
+   "title": "Triggers: again, still, even, only, manage to, no longer",
+   "explanation": {
+    "en": "Some words carry information without stating it. Again / stop / start: something happened before. Still / no longer / not any more: it was true earlier. Even X: X was the least likely. Only: less than expected, or nobody else. Manage to: it was difficult. Realise, regret, admit + that: what follows is presented as a fact. Compare: He claimed that she had left (we don't know); he realised that she had left (she had).",
+    "es": "Algunas palabras llevan información sin declararla. Again / stop / start: ya había ocurrido. Still / no longer / not any more: antes era así. Even X: X era lo menos probable. Only: menos de lo esperado o nadie más. Manage to: costó. Realise, regret, admit + that: lo que sigue se presenta como hecho. Compara: He claimed that she had left (no lo sabemos); he realised that she had left (se había ido)."
+   },
+   "table": {
+    "head": [
+     "Sentence",
+     "Presupposition"
+    ],
+    "rows": [
+     [
+      "She's late again.",
+      "She has been late before."
+     ],
+     [
+      "Only Ana came.",
+      "More people were expected."
+     ],
+     [
+      "He managed to open it.",
+      "It was difficult."
+     ],
+     [
+      "They no longer speak.",
+      "They used to."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Even the dog refused the cake.",
+     "es": "Hasta el perro rechazó el pastel."
+    },
+    {
+     "en": "She realised that nobody had told him.",
+     "es": "Se dio cuenta de que nadie se lo había dicho."
+    }
+   ],
+   "watchOut": {
+    "en": "\"I no longer live there\" (before the verb) = \"I don't live there any more\" (at the end). Not \"I don't live there no longer\".",
+    "es": "«I no longer live there» (antes del verbo) = «I don't live there any more» (al final). No «I don't live there no longer»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "Which sentence tells us as a fact that he had lied?",
+     "options": [
+      "She realised that he had lied.",
+      "She claimed that he had lied.",
+      "She suspected that he had lied."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Realise presents its content as true.",
+      "es": "Realise presenta su contenido como cierto."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"He managed to be polite\" suggests that…",
+     "options": [
+      "it wasn't easy for him.",
+      "he is a manager.",
+      "he is always polite."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Manage to = succeed with difficulty.",
+      "es": "Manage to = lograr con dificultad."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "They used to be friends, but they ___ longer speak.",
+     "accept": [
+      "no"
+     ],
+     "explanation": {
+      "en": "No longer + verb.",
+      "es": "No longer + verbo."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "I didn't think that anyone would laugh, but ___ my grandmother did, and she never laughs.",
+     "accept": [
+      "even"
+     ],
+     "explanation": {
+      "en": "Even marks the least expected case.",
+      "es": "Even marca el caso menos esperado."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"When did you start telling the truth?\" presupposes that…",
+     "options": [
+      "you weren't telling it before.",
+      "you have always told it.",
+      "the speaker believes nobody."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Start: the situation was different before.",
+      "es": "Start: antes era distinto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "The reference letter",
+   "repeat": [
+    {
+     "text": "Don't read too much into it.",
+     "es": "No saques conclusiones de más."
+    },
+    {
+     "text": "An apology was conspicuous by its absence.",
+     "es": "Una disculpa brillaba por su ausencia."
+    },
+    {
+     "text": "Nobody was sent off this time.",
+     "es": "Esta vez no expulsaron a nadie."
+    }
+   ],
+   "challenge": {
+    "prompt": "Leave two messages about the same person who has applied for a job: a cook, a babysitter or a surgeon. In the first, recommend them warmly and clearly. In the second, say nothing negative at all and still make sure that nobody will hire them. Then explain which words did the work.",
+    "promptEs": "Deja dos mensajes sobre la misma persona que pide un empleo: cocinero, niñera o cirujana. En el primero, recomiéndala con claridad. En el segundo, no digas nada negativo y logra que nadie la contrate. Luego explica qué palabras hicieron el trabajo.",
+    "seconds": [
+     100,
+     150
+    ],
+    "prepare": [
+     "message 1: warm",
+     "message 2: faint praise, omission, again / even / this time",
+     "my explanation"
+    ],
+    "model": "Message one. I'm ringing about Dominic, who cooked for us for three years. Take him. He's fast, he's clean, he doesn't shout, and people still ask me for his lentil soup. If he ever wants to come back, I'll build him a kitchen. Now, message two, same Dominic. Hello, yes, Dominic. He worked here, that's right. He was always on time. He has lovely knives of his own. I can honestly say that we had no complaints at all in the last month. He's very fond of cream. And he's got a car, which can be useful, if somebody needs to be taken somewhere. So, what did I do there? I never said that he couldn't cook. I just talked about everything around it, so the food was conspicuous by its absence. \"In the last month\" presupposes that the other months weren't so quiet. And the car, well, I only said that it was useful. If you're thinking of a hospital, that's you reading something into it.",
+    "followUps": [
+     "Is it more honest to refuse to write a reference?",
+     "Which of these signals would disappear in your first language?",
+     "When has silence told you something important?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The second message contained nothing openly negative.",
+      "es": "El segundo mensaje no contenía nada abiertamente negativo."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I explained the mechanism behind each hint.",
+      "es": "Expliqué el mecanismo de cada indirecta."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "\"Even Paul passed\" presupposes that Paul…",
+     "options": [
+      "wasn't expected to pass.",
+      "was the best student.",
+      "failed the exam before."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Even marks the least expected case.",
+      "es": "Even señala el caso menos esperado."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "She ___ to finish, although it was very hard. (= succeeded)",
+     "accept": [
+      "managed"
+     ],
+     "explanation": {
+      "en": "Manage to = succeed with difficulty.",
+      "es": "Manage to = lograr con esfuerzo."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "To \"damn with ___ praise\" is to praise so little that it hurts.",
+     "accept": [
+      "faint"
+     ],
+     "vocab": "w23-damn-with-faint-praise"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"He claimed that he was ill.\" Was he?",
+     "options": [
+      "We don't know.",
+      "Yes, he was.",
+      "No, he wasn't."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Claim doesn't present it as a fact.",
+      "es": "Claim no lo presenta como un hecho."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "We",
+      "no",
+      "longer",
+      "speak",
+      "to",
+      "each",
+      "other."
+     ],
+     "accept": [
+      "We no longer speak to each other."
+     ]
+    }
+   ]
+  }
+ ]
+}

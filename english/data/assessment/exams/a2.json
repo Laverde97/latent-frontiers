@@ -1,0 +1,1626 @@
+{
+ "id": "a2",
+ "level": "A2",
+ "title": "A2 English exam (Assessment Center)",
+ "accent": "en-US",
+ "note": "Original items. Indicative result, not a certification or an official level.",
+ "passRule": {
+  "autoMin": 0.6,
+  "selfMin": 2.5
+ },
+ "review": {
+  "status": "pending-human-review"
+ },
+ "sections": [
+  {
+   "id": "reading",
+   "skill": "reading",
+   "title": {
+    "en": "Reading",
+    "es": "Comprensión lectora"
+   },
+   "intro": {
+    "en": "Read the texts and answer.",
+    "es": "Lee los textos y responde."
+   },
+   "forms": [
+    {
+     "id": "A",
+     "passages": [
+      {
+       "id": "p1",
+       "text": "Hi Ana,\n\nI'm back from Edinburgh! We went by train because it was cheaper than flying, but the journey took almost five hours. The weather was cold, but the city was beautiful. On Saturday we visited the castle. There were so many people that we waited an hour to get in! On Sunday we took a bus tour, and in the evening we had dinner with my old teacher, who lives there now. The hotel was small and quite expensive, but the breakfast was great.\n\nNext month I'm going to visit my cousin in Dublin for three days. She has a spare room. Do you want to come? Let me know before Friday, because the flights are still cheap.\n\nLove, Kate",
+       "items": [
+        {
+         "id": "ra11",
+         "type": "mcq",
+         "prompt": "Why did Kate travel to Edinburgh by train?",
+         "options": [
+          "It cost less than the plane",
+          "It was faster than the plane",
+          "She doesn't like flying"
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "The email says the train was cheaper than flying. It was slow: almost five hours.",
+          "es": "El correo dice que el tren era más barato que el avión. Fue lento: casi cinco horas."
+         },
+         "lesson": "w08-l3"
+        },
+        {
+         "id": "ra12",
+         "type": "mcq",
+         "prompt": "What was the problem at the castle?",
+         "options": [
+          "There was a long wait",
+          "It was closed on Saturday",
+          "The tickets were expensive"
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "They waited an hour because there were so many people.",
+          "es": "Esperaron una hora porque había muchísima gente."
+         },
+         "lesson": "w05-l5"
+        },
+        {
+         "id": "ra13",
+         "type": "mcq",
+         "prompt": "Why does Kate want an answer before Friday?",
+         "options": [
+          "The price of the flights may go up",
+          "Her cousin is leaving on Friday",
+          "The room is only free this week"
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "The flights are \"still cheap\": she thinks that may change.",
+          "es": "Los vuelos \"siguen baratos\": piensa que eso puede cambiar."
+         },
+         "lesson": "w06-l3"
+        }
+       ]
+      },
+      {
+       "id": "p2",
+       "text": "RIVERSIDE SPORTS CENTER — SUMMER CLASSES\n\nSwimming for beginners: Mondays and Wednesdays, 6:30–7:30 pm. $40 a month. Bring your own towel. Yoga: Tuesdays, 7–8 am, and Saturdays, 10–11 am. $30 a month. You can borrow a mat at the front desk. Tennis: Saturdays only, 9–11 am. $55 a month, including balls and rackets.\n\nYour first class is free, but you have to book it online. Students pay half price from Monday to Friday; there are no discounts on weekends. If you can't come, please cancel at least 24 hours before. We are closed from July 28 to August 3 for repairs.",
+       "items": [
+        {
+         "id": "ra21",
+         "type": "mcq",
+         "prompt": "Marta works from 9 to 6 every weekday, and she is never free in the evening. She has free time on weekend mornings and doesn't want to spend more than $35 a month. Which class is best for her?",
+         "options": [
+          "Yoga",
+          "Swimming",
+          "Tennis"
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "Yoga has a Saturday class at 10 and costs $30. Tennis costs $55.",
+          "es": "Yoga tiene clase el sábado a las 10 y cuesta 30 dólares. Tenis cuesta 55."
+         },
+         "lesson": "w06-l4"
+        },
+        {
+         "id": "ra22",
+         "type": "mcq",
+         "prompt": "What do you need to bring?",
+         "options": [
+          "A towel for swimming",
+          "A mat for yoga",
+          "A racket for tennis"
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "You can borrow a mat, and rackets are included, but you need your own towel.",
+          "es": "La esterilla se presta y las raquetas están incluidas, pero la toalla la llevas tú."
+         },
+         "lesson": "w07-l2"
+        },
+        {
+         "id": "ra23",
+         "type": "mcq",
+         "prompt": "When do students pay half price?",
+         "options": [
+          "On weekdays",
+          "On Saturdays",
+          "In their first class"
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "Half price is only from Monday to Friday. The first class is free for everybody.",
+          "es": "La mitad de precio es solo de lunes a viernes. La primera clase es gratis para todos."
+         },
+         "lesson": "w07-l3"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "passages": [
+      {
+       "id": "p1",
+       "text": "Hello Tom,\n\nThanks for your message. I started my new job at the bookstore last Monday! I was nervous on the first day because I arrived late: I took the wrong bus. But my boss was very friendly, and nobody was angry. I work in the children's section with a man called Victor. He knows every book in the store!\n\nI finish at four, so I have more free time than before. Yesterday I bought a second-hand guitar, and I'm going to take lessons on Thursdays. The only problem is the pay: it isn't better than in my old job.\n\nMy birthday is on the 14th and I'm having a small party at home. Can you come? If you do, please bring some music, but no food. My mother is cooking!\n\nBest, Nina",
+       "items": [
+        {
+         "id": "rb11",
+         "type": "mcq",
+         "prompt": "Why was Nina late on her first day?",
+         "options": [
+          "She got on the wrong bus",
+          "She got up late",
+          "She was too nervous to go"
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "She took the wrong bus. She was nervous because she arrived late.",
+          "es": "Se subió al autobús equivocado. Estaba nerviosa por llegar tarde."
+         },
+         "lesson": "w05-l3"
+        },
+        {
+         "id": "rb12",
+         "type": "mcq",
+         "prompt": "What is better in her new job?",
+         "options": [
+          "She has more free time",
+          "She earns more money",
+          "She works alone"
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "She finishes at four. The pay isn't better, and she works with Victor.",
+          "es": "Termina a las cuatro. El sueldo no es mejor y trabaja con Victor."
+         },
+         "lesson": "w08-l3"
+        },
+        {
+         "id": "rb13",
+         "type": "mcq",
+         "prompt": "What should Tom bring to the party?",
+         "options": [
+          "Something to hear",
+          "Something to eat",
+          "Something to read"
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "She asks for music and says no food, because her mother is cooking.",
+          "es": "Pide música y nada de comida, porque cocina su madre."
+         },
+         "lesson": "w06-l3"
+        }
+       ]
+      },
+      {
+       "id": "p2",
+       "text": "GREENHILL HOSTEL — INFORMATION FOR GUESTS\n\nCheck-in is from 3 pm. If you arrive earlier, you can leave your bags in the office. Check-out is before 11 am. Breakfast: 7:30–9:30, included in the price. Lunch and dinner are not available, but guests can use the kitchen until 10 pm. Please wash everything you use.\n\nWi-Fi is free in all the rooms. You can rent a towel for £2 and a bike for £12 a day. The front door closes at midnight; after that, use the code on your key card. Quiet hours are from 11 pm to 7 am. The number 8 bus to the city centre stops outside every fifteen minutes; the last one leaves at 11:20 pm.",
+       "items": [
+        {
+         "id": "rb21",
+         "type": "mcq",
+         "prompt": "You arrive at one o'clock in the afternoon. What can you do?",
+         "options": [
+          "Leave your luggage",
+          "Go to your room",
+          "Have lunch in the hostel"
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "Rooms are ready from 3 pm, but the office keeps your bags.",
+          "es": "Las habitaciones están desde las 3, pero guardan las maletas en la oficina."
+         },
+         "lesson": "w07-l2"
+        },
+        {
+         "id": "rb22",
+         "type": "mcq",
+         "prompt": "What do guests pay extra for?",
+         "options": [
+          "A towel",
+          "Breakfast",
+          "Wi-Fi"
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "A towel costs £2. Breakfast is included and Wi-Fi is free.",
+          "es": "La toalla cuesta 2 libras. El desayuno está incluido y el wifi es gratis."
+         },
+         "lesson": "w07-l2"
+        },
+        {
+         "id": "rb23",
+         "type": "mcq",
+         "prompt": "You want to come back to the hostel at half past twelve at night. What do you need?",
+         "options": [
+          "The code on your card",
+          "The number 8 bus",
+          "Help from the office"
+         ],
+         "answer": 0,
+         "explanation": {
+          "en": "The door closes at midnight, and then you use the code. The last bus is at 11:20.",
+          "es": "La puerta se cierra a medianoche y luego se usa el código. El último autobús sale a las 11:20."
+         },
+         "lesson": "w07-l1"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "skill": "listening",
+   "title": {
+    "en": "Listening",
+    "es": "Comprensión auditiva"
+   },
+   "intro": {
+    "en": "Listen to each message and answer. Four speakers are American; Emma, from London, uses British English. The browser's voices are synthetic, so the accent depends on your device. You can replay each message.",
+    "es": "Escucha cada mensaje y responde. Cuatro hablantes son estadounidenses; Emma, de Londres, usa inglés británico. Las voces del navegador son sintéticas, así que el acento depende de tu dispositivo. Puedes repetir cada mensaje."
+   },
+   "forms": [
+    {
+     "id": "A",
+     "items": [
+      {
+       "id": "la1",
+       "type": "mcq",
+       "prompt": "What do passengers for Denver have to do?",
+       "options": [
+        "Go to a different gate",
+        "Wait for two more hours",
+        "Show their passports again"
+       ],
+       "answer": 0,
+       "audio": "Good afternoon. This is an announcement for passengers on flight two one six to Denver. Your flight is now leaving from gate nineteen, not gate nine. Please go to gate nineteen now. We are going to start boarding in ten minutes. We are sorry for the change, and we wish you a pleasant flight.",
+       "explanation": {
+        "en": "The flight is on time, but it leaves from gate 19, not gate 9.",
+        "es": "El vuelo sale a su hora, pero por la puerta 19, no por la 9."
+       },
+       "lesson": "w07-l1"
+      },
+      {
+       "id": "la2",
+       "type": "mcq",
+       "prompt": "When is Mr. Lee's new appointment?",
+       "options": [
+        "Thursday at 11:15",
+        "Tuesday at 11:15",
+        "Thursday at 10:50"
+       ],
+       "answer": 0,
+       "audio": "Hello, this is a message for Mr. Lee. I'm calling from Doctor Harris's office. I'm afraid the doctor can't see you on Tuesday because she is sick. We have another appointment on Thursday at eleven fifteen. Please arrive ten minutes early, because you have to fill out a form. If that time isn't good for you, call us back today. Thank you.",
+       "explanation": {
+        "en": "Tuesday is the old day. The new one is Thursday at 11:15; he should arrive ten minutes before.",
+        "es": "El martes era la cita anterior. La nueva es el jueves a las 11:15; debe llegar diez minutos antes."
+       },
+       "lesson": "w07-l4"
+      },
+      {
+       "id": "la3",
+       "type": "mcq",
+       "prompt": "What does the woman want to do with the shoes?",
+       "options": [
+        "Get a bigger pair",
+        "Get her money back",
+        "Give them to her sister"
+       ],
+       "answer": 0,
+       "audio": "Hi. I bought these shoes here last Saturday, but they're too small. I tried them on in the store and they were fine, but now they hurt after ten minutes! I really like them, so I don't want a refund. Do you have the same shoes in a seven and a half? Here's my receipt.",
+       "explanation": {
+        "en": "She doesn't want a refund: she asks for the same shoes in another size.",
+        "es": "No quiere que le devuelvan el dinero: pide los mismos zapatos en otra talla."
+       },
+       "lesson": "w07-l3"
+      },
+      {
+       "id": "la4",
+       "type": "mcq",
+       "prompt": "What was the best part of Ben's vacation?",
+       "options": [
+        "The food",
+        "The beach",
+        "The hotel"
+       ],
+       "answer": 0,
+       "audio": "Our vacation? Well, it was good, but not perfect. The hotel was near the airport, so it was really noisy at night. We went to the beach twice, but the water was too cold for swimming. But the food! We found a small family restaurant, and we had dinner there every night. I've never eaten better fish in my life.",
+       "explanation": {
+        "en": "The hotel was noisy and the water was cold. He says he has never eaten better fish.",
+        "es": "El hotel era ruidoso y el agua estaba fría. Dice que nunca ha comido mejor pescado."
+       },
+       "lesson": "w08-l2"
+      },
+      {
+       "id": "la5",
+       "type": "mcq",
+       "prompt": "Emma is from London. What does she ask her flatmate to do?",
+       "options": [
+        "Buy some milk",
+        "Cook dinner",
+        "Take a parcel to the post office"
+       ],
+       "answer": 0,
+       "audio": "Hiya, it's Emma. I'm still at work, and I'm going to be a bit late tonight, sorry. I've already done the shopping for dinner, so don't worry about that. But we haven't got any milk. Could you get some on your way home? Oh, and there's a parcel for you in the kitchen. The postman left it this morning. See you about eight!",
+       "accent": "en-GB",
+       "explanation": {
+        "en": "Dinner is ready to cook and the parcel is already at home. The only thing they need is milk.",
+        "es": "La compra de la cena está hecha y el paquete ya está en casa. Lo único que falta es leche."
+       },
+       "lesson": "w07-l5"
+      },
+      {
+       "id": "la6",
+       "type": "mcq",
+       "prompt": "What are Emma and her friend going to do on Sunday?",
+       "options": [
+        "Visit a museum",
+        "Go for a walk",
+        "Stay at home"
+       ],
+       "answer": 0,
+       "audio": "Hello, it's Emma again. About Sunday. I know we said a walk in the park, but the forecast says it's going to rain all day. So how about the transport museum instead? It's free, and there's a nice café. I've never been there. Shall we meet outside the station at half past ten? Let me know!",
+       "accent": "en-GB",
+       "explanation": {
+        "en": "The walk was the old plan. Because of the rain, Emma suggests the museum.",
+        "es": "El paseo era el plan anterior. Por la lluvia, Emma propone el museo."
+       },
+       "lesson": "w06-l3"
+      }
+     ],
+     "video": {
+      "media": {
+       "provider": "whole-video",
+       "videoTitle": "Let's Learn English — Lesson 46: May I Borrow That?",
+       "publisher": "VOA Learning English",
+       "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-46-may-i-borrow-that/3723588.html",
+       "checkedAt": "2026-12-23",
+       "embed": {
+        "kind": "voa",
+        "src": "https://learningenglish.voanews.com/embed/player/0/5780870.html?type=video"
+       },
+       "evidence": {
+        "method": "official-transcript",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-46-may-i-borrow-that/3723588.html"
+       },
+       "playback": {
+        "status": "unverified",
+        "note": "The lesson's main video played on VOA's own page on 2026-12-23 (automated browser). The embedded player has not been opened automatically, because VOA's robots.txt excludes it. Nobody has confirmed the sound by ear yet."
+       },
+       "accentInfo": {
+        "value": null,
+        "basis": "The publisher teaches American English; the accent of each speaker is not documented."
+       },
+       "rights": {
+        "en": "VOA states that its Learning English texts and videos are in the public domain, except agency material. Credit: learningenglish.voanews.com.",
+        "es": "VOA indica que sus textos y vídeos de Learning English son de dominio público, salvo material de agencias. Crédito: learningenglish.voanews.com."
+       }
+      },
+      "items": [
+       {
+        "id": "va1",
+        "type": "mcq",
+        "prompt": "What is Anna's problem?",
+        "options": [
+         "She has no birthday gift for Marsha",
+         "She has lost her favorite scissors",
+         "She can't find the restaurant"
+        ],
+        "answer": 0,
+        "kind": "gist",
+        "explanation": {
+         "en": "She forgot the birthday and has no money until next week, so she has to make a gift.",
+         "es": "Olvidó el cumpleaños y no tiene dinero hasta la semana que viene, así que tiene que hacer un regalo."
+        },
+        "evidence": {
+         "en": "Anna alone, after Marsha leaves",
+         "es": "Anna sola, cuando Marsha se va"
+        },
+        "lesson": "w05-l3"
+       },
+       {
+        "id": "va2",
+        "type": "mcq",
+        "prompt": "Why doesn't Anna buy something?",
+        "options": [
+         "She gets her pay next week",
+         "The stores are closed",
+         "Marsha doesn't like gifts"
+        ],
+        "answer": 0,
+        "kind": "detail",
+        "explanation": {
+         "en": "She says she doesn't get her paycheck until next week.",
+         "es": "Dice que no cobra hasta la semana que viene."
+        },
+        "evidence": {
+         "en": "Anna alone, after Marsha leaves",
+         "es": "Anna sola, cuando Marsha se va"
+        },
+        "lesson": "w05-l4"
+       },
+       {
+        "id": "va3",
+        "type": "mcq",
+        "prompt": "When Amelia \"lends\" Anna her stapler, what happens?",
+        "options": [
+         "Anna must give it back",
+         "Anna pays for it and keeps it",
+         "Anna fixes it for Amelia"
+        ],
+        "answer": 0,
+        "kind": "vocab",
+        "explanation": {
+         "en": "\"Lend\" = let someone use something for a time. Amelia asks Anna to return it.",
+         "es": "\"Lend\" = prestar. Amelia le pide a Anna que se la devuelva."
+        },
+        "evidence": {
+         "en": "Conversation with Amelia at the office",
+         "es": "Conversación con Amelia en la oficina"
+        },
+        "lesson": "w07-l3"
+       },
+       {
+        "id": "va4",
+        "type": "mcq",
+        "prompt": "What does Jonathan say about his scissors?",
+        "options": [
+         "They are the sharpest",
+         "They are new and expensive",
+         "Anna can keep them for a week"
+        ],
+        "answer": 0,
+        "kind": "detail",
+        "explanation": {
+         "en": "He calls them the sharpest scissors in the office.",
+         "es": "Dice que son las tijeras más afiladas de la oficina."
+        },
+        "evidence": {
+         "en": "Conversation with Jonathan",
+         "es": "Conversación con Jonathan"
+        },
+        "lesson": "w08-l4"
+       },
+       {
+        "id": "va5",
+        "type": "mcq",
+        "prompt": "When Marsha says the gift is \"interesting\", what does she probably mean?",
+        "options": [
+         "She can't tell what it is",
+         "She thinks it was expensive",
+         "She wanted the same thing"
+        ],
+        "answer": 0,
+        "kind": "inference",
+        "explanation": {
+         "en": "She pauses before the word and then asks what it is. \"Interesting\" is a polite way to hide surprise.",
+         "es": "Hace una pausa antes de la palabra y luego pregunta qué es. \"Interesting\" es una forma amable de disimular la sorpresa."
+        },
+        "evidence": {
+         "en": "Marsha opens the gift",
+         "es": "Marsha recibe el regalo"
+        },
+        "lesson": "w08-l5"
+       }
+      ]
+     }
+    },
+    {
+     "id": "B",
+     "items": [
+      {
+       "id": "lb1",
+       "type": "mcq",
+       "prompt": "Why is the train late?",
+       "options": [
+        "There's a line problem",
+        "The weather is bad",
+        "The driver is late"
+       ],
+       "answer": 0,
+       "audio": "Attention, please. The ten forty train to Boston is running about twenty-five minutes late this morning. There is a problem with the line near New Haven, and we are working on it. The train is going to leave from platform four, as usual. Passengers with a ticket can get a free coffee at the station café. Thank you for waiting.",
+       "explanation": {
+        "en": "The announcement talks about a problem with the line near New Haven.",
+        "es": "El anuncio habla de un problema en la vía cerca de New Haven."
+       },
+       "lesson": "w07-l1"
+      },
+      {
+       "id": "lb2",
+       "type": "mcq",
+       "prompt": "What does Mrs. Grant need to do?",
+       "options": [
+        "Pick up her glasses before six",
+        "Bring her glasses for repair",
+        "Pay forty dollars by phone"
+       ],
+       "answer": 0,
+       "audio": "Hi, this message is for Mrs. Grant. This is Paul from City Eye Care. Your new glasses are ready. You can pick them up any day this week, but please remember that we close at six. You've already paid for them, so you just need to bring the pink form. If you have any questions, call us back at five five five, four zero one zero.",
+       "explanation": {
+        "en": "The glasses are ready and paid for; she has to collect them before the store closes at six.",
+        "es": "Las gafas están listas y pagadas; tiene que recogerlas antes de que cierren a las seis."
+       },
+       "lesson": "w07-l5"
+      },
+      {
+       "id": "lb3",
+       "type": "mcq",
+       "prompt": "What is wrong with the man's room?",
+       "options": [
+        "It's too noisy",
+        "It's too cold",
+        "It's too small"
+       ],
+       "answer": 0,
+       "audio": "Good evening. I'm in room three oh four. The room is lovely, and I like the view. But there's a party in the room next door, and I can't sleep. I have a meeting at eight tomorrow morning. Is there another room? I don't mind a smaller one, but it has to be quiet. Thank you.",
+       "explanation": {
+        "en": "He can't sleep because of the party next door. He says he doesn't mind a small room.",
+        "es": "No puede dormir por la fiesta de al lado. Dice que no le importa una habitación pequeña."
+       },
+       "lesson": "w07-l2"
+      },
+      {
+       "id": "lb4",
+       "type": "mcq",
+       "prompt": "What did Lisa think of the concert?",
+       "options": [
+        "The music was good, but it was too short",
+        "It was long and boring",
+        "It was the best concert of her life"
+       ],
+       "answer": 0,
+       "audio": "So, the concert was last night. We waited in line for almost two hours, and the tickets weren't cheap. The band was great, really great. But they only played for fifty minutes! Then they said good night and left. I was happy because I heard my favorite song, but I've been to better concerts.",
+       "explanation": {
+        "en": "The band was great but played only 50 minutes, and she has been to better concerts.",
+        "es": "El grupo estuvo genial, pero tocó solo 50 minutos, y ha ido a conciertos mejores."
+       },
+       "lesson": "w08-l5"
+      },
+      {
+       "id": "lb5",
+       "type": "mcq",
+       "prompt": "Emma is from London. What did she forget?",
+       "options": [
+        "Her keys",
+        "Her phone",
+        "Her jacket"
+       ],
+       "answer": 0,
+       "audio": "Hi, it's Emma. Listen, I've done something silly. I left the flat this morning without my keys. I think they're in my blue jacket, behind the door. I'm using a colleague's phone, because my battery's dead. Are you going to be at home at six? If not, I can wait at my mum's. Can you leave a message at my office? Thanks!",
+       "accent": "en-GB",
+       "explanation": {
+        "en": "Her keys are in the jacket at home. Her phone has no battery, but she has it.",
+        "es": "Las llaves están en la chaqueta, en casa. El teléfono está sin batería, pero lo lleva."
+       },
+       "lesson": "w05-l3"
+      },
+      {
+       "id": "lb6",
+       "type": "mcq",
+       "prompt": "What does Emma suggest?",
+       "options": [
+        "Going to the cinema on Friday",
+        "Going to the cinema tonight",
+        "Having dinner at home on Friday"
+       ],
+       "answer": 0,
+       "audio": "Hello, Emma here. Thanks for the invitation tonight. I'd love to come, but I've got a terrible headache, so I'm going to stay in and go to bed early. Are you free on Friday, though? There's a new film on at the cinema near the station, and we could get a pizza after that. My treat! Speak soon.",
+       "accent": "en-GB",
+       "explanation": {
+        "en": "Tonight she is staying at home. The new plan is a film and a pizza on Friday.",
+        "es": "Esta noche se queda en casa. El nuevo plan es cine y pizza el viernes."
+       },
+       "lesson": "w06-l5"
+      }
+     ],
+     "video": {
+      "media": {
+       "provider": "whole-video",
+       "videoTitle": "Let's Learn English — Lesson 28: I Passed It!",
+       "publisher": "VOA Learning English",
+       "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-28-i-passed-it/3487865.html",
+       "checkedAt": "2026-12-23",
+       "embed": {
+        "kind": "voa",
+        "src": "https://learningenglish.voanews.com/embed/player/0/5780930.html?type=video"
+       },
+       "evidence": {
+        "method": "official-transcript",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-28-i-passed-it/3487865.html"
+       },
+       "playback": {
+        "status": "unverified",
+        "note": "The lesson's main video played on VOA's own page on 2026-12-23 (automated browser). The embedded player has not been opened automatically, because VOA's robots.txt excludes it. Nobody has confirmed the sound by ear yet."
+       },
+       "accentInfo": {
+        "value": null,
+        "basis": "The publisher teaches American English; the accent of each speaker is not documented."
+       },
+       "rights": {
+        "en": "VOA states that its Learning English texts and videos are in the public domain, except agency material. Credit: learningenglish.voanews.com.",
+        "es": "VOA indica que sus textos y vídeos de Learning English son de dominio público, salvo material de agencias. Crédito: learningenglish.voanews.com."
+       }
+      },
+      "items": [
+       {
+        "id": "vb1",
+        "type": "mcq",
+        "prompt": "What is the main story in the video?",
+        "options": [
+         "Anna's first driving test",
+         "Anna's first day at work",
+         "A visit to a farm"
+        ],
+        "answer": 0,
+        "kind": "gist",
+        "explanation": {
+         "en": "Anna tells Marsha what happened during her first driving test.",
+         "es": "Anna le cuenta a Marsha qué pasó en su primer examen de conducir."
+        },
+        "evidence": {
+         "en": "Most of the video, told as a memory",
+         "es": "Casi todo el vídeo, contado como recuerdo"
+        },
+        "lesson": "w05-l5"
+       },
+       {
+        "id": "vb2",
+        "type": "mcq",
+        "prompt": "How many times did Anna take the test?",
+        "options": [
+         "Twice",
+         "Once",
+         "Three times"
+        ],
+        "answer": 0,
+        "kind": "detail",
+        "explanation": {
+         "en": "She didn't pass the first time, but she passed the second.",
+         "es": "No aprobó la primera vez, pero sí la segunda."
+        },
+        "evidence": {
+         "en": "First conversation with Marsha",
+         "es": "Primera conversación con Marsha"
+        },
+        "lesson": "w08-l2"
+       },
+       {
+        "id": "vb3",
+        "type": "mcq",
+        "prompt": "Why does Anna talk to herself in the car?",
+        "options": [
+         "She is nervous",
+         "She is bored",
+         "She is alone"
+        ],
+        "answer": 0,
+        "kind": "detail",
+        "explanation": {
+         "en": "She says that she talks to herself when she is nervous.",
+         "es": "Dice que habla sola cuando está nerviosa."
+        },
+        "evidence": {
+         "en": "Start of the test, inside the car",
+         "es": "Inicio del examen, dentro del coche"
+        },
+        "lesson": "w05-l1"
+       },
+       {
+        "id": "vb4",
+        "type": "mcq",
+        "prompt": "The examiner asks if Anna's seat belt is \"buckled\". What does he want to know?",
+        "options": [
+         "If it is closed",
+         "If it is new",
+         "If it is clean"
+        ],
+        "answer": 0,
+        "kind": "vocab",
+        "explanation": {
+         "en": "\"Buckled\" = fastened, closed. You do it before you start the car.",
+         "es": "\"Buckled\" = abrochado. Se hace antes de arrancar."
+        },
+        "evidence": {
+         "en": "Start of the test, inside the car",
+         "es": "Inicio del examen, dentro del coche"
+        },
+        "lesson": "w07-l1"
+       },
+       {
+        "id": "vb5",
+        "type": "mcq",
+        "prompt": "Why can't Anna do what she wants at the end?",
+        "options": [
+         "Cars can't go up to the White House",
+         "The White House is closed that day",
+         "She has forgotten her license"
+        ],
+        "answer": 0,
+        "kind": "inference",
+        "explanation": {
+         "en": "Marsha tells her you can't drive up to it, so they have to walk.",
+         "es": "Marsha le explica que no se puede llegar en coche, así que tienen que caminar."
+        },
+        "evidence": {
+         "en": "Last scene, near the White House",
+         "es": "Última escena, cerca de la Casa Blanca"
+        },
+        "lesson": "w04-l5"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "skill": "grammar",
+   "title": {
+    "en": "Grammar",
+    "es": "Gramática"
+   },
+   "intro": {
+    "en": "Choose or write the correct words.",
+    "es": "Elige o escribe las palabras correctas."
+   },
+   "forms": [
+    {
+     "id": "A",
+     "items": [
+      {
+       "id": "ga1",
+       "type": "gap",
+       "prompt": "Yesterday I ___ (go) to the movies with my cousin.",
+       "accept": [
+        "went"
+       ],
+       "explanation": {
+        "en": "\"Go\" is irregular: go – went.",
+        "es": "\"Go\" es irregular: go – went."
+       },
+       "nearMiss": [
+        {
+         "answers": [
+          "goed"
+         ],
+         "feedback": {
+          "en": "\"Go\" is irregular, so it has no -ed: went.",
+          "es": "\"Go\" es irregular, no lleva -ed: went."
+         }
+        }
+       ],
+       "lesson": "w05-l3"
+      },
+      {
+       "id": "ga2",
+       "type": "mcq",
+       "prompt": "This suitcase is ___ than mine.",
+       "options": [
+        "heavier",
+        "more heavy",
+        "heaviest"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Adjectives in -y change to -ier in the comparative: heavy – heavier than.",
+        "es": "Los adjetivos en -y pasan a -ier en el comparativo: heavy – heavier than."
+       },
+       "lesson": "w08-l3"
+      },
+      {
+       "id": "ga3",
+       "type": "mcq",
+       "prompt": "We ___ wear a uniform at my school. It's a rule.",
+       "options": [
+        "have to",
+        "has to",
+        "having to"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "We + have to + verb. \"Has to\" is for he, she and it.",
+        "es": "We + have to + verbo. \"Has to\" es para he, she e it."
+       },
+       "lesson": "w07-l1"
+      },
+      {
+       "id": "ga4",
+       "type": "mcq",
+       "prompt": "There isn't ___ milk in the fridge.",
+       "options": [
+        "any",
+        "some",
+        "many"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Use \"any\" in negatives. \"Many\" is for things you can count.",
+        "es": "En negativas se usa \"any\". \"Many\" es para lo que se puede contar."
+       },
+       "lesson": "w04-l1"
+      },
+      {
+       "id": "ga5",
+       "type": "mcq",
+       "prompt": "Look at those clouds! It ___ rain.",
+       "options": [
+        "'s going to",
+        "will to",
+        "goes to"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "\"Be going to\" is for a future you can see coming.",
+        "es": "\"Be going to\" sirve para un futuro del que hay señales."
+       },
+       "lesson": "w06-l1"
+      },
+      {
+       "id": "ga6",
+       "type": "gap",
+       "prompt": "Have you ever ___ (eat) Thai food?",
+       "accept": [
+        "eaten"
+       ],
+       "explanation": {
+        "en": "Have you ever + past participle: eat – ate – eaten.",
+        "es": "Have you ever + participio: eat – ate – eaten."
+       },
+       "nearMiss": [
+        {
+         "answers": [
+          "ate"
+         ],
+         "feedback": {
+          "en": "\"Ate\" is the past simple. After \"have you ever\" you need the participle: eaten.",
+          "es": "\"Ate\" es el pasado simple. Tras \"have you ever\" va el participio: eaten."
+         }
+        }
+       ],
+       "lesson": "w08-l1"
+      },
+      {
+       "id": "ga7",
+       "type": "mcq",
+       "prompt": "This is ___ restaurant in town. Nobody cooks better!",
+       "options": [
+        "the best",
+        "the better",
+        "best"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Superlative: good – better – the best.",
+        "es": "Superlativo: good – better – the best."
+       },
+       "lesson": "w08-l4"
+      },
+      {
+       "id": "ga8",
+       "type": "mcq",
+       "prompt": "Where ___ last summer?",
+       "options": [
+        "did you go",
+        "did you went",
+        "you went"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Question in the past: did + subject + verb.",
+        "es": "Pregunta en pasado: did + sujeto + verbo."
+       },
+       "lesson": "w05-l4"
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "items": [
+      {
+       "id": "gb1",
+       "type": "gap",
+       "prompt": "Last week my parents ___ (buy) a new car.",
+       "accept": [
+        "bought"
+       ],
+       "explanation": {
+        "en": "\"Buy\" is irregular: buy – bought.",
+        "es": "\"Buy\" es irregular: buy – bought."
+       },
+       "nearMiss": [
+        {
+         "answers": [
+          "buyed",
+          "buied"
+         ],
+         "feedback": {
+          "en": "\"Buy\" is irregular, so it has no -ed: bought.",
+          "es": "\"Buy\" es irregular, no lleva -ed: bought."
+         }
+        }
+       ],
+       "lesson": "w05-l3"
+      },
+      {
+       "id": "gb2",
+       "type": "mcq",
+       "prompt": "The bus is ___ than the taxi.",
+       "options": [
+        "cheaper",
+        "more cheap",
+        "cheapest"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Short adjectives add -er in the comparative: cheap – cheaper than.",
+        "es": "Los adjetivos cortos añaden -er en el comparativo: cheap – cheaper than."
+       },
+       "lesson": "w08-l3"
+      },
+      {
+       "id": "gb3",
+       "type": "mcq",
+       "prompt": "My sister ___ get up at five. She works at the airport.",
+       "options": [
+        "has to",
+        "have to",
+        "having to"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "She + has to + verb.",
+        "es": "She + has to + verbo."
+       },
+       "lesson": "w07-l1"
+      },
+      {
+       "id": "gb4",
+       "type": "mcq",
+       "prompt": "___ you see Laura yesterday?",
+       "options": [
+        "Did",
+        "Were",
+        "Do"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Question in the past: did + subject + verb.",
+        "es": "Pregunta en pasado: did + sujeto + verbo."
+       },
+       "lesson": "w05-l4"
+      },
+      {
+       "id": "gb5",
+       "type": "mcq",
+       "prompt": "We've bought the tickets. We ___ visit my aunt in July.",
+       "options": [
+        "'re going to",
+        "will to",
+        "are go to"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "\"Be going to\" is for plans you have already made.",
+        "es": "\"Be going to\" sirve para planes ya decididos."
+       },
+       "lesson": "w06-l1"
+      },
+      {
+       "id": "gb6",
+       "type": "gap",
+       "prompt": "Have you ever ___ (see) a whale?",
+       "accept": [
+        "seen"
+       ],
+       "explanation": {
+        "en": "Have you ever + past participle: see – saw – seen.",
+        "es": "Have you ever + participio: see – saw – seen."
+       },
+       "nearMiss": [
+        {
+         "answers": [
+          "saw"
+         ],
+         "feedback": {
+          "en": "\"Saw\" is the past simple. After \"have you ever\" you need the participle: seen.",
+          "es": "\"Saw\" es el pasado simple. Tras \"have you ever\" va el participio: seen."
+         }
+        }
+       ],
+       "lesson": "w08-l1"
+      },
+      {
+       "id": "gb7",
+       "type": "mcq",
+       "prompt": "It was ___ day of the year: 41 degrees!",
+       "options": [
+        "the hottest",
+        "the hotter",
+        "hottest"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Superlative: hot – hotter – the hottest.",
+        "es": "Superlativo: hot – hotter – the hottest."
+       },
+       "lesson": "w08-l4"
+      },
+      {
+       "id": "gb8",
+       "type": "mcq",
+       "prompt": "I'm sorry, I ___ to your party last week. I was sick.",
+       "options": [
+        "didn't come",
+        "didn't came",
+        "don't come"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Negative in the past: didn't + verb.",
+        "es": "Negación en pasado: didn't + verbo."
+       },
+       "lesson": "w05-l4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "skill": "vocabulary",
+   "title": {
+    "en": "Vocabulary",
+    "es": "Vocabulario"
+   },
+   "intro": {
+    "en": "Choose or write the best word.",
+    "es": "Elige o escribe la mejor palabra."
+   },
+   "forms": [
+    {
+     "id": "A",
+     "items": [
+      {
+       "id": "va1",
+       "type": "mcq",
+       "prompt": "You need a ___ to travel to most other countries.",
+       "options": [
+        "passport",
+        "luggage",
+        "gate"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "A passport is the document. Luggage is your bags; a gate is where you board.",
+        "es": "El pasaporte es el documento. \"Luggage\" es el equipaje; \"gate\", la puerta de embarque."
+       },
+       "lesson": "w07-l1"
+      },
+      {
+       "id": "va2",
+       "type": "mcq",
+       "prompt": "The jacket was too big, so I took it back and got a ___.",
+       "options": [
+        "refund",
+        "receipt",
+        "discount"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "A refund is your money back. A receipt is the paper that shows you paid.",
+        "es": "\"Refund\" es la devolución del dinero. \"Receipt\" es el recibo."
+       },
+       "lesson": "w07-l3"
+      },
+      {
+       "id": "va3",
+       "type": "mcq",
+       "prompt": "She has a high temperature. She has a ___.",
+       "options": [
+        "fever",
+        "toothache",
+        "cough"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Fever = a high body temperature.",
+        "es": "\"Fever\" = fiebre, temperatura corporal alta."
+       },
+       "lesson": "w07-l4"
+      },
+      {
+       "id": "va4",
+       "type": "mcq",
+       "prompt": "I'm on another call. Can you ___ a minute, please?",
+       "options": [
+        "hold on",
+        "hang up",
+        "call off"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "\"Hold on\" = wait. \"Hang up\" = finish the call.",
+        "es": "\"Hold on\" = esperar. \"Hang up\" = colgar."
+       },
+       "lesson": "w07-l5"
+      },
+      {
+       "id": "va5",
+       "type": "gap",
+       "prompt": "My phone is off. I need to charge the ___.",
+       "accept": [
+        "battery"
+       ],
+       "explanation": {
+        "en": "Battery = the part that gives your phone energy.",
+        "es": "\"Battery\" = batería."
+       },
+       "lesson": "w07-l2"
+      },
+      {
+       "id": "va6",
+       "type": "mcq",
+       "prompt": "The train arrived 40 minutes late. There was a long ___.",
+       "options": [
+        "delay",
+        "trip",
+        "visit"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "A delay is when something happens later than planned.",
+        "es": "\"Delay\" es un retraso."
+       },
+       "lesson": "w07-l1"
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "items": [
+      {
+       "id": "vb1",
+       "type": "mcq",
+       "prompt": "Your ___ is all the bags you take on a trip.",
+       "options": [
+        "luggage",
+        "flight",
+        "aisle"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Luggage = your bags. It has no plural in English.",
+        "es": "\"Luggage\" = equipaje. No tiene plural en inglés."
+       },
+       "lesson": "w07-l1"
+      },
+      {
+       "id": "vb2",
+       "type": "mcq",
+       "prompt": "Can I ___ this shirt before I buy it?",
+       "options": [
+        "try on",
+        "turn on",
+        "hold on"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "You try on clothes to see if they fit.",
+        "es": "\"Try on\" = probarse ropa."
+       },
+       "lesson": "w07-l3"
+      },
+      {
+       "id": "vb3",
+       "type": "mcq",
+       "prompt": "The doctor gave me a ___, so I went to the pharmacy to get the pills.",
+       "options": [
+        "prescription",
+        "recipe",
+        "receipt"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "A prescription is the doctor's paper for medicine. A recipe is for cooking.",
+        "es": "\"Prescription\" es la receta médica. \"Recipe\" es una receta de cocina."
+       },
+       "lesson": "w07-l4"
+      },
+      {
+       "id": "vb4",
+       "type": "mcq",
+       "prompt": "I'm sorry, I have to ___ our meeting. I'm sick today.",
+       "options": [
+        "cancel",
+        "celebrate",
+        "complain"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Cancel = say that something planned is not going to happen.",
+        "es": "\"Cancel\" = cancelar algo previsto."
+       },
+       "lesson": "w06-l4"
+      },
+      {
+       "id": "vb5",
+       "type": "gap",
+       "prompt": "Mr. Ortiz lives next door to me. He's my ___.",
+       "accept": [
+        "neighbor",
+        "neighbour"
+       ],
+       "explanation": {
+        "en": "Neighbor = a person who lives near you. British spelling: neighbour.",
+        "es": "\"Neighbor\" = vecino. En inglés británico: neighbour."
+       },
+       "lesson": "w07-l2"
+      },
+      {
+       "id": "vb6",
+       "type": "mcq",
+       "prompt": "The restaurant was very ___. We couldn't find a table.",
+       "options": [
+        "crowded",
+        "comfortable",
+        "useful"
+       ],
+       "answer": 0,
+       "explanation": {
+        "en": "Crowded = full of people.",
+        "es": "\"Crowded\" = lleno de gente."
+       },
+       "lesson": "w05-l1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "skill": "writing",
+   "title": {
+    "en": "Writing",
+    "es": "Expresión escrita"
+   },
+   "intro": {
+    "en": "Recommended length: 50–80 words. The checks accept up to 90 without penalty and only look at form; then rate your text honestly with the rubric.",
+    "es": "Extensión recomendada: 50–80 palabras. Las comprobaciones aceptan hasta 90 sin penalización y solo miran la forma; después valora tu texto con sinceridad con la rúbrica."
+   },
+   "forms": [
+    {
+     "id": "A",
+     "prompt": "Write an email to a friend about your last weekend. Say where you went, who you were with and what you did. Then suggest a plan for next weekend.",
+     "promptEs": "Escribe un correo a un amigo sobre tu último fin de semana. Di adónde fuiste, con quién estabas y qué hiciste. Después propón un plan para el próximo fin de semana.",
+     "checks": [
+      {
+       "id": "min",
+       "type": "minWords",
+       "n": 50,
+       "label": {
+        "en": "At least 50 words",
+        "es": "Al menos 50 palabras"
+       }
+      },
+      {
+       "id": "max",
+       "type": "maxWords",
+       "n": 90,
+       "label": {
+        "en": "No more than 90 words (recommended: 50–80)",
+        "es": "No más de 90 palabras (recomendado: 50–80)"
+       }
+      },
+      {
+       "id": "k1",
+       "type": "includesAny",
+       "patterns": [
+        "\\b(and|but|because|so|then|after that)\\b"
+       ],
+       "label": {
+        "en": "A linking word (and, but, because, so, then)",
+        "es": "Un conector (and, but, because, so, then)"
+       }
+      },
+      {
+       "id": "k2",
+       "type": "includesAny",
+       "patterns": [
+        "\\b(went|was|were|had|saw|ate|took|met|made|bought|\\w+ed)\\b"
+       ],
+       "label": {
+        "en": "At least one verb in the past",
+        "es": "Al menos un verbo en pasado"
+       }
+      },
+      {
+       "id": "k3",
+       "type": "includesAny",
+       "patterns": [
+        "\\b(next|let's|would you like|do you want|how about|why don't we|shall we)\\b"
+       ],
+       "label": {
+        "en": "An invitation or a plan for next weekend",
+        "es": "Una invitación o un plan para el próximo fin de semana"
+       }
+      },
+      {
+       "id": "capI",
+       "type": "capitalI",
+       "label": {
+        "en": "The pronoun I is a capital letter",
+        "es": "El pronombre I va en mayúscula"
+       }
+      },
+      {
+       "id": "caps",
+       "type": "sentenceCase",
+       "label": {
+        "en": "Sentences start with a capital letter",
+        "es": "Las frases empiezan con mayúscula"
+       }
+      }
+     ],
+     "rubric": [
+      {
+       "id": "c1",
+       "label": {
+        "en": "I answered every part of the task.",
+        "es": "Respondí a todas las partes de la tarea."
+       }
+      },
+      {
+       "id": "c2",
+       "label": {
+        "en": "My ideas are in order and connected with words like \"then\" or \"because\".",
+        "es": "Mis ideas están en orden y unidas con palabras como \"then\" o \"because\"."
+       }
+      },
+      {
+       "id": "c3",
+       "label": {
+        "en": "I checked the past forms of my verbs.",
+        "es": "Revisé las formas de pasado de mis verbos."
+       }
+      },
+      {
+       "id": "clarity",
+       "label": {
+        "en": "A listener who does not know me would understand every idea.",
+        "es": "Alguien que no me conoce entendería todas las ideas."
+       }
+      }
+     ],
+     "model": "Hi Leo,\n\nI had a great weekend! On Saturday I went to the lake with my sister. We swam and had a picnic, but then it started to rain, so we ran to the car. On Sunday I was tired, so I stayed at home and watched a movie.\n\nWhat are you doing next Saturday? Do you want to come to the lake with us? We can take the bus at ten.\n\nSee you soon, Marina"
+    },
+    {
+     "id": "B",
+     "prompt": "Write an email to a friend about something you bought or a new activity you started. Say when, why, and what happened. Then invite your friend to do something with you.",
+     "promptEs": "Escribe un correo a un amigo sobre algo que compraste o una actividad nueva que empezaste. Di cuándo, por qué y qué pasó. Después invita a tu amigo a hacer algo contigo.",
+     "checks": [
+      {
+       "id": "min",
+       "type": "minWords",
+       "n": 50,
+       "label": {
+        "en": "At least 50 words",
+        "es": "Al menos 50 palabras"
+       }
+      },
+      {
+       "id": "max",
+       "type": "maxWords",
+       "n": 90,
+       "label": {
+        "en": "No more than 90 words (recommended: 50–80)",
+        "es": "No más de 90 palabras (recomendado: 50–80)"
+       }
+      },
+      {
+       "id": "k1",
+       "type": "includesAny",
+       "patterns": [
+        "\\b(and|but|because|so|then|after that)\\b"
+       ],
+       "label": {
+        "en": "A linking word (and, but, because, so, then)",
+        "es": "Un conector (and, but, because, so, then)"
+       }
+      },
+      {
+       "id": "k2",
+       "type": "includesAny",
+       "patterns": [
+        "\\b(went|was|were|had|saw|ate|took|met|made|bought|\\w+ed)\\b"
+       ],
+       "label": {
+        "en": "At least one verb in the past",
+        "es": "Al menos un verbo en pasado"
+       }
+      },
+      {
+       "id": "k3",
+       "type": "includesAny",
+       "patterns": [
+        "\\b(let's|would you like|do you want|how about|why don't we|shall we|can you come|are you free)\\b"
+       ],
+       "label": {
+        "en": "An invitation",
+        "es": "Una invitación"
+       }
+      },
+      {
+       "id": "capI",
+       "type": "capitalI",
+       "label": {
+        "en": "The pronoun I is a capital letter",
+        "es": "El pronombre I va en mayúscula"
+       }
+      },
+      {
+       "id": "caps",
+       "type": "sentenceCase",
+       "label": {
+        "en": "Sentences start with a capital letter",
+        "es": "Las frases empiezan con mayúscula"
+       }
+      }
+     ],
+     "rubric": [
+      {
+       "id": "c1",
+       "label": {
+        "en": "I answered every part of the task.",
+        "es": "Respondí a todas las partes de la tarea."
+       }
+      },
+      {
+       "id": "c2",
+       "label": {
+        "en": "My ideas are in order and connected with words like \"then\" or \"because\".",
+        "es": "Mis ideas están en orden y unidas con palabras como \"then\" o \"because\"."
+       }
+      },
+      {
+       "id": "c3",
+       "label": {
+        "en": "I checked the past forms of my verbs.",
+        "es": "Revisé las formas de pasado de mis verbos."
+       }
+      },
+      {
+       "id": "clarity",
+       "label": {
+        "en": "A listener who does not know me would understand every idea.",
+        "es": "Alguien que no me conoce entendería todas las ideas."
+       }
+      }
+     ],
+     "model": "Hi Sara,\n\nGuess what! Two weeks ago I started a cooking class because I was bored with pasta and eggs. The first class was a disaster: I burned the rice and everybody laughed. But last night I made chicken with vegetables, and it was delicious!\n\nThe next class is on Tuesday at seven. Would you like to come with me? It costs ten dollars, and we eat everything at the end.\n\nWrite soon, Daniel"
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "skill": "speaking",
+   "title": {
+    "en": "Speaking",
+    "es": "Expresión oral"
+   },
+   "intro": {
+    "en": "Record yourself (optional, saved only on this device) and rate yourself with the rubric. No speech recognition is used.",
+    "es": "Grábate (opcional, solo se guarda en este dispositivo) y valórate con la rúbrica. No se usa reconocimiento de voz."
+   },
+   "forms": [
+    {
+     "id": "A",
+     "challenge": {
+      "prompt": "Talk about a trip or a day out that you enjoyed. Say where you went, who with, what you did and what you liked most.",
+      "promptEs": "Habla de un viaje o una salida que te gustó. Di adónde fuiste, con quién, qué hiciste y qué te gustó más.",
+      "seconds": [
+       45,
+       90
+      ],
+      "prepare": [
+       "Where and when",
+       "Who with",
+       "Two things you did",
+       "The best part and why"
+      ],
+      "model": "Last summer I went to Cartagena with two friends. We stayed in a small hotel near the old city. On the first day we walked for hours and took a lot of pictures. The next day we took a boat to an island and swam there. It was hot and there were a lot of people, but the water was beautiful. The best part was dinner on the last night, because a man was singing in the street and everybody started to dance. I'd like to go back next year.",
+      "followUps": [
+       "What was the weather like?",
+       "Would you go there again? Why?"
+      ]
+     },
+     "rubric": [
+      {
+       "id": "c1",
+       "label": {
+        "en": "I said where, who with, what I did and what I liked most.",
+        "es": "Dije adónde, con quién, qué hice y qué me gustó más."
+       }
+      },
+      {
+       "id": "c2",
+       "label": {
+        "en": "I used past forms for most of the story.",
+        "es": "Usé formas de pasado en la mayor parte del relato."
+       }
+      },
+      {
+       "id": "fluency",
+       "label": {
+        "en": "I kept going without long pauses, and rephrased instead of stopping.",
+        "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+       }
+      },
+      {
+       "id": "clarity",
+       "label": {
+        "en": "A listener who does not know me would understand every idea.",
+        "es": "Alguien que no me conoce entendería todas las ideas."
+       }
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "challenge": {
+      "prompt": "Talk about a special day or a celebration that you remember. Say when it was, who was there, what happened and why you remember it.",
+      "promptEs": "Habla de un día especial o una celebración que recuerdes. Di cuándo fue, quién estaba, qué pasó y por qué lo recuerdas.",
+      "seconds": [
+       45,
+       90
+      ],
+      "prepare": [
+       "When and where",
+       "Who was there",
+       "Two things that happened",
+       "Why you remember it"
+      ],
+      "model": "I remember my grandmother's eightieth birthday. It was three years ago, and we had a big lunch at my uncle's house. There were about forty people. My cousins came from Spain, and my grandmother didn't know that. When she saw them at the door, she cried. After lunch we looked at old photos and she told us funny stories about my father. I remember that day because the whole family was together, and that doesn't happen very often.",
+      "followUps": [
+       "What did you eat?",
+       "How do you usually celebrate your birthday?"
+      ]
+     },
+     "rubric": [
+      {
+       "id": "c1",
+       "label": {
+        "en": "I said when, who was there, what happened and why I remember it.",
+        "es": "Dije cuándo, quién estaba, qué pasó y por qué lo recuerdo."
+       }
+      },
+      {
+       "id": "c2",
+       "label": {
+        "en": "I used past forms for most of the story.",
+        "es": "Usé formas de pasado en la mayor parte del relato."
+       }
+      },
+      {
+       "id": "fluency",
+       "label": {
+        "en": "I kept going without long pauses, and rephrased instead of stopping.",
+        "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+       }
+      },
+      {
+       "id": "clarity",
+       "label": {
+        "en": "A listener who does not know me would understand every idea.",
+        "es": "Alguien que no me conoce entendería todas las ideas."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "d-w23-tea-with-the-committee",
+ "title": "Tea with the committee",
+ "level": "C1",
+ "minutes": 4,
+ "goal": {
+  "en": "Recognise implication, keep your independence, answer irony lightly and say something sincere.",
+  "es": "Reconocer lo implícito, mantener tu independencia, responder a la ironía con ligereza y decir algo sincero."
+ },
+ "setting": {
+  "en": "You're the youngest member of the prize committee. During the tea break, Beatrice, the chair, talks to you privately. She never says exactly what she wants.",
+  "es": "Eres la persona más joven del jurado. En la pausa del té, Beatrice, la presidenta, te habla en privado. Nunca dice exactamente qué quiere."
+ },
+ "roles": {
+  "bot": "Beatrice"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "You've been very quiet. I always think that quiet people have either nothing to say or rather too much.",
+   "es": "Has estado muy callado. Siempre pienso que la gente callada o no tiene nada que decir o tiene demasiado.",
+   "options": [
+    {
+     "text": "Rather too much, I'm afraid. I was enjoying the war.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "You match her tone and show that you saw the subtext.",
+      "es": "Igualas su tono y muestras que viste el subtexto."
+     }
+    },
+    {
+     "text": "I was just listening.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Safe. She's inviting you to play.",
+      "es": "Seguro. Te está invitando a jugar."
+     }
+    },
+    {
+     "text": "I had nothing to say.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "You've chosen the wrong half of her joke.",
+      "es": "Elegiste la mitad equivocada de su broma."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Ha. Then you'll have noticed that Desmond isn't entirely… comfortable with one of the candidates.",
+   "es": "Ja. Entonces habrás notado que Desmond no está del todo… cómodo con uno de los candidatos.",
+   "options": [
+    {
+     "text": "It did sound as though there was some history. Oughtn't he to leave the room for the vote?",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "You make the implication explicit, as a question.",
+      "es": "Haces explícita la insinuación, como pregunta."
+     }
+    },
+    {
+     "text": "Yes, I noticed.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Fine. What follows from it?",
+      "es": "Bien. ¿Y qué se deduce?"
+     }
+    },
+    {
+     "text": "Oh, isn't he? Why?",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "It went over your head, or you're pretending.",
+      "es": "Se te escapó, o finges."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "What an interesting idea. I couldn't possibly suggest it myself, as his oldest friend.",
+   "es": "Qué idea tan interesante. Yo no podría sugerirlo, siendo su amiga más antigua.",
+   "options": [
+    {
+     "text": "So you'd like me to. I will, but I'd say the same about anyone who knew an author.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "You see the request, accept it and keep your principle.",
+      "es": "Ves la petición, la aceptas y conservas tu principio."
+     }
+    },
+    {
+     "text": "I understand.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Do you? She's asking you to do it.",
+      "es": "¿Seguro? Te pide que lo hagas tú."
+     }
+    },
+    {
+     "text": "Then nobody can. What a pity.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "She'll think that you missed the request, or refused it.",
+      "es": "Creerá que no captaste la petición o que la rechazas."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "You're wasted on literature. And which book did you prefer, if one's allowed to ask?",
+   "es": "Estás desaprovechado en la literatura. ¿Y qué libro preferiste, si se puede preguntar?",
+   "options": [
+    {
+     "text": "The long one. I nearly gave up twice, and I've thought about it every day since. I mean that.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "Sincere, and clearly marked as sincere.",
+      "es": "Sincero, y marcado con claridad como tal."
+     }
+    },
+    {
+     "text": "Both have their merits.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Non-committal. She'd hoped for more.",
+      "es": "Evasivo. Esperaba más."
+     }
+    },
+    {
+     "text": "Whichever you prefer.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "You had just shown your independence!",
+      "es": "¡Acababas de mostrar tu independencia!"
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Every day. Hm. Drink your tea; it's terrible. And sit next to me when we go back.",
+   "es": "Todos los días. Hm. Bébete el té; es horrible. Y siéntate a mi lado cuando volvamos.",
+   "end": true
+  }
+ }
+}

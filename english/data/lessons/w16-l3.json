@@ -1,0 +1,531 @@
+{
+ "id": "w16-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Negotiation basics",
+ "level": "B2",
+ "week": 16,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can negotiate: explore interests, make conditional offers and refuse without closing the door.",
+   "es": "Puedo negociar: explorar intereses, hacer ofertas condicionadas y rechazar sin cerrar la puerta."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w16-bottom-line",
+  "w16-leverage",
+  "w16-meet-someone-halfway",
+  "w16-rule-out",
+  "w16-in-return",
+  "w16-non-negotiable",
+  "w16-concession",
+  "w16-walk-away",
+  "w16-drive-a-hard-bargain"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Never give something without asking for something. Start with if: \"If you could…, we'd be able to…\"",
+  "es": "No cedas nada sin pedir algo. Empieza con if: «If you could…, we'd be able to…»."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Give and take",
+   "items": [
+    "w16-bottom-line",
+    "w16-leverage",
+    "w16-meet-someone-halfway",
+    "w16-rule-out",
+    "w16-in-return",
+    "w16-non-negotiable",
+    "w16-concession",
+    "w16-walk-away",
+    "w16-drive-a-hard-bargain"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"We can't pay more, but I wouldn't ___ a longer contract.\"",
+     "options": [
+      "rule out",
+      "walk away",
+      "drive"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Not rule out = still possible.",
+      "es": "Not rule out = sigue siendo posible."
+     },
+     "vocab": "w16-rule-out"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "If we pay in advance, what would we get in ___?",
+     "accept": [
+      "return",
+      "exchange"
+     ],
+     "vocab": "w16-in-return"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "Which one tells you to stop asking?",
+     "options": [
+      "I'm afraid that's non-negotiable.",
+      "Could you meet us halfway on that?",
+      "What did you have in mind?"
+     ],
+     "answer": 0,
+     "vocab": "w16-non-negotiable"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "We're asking for 100 and you're offering 80. Could you meet us ___?",
+     "accept": [
+      "halfway"
+     ],
+     "vocab": "w16-meet-someone-halfway"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "There are ten other flats like this one in the street. Who has more leverage?",
+     "options": [
+      "The tenant",
+      "The owner",
+      "Nobody"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Many alternatives give power to the person who chooses.",
+      "es": "Muchas alternativas dan poder a quien elige."
+     },
+     "vocab": "w16-leverage"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "What they want and why they want it",
+   "text": "There's an old story that is told in almost every negotiation class. Two sisters are fighting over the last orange. After much shouting, they do what reasonable people do: they cut it in half. One of them eats the fruit and throws away the skin. The other uses the skin for a cake and throws away the fruit.\n\nIt's a neat story, perhaps too neat, but it survives because it makes an awkward point. A fair compromise can be a stupid result. Each sister announced a position (\"I want the orange\"), and nobody asked about the interest behind it (\"What for?\").\n\nReal cases are seldom so tidy. A friend of mine rents a workshop from a man famous for being stubborn. Last year he announced a rent increase of fifteen per cent, not a penny less. She had prepared a speech about the market. Instead, on the morning of the meeting, she noticed that the garden was a jungle, and she asked him about it. He couldn't bend any more, he said, and he was ashamed of what the neighbours thought. They talked about roses for an hour. She now pays four per cent more, and on Saturdays she cuts his grass, which she claims is cheaper than her gym.\n\nOf course, asking \"why?\" isn't magic. Some people will use what you tell them against you, and some conflicts really are about the size of the orange. There are times when the best move is to walk away. But most of us reach that point far too early, armed with excellent arguments against something the other person never said.",
+   "glossary": {
+    "stubborn": "terco",
+    "seldom": "rara vez",
+    "tidy": "ordenado",
+    "bend": "agacharse",
+    "ashamed": "avergonzado",
+    "claim": "afirmar"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "Why does the writer call the sisters' solution \"a fair compromise\" and \"a stupid result\"?",
+     "options": [
+      "Each got half, but each could have had all she needed.",
+      "One of them received a bigger half than the other.",
+      "They should have bought a second orange."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "One needed the fruit, the other the skin.",
+      "es": "Una necesitaba la fruta y la otra, la cáscara."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What was the landlord's hidden interest?",
+     "options": [
+      "Help with something that embarrassed him",
+      "More money than other owners were getting",
+      "A tenant with experience of gardens"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "He was ashamed of his garden.",
+      "es": "Le avergonzaba su jardín."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What did the tenant do with the speech she had prepared?",
+     "options": [
+      "She left it aside and became curious.",
+      "She gave it at the end of the meeting.",
+      "She sent it to the neighbours."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Instead… she asked him about it.\"",
+      "es": "«Instead… she asked him about it»."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "Which limit does the writer accept?",
+     "options": [
+      "Openness can be risky with some people.",
+      "The method only works in families.",
+      "Questions make negotiations slower."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Some people will use what you tell them against you.\"",
+      "es": "«Some people will use what you tell them against you»."
+     }
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "\"Armed with excellent arguments against something the other person never said\" criticises…",
+     "options": [
+      "people who assume instead of asking.",
+      "people who prepare too little.",
+      "people who use complicated words."
+     ],
+     "answer": 0,
+     "quote": [
+      "Of course, asking \"why?\" isn't magic. Some people will use what you tell them against you, and some conflicts really are about the size of the orange. There are times when the best move is to walk away. But most of us reach that point far too early, armed with excellent arguments against something the other person never said."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Conditions that trade",
+   "explanation": {
+    "en": "In negotiation the form of the condition shows how real the offer is. If you order fifty, we'll deliver free: a firm offer. If you ordered fifty, we could deliver free: we're exploring. Provided (that) and as long as mean \"only if\". Unless is a warning. Put your condition first: people hear what you want before they hear what they get.",
+    "es": "En una negociación la forma de la condición muestra lo firme que es la oferta. If you order fifty, we'll deliver free: oferta firme. If you ordered fifty, we could deliver free: estamos explorando. Provided (that) y as long as significan «solo si». Unless es una advertencia. Pon primero tu condición: así oyen lo que quieres antes de lo que obtienen."
+   },
+   "table": {
+    "head": [
+     "Firmness",
+     "Example"
+    ],
+    "rows": [
+     [
+      "exploring",
+      "If we paid earlier, would you consider a discount?"
+     ],
+     [
+      "firm offer",
+      "If you pay by Friday, we'll take off five per cent."
+     ],
+     [
+      "strict condition",
+      "We'll sign, provided that the date is fixed."
+     ],
+     [
+      "warning",
+      "We can't sign unless the date is fixed."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "We'd be willing to wait, provided we got it in writing.",
+     "es": "Estaríamos dispuestos a esperar siempre que nos lo den por escrito."
+    },
+    {
+     "en": "Supposing we took all three, what could you do on the price?",
+     "es": "Suponiendo que nos lleváramos los tres, ¿qué podría hacer con el precio?"
+    }
+   ],
+   "watchOut": {
+    "en": "An offer with will is difficult to take back. Use could and would until you're ready.",
+    "es": "Una oferta con will es difícil de retirar. Usa could y would hasta estar seguro."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "You want to test an idea without committing yourself.",
+     "options": [
+      "If we signed for two years, could you lower the rent?",
+      "If we sign for two years, you'll lower the rent.",
+      "We'll sign for two years. Lower the rent."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Past + could: exploring.",
+      "es": "Pasado + could: exploración."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "We'll accept, ___ that you deliver before the tenth. (= only if)",
+     "accept": [
+      "provided",
+      "providing"
+     ],
+     "explanation": {
+      "en": "Provided that = only if.",
+      "es": "Provided that = solo si."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "I can't recommend it ___ the safety report is ready. (= if it isn't ready)",
+     "accept": [
+      "unless"
+     ],
+     "explanation": {
+      "en": "Unless = if not.",
+      "es": "Unless = si no."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"If you ordered a hundred, we'd deliver tomorrow.\" What has the seller promised?",
+     "options": [
+      "Nothing firm yet",
+      "To deliver tomorrow",
+      "To give a discount"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It's an exploration, not an offer.",
+      "es": "Es exploración, no oferta."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "gap",
+     "prompt": "___ we paid in advance, what would we get in return? (= imagine that)",
+     "accept": [
+      "Supposing",
+      "Suppose",
+      "Say",
+      "Imagine"
+     ],
+     "explanation": {
+      "en": "Supposing opens a possibility.",
+      "es": "Supposing abre una posibilidad."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "pronunciation",
+   "title": "Tentative or certain: the voice decides",
+   "focus": "Falling and rising endings in negotiation",
+   "tip": {
+    "en": "The same words can be an offer or a doubt. A fall at the end closes: \"That's our best PRICE.\" A fall and a small rise leaves the door open: \"It's DIFficult…\" British speakers often use that fall-rise for \"but there may be a way\". In if-sentences, the voice rises on the condition and falls on the result.",
+    "es": "Las mismas palabras pueden ser oferta o duda. Una caída final cierra: «That's our best PRICE.» Una caída con pequeña subida deja la puerta abierta: «It's DIFficult…». Los británicos usan mucho esa caída-subida para «pero quizá haya una forma». En frases con if, la voz sube en la condición y cae en el resultado."
+   },
+   "repeat": [
+    {
+     "text": "If you paid in advance, we could lower the price.",
+     "es": "Si pagara por adelantado, podríamos bajar el precio.",
+     "ipa": "ɪf ju ˈpeɪd ɪn ədˈvɑːns"
+    },
+    {
+     "text": "It's difficult.",
+     "es": "Es difícil (pero…).",
+     "ipa": "ɪts ˈdɪfɪkəlt"
+    },
+    {
+     "text": "I wouldn't rule it out.",
+     "es": "No lo descartaría.",
+     "ipa": "aɪ ˌwʊdnt ruːl ɪt ˈaʊt"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "dictation",
+     "audio": "If we took all three, what could you do on the price?",
+     "accept": [
+      "If we took all three, what could you do on the price?"
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "\"It's DIFficult\" with a small rise at the end suggests…",
+     "options": [
+      "there may still be a way.",
+      "the discussion is over.",
+      "the speaker is asking a question."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The rise leaves something unsaid: \"but…\"",
+      "es": "La subida deja algo sin decir: «but…»."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "interaction",
+   "title": "The conference fee",
+   "dialogue": "d-w16-the-conference-fee",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s6",
+   "type": "speaking",
+   "title": "Trade, don't give",
+   "repeat": [
+    {
+     "text": "If we paid earlier, would you consider a discount?",
+     "es": "Si pagáramos antes, ¿consideraría un descuento?"
+    },
+    {
+     "text": "I wouldn't rule it out.",
+     "es": "No lo descartaría."
+    },
+    {
+     "text": "What would you want in return?",
+     "es": "¿Qué querría a cambio?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Negotiate with a flatmate, a boss or a client, playing your side out loud and imagining the answers. State your interest, ask about theirs, make two conditional offers, name one thing that is non-negotiable and close with a summary.",
+    "promptEs": "Negocia con un compañero de apartamento, jefe o cliente: di tu parte en voz alta e imagina las respuestas. Expón tu interés, pregunta por el suyo, haz dos ofertas condicionadas, nombra algo innegociable y cierra con un resumen.",
+    "seconds": [
+     90,
+     130
+    ],
+    "prepare": [
+     "my interest",
+     "their interest",
+     "if you…, I could…",
+     "non-negotiable",
+     "summary"
+    ],
+    "model": "Thanks for making time. What I'd like is to work from home on Wednesdays and Fridays, and I'll tell you why: my father has treatment on those days. Before I go on, what worries you most about it? Right, the Friday reports. I understand. Supposing I did the reports on Thursday evening, would that solve it? Mostly. OK. And if you agreed to a trial of two months, I'd be happy to take the early shift on Mondays, which I know nobody wants. The one thing I can't move is Wednesday morning. That's non-negotiable, I'm afraid. Everything else is open. So, let me see if I've got this right: a two-month trial, reports by Thursday night, and I open the office on Mondays. Shall I send you a short email so that it's in writing? And yes, I know. I drive a hard bargain.",
+    "followUps": [
+     "Your boss says, \"If I do it for you, everybody will ask.\" What do you reply?",
+     "When have you walked away from something? Was it the right decision?",
+     "Is there anything that should never be negotiated?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "Each concession asked for something in return.",
+      "es": "Cada concesión pedía algo a cambio."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I asked about the other person's interest.",
+      "es": "Pregunté por el interés de la otra persona."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"No lo descartaría.\" I wouldn't rule it ___.",
+     "accept": [
+      "out"
+     ],
+     "vocab": "w16-rule-out"
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "The softest version:",
+     "options": [
+      "If you lowered the price, we could sign today.",
+      "If you lower the price, we'll sign today.",
+      "Lower the price and we sign."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "If + past, could: you're exploring, not promising.",
+      "es": "If + pasado, could: exploras, no prometes."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"A cambio\" = in ___",
+     "accept": [
+      "return",
+      "exchange"
+     ],
+     "vocab": "w16-in-return"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "We've made two ___. Now it's your turn.",
+     "accept": [
+      "concessions"
+     ],
+     "vocab": "w16-concession"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "We",
+      "will",
+      "sign",
+      "provided",
+      "that",
+      "the",
+      "date",
+      "is",
+      "fixed."
+     ],
+     "accept": [
+      "We will sign provided that the date is fixed."
+     ]
+    }
+   ]
+  }
+ ]
+}

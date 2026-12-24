@@ -1,0 +1,536 @@
+{
+ "id": "w26-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Interactive conversation",
+ "level": "C1",
+ "week": 26,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can hold an extended, spontaneous conversation about my work and ideas, building on what the other person says.",
+   "es": "Puedo mantener una conversación larga y espontánea sobre mi trabajo y mis ideas, construyendo sobre lo que dice la otra persona."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w26-own-up",
+  "w26-play-devils-advocate",
+  "w26-get-hold-of-the-wrong-end-of-the-stick",
+  "w26-strike-up",
+  "w26-be-on-the-same-wavelength",
+  "w26-elaborate",
+  "w26-small-talk",
+  "w26-food-for-thought",
+  "w26-steer"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "In your next long conversation, try to make the other person say, \"I'd never thought of it like that.\" Then ask them to go on.",
+  "es": "En tu próxima conversación larga, intenta que la otra persona diga «I'd never thought of it like that». Y pídele que siga."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "After the talk",
+   "lines": [
+    {
+     "speaker": "Engineer",
+     "text": "I should own up straight away. I write programs like yours. Well, like the one that ate your seven minutes.",
+     "es": "Debo confesarlo de entrada. Yo escribo programas como el tuyo. Bueno, como el que se comió tus siete minutos.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Ferdinand",
+     "text": "Do you? And you stayed to the end?",
+     "es": "¿Ah, sí? ¿Y te quedaste hasta el final?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Engineer",
+     "text": "I did, and I've been arguing with you in my head for half an hour. Can I tell you where I got stuck?",
+     "es": "Sí, y llevo media hora discutiendo contigo en mi cabeza. ¿Puedo decirte dónde me atasqué?",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Ferdinand",
+     "text": "Please do.",
+     "es": "Adelante.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Engineer",
+     "text": "You said that one week would be enough to find out what the break was for. But you worked there for eleven years, and it took you a whole project to notice. So how would I do it in a week?",
+     "es": "Dijiste que una semana bastaría para averiguar para qué servía la pausa. Pero trabajaste allí once años y te llevó un proyecto entero darte cuenta. ¿Cómo lo haría yo en una semana?",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Ferdinand",
+     "text": "Hm. That's… yes. You're right, I said a week because it sounded reasonable. I suppose I noticed it when it had gone. Not while it was there.",
+     "es": "Hm. Eso es… sí. Tienes razón, dije una semana porque sonaba razonable. Supongo que lo noté cuando ya no estaba. No mientras estaba.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Engineer",
+     "text": "Now that's interesting. So perhaps it isn't \"study it before you remove it\". Perhaps it's \"remove it in such a way that you can put it back\".",
+     "es": "Eso sí es interesante. Entonces quizá no sea «estúdialo antes de quitarlo». Quizá sea «quítalo de modo que puedas volver a ponerlo».",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Ferdinand",
+     "text": "And ask people after a month what they miss.",
+     "es": "Y pregunta a la gente al cabo de un mes qué echa de menos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Engineer",
+     "text": "Would they know, though? What would you have said, after a month?",
+     "es": "¿Pero lo sabrían? ¿Qué habrías dicho tú al cabo de un mes?",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Ferdinand",
+     "text": "I'd have said the coffee was better before.",
+     "es": "Habría dicho que antes el café era mejor.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Engineer",
+     "text": "And I'd have sent you a new machine.",
+     "es": "Y yo te habría mandado una cafetera nueva.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Ferdinand",
+     "text": "You would, wouldn't you? And we'd have thanked you for it.",
+     "es": "¿Verdad que sí? Y te lo habríamos agradecido.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "The bus driver has finished his presentation. In the corridor, an engineer from a timetable company wants to talk. Listen for how each of them builds on the other's words.",
+    "es": "El conductor ha terminado su presentación. En el pasillo, una ingeniera de una empresa de horarios quiere hablar. Fíjate en cómo cada uno construye sobre las palabras del otro."
+   },
+   "shadow": [
+    4,
+    6,
+    11
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "How does the engineer make her criticism easy to hear?",
+     "options": [
+      "She admits her own position first and asks permission.",
+      "She praises the talk for several minutes.",
+      "She pretends that she's only repeating a colleague."
+     ],
+     "answer": 0,
+     "quote": [
+      "I should own up straight away. I write programs like yours. Well, like the one that ate your seven minutes.",
+      "I did, and I've been arguing with you in my head for half an hour. Can I tell you where I got stuck?"
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What weakness does she find in the talk?",
+     "options": [
+      "A week may not be enough to see what a break does.",
+      "The seven minutes had never really existed.",
+      "The company had saved more than four per cent."
+     ],
+     "answer": 0,
+     "quote": [
+      "You said that one week would be enough to find out what the break was for. But you worked there for eleven years, and it took you a whole project to notice. So how would I do it in a week?"
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How does Ferdinand respond?",
+     "options": [
+      "He concedes and thinks again.",
+      "He defends it with evidence.",
+      "He changes the subject at once."
+     ],
+     "answer": 0,
+     "quote": [
+      "Hm. That's… yes. You're right, I said a week because it sounded reasonable. I suppose I noticed it when it had gone. Not while it was there."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What new principle do they reach together?",
+     "options": [
+      "Make changes that can be reversed.",
+      "Never remove anything without a vote.",
+      "Replace old machines every month."
+     ],
+     "answer": 0,
+     "quote": [
+      "Now that's interesting. So perhaps it isn't \"study it before you remove it\". Perhaps it's \"remove it in such a way that you can put it back\"."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "Why is the ending both funny and serious?",
+     "options": [
+      "We may not know what we miss.",
+      "Drivers only care about coffee.",
+      "The new machine is already there."
+     ],
+     "answer": 0,
+     "quote": [
+      "I'd have said the coffee was better before."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "I suppose I noticed it when it had gone.",
+     "accept": [
+      "I suppose I noticed it when it had gone."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "vocab",
+   "title": "Conversation as a craft",
+   "items": [
+    "w26-own-up",
+    "w26-play-devils-advocate",
+    "w26-get-hold-of-the-wrong-end-of-the-stick",
+    "w26-strike-up",
+    "w26-be-on-the-same-wavelength",
+    "w26-elaborate",
+    "w26-small-talk",
+    "w26-food-for-thought",
+    "w26-steer"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"No, no, I was praising your idea, not criticising it!\" The other person has…",
+     "options": [
+      "got the wrong end of the stick.",
+      "struck up a strange conversation.",
+      "been playing devil's advocate."
+     ],
+     "answer": 0,
+     "vocab": "w26-get-hold-of-the-wrong-end-of-the-stick"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "Could you ___ on your second point? I'd like to hear more.",
+     "accept": [
+      "elaborate",
+      "expand"
+     ],
+     "vocab": "w26-elaborate"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"I'll need to think about that for a few days. Thank you.\"",
+     "options": [
+      "It's food for thought.",
+      "It's small talk.",
+      "It's the wrong stick."
+     ],
+     "answer": 0,
+     "vocab": "w26-food-for-thought"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "We ___ up a conversation on the train, and we're still friends.",
+     "accept": [
+      "struck"
+     ],
+     "vocab": "w26-strike-up"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "You finish each other's sentences. You're…",
+     "options": [
+      "on the same wavelength.",
+      "good at making small talk.",
+      "playing devil's advocate."
+     ],
+     "answer": 0,
+     "vocab": "w26-be-on-the-same-wavelength"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Responding in depth: emphatic do, tags with attitude, however + adjective",
+   "explanation": {
+    "en": "Good listeners answer with grammar. Emphatic do: I do see your point. I did wonder about that. Reply questions: \"I write programs.\" \"Do you?\" Tags with attitude: You would, wouldn't you? (gentle irony). However / no matter how + adjective: However good it is, it can't ask. Whatever + verb: Whatever you decide, tell them. Be that as it may (formal) = perhaps, but. In such a way that: Remove it in such a way that you can put it back.",
+    "es": "Quien escucha bien responde con gramática. Do enfático: I do see your point. I did wonder about that. Preguntas de respuesta: «I write programs.» «Do you?» Coletillas con actitud: You would, wouldn't you? (ironía suave). However / no matter how + adjetivo: However good it is, it can't ask. Whatever + verbo: Whatever you decide, tell them. Be that as it may (formal) = puede ser, pero. In such a way that: Remove it in such a way that you can put it back."
+   },
+   "table": {
+    "head": [
+     "Move",
+     "Example"
+    ],
+    "rows": [
+     [
+      "real agreement",
+      "You do have a point there."
+     ],
+     [
+      "interest",
+      "\"I've sold the car.\" \"Have you?\""
+     ],
+     [
+      "limit",
+      "However fast it is, it isn't kind."
+     ],
+     [
+      "formal concession",
+      "Be that as it may, we need a decision."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "No matter how carefully you plan, something will surprise you.",
+     "es": "Por muy bien que planifiques, algo te sorprenderá."
+    },
+    {
+     "en": "I did read it. I just didn't agree with it.",
+     "es": "Sí que lo leí. Solo que no estaba de acuerdo."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Por muy difícil que sea\" = However difficult it is, not \"However it is difficult\" or \"For very difficult that it is\".",
+    "es": "«Por muy difícil que sea» = However difficult it is, no «However it is difficult» ni «For very difficult that it is»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "___ expensive it is, we need it. (= it doesn't matter how)",
+     "accept": [
+      "However"
+     ],
+     "explanation": {
+      "en": "However + adjective + subject + verb.",
+      "es": "However + adjetivo + sujeto + verbo."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"You didn't read my report!\" \"I ___ read it. Twice!\"",
+     "options": [
+      "did",
+      "do",
+      "have"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Emphatic did + base form.",
+      "es": "Did enfático + forma base."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"I grew up on a boat.\" The natural sign of interest:",
+     "options": [
+      "Did you?",
+      "Are you?",
+      "Isn't it?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Repeat the auxiliary: grew → did.",
+      "es": "Repite el auxiliar: grew → did."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "Write it in such a ___ that a child could follow it.",
+     "accept": [
+      "way"
+     ],
+     "explanation": {
+      "en": "In such a way that + clause.",
+      "es": "In such a way that + oración."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "interaction",
+   "title": "The conversation that matters",
+   "dialogue": "d-w26-the-conversation-that-matters",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Long conversation, one voice",
+   "repeat": [
+    {
+     "text": "I do see your point.",
+     "es": "De verdad entiendo lo que dices."
+    },
+    {
+     "text": "However good it is, it can't ask why.",
+     "es": "Por bueno que sea, no puede preguntar por qué."
+    },
+    {
+     "text": "Could you elaborate on that?",
+     "es": "¿Podrías dar más detalles?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Someone has asked you after your talk, \"What did you get wrong?\" Answer for two minutes as if you were in a corridor: own up to something specific, explain how you discovered it, imagine what the other person might say and respond to it, and finish with a question that you'd really like them to answer.",
+    "promptEs": "Alguien te pregunta tras la charla: «What did you get wrong?». Responde dos minutos como en un pasillo: reconoce algo concreto, explica cómo lo descubriste, imagina qué diría la otra persona y respóndele, y termina con una pregunta que de verdad quieras que conteste.",
+    "seconds": [
+     110,
+     170
+    ],
+    "think": "The honest answer first. Then a better sentence for it.",
+    "prepare": [
+     "what I got wrong",
+     "how I found out",
+     "their objection",
+     "my reply",
+     "a real question"
+    ],
+    "model": "What did I get wrong? How long have you got? No, there's one thing in particular. I wrote down every question that visitors asked, and I was so proud of my list that it took me until the last morning to notice the people who didn't ask anybody anything. There was a man who stood behind the group for the whole tour, a metre too far back. He heard everything. When the guide said, \"Any questions?\", he looked at his shoes. And I'd written nothing down, because nothing had happened, as far as my notebook was concerned. You'll probably say that you can't study everything, and I do see that. However careful you are, there'll be somebody standing a metre too far back. But my whole project was about what people stop asking! He was the project, and I was looking at the wrong half of the room. So I'd like to go back, not with a list this time. And I'd like to ask you something, because you've done this for longer than I have. How do you approach somebody like that, without spoiling whatever it was that he'd come for?",
+    "followUps": [
+     "What would you have asked him?",
+     "Do you think he'd have preferred the machine?",
+     "When did you last stand a metre too far back?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I admitted a specific mistake without drama.",
+      "es": "Reconocí un error concreto sin dramatizar."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My final question was one I truly wanted answered.",
+      "es": "Mi pregunta final era una que quería ver respondida."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "\"Por muy caro que sea\" =",
+     "options": [
+      "However expensive it is",
+      "However it is expensive",
+      "Very expensive that it be"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "However + adjective + subject + verb.",
+      "es": "However + adjetivo + sujeto + verbo."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"I used to live in Oslo.\" \"___ you?\"",
+     "accept": [
+      "Did"
+     ],
+     "explanation": {
+      "en": "Repeat the auxiliary: used to → did.",
+      "es": "Repite el auxiliar: used to → did."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Dar más detalles sobre\" =",
+     "options": [
+      "to elaborate on",
+      "to steer clear of",
+      "to own up to"
+     ],
+     "answer": 0,
+     "vocab": "w26-elaborate"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "I think you've got the wrong end of the ___. That isn't what I meant.",
+     "accept": [
+      "stick"
+     ],
+     "vocab": "w26-get-hold-of-the-wrong-end-of-the-stick"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I",
+      "do",
+      "see",
+      "your",
+      "point."
+     ],
+     "accept": [
+      "I do see your point."
+     ]
+    }
+   ]
+  }
+ ]
+}

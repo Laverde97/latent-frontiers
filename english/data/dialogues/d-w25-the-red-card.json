@@ -1,0 +1,157 @@
+{
+ "id": "d-w25-the-red-card",
+ "title": "The red card",
+ "level": "C1",
+ "minutes": 4,
+ "goal": {
+  "en": "Check definitions, translate your terms, value the other discipline and find a shared question.",
+  "es": "Comprobar definiciones, traducir tus términos, valorar la otra disciplina y encontrar una pregunta común."
+ },
+ "setting": {
+  "en": "You're the data person on a team studying loneliness. Dr Achterberg is an anthropologist who distrusts numbers. The two of you must agree on what to measure.",
+  "es": "Eres la persona de datos en un equipo que estudia la soledad. La doctora Achterberg es antropóloga y desconfía de los números. Deben acordar qué medir."
+ },
+ "roles": {
+  "bot": "Dr Achterberg"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "You want to give people a \"loneliness score\". I've spent eleven years on this, and I couldn't give you a number.",
+   "es": "Quieres poner a la gente una «puntuación de soledad». Llevo once años en esto y no sabría darte un número.",
+   "options": [
+    {
+     "text": "Then I'd like to understand what the number would miss. What do you mean by loneliness, when you use the word?",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "You raise the red card with curiosity.",
+      "es": "Sacas la tarjeta roja con curiosidad."
+     }
+    },
+    {
+     "text": "It's a validated questionnaire.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "True, and \"validated\" is one of your words, not hers.",
+      "es": "Cierto, y «validated» es palabra tuya, no suya."
+     }
+    },
+    {
+     "text": "Without a number we can't do anything.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "She has done quite a lot without one.",
+      "es": "Ella ha hecho bastante sin él."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "I mean having nobody who'd notice. There's a man in my village who sees forty people a day. He's the loneliest person I know.",
+   "es": "Me refiero a no tener a nadie que se diera cuenta. En mi pueblo hay un hombre que ve a cuarenta personas al día. Es el más solo que conozco.",
+   "options": [
+    {
+     "text": "So the number of contacts would mislead us completely. We'd need to ask who would notice if you weren't there.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "You translate her insight into something measurable.",
+      "es": "Traduces su idea a algo medible."
+     }
+    },
+    {
+     "text": "That's an outlier.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "A red card for \"outlier\"! To her, he's the point.",
+      "es": "¡Tarjeta roja por «outlier»! Para ella, es la clave."
+     }
+    },
+    {
+     "text": "One man isn't data.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "You're talking at cross purposes.",
+      "es": "Están hablando de cosas distintas."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "\"Who would notice?\" You could ask that. I'd believe that answer more than a scale from one to seven.",
+   "es": "«¿Quién se daría cuenta?» Eso podrías preguntarlo. Creería más esa respuesta que una escala del uno al siete.",
+   "options": [
+    {
+     "text": "What if we did both? You interview thirty people, and I check whether the question means the same thing to the other nine hundred.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "Each discipline does what it does best.",
+      "es": "Cada disciplina hace lo que mejor sabe."
+     }
+    },
+    {
+     "text": "Good. I'll add it to the questionnaire.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Useful, but where is she in this plan?",
+      "es": "Útil, pero ¿dónde está ella en este plan?"
+     }
+    },
+    {
+     "text": "We'll still need the scale, though.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "Perhaps. First enjoy the common ground.",
+      "es": "Quizá. Primero disfruta del terreno común."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "And if my thirty tell us that the question's wrong?",
+   "es": "¿Y si mis treinta nos dicen que la pregunta está mal?",
+   "options": [
+    {
+     "text": "Then we change it before I send it to anyone. That's what your part is for.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "You give her work real power over yours.",
+      "es": "Le das a su trabajo poder real sobre el tuyo."
+     }
+    },
+    {
+     "text": "Then we'll discuss it.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "She's heard that before. Say what would happen.",
+      "es": "Eso ya lo ha oído. Di qué pasaría."
+     }
+    },
+    {
+     "text": "It won't be. I've tested it.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "On whom?",
+      "es": "¿Con quién?"
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "In eleven years, no one with a laptop has ever said that to me. When do we start?",
+   "es": "En once años nadie con una computadora me había dicho eso. ¿Cuándo empezamos?",
+   "end": true
+  }
+ }
+}

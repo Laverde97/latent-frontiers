@@ -1,0 +1,581 @@
+{
+ "id": "w05-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Past questions and negatives",
+ "level": "A2",
+ "week": 5,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can ask what happened and say what did not happen.",
+   "es": "Puedo preguntar qué pasó y decir qué no pasó."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w05-happen",
+  "w05-remember",
+  "w05-forget",
+  "w05-break",
+  "w05-noise",
+  "w05-neighbor",
+  "w05-anything"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Did already shows the past, so the main verb rests: Did you go? I didn't go.",
+  "es": "Did ya marca el pasado, así que el verbo descansa: Did you go? I didn't go."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Finding out what happened",
+   "items": [
+    "w05-happen",
+    "w05-remember",
+    "w05-forget",
+    "w05-break",
+    "w05-noise",
+    "w05-neighbor",
+    "w05-anything"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"The window is in pieces! What ___?\"",
+     "options": [
+      "happened",
+      "remembered",
+      "forgot"
+     ],
+     "answer": 0,
+     "vocab": "w05-happen"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I didn't see ___. It was very dark.",
+     "accept": [
+      "anything"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "nothing"
+       ],
+       "feedback": {
+        "en": "After didn't, use anything.",
+        "es": "Después de didn't, usa anything."
+       }
+      }
+     ],
+     "vocab": "w05-anything"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Did you call your mother?\" — \"Oh no! I ___!\"",
+     "options": [
+      "forgot",
+      "broke",
+      "happened"
+     ],
+     "answer": 0,
+     "vocab": "w05-forget"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "The person who lives next to you is your…",
+     "options": [
+      "neighbor",
+      "noise",
+      "visitor"
+     ],
+     "answer": 0,
+     "vocab": "w05-neighbor"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "I can't ___ her name. I think it starts with M.",
+     "accept": [
+      "remember"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "remind"
+       ],
+       "feedback": {
+        "en": "Remind is for another person: \"Please remind me.\"",
+        "es": "Remind es para otra persona: «Please remind me»."
+       }
+      }
+     ],
+     "vocab": "w05-remember"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "Did you…? I didn't…",
+   "explanation": {
+    "en": "To ask or say no about the past, use did with every person. The main verb goes back to its base form: Did she call? She didn't call. With who or what as the subject, there is no did: Who called? What happened?",
+    "es": "Para preguntar o negar en pasado, usa did con todas las personas. El verbo principal vuelve a su forma base: Did she call? She didn't call. Si who o what son el sujeto, no hay did: Who called? What happened?"
+   },
+   "table": {
+    "head": [
+     "Yes",
+     "No",
+     "Question"
+    ],
+    "rows": [
+     [
+      "She went out.",
+      "She didn't go out.",
+      "Did she go out?"
+     ],
+     [
+      "They saw it.",
+      "They didn't see it.",
+      "What did they see?"
+     ],
+     [
+      "Tom broke it.",
+      "Tom didn't break it.",
+      "Who broke it?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Where did you go last night? — I went to the gym.",
+     "es": "¿Adónde fuiste anoche? — Fui al gimnasio."
+    },
+    {
+     "en": "He didn't tell me anything.",
+     "es": "No me dijo nada."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Did you went?\" says the past twice. One past is enough: \"Did you go?\"",
+    "es": "«Did you went?» marca el pasado dos veces. Con una basta: «Did you go?»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "___ you sleep well?",
+     "accept": [
+      "Did"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "Do",
+        "Were"
+       ],
+       "feedback": {
+        "en": "A question about last night with an action verb: Did.",
+        "es": "Pregunta sobre anoche con un verbo de acción: Did."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Did + you + base verb.",
+      "es": "Did + you + verbo base."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "I ___ (not / find) the restaurant, so I went home.",
+     "accept": [
+      "didn't find",
+      "did not find"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "didn't found"
+       ],
+       "feedback": {
+        "en": "After didn't, use the base form: find.",
+        "es": "Después de didn't, usa la forma base: find."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "didn't + find.",
+      "es": "didn't + find."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Choose the correct question.",
+     "options": [
+      "Who took my umbrella?",
+      "Who did take my umbrella?",
+      "Who did took my umbrella?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Who is the subject, so there is no did.",
+      "es": "Who es el sujeto, así que no hay did."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "What",
+      "time",
+      "did",
+      "the",
+      "party",
+      "finish?"
+     ],
+     "accept": [
+      "What time did the party finish?"
+     ],
+     "explanation": {
+      "en": "Question word + did + subject + base verb.",
+      "es": "Palabra interrogativa + did + sujeto + verbo base."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"Did they pay?\" Choose the short answer.",
+     "options": [
+      "Yes, they did.",
+      "Yes, they paid did.",
+      "Yes, they were."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Repeat did.",
+      "es": "Repite did."
+     }
+    },
+    {
+     "id": "g6",
+     "type": "gap",
+     "prompt": "Why ___ she leave early?",
+     "accept": [
+      "did"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "does"
+       ],
+       "feedback": {
+        "en": "The answer is about the past: did.",
+        "es": "La respuesta habla del pasado: did."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Why did she leave…?",
+      "es": "Why did she leave…?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "listening",
+   "title": "Who ate the cake?",
+   "lines": [
+    {
+     "speaker": "Mother",
+     "text": "Who ate Grandma's cake? It was here at three!",
+     "es": "¿Quién se comió el pastel de la abuela? ¡Estaba aquí a las tres!",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Lucy",
+     "text": "I didn't touch it! I was at my dance class.",
+     "es": "¡Yo no la toqué! Estaba en mi clase de baile.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Mother",
+     "text": "And you, Sam? Did you hear anything?",
+     "es": "¿Y tú, Sam? ¿Oíste algo?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Sam",
+     "text": "Well, I heard a noise in the kitchen at about four.",
+     "es": "Bueno, oí un ruido en la cocina sobre las cuatro.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Mother",
+     "text": "Did you go and look?",
+     "es": "¿Fuiste a mirar?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Sam",
+     "text": "No, I didn't. I had my headphones on.",
+     "es": "No. Tenía puestos los auriculares.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Mother",
+     "text": "You had your headphones on, but you heard a noise?",
+     "es": "¿Tenías los auriculares, pero oíste un ruido?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Sam",
+     "text": "Um… It was a very good cake, Mom.",
+     "es": "Eh… Era un pastel muy bueno, mamá.",
+     "lang": "en-US"
+    }
+   ],
+   "intro": {
+    "en": "Listen to a family problem. After the first listening, decide who did it.",
+    "es": "Escucha un problema familiar. Tras escuchar una vez, decide quién fue."
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why does the mother stop believing Sam?",
+     "options": [
+      "His story has a problem.",
+      "Lucy saw him in the kitchen.",
+      "He was at a dance class."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "With headphones on, he couldn't hear the noise.",
+      "es": "Con los auriculares puestos no podía oír el ruido."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Who ate the cake?",
+     "options": [
+      "Sam",
+      "Lucy",
+      "Grandma"
+     ],
+     "answer": 0,
+     "quote": [
+      "Um… It was a very good cake, Mom."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Where was Lucy?",
+     "options": [
+      "At her dance class",
+      "In the kitchen",
+      "At her grandmother's house"
+     ],
+     "answer": 0,
+     "quote": [
+      "I didn't touch it! I was at my dance class."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "Did you hear anything?",
+     "accept": [
+      "Did you hear anything?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "interaction",
+   "title": "Yesterday at 9 p.m.",
+   "dialogue": "d-w05-yesterday-at-9-p-m",
+   "difficulty": "guided",
+   "followUp": {
+    "en": "Tell the same facts again without reading, as a short report.",
+    "es": "Cuenta los mismos hechos sin leer, como un informe corto."
+   }
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Two truths and a lie",
+   "repeat": [
+    {
+     "text": "What did you do last weekend?",
+     "es": "¿Qué hiciste el fin de semana pasado?"
+    },
+    {
+     "text": "I didn't go out because I didn't feel well.",
+     "es": "No salí porque no me sentía bien."
+    },
+    {
+     "text": "Who did you go with?",
+     "es": "¿Con quién fuiste?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Say three sentences about your past: two are true and one is not. Then ask and answer three questions that a friend would use to find the lie.",
+    "promptEs": "Di tres frases sobre tu pasado: dos verdaderas y una falsa. Luego haz y responde tres preguntas que usaría un amigo para descubrir la mentira.",
+    "seconds": [
+     45,
+     80
+    ],
+    "think": "Hear a friend's voice: Really? When did you do that? Who did you go with?",
+    "prepare": [
+     "two true facts",
+     "one lie",
+     "three questions with did"
+    ],
+    "model": "I met a famous singer in 2015. I broke my arm in a swimming pool. I ate a scorpion in Thailand. Now the questions. When did you go to Thailand? I went in 2018. Who did you travel with? I traveled with my cousin. What did the scorpion taste like? It tasted like… chicken? OK, I didn't eat a scorpion. I didn't go to Thailand!",
+    "followUps": [
+     "What did you forget to do this week?",
+     "Who called you yesterday?",
+     "What didn't you like at school?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My questions have did + the base verb.",
+      "es": "Mis preguntas llevan did + verbo base."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I said what I didn't do.",
+      "es": "Dije algo que no hice."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"¿Qué pasó?\" in English: ___",
+     "accept": [
+      "What happened",
+      "What happened?"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "What did happen",
+        "What passed"
+       ],
+       "feedback": {
+        "en": "What is the subject: \"What happened?\"",
+        "es": "What es el sujeto: «What happened?»."
+       }
+      }
+     ],
+     "vocab": "w05-happen"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"No oí nada.\" I didn't hear ___.",
+     "accept": [
+      "anything"
+     ],
+     "vocab": "w05-anything"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"¿Quién rompió esto?\" Who ___ this?",
+     "accept": [
+      "broke"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "did break",
+        "breaked"
+       ],
+       "feedback": {
+        "en": "Who is the subject: \"Who broke this?\"",
+        "es": "Who es el sujeto: «Who broke this?»."
+       }
+      }
+     ],
+     "vocab": "w05-break"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Did",
+      "you",
+      "forget",
+      "your",
+      "keys",
+      "again?"
+     ],
+     "accept": [
+      "Did you forget your keys again?"
+     ],
+     "vocab": "w05-forget"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "Our neighbor made a lot of noise.",
+     "accept": [
+      "Our neighbor made a lot of noise.",
+      "Our neighbour made a lot of noise"
+     ],
+     "vocab": "w05-noise"
+    }
+   ]
+  }
+ ]
+}

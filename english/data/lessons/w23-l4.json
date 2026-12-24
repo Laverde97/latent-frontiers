@@ -1,0 +1,622 @@
+{
+ "id": "w23-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Irony in context",
+ "level": "C1",
+ "week": 23,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can recognise irony in context and use it lightly without hurting or confusing people.",
+   "es": "Puedo reconocer la ironía en contexto y usarla con ligereza sin herir ni confundir."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w23-deadpan",
+  "w23-tongue-in-cheek",
+  "w23-sarcasm",
+  "w23-self-deprecating",
+  "w23-wry",
+  "w23-fall-flat",
+  "w23-go-over-someones-head",
+  "w23-poker-face"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Irony needs a shared fact. Before using it, check that your listener knows the fact too; otherwise you've just lied.",
+  "es": "La ironía necesita un dato compartido. Antes de usarla, comprueba que quien escucha lo conoce; si no, solo has mentido."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "The perfect holiday",
+   "lines": [
+    {
+     "speaker": "Philippa",
+     "text": "So, how was the camping?",
+     "es": "¿Y qué tal la acampada?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Shona",
+     "text": "Oh, idyllic. Your brother had found a site right next to a river. As of Tuesday, it was more of a site in a river.",
+     "es": "Ay, idílica. Tu hermano había encontrado un sitio junto a un río. Desde el martes era más bien un sitio dentro de un río.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Philippa",
+     "text": "No!",
+     "es": "¡No!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Shona",
+     "text": "And he'd brought the good tent. You know, the one with character.",
+     "es": "Y había traído la tienda buena. Ya sabes, la que tiene personalidad.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Philippa",
+     "text": "Not the one with the hole.",
+     "es": "No me digas que la del agujero.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Shona",
+     "text": "\"Ventilation,\" he calls it. We were beautifully ventilated.",
+     "es": "Él lo llama «ventilación». Estuvimos divinamente ventilados.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Philippa",
+     "text": "He's always been practical, my brother.",
+     "es": "Mi hermano siempre ha sido muy práctico.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Shona",
+     "text": "So at three in the morning, there we were, holding the roof up with a fishing rod. And he looked at me, completely soaked, and he said, \"Well, the children are getting some fresh air.\"",
+     "es": "Así que a las tres de la mañana estábamos sujetando el techo con una caña de pescar. Y me miró, empapado, y dijo: «Bueno, a los niños les está dando el aire».",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Philippa",
+     "text": "And what did you say?",
+     "es": "¿Y qué dijiste?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Shona",
+     "text": "I couldn't say anything. I was laughing too much. I haven't laughed like that since the wedding, honestly.",
+     "es": "No pude decir nada. Me reía demasiado. No me reía así desde la boda, de verdad.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Philippa",
+     "text": "So you won't be going again.",
+     "es": "O sea que no volverán.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Shona",
+     "text": "We've booked for August.",
+     "es": "Hemos reservado para agosto.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Two sisters-in-law talk about a camping trip. Nearly every positive word is ironic, but not all of them. Which ones are sincere?",
+    "es": "Dos cuñadas hablan de un viaje de acampada. Casi toda palabra positiva es irónica, pero no todas. ¿Cuáles son sinceras?"
+   },
+   "shadow": [
+    1,
+    5,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "\"Idyllic\" is ironic. Which shared fact makes that clear?",
+     "options": [
+      "The camp site was flooded.",
+      "The site was next to a river.",
+      "Philippa hates camping."
+     ],
+     "answer": 0,
+     "quote": [
+      "Oh, idyllic. Your brother had found a site right next to a river. As of Tuesday, it was more of a site in a river."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does the tent \"with character\" really have?",
+     "options": [
+      "A hole",
+      "A beautiful colour",
+      "A long history"
+     ],
+     "answer": 0,
+     "quote": [
+      "Not the one with the hole.",
+      "\"Ventilation,\" he calls it. We were beautifully ventilated."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Which statement is sincere?",
+     "options": [
+      "\"I was laughing too much.\"",
+      "\"We were beautifully ventilated.\"",
+      "\"He's always been practical.\""
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Honestly\" and the booking for August support it.",
+      "es": "«Honestly» y la reserva de agosto lo apoyan."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What does the last line tell us about the holiday?",
+     "options": [
+      "She enjoyed it in spite of everything.",
+      "She has forgiven nothing.",
+      "The site has a better river in August."
+     ],
+     "answer": 0,
+     "quote": [
+      "We've booked for August."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "What kind of irony do the two women use?",
+     "options": [
+      "Affectionate, at the expense of the situation",
+      "Cruel, at the expense of the children",
+      "Political, at the expense of the camp site"
+     ],
+     "answer": 0,
+     "quote": [
+      "So at three in the morning, there we were, holding the roof up with a fishing rod. And he looked at me, completely soaked, and he said, \"Well, the children are getting some fresh air.\"",
+      "I couldn't say anything. I was laughing too much. I haven't laughed like that since the wedding, honestly."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "I haven't laughed like that since the wedding, honestly.",
+     "accept": [
+      "I haven't laughed like that since the wedding, honestly."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "vocab",
+   "title": "Shades of not meaning it",
+   "items": [
+    "w23-deadpan",
+    "w23-tongue-in-cheek",
+    "w23-sarcasm",
+    "w23-self-deprecating",
+    "w23-wry",
+    "w23-fall-flat",
+    "w23-go-over-someones-head",
+    "w23-poker-face"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "Nobody laughed. Somebody coughed. My joke…",
+     "options": [
+      "fell flat.",
+      "was deadpan.",
+      "went over my head."
+     ],
+     "answer": 0,
+     "vocab": "w23-fall-flat"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "He told us, completely ___, that the lift was only for poets. (= without smiling)",
+     "accept": [
+      "deadpan",
+      "straight-faced"
+     ],
+     "vocab": "w23-deadpan"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"I'm very good at maths. I can count to nearly twenty.\" This humour is…",
+     "options": [
+      "self-deprecating.",
+      "bitterly sarcastic.",
+      "absolutely scathing."
+     ],
+     "answer": 0,
+     "vocab": "w23-self-deprecating"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "\"Oh, brilliant driving!\" (to somebody who has just hit a wall)",
+     "options": [
+      "sarcasm",
+      "understatement",
+      "a sincere compliment"
+     ],
+     "answer": 0,
+     "vocab": "w23-sarcasm"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "I didn't realise that she was joking. It went right ___ my head.",
+     "accept": [
+      "over"
+     ],
+     "vocab": "w23-go-over-someones-head"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "reading",
+   "title": "A user's guide to not being serious",
+   "text": "A colleague from Rosario once told me that after a year in Manchester she'd understood everything except whether people were joking. On her first morning, it was pouring and somebody held the door for her and said, \"Lovely day for it.\" For what, she wondered, for years.\n\nThere are clues. The first is a clash between the words and a fact that everyone can see: rain, a burnt cake, a cancelled train. The second is a word that's slightly too big: *idyllic, a triumph, a joy*. When an English person calls a lukewarm sandwich \"an experience\", they aren't being generous. The third is the voice, which, unhelpfully, tends to do nothing at all. In some places people announce a joke with a smile or a wink; here the face goes blank, as a courtesy, so that you can have the pleasure of finding it by yourself.\n\nThen there is understatement, the opposite tool from the same box. \"We had a spot of rain\" can refer to a flood. \"He isn't the easiest person\" refers to a man whom three departments have moved.\n\nWhat about joining in? My colleague was advised by several books never to try. I disagree, with conditions. Laugh first at yourself, since that's the only target that never complains. Laugh at weather, machines and pigeons. Avoid irony in writing with anyone who can't see you, and avoid it completely with someone who has just had bad news or has power over you and no sense of humour. And if it falls flat, don't explain it. Say, \"I was joking, and not very well,\" which is usually funnier than the joke.\n\nShe's back in Rosario now. Last winter she sent me a photograph of her street under half a metre of water, with a car floating past. Underneath, she'd written, \"Lovely day for it.\"",
+   "glossary": {
+    "lukewarm": "tibio",
+    "wink": "guiño",
+    "courtesy": "cortesía",
+    "flood": "inundación",
+    "pigeon": "paloma",
+    "clash": "choque"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What is the first clue to irony?",
+     "options": [
+      "The words don't fit what everybody can see.",
+      "The speaker always smiles before speaking.",
+      "The sentence is longer than usual."
+     ],
+     "answer": 0,
+     "quote": [
+      "There are clues. The first is a clash between the words and a fact that everyone can see: rain, a burnt cake, a cancelled train. The second is a word that's slightly too big: *idyllic, a triumph, a joy*. When an English person calls a lukewarm sandwich \"an experience\", they aren't being generous. The third is the voice, which, unhelpfully, tends to do nothing at all. In some places people announce a joke with a smile or a wink; here the face goes blank, as a courtesy, so that you can have the pleasure of finding it by yourself."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why does the face \"go blank\", according to the writer?",
+     "options": [
+      "To let the listener discover the joke",
+      "To hide the speaker's bad mood",
+      "To warn people that it isn't funny"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The writer says so with irony of their own: \"as a courtesy\".",
+      "es": "Lo dice con su propia ironía: «as a courtesy»."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "\"He isn't the easiest person\" really means that he is…",
+     "options": [
+      "extremely difficult.",
+      "reasonably pleasant.",
+      "shy with new people."
+     ],
+     "answer": 0,
+     "quote": [
+      "Then there is understatement, the opposite tool from the same box. \"We had a spot of rain\" can refer to a flood. \"He isn't the easiest person\" refers to a man whom three departments have moved."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "Which advice does the writer give?",
+     "options": [
+      "Begin by making fun of yourself.",
+      "Explain the joke if nobody laughs.",
+      "Use irony when you write to strangers."
+     ],
+     "answer": 0,
+     "quote": [
+      "What about joining in? My colleague was advised by several books never to try. I disagree, with conditions. Laugh first at yourself, since that's the only target that never complains. Laugh at weather, machines and pigeons. Avoid irony in writing with anyone who can't see you, and avoid it completely with someone who has just had bad news or has power over you and no sense of humour. And if it falls flat, don't explain it. Say, \"I was joking, and not very well,\" which is usually funnier than the joke."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "What does the photograph show about the colleague?",
+     "options": [
+      "She now uses the irony herself.",
+      "She regrets leaving Manchester.",
+      "She still doesn't understand it."
+     ],
+     "answer": 0,
+     "quote": [
+      "She's back in Rosario now. Last winter she sent me a photograph of her street under half a metre of water, with a car floating past. Underneath, she'd written, \"Lovely day for it.\""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "grammar",
+   "title": "The grammar of irony and understatement",
+   "explanation": {
+    "en": "Irony uses normal grammar with the wrong size. Negated opposites: not exactly cheap (expensive), not unhappy (fairly happy), hardly a triumph (a failure). Hardly and scarcely are already negative: I could hardly hear (not \"couldn't hardly\"). Echo questions show disbelief: You've sold the what? As if…! rejects an idea: As if I'd do that! Rather, somewhat, a bit of a reduce: a bit of a disaster = a disaster.",
+    "es": "La ironía usa gramática normal con tamaño equivocado. Opuestos negados: not exactly cheap (caro), not unhappy (bastante contento), hardly a triumph (un fracaso). Hardly y scarcely ya son negativos: I could hardly hear (no «couldn't hardly»). Las preguntas eco muestran incredulidad: You've sold the what? As if…! rechaza una idea: As if I'd do that! Rather, somewhat, a bit of a reducen: a bit of a disaster = un desastre."
+   },
+   "table": {
+    "head": [
+     "Said",
+     "Meant"
+    ],
+    "rows": [
+     [
+      "It's not exactly warm.",
+      "It's freezing."
+     ],
+     [
+      "That was hardly helpful.",
+      "It made things worse."
+     ],
+     [
+      "We had a bit of a problem.",
+      "We had a serious problem."
+     ],
+     [
+      "She's not unintelligent.",
+      "She's clever."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "It was hardly a secret: he'd put it on a T-shirt.",
+     "es": "No era precisamente un secreto: lo había puesto en una camiseta."
+    },
+    {
+     "en": "As if I'd forget your birthday!",
+     "es": "¡Como si fuera a olvidar tu cumpleaños!"
+    }
+   ],
+   "watchOut": {
+    "en": "\"I couldn't hardly hear\" is non-standard. Hardly already contains the not: I could hardly hear.",
+    "es": "«I couldn't hardly hear» no es estándar. Hardly ya contiene el not: I could hardly hear."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "\"The meal wasn't exactly a success.\"",
+     "options": [
+      "It went badly.",
+      "It was a success, more or less.",
+      "Nobody knows how it went."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Not exactly = clearly not.",
+      "es": "Not exactly = claramente no."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "It was so noisy that I could ___ hear you. (= almost not)",
+     "accept": [
+      "hardly",
+      "scarcely",
+      "barely"
+     ],
+     "explanation": {
+      "en": "Hardly = almost not.",
+      "es": "Hardly = apenas."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"She's not unhappy with the result.\" She is…",
+     "options": [
+      "fairly pleased.",
+      "very disappointed.",
+      "completely indifferent."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Two negatives make a cautious positive.",
+      "es": "Dos negaciones forman un positivo prudente."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "\"You've sold the ___?\" (You can't believe the object.)",
+     "accept": [
+      "what"
+     ],
+     "explanation": {
+      "en": "Echo question: what in place of the surprising word.",
+      "es": "Pregunta eco: what en lugar de la palabra sorprendente."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "A disaster, beautifully told",
+   "repeat": [
+    {
+     "text": "We were beautifully ventilated.",
+     "es": "Estuvimos divinamente ventilados."
+    },
+    {
+     "text": "It was hardly a triumph.",
+     "es": "No fue precisamente un triunfo."
+    },
+    {
+     "text": "I was joking, and not very well.",
+     "es": "Era broma, y no muy buena."
+    }
+   ],
+   "challenge": {
+    "prompt": "Tell the story of something that went badly wrong (a dinner, a trip, a talk) with a completely straight face. Use one word that's too big, one understatement, one \"not exactly\" or \"hardly\", and laugh at yourself rather than at others. Include one sentence that's completely sincere, and make it easy to recognise.",
+    "promptEs": "Cuenta algo que salió muy mal (cena, viaje, charla) con cara totalmente seria. Usa una palabra demasiado grande, un eufemismo, un «not exactly» o «hardly», y ríete de ti, no de otros. Incluye una frase totalmente sincera y haz que se reconozca.",
+    "seconds": [
+     90,
+     140
+    ],
+    "prepare": [
+     "the disaster",
+     "a word too big",
+     "understatement",
+     "hardly / not exactly",
+     "the sincere sentence"
+    ],
+    "model": "I once gave a talk at an international conference on safety. It was a triumph from the very beginning. I walked up to the stage, waved at the audience and fell over the cable, which, as it turned out, was the one that powered the lights. So there were three hundred safety experts sitting in the dark. It was hardly the start I'd planned. Somebody found a torch, and I gave the first ten minutes of my presentation, \"Preventing Common Accidents\", lit from below, like a ghost. My slides weren't exactly visible, so I described them. \"Here you can see a man on a ladder.\" I thought that I was managing rather well until I noticed I'd been speaking to the wall. Honestly, though, and I mean this, that was the kindest audience I've ever had. When the light came back, they were all facing the wall as well, so that I wouldn't feel alone. I've been invited back. They've asked me to be the example.",
+    "followUps": [
+     "Which moment was the hardest to tell with a straight face?",
+     "Can you translate the irony into your own language?",
+     "When did a joke of yours fall flat?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The irony was aimed at me or at the situation.",
+      "es": "La ironía iba contra mí o la situación."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The sincere sentence sounded different.",
+      "es": "La frase sincera sonó distinta."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "\"Not unkind\" means…",
+     "options": [
+      "fairly kind.",
+      "very unkind.",
+      "not kind at all."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Two negatives make a cautious positive.",
+      "es": "Dos negaciones dan un positivo prudente."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "I could ___ keep a straight face. (= almost not)",
+     "accept": [
+      "hardly",
+      "barely",
+      "scarcely"
+     ],
+     "explanation": {
+      "en": "Hardly / barely / scarcely = almost not.",
+      "es": "Hardly / barely / scarcely = casi no."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "Sarcasm differs from irony because it usually…",
+     "options": [
+      "attacks somebody.",
+      "uses short words.",
+      "needs a smile."
+     ],
+     "answer": 0,
+     "vocab": "w23-sarcasm"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "The joke fell ___. Nobody laughed.",
+     "accept": [
+      "flat"
+     ],
+     "vocab": "w23-fall-flat"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "It",
+      "was",
+      "hardly",
+      "the",
+      "start",
+      "I",
+      "had",
+      "planned."
+     ],
+     "accept": [
+      "It was hardly the start I had planned."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,447 @@
+{
+ "id": "w08-review",
+ "kind": "review",
+ "structure": 2,
+ "title": "A2 integrated assessment",
+ "level": "A2",
+ "week": 8,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can talk for a few minutes about what I've done, compare experiences and give my opinion.",
+   "es": "Puedo hablar unos minutos de lo que he hecho, comparar experiencias y dar mi opinión."
+  }
+ ],
+ "prerequisites": [
+  "w08-l1",
+  "w08-l2",
+  "w08-l3",
+  "w08-l4",
+  "w08-l5"
+ ],
+ "vocabIds": [],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "You've finished A2. Listen to your first recording from week 1 and compare it with today's. That difference is yours.",
+  "es": "Terminaste A2. Escucha tu primera grabación de la semana 1 y compárala con la de hoy. Esa diferencia es tuya."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "The host family",
+   "lines": [
+    {
+     "speaker": "Philip",
+     "text": "Right, Noor, there are two families. Have you ever lived with a host family before?",
+     "es": "Bien, Noor, hay dos familias. ¿Has vivido antes con una familia anfitriona?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Noor",
+     "text": "No, never. I've only stayed in hotels.",
+     "es": "No, nunca. Solo he estado en hoteles.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Philip",
+     "text": "Then let me explain. The Bakers are closer to the school: five minutes on foot. The room's a bit small, though.",
+     "es": "Entonces te explico. Los Baker están más cerca de la escuela: cinco minutos a pie. Aunque la habitación es algo pequeña.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Noor",
+     "text": "And the other one?",
+     "es": "¿Y la otra?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Philip",
+     "text": "Mrs. Lowe. She lives by the sea, half an hour by bus. The room's much bigger, and she's the best cook I've ever met.",
+     "es": "La señora Lowe. Vive junto al mar, a media hora en autobús. La habitación es mucho más grande y es la mejor cocinera que conozco.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Noor",
+     "text": "Does she live alone?",
+     "es": "¿Vive sola?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Philip",
+     "text": "With two parrots. They've learnt some words from past students. Some of the words are… interesting.",
+     "es": "Con dos loros. Han aprendido palabras de estudiantes anteriores. Algunas son… interesantes.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Noor",
+     "text": "Ha! Which family talks more? I haven't come here to sit in my room.",
+     "es": "¡Ja! ¿Qué familia habla más? No he venido para quedarme en mi habitación.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Philip",
+     "text": "The Bakers are lovely, but they've got three small children, so they're always tired. Mrs. Lowe talks more than the parrots.",
+     "es": "Los Baker son encantadores, pero tienen tres niños pequeños y siempre están cansados. La señora Lowe habla más que los loros.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Noor",
+     "text": "Then I don't mind the bus.",
+     "es": "Entonces no me importa el autobús.",
+     "lang": "en-US"
+    }
+   ],
+   "intro": {
+    "en": "New situation: Noor is choosing a host family in Brighton. A coordinator, Philip, compares two homes.",
+    "es": "Situación nueva: Noor elige una familia anfitriona en Brighton. Un coordinador, Philip, compara dos casas."
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Which home does Noor choose?",
+     "options": [
+      "Mrs. Lowe's",
+      "The Bakers'",
+      "A hotel"
+     ],
+     "answer": 0,
+     "quote": [
+      "The Bakers are lovely, but they've got three small children, so they're always tired. Mrs. Lowe talks more than the parrots.",
+      "Then I don't mind the bus."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Why does she choose it?",
+     "options": [
+      "She wants to talk more.",
+      "She wants to be near school.",
+      "She really loves birds."
+     ],
+     "answer": 0,
+     "quote": [
+      "Ha! Which family talks more? I haven't come here to sit in my room.",
+      "The Bakers are lovely, but they've got three small children, so they're always tired. Mrs. Lowe talks more than the parrots."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What is better about the Bakers' home?",
+     "options": [
+      "The distance to school",
+      "The size of the room",
+      "The food"
+     ],
+     "answer": 0,
+     "quote": [
+      "Then let me explain. The Bakers are closer to the school: five minutes on foot. The room's a bit small, though."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "The parrots' words are \"interesting\". What does Philip mean?",
+     "options": [
+      "They're probably rude.",
+      "They're very intelligent.",
+      "They're hard to say."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "He stops before \"interesting\", so he means something else.",
+      "es": "Hace una pausa antes de «interesting»: quiere decir otra cosa."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "She's the best cook I've ever met.",
+     "accept": [
+      "She's the best cook I've ever met.",
+      "She is the best cook I have ever met",
+      "She's the best cook I have ever met"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "Thirty jobs in one year",
+   "text": "At 45, Colin Marsh left his office and gave himself a challenge: thirty different jobs in twelve months. He has just finished the last one. We asked him about it.\n\nHave you ever regretted it? Only in February. I was a night cleaner in a fish market. It was the coldest I've ever been.\n\nWhat was the hardest job? People think it was the farm. It wasn't. It was the call centre. On the farm, nobody shouted at me, except one goose.\n\nAnd the best? Beekeeper. You have to move slowly, and you can't think about your emails. I haven't been so calm since I was a child.\n\nWhich job surprised you most? The funeral home. I thought it would be sad, and it was. But people were kinder there than in any other place. I've never heard so many people say thank you.\n\nDid you earn much? Much less than before. In a good month, about a third of my old salary.\n\nSo, what's next? I've bought four boxes of bees. My wife has bought a very long pair of gloves.",
+   "glossary": {
+    "challenge": "reto",
+    "beekeeper": "apicultor",
+    "funeral": "funeral",
+    "salary": "salario"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "Which job was the most difficult for Colin?",
+     "options": [
+      "The call centre",
+      "The farm",
+      "The fish market"
+     ],
+     "answer": 0,
+     "quote": [
+      "What was the hardest job? People think it was the farm. It wasn't. It was the call centre. On the farm, nobody shouted at me, except one goose."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why was the call centre so hard?",
+     "options": [
+      "People shouted at him.",
+      "It was very cold there.",
+      "He worked at night."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "On the farm only a goose shouted; at the call centre, people did.",
+      "es": "En la granja solo le gritó un ganso; en el centro de llamadas, la gente."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "Why did he like beekeeping?",
+     "options": [
+      "It made him calm.",
+      "It paid well.",
+      "It was easy to learn."
+     ],
+     "answer": 0,
+     "quote": [
+      "And the best? Beekeeper. You have to move slowly, and you can't think about your emails. I haven't been so calm since I was a child."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What is Colin probably going to do now?",
+     "options": [
+      "Keep bees",
+      "Go back to the office",
+      "Sell gloves"
+     ],
+     "answer": 0,
+     "quote": [
+      "So, what's next? I've bought four boxes of bees. My wife has bought a very long pair of gloves."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "interaction",
+   "title": "Which city?",
+   "dialogue": "d-w08-which-city",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "My experience with English",
+   "prompt": "Write a message to a student who is starting English today (80–110 words). Say how long you've studied, one thing you've already achieved, one thing you haven't learned yet, compare two ways to study, and recommend one.",
+   "promptEs": "Escribe un mensaje a un estudiante que empieza inglés hoy (80–110 palabras). Di cuánto tiempo llevas, algo que ya has logrado, algo que aún no has aprendido, compara dos formas de estudiar y recomienda una.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 80,
+     "label": {
+      "en": "At least 80 words",
+      "es": "Al menos 80 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 120,
+     "label": {
+      "en": "No more than 120 words",
+      "es": "No más de 120 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(have|'ve|has)\\b[^.]{0,40}\\b(for|since)\\b"
+     ],
+     "label": {
+      "en": "Says how long with for or since",
+      "es": "Dice cuánto tiempo con for o since"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(already|yet|just|never)\\b"
+     ],
+     "label": {
+      "en": "Uses already, yet, just or never",
+      "es": "Usa already, yet, just o never"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "(\\w+er than|more \\w+ than|better|as \\w+ as)"
+     ],
+     "label": {
+      "en": "Compares",
+      "es": "Compara"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "(recommend|should)"
+     ],
+     "label": {
+      "en": "Gives advice",
+      "es": "Da un consejo"
+     }
+    },
+    {
+     "id": "k7",
+     "type": "excludes",
+     "patterns": [
+      "(have|'ve|has)\\s+\\w+[^.]{0,20}\\s(ago|yesterday)\\b"
+     ],
+     "label": {
+      "en": "No present perfect with ago or yesterday",
+      "es": "Sin present perfect con ago o yesterday"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "A new student would feel better after reading it.",
+      "es": "Un estudiante nuevo se animaría al leerlo."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My advice has a reason.",
+      "es": "Mi consejo tiene una razón."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Hi! Welcome to your first day. I've studied English for eight months, and I've already had a real conversation with a tourist. She asked me where the station was, and I didn't run away! I haven't learned to understand movies where people speak fast yet, but it's getting easier. I've tried big grammar books and short daily practice, and for me, short practice is much better than one long lesson on Sunday. I recommend ten minutes of speaking every day, because it's the most difficult part and the most useful one. Don't worry about mistakes. I've made thousands. Good luck! Inés"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Three minutes about me",
+   "repeat": [
+    {
+     "text": "I've changed a lot in the last five years.",
+     "es": "He cambiado mucho en los últimos cinco años."
+    },
+    {
+     "text": "It was harder than I expected, but I'm proud of it.",
+     "es": "Fue más difícil de lo que esperaba, pero estoy orgulloso."
+    }
+   ],
+   "challenge": {
+    "prompt": "Talk for up to three minutes about an experience that changed you. Say what you have learned, tell what happened, compare your life before and after, and give advice to another person in the same situation.",
+    "promptEs": "Habla hasta tres minutos sobre una experiencia que te cambió. Di qué has aprendido, cuenta qué pasó, compara tu vida antes y después y da un consejo a otra persona en la misma situación.",
+    "seconds": [
+     80,
+     180
+    ],
+    "think": "Before and after: see two photos of yourself. What is different? Say three comparatives.",
+    "prepare": [
+     "What I've learned",
+     "When it happened",
+     "Before / after",
+     "My advice"
+    ],
+    "model": "The experience that has changed me most is living without a car. Two years ago I lost my job, so I sold my car and started to walk. At first, I was angry every morning. But walking is slower than driving, so I began to see things: people, trees, a very funny shop that only sells buttons. I've met more neighbors in these two years than in the ten years before. Now I have a job again. It isn't as well paid as my old one, but I'm calmer, and I get home earlier. I haven't bought another car yet. My advice? If something bad has just happened to you, you shouldn't decide everything today. Walk first. It's the best way to think.",
+    "followUps": [
+     "How long have you known your best friend?",
+     "What is the best advice you've ever received?",
+     "Is your life easier or harder than five years ago?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used the present perfect for experience and the past for the story.",
+      "es": "Usé present perfect para la experiencia y pasado para la historia."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I compared before and after.",
+      "es": "Comparé el antes y el después."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,582 @@
+{
+ "id": "w21-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Extended speech",
+ "level": "C1",
+ "week": 21,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can speak for three minutes without a script, buying time and changing direction without losing the thread.",
+   "es": "Puedo hablar tres minutos sin guion, ganando tiempo y cambiando de rumbo sin perder el hilo."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w21-digress",
+  "w21-elaborate-on",
+  "w21-lose-ones-train-of-thought",
+  "w21-touch-on",
+  "w21-come-full-circle",
+  "w21-for-want-of-a-better-word",
+  "w21-off-the-cuff"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Fluent speakers pause too. The difference is where: between ideas, not in the middle of them.",
+  "es": "Quien habla con fluidez también hace pausas. La diferencia es dónde: entre ideas, no en mitad de ellas."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Holding the floor",
+   "items": [
+    "w21-digress",
+    "w21-elaborate-on",
+    "w21-lose-ones-train-of-thought",
+    "w21-touch-on",
+    "w21-come-full-circle",
+    "w21-for-want-of-a-better-word",
+    "w21-off-the-cuff"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "You have thirty seconds and a huge topic. You say: \"I'll only ___ the economics.\"",
+     "options": [
+      "touch on",
+      "elaborate on",
+      "digress from"
+     ],
+     "answer": 0,
+     "vocab": "w21-touch-on"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "\"Sorry, someone waved at me and I've lost my train of ___.\"",
+     "accept": [
+      "thought"
+     ],
+     "vocab": "w21-lose-ones-train-of-thought"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"It felt, ___, haunted.\" The speaker knows that the word isn't perfect.",
+     "options": [
+      "for want of a better word",
+      "to cut a long story short",
+      "by the end of the first day"
+     ],
+     "answer": 0,
+     "vocab": "w21-for-want-of-a-better-word"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "The minister's remark was made ___, and her team spent a week correcting it.",
+     "options": [
+      "off the cuff",
+      "full circle",
+      "for want of a better word"
+     ],
+     "answer": 0,
+     "vocab": "w21-off-the-cuff"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "You mentioned \"side effects\". Could you elaborate ___ those?",
+     "accept": [
+      "on",
+      "upon"
+     ],
+     "vocab": "w21-elaborate-on"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Three minutes on a wrong turning",
+   "lines": [
+    {
+     "speaker": "Host",
+     "text": "Ifeoma, no slides, no notes. Tell us about a mistake that taught you something.",
+     "es": "Ifeoma, sin diapositivas ni notas. Cuéntanos un error que te enseñara algo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ifeoma",
+     "text": "Goodness. Where do I start? There are so many to choose from.",
+     "es": "Madre mía. ¿Por dónde empiezo? Hay tantos donde elegir.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ifeoma",
+     "text": "Right. My first job was counting birds. Well, not counting them exactly; estimating them, from recordings made at night.",
+     "es": "Bien. Mi primer trabajo fue contar pájaros. Bueno, no contarlos exactamente: estimarlos, a partir de grabaciones nocturnas.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ifeoma",
+     "text": "And one spring, the numbers simply doubled. We were thrilled. We'd planted trees the year before, you see, and we rather wanted them to work.",
+     "es": "Y una primavera los números se duplicaron, sin más. Estábamos encantados. Habíamos plantado árboles el año anterior y, claro, queríamos que funcionara.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ifeoma",
+     "text": "I should say, by the way, that recording birds in February is the coldest thing a person can do for a living. But I digress.",
+     "es": "Por cierto, debo decir que grabar pájaros en febrero es el trabajo más frío que existe. Pero me voy por las ramas.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ifeoma",
+     "text": "What had actually changed wasn't the birds at all. Somebody had, very kindly, replaced the microphones.",
+     "es": "Lo que había cambiado no eran los pájaros. Alguien, muy amablemente, había cambiado los micrófonos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ifeoma",
+     "text": "So what I learned, and this is what I tell every new colleague, is to be most suspicious on the days when I'm happiest.",
+     "es": "Así que lo que aprendí, y es lo que digo a cada nuevo colega, es a desconfiar más los días en que estoy más contenta.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ifeoma",
+     "text": "Which brings me full circle, I suppose: the mistake wasn't in the data. It was in how much I'd wanted it to be true.",
+     "es": "Lo que me devuelve al principio, supongo: el error no estaba en los datos. Estaba en cuánto quería yo que fuera verdad.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Ifeoma, a statistician, is asked with no warning to talk about a mistake. Listen for the moments where she buys time, digresses and comes back.",
+    "es": "A Ifeoma, estadística, le piden sin aviso que hable de un error. Busca los momentos en que gana tiempo, se desvía y vuelve."
+   },
+   "shadow": [
+    2,
+    6,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why did the numbers double?",
+     "options": [
+      "Better equipment detected more birds.",
+      "The new trees attracted more birds.",
+      "She counted the same birds twice."
+     ],
+     "answer": 0,
+     "quote": [
+      "What had actually changed wasn't the birds at all. Somebody had, very kindly, replaced the microphones."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What is the function of \"Goodness. Where do I start?\"",
+     "options": [
+      "It gives her time to choose a story.",
+      "It shows that she is offended.",
+      "It asks the host for instructions."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She fills the silence naturally while she decides.",
+      "es": "Llena el silencio con naturalidad mientras decide."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why does she say somebody replaced the microphones \"very kindly\"?",
+     "options": [
+      "She is being gently ironic.",
+      "She wants to thank a colleague.",
+      "She doesn't know who did it."
+     ],
+     "answer": 0,
+     "quote": [
+      "What had actually changed wasn't the birds at all. Somebody had, very kindly, replaced the microphones."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What was the real mistake, in her final view?",
+     "options": [
+      "Wanting it to be true",
+      "Working at night in winter",
+      "Planting trees too early"
+     ],
+     "answer": 0,
+     "quote": [
+      "Which brings me full circle, I suppose: the mistake wasn't in the data. It was in how much I'd wanted it to be true."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "Be most suspicious on the days when you're happiest.",
+     "accept": [
+      "Be most suspicious on the days when you're happiest.",
+      "Be most suspicious on the days when you are happiest"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Keeping a long turn alive: cleft sentences",
+   "explanation": {
+    "en": "Long turns need moments of focus. A cleft sentence splits one idea in two and puts a light on the second half. What-clefts: What surprised me was the silence. It-clefts: It was the microphone that had changed. The thing / the reason / the point is that… does the same more informally. Use them to restart after a digression: \"Anyway, what I was going to say was…\"",
+    "es": "Los turnos largos necesitan momentos de foco. Una oración hendida parte una idea en dos e ilumina la segunda mitad. Con what: What surprised me was the silence. Con it: It was the microphone that had changed. The thing / the reason / the point is that… hace lo mismo de modo más informal. Úsalas para retomar tras una digresión: «Anyway, what I was going to say was…»."
+   },
+   "table": {
+    "head": [
+     "Neutral",
+     "With focus"
+    ],
+    "rows": [
+     [
+      "The silence surprised me.",
+      "What surprised me was the silence."
+     ],
+     [
+      "The microphone had changed.",
+      "It was the microphone that had changed."
+     ],
+     [
+      "We ran out of time.",
+      "The thing is, we ran out of time."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "What we need is not more data but better questions.",
+     "es": "Lo que necesitamos no son más datos, sino mejores preguntas."
+    },
+    {
+     "en": "It wasn't until March that anyone noticed.",
+     "es": "No fue hasta marzo cuando alguien se dio cuenta."
+    }
+   ],
+   "watchOut": {
+    "en": "Spanish \"Fue por eso que…\" or \"Lo que pasa es que…\": say \"That's why…\" and \"The thing is (that)…\", not \"What happens is that…\" for reasons.",
+    "es": "«Fue por eso que…» y «Lo que pasa es que…»: di «That's why…» y «The thing is (that)…», no «What happens is that…» para dar razones."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "___ convinced me was not the graph but the way she explained it.",
+     "accept": [
+      "What"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "That",
+        "The that",
+        "It"
+       ],
+       "feedback": {
+        "en": "\"Lo que\" = what.",
+        "es": "«Lo que» = what."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "What + verb + was…",
+      "es": "What + verbo + was…"
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "It was only when the lights came on ___ we saw the water.",
+     "accept": [
+      "that"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "when"
+       ],
+       "feedback": {
+        "en": "It was … that.",
+        "es": "It was … that."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "It-cleft: It was + time + that.",
+      "es": "Hendida con it: It was + tiempo + that."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"Lo que pasa es que no tenemos presupuesto.\" The most natural version:",
+     "options": [
+      "The thing is, we don't have the budget.",
+      "What passes is that we don't have the budget.",
+      "It happens that we don't have the budget."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The thing is introduces the real reason or problem.",
+      "es": "The thing is introduce la verdadera razón o problema."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "It",
+      "wasn't",
+      "until",
+      "Monday",
+      "that",
+      "they",
+      "told",
+      "us."
+     ],
+     "accept": [
+      "It wasn't until Monday that they told us."
+     ],
+     "explanation": {
+      "en": "It wasn't until + time + that.",
+      "es": "It wasn't until + tiempo + that."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "You were telling a story and you digressed. How do you return with focus?",
+     "options": [
+      "Anyway, what I was going to say was that nobody had checked.",
+      "Anyway, I was going to say what nobody had checked it.",
+      "Anyway, that I was going to say was nobody checked."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "What I was going to say was that + sentence.",
+      "es": "What I was going to say was that + oración."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "pronunciation",
+   "title": "Pausing between ideas",
+   "focus": "thought groups: what surprised me MOST | was the SILence",
+   "tip": {
+    "en": "Speak in groups of three to seven words with one strong syllable each, and breathe only at the edges. A filler such as \"well\" or \"I mean\" belongs at the start of a group, not in the middle.",
+    "es": "Habla en grupos de tres a siete palabras con una sílaba fuerte cada uno y respira solo en los bordes. Una muletilla como «well» o «I mean» va al principio del grupo, no en medio."
+   },
+   "repeat": [
+    {
+     "text": "What surprised me most, looking back, was how little we'd asked.",
+     "es": "Lo que más me sorprendió, mirando atrás, fue lo poco que habíamos preguntado.",
+     "ipa": "(three groups)"
+    },
+    {
+     "text": "It wasn't the data; it was me.",
+     "es": "No eran los datos: era yo.",
+     "ipa": "(contrast: DAta / ME)"
+    },
+    {
+     "text": "Well, the thing is, nobody had checked.",
+     "es": "Bueno, el caso es que nadie lo había comprobado.",
+     "ipa": "(filler first, then the idea)"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "mcq",
+     "prompt": "Where is the most natural pause?",
+     "options": [
+      "What I learned that day / was to ask first.",
+      "What I learned that / day was to ask first.",
+      "What I / learned that day was to ask / first."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The pause separates the two halves of the cleft sentence.",
+      "es": "La pausa separa las dos mitades de la oración hendida."
+     }
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "In \"It wasn't the DAta; it was ME\", why are those words stronger?",
+     "options": [
+      "They carry the contrast.",
+      "They are the longest words.",
+      "They end in a vowel."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Stress shows which two things you are comparing.",
+      "es": "El acento muestra qué dos cosas comparas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Three minutes, no script",
+   "repeat": [
+    {
+     "text": "What struck me most was how calm everyone seemed.",
+     "es": "Lo que más me llamó la atención fue lo tranquilos que parecían todos."
+    },
+    {
+     "text": "But I digress. Where was I?",
+     "es": "Pero me voy por las ramas. ¿Por dónde iba?"
+    },
+    {
+     "text": "Which brings me back to where I started.",
+     "es": "Lo que me lleva de vuelta al principio."
+    }
+   ],
+   "challenge": {
+    "prompt": "Speak for about three minutes about a mistake or a surprise that changed how you work or study. Do not write anything beforehand. Include one deliberate digression and come back from it, one cleft sentence and an ending that returns to your opening.",
+    "promptEs": "Habla unos tres minutos sobre un error o una sorpresa que cambió tu forma de trabajar o estudiar. No escribas nada antes. Incluye una digresión deliberada y vuelve de ella, una oración hendida y un final que regrese al principio.",
+    "seconds": [
+     150,
+     200
+    ],
+    "think": "For one minute, let the memory play as a film and narrate it silently in English. If a word is missing, describe it and go on.",
+    "prepare": [
+     "only three words on paper: opening, turn, ending"
+    ],
+    "model": "I used to believe that good teachers never say \"I don't know\". I believed it for about eleven years, in fact, until a student called Mateo asked me why we divide by n minus one. Now, I'd been teaching that formula since I was twenty-four. I could have written it in my sleep. And I opened my mouth, and nothing came out. Well, something came out: something about convention, for want of a better word. He was very polite. He wrote it down, which made it worse. I should say that Mateo wrote everything down; he once wrote down the time I sneezed. But where was I? Yes. What struck me that evening wasn't that I didn't know. It was that I'd spent eleven years making sure nobody would ask. So the next morning I went in and said, \"I gave you a bad answer yesterday. Here's a better one, and here's the part I still find difficult.\" And something shifted. People started asking real questions, the kind with no comfortable answer. The thing is, I'd thought my authority came from knowing. It turns out it came from being worth asking. So these days, when somebody asks me something I can't answer, I say it straight away, and rather cheerfully: I don't know. Let's find out. Which, funnily enough, is what the best teacher I ever had used to say. I just hadn't been listening.",
+    "followUps": [
+     "You've lost your train of thought in front of forty people. What do you say?",
+     "Elaborate on the most important sentence of your story.",
+     "Tell the same story in thirty seconds to a stranger in a lift."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I recovered from pauses without apologising more than once.",
+      "es": "Me recuperé de las pausas sin disculparme más de una vez."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My ending returned to the opening.",
+      "es": "Mi final volvió al principio."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Lo que necesitamos es tiempo.\" What we ___ is time.",
+     "accept": [
+      "need"
+     ],
+     "explanation": {
+      "en": "What + clause + is.",
+      "es": "What + oración + is."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Perdón, he perdido el hilo.\" Sorry, I've ___ my train of thought.",
+     "accept": [
+      "lost"
+     ],
+     "vocab": "w21-lose-ones-train-of-thought"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "Which phrase tells the audience that you are returning to the topic?",
+     "options": [
+      "But I digress.",
+      "I'll only touch on this.",
+      "For want of a better word."
+     ],
+     "answer": 0,
+     "vocab": "w21-digress"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "It",
+      "was",
+      "the",
+      "ending",
+      "that",
+      "surprised",
+      "me",
+      "most."
+     ],
+     "accept": [
+      "It was the ending that surprised me most."
+     ]
+    },
+    {
+     "id": "q5",
+     "type": "gap",
+     "prompt": "An answer with no preparation is an ___-the-cuff answer.",
+     "accept": [
+      "off"
+     ],
+     "vocab": "w21-off-the-cuff"
+    }
+   ]
+  }
+ ]
+}

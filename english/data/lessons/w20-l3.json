@@ -1,0 +1,554 @@
+{
+ "id": "w20-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Understanding extended conversations",
+ "level": "B2",
+ "week": 20,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can follow an extended discussion between several speakers and track how opinions change.",
+   "es": "Puedo seguir una discusión larga entre varias personas y ver cómo cambian sus opiniones."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w20-come-round-to",
+  "w20-sit-on-the-fence",
+  "w20-have-second-thoughts",
+  "w20-stick-to-your-guns",
+  "w20-play-devils-advocate",
+  "w20-common-ground",
+  "w20-wary-of"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "After any long discussion, write one line for each person: started at…, moved to…, because…",
+  "es": "Tras una discusión larga, escribe una línea por persona: started at…, moved to…, because…"
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Changing positions",
+   "items": [
+    "w20-come-round-to",
+    "w20-sit-on-the-fence",
+    "w20-have-second-thoughts",
+    "w20-stick-to-your-guns",
+    "w20-play-devils-advocate",
+    "w20-common-ground",
+    "w20-wary-of"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "At first she hated the plan; by the end she supported it. She…",
+     "options": [
+      "came round to it.",
+      "stuck to her guns.",
+      "sat on the fence."
+     ],
+     "answer": 0,
+     "vocab": "w20-come-round-to"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I've already signed, but now I'm having ___ thoughts.",
+     "accept": [
+      "second"
+     ],
+     "vocab": "w20-have-second-thoughts"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"I actually agree with you, but let me defend the other side for a minute.\" The speaker is…",
+     "options": [
+      "playing devil's advocate.",
+      "finding common ground.",
+      "sitting on the fence."
+     ],
+     "answer": 0,
+     "vocab": "w20-play-devils-advocate"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "\"I'm wary of him\" means…",
+     "options": [
+      "I don't quite trust him.",
+      "I'm rather tired of him.",
+      "I admire him very much."
+     ],
+     "answer": 0,
+     "vocab": "w20-wary-of"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "We disagree about the method, but there's common ___ on the goal.",
+     "accept": [
+      "ground"
+     ],
+     "vocab": "w20-common-ground"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Should we sell the painting?",
+   "lines": [
+    {
+     "speaker": "Judith",
+     "text": "So, two million for a painting that spends eleven months a year in a cupboard. I say we take it.",
+     "es": "Dos millones por un cuadro que pasa once meses al año en un armario. Yo digo que aceptemos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Leon",
+     "text": "Absolutely not. You don't sell your grandmother because the roof leaks.",
+     "es": "De ninguna manera. Uno no vende a su abuela porque gotee el techo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Judith",
+     "text": "The roof doesn't leak, Leon. It's falling in.",
+     "es": "El techo no gotea, Leon. Se está cayendo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Farida",
+     "text": "Can I play devil's advocate? If we do sell it, what do we say to the next person who wants to give us something?",
+     "es": "¿Puedo hacer de abogada del diablo? Si lo vendemos, ¿qué le decimos a la próxima persona que quiera donarnos algo?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Judith",
+     "text": "That's a good point. I hadn't thought of that.",
+     "es": "Buen argumento. No lo había pensado.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Leon",
+     "text": "Exactly. My own father gave us the clock.",
+     "es": "Exacto. Mi propio padre donó el reloj.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Owen",
+     "text": "I'm on the fence, to be honest. I don't want to sell. But I've seen the water on the floor of the children's room.",
+     "es": "Yo no me decido, la verdad. No quiero vender. Pero he visto el agua en el suelo de la sala infantil.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Farida",
+     "text": "Who's the buyer? Do we know?",
+     "es": "¿Quién es el comprador? ¿Lo sabemos?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Judith",
+     "text": "A private collector. In Geneva.",
+     "es": "Un coleccionista privado. En Ginebra.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Farida",
+     "text": "Then nobody would ever see it again. I was undecided, but that settles it for me.",
+     "es": "Entonces nadie volvería a verlo. Estaba indecisa, pero eso lo decide.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Owen",
+     "text": "What if we lent it instead? A big museum would pay for a long loan, wouldn't it? Five years, say.",
+     "es": "¿Y si lo prestáramos? Un museo grande pagaría por un préstamo largo, ¿no? Cinco años, por ejemplo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Leon",
+     "text": "It'd be out of the cupboard.",
+     "es": "Saldría del armario.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Judith",
+     "text": "It wouldn't be two million.",
+     "es": "No serían dos millones.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Owen",
+     "text": "No, but it might be a roof.",
+     "es": "No, pero podría ser un techo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Leon",
+     "text": "I could live with a loan. As long as it comes back on the same nail.",
+     "es": "Podría aceptar un préstamo. Siempre que vuelva al mismo clavo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Judith",
+     "text": "Fine. I still think we're being sentimental. But find me a museum by June, and I'll throw away the letter from Geneva.",
+     "es": "Bien. Sigo pensando que somos sentimentales. Pero encontradme un museo para junio y tiro la carta de Ginebra.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Four members of a small museum discuss an offer. This is a long conversation. For each person, note where they start and where they finish.",
+    "es": "Cuatro miembros de un pequeño museo discuten una oferta. Es una conversación larga. Anota dónde empieza y dónde acaba cada persona."
+   },
+   "shadow": [
+    1,
+    3,
+    13
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Which fact makes Farida decide?",
+     "options": [
+      "Nobody would see it again.",
+      "The price was too low for her.",
+      "The buyer lived far away."
+     ],
+     "answer": 0,
+     "quote": [
+      "A private collector. In Geneva.",
+      "Then nobody would ever see it again. I was undecided, but that settles it for me."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How does Leon's position change?",
+     "options": [
+      "He goes from no to a conditional yes.",
+      "He goes from yes to an absolute no.",
+      "He never changes his position at all."
+     ],
+     "answer": 0,
+     "quote": [
+      "Absolutely not. You don't sell your grandmother because the roof leaks.",
+      "I could live with a loan. As long as it comes back on the same nail."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What is Owen's contribution?",
+     "options": [
+      "He finds an option that nobody had considered.",
+      "He proves that the roof is safe.",
+      "He convinces everybody to accept the money."
+     ],
+     "answer": 0,
+     "quote": [
+      "What if we lent it instead? A big museum would pay for a long loan, wouldn't it? Five years, say."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What is Judith's final position?",
+     "options": [
+      "She accepts the loan plan, but with a deadline.",
+      "She has completely come round to Leon's view.",
+      "She refuses and will write to Geneva."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She still disagrees in part: \"I still think we're being sentimental.\"",
+      "es": "Sigue en parte en desacuerdo: «I still think we're being sentimental»."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "\"You don't sell your grandmother because the roof leaks\" is…",
+     "options": [
+      "an appeal to emotion.",
+      "a fact about his family.",
+      "a joke about the buyer."
+     ],
+     "answer": 0,
+     "quote": [
+      "Absolutely not. You don't sell your grandmother because the roof leaks."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "I was undecided, but that settles it for me.",
+     "accept": [
+      "I was undecided, but that settles it for me."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Would, could, might: discussing options that don't exist yet",
+   "explanation": {
+    "en": "When a group explores options, would keeps them imaginary: A loan would bring in less. Could = it's possible; might = perhaps; would = the expected result in that situation. No if is necessary when everybody knows the condition: It'd be out of the cupboard. When the decision is made, change to will: We'll lend it.",
+    "es": "Cuando un grupo explora opciones, would las mantiene imaginarias: A loan would bring in less. Could = es posible; might = quizá; would = resultado esperado en esa situación. No hace falta if si todos conocen la condición: It'd be out of the cupboard. Con la decisión tomada, pasa a will: We'll lend it."
+   },
+   "table": {
+    "head": [
+     "Stage",
+     "Verb"
+    ],
+    "rows": [
+     [
+      "exploring",
+      "It would cost less. It might be a roof."
+     ],
+     [
+      "condition",
+      "I could live with it as long as it comes back."
+     ],
+     [
+      "decided",
+      "We'll lend it for five years."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "That would solve the money problem, but it might create another.",
+     "es": "Eso resolvería el problema del dinero, pero podría crear otro."
+    },
+    {
+     "en": "What would you say to the donors?",
+     "es": "¿Qué les dirías a los donantes?"
+    }
+   ],
+   "watchOut": {
+    "en": "\"I can live with it\" = it's acceptable for me. \"I live with it\" = it's in my house.",
+    "es": "«I can live with it» = me parece aceptable. «I live with it» = lo tengo en casa."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "The team is still discussing. Which is more natural?",
+     "options": [
+      "A loan would bring in less money.",
+      "A loan brings in less money.",
+      "A loan brought in less money."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Not decided: would.",
+      "es": "Sin decidir: would."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "\"Perhaps it's enough for a roof.\" > It ___ be enough for a roof.",
+     "accept": [
+      "might",
+      "may",
+      "could"
+     ],
+     "explanation": {
+      "en": "Might = perhaps.",
+      "es": "Might = quizá."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"I could live with that\" means…",
+     "options": [
+      "I accept it, more or less.",
+      "I'd absolutely love that.",
+      "I'd like to live in there."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A useful phrase for compromises.",
+      "es": "Una frase útil para acuerdos."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "Decided! We ___ lend it to the museum in Leeds.",
+     "accept": [
+      "will",
+      "'ll",
+      "'re going to",
+      "are going to"
+     ],
+     "explanation": {
+      "en": "After the decision: will / going to.",
+      "es": "Tras decidir: will / going to."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "The four voices",
+   "repeat": [
+    {
+     "text": "I'm on the fence, to be honest.",
+     "es": "No me decido, la verdad."
+    },
+    {
+     "text": "I could live with a loan, as long as it comes back.",
+     "es": "Podría aceptar un préstamo, siempre que vuelva."
+    },
+    {
+     "text": "Let me play devil's advocate.",
+     "es": "Déjame hacer de abogado del diablo."
+    }
+   ],
+   "challenge": {
+    "prompt": "Explain the museum discussion to a journalist. For each person, say where they started, what moved them and where they finished. Then give your own decision, and say what would make you change it.",
+    "promptEs": "Explica la discusión del museo a un periodista. De cada persona, di dónde empezó, qué la movió y dónde acabó. Luego da tu decisión y di qué te haría cambiarla.",
+    "seconds": [
+     110,
+     160
+    ],
+    "prepare": [
+     "Judith",
+     "Leon",
+     "Farida",
+     "Owen",
+     "common ground",
+     "my decision"
+    ],
+    "model": "There were four people round the table and, at the beginning, about four opinions. Judith wanted to accept two million, mainly because the roof's falling in. Leon was completely against it. He compared it to selling your grandmother, and he stuck to his guns for most of the discussion. Farida said she was only playing devil's advocate, but she asked the best question: what do you say to the next person who wants to give you something? What decided it for her was that the buyer was private, so nobody would see the painting again. Owen sat on the fence until he stopped choosing between the two options and found a third one, a long loan. That was the turning point. Leon came round to it, as long as the painting comes back on the same nail, and Judith agreed without much enthusiasm and gave them until June. The common ground was that nobody actually wanted to lose it. Personally, I'd have voted for the loan. If no museum had answered by June, though, I'd be having second thoughts, because children can't stand under a principle.",
+    "followUps": [
+     "Whose argument was the most emotional? Was it a bad argument?",
+     "When is a third option just a way of avoiding a decision?",
+     "Has anyone ever changed your mind in a meeting?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I showed movement, not only opinions.",
+      "es": "Mostré el cambio, no solo opiniones."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I explained the reason for each change.",
+      "es": "Expliqué el motivo de cada cambio."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "He didn't change his mind, although everyone insisted. He…",
+     "options": [
+      "stuck to his guns.",
+      "came round.",
+      "had second thoughts."
+     ],
+     "answer": 0,
+     "vocab": "w20-stick-to-your-guns"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "She came ___ to our idea in the end.",
+     "accept": [
+      "round",
+      "around"
+     ],
+     "vocab": "w20-come-round-to"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "To avoid taking a side:",
+     "options": [
+      "to sit on the fence",
+      "to find common ground",
+      "to play devil's advocate"
+     ],
+     "answer": 0,
+     "vocab": "w20-sit-on-the-fence"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "I could ___ with that solution.",
+     "accept": [
+      "live"
+     ],
+     "explanation": {
+      "en": "Live with = accept, although it isn't ideal.",
+      "es": "Live with = aceptar, aunque no sea ideal."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "That",
+      "would",
+      "solve",
+      "one",
+      "problem",
+      "but",
+      "it",
+      "might",
+      "create",
+      "another."
+     ],
+     "accept": [
+      "That would solve one problem but it might create another."
+     ]
+    }
+   ]
+  }
+ ]
+}

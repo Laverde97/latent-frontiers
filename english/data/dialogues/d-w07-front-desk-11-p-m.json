@@ -1,0 +1,157 @@
+{
+ "id": "d-w07-front-desk-11-p-m",
+ "title": "Front desk, 11 p.m.",
+ "level": "A2",
+ "minutes": 4,
+ "goal": {
+  "en": "Explain two problems and get a solution.",
+  "es": "Explicar dos problemas y conseguir una solución."
+ },
+ "setting": {
+  "en": "It's late. The people in the next room are singing, and your shower has only cold water.",
+  "es": "Es tarde. Los de la habitación de al lado cantan y en tu ducha solo sale agua fría."
+ },
+ "roles": {
+  "bot": "Receptionist"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Front desk, good evening. How can I help you?",
+   "es": "Recepción, buenas noches. ¿En qué puedo ayudarle?",
+   "options": [
+    {
+     "text": "Good evening. I'm in room 304. I'm sorry to call so late, but there's a problem.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "Room number and a polite opening.",
+      "es": "Número de habitación e inicio educado."
+     }
+    },
+    {
+     "text": "Hello, there's a problem in my room.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Clear. Say your room number first.",
+      "es": "Claro. Di antes el número de habitación."
+     }
+    },
+    {
+     "text": "Hello, I have a big problem with you!",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "That sounds like a fight. Start with the fact.",
+      "es": "Suena a pelea. Empieza con el hecho."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Of course. What's the problem?",
+   "es": "Claro. ¿Cuál es el problema?",
+   "options": [
+    {
+     "text": "There isn't any hot water, and the people next door are too noisy.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "Two facts, clearly explained.",
+      "es": "Dos hechos, bien explicados."
+     }
+    },
+    {
+     "text": "The water is cold.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "OK. \"There isn't any hot water\" is more exact.",
+      "es": "Está bien. «There isn't any hot water» es más exacto."
+     }
+    },
+    {
+     "text": "The water no is hot enough and have noise.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "\"There isn't any hot water, and there's a lot of noise.\"",
+      "es": "«There isn't any hot water, and there's a lot of noise»."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "I'm very sorry. I'll call the other room now. The hot water will be back tomorrow at eight.",
+   "es": "Lo siento mucho. Llamo ahora a la otra habitación. El agua caliente volverá mañana a las ocho.",
+   "options": [
+    {
+     "text": "I have to leave at seven. Could I change rooms, please?",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "You explain why that isn't enough and make a request.",
+      "es": "Explicas por qué no basta y haces una petición."
+     }
+    },
+    {
+     "text": "Can I have another room?",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good request. Add the reason to make it stronger.",
+      "es": "Buena petición. Añade la razón para darle fuerza."
+     }
+    },
+    {
+     "text": "That's not my problem.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "It is! Explain: \"I have to leave at seven.\"",
+      "es": "¡Sí lo es! Explica: «I have to leave at seven»."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "Certainly. Room 410 is free, and it's very quiet. I'll bring you the key.",
+   "es": "Por supuesto. La 410 está libre y es muy tranquila. Le llevo la llave.",
+   "options": [
+    {
+     "text": "Thank you very much. I really appreciate your help.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "You close the problem in a friendly way.",
+      "es": "Cierras el problema con amabilidad."
+     }
+    },
+    {
+     "text": "OK, thanks.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Fine and friendly.",
+      "es": "Bien y amable."
+     }
+    },
+    {
+     "text": "Finally!",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "She solved it quickly. A \"thank you\" costs nothing.",
+      "es": "Lo resolvió rápido. Un «thank you» no cuesta nada."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "You're welcome. And breakfast is on us tomorrow.",
+   "es": "De nada. Y mañana el desayuno corre por nuestra cuenta.",
+   "end": true
+  }
+ }
+}

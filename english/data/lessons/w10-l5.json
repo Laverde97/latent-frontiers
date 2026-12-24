@@ -1,0 +1,551 @@
+{
+ "id": "w10-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Telling an anecdote",
+ "level": "B1",
+ "week": 10,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can tell a two-minute anecdote with a beginning, a turning point and an ending.",
+   "es": "Puedo contar una anécdota de dos minutos con comienzo, giro y final."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w10-youll-never-guess",
+  "w10-it-was-one-of-those-days",
+  "w10-the-thing-is",
+  "w10-to-my-surprise",
+  "w10-embarrassed",
+  "w10-hilarious",
+  "w10-looking-back",
+  "w10-keep-a-straight-face"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Slow down just before the turning point. A pause of two seconds is worth ten adjectives.",
+  "es": "Baja el ritmo justo antes del giro. Una pausa de dos segundos vale más que diez adjetivos."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "How storytellers sound",
+   "items": [
+    "w10-youll-never-guess",
+    "w10-it-was-one-of-those-days",
+    "w10-the-thing-is",
+    "w10-to-my-surprise",
+    "w10-embarrassed",
+    "w10-hilarious",
+    "w10-looking-back",
+    "w10-keep-a-straight-face"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "You want your friend's attention before a surprising story. You say…",
+     "options": [
+      "You'll never guess what happened to me.",
+      "Looking back, something happened to me.",
+      "The thing is what happened to me."
+     ],
+     "answer": 0,
+     "vocab": "w10-youll-never-guess"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I called my teacher \"Mum\" in front of the class. I was so ___!",
+     "accept": [
+      "embarrassed"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "ashamed"
+       ],
+       "feedback": {
+        "en": "Ashamed is for something morally wrong. Here it is social: embarrassed.",
+        "es": "Ashamed es por algo moralmente malo. Aquí es social: embarrassed."
+       }
+      },
+      {
+       "answers": [
+        "embarrassing"
+       ],
+       "feedback": {
+        "en": "Embarrassing describes the situation; you feel embarrassed.",
+        "es": "Embarrassing describe la situación; tú te sientes embarrassed."
+       }
+      }
+     ],
+     "vocab": "w10-embarrassed"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"He was wearing his jumper inside out all day, and I couldn't ___.\"",
+     "options": [
+      "keep a straight face",
+      "look back",
+      "be one of those days"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Keep a straight face = not laugh.",
+      "es": "Keep a straight face = no reírse."
+     },
+     "vocab": "w10-keep-a-straight-face"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "To my ___, they gave me the job.",
+     "accept": [
+      "surprise",
+      "relief",
+      "horror"
+     ],
+     "vocab": "w10-to-my-surprise"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "The wrong wedding",
+   "lines": [
+    {
+     "speaker": "Callum",
+     "text": "You'll never guess what I did on Saturday. I went to the wrong wedding.",
+     "es": "No te vas a creer lo que hice el sábado. Fui a la boda equivocada.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Shreya",
+     "text": "You did not!",
+     "es": "¡No me digas!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Callum",
+     "text": "I did! So, my cousin was getting married in this big hotel. I was late, it was pouring, and I just ran into the first room with flowers.",
+     "es": "¡Sí! Mi prima se casaba en un hotel grande. Yo llegaba tarde, diluviaba y entré corriendo en la primera sala con flores.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Shreya",
+     "text": "Oh no.",
+     "es": "Ay, no.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Callum",
+     "text": "I sat down at the back. The thing is, I hadn't seen that side of the family for ten years, so I wasn't surprised that I didn't recognise anybody.",
+     "es": "Me senté al fondo. El caso es que no veía a esa parte de la familia desde hacía diez años, así que no me extrañó no reconocer a nadie.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Shreya",
+     "text": "Fair enough. And then?",
+     "es": "Normal. ¿Y luego?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Callum",
+     "text": "I ate the dinner. I danced with somebody's gran. And then… they asked me to give a speech.",
+     "es": "Me comí la cena. Bailé con la abuela de alguien. Y entonces… me pidieron que diera un discurso.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Shreya",
+     "text": "Stop it! What did you say?",
+     "es": "¡Para! ¿Qué dijiste?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Callum",
+     "text": "I said that I'd known the bride since she was a wee girl, and that she'd always been special. People were crying!",
+     "es": "Dije que conocía a la novia desde que era pequeñita y que siempre había sido especial. ¡La gente lloraba!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Callum",
+     "text": "Then I looked at her properly, for the first time. And she was looking at me.",
+     "es": "Entonces la miré bien por primera vez. Y ella me estaba mirando a mí.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Shreya",
+     "text": "I can't breathe. So what happened?",
+     "es": "No puedo respirar. ¿Y qué pasó?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Callum",
+     "text": "She said it was the best speech of the night. They've invited me to the christening.",
+     "es": "Dijo que era el mejor discurso de la noche. Me han invitado al bautizo.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Callum, from Glasgow, tells an anecdote in a pub. Listen without the text. Notice where he slows down and how his friend reacts.",
+    "es": "Callum, de Glasgow, cuenta una anécdota en un pub. Escucha sin texto. Fíjate en dónde baja el ritmo y en cómo reacciona su amiga."
+   },
+   "shadow": [
+    4,
+    6,
+    9
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why didn't Callum realise he was in the wrong place?",
+     "options": [
+      "He expected not to know people.",
+      "He had drunk too much.",
+      "The bride looked like his cousin."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "He hadn't seen those relatives for ten years.",
+      "es": "No veía a esos familiares desde hacía diez años."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Where does the turning point begin?",
+     "options": [
+      "When they ask for a speech",
+      "When he arrives in the rain",
+      "When he sits down to eat"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Until then his mistake has no consequences.",
+      "es": "Hasta entonces el error no tiene consecuencias."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "\"A wee girl\" means a…",
+     "options": [
+      "little girl.",
+      "Scottish girl.",
+      "funny girl."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Wee = small. It is very common in Scotland.",
+      "es": "Wee = pequeño. Es muy común en Escocia."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "How did the bride feel about it?",
+     "options": [
+      "She enjoyed it.",
+      "She was offended.",
+      "She didn't notice."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She liked the speech and invited him to another celebration.",
+      "es": "Le gustó el discurso y lo invitó a otra celebración."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "What do Shreya's short comments do?",
+     "options": [
+      "They encourage Callum to go on.",
+      "They show she doesn't believe him.",
+      "They correct his grammar."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Good listeners help to tell the story: You did not! And then?",
+      "es": "Quien escucha bien ayuda a contar: You did not! And then?"
+     }
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "She said it was the best speech of the night.",
+     "accept": [
+      "She said it was the best speech of the night."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Story grammar: three pasts, one rhythm",
+   "explanation": {
+    "en": "Combine the three past forms. Past continuous for the picture, past perfect to step back, simple past to move forward. At the turning point many speakers change to short sentences in the simple past. In very informal stories you will also hear the present (\"So I walk in and she says…\"); understand it, but don't mix it by accident.",
+    "es": "Combina los tres pasados. Pasado continuo para la imagen, past perfect para retroceder, pasado simple para avanzar. En el giro, muchos hablantes pasan a frases cortas en pasado simple. En historias muy informales también oirás el presente («So I walk in and she says…»); entiéndelo, pero no lo mezcles sin querer."
+   },
+   "table": {
+    "head": [
+     "Job",
+     "Form",
+     "Example"
+    ],
+    "rows": [
+     [
+      "the picture",
+      "was/were + -ing",
+      "It was pouring."
+     ],
+     [
+      "before",
+      "had + participle",
+      "I hadn't seen them for years."
+     ],
+     [
+      "next event",
+      "simple past",
+      "I sat down."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I was wearing my best suit, and I'd even polished my shoes. Then it happened.",
+     "es": "Llevaba mi mejor traje y hasta me había limpiado los zapatos. Entonces ocurrió."
+    },
+    {
+     "en": "Nobody spoke. Nobody moved. She smiled.",
+     "es": "Nadie habló. Nadie se movió. Ella sonrió."
+    }
+   ],
+   "watchOut": {
+    "en": "\"So\" + adjective + \"that\" shows the effect: I was so nervous that I forgot my name. With a noun, use such: it was such a long night that…",
+    "es": "«So» + adjetivo + «that» muestra el efecto: I was so nervous that I forgot my name. Con sustantivo, such: it was such a long night that…"
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "It ___ (rain) and I was late, so I ran into the first room.",
+     "accept": [
+      "was raining"
+     ],
+     "explanation": {
+      "en": "The picture.",
+      "es": "La imagen de fondo."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "I didn't recognise him because he ___ (grow) a beard.",
+     "accept": [
+      "had grown",
+      "'d grown"
+     ],
+     "explanation": {
+      "en": "Before that moment: had grown.",
+      "es": "Antes de ese momento: had grown."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "It was ___ a boring film that I fell asleep.",
+     "accept": [
+      "such"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "so"
+       ],
+       "feedback": {
+        "en": "So + adjective; such + (a) + adjective + noun.",
+        "es": "So + adjetivo; such + (a) + adjetivo + sustantivo."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Such a + adjective + noun.",
+      "es": "Such a + adjetivo + sustantivo."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Choose the best line for the turning point.",
+     "options": [
+      "I opened the box. It was empty.",
+      "I had opened the box, and it had been empty.",
+      "I was opening the box, and it was empty inside."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Short sentences in the simple past move the story.",
+      "es": "Frases cortas en pasado simple mueven la historia."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Two minutes, one turning point",
+   "repeat": [
+    {
+     "text": "You'll never guess what I did on Saturday.",
+     "es": "No te vas a creer lo que hice el sábado."
+    },
+    {
+     "text": "The thing is, I hadn't seen them for ten years.",
+     "es": "El caso es que no los veía desde hacía diez años."
+    },
+    {
+     "text": "And then… they asked me to give a speech.",
+     "es": "Y entonces… me pidieron que diera un discurso."
+    }
+   ],
+   "challenge": {
+    "prompt": "Tell an anecdote about a mistake, a coincidence or a surprise. Open with a hook, paint the picture, step back once, pause before the turning point and finish with one sentence about how you feel now.",
+    "promptEs": "Cuenta una anécdota sobre un error, una coincidencia o una sorpresa. Empieza con un gancho, pinta la escena, retrocede una vez, haz una pausa antes del giro y termina con una frase sobre cómo te sientes ahora.",
+    "seconds": [
+     90,
+     130
+    ],
+    "think": "Tell yourself the story in three words only: picture, turn, ending. Say them in English.",
+    "prepare": [
+     "hook",
+     "picture",
+     "step back",
+     "pause",
+     "turning point",
+     "looking back"
+    ],
+    "model": "You'll never guess how I met my best friend. It was one of those days when everything goes wrong. I was sitting in an exam, and I was already late, because I'd got off at the wrong stop. I turned over the paper, and I didn't understand a single question. I thought, that's it, I've studied the wrong book. I was so nervous that I started to laugh, and I couldn't stop. Everybody was staring at me. And then… the girl next to me started laughing too. We both had to leave the room. Outside, she showed me her paper. It was a chemistry exam. I was there for history, and so was she. We'd both walked into the wrong classroom. Looking back, I'm glad I can't read numbers on doors. She was at my wedding, and yes, it was the right one.",
+    "followUps": [
+     "What would have happened if you had found the right room?",
+     "Did you pass the real exam?",
+     "What's the worst mistake your friend has ever made?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I opened with a hook and closed with a reflection.",
+      "es": "Abrí con un gancho y cerré con una reflexión."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I paused before the turning point.",
+      "es": "Hice una pausa antes del giro."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"El caso es que no sé nadar.\" The ___ is, I can't swim.",
+     "accept": [
+      "thing"
+     ],
+     "vocab": "w10-the-thing-is"
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"I'm so embarrassed\" means…",
+     "options": [
+      "Me da mucha vergüenza.",
+      "Estoy embarazada.",
+      "Estoy muy ocupada."
+     ],
+     "answer": 0,
+     "vocab": "w10-embarrassed"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Era una noche tan larga que me dormí.\" It was ___ a long night that I fell asleep.",
+     "accept": [
+      "such"
+     ],
+     "explanation": {
+      "en": "Such + a + adjective + noun.",
+      "es": "Such + a + adjetivo + sustantivo."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "Looking ___, it was a great idea.",
+     "accept": [
+      "back"
+     ],
+     "vocab": "w10-looking-back"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "To",
+      "my",
+      "surprise",
+      "nobody",
+      "had",
+      "noticed",
+      "the",
+      "mistake."
+     ],
+     "accept": [
+      "To my surprise nobody had noticed the mistake."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "d-w21-the-ethics-panel",
+ "title": "The ethics panel",
+ "level": "C1",
+ "minutes": 4,
+ "goal": {
+  "en": "Adapt your argument as the objections change, without becoming defensive.",
+  "es": "Adaptar tu argumento a medida que cambian las objeciones, sin ponerte a la defensiva."
+ },
+ "setting": {
+  "en": "You are proposing a study that uses anonymous phone data to predict traffic. A member of the ethics panel is not convinced.",
+  "es": "Propones un estudio que usa datos anónimos de celulares para predecir el tráfico. Una integrante del comité de ética no está convencida."
+ },
+ "roles": {
+  "bot": "Dr Achterberg"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "You say the data are anonymous. Four points on a map are often enough to identify a person.",
+   "es": "Dice que los datos son anónimos. Cuatro puntos en un mapa suelen bastar para identificar a una persona.",
+   "options": [
+    {
+     "text": "Granted, and that's precisely why we never keep individual routes, only hourly counts per street.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "You concede the principle and show the safeguard.",
+      "es": "Concedes el principio y muestras la medida de protección."
+     }
+    },
+    {
+     "text": "That's true, but our data are safe.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "She needs to know how. Name the safeguard.",
+      "es": "Necesita saber cómo. Nombra la medida."
+     }
+    },
+    {
+     "text": "That's a red herring.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "It isn't: privacy is the central issue. Using the phrase here sounds dismissive.",
+      "es": "No lo es: la privacidad es el tema central. Aquí la expresión suena despectiva."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Counts can still be revealing. A quiet street, three in the morning, one phone.",
+   "es": "Los recuentos también pueden revelar. Una calle tranquila, las tres de la madrugada, un teléfono.",
+   "options": [
+    {
+     "text": "You're right, and we hadn't addressed that. We could suppress any count below, say, twenty.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "Admitting a gap and proposing a fix builds trust.",
+      "es": "Admitir una laguna y proponer una solución genera confianza."
+     }
+    },
+    {
+     "text": "We can remove those cases.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good. Give the rule: below what number?",
+      "es": "Bien. Da la regla: ¿por debajo de qué número?"
+     }
+    },
+    {
+     "text": "But by the same token, nothing is ever private.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "That widens the problem and avoids the question.",
+      "es": "Eso amplía el problema y evita la pregunta."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "And if the police ask you for the raw data?",
+   "es": "¿Y si la policía les pide los datos sin procesar?",
+   "options": [
+    {
+     "text": "Only if we kept them could we hand them over, which is why they're deleted within the hour.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "Emphatic structure, and the design answers the question.",
+      "es": "Estructura enfática, y el diseño responde a la pregunta."
+     }
+    },
+    {
+     "text": "We would not have the raw data.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Strong. Explain why: when are they deleted?",
+      "es": "Fuerte. Explica por qué: ¿cuándo se borran?"
+     }
+    },
+    {
+     "text": "Under no circumstances we will give it.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "Inversion: \"Under no circumstances will we…\" And could you really promise that?",
+      "es": "Inversión: «Under no circumstances will we…». ¿Y podrías prometerlo de verdad?"
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "Last one. Why should I trust that you'll delete them?",
+   "es": "La última. ¿Por qué debería creer que los borrarán?",
+   "options": [
+    {
+     "text": "You shouldn't have to. The burden of proof is ours, so we'd like an external audit every six months.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "You turn trust into something she can check.",
+      "es": "Conviertes la confianza en algo comprobable."
+     }
+    },
+    {
+     "text": "Because we are professionals.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Perhaps, but she asked for a reason that she can verify.",
+      "es": "Quizá, pero pidió una razón que pueda verificar."
+     }
+    },
+    {
+     "text": "Don't you trust us?",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "Making it personal rarely helps with a panel.",
+      "es": "Llevarlo a lo personal rara vez ayuda ante un comité."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "An audit. Put that on page one, and I think we have a study.",
+   "es": "Una auditoría. Póngalo en la primera página y creo que tenemos un estudio.",
+   "end": true
+  }
+ }
+}

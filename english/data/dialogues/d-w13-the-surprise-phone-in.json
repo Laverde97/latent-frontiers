@@ -1,0 +1,157 @@
+{
+ "id": "d-w13-the-surprise-phone-in",
+ "title": "The surprise phone-in",
+ "level": "B1",
+ "minutes": 4,
+ "goal": {
+  "en": "Answer strange questions at once: gain time, react and add a personal detail.",
+  "es": "Responder preguntas raras al momento: ganar tiempo, reaccionar y añadir un detalle personal."
+ },
+ "setting": {
+  "en": "You've rung a radio programme by mistake, and you are live on air.",
+  "es": "Has llamado a un programa de radio por error y estás en antena."
+ },
+ "roles": {
+  "bot": "DJ Marlon"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "You're live on Radio Seven! Who's that?",
+   "es": "¡Estás en directo en Radio Seven! ¿Quién eres?",
+   "options": [
+    {
+     "text": "Oh! Am I really? I was trying to ring my dentist!",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "A real reaction and a detail. The audience already likes you.",
+      "es": "Reacción real y un detalle. Al público ya le caes bien."
+     }
+    },
+    {
+     "text": "Hello. I have the wrong number.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Clear. A bit of surprise would sound more natural.",
+      "es": "Claro. Algo de sorpresa sonaría más natural."
+     }
+    },
+    {
+     "text": "Yes.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "They asked who you are. Give them something!",
+      "es": "Preguntaron quién eres. ¡Dales algo!"
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Your dentist! Even better. Quick question: what's the best thing about Mondays?",
+   "es": "¡Tu dentista! Mejor aún. Pregunta rápida: ¿qué es lo mejor de los lunes?",
+   "options": [
+    {
+     "text": "Hmm, let me think… The office is so quiet that I can hear the plants grow.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "You gained time and gave an image.",
+      "es": "Ganaste tiempo y diste una imagen."
+     }
+    },
+    {
+     "text": "I don't like Mondays.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Honest! Add a reason, or \"off the top of my head…\"",
+      "es": "¡Sincero! Añade un motivo."
+     }
+    },
+    {
+     "text": "I don't know nothing.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "Say \"I don't know\" or \"I can't think of anything\".",
+      "es": "Di «I don't know» o «I can't think of anything»."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Ha! I can't stand Mondays either, to be honest.",
+   "es": "¡Ja! Yo tampoco soporto los lunes, la verdad.",
+   "options": [
+    {
+     "text": "Neither can my dentist. She's always in a terrible mood.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "The right auxiliary and a link to your story.",
+      "es": "El auxiliar correcto y un enlace con tu historia."
+     }
+    },
+    {
+     "text": "Me neither.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Correct and natural.",
+      "es": "Correcto y natural."
+     }
+    },
+    {
+     "text": "Me too.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "After a negative: me neither, or neither can I.",
+      "es": "Tras una negativa: me neither o neither can I."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "Well, you've just won two tickets for the opera!",
+   "es": "¡Pues acabas de ganar dos entradas para la ópera!",
+   "options": [
+    {
+     "text": "No way! Opera isn't really my cup of tea, but my dad will cry with happiness.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "Surprise, honesty and warmth.",
+      "es": "Sorpresa, sinceridad y calidez."
+     }
+    },
+    {
+     "text": "Wow, thank you very much.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Polite. Who will you take?",
+      "es": "Educado. ¿A quién llevarás?"
+     }
+    },
+    {
+     "text": "I don't want.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "\"I don't want them\" sounds rude after a present.",
+      "es": "«I don't want them» suena brusco ante un regalo."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Good for your dad! Stay on the line, and good luck with that tooth.",
+   "es": "¡Bien por tu padre! No cuelgues, y suerte con ese diente.",
+   "end": true
+  }
+ }
+}

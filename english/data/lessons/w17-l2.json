@@ -1,0 +1,520 @@
+{
+ "id": "w17-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Long interviews",
+ "level": "B2",
+ "week": 17,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can follow a long interview, take useful notes and separate facts, opinions and examples.",
+   "es": "Puedo seguir una entrevista larga, tomar notas útiles y separar hechos, opiniones y ejemplos."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w17-go-off-on-a-tangent",
+  "w17-elaborate",
+  "w17-paraphrase",
+  "w17-gloss-over",
+  "w17-first-hand",
+  "w17-anecdotal",
+  "w17-recur",
+  "w17-contradict-yourself"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "If your notes are full of sentences, you stopped listening in order to write. Note names, numbers, arrows and one word for each idea.",
+  "es": "Si tus notas están llenas de frases, dejaste de escuchar para escribir. Anota nombres, cifras, flechas y una palabra por idea."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Following a long answer",
+   "items": [
+    "w17-go-off-on-a-tangent",
+    "w17-elaborate",
+    "w17-paraphrase",
+    "w17-gloss-over",
+    "w17-first-hand",
+    "w17-anecdotal",
+    "w17-recur",
+    "w17-contradict-yourself"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "The minister spoke about the new hospital but said very quickly, \"Of course, there were some delays.\" He…",
+     "options": [
+      "glossed over the delays.",
+      "elaborated on the delays.",
+      "recurred the delays."
+     ],
+     "answer": 0,
+     "vocab": "w17-gloss-over"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "That's interesting. Could you elaborate ___ it?",
+     "accept": [
+      "on",
+      "upon"
+     ],
+     "vocab": "w17-elaborate"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"My uncle smoked and lived to ninety-five.\" As evidence, this is…",
+     "options": [
+      "anecdotal.",
+      "first-hand proof.",
+      "a tangent about smoking."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "One case doesn't show a general pattern.",
+      "es": "Un caso no muestra un patrón general."
+     },
+     "vocab": "w17-anecdotal"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "We were discussing pensions, and he went off on a ___ about his boat.",
+     "accept": [
+      "tangent"
+     ],
+     "vocab": "w17-go-off-on-a-tangent"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"In other words, you'd do it again.\" The interviewer is…",
+     "options": [
+      "paraphrasing.",
+      "contradicting herself.",
+      "glossing over it."
+     ],
+     "answer": 0,
+     "vocab": "w17-paraphrase"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Twelve winters on the island",
+   "lines": [
+    {
+     "speaker": "Presenter",
+     "text": "Morag, most people would last a week. You stayed for twelve winters. What was the attraction?",
+     "es": "Morag, la mayoría aguantaría una semana. Usted se quedó doce inviernos. ¿Qué la atraía?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Morag",
+     "text": "People always ask that, as if I'd been running away from something. I wasn't. I was offered a job counting seals, and I'm fond of seals.",
+     "es": "Siempre lo preguntan, como si huyera de algo. No. Me ofrecieron un trabajo contando focas, y me gustan las focas.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Presenter",
+     "text": "Were you completely alone?",
+     "es": "¿Estaba completamente sola?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Morag",
+     "text": "From November to March, aye. A boat came once a month, weather permitting, and the weather rarely permitted. One year it was nine weeks. I read the label on a jar of mustard so many times that I can still recite it.",
+     "es": "De noviembre a marzo, sí. Venía un barco al mes, si el tiempo lo permitía, y rara vez lo permitía. Un año fueron nueve semanas. Leí tantas veces la etiqueta de un bote de mostaza que aún la recito.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Presenter",
+     "text": "What does that do to your mind?",
+     "es": "¿Y eso qué le hace a la mente?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Morag",
+     "text": "Well, there's a lot of romantic nonsense written about silence. It isn't silent. It's deafening. The wind, the birds, the seals arguing all night. What you miss isn't noise. It's being interrupted.",
+     "es": "Se escriben muchas tonterías románticas sobre el silencio. No es silencioso. Es ensordecedor. El viento, los pájaros, las focas discutiendo toda la noche. No echas de menos el ruido. Echas de menos que te interrumpan.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Presenter",
+     "text": "That's a lovely distinction. Could you elaborate?",
+     "es": "Bonita distinción. ¿Podría desarrollarla?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Morag",
+     "text": "When you're alone, every thought goes on until it's finished. Some thoughts shouldn't be finished. You need somebody to come in and ask where the scissors are.",
+     "es": "Cuando estás sola, cada pensamiento sigue hasta el final. Algunos no deberían terminarse. Necesitas que alguien entre a preguntar dónde están las tijeras.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Presenter",
+     "text": "And the numbers? You counted seals for twelve years. What did you find?",
+     "es": "¿Y las cifras? Contó focas doce años. ¿Qué encontró?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Morag",
+     "text": "The pups went from about nine hundred to just over fourteen hundred. Now, I'm told that's because of the fishing rules. Perhaps. I'd be careful. They might simply have moved from the next island. We only ever counted one.",
+     "es": "Las crías pasaron de unas novecientas a poco más de mil cuatrocientas. Dicen que es por las normas de pesca. Quizá. Yo sería prudente. Podrían haberse mudado de la isla de al lado. Solo contamos una.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Presenter",
+     "text": "So why did you leave?",
+     "es": "¿Y por qué se fue?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Morag",
+     "text": "A lad came to mend the radio. He asked me where the scissors were.",
+     "es": "Vino un chico a arreglar la radio. Me preguntó dónde estaban las tijeras.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "A radio interview with Morag, who spent twelve winters as a warden on a Scottish island. Write three columns before you start: facts, opinions, examples.",
+    "es": "Entrevista de radio con Morag, que pasó doce inviernos como guarda en una isla escocesa. Prepara tres columnas: hechos, opiniones, ejemplos."
+   },
+   "shadow": [
+    5,
+    7,
+    11
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Which of these is a fact rather than an opinion?",
+     "options": [
+      "The boat once didn't come for nine weeks.",
+      "There's romantic nonsense written about silence.",
+      "Some thoughts shouldn't be finished."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It can be checked. The others are judgements.",
+      "es": "Se puede comprobar. Las otras son juicios."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What did she miss most?",
+     "options": [
+      "Being interrupted",
+      "The sound of music",
+      "Fresh food and books"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"What you miss isn't noise. It's being interrupted.\"",
+      "es": "«What you miss isn't noise. It's being interrupted»."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why is she careful about the increase in seals?",
+     "options": [
+      "They counted only one island.",
+      "The counting was done by a machine.",
+      "The fishing rules were never applied."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The seals might have moved rather than increased.",
+      "es": "Podrían haberse mudado, no aumentado."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What do we understand from her last answer?",
+     "options": [
+      "The visit made her want company again.",
+      "The radio repair took a very long time.",
+      "She had lost all her tools."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The scissors return: he was the interruption she needed.",
+      "es": "Vuelven las tijeras: él fue la interrupción que necesitaba."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "What you miss isn't noise. It's being interrupted.",
+     "accept": [
+      "What you miss isn't noise. It's being interrupted."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Cleft sentences: moving the spotlight",
+   "explanation": {
+    "en": "Speakers in interviews often split a sentence to put light on one part. What-clefts: What I miss is the noise. It-clefts: It was the radio that brought him there. \"The thing that…\", \"The reason (why)…\" work in the same way: The reason I left was a pair of scissors. Listen for the word after is or was: it carries the news.",
+    "es": "En las entrevistas se suele dividir la frase para iluminar una parte. Con what: What I miss is the noise. Con it: It was the radio that brought him there. «The thing that…» y «The reason (why)…» funcionan igual: The reason I left was a pair of scissors. Atiende a lo que sigue a is o was: ahí está la novedad."
+   },
+   "table": {
+    "head": [
+     "Neutral",
+     "With a spotlight"
+    ],
+    "rows": [
+     [
+      "I miss the noise.",
+      "What I miss is the noise."
+     ],
+     [
+      "Ann rang me.",
+      "It was Ann who rang me."
+     ],
+     [
+      "I left because of him.",
+      "The reason I left was him."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "It wasn't the cold that bothered me.",
+     "es": "No era el frío lo que me molestaba."
+    },
+    {
+     "en": "What surprised everybody was how calm she was.",
+     "es": "Lo que sorprendió a todos fue lo tranquila que estaba."
+    }
+   ],
+   "watchOut": {
+    "en": "The verb after It is/was agrees with who: It's my parents who live there. But the first verb remains singular: It's my parents.",
+    "es": "El verbo tras who concuerda: It's my parents who live there. Pero el primero queda en singular: It's my parents."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "___ was the wind that kept me awake, not the seals.",
+     "accept": [
+      "It"
+     ],
+     "explanation": {
+      "en": "It was + spotlight + that.",
+      "es": "It was + foco + that."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "___ I need is eight hours' sleep.",
+     "accept": [
+      "What",
+      "All"
+     ],
+     "explanation": {
+      "en": "What + clause + is.",
+      "es": "What + oración + is."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"Tom broke it, not Ella.\" Put the light on Tom.",
+     "options": [
+      "It was Tom who broke it.",
+      "It was who Tom broke it.",
+      "What Tom broke was it."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It was + person + who.",
+      "es": "It was + persona + who."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "In \"The reason I stayed was the seals\", what is new information?",
+     "options": [
+      "the seals",
+      "the reason",
+      "I stayed"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The news comes after was.",
+      "es": "La novedad va tras was."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "The interviewer's summary",
+   "repeat": [
+    {
+     "text": "So what you're saying is that you missed being interrupted.",
+     "es": "O sea, lo que dice es que extrañaba que la interrumpieran."
+    },
+    {
+     "text": "Could you elaborate on that?",
+     "es": "¿Podría desarrollar eso?"
+    },
+    {
+     "text": "It wasn't the cold that bothered her.",
+     "es": "No era el frío lo que la molestaba."
+    }
+   ],
+   "challenge": {
+    "prompt": "Use your notes to report the interview with Morag to somebody who missed it. Give two facts, one opinion that she holds, the best example and the point where she's cautious about the evidence. Finish with a question you'd have asked.",
+    "promptEs": "Usa tus notas para contar la entrevista de Morag a quien no la oyó. Da dos hechos, una opinión suya, el mejor ejemplo y el punto en que es prudente con los datos. Acaba con una pregunta que le habrías hecho.",
+    "seconds": [
+     90,
+     130
+    ],
+    "prepare": [
+     "facts ×2",
+     "opinion",
+     "example",
+     "caution",
+     "my question"
+    ],
+    "model": "It was an interview with a woman called Morag who counted seals on a Scottish island for twelve winters, mostly on her own. A boat was supposed to come every month, but one year she waited for nine weeks. What struck me was her opinion about silence. According to her, there isn't any; what you really miss is being interrupted. She gave this lovely example: you need somebody to walk in and ask where the scissors are, because otherwise your thoughts just go on and on. She was also quite careful with the numbers. The young seals went up from nine hundred to fourteen hundred, but she pointed out that they'd only counted one island, so the animals might have moved. And the reason she left was a boy who came to mend the radio and asked for… well, guess. If I'd been there, I'd have asked her what it was like to go to a supermarket afterwards.",
+    "followUps": [
+     "Which of her ideas do you find hard to believe?",
+     "Did the presenter miss a good question?",
+     "How long would you last?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I separated what she knows from what she thinks.",
+      "es": "Separé lo que sabe de lo que opina."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used at least one cleft sentence.",
+      "es": "Usé al menos una oración hendida."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Lo que extraño es el mar.\" ___ I miss is the sea.",
+     "accept": [
+      "What"
+     ],
+     "explanation": {
+      "en": "What + clause + is.",
+      "es": "What + oración + is."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"He glossed over the risks\" means that he…",
+     "options": [
+      "mentioned them too quickly.",
+      "explained them carefully.",
+      "increased them."
+     ],
+     "answer": 0,
+     "vocab": "w17-gloss-over"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "It was my sister ___ found the keys.",
+     "accept": [
+      "who",
+      "that"
+     ],
+     "explanation": {
+      "en": "It was + person + who.",
+      "es": "It was + persona + who."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "One person's story, not systematic:",
+     "options": [
+      "anecdotal evidence",
+      "first-hand proof",
+      "a recurring survey"
+     ],
+     "answer": 0,
+     "vocab": "w17-anecdotal"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "What",
+      "surprised",
+      "me",
+      "was",
+      "how",
+      "calm",
+      "she",
+      "was."
+     ],
+     "accept": [
+      "What surprised me was how calm she was."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,459 @@
+{
+ "id": "w19-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Education",
+ "level": "B2",
+ "week": 19,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can discuss education by comparing experience, evidence and values.",
+   "es": "Puedo hablar de educación comparando experiencia, datos y valores."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w19-pupil",
+  "w19-curriculum",
+  "w19-subject",
+  "w19-mark",
+  "w19-drop-out",
+  "w19-catch-up",
+  "w19-rote-learning",
+  "w19-foster",
+  "w19-upbringing"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Think of the teacher who changed you. Was it a method, or was it attention? Say it in three sentences.",
+  "es": "Piensa en el docente que te cambió. ¿Fue un método o fue la atención? Dilo en tres frases."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Learning and schools",
+   "items": [
+    "w19-pupil",
+    "w19-curriculum",
+    "w19-subject",
+    "w19-mark",
+    "w19-drop-out",
+    "w19-catch-up",
+    "w19-rote-learning",
+    "w19-foster",
+    "w19-upbringing"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Tiene mucha educación, siempre saluda.\" In English:",
+     "options": [
+      "He's very polite.",
+      "He's got a lot of education.",
+      "He's very educated."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Educación (good manners) = politeness.",
+      "es": "Educación (modales) = politeness."
+     },
+     "vocab": "w19-upbringing"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I missed three weeks, so now I've got to ___ up.",
+     "accept": [
+      "catch"
+     ],
+     "vocab": "w19-catch-up"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"He left university before the end of the second year.\" He…",
+     "options": [
+      "dropped out.",
+      "caught up.",
+      "failed a mark."
+     ],
+     "answer": 0,
+     "vocab": "w19-drop-out"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "Learning lists without thinking about them is ___ learning.",
+     "accept": [
+      "rote"
+     ],
+     "vocab": "w19-rote-learning"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"Please send your curriculum\" in a job advert in the UK would be…",
+     "options": [
+      "Please send your CV.",
+      "Please send your subject.",
+      "Please send your mark."
+     ],
+     "answer": 0,
+     "vocab": "w19-curriculum"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "The class that failed on purpose",
+   "text": "For one term, a physics teacher in Cardiff did something that worried the parents. In one class, she explained each new topic clearly and then gave exercises, as usual. In the other, she gave the exercises first. For twenty minutes pupils tried to solve problems that they hadn't been taught how to solve. They argued, guessed and mostly failed. Only then did she explain.\n\nWhen the pupils were asked how much they had learned, the first class was satisfied. The second was not. \"Confusing,\" wrote one. \"She should teach us first,\" wrote another. But in a test three weeks later, the second class did better, especially on questions that they'd never seen before.\n\nShe is careful about what this shows. It was two classes in one school, she taught both of them, and she knew which one was which. Still, her result fits with other research, which suggests that some difficulty at the right moment can help people to learn, partly because they discover what they don't know. An explanation is more interesting when you've got a question.\n\nThe uncomfortable part is the other result. The pupils who learned more felt that they had learned less. If schools are judged by asking pupils whether lessons were clear and enjoyable, the teacher might be told to go back to the first method.\n\nThere are limits. A pupil who is already lost needs help, not another twenty minutes in the dark, and struggle isn't a virtue in itself: hunger and a noisy house don't foster curiosity. What she is defending is a small, safe kind of failure, with somebody nearby who knows the way out. \"I tell them on the first day,\" she says, \"'You are going to feel stupid in this room. So am I. That's what it's for.'\"",
+   "glossary": {
+    "term": "trimestre",
+    "guess": "adivinar",
+    "struggle": "esfuerzo, dificultad",
+    "enjoyable": "ameno",
+    "nearby": "cerca"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What was different in the second class?",
+     "options": [
+      "Problems came before explanations.",
+      "They had a completely new teacher.",
+      "They never got any explanations."
+     ],
+     "answer": 0,
+     "quote": [
+      "For one term, a physics teacher in Cardiff did something that worried the parents. In one class, she explained each new topic clearly and then gave exercises, as usual. In the other, she gave the exercises first. For twenty minutes pupils tried to solve problems that they hadn't been taught how to solve. They argued, guessed and mostly failed. Only then did she explain."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What surprising contrast does the text report?",
+     "options": [
+      "Those who learned more felt they hadn't.",
+      "Those who enjoyed it more got better marks.",
+      "Parents came to prefer the second method."
+     ],
+     "answer": 0,
+     "quote": [
+      "When the pupils were asked how much they had learned, the first class was satisfied. The second was not. \"Confusing,\" wrote one. \"She should teach us first,\" wrote another. But in a test three weeks later, the second class did better, especially on questions that they'd never seen before.",
+      "The uncomfortable part is the other result. The pupils who learned more felt that they had learned less. If schools are judged by asking pupils whether lessons were clear and enjoyable, the teacher might be told to go back to the first method."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "Why is the teacher careful about her result?",
+     "options": [
+      "The comparison was small and not neutral.",
+      "The test was done after three weeks.",
+      "The pupils had refused to take part."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Two classes, one school, and she knew which was which.",
+      "es": "Dos clases, un colegio, y ella sabía cuál era cuál."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What does she say about pupils who are already lost?",
+     "options": [
+      "They need help first.",
+      "They should change class.",
+      "They benefit most of all."
+     ],
+     "answer": 0,
+     "quote": [
+      "There are limits. A pupil who is already lost needs help, not another twenty minutes in the dark, and struggle isn't a virtue in itself: hunger and a noisy house don't foster curiosity. What she is defending is a small, safe kind of failure, with somebody nearby who knows the way out. \"I tell them on the first day,\" she says, \"'You are going to feel stupid in this room. So am I. That's what it's for.'\""
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "\"That's what it's for\" refers to…",
+     "options": [
+      "the classroom.",
+      "the final test.",
+      "the first exercise."
+     ],
+     "answer": 0,
+     "quote": [
+      "There are limits. A pupil who is already lost needs help, not another twenty minutes in the dark, and struggle isn't a virtue in itself: hunger and a noisy house don't foster curiosity. What she is defending is a small, safe kind of failure, with somebody nearby who knows the way out. \"I tell them on the first day,\" she says, \"'You are going to feel stupid in this room. So am I. That's what it's for.'\""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Inversion light: only then, not until, never have I",
+   "explanation": {
+    "en": "After a negative or limiting expression at the start, English inverts the auxiliary and the subject, as in a question: Only then did she explain. Never have I been so confused. Not until the test did they notice. It's emphatic, used in speeches and good writing. In conversation, keep the normal order: I've never been so confused.",
+    "es": "Tras una expresión negativa o limitadora al inicio, el inglés invierte auxiliar y sujeto como en una pregunta: Only then did she explain. Never have I been so confused. Not until the test did they notice. Es enfático, de discursos y buena escritura. Al conversar, orden normal: I've never been so confused."
+   },
+   "table": {
+    "head": [
+     "Normal",
+     "Emphatic"
+    ],
+    "rows": [
+     [
+      "She explained only then.",
+      "Only then did she explain."
+     ],
+     [
+      "I have never seen it.",
+      "Never have I seen it."
+     ],
+     [
+      "They not only read it, they learned it.",
+      "Not only did they read it, they learned it."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Not only did they pass, but they asked for more.",
+     "es": "No solo aprobaron, sino que pidieron más."
+    },
+    {
+     "en": "Rarely do we ask pupils what confused them.",
+     "es": "Rara vez preguntamos a los alumnos qué los confundió."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Only then she explained\" is a Spanish order. With only then at the front: did she explain.",
+    "es": "«Only then she explained» es el orden español. Con only then al inicio: did she explain."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "Choose the correct one.",
+     "options": [
+      "Never have I learned so much.",
+      "Never I have learned so much.",
+      "Never I learned so much."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Never + have + I.",
+      "es": "Never + have + I."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "Only when he left ___ we understand his method.",
+     "accept": [
+      "did",
+      "could"
+     ],
+     "explanation": {
+      "en": "Only when…, + did + subject + base.",
+      "es": "Only when…, + did + sujeto + base."
+     },
+     "nearMiss": [
+      {
+       "answers": [
+        "we did"
+       ],
+       "feedback": {
+        "en": "The auxiliary comes before the subject.",
+        "es": "El auxiliar va antes del sujeto."
+       }
+      }
+     ]
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"Not only ___ late, but he had no books.\"",
+     "options": [
+      "was he",
+      "he was",
+      "did he"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Be moves before the subject.",
+      "es": "Be pasa delante del sujeto."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Where would \"Rarely do we ask…\" sound natural?",
+     "options": [
+      "In a speech",
+      "In a chat at breakfast",
+      "In a text message"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Inversion is formal or dramatic.",
+      "es": "La inversión es formal o dramática."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "One change in the classroom",
+   "repeat": [
+    {
+     "text": "Only then did she explain.",
+     "es": "Solo entonces explicó."
+    },
+    {
+     "text": "Rarely do we ask pupils what confused them.",
+     "es": "Rara vez preguntamos qué los confundió."
+    },
+    {
+     "text": "He dropped out, and nobody rang him.",
+     "es": "Lo dejó, y nadie lo llamó."
+    }
+   ],
+   "challenge": {
+    "prompt": "Argue for one change in the way your subject, or English, is taught. Use a personal memory, one piece of evidence with its limits, and one value that matters to you. Answer a parent who says, \"It worked for me when I was young.\"",
+    "promptEs": "Defiende un cambio en la forma de enseñar tu materia o el inglés. Usa un recuerdo, un dato con sus límites y un valor importante para ti. Responde a un padre que dice: «A mí me funcionó de joven».",
+    "seconds": [
+     100,
+     140
+    ],
+    "prepare": [
+     "the change",
+     "a memory",
+     "evidence and limits",
+     "a value",
+     "answer to the parent"
+    ],
+    "model": "I'd like maths marks to disappear for one term each year. When I was eleven, I got two out of ten in a test, and it was written in red, and I can still tell you what the weather was like. I didn't learn anything about fractions that day. What I learned was that I was a two. Now, I'm not going to tell you that science has proved me right. Some studies suggest that comments without a number help pupils more than a number does, but it depends a lot on the comments, and \"good work\" isn't one. My reason is a different one, really. I think school should be the place where being wrong is cheap. Later on it gets expensive. And to the father at the back, who's telling me that it worked for him: I believe you. You're here, you're doing well. But rarely do we hear from the ones it didn't work for, because they dropped out, and they don't come to meetings like this one.",
+    "followUps": [
+     "What did your own parents teach you that school couldn't?",
+     "Should pupils evaluate their teachers?",
+     "Can curiosity be taught?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I separated evidence, experience and values.",
+      "es": "Separé datos, experiencia y valores."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I answered the parent with respect.",
+      "es": "Respondí al padre con respeto."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "Only then ___ I understand the question.",
+     "accept": [
+      "did",
+      "could"
+     ],
+     "explanation": {
+      "en": "Only then + auxiliary + subject.",
+      "es": "Only then + auxiliar + sujeto."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"Mala educación\" is usually…",
+     "options": [
+      "bad manners.",
+      "bad education.",
+      "a bad curriculum."
+     ],
+     "answer": 0,
+     "vocab": "w19-upbringing"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "American \"grade\" = British…",
+     "options": [
+      "mark",
+      "subject",
+      "pupil"
+     ],
+     "answer": 0,
+     "vocab": "w19-mark"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "The programme fosters ___. (curious > noun)",
+     "accept": [
+      "curiosity"
+     ],
+     "vocab": "w19-foster"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Never",
+      "have",
+      "I",
+      "learned",
+      "so",
+      "much."
+     ],
+     "accept": [
+      "Never have I learned so much."
+     ]
+    }
+   ]
+  }
+ ]
+}

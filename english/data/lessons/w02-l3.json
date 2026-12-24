@@ -1,0 +1,615 @@
+{
+ "id": "w02-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "He, she, it: -s and does",
+ "level": "A1",
+ "week": 2,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can talk about another person's routine.",
+   "es": "Puedo hablar de la rutina de otra persona."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w02-start",
+  "w02-finish",
+  "w02-leave",
+  "w02-drive",
+  "w02-teach",
+  "w02-help",
+  "w02-carry",
+  "w02-sleep"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "The -s is small but people hear it. Practise with one person you know: she works, she has, she goes.",
+  "es": "La -s es pequeña, pero se oye. Practica con una persona que conozcas: she works, she has, she goes."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "People and their days",
+   "items": [
+    "w02-start",
+    "w02-finish",
+    "w02-leave",
+    "w02-drive",
+    "w02-teach",
+    "w02-help",
+    "w02-carry",
+    "w02-sleep"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "gap",
+     "prompt": "She ___ work at eight and finishes at four.",
+     "accept": [
+      "starts",
+      "begins"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "start"
+       ],
+       "feedback": {
+        "en": "With she, add -s: starts.",
+        "es": "Con she, añade -s: starts."
+       }
+      }
+     ],
+     "vocab": "w02-start"
+    },
+    {
+     "id": "v2",
+     "type": "mcq",
+     "prompt": "A person who gives lessons…",
+     "options": [
+      "teaches",
+      "drives",
+      "carries"
+     ],
+     "answer": 0,
+     "vocab": "w02-teach"
+    },
+    {
+     "id": "v3",
+     "type": "gap",
+     "prompt": "He ___ home at seven to catch the bus.",
+     "accept": [
+      "leaves"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "leave"
+       ],
+       "feedback": {
+        "en": "He needs -s: leaves.",
+        "es": "He lleva -s: leaves."
+       }
+      }
+     ],
+     "vocab": "w02-leave"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "He helps his mother.",
+      "He helps to his mother.",
+      "He help his mother."
+     ],
+     "answer": 0,
+     "vocab": "w02-help"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"My father ___ a taxi.\"",
+     "options": [
+      "drives",
+      "carries",
+      "finishes"
+     ],
+     "answer": 0,
+     "vocab": "w02-drive"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "A night nurse",
+   "text": "Sara is a nurse in Chicago. She doesn't work during the day. She starts work at ten at night and finishes at six in the morning.\n\nAt work, she helps patients, talks to doctors and carries a lot of water and medicine. At three in the morning, the hospital is quiet, so she has a sandwich and studies Spanish for twenty minutes.\n\nSara gets home at seven. She watches the news, takes a shower and goes to bed. Her husband teaches math, so he leaves home at seven fifteen. They only have ten or fifteen minutes together! But on Sundays Sara doesn't work, and he makes a big breakfast.",
+   "glossary": {
+    "nurse": "enfermera",
+    "patients": "pacientes",
+    "quiet": "tranquilo"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "When does Sara sleep?",
+     "options": [
+      "During the day",
+      "At night",
+      "At three in the morning"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She works at night and goes to bed after seven in the morning.",
+      "es": "Trabaja de noche y se acuesta después de las siete de la mañana."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What does she do in her quiet time at work?",
+     "options": [
+      "She eats and studies.",
+      "She watches the news.",
+      "She sleeps for twenty minutes."
+     ],
+     "answer": 0,
+     "quote": [
+      "At work, she helps patients, talks to doctors and carries a lot of water and medicine. At three in the morning, the hospital is quiet, so she has a sandwich and studies Spanish for twenty minutes."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "Why do Sara and her husband have little time together on workdays?",
+     "options": [
+      "She arrives just before he leaves.",
+      "He sleeps when she gets home.",
+      "He works in a different city."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She gets home at seven; he leaves at seven fifteen.",
+      "es": "Ella llega a las siete; él sale a las siete y cuarto."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "gap",
+     "prompt": "Sara's husband ___ math.",
+     "accept": [
+      "teaches"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "teach"
+       ],
+       "feedback": {
+        "en": "He needs -es: teaches.",
+        "es": "He lleva -es: teaches."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "He works, she doesn't work",
+   "explanation": {
+    "en": "With he, she and it, add -s to the verb: he works, it starts. Add -es after ch, sh, ss, x and o: teaches, finishes, goes. Consonant + y changes to -ies: studies, carries. Have becomes has. For questions and negatives, does carries the -s and the main verb goes back to its base form: Does she work? She doesn't work.",
+    "es": "Con he, she e it, añade -s al verbo: he works, it starts. Añade -es tras ch, sh, ss, x y o: teaches, finishes, goes. Consonante + y cambia a -ies: studies, carries. Have se convierte en has. En preguntas y negaciones, does lleva la -s y el verbo vuelve a su forma base: Does she work? She doesn't work."
+   },
+   "table": {
+    "head": [
+     "I / you / we / they",
+     "he / she / it"
+    ],
+    "rows": [
+     [
+      "work",
+      "works"
+     ],
+     [
+      "finish, go",
+      "finishes, goes"
+     ],
+     [
+      "study",
+      "studies"
+     ],
+     [
+      "have",
+      "has"
+     ],
+     [
+      "don't work",
+      "doesn't work"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "She works at night, but he doesn't.",
+     "es": "Ella trabaja de noche, pero él no."
+    },
+    {
+     "en": "Does your brother drive? — Yes, he does.",
+     "es": "¿Tu hermano maneja? — Sí."
+    }
+   ],
+   "watchOut": {
+    "en": "One -s is enough. \"Does she works?\" and \"He doesn't works\" have two. Say \"Does she work?\" and \"He doesn't work.\"",
+    "es": "Con una -s basta. «Does she works?» y «He doesn't works» llevan dos. Di «Does she work?» y «He doesn't work»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "My sister ___ (study) law.",
+     "accept": [
+      "studies"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "study",
+        "studys"
+       ],
+       "feedback": {
+        "en": "Consonant + y changes to -ies: studies.",
+        "es": "Consonante + y cambia a -ies: studies."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "study → studies, like carry → carries.",
+      "es": "study → studies, igual que carry → carries."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "Pablo ___ (have) two jobs.",
+     "accept": [
+      "has"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "haves",
+        "have"
+       ],
+       "feedback": {
+        "en": "Have is irregular with he: has.",
+        "es": "Have es irregular con he: has."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "I have, you have, he has.",
+      "es": "I have, you have, he has."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Choose the correct question.",
+     "options": [
+      "Does your mother work here?",
+      "Does your mother works here?",
+      "Do your mother work here?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Does has the -s, so the verb is work.",
+      "es": "Does ya lleva la -s, así que el verbo es work."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "He ___ (not / drive) at night.",
+     "accept": [
+      "doesn't drive",
+      "does not drive"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "don't drive",
+        "doesn't drives",
+        "not drives"
+       ],
+       "feedback": {
+        "en": "He + doesn't + base verb: he doesn't drive.",
+        "es": "He + doesn't + verbo base: he doesn't drive."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "doesn't + drive, with no -s on drive.",
+      "es": "doesn't + drive, sin -s en drive."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"Does the bus stop here?\" Choose the short answer.",
+     "options": [
+      "Yes, it does.",
+      "Yes, it stops.",
+      "Yes, it is."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Answer a Does question with does.",
+      "es": "Una pregunta con Does se responde con does."
+     }
+    },
+    {
+     "id": "g6",
+     "type": "gap",
+     "prompt": "She ___ (go) to the gym on Mondays.",
+     "accept": [
+      "goes"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "gos",
+        "go"
+       ],
+       "feedback": {
+        "en": "Go adds -es: goes.",
+        "es": "Go añade -es: goes."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Verbs that end in o add -es: goes, does.",
+      "es": "Los verbos que terminan en o añaden -es: goes, does."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "pronunciation",
+   "title": "Three sounds for one -s",
+   "focus": "/s/ works · /z/ drives · /ɪz/ finishes",
+   "tip": {
+    "en": "Listen to the last sound of the verb. After the sounds in wash, watch, bus, box, dance, close and change there is an extra syllable, /ɪz/: watch-es, clos-es. After p, t, k and f it is /s/: helps, starts, works. After the other sounds it is /z/: drives, goes, carries.",
+    "es": "Escucha el último sonido del verbo. Tras los sonidos de wash, watch, bus, box, dance, close y change hay una sílaba más, /ɪz/: watch-es, clos-es. Tras p, t, k y f suena /s/: helps, starts, works. Tras los demás sonidos suena /z/: drives, goes, carries."
+   },
+   "repeat": [
+    {
+     "text": "She works and he sleeps.",
+     "es": "Ella trabaja y él duerme.",
+     "ipa": "/wɜːrks/ /sliːps/"
+    },
+    {
+     "text": "He drives and she carries the bags.",
+     "es": "Él maneja y ella lleva las bolsas.",
+     "ipa": "/draɪvz/ /ˈkæriz/"
+    },
+    {
+     "text": "She teaches and finishes at five.",
+     "es": "Ella da clases y termina a las cinco.",
+     "ipa": "/ˈtiːtʃɪz/ /ˈfɪnɪʃɪz/"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "mcq",
+     "prompt": "Which word has an extra syllable for the -s?",
+     "options": [
+      "watches",
+      "starts",
+      "helps"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "watch has one syllable; watches has two.",
+      "es": "watch tiene una sílaba; watches tiene dos."
+     }
+    },
+    {
+     "id": "p2",
+     "type": "minimalPair",
+     "pair": [
+      "work",
+      "works"
+     ],
+     "say": "works"
+    },
+    {
+     "id": "p3",
+     "type": "minimalPair",
+     "pair": [
+      "leaves",
+      "lives"
+     ],
+     "say": "leaves"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Someone I admire",
+   "repeat": [
+    {
+     "text": "My aunt works in a bakery.",
+     "es": "Mi tía trabaja en una panadería."
+    },
+    {
+     "text": "She starts work at five in the morning.",
+     "es": "Empieza a trabajar a las cinco de la mañana."
+    },
+    {
+     "text": "She doesn't sleep a lot, but she loves her job.",
+     "es": "No duerme mucho, pero le encanta su trabajo."
+    }
+   ],
+   "challenge": {
+    "prompt": "Talk about the day of a person you know well. Say when the person starts, what he or she does, and one thing the person doesn't do.",
+    "promptEs": "Habla del día de una persona que conoces bien. Di a qué hora empieza, qué hace y una cosa que no hace.",
+    "seconds": [
+     40,
+     70
+    ],
+    "think": "See the person at seven in the morning, at noon and at night. Say one verb for each picture, with -s.",
+    "prepare": [
+     "who the person is",
+     "the start of the day",
+     "the work",
+     "one negative with doesn't"
+    ],
+    "model": "My neighbor Luis is a bus driver. He gets up at four and leaves home at four thirty. He drives for eight hours. He doesn't have lunch at home. He finishes at two and sleeps for an hour. In the evening, he helps his daughter with her homework.",
+    "followUps": [
+     "Does this person live near you?",
+     "What does this person do on weekends?",
+     "Does this person speak English?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I said -s or -es on the verbs.",
+      "es": "Dije la -s o -es en los verbos."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used doesn't with a base verb.",
+      "es": "Usé doesn't con el verbo sin -s."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Ella termina a las cinco.\" She ___ at five.",
+     "accept": [
+      "finishes",
+      "ends"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "finish",
+        "finishs"
+       ],
+       "feedback": {
+        "en": "Finish adds -es: finishes.",
+        "es": "Finish añade -es: finishes."
+       }
+      }
+     ],
+     "vocab": "w02-finish"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Él no duerme bien.\" He ___ well.",
+     "accept": [
+      "doesn't sleep",
+      "does not sleep"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "don't sleep",
+        "no sleep",
+        "doesn't sleeps"
+       ],
+       "feedback": {
+        "en": "He + doesn't + sleep.",
+        "es": "He + doesn't + sleep."
+       }
+      }
+     ],
+     "vocab": "w02-sleep"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"A nurse ___ a lot of things.\"",
+     "options": [
+      "carries",
+      "carrys",
+      "carry"
+     ],
+     "answer": 0,
+     "vocab": "w02-carry"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Does",
+      "your",
+      "brother",
+      "drive",
+      "to",
+      "work?"
+     ],
+     "accept": [
+      "Does your brother drive to work?"
+     ],
+     "vocab": "w02-drive"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "She starts work at ten at night.",
+     "accept": [
+      "She starts work at ten at night.",
+      "She starts work at 10 at night"
+     ]
+    }
+   ]
+  }
+ ]
+}

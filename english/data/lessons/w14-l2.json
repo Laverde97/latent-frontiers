@@ -1,0 +1,550 @@
+{
+ "id": "w14-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Delivering a presentation",
+ "level": "B1",
+ "week": 14,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can deliver a short talk with a clear voice, pauses and simple recovery phrases.",
+   "es": "Puedo dar una charla corta con voz clara, pausas y frases para recuperarme."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w14-lose-my-place",
+  "w14-as-i-was-saying",
+  "w14-in-other-words",
+  "w14-let-me-put-it-another-way",
+  "w14-ill-come-back-to-that",
+  "w14-nervous",
+  "w14-volume",
+  "w14-eye-contact"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Nobody in the room knows your plan. If you forget a point, only you will miss it.",
+  "es": "Nadie en la sala conoce tu plan. Si olvidas un punto, solo tú lo notarás."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "pronunciation",
+   "title": "Stress, pause, land",
+   "focus": "Sentence stress and pauses that show the structure of an idea",
+   "tip": {
+    "en": "In every group of words, one word carries the news. Make it longer and higher, then stop. \"Bees are in TROUBLE… But YOU… can HELP.\" A pause feels long to the speaker and comfortable to the listener. Let your voice fall at the end of a finished idea.",
+    "es": "En cada grupo de palabras, una lleva la novedad. Alárgala y súbela; luego para. «Bees are in TROUBLE… But YOU… can HELP.» La pausa se le hace larga a quien habla y cómoda a quien escucha. Deja caer la voz al final de una idea terminada."
+   },
+   "repeat": [
+    {
+     "text": "Bees are in trouble. But you can help.",
+     "es": "Las abejas tienen problemas. Pero tú puedes ayudar.",
+     "ipa": "ˈbiːz ər ɪn ˈtrʌbəl bət ˈjuː kən ˈhelp"
+    },
+    {
+     "text": "There are three reasons. The first is simple.",
+     "es": "Hay tres motivos. El primero es sencillo.",
+     "ipa": "ðər ə ˈθriː ˈriːzənz ðə ˈfɜːst ɪz ˈsɪmpəl"
+    },
+    {
+     "text": "Not next year. Today.",
+     "es": "No el año que viene. Hoy.",
+     "ipa": "ˈnɒt neks ˈjɪə təˈdeɪ"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "dictation",
+     "audio": "There are three reasons and the first is simple.",
+     "accept": [
+      "There are three reasons and the first is simple."
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "Which pause helps the listener most?",
+     "options": [
+      "There are three reasons… The first is simple.",
+      "There are… three reasons. The first is simple.",
+      "There are three… reasons. The first is simple."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The pause gives people time to think.",
+      "es": "La pausa da tiempo para pensar."
+     }
+    },
+    {
+     "id": "p3",
+     "type": "mcq",
+     "prompt": "In \"Not next YEAR. ToDAY.\" the stress shows…",
+     "options": [
+      "a contrast between two times.",
+      "that the speaker is angry.",
+      "a question."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The stressed words are the ones in contrast.",
+      "es": "Las palabras acentuadas son las que contrastan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "vocab",
+   "title": "When you're on your feet",
+   "items": [
+    "w14-lose-my-place",
+    "w14-as-i-was-saying",
+    "w14-in-other-words",
+    "w14-let-me-put-it-another-way",
+    "w14-ill-come-back-to-that",
+    "w14-nervous",
+    "w14-volume",
+    "w14-eye-contact"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "You see confused faces after a difficult sentence. You say…",
+     "options": [
+      "Let me put it another way.",
+      "Sorry, I've lost my place again.",
+      "As I was saying earlier."
+     ],
+     "answer": 0,
+     "vocab": "w14-let-me-put-it-another-way"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "A phone rings. When it stops: \"As I was ___, there are two reasons.\"",
+     "accept": [
+      "saying"
+     ],
+     "vocab": "w14-as-i-was-saying"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "Someone asks about the price, but it's your last topic.",
+     "options": [
+      "I'll come back to that.",
+      "In other words, money.",
+      "Sorry, I've lost my place."
+     ],
+     "answer": 0,
+     "vocab": "w14-ill-come-back-to-that"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "\"Forty per cent.\" In other ___, almost half of us.",
+     "accept": [
+      "words"
+     ],
+     "vocab": "w14-in-other-words"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "Try to make eye ___ with different people.",
+     "accept": [
+      "contact"
+     ],
+     "vocab": "w14-eye-contact"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "listening",
+   "title": "Three minutes on balconies",
+   "lines": [
+    {
+     "speaker": "Kemi",
+     "text": "My uncle has been stung four hundred times. He still says good morning to his bees.",
+     "es": "A mi tío le han picado cuatrocientas veces. Todavía da los buenos días a sus abejas.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Kemi",
+     "text": "Last spring, half of them didn't answer. They were dead.",
+     "es": "La primavera pasada, la mitad no respondió. Estaban muertas.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Kemi",
+     "text": "Why? Well, there are several reasons, but the one I'd like to talk about today is hunger.",
+     "es": "¿Por qué? Hay varios motivos, pero del que quiero hablar hoy es el hambre.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Kemi",
+     "text": "Our cities are full of grass and concrete. For a bee, that's… sorry, I've lost my place.",
+     "es": "Nuestras ciudades están llenas de césped y hormigón. Para una abeja, eso es… perdón, me he perdido.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Kemi",
+     "text": "Right. For a bee, that's a desert. In other words, she can fly for an hour and find nothing to eat.",
+     "es": "Eso. Para una abeja es un desierto. Es decir, puede volar una hora y no encontrar comida.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Kemi",
+     "text": "So, what can we do? You don't need a garden. You need one pot. One.",
+     "es": "Entonces, ¿qué podemos hacer? No necesitan jardín. Necesitan una maceta. Una.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Kemi",
+     "text": "Lavender, rosemary, anything with flowers. I've put a packet of seeds under every chair.",
+     "es": "Lavanda, romero, cualquier cosa con flores. He puesto un sobre de semillas bajo cada silla.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Kemi",
+     "text": "If everybody in this room plants one pot, there'll be a restaurant on every street. And perhaps, next spring, somebody will answer my uncle.",
+     "es": "Si todos los de esta sala plantan una maceta, habrá un restaurante en cada calle. Y quizá la próxima primavera alguien responda a mi tío.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "This is Kemi's talk. Listen once for the message, and again for what she does when something goes wrong.",
+    "es": "Esta es la charla de Kemi. Escucha una vez para captar el mensaje y otra para ver qué hace cuando algo falla."
+   },
+   "shadow": [
+    0,
+    5,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "How many causes does she explain in detail?",
+     "options": [
+      "One",
+      "Three",
+      "Several"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She says there are several, but she talks about hunger only.",
+      "es": "Dice que hay varias, pero solo habla del hambre."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does she do when she forgets her words?",
+     "options": [
+      "She says so briefly and goes on.",
+      "She starts again from the beginning.",
+      "She apologises for a long time."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Sorry, I've lost my place. Right.\"",
+      "es": "«Sorry, I've lost my place. Right»."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How does she close?",
+     "options": [
+      "She returns to her uncle.",
+      "She reads a list of plants.",
+      "She asks people for money."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The uncle and his bees appear again.",
+      "es": "Vuelven a aparecer el tío y sus abejas."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What is under the chairs?",
+     "options": [
+      "A packet of seeds",
+      "A list of questions",
+      "A small plant in a pot"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The seeds are the first step.",
+      "es": "Las semillas son el primer paso."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "I've put a packet of seeds under every chair.",
+     "accept": [
+      "I've put a packet of seeds under every chair."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "grammar",
+   "title": "There is/are and it: keep it simple on stage",
+   "explanation": {
+    "en": "Speakers who feel nervous often build long sentences. Two short ones are better. Use there is/there are to introduce something new, then it or they to say more: There's a problem. It's called hunger. For emphasis, start with What: What bees need is food. The verb after what is normally singular.",
+    "es": "Con nervios se hacen frases largas. Dos cortas son mejores. Usa there is/there are para presentar algo nuevo y luego it o they para añadir: There's a problem. It's called hunger. Para dar énfasis, empieza con What: What bees need is food. El verbo tras what suele ir en singular."
+   },
+   "table": {
+    "head": [
+     "Long and flat",
+     "Short and strong"
+    ],
+    "rows": [
+     [
+      "Bees have a problem which is called hunger.",
+      "There's a problem. It's called hunger."
+     ],
+     [
+      "We need time.",
+      "What we need is time."
+     ],
+     [
+      "I love this city's noise.",
+      "What I love about this city is the noise."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "There are two reasons. They're both simple.",
+     "es": "Hay dos motivos. Los dos son sencillos."
+    },
+    {
+     "en": "What surprised me was the silence.",
+     "es": "Lo que me sorprendió fue el silencio."
+    }
+   ],
+   "watchOut": {
+    "en": "Don't forget the subject: \"Is important\" copies Spanish. In English: It is important.",
+    "es": "No olvides el sujeto: «Is important» es español. En inglés: It is important."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "___ I like about this job is the people.",
+     "accept": [
+      "What"
+     ],
+     "explanation": {
+      "en": "What + subject + verb + is…",
+      "es": "What + sujeto + verbo + is…"
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "There are two reasons. They're simple.",
+      "Exist two reasons. Are simple.",
+      "There is two reasons. It's simple."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "There are + plural; then they.",
+      "es": "There are + plural; luego they."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "I've read this book twice. ___ is very funny.",
+     "accept": [
+      "It",
+      "This book",
+      "The book"
+     ],
+     "explanation": {
+      "en": "English needs a subject.",
+      "es": "El inglés necesita sujeto."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Make it stronger: \"We need courage.\"",
+     "options": [
+      "What we need is courage.",
+      "What need we is courage.",
+      "That we need is courage."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "What we need is…",
+      "es": "What we need is…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Stand up and say it",
+   "repeat": [
+    {
+     "text": "What we need is one pot. One.",
+     "es": "Lo que necesitamos es una maceta. Una."
+    },
+    {
+     "text": "Let me put it another way.",
+     "es": "Déjame decirlo de otra manera."
+    },
+    {
+     "text": "Sorry, I've lost my place. Right.",
+     "es": "Perdón, me he perdido. Eso."
+    }
+   ],
+   "challenge": {
+    "prompt": "Give the talk you planned in the last lesson, standing up. Open with a story, a question or a figure. Make at least three real pauses. If you get lost, use a recovery phrase and go on. Finish with the image or question from the opening.",
+    "promptEs": "Da de pie la charla que planificaste. Abre con una historia, una pregunta o una cifra. Haz al menos tres pausas de verdad. Si te pierdes, usa una frase de recuperación y sigue. Termina con la imagen o pregunta del inicio.",
+    "seconds": [
+     90,
+     150
+    ],
+    "prepare": [
+     "opening",
+     "so that's the problem",
+     "what we need is…",
+     "recovery phrase",
+     "ending = opening"
+    ],
+    "model": "When did you last have a good idea sitting down? Think about it. For me, it was in 2016. We sit for almost nine hours a day. Nine. We sit to work, we sit to eat, and then we sit to watch other people run. So, in March, two of us did an experiment. We took one meeting a day outside. At first it felt silly. We looked like two spies. But something happened. We stopped looking at screens, and we… sorry, I've lost my place. Right. We started finishing on time, because nobody wants a long meeting in the rain. In other words, the rain was our manager. So here's what I'd like you to do. Not next month. Today. Choose one meeting, choose one person and open that door. I'm going now, actually. Who's coming? Perhaps we'll have a good idea before lunch.",
+    "followUps": [
+     "What would you change next time?",
+     "Which sentence did you say best?",
+     "Give the same ending more slowly and more quietly."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I made pauses after important ideas.",
+      "es": "Hice pausas tras las ideas importantes."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My ending connected with my opening.",
+      "es": "Mi final conectó con mi comienzo."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Me he perdido.\" Sorry, I've lost my ___.",
+     "accept": [
+      "place"
+     ],
+     "vocab": "w14-lose-my-place"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Lo que necesitas es dormir.\" ___ you need is sleep.",
+     "accept": [
+      "What"
+     ],
+     "explanation": {
+      "en": "What + subject + verb + is…",
+      "es": "What + sujeto + verbo + is…"
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"En otras palabras\"",
+     "options": [
+      "in other words",
+      "with others words",
+      "in another words"
+     ],
+     "answer": 0,
+     "vocab": "w14-in-other-words"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "Good question. I'll come ___ to that at the end.",
+     "accept": [
+      "back"
+     ],
+     "vocab": "w14-ill-come-back-to-that"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "There",
+      "are",
+      "two",
+      "reasons",
+      "and",
+      "they",
+      "are",
+      "both",
+      "simple."
+     ],
+     "accept": [
+      "There are two reasons and they are both simple."
+     ]
+    }
+   ]
+  }
+ ]
+}

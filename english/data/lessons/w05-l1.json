@@ -1,0 +1,533 @@
+{
+ "id": "w05-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Was / were",
+ "level": "A2",
+ "week": 5,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can say where I was and describe how something was.",
+   "es": "Puedo decir dónde estuve y describir cómo era algo."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w05-yesterday",
+  "w05-last-night",
+  "w05-ago",
+  "w05-crowded",
+  "w05-boring",
+  "w05-delicious",
+  "w05-weather",
+  "w05-born"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Was and were are the past of be. If the present is am or is, the past is was; if it is are, the past is were.",
+  "es": "Was y were son el pasado de be. Si en presente dices am o is, en pasado es was; si dices are, es were."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Time words and first impressions",
+   "items": [
+    "w05-yesterday",
+    "w05-last-night",
+    "w05-ago",
+    "w05-crowded",
+    "w05-boring",
+    "w05-delicious",
+    "w05-weather",
+    "w05-born"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "It is Friday. The party was on Tuesday. It was…",
+     "options": [
+      "three days ago",
+      "last three days",
+      "ago three days"
+     ],
+     "answer": 0,
+     "vocab": "w05-ago"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I ___ born in a small town.",
+     "accept": [
+      "was"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "am",
+        "were"
+       ],
+       "feedback": {
+        "en": "Use the past of am: I was born.",
+        "es": "Usa el pasado de am: I was born."
+       }
+      }
+     ],
+     "vocab": "w05-born"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "200 people in a room for 50. The room was…",
+     "options": [
+      "crowded",
+      "delicious",
+      "boring"
+     ],
+     "answer": 0,
+     "vocab": "w05-crowded"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "\"How was the lecture?\" — \"Two hours and no pictures. I was almost asleep.\" The lecture was…",
+     "options": [
+      "boring",
+      "bored",
+      "crowded"
+     ],
+     "answer": 0,
+     "vocab": "w05-boring"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "We were at a restaurant last ___, at about nine p.m.",
+     "accept": [
+      "night"
+     ],
+     "vocab": "w05-last-night"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "How was your weekend?",
+   "lines": [
+    {
+     "speaker": "Carlos",
+     "text": "Hi, Emma. How was your weekend?",
+     "es": "Hola, Emma. ¿Qué tal el fin de semana?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Emma",
+     "text": "Lovely, thanks. I was at the seaside with my sister.",
+     "es": "Genial, gracias. Estuve en la costa con mi hermana.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Carlos",
+     "text": "Nice! Was the weather good?",
+     "es": "¡Qué bien! ¿Hizo buen tiempo?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Emma",
+     "text": "Not on Saturday. It was cold and windy. But Sunday was perfect.",
+     "es": "El sábado no. Hacía frío y viento. Pero el domingo fue perfecto.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Carlos",
+     "text": "Were there a lot of people?",
+     "es": "¿Había mucha gente?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Emma",
+     "text": "No, the beach wasn't crowded at all. And you? Where were you?",
+     "es": "No, la playa no estaba nada llena. ¿Y tú? ¿Dónde estuviste?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Carlos",
+     "text": "I was here, at work, all weekend.",
+     "es": "Yo estuve aquí, trabajando, todo el fin de semana.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Emma",
+     "text": "Oh no. You poor thing!",
+     "es": "Ay, no. ¡Pobrecito!",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "It is Monday. Emma is British; Carlos hears her accent for the first time.",
+    "es": "Es lunes. Emma es británica; Carlos oye su acento por primera vez."
+   },
+   "shadow": [
+    1,
+    3,
+    5
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Where was Emma at the weekend?",
+     "options": [
+      "Near the sea",
+      "At work",
+      "At her sister's flat in the city"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"At the seaside\" is what British people say for \"at the beach\".",
+      "es": "«At the seaside» es lo que dicen los británicos para «en la playa»."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How was the weather on Sunday?",
+     "options": [
+      "Very good",
+      "Cold and windy",
+      "Rainy"
+     ],
+     "answer": 0,
+     "quote": [
+      "Not on Saturday. It was cold and windy. But Sunday was perfect."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "\"You poor thing!\" What does Emma mean?",
+     "options": [
+      "She is sorry for Carlos.",
+      "Carlos has no money.",
+      "Carlos is lazy."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It is a kind phrase when someone has a bad time.",
+      "es": "Es una frase amable cuando alguien lo pasa mal."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "The beach wasn't crowded at all.",
+     "accept": [
+      "The beach wasn't crowded at all."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Was and were",
+   "explanation": {
+    "en": "Use was with I, he, she and it. Use were with you, we and they. Say no with wasn't and weren't. For a question, change the order: Were you at home? There is / there are become there was / there were.",
+    "es": "Usa was con I, he, she e it. Usa were con you, we y they. Niega con wasn't y weren't. Para preguntar, cambia el orden: Were you at home? There is / there are pasan a there was / there were."
+   },
+   "table": {
+    "head": [
+     "Present",
+     "Past",
+     "Question"
+    ],
+    "rows": [
+     [
+      "I am, he is",
+      "I was, he was",
+      "Was he late?"
+     ],
+     [
+      "we are, they are",
+      "we were, they were",
+      "Were they happy?"
+     ],
+     [
+      "there is / there are",
+      "there was / there were",
+      "Were there many people?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The food was great, but the tables were very small.",
+     "es": "La comida estaba muy buena, pero las mesas eran muy pequeñas."
+    },
+    {
+     "en": "Were you tired? — Yes, I was.",
+     "es": "¿Estabas cansado? — Sí."
+    }
+   ],
+   "watchOut": {
+    "en": "Spanish has four words (estaba, estuve, era, fui); English has only was. \"I was in Rome\" can be estaba or estuve.",
+    "es": "El español tiene cuatro formas (estaba, estuve, era, fui); el inglés solo was. «I was in Rome» puede ser estaba o estuve."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "My parents ___ at the hospital last night.",
+     "accept": [
+      "were"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "was"
+       ],
+       "feedback": {
+        "en": "My parents = they: were.",
+        "es": "My parents = they: were."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "They takes were.",
+      "es": "They lleva were."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "___ the museum open yesterday?",
+     "accept": [
+      "Was"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "Is",
+        "Did"
+       ],
+       "feedback": {
+        "en": "Open is an adjective here, so ask with was.",
+        "es": "Aquí open es adjetivo, así que se pregunta con was."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "The museum = it: Was it open?",
+      "es": "The museum = it: Was it open?"
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "There were forty students in the class.",
+      "There was forty students in the class.",
+      "There had forty students in the class."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Forty students is plural: there were.",
+      "es": "Forty students es plural: there were."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "I ___ (not) hungry, so I had only a coffee.",
+     "accept": [
+      "wasn't",
+      "was not"
+     ],
+     "explanation": {
+      "en": "I + wasn't.",
+      "es": "I + wasn't."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"Were you late?\" Choose the answer.",
+     "options": [
+      "No, I wasn't.",
+      "No, I didn't.",
+      "No, I weren't."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Answer with the same verb: was / wasn't.",
+      "es": "Responde con el mismo verbo: was / wasn't."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Three places",
+   "repeat": [
+    {
+     "text": "Last night, I was at a friend's house.",
+     "es": "Anoche estuve en casa de un amigo."
+    },
+    {
+     "text": "The food was delicious, but it was very noisy.",
+     "es": "La comida estaba deliciosa, pero había mucho ruido."
+    },
+    {
+     "text": "Two years ago, we were in Chile.",
+     "es": "Hace dos años estuvimos en Chile."
+    }
+   ],
+   "challenge": {
+    "prompt": "Say where you were yesterday, last Saturday and one year ago. For each place, describe the weather, the people or the food.",
+    "promptEs": "Di dónde estuviste ayer, el sábado pasado y hace un año. En cada lugar, describe el tiempo, la gente o la comida.",
+    "seconds": [
+     40,
+     70
+    ],
+    "think": "Look at the last three photos on your phone. Where were you? How was it?",
+    "prepare": [
+     "yesterday",
+     "last Saturday",
+     "one year ago"
+    ],
+    "model": "Yesterday I was at work until six. It was a quiet day, and I was alone in the office. Last Saturday, I was at a wedding with my family. There were a hundred people, and the food was delicious. One year ago, I was in Bogotá. The weather was cold, but the people were very friendly.",
+    "followUps": [
+     "Where were you at eight o'clock this morning?",
+     "How was your last vacation?",
+     "Who was your favorite teacher, and why?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used was and were with the right person.",
+      "es": "Usé was y were con la persona correcta."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used yesterday, last or ago.",
+      "es": "Usé yesterday, last o ago."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Hace una semana\" in English: ___",
+     "accept": [
+      "a week ago",
+      "one week ago"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "ago a week",
+        "since a week"
+       ],
+       "feedback": {
+        "en": "The time goes first: a week ago.",
+        "es": "Primero el tiempo: a week ago."
+       }
+      }
+     ],
+     "vocab": "w05-ago"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"La película era aburrida.\" The movie was ___.",
+     "accept": [
+      "boring"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "bored"
+       ],
+       "feedback": {
+        "en": "Bored is for the person; the movie is boring.",
+        "es": "Bored es la persona; la película es boring."
+       }
+      }
+     ],
+     "vocab": "w05-boring"
+    },
+    {
+     "id": "q3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Where",
+      "were",
+      "you",
+      "yesterday",
+      "morning?"
+     ],
+     "accept": [
+      "Where were you yesterday morning?"
+     ],
+     "vocab": "w05-yesterday"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "The weather ___ terrible on Friday.",
+     "accept": [
+      "was"
+     ],
+     "vocab": "w05-weather"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "There were a lot of people last night.",
+     "accept": [
+      "There were a lot of people last night."
+     ]
+    }
+   ]
+  }
+ ]
+}

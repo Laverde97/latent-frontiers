@@ -1,0 +1,462 @@
+{
+ "id": "w11-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Professions and skills",
+ "level": "B1",
+ "week": 11,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can describe what a job really involves and which skills it needs.",
+   "es": "Puedo describir en qué consiste realmente un trabajo y qué habilidades exige."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w11-be-in-charge-of",
+  "w11-deal-with",
+  "w11-involve",
+  "w11-shift",
+  "w11-skill",
+  "w11-reliable",
+  "w11-self-employed",
+  "w11-wage",
+  "w11-rewarding"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Job titles tell people very little. Say what you do on a normal Tuesday.",
+  "es": "El nombre del puesto dice muy poco. Cuenta qué haces un martes cualquiera."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "What the job involves",
+   "items": [
+    "w11-be-in-charge-of",
+    "w11-deal-with",
+    "w11-involve",
+    "w11-shift",
+    "w11-skill",
+    "w11-reliable",
+    "w11-self-employed",
+    "w11-wage",
+    "w11-rewarding"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"My job ___ checking that the food is safe.\"",
+     "options": [
+      "involves",
+      "deals",
+      "charges"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Involve + -ing describes the tasks.",
+      "es": "Involve + -ing describe las tareas."
+     },
+     "vocab": "w11-involve"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "Who's in ___ of the budget?",
+     "accept": [
+      "charge"
+     ],
+     "vocab": "w11-be-in-charge-of"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"He's always on time and he never forgets anything.\" He's…",
+     "options": [
+      "reliable.",
+      "rewarding.",
+      "self-employed."
+     ],
+     "answer": 0,
+     "vocab": "w11-reliable"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "My brother doesn't have a boss. He's ___.",
+     "accept": [
+      "self-employed",
+      "self employed",
+      "freelance"
+     ],
+     "vocab": "w11-self-employed"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "A receptionist has to deal ___ angry guests.",
+     "accept": [
+      "with"
+     ],
+     "vocab": "w11-deal-with"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "Three jobs you've never thought about",
+   "text": "**Bridget, 44, piano tuner.** People think I play the piano all day. I can't even play very well. My job involves listening: I hear problems that other people only feel. I'm self-employed, so I drive a lot and drink a lot of tea in strangers' kitchens. The best part? Old pianos always have a story, and so do their owners. The worst part is winter, when the central heating makes every piano in the country go wrong at the same time.\n\n**Kwame, 31, sewer engineer.** I'm in charge of forty kilometres of tunnels under the city. I work shifts, often at night, and yes, it smells. You have to be reliable, because three other people's safety depends on you. We once spent nine days removing a piece of fat as long as two buses. When I tell people at parties, some of them move away. Then they ask questions for an hour.\n\n**Li Na, 27, subtitler.** I write the text that you read under films. You'd think that it's just translating, but it isn't. People speak faster than you can read, so I have to say in seven words what the actor says in fifteen. You need language skills, of course, but above all you need to know what to throw away. Nobody notices my work unless I make a mistake. I find that oddly rewarding.",
+   "glossary": {
+    "tuner": "afinador",
+    "strangers": "desconocidos",
+    "sewer": "alcantarilla",
+    "fat": "grasa",
+    "throw away": "desechar"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What does Bridget need more than musical talent?",
+     "options": [
+      "A good ear",
+      "A good memory",
+      "A fast car"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Her job involves listening for problems.",
+      "es": "Su trabajo consiste en oír problemas."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "How do people react to Kwame's job?",
+     "options": [
+      "First with disgust, then with curiosity",
+      "First with interest, then with boredom",
+      "With silence"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Some move away; then they ask questions for an hour.",
+      "es": "Algunos se alejan; luego preguntan durante una hora."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What is the hardest part of Li Na's work?",
+     "options": [
+      "Making the text short enough",
+      "Understanding fast speakers",
+      "Finding mistakes in films"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She has to say in seven words what takes fifteen.",
+      "es": "Tiene que decir en siete palabras lo que ocupa quince."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "\"Nobody notices my work unless I make a mistake\" means that…",
+     "options": [
+      "good subtitles are invisible.",
+      "people never read subtitles.",
+      "she makes a lot of mistakes."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Unless = except if.",
+      "es": "Unless = salvo que."
+     }
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "Who mentions other people's safety?",
+     "options": [
+      "Kwame",
+      "Bridget",
+      "Li Na"
+     ],
+     "answer": 0,
+     "quote": [
+      "**Kwame, 31, sewer engineer.** I'm in charge of forty kilometres of tunnels under the city. I work shifts, often at night, and yes, it smells. You have to be reliable, because three other people's safety depends on you. We once spent nine days removing a piece of fat as long as two buses. When I tell people at parties, some of them move away. Then they ask questions for an hour."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Have to, need to, be good at + -ing",
+   "explanation": {
+    "en": "Use have to for duties that come from the job, and don't have to when something is not necessary. Use need to for what makes the work possible. After a preposition use -ing: good at listening, responsible for training, interested in learning. After be able to use the base verb: You have to be able to drive.",
+    "es": "Usa have to para obligaciones del trabajo y don't have to cuando algo no es necesario. Usa need to para lo que hace posible el trabajo. Tras preposición, usa -ing: good at listening, responsible for training, interested in learning. Tras be able to, verbo base: You have to be able to drive."
+   },
+   "table": {
+    "head": [
+     "Meaning",
+     "Form"
+    ],
+    "rows": [
+     [
+      "it's a duty",
+      "She has to work at night."
+     ],
+     [
+      "it's not necessary",
+      "He doesn't have to wear a suit."
+     ],
+     [
+      "ability",
+      "You need to be able to say no."
+     ],
+     [
+      "talent + -ing",
+      "I'm good at solving problems."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Nurses have to be able to stay calm.",
+     "es": "Las enfermeras tienen que ser capaces de mantener la calma."
+    },
+    {
+     "en": "He's responsible for training new drivers.",
+     "es": "Es responsable de formar a los nuevos conductores."
+    }
+   ],
+   "watchOut": {
+    "en": "Mustn't is a prohibition; don't have to is freedom. You mustn't smoke here. You don't have to come on Friday.",
+    "es": "Mustn't es prohibición; don't have to es libertad. You mustn't smoke here. You don't have to come on Friday."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "I'm not very good at ___ (remember) names.",
+     "accept": [
+      "remembering"
+     ],
+     "explanation": {
+      "en": "At is a preposition: + -ing.",
+      "es": "At es preposición: + -ing."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"On Fridays we ___ wear formal clothes. It's our choice.\"",
+     "options": [
+      "don't have to",
+      "mustn't",
+      "haven't to"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It isn't necessary, so don't have to.",
+      "es": "No es necesario: don't have to."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "A tour guide has to be able ___ speak loudly.",
+     "accept": [
+      "to"
+     ],
+     "explanation": {
+      "en": "Be able to + base verb.",
+      "es": "Be able to + verbo base."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"You ___ open that door. It's dangerous.\"",
+     "options": [
+      "mustn't",
+      "don't have to",
+      "needn't to"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A prohibition: mustn't.",
+      "es": "Prohibición: mustn't."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "gap",
+     "prompt": "She's responsible for ___ (organise) the conference.",
+     "accept": [
+      "organising",
+      "organizing"
+     ],
+     "explanation": {
+      "en": "For + -ing.",
+      "es": "For + -ing."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "A normal Tuesday",
+   "repeat": [
+    {
+     "text": "The job involves a lot of listening.",
+     "es": "El trabajo implica escuchar mucho."
+    },
+    {
+     "text": "I'm in charge of the night shift.",
+     "es": "Estoy a cargo del turno de noche."
+    },
+    {
+     "text": "You need to be able to stay calm.",
+     "es": "Hay que saber mantener la calma."
+    }
+   ],
+   "challenge": {
+    "prompt": "Describe your job, a job you've had or a job you'd love. Don't say its name. Explain what a normal day involves, what you have to do, what you don't have to do and which skill matters most. Your listener must guess.",
+    "promptEs": "Describe tu trabajo, uno que tuviste o uno que te encantaría. No digas su nombre. Explica qué implica un día normal, qué hay que hacer, qué no y qué habilidad importa más. Quien escucha debe adivinar.",
+    "seconds": [
+     60,
+     90
+    ],
+    "prepare": [
+     "a normal day",
+     "have to",
+     "don't have to",
+     "key skill",
+     "best and worst part"
+    ],
+    "model": "In this job you start very early, about four in the morning, while everybody else is asleep. You have to be able to work fast, and you mustn't forget anything that's in the oven. You're on your feet for eight hours, so it's quite tiring. You don't have to be good at talking to people, because most of the time you're alone with a radio. But you do need to be reliable, because if you're late, the whole street has a bad breakfast. The best part is the smell. The worst part is that you want to sleep at eight in the evening. I did it for two summers, and I still wake up at four. Can you guess?",
+    "followUps": [
+     "What did people think of your job?",
+     "Which part would you give to a robot?",
+     "What skill did you learn there that you still use?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My listener could guess without the job title.",
+      "es": "Se puede adivinar sin el nombre del puesto."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used have to, don't have to and good at + -ing.",
+      "es": "Usé have to, don't have to y good at + -ing."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Me encargo de las quejas.\" I ___ with complaints.",
+     "accept": [
+      "deal"
+     ],
+     "vocab": "w11-deal-with"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Se le da bien escuchar.\" She's good at ___.",
+     "accept": [
+      "listening"
+     ],
+     "explanation": {
+      "en": "Good at + -ing.",
+      "es": "Good at + -ing."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"You don't have to pay\" means that…",
+     "options": [
+      "paying isn't necessary.",
+      "paying is forbidden.",
+      "you must pay later."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Don't have to = no obligation. Mustn't = prohibition.",
+      "es": "Don't have to = no hay obligación. Mustn't = prohibición."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "\"Tengo turno de noche esta semana.\" I'm on the night ___ this week.",
+     "accept": [
+      "shift"
+     ],
+     "vocab": "w11-shift"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "The",
+      "job",
+      "involves",
+      "working",
+      "at",
+      "weekends."
+     ],
+     "accept": [
+      "The job involves working at weekends."
+     ],
+     "vocab": "w11-involve"
+    }
+   ]
+  }
+ ]
+}

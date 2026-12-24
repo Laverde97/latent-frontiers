@@ -1,0 +1,530 @@
+{
+ "id": "w08-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Giving simple opinions",
+ "level": "A2",
+ "week": 8,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can give a simple opinion with a reason and react to other opinions.",
+   "es": "Puedo dar una opinión sencilla con una razón y reaccionar a otras opiniones."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w08-think",
+  "w08-agree",
+  "w08-useful",
+  "w08-boring",
+  "w08-interesting",
+  "w08-character",
+  "w08-recommend"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Opinion + because + example. If one part is missing, add it. \"I liked it because it was funny. For example, …\"",
+  "es": "Opinión + because + ejemplo. Si falta una parte, añádela. «I liked it because it was funny. For example, …»"
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Opinions",
+   "items": [
+    "w08-think",
+    "w08-agree",
+    "w08-useful",
+    "w08-boring",
+    "w08-interesting",
+    "w08-character",
+    "w08-recommend"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"¿Va a llover?\" \"Creo que no.\"",
+     "options": [
+      "I don't think so.",
+      "I think no.",
+      "I don't think it's so."
+     ],
+     "answer": 0,
+     "vocab": "w08-think"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I'm very interested ___ history.",
+     "accept": [
+      "in"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "on",
+        "for"
+       ],
+       "feedback": {
+        "en": "Interested in.",
+        "es": "Interested in."
+       }
+      }
+     ],
+     "vocab": "w08-interesting"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "I agree with Sara.",
+      "I'm agree with Sara.",
+      "I agree to Sara."
+     ],
+     "answer": 0,
+     "vocab": "w08-agree"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "The main ___ in the story is a doctor.",
+     "accept": [
+      "character"
+     ],
+     "vocab": "w08-character"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"This map helped me a lot. It was very ___.\"",
+     "options": [
+      "useful",
+      "boring",
+      "interested"
+     ],
+     "answer": 0,
+     "vocab": "w08-useful"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Did you like it?",
+   "lines": [
+    {
+     "speaker": "Beth",
+     "text": "Well, I loved it! I think it's the best film he's made.",
+     "es": "¡Pues a mí me encantó! Creo que es la mejor película que ha hecho.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Sam",
+     "text": "Really? I thought it was a bit long.",
+     "es": "¿En serio? A mí me pareció un poco larga.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Beth",
+     "text": "Long? It was ninety minutes!",
+     "es": "¿Larga? ¡Duró noventa minutos!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Sam",
+     "text": "Yes, and sixty of them were about a door.",
+     "es": "Sí, y sesenta eran sobre una puerta.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Joanna",
+     "text": "I agree with Sam about the door, but the grandmother was brilliant.",
+     "es": "Estoy de acuerdo con Sam en lo de la puerta, pero la abuela estuvo genial.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Sam",
+     "text": "OK, yes, the grandmother was the best character.",
+     "es": "Bueno, sí, la abuela fue el mejor personaje.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Beth",
+     "text": "You see? You did like it!",
+     "es": "¿Ves? ¡Sí que te gustó!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Joanna",
+     "text": "I'd recommend it to my mum, but not to my brother. He'd fall asleep.",
+     "es": "Se la recomendaría a mi madre, pero no a mi hermano. Se dormiría.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Three friends leave the cinema in Leeds. Each one has a different opinion.",
+    "es": "Tres amigos salen del cine en Leeds. Cada uno tiene una opinión distinta."
+   },
+   "shadow": [
+    0,
+    1,
+    4
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What do all three like?",
+     "options": [
+      "The grandmother",
+      "The scene with the door",
+      "The length"
+     ],
+     "answer": 0,
+     "quote": [
+      "I agree with Sam about the door, but the grandmother was brilliant.",
+      "OK, yes, the grandmother was the best character."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does Sam think of the film?",
+     "options": [
+      "Too slow in parts",
+      "Too short",
+      "The best of the year"
+     ],
+     "answer": 0,
+     "quote": [
+      "Really? I thought it was a bit long."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why wouldn't Joanna recommend it to her brother?",
+     "options": [
+      "He would be bored.",
+      "He has seen it.",
+      "He doesn't like his grandmother."
+     ],
+     "answer": 0,
+     "quote": [
+      "I'd recommend it to my mum, but not to my brother. He'd fall asleep."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "\"Brilliant\" in British English often means…",
+     "options": [
+      "very good.",
+      "full of light.",
+      "very difficult."
+     ],
+     "answer": 0,
+     "quote": [
+      "I agree with Sam about the door, but the grandmother was brilliant."
+     ],
+     "explanation": {
+      "en": "In Britain, brilliant is a common word for \"very good\".",
+      "es": "En Reino Unido, brilliant se usa mucho para «muy bueno»."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "I thought it was a bit long.",
+     "accept": [
+      "I thought it was a bit long."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Interested or interesting?",
+   "explanation": {
+    "en": "Adjectives in -ing describe the thing: a boring class, a surprising end. Adjectives in -ed describe how a person feels: I was bored, we were surprised. For opinions about the past, use I thought (that)…: I thought it was great. To react: I think so too. / I don't think so. / Really? I thought…",
+    "es": "Los adjetivos en -ing describen la cosa: a boring class, a surprising end. Los adjetivos en -ed describen cómo se siente la persona: I was bored, we were surprised. Para opinar sobre algo pasado usa I thought (that)…: I thought it was great. Para reaccionar: I think so too. / I don't think so. / Really? I thought…"
+   },
+   "table": {
+    "head": [
+     "The thing",
+     "The person"
+    ],
+    "rows": [
+     [
+      "It's boring.",
+      "I'm bored."
+     ],
+     [
+      "It's interesting.",
+      "I'm interested."
+     ],
+     [
+      "It's tiring.",
+      "I'm tired."
+     ],
+     [
+      "It's exciting.",
+      "I'm excited."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The news was surprising, and we were all surprised.",
+     "es": "La noticia fue sorprendente y todos nos sorprendimos."
+    },
+    {
+     "en": "I thought the second book was more interesting.",
+     "es": "El segundo libro me pareció más interesante."
+    }
+   ],
+   "watchOut": {
+    "en": "\"I'm boring\" means people fall asleep when you talk! For your feeling, say \"I'm bored\".",
+    "es": "¡«I'm boring» significa que la gente se duerme cuando hablas! Para tu sensación: «I'm bored»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "The class was three hours long, and I was very ___. (bore)",
+     "accept": [
+      "bored"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "boring"
+       ],
+       "feedback": {
+        "en": "Your feeling: bored.",
+        "es": "Tu sensación: bored."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "person → -ed.",
+      "es": "persona → -ed."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "What a ___ story! I want to know the end. (excite)",
+     "accept": [
+      "exciting"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "excited"
+       ],
+       "feedback": {
+        "en": "The story is the thing: exciting.",
+        "es": "La historia es la cosa: exciting."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "thing → -ing.",
+      "es": "cosa → -ing."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"Me pareció divertida.\" (a film, yesterday)",
+     "options": [
+      "I thought it was funny.",
+      "I think it was fun me.",
+      "It seemed me funny."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Opinion about the past: I thought it was…",
+      "es": "Opinión sobre el pasado: I thought it was…"
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"I think this app is useful.\" You have the same opinion:",
+     "options": [
+      "I think so too.",
+      "Me neither.",
+      "I'm agree."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Same positive opinion: I think so too.",
+      "es": "Misma opinión positiva: I think so too."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I",
+      "recommend",
+      "this",
+      "restaurant",
+      "to",
+      "everybody."
+     ],
+     "accept": [
+      "I recommend this restaurant to everybody."
+     ],
+     "explanation": {
+      "en": "recommend + thing + to + person.",
+      "es": "recommend + cosa + to + persona."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "One-minute review",
+   "repeat": [
+    {
+     "text": "I thought the music was amazing.",
+     "es": "La música me pareció increíble."
+    },
+    {
+     "text": "I don't agree. I think it's too expensive.",
+     "es": "No estoy de acuerdo. Creo que es demasiado caro."
+    },
+    {
+     "text": "I'd recommend it to anyone who likes history.",
+     "es": "Se lo recomendaría a cualquiera a quien le guste la historia."
+    }
+   ],
+   "challenge": {
+    "prompt": "Give your opinion of a film, a series, a book, an app or a place. Say what it is, two good things, one bad thing, and who you recommend it to. Then answer a friend who doesn't agree with you.",
+    "promptEs": "Da tu opinión sobre una película, serie, libro, aplicación o lugar. Di qué es, dos cosas buenas, una mala y a quién se lo recomiendas. Luego responde a un amigo que no está de acuerdo.",
+    "seconds": [
+     50,
+     85
+    ],
+    "think": "Think of the last thing you watched. Say three adjectives in English before you form a sentence.",
+    "prepare": [
+     "It's a … about…",
+     "I thought…",
+     "because",
+     "for example",
+     "I'd recommend it to…"
+    ],
+    "model": "I've just finished a series about a small hospital on an island. I thought it was excellent, because the characters are like real people. For example, the best doctor is afraid of boats! The music is beautiful too. The only bad thing is the end. It was a bit fast, and I was confused. I'd recommend it to anyone who likes quiet stories, but not to people who want action. — You think it's boring? Really? I don't agree. It's slow, but it isn't boring. Watch the third episode, and then tell me!",
+    "followUps": [
+     "What is the most boring film you've ever seen?",
+     "Do you usually agree with your friends about music?",
+     "Recommend a place to eat, and say why."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I gave reasons and an example.",
+      "es": "Di razones y un ejemplo."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used -ing for things and -ed for feelings.",
+      "es": "Usé -ing para cosas y -ed para sensaciones."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Estoy aburrido.\" I'm ___.",
+     "accept": [
+      "bored"
+     ],
+     "vocab": "w08-boring"
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"Creo que sí.\"",
+     "options": [
+      "I think so.",
+      "I think yes.",
+      "I think that."
+     ],
+     "answer": 0,
+     "vocab": "w08-think"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Estoy de acuerdo contigo.\" I ___ with you.",
+     "accept": [
+      "agree"
+     ],
+     "vocab": "w08-agree"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "\"Me interesa la ciencia.\" I'm interested ___ science.",
+     "accept": [
+      "in"
+     ],
+     "vocab": "w08-interesting"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "I'd recommend it to my friends.",
+     "accept": [
+      "I'd recommend it to my friends.",
+      "I would recommend it to my friends"
+     ],
+     "vocab": "w08-recommend"
+    }
+   ]
+  }
+ ]
+}

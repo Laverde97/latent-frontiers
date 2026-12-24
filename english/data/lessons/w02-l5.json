@@ -1,0 +1,553 @@
+{
+ "id": "w02-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "How often? Adverbs of frequency",
+ "level": "A1",
+ "week": 2,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can say how often I do things.",
+   "es": "Puedo decir con qué frecuencia hago las cosas."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w02-always",
+  "w02-usually",
+  "w02-often",
+  "w02-sometimes",
+  "w02-rarely",
+  "w02-never",
+  "w02-once",
+  "w02-every-day"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Adverbs of frequency make your answers more exact. When someone asks \"Do you cook?\", say \"Sometimes, on weekends\", not only yes.",
+  "es": "Los adverbios de frecuencia hacen más exactas tus respuestas. Cuando te pregunten «Do you cook?», di «Sometimes, on weekends», no solo yes."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "How often?",
+   "items": [
+    "w02-always",
+    "w02-usually",
+    "w02-often",
+    "w02-sometimes",
+    "w02-rarely",
+    "w02-never",
+    "w02-once",
+    "w02-every-day"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "0% of the time =",
+     "options": [
+      "never",
+      "rarely",
+      "sometimes"
+     ],
+     "answer": 0,
+     "vocab": "w02-never"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "\"Two times a week\" in one word: ___ a week.",
+     "accept": [
+      "twice"
+     ],
+     "vocab": "w02-once"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "I go to the dentist in January and July: ___ a year.",
+     "options": [
+      "twice",
+      "once",
+      "every"
+     ],
+     "answer": 0,
+     "vocab": "w02-once"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "She works late on Monday, Tuesday and Thursday. She ___ works late.",
+     "options": [
+      "often",
+      "never",
+      "rarely"
+     ],
+     "answer": 0,
+     "vocab": "w02-often"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "I run on Monday, Tuesday, Wednesday, Thursday, Friday, Saturday and Sunday: all seven days. I run every ___.",
+     "accept": [
+      "day"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "days"
+       ],
+       "feedback": {
+        "en": "After every, use the singular: every day.",
+        "es": "Después de every va singular: every day."
+       }
+      }
+     ],
+     "vocab": "w02-every-day"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "Where does \"always\" go?",
+   "explanation": {
+    "en": "Put the adverb before the main verb: I always walk. She never drives. With the verb be, put it after: I am always tired. He is never late. Longer phrases such as once a week or every day go at the end.",
+    "es": "Pon el adverbio delante del verbo principal: I always walk. She never drives. Con el verbo be, va detrás: I am always tired. He is never late. Las expresiones largas como once a week o every day van al final."
+   },
+   "table": {
+    "head": [
+     "With…",
+     "Position",
+     "Example"
+    ],
+    "rows": [
+     [
+      "most verbs",
+      "before the verb",
+      "We usually cook. I never drive."
+     ],
+     [
+      "be",
+      "after be",
+      "He is always tired. I am never late."
+     ],
+     [
+      "once a week, every day",
+      "at the end",
+      "We cook every day."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "How often do you exercise? — Twice a week.",
+     "es": "¿Con qué frecuencia haces ejercicio? — Dos veces por semana."
+    },
+    {
+     "en": "I am usually at home on Sundays.",
+     "es": "Normalmente estoy en casa los domingos."
+    }
+   ],
+   "watchOut": {
+    "en": "Not \"I go always to the park\". Put the adverb before the verb: \"I always go to the park.\"",
+    "es": "No «I go always to the park». Pon el adverbio delante del verbo: «I always go to the park»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I",
+      "always",
+      "have",
+      "coffee",
+      "at",
+      "work."
+     ],
+     "accept": [
+      "I always have coffee at work.",
+      "At work I always have coffee."
+     ],
+     "explanation": {
+      "en": "The adverb goes before the main verb, have.",
+      "es": "El adverbio va delante del verbo principal, have."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "He is never late.",
+      "He never is late.",
+      "He is late never."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "After be: is never.",
+      "es": "Después de be: is never."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"___ do you call your parents?\" — \"Every Sunday.\"",
+     "options": [
+      "How often",
+      "How long",
+      "How many"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "How often asks about frequency.",
+      "es": "How often pregunta por la frecuencia."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "I ___ eat meat: zero times a year.",
+     "accept": [
+      "never"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "don't never",
+        "not never"
+       ],
+       "feedback": {
+        "en": "Never is already negative. Use only never.",
+        "es": "Never ya es negativo. Usa solo never."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "One negative is enough in English.",
+      "es": "En inglés basta con una negación."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "She",
+      "plays",
+      "tennis",
+      "three",
+      "times",
+      "a",
+      "week."
+     ],
+     "accept": [
+      "She plays tennis three times a week."
+     ],
+     "explanation": {
+      "en": "The long phrase goes at the end.",
+      "es": "La expresión larga va al final."
+     }
+    },
+    {
+     "id": "g6",
+     "type": "gap",
+     "prompt": "They ___ usually at home at night.",
+     "accept": [
+      "are"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "is",
+        "do"
+       ],
+       "feedback": {
+        "en": "They are at home: be + adverb.",
+        "es": "They are at home: be + adverbio."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "At home needs be: they are usually at home.",
+      "es": "At home necesita be: they are usually at home."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "listening",
+   "title": "Healthy or not?",
+   "lines": [
+    {
+     "speaker": "Doctor",
+     "text": "So, Lena, how often do you exercise?",
+     "es": "Bueno, Lena, ¿con qué frecuencia haces ejercicio?"
+    },
+    {
+     "speaker": "Lena",
+     "text": "Well… once or twice a month. I'm always busy.",
+     "es": "Pues… una o dos veces al mes. Siempre estoy ocupada."
+    },
+    {
+     "speaker": "Doctor",
+     "text": "I see. And do you sleep well?",
+     "es": "Ya veo. ¿Y duermes bien?"
+    },
+    {
+     "speaker": "Lena",
+     "text": "Not really. I usually go to bed at one. I often work at night.",
+     "es": "La verdad, no. Suelo acostarme a la una. A menudo trabajo de noche."
+    },
+    {
+     "speaker": "Doctor",
+     "text": "And food?",
+     "es": "¿Y la comida?"
+    },
+    {
+     "speaker": "Lena",
+     "text": "That's better! I cook every day. I rarely eat fast food.",
+     "es": "¡Eso va mejor! Cocino todos los días. Casi nunca como comida rápida."
+    },
+    {
+     "speaker": "Doctor",
+     "text": "Good. Start with a short walk, three times a week.",
+     "es": "Bien. Empieza con un paseo corto, tres veces por semana."
+    },
+    {
+     "speaker": "Lena",
+     "text": "Three times a week. OK. I can do that.",
+     "es": "Tres veces por semana. Está bien. Puedo hacerlo."
+    }
+   ],
+   "intro": {
+    "en": "Lena talks to a doctor. Decide: is her routine healthy?",
+    "es": "Lena habla con un médico. Decide: ¿es sana su rutina?"
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "How often does Lena exercise now?",
+     "options": [
+      "Once or twice a month",
+      "Three times a week",
+      "Every day after work"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Three times a week is the doctor's plan, not what she does now.",
+      "es": "Tres veces por semana es el plan del médico, no lo que hace ahora."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What is good in her routine?",
+     "options": [
+      "She cooks her food.",
+      "She sleeps a lot.",
+      "She walks to work."
+     ],
+     "answer": 0,
+     "quote": [
+      "That's better! I cook every day. I rarely eat fast food."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why does she go to bed late?",
+     "options": [
+      "She often works at night.",
+      "She watches TV.",
+      "She exercises at night."
+     ],
+     "answer": 0,
+     "quote": [
+      "Not really. I usually go to bed at one. I often work at night."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "I rarely eat fast food.",
+     "accept": [
+      "I rarely eat fast food."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "My habits, honestly",
+   "repeat": [
+    {
+     "text": "I usually walk to work.",
+     "es": "Normalmente voy caminando al trabajo."
+    },
+    {
+     "text": "I'm never late for class.",
+     "es": "Nunca llego tarde a clase."
+    },
+    {
+     "text": "I call my family twice a week.",
+     "es": "Llamo a mi familia dos veces por semana."
+    }
+   ],
+   "challenge": {
+    "prompt": "Talk about your health: food, sleep and exercise. Say how often you do six different things. Finish with one thing you want to change.",
+    "promptEs": "Habla de tu salud: comida, sueño y ejercicio. Di con qué frecuencia haces seis cosas distintas. Termina con una cosa que quieres cambiar.",
+    "seconds": [
+     40,
+     75
+    ],
+    "think": "Ask yourself in English: How often do I sleep eight hours? How often do I cook?",
+    "prepare": [
+     "always / never",
+     "once or twice a week",
+     "one thing to change"
+    ],
+    "model": "I always have breakfast, and I usually cook dinner. I rarely eat fast food. I drink water every day, but I also drink a lot of coffee. I exercise twice a week. I'm often tired because I go to bed late. I never sleep eight hours. I want to go to bed at eleven.",
+    "followUps": [
+     "How often do you eat with your family?",
+     "What do you never do in the morning?",
+     "How often do you use your phone in bed?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I put the adverb before the verb, or after am.",
+      "es": "Puse el adverbio delante del verbo, o detrás de am."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used once, twice or three times.",
+      "es": "Usé once, twice o three times."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Siempre estoy cansado.\" I ___ tired.",
+     "accept": [
+      "am always",
+      "'m always"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "always am"
+       ],
+       "feedback": {
+        "en": "With be the adverb goes after: I am always tired.",
+        "es": "Con be el adverbio va detrás: I am always tired."
+       }
+      }
+     ],
+     "vocab": "w02-always"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Una vez a la semana\" in English: ___",
+     "accept": [
+      "once a week",
+      "one time a week"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "once the week",
+        "one time the week"
+       ],
+       "feedback": {
+        "en": "Use a: once a week.",
+        "es": "Usa a: once a week."
+       }
+      }
+     ],
+     "vocab": "w02-once"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"He drinks soda once every six months.\" He ___ drinks soda.",
+     "options": [
+      "rarely",
+      "usually",
+      "always"
+     ],
+     "answer": 0,
+     "vocab": "w02-rarely"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "How",
+      "often",
+      "do",
+      "you",
+      "eat",
+      "fish?"
+     ],
+     "accept": [
+      "How often do you eat fish?"
+     ]
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "Sometimes I walk to work.",
+     "accept": [
+      "Sometimes I walk to work."
+     ],
+     "vocab": "w02-sometimes"
+    }
+   ]
+  }
+ ]
+}

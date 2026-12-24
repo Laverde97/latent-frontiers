@@ -1,0 +1,536 @@
+{
+ "id": "w25-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Conflict resolution",
+ "level": "C1",
+ "week": 25,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can address a conflict directly and calmly, separating facts, effects and intentions.",
+   "es": "Puedo abordar un conflicto de forma directa y tranquila, separando hechos, efectos e intenciones."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w25-defuse",
+  "w25-escalate",
+  "w25-clear-the-air",
+  "w25-resentment",
+  "w25-overstep-the-mark",
+  "w25-bear-a-grudge",
+  "w25-mediate",
+  "w25-make-amends",
+  "w25-passive-aggressive"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Think of a conversation you're postponing. Write only its first sentence: a fact, no adjectives. That's usually the hardest part done.",
+  "es": "Piensa en una conversación que estás aplazando. Escribe solo su primera frase: un hecho, sin adjetivos. Suele ser lo más difícil."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "When things get tense",
+   "items": [
+    "w25-defuse",
+    "w25-escalate",
+    "w25-clear-the-air",
+    "w25-resentment",
+    "w25-overstep-the-mark",
+    "w25-bear-a-grudge",
+    "w25-mediate",
+    "w25-make-amends",
+    "w25-passive-aggressive"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"To whoever keeps borrowing my cup: enjoy it! :)\" This note is…",
+     "options": [
+      "passive-aggressive.",
+      "an attempt to make amends.",
+      "a mediation."
+     ],
+     "answer": 0,
+     "vocab": "w25-passive-aggressive"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "Eleven years later he still ___ a grudge.",
+     "accept": [
+      "bears",
+      "holds",
+      "has",
+      "had",
+      "bore",
+      "nurses"
+     ],
+     "vocab": "w25-bear-a-grudge"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "Two colleagues don't speak. A third one helps them to talk. She…",
+     "options": [
+      "mediates.",
+      "escalates.",
+      "oversteps."
+     ],
+     "answer": 0,
+     "vocab": "w25-mediate"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "Let's have a coffee and clear the ___.",
+     "accept": [
+      "air"
+     ],
+     "vocab": "w25-clear-the-air"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"I shouldn't have opened your post. I went too far.\" He admits that he…",
+     "options": [
+      "overstepped the mark.",
+      "defused the situation.",
+      "bore a grudge."
+     ],
+     "answer": 0,
+     "vocab": "w25-overstep-the-mark"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "The shared office",
+   "lines": [
+    {
+     "speaker": "Moira",
+     "text": "Thanks for stopping. I wanted to talk about the phone calls. On Monday and Tuesday you were on the phone in here for about three hours each day.",
+     "es": "Gracias por parar. Quería hablar de las llamadas. El lunes y el martes estuviste aquí al teléfono unas tres horas cada día.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Teo",
+     "text": "Were you timing me?",
+     "es": "¿Me estabas cronometrando?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Moira",
+     "text": "No. Well, a bit. I was supposed to deliver twenty pages and I delivered eleven. I'm not saying that's all your fault.",
+     "es": "No. Bueno, un poco. Tenía que entregar veinte páginas y entregué once. No digo que sea todo culpa tuya.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Teo",
+     "text": "It sounds like you are.",
+     "es": "Suena a que sí.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Moira",
+     "text": "Let me start again. I can't translate while somebody's talking. That's about me; I know that other people can. When it goes on for hours, I end up working at night, and then I'm angry with you by breakfast, and you haven't even arrived yet.",
+     "es": "Deja que empiece otra vez. No puedo traducir mientras alguien habla. Eso es cosa mía; sé que otros pueden. Cuando dura horas, acabo trabajando de noche, y a la hora del desayuno ya estoy enojada contigo, y ni siquiera has llegado.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Teo",
+     "text": "… I wish you'd told me in March.",
+     "es": "… Ojalá me lo hubieras dicho en marzo.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Moira",
+     "text": "So do I.",
+     "es": "Ojalá, sí.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Teo",
+     "text": "Those calls are my father. He's losing his memory, and he calls to ask when I'm coming. I could take them outside. I just didn't want to be on the stairs with that.",
+     "es": "Esas llamadas son mi padre. Está perdiendo la memoria y llama para preguntar cuándo voy. Podría atenderlas fuera. Pero no quería estar en la escalera con eso.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Moira",
+     "text": "Oh, Teo. No. Not the stairs.",
+     "es": "Ay, Teo. No. En la escalera no.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Teo",
+     "text": "What if I told you when he rings, and you took a walk, or I did?",
+     "es": "¿Y si te aviso cuando llame y sales tú a dar un paseo, o salgo yo?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Moira",
+     "text": "I'll take the walk. You take the call.",
+     "es": "Yo doy el paseo. Tú atiende la llamada.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Two translators share an office. One has finally asked to talk. Notice how the conversation nearly fails, and what saves it.",
+    "es": "Dos traductores comparten despacho. Una por fin ha pedido hablar. Fíjate en cómo la conversación casi fracasa y qué la salva."
+   },
+   "shadow": [
+    4,
+    7,
+    10
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why does the conversation begin badly?",
+     "options": [
+      "The exact hours make him feel watched.",
+      "She raises her voice at the beginning.",
+      "He's late for another appointment."
+     ],
+     "answer": 0,
+     "quote": [
+      "Were you timing me?",
+      "No. Well, a bit. I was supposed to deliver twenty pages and I delivered eleven. I'm not saying that's all your fault."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does Moira change when she starts again?",
+     "options": [
+      "She says how it affects her.",
+      "She lists all of his mistakes.",
+      "She asks him to find another office."
+     ],
+     "answer": 0,
+     "quote": [
+      "Let me start again. I can't translate while somebody's talking. That's about me; I know that other people can. When it goes on for hours, I end up working at night, and then I'm angry with you by breakfast, and you haven't even arrived yet."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What did she not know?",
+     "options": [
+      "His father was ill.",
+      "He was working at night.",
+      "He was planning to leave."
+     ],
+     "answer": 0,
+     "quote": [
+      "Those calls are my father. He's losing his memory, and he calls to ask when I'm coming. I could take them outside. I just didn't want to be on the stairs with that."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "\"Not the stairs\" shows that she…",
+     "options": [
+      "has understood what the calls mean to him.",
+      "is worried that he might fall down.",
+      "doesn't want the neighbours to complain."
+     ],
+     "answer": 0,
+     "quote": [
+      "Those calls are my father. He's losing his memory, and he calls to ask when I'm coming. I could take them outside. I just didn't want to be on the stairs with that.",
+      "Oh, Teo. No. Not the stairs."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "What makes the solution possible?",
+     "options": [
+      "Each side now knows the other's real need.",
+      "They ask the owner of the building to decide.",
+      "She accepts that she can work with noise."
+     ],
+     "answer": 0,
+     "quote": [
+      "Those calls are my father. He's losing his memory, and he calls to ask when I'm coming. I could take them outside. I just didn't want to be on the stairs with that.",
+      "I'll take the walk. You take the call."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "I just didn't want to be on the stairs with that.",
+     "accept": [
+      "I just didn't want to be on the stairs with that."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Regret and complaint: wish, if only, should have, needn't have",
+   "explanation": {
+    "en": "Different forms carry different weights. Wish + past perfect: regret about the past: I wish you'd told me. Wish + past: about now: I wish I knew. Wish + would: you want someone to change: I wish you'd knock (not about yourself: \"I wish I would\" ✗). Should have + participle: criticism: You should have asked. Could have can hurt: You could have told me! Needn't have = it was unnecessary: You needn't have waited. For a calmer tone: It would have helped if…",
+    "es": "Cada forma pesa distinto. Wish + past perfect: lamento del pasado: I wish you'd told me. Wish + pasado: sobre ahora: I wish I knew. Wish + would: quieres que alguien cambie: I wish you'd knock (no sobre uno mismo: «I wish I would» ✗). Should have + participio: crítica: You should have asked. Could have puede herir: You could have told me! Needn't have = no era necesario: You needn't have waited. Para un tono más calmado: It would have helped if…"
+   },
+   "table": {
+    "head": [
+     "Form",
+     "Tone"
+    ],
+    "rows": [
+     [
+      "You should have told me.",
+      "accusation"
+     ],
+     [
+      "I wish you'd told me.",
+      "regret"
+     ],
+     [
+      "It would have helped if I'd known.",
+      "calm, about the effect"
+     ],
+     [
+      "You needn't have apologised.",
+      "it wasn't necessary"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "If only we'd talked in March!",
+     "es": "¡Ojalá hubiéramos hablado en marzo!"
+    },
+    {
+     "en": "I wish you wouldn't read over my shoulder.",
+     "es": "Ojalá no leyeras por encima de mi hombro."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Ojalá me lo hubieras dicho\" = I wish you'd told me, not \"I wish you told me\" or \"I hope you had told me\".",
+    "es": "«Ojalá me lo hubieras dicho» = I wish you'd told me, no «I wish you told me» ni «I hope you had told me»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "I wish you ___ (tell) me last week. It's too late now.",
+     "accept": [
+      "had told",
+      "'d told"
+     ],
+     "explanation": {
+      "en": "Regret about the past: wish + past perfect.",
+      "es": "Lamento del pasado: wish + past perfect."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "You want your neighbour to stop shouting.",
+     "options": [
+      "I wish he'd stop shouting.",
+      "I wish he stops shouting.",
+      "I hope he had stopped shouting."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Wish + would: a change that you want in someone else.",
+      "es": "Wish + would: un cambio que deseas en otra persona."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Which one sounds least like an attack?",
+     "options": [
+      "It would have helped if I'd known.",
+      "You should have told me.",
+      "You could at least have told me!"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It describes an effect and doesn't accuse.",
+      "es": "Describe un efecto y no acusa."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "You brought cake! You ___ have bothered, but I'm glad you did. (= it wasn't necessary)",
+     "accept": [
+      "needn't",
+      "shouldn't"
+     ],
+     "explanation": {
+      "en": "Needn't have = you did it, but it wasn't necessary.",
+      "es": "Needn't have = lo hiciste sin ser necesario."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Let me start again",
+   "repeat": [
+    {
+     "text": "Let me start again.",
+     "es": "Déjame empezar otra vez."
+    },
+    {
+     "text": "I wish you'd told me in March.",
+     "es": "Ojalá me lo hubieras dicho en marzo."
+    },
+    {
+     "text": "It would have helped if I'd known.",
+     "es": "Me habría ayudado saberlo."
+    }
+   ],
+   "challenge": {
+    "prompt": "Think of a real or invented conflict with a colleague, a neighbour or a relative. Start the conversation: a fact with no adjectives, the effect on you, something you don't know and want to ask, your share of the responsibility and a proposal. Then imagine that the other person gets angry, and start again in a better way.",
+    "promptEs": "Piensa en un conflicto real o inventado con un colega, vecino o familiar. Empieza la conversación: un hecho sin adjetivos, el efecto en ti, algo que no sabes y quieres preguntar, tu parte de responsabilidad y una propuesta. Luego imagina que la otra persona se enfada y empieza de nuevo mejor.",
+    "seconds": [
+     100,
+     150
+    ],
+    "think": "Say the first sentence silently. Remove every adjective. Remove \"always\".",
+    "prepare": [
+     "a fact",
+     "effect on me",
+     "what I don't know",
+     "my share",
+     "proposal",
+     "second start"
+    ],
+    "model": "Rafa, have you got five minutes? It's about the report. My name wasn't on the final version. I noticed it when the director congratulated you in the corridor, and I didn't know what to do with my face. I'd like to understand what happened… OK. I can see that sounded as if I'd already decided. Let me start again. I don't know how the names were added, and I should have asked you on Friday instead of being strange with you all weekend. You must have noticed; I sent you an email that said \"Regards\". So, the thing is, I wrote chapters two and three, and it matters to me that people know it, more than I'd have expected. It may simply have been a mistake with the template. If so, could we send out a corrected version today, with a line from both of us? And if it wasn't a mistake, then I'd rather hear it from you, now, with the door closed. I wish I'd come on Friday. I'm not good at Fridays.",
+    "followUps": [
+     "What if he says that it was deliberate?",
+     "How do you calm yourself down before a conversation like that?",
+     "Is it ever better not to clear the air?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My first sentence was a fact and not a judgement.",
+      "es": "Mi primera frase fue un hecho y no un juicio."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I asked about something that I didn't know.",
+      "es": "Pregunté por algo que no sabía."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "\"Ojalá lo hubiera sabido.\"",
+     "options": [
+      "I wish I'd known.",
+      "I wish I knew it before.",
+      "I hope I had known."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Regret about the past: wish + past perfect.",
+      "es": "Lamento del pasado: wish + past perfect."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "I'd like to make ___ for what I said.",
+     "accept": [
+      "amends"
+     ],
+     "vocab": "w25-make-amends"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"To defuse\" a situation is to…",
+     "options": [
+      "make it less tense.",
+      "explain it clearly.",
+      "make it explode."
+     ],
+     "answer": 0,
+     "vocab": "w25-defuse"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "You ___ have waited for me, but thank you! (= it wasn't necessary)",
+     "accept": [
+      "needn't",
+      "shouldn't"
+     ],
+     "explanation": {
+      "en": "Needn't have: it wasn't necessary.",
+      "es": "Needn't have: no era necesario."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "It",
+      "would",
+      "have",
+      "helped",
+      "if",
+      "I",
+      "had",
+      "known."
+     ],
+     "accept": [
+      "It would have helped if I had known."
+     ]
+    }
+   ]
+  }
+ ]
+}

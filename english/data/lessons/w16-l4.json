@@ -1,0 +1,561 @@
+{
+ "id": "w16-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Professional emails",
+ "level": "B2",
+ "week": 16,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can write professional emails whose tone fits the relationship and the problem.",
+   "es": "Puedo escribir correos profesionales con un tono adecuado a la relación y al problema."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w16-overlook",
+  "w16-attach",
+  "w16-outstanding",
+  "w16-at-your-earliest-convenience",
+  "w16-regarding",
+  "w16-get-back-to",
+  "w16-copy-someone-in",
+  "w16-chase-up",
+  "w16-look-forward-to-hearing-from-you"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Read your email as if you were tired and the sender were a stranger. If a sentence sounds cold, it is.",
+  "es": "Lee tu correo como si estuvieras cansado y quien escribe fuera un desconocido. Si una frase suena fría, lo es."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "reading",
+   "title": "Three versions of the same message",
+   "text": "**Version 1.** Hi! You still haven't paid my invoice from March!!! I need the money. Please pay TODAY. Thanks.\n\n**Version 2.** Dear Sir or Madam, I am writing with reference to the aforementioned invoice, payment of which would appear to be outstanding. I should be most grateful if you could give this matter your kind attention at your earliest convenience.\n\n**Version 3.** Dear Ms Halloran, I hope the move to the new office went smoothly. I'm writing about invoice 204 for the brochure (£640), which was due on 31 March. I expect it was overlooked during the move. Would you be able to arrange payment by Friday 18 April? I've attached another copy to save you looking for it. If there's a problem with the invoice, do let me know, and we can sort it out. Best wishes, Bettina Krause\n\nAll three messages want the same thing, and only one of them is likely to get it. The first is honest, but it sounds like a door being kicked. The second is so polite that the reader has to translate it, and by the time she's found the verb, she has opened another email. The third works because it does four small jobs: it recognises the person, gives the facts in one line, offers an excuse that lets her save face, and makes the next step easy.\n\nNote what Bettina does not do. She doesn't apologise for asking to be paid. \"Sorry to bother you, but…\" is charming in a corridor and expensive in business. Nor does she threaten. If Friday passes in silence, a second reminder can be shorter and cooler, and a third may be copied to somebody else. Tone is like money: if you spend it all in the first email, you have nothing left for the second.",
+   "glossary": {
+    "invoice": "factura",
+    "reminder": "recordatorio",
+    "brochure": "folleto",
+    "save face": "no quedar mal",
+    "threaten": "amenazar"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What is the main problem with version 2?",
+     "options": [
+      "The request is hard to find.",
+      "It is rude to the client.",
+      "It contains false information."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"The reader has to translate it.\"",
+      "es": "«The reader has to translate it»."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why does Bettina mention the move?",
+     "options": [
+      "To give the client an easy excuse",
+      "To show that she knows her secrets",
+      "To complain about the delay"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It lets her \"save face\".",
+      "es": "Le permite salvar la cara."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What does the writer think of \"Sorry to bother you, but…\" in this case?",
+     "options": [
+      "It weakens a fair request.",
+      "It makes the message warmer.",
+      "It is grammatically wrong."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Charming in a corridor, expensive in business.",
+      "es": "Encantador en un pasillo, caro en los negocios."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "\"If you spend it all in the first email, you have nothing left\" means that…",
+     "options": [
+      "you should save your strong tone for later.",
+      "you should write only one email.",
+      "you should be friendly in every email."
+     ],
+     "answer": 0,
+     "quote": [
+      "Note what Bettina does not do. She doesn't apologise for asking to be paid. \"Sorry to bother you, but…\" is charming in a corridor and expensive in business. Nor does she threaten. If Friday passes in silence, a second reminder can be shorter and cooler, and a third may be copied to somebody else. Tone is like money: if you spend it all in the first email, you have nothing left for the second."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "vocab",
+   "title": "The furniture of an email",
+   "items": [
+    "w16-overlook",
+    "w16-attach",
+    "w16-outstanding",
+    "w16-at-your-earliest-convenience",
+    "w16-regarding",
+    "w16-get-back-to",
+    "w16-copy-someone-in",
+    "w16-chase-up",
+    "w16-look-forward-to-hearing-from-you"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Your performance was outstanding, but there's one outstanding bill.\" The two meanings are…",
+     "options": [
+      "excellent and unpaid.",
+      "unpaid and excellent.",
+      "excellent and expensive."
+     ],
+     "answer": 0,
+     "vocab": "w16-outstanding"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I look forward to ___ (hear) from you.",
+     "accept": [
+      "hearing"
+     ],
+     "vocab": "w16-look-forward-to-hearing-from-you"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "You wrote last week and nobody answered. You're…",
+     "options": [
+      "chasing up your message.",
+      "overlooking your message.",
+      "attaching your message."
+     ],
+     "answer": 0,
+     "vocab": "w16-chase-up"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "I don't know yet. I'll get ___ to you tomorrow.",
+     "accept": [
+      "back"
+     ],
+     "vocab": "w16-get-back-to"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "The most effective ending for a request:",
+     "options": [
+      "Could you let me know by Thursday?",
+      "Please reply at your earliest convenience.",
+      "Reply soon!!"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A polite question with a date.",
+      "es": "Una pregunta cortés con fecha."
+     },
+     "vocab": "w16-at-your-earliest-convenience"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Tone by grammar: modals, distance, and the missing apology",
+   "explanation": {
+    "en": "Three tools control tone. Modals: can you < could you < would you be able to. Distance: I wanted to ask…, I was hoping… Impersonal facts: the payment hasn't arrived, not you haven't paid. In formal writing avoid contractions with strangers, but a natural email with \"I've\" is normal in most companies today. Don't stack everything: \"I was just wondering if you might possibly be able to\" sounds afraid.",
+    "es": "Tres herramientas controlan el tono. Modales: can you < could you < would you be able to. Distancia: I wanted to ask…, I was hoping… Hechos impersonales: the payment hasn't arrived, no you haven't paid. En lo formal evita contracciones con desconocidos, aunque hoy un correo natural con «I've» es normal en la mayoría de empresas. No lo acumules todo: «I was just wondering if you might possibly be able to» suena a miedo."
+   },
+   "table": {
+    "head": [
+     "Too hard",
+     "Balanced",
+     "Too soft"
+    ],
+    "rows": [
+     [
+      "Send it today.",
+      "Could you send it by five?",
+      "I'm so sorry, but maybe you might send it?"
+     ],
+     [
+      "You're wrong.",
+      "I think there may be a mistake in line 3.",
+      "I'm probably being silly, but…"
+     ],
+     [
+      "Why haven't you replied?",
+      "I wondered if you'd had a chance to look at this.",
+      "Please ignore this if you're busy."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I was hoping you could clarify one point.",
+     "es": "Esperaba que pudiera aclararme un punto."
+    },
+    {
+     "en": "There seems to be a mistake in the total.",
+     "es": "Parece que hay un error en el total."
+    }
+   ],
+   "watchOut": {
+    "en": "\"I need that you send\" copies Spanish. English: I need you to send it. The same with want: I'd like you to check it.",
+    "es": "«I need that you send» calca el español. En inglés: I need you to send it. Igual con want: I'd like you to check it."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "I'd like you ___ check these figures.",
+     "accept": [
+      "to"
+     ],
+     "explanation": {
+      "en": "Would like + person + to + verb.",
+      "es": "Would like + persona + to + verbo."
+     },
+     "nearMiss": [
+      {
+       "answers": [
+        "that",
+        "ø"
+       ],
+       "feedback": {
+        "en": "Not \"I'd like that you check\": I'd like you to check.",
+        "es": "No «I'd like that you check»: I'd like you to check."
+       }
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Balanced:",
+     "options": [
+      "There may be a mistake in the total.",
+      "You've made a mistake in the total.",
+      "I'm so stupid, but is the total maybe strange?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It points to the fact, not the person.",
+      "es": "Señala el hecho, no a la persona."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "I ___ hoping you could send me the contract.",
+     "accept": [
+      "was",
+      "am"
+     ],
+     "explanation": {
+      "en": "I was hoping: distance without weakness.",
+      "es": "I was hoping: distancia sin debilidad."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"I need that you sign it.\" Correct it.",
+     "options": [
+      "I need you to sign it.",
+      "I need you sign it.",
+      "I need that you to sign it."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Need + person + to + verb.",
+      "es": "Need + persona + to + verbo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "A difficult email",
+   "prompt": "A supplier sent you 200 T-shirts for a race with the wrong date on them. The race is in nine days. Write an email of 120–160 words: open politely, give the facts, explain why it matters, ask for a specific solution with a date and leave the relationship intact.",
+   "promptEs": "Un proveedor te envió 200 camisetas para una carrera con la fecha equivocada. La carrera es en nueve días. Escribe un correo de 120–160 palabras: abre con cortesía, da los hechos, explica por qué importa, pide una solución concreta con fecha y cuida la relación.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 105,
+     "label": {
+      "en": "At least 105 words",
+      "es": "Al menos 105 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 175,
+     "label": {
+      "en": "No more than 175 words",
+      "es": "No más de 175 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(could you|would you be able|would it be possible|i was hoping|would you mind)\\b"
+     ],
+     "label": {
+      "en": "A polite request",
+      "es": "Una petición cortés"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(by|before|until) (monday|tuesday|wednesday|thursday|friday|saturday|sunday|the|\\d|noon|tomorrow)\\b"
+     ],
+     "label": {
+      "en": "A date or a deadline",
+      "es": "Una fecha o plazo"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "(attached|look forward to hearing|let me know|get back to me)"
+     ],
+     "label": {
+      "en": "A natural closing move",
+      "es": "Un cierre natural"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "excludes",
+     "patterns": [
+      "(!!|\\bASAP\\b)"
+     ],
+     "label": {
+      "en": "No shouting: no \"!!\" and no \"ASAP\"",
+      "es": "Sin gritar: sin «!!» ni «ASAP»"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The facts could be checked by a stranger.",
+      "es": "Un desconocido podría comprobar los hechos."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I asked for a solution, not only an apology.",
+      "es": "Pedí una solución, no solo una disculpa."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Dear Mr Achterberg,\n\nThank you for delivering our order so quickly. The colour is exactly what we wanted.\n\nUnfortunately, there seems to be a mistake in the printing. The shirts say 12 May, whereas the race takes place on 21 May, as we confirmed in the order form of 3 April. I've attached the form and a photo.\n\nAs you can imagine, the runners will want to keep these shirts, and nine days isn't long. Would you be able to reprint all 200 and deliver them by Friday 16 May? If that isn't possible, we could also accept a small printed patch that covers the date, provided that it arrives in time.\n\nCould you let me know by noon tomorrow which option would suit you? I'm on 555 0142 if it's easier to talk.\n\nWe've enjoyed working with you, and I'm sure we can sort this out.\n\nKind regards, Oriol Ferran"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "The call after the email",
+   "repeat": [
+    {
+     "text": "I'm just ringing to chase up my email.",
+     "es": "Llamo solo para dar seguimiento a mi correo."
+    },
+    {
+     "text": "There seems to be a mistake in the date.",
+     "es": "Parece que hay un error en la fecha."
+    },
+    {
+     "text": "Could you get back to me by noon?",
+     "es": "¿Podría responderme antes del mediodía?"
+    }
+   ],
+   "challenge": {
+    "prompt": "The supplier hasn't answered. Leave a voice message that summarises the problem in twenty seconds, remains polite, mentions your email, repeats the deadline and makes one alternative offer. Then leave it again, half as long.",
+    "promptEs": "El proveedor no ha contestado. Deja un mensaje que resuma el problema en veinte segundos, sea cortés, mencione tu correo, repita el plazo y ofrezca una alternativa. Luego déjalo otra vez en la mitad de tiempo.",
+    "seconds": [
+     50,
+     90
+    ],
+    "prepare": [
+     "who and why",
+     "the fact",
+     "the deadline",
+     "an alternative",
+     "phone number"
+    ],
+    "model": "Good morning, Mr Achterberg, this is Oriol Ferran from the Riverside Run. I'm just ringing to chase up an email I sent you yesterday about the T-shirts. There seems to be a mistake in the date: they say the twelfth, and the race is on the twenty-first. We'd need new ones, or a patch, by Friday the sixteenth. Could you get back to me by noon today? I'm on 555 0142. Thank you. And the short version. Mr Achterberg, Oriol Ferran, Riverside Run. The shirts have the wrong date, and we need a solution by Friday the sixteenth. Please ring me by noon on 555 0142. Many thanks.",
+    "followUps": [
+     "He rings back and says that it was your mistake. What do you say?",
+     "When is a phone call better than an email?",
+     "What does a very short email mean in your culture?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The second version kept every essential fact.",
+      "es": "La segunda versión mantuvo todos los datos esenciales."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I sounded firm and friendly.",
+      "es": "Soné firme y amable."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "I'd like you ___ sign here.",
+     "accept": [
+      "to"
+     ],
+     "explanation": {
+      "en": "Would like + person + to + verb.",
+      "es": "Would like + persona + to + verbo."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Adjunto el informe.\" I've ___ the report.",
+     "accept": [
+      "attached"
+     ],
+     "vocab": "w16-attach"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Your email was overlooked\" means that somebody…",
+     "options": [
+      "didn't notice it.",
+      "read it carefully.",
+      "deleted it on purpose."
+     ],
+     "answer": 0,
+     "vocab": "w16-overlook"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "I look forward to ___ you in Oslo. (meet)",
+     "accept": [
+      "meeting"
+     ],
+     "explanation": {
+      "en": "Here to is a preposition: + -ing.",
+      "es": "Aquí to es preposición: + -ing."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "There",
+      "seems",
+      "to",
+      "be",
+      "a",
+      "mistake",
+      "in",
+      "the",
+      "total."
+     ],
+     "accept": [
+      "There seems to be a mistake in the total."
+     ]
+    }
+   ]
+  }
+ ]
+}

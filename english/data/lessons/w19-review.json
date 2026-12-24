@@ -1,0 +1,508 @@
+{
+ "id": "w19-review",
+ "kind": "review",
+ "structure": 2,
+ "title": "Week 19 check: discuss a complex topic",
+ "level": "B2",
+ "week": 19,
+ "minutes": 70,
+ "objectives": [
+  {
+   "en": "I can follow, summarise and discuss a complex topic, weighing evidence, values and scale.",
+   "es": "Puedo seguir, resumir y debatir un tema complejo sopesando datos, valores y escala."
+  }
+ ],
+ "prerequisites": [
+  "w19-l1",
+  "w19-l2",
+  "w19-l3",
+  "w19-l4",
+  "w19-l5"
+ ],
+ "vocabIds": [],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Choose one topic from this week and follow it for a month in English: one article, one talk, one conversation.",
+  "es": "Elige un tema de la semana y síguelo un mes en inglés: un artículo, una charla, una conversación."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "The town that asked an algorithm",
+   "lines": [
+    {
+     "speaker": "Host",
+     "text": "Councillor, why let a computer choose where trees go?",
+     "es": "Concejala, ¿por qué dejar que una computadora elija dónde van los árboles?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Councillor",
+     "text": "Because before that, trees went to whoever shouted loudest. The leafiest streets got more leaves.",
+     "es": "Porque antes los árboles iban a quien gritaba más. Las calles más verdes recibían más verde.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Host",
+     "text": "And how does the model choose?",
+     "es": "¿Y cómo elige el modelo?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Analyst",
+     "text": "It combines temperature, the age of residents and the number of existing trees. The hotter the street and the older the people, the higher the score.",
+     "es": "Combina temperatura, edad de los vecinos y árboles existentes. Cuanto más calurosa la calle y mayores los vecinos, más puntuación.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Host",
+     "text": "Mrs Oduya, your street came last.",
+     "es": "Señora Oduya, su calle quedó última.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Resident",
+     "text": "It did. According to the computer, nobody old lives there. Well, there's a care home on the corner with fifty-two people in it.",
+     "es": "Así es. Según la computadora, allí no vive nadie mayor. Pues en la esquina hay una residencia con cincuenta y dos personas.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Analyst",
+     "text": "That's right, and it was my mistake. The care home's registered at the owner's address, in another town. So in our data those people didn't exist.",
+     "es": "Cierto, y fue error mío. La residencia está registrada en la dirección del dueño, en otra ciudad. En nuestros datos esas personas no existían.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Host",
+     "text": "So the system failed.",
+     "es": "O sea que el sistema falló.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Analyst",
+     "text": "The data failed. The rule was fine.",
+     "es": "Fallaron los datos. La regla estaba bien.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Resident",
+     "text": "With respect, my neighbours can't sit under a rule.",
+     "es": "Con todo respeto, mis vecinos no pueden sentarse a la sombra de una regla.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Councillor",
+     "text": "No. And I'd rather have a mistake we can see than a decision nobody can explain. We've corrected it. Your street's now third.",
+     "es": "No. Y prefiero un error que podemos ver a una decisión que nadie puede explicar. Lo hemos corregido. Su calle es ahora la tercera.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Resident",
+     "text": "Third! When do they arrive?",
+     "es": "¡Tercera! ¿Cuándo llegan?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Councillor",
+     "text": "In November.",
+     "es": "En noviembre.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Resident",
+     "text": "Then I'll tell Mr Okafor to hang on. He's a hundred and one.",
+     "es": "Entonces le diré al señor Okafor que aguante. Tiene ciento un años.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "A radio discussion. A town used a computer model to decide which streets would get trees. A resident, a data analyst and a councillor disagree. Note each person's strongest point.",
+    "es": "Debate de radio. Una ciudad usó un modelo informático para decidir qué calles recibirían árboles. Una vecina, un analista y una concejala discrepan. Anota el mejor argumento de cada uno."
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why did the council start using a model?",
+     "options": [
+      "To make the distribution fairer",
+      "To plant trees more quickly",
+      "To save money on experts"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Before, the loudest streets got the trees.",
+      "es": "Antes los recibían las calles que más gritaban."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What caused the mistake about Mrs Oduya's street?",
+     "options": [
+      "A care home registered elsewhere",
+      "A preference for young residents",
+      "A survey that nobody answered"
+     ],
+     "answer": 0,
+     "quote": [
+      "That's right, and it was my mistake. The care home's registered at the owner's address, in another town. So in our data those people didn't exist."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does \"my neighbours can't sit under a rule\" mean?",
+     "options": [
+      "A correct method is no comfort if the result is wrong.",
+      "Her neighbours don't respect the council's rules.",
+      "The rules are too difficult to understand."
+     ],
+     "answer": 0,
+     "quote": [
+      "The data failed. The rule was fine.",
+      "With respect, my neighbours can't sit under a rule."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What is the councillor's main defence of the system?",
+     "options": [
+      "Its mistakes can be seen and corrected.",
+      "It never makes mistakes with good data.",
+      "It is cheaper than asking residents."
+     ],
+     "answer": 0,
+     "quote": [
+      "No. And I'd rather have a mistake we can see than a decision nobody can explain. We've corrected it. Your street's now third."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "gap",
+     "prompt": "The hotter the street, the ___ the score. (high)",
+     "accept": [
+      "higher"
+     ],
+     "explanation": {
+      "en": "The + comparative, the + comparative.",
+      "es": "The + comparativo, the + comparativo."
+     }
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "Because before that, trees went to whoever shouted loudest.",
+     "accept": [
+      "Because before that, trees went to whoever shouted loudest."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "Whose fault is a teenager?",
+   "text": "Ask people to describe adolescence, and most will use words that they wouldn't use about anybody else in public: lazy, moody, selfish. It is one of the last groups about whom it's still polite to be rude.\n\nIn the last few decades research has offered a kinder, though not a simpler, picture. The brain goes on changing well beyond childhood. In adolescence, the sleep clock tends to shift later, so a fifteen-year-old who can't get up at six may be neither lazy nor rude. The opinion of friends matters enormously, and in some experiments teenagers took more risks when they knew that their friends were watching, while adults didn't change much.\n\nIt is tempting to jump from here to policy, and people do. Should schools start later? Some that have tried report better attendance, though bus timetables and working parents make it less simple than it sounds. Should a sixteen-year-old be judged like an adult? Here the science can inform the decision but can't take it. A brain scan can't tell you what a particular person was thinking on a particular night, and averages about thousands of people are a poor guide to one of them.\n\nThere's also a danger in the kinder picture. \"It's his brain\" can become a new way of not listening. I tried it on my own daughter, aged fourteen, after an argument about a party. I explained, rather well, I thought, that her frontal lobes weren't finished. She looked at me for a moment. \"And are yours?\" she asked.\n\nShe went to the party. She was back at eleven, as agreed. I'd fallen asleep on the sofa at ten.",
+   "glossary": {
+    "lazy": "perezoso",
+    "moody": "malhumorado",
+    "selfish": "egoísta",
+    "judge": "juzgar",
+    "brain scan": "escáner cerebral",
+    "attendance": "asistencia"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What does the first paragraph criticise?",
+     "options": [
+      "The way society talks about teenagers",
+      "The behaviour of most teenagers",
+      "The words that teenagers use in public"
+     ],
+     "answer": 0,
+     "quote": [
+      "Ask people to describe adolescence, and most will use words that they wouldn't use about anybody else in public: lazy, moody, selfish. It is one of the last groups about whom it's still polite to be rude."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "According to the text, why may a teenager find it hard to get up early?",
+     "options": [
+      "The body's clock shifts later.",
+      "Parents don't teach good habits.",
+      "School work is far too boring."
+     ],
+     "answer": 0,
+     "quote": [
+      "In the last few decades research has offered a kinder, though not a simpler, picture. The brain goes on changing well beyond childhood. In adolescence, the sleep clock tends to shift later, so a fifteen-year-old who can't get up at six may be neither lazy nor rude. The opinion of friends matters enormously, and in some experiments teenagers took more risks when they knew that their friends were watching, while adults didn't change much."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What role does the writer give science in legal decisions?",
+     "options": [
+      "It can help, but it can't decide alone.",
+      "It should replace the opinion of judges.",
+      "It has nothing useful to say."
+     ],
+     "answer": 0,
+     "quote": [
+      "It is tempting to jump from here to policy, and people do. Should schools start later? Some that have tried report better attendance, though bus timetables and working parents make it less simple than it sounds. Should a sixteen-year-old be judged like an adult? Here the science can inform the decision but can't take it. A brain scan can't tell you what a particular person was thinking on a particular night, and averages about thousands of people are a poor guide to one of them."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What is the \"danger in the kinder picture\"?",
+     "options": [
+      "Using biology as an excuse not to listen",
+      "Allowing teenagers to go to parties",
+      "Spending too much on brain scans"
+     ],
+     "answer": 0,
+     "quote": [
+      "There's also a danger in the kinder picture. \"It's his brain\" can become a new way of not listening. I tried it on my own daughter, aged fourteen, after an argument about a party. I explained, rather well, I thought, that her frontal lobes weren't finished. She looked at me for a moment. \"And are yours?\" she asked."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "What does the ending suggest about the writer?",
+     "options": [
+      "The daughter was more reliable.",
+      "The daughter had broken her word.",
+      "The parent had been right all along."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She kept the agreement; the parent fell asleep.",
+      "es": "Ella cumplió; quien cuenta se durmió."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "interaction",
+   "title": "The sceptical neighbour",
+   "dialogue": "d-w19-the-sceptical-neighbour",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "A balanced report",
+   "prompt": "Write 170–210 words on one question from this week: Should schools start later? Should a model decide where trees go? Should marks disappear? Present the problem, the evidence with its limits, the strongest argument against your position and a realistic recommendation.",
+   "promptEs": "Escribe 170–210 palabras sobre una pregunta de la semana: ¿Deben empezar más tarde los colegios? ¿Debe decidir un modelo dónde van los árboles? ¿Deben desaparecer las notas? Presenta el problema, los datos con sus límites, el mejor argumento contrario y una recomendación realista.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 155,
+     "label": {
+      "en": "At least 155 words",
+      "es": "Al menos 155 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 225,
+     "label": {
+      "en": "No more than 225 words",
+      "es": "No más de 225 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(suggests?|associated with|linked to|tend to|tends to|may|seems? to)\\b"
+     ],
+     "label": {
+      "en": "Careful claims",
+      "es": "Afirmaciones prudentes"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(whereas|although|however|nevertheless|while|despite)\\b"
+     ],
+     "label": {
+      "en": "Contrast",
+      "es": "Contraste"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(lead to|leads to|led to|result in|results in|due to|as a result|consequently|therefore)\\b"
+     ],
+     "label": {
+      "en": "Cause and effect",
+      "es": "Causa y efecto"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(should|recommend|would be|could be)\\b"
+     ],
+     "label": {
+      "en": "A recommendation",
+      "es": "Una recomendación"
+     }
+    },
+    {
+     "id": "k7",
+     "type": "excludes",
+     "patterns": [
+      "\\b(proves|proven|everybody knows|obviously)\\b"
+     ],
+     "label": {
+      "en": "No exaggerated certainty",
+      "es": "Sin certeza exagerada"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The opposite argument is presented at its strongest.",
+      "es": "El argumento contrario aparece en su mejor versión."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My recommendation follows from the evidence.",
+      "es": "Mi recomendación se deduce de los datos."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Should our council use a computer model to decide where trees are planted? For years they were given to the streets that complained most, and as a result the greenest areas became greener.\n\nThe new method scores each street according to heat, age of residents and existing trees. In its first year, two thirds of the trees went to areas that had never received any. This suggests that the rule is fairer than the old custom. However, the data contained serious gaps: a care home with fifty-two residents was missing, and it was found only because a neighbour rang a radio programme.\n\nThe strongest argument against the model is that people can't question a number as easily as a person. A resident who is told \"your score is low\" may simply go home. While this is a real danger, returning to private telephone calls would hide the mistakes rather than remove them.\n\nThe council should therefore keep the model under two conditions. The score of every street should be published in plain language, and residents should have a month to correct the data before anything is planted. A list that anybody can check is slower than an expert. It is also much harder to forget somebody."
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "The complex topic, simply",
+   "repeat": [
+    {
+     "text": "The evidence suggests it, but it doesn't prove it.",
+     "es": "Los datos lo sugieren, pero no lo demuestran."
+    },
+    {
+     "text": "The strongest argument against my view is this.",
+     "es": "El argumento más fuerte contra mi postura es este."
+    },
+    {
+     "text": "So, where's the lawn?",
+     "es": "Entonces, ¿dónde está el césped?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Give a talk of two to three minutes on a complex question in science, technology, education, society or the environment. Explain why it matters, present evidence with limits, give the best argument against you, look for the biggest cause and finish with a recommendation. Then answer the questions without notes.",
+    "promptEs": "Da una charla de dos o tres minutos sobre una pregunta compleja de ciencia, tecnología, educación, sociedad o medio ambiente. Explica por qué importa, presenta datos con límites, da el mejor argumento en contra, busca la causa mayor y termina con una recomendación. Luego responde sin notas.",
+    "seconds": [
+     130,
+     190
+    ],
+    "think": "Explain the whole topic in your head in two sentences, as if to a ten-year-old.",
+    "prepare": [
+     "why it matters",
+     "evidence + limits",
+     "best argument against",
+     "the lawn",
+     "recommendation"
+    ],
+    "model": "Should patients see every result of their medical tests at once, on their phone, before a doctor has read them? In my hospital they have done since last year, and I'd like to tell you why I've changed my mind twice. At first I was against it. I imagined somebody alone on a bus, reading a word like \"lesion\". And it happened. A man rang us from a car park, crying, over something completely harmless. So that's the best argument against it, and I'm not going to make it smaller. Then we looked at some numbers. Our own, only one hospital, so please be careful with them. Before, roughly one abnormal result in fifty was never discussed with the patient. It got lost, between holidays and folders. Now patients ring us. The more they see, the less we forget. So what's the lawn here? I don't think it's the phone. It's the week of silence after the phone. A result without a voice leads to fear, whether it's on paper or on a screen. My recommendation is simple, though it isn't cheap: show everything at once, as long as every worrying result has a name and a number next to it, and somebody answers within a day. The man in the car park told me something I haven't forgotten. \"I didn't mind knowing,\" he said. \"I minded knowing on my own.\"",
+    "followUps": [
+     "Your own data come from one place. Why should we believe them?",
+     "What would make you change your mind a third time?",
+     "Who pays for the person who answers the phone?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I presented the opposite view at its strongest.",
+      "es": "Presenté la postura contraria en su mejor versión."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I marked the limits of my evidence.",
+      "es": "Señalé los límites de mis datos."
+     }
+    },
+    {
+     "id": "c3",
+     "label": {
+      "en": "I answered at least two questions without notes.",
+      "es": "Respondí al menos a dos preguntas sin notas."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,473 @@
+{
+ "id": "w15-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Hedging and softening",
+ "level": "B2",
+ "week": 15,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can hedge and soften so that I sound careful, not weak.",
+   "es": "Puedo matizar y suavizar para sonar prudente, no débil."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w15-tend-to",
+  "w15-arguably",
+  "w15-somewhat",
+  "w15-roughly",
+  "w15-generalise",
+  "w15-blunt",
+  "w15-tactful"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "One hedge shows care; three hedges in a sentence hide your opinion. \"It might perhaps possibly be…\" helps nobody.",
+  "es": "Un matiz muestra cuidado; tres en una frase esconden tu opinión. «It might perhaps possibly be…» no ayuda a nadie."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "The art of \"it seems\"",
+   "items": [
+    "w15-tend-to",
+    "w15-arguably",
+    "w15-somewhat",
+    "w15-roughly",
+    "w15-generalise",
+    "w15-blunt",
+    "w15-tactful"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Everybody in cities is rude.\" The best correction:",
+     "options": [
+      "Some city people can seem rude.",
+      "City people are arguably always rude.",
+      "Roughly everybody in cities is rude."
+     ],
+     "answer": 0,
+     "vocab": "w15-tend-to"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I don't have the exact number, but ___ two thirds of them agreed.",
+     "accept": [
+      "roughly",
+      "about",
+      "around",
+      "approximately"
+     ],
+     "vocab": "w15-roughly"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Your report is bad.\" This comment is…",
+     "options": [
+      "blunt",
+      "tactful",
+      "somewhat"
+     ],
+     "answer": 0,
+     "vocab": "w15-blunt"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "\"It's ___ the most influential paper in the field, though some would choose another.\"",
+     "options": [
+      "arguably",
+      "roughly",
+      "bluntly"
+     ],
+     "answer": 0,
+     "vocab": "w15-arguably"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "You can't ___ from three interviews.",
+     "accept": [
+      "generalise",
+      "generalize"
+     ],
+     "vocab": "w15-generalise"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "Two reviews of the same report",
+   "text": "Review 1. The introduction is too long. The authors don't know the recent literature. The sample is ridiculous: 23 people, all from the same office. The conclusion that \"remote workers are happier\" is wrong. The graph on page 6 is impossible to read. This should not be published.\n\nReview 2. This is a timely question, and the interviews on pages 8 to 11 are arguably the strongest part of the report. I do have some concerns about how far the findings can be generalised, since all 23 participants seem to come from the same office. It might be safer to say that these workers reported feeling happier, rather than that remote workers are happier. The introduction could perhaps be shortened, and a few recent studies appear to have been overlooked; I list three below. Figure 2 was somewhat difficult to read in black and white. With these changes, I believe the report would make a useful contribution.",
+   "glossary": {
+    "findings": "hallazgos",
+    "literature": "bibliografía",
+    "timely": "oportuno",
+    "overlook": "pasar por alto"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What do the two reviewers disagree about?",
+     "options": [
+      "Whether it can be published",
+      "The size of the sample",
+      "The length of the introduction"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Both see the same problems; only the second thinks changes are enough.",
+      "es": "Los dos ven los mismos problemas; solo el segundo cree que bastan los cambios."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What does Review 2 suggest about the conclusion?",
+     "options": [
+      "It should claim less.",
+      "It should be removed.",
+      "It should be longer."
+     ],
+     "answer": 0,
+     "quote": [
+      "Review 2. This is a timely question, and the interviews on pages 8 to 11 are arguably the strongest part of the report. I do have some concerns about how far the findings can be generalised, since all 23 participants seem to come from the same office. It might be safer to say that these workers reported feeling happier, rather than that remote workers are happier. The introduction could perhaps be shortened, and a few recent studies appear to have been overlooked; I list three below. Figure 2 was somewhat difficult to read in black and white. With these changes, I believe the report would make a useful contribution."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "Which phrase in Review 2 corresponds to \"The authors don't know the recent literature\"?",
+     "options": [
+      "a few recent studies appear to have been overlooked",
+      "the interviews are arguably the strongest part",
+      "figure 2 was somewhat difficult to read"
+     ],
+     "answer": 0,
+     "quote": [
+      "Review 2. This is a timely question, and the interviews on pages 8 to 11 are arguably the strongest part of the report. I do have some concerns about how far the findings can be generalised, since all 23 participants seem to come from the same office. It might be safer to say that these workers reported feeling happier, rather than that remote workers are happier. The introduction could perhaps be shortened, and a few recent studies appear to have been overlooked; I list three below. Figure 2 was somewhat difficult to read in black and white. With these changes, I believe the report would make a useful contribution."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "As the author, why is Review 2 more useful to you?",
+     "options": [
+      "It says how to improve.",
+      "It hides the problems.",
+      "It is much shorter."
+     ],
+     "answer": 0,
+     "quote": [
+      "Review 2. This is a timely question, and the interviews on pages 8 to 11 are arguably the strongest part of the report. I do have some concerns about how far the findings can be generalised, since all 23 participants seem to come from the same office. It might be safer to say that these workers reported feeling happier, rather than that remote workers are happier. The introduction could perhaps be shortened, and a few recent studies appear to have been overlooked; I list three below. Figure 2 was somewhat difficult to read in black and white. With these changes, I believe the report would make a useful contribution."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "\"The introduction could perhaps be shortened\" means…",
+     "options": [
+      "it is too long.",
+      "it is nearly perfect.",
+      "it is missing."
+     ],
+     "answer": 0,
+     "quote": [
+      "Review 2. This is a timely question, and the interviews on pages 8 to 11 are arguably the strongest part of the report. I do have some concerns about how far the findings can be generalised, since all 23 participants seem to come from the same office. It might be safer to say that these workers reported feeling happier, rather than that remote workers are happier. The introduction could perhaps be shortened, and a few recent studies appear to have been overlooked; I list three below. Figure 2 was somewhat difficult to read in black and white. With these changes, I believe the report would make a useful contribution."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Tools for hedging",
+   "explanation": {
+    "en": "Soften a claim in four ways. Verbs: seem, appear, tend to, suggest. Modals: may, might, could. Adverbs: perhaps, somewhat, relatively, arguably. Distance: it could be argued that…, I was wondering if… The past also adds distance in requests: I wanted to ask you something. Choose one or two in a sentence, never all.",
+    "es": "Suaviza una afirmación de cuatro maneras. Verbos: seem, appear, tend to, suggest. Modales: may, might, could. Adverbios: perhaps, somewhat, relatively, arguably. Distancia: it could be argued that…, I was wondering if… El pasado también da distancia en las peticiones: I wanted to ask you something. Elige uno o dos por frase, nunca todos."
+   },
+   "table": {
+    "head": [
+     "Blunt",
+     "Careful"
+    ],
+    "rows": [
+     [
+      "This proves it.",
+      "This suggests that it may be true."
+     ],
+     [
+      "You're wrong.",
+      "I'm not sure that's quite right."
+     ],
+     [
+      "The text is confusing.",
+      "The text could be a little clearer."
+     ],
+     [
+      "Men drive faster.",
+      "Men tend to drive faster, according to this study."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "It could be argued that the law came too late.",
+     "es": "Se podría sostener que la ley llegó demasiado tarde."
+    },
+    {
+     "en": "She seems to have forgotten our meeting.",
+     "es": "Parece que se ha olvidado de nuestra reunión."
+    }
+   ],
+   "watchOut": {
+    "en": "Don't hedge facts: \"Water may boil at 100 °C at sea level\" sounds strange. And not \"it seems me\", but \"it seems to me\".",
+    "es": "No matices los hechos: «Water may boil at 100 °C at sea level» suena raro. Y no «it seems me», sino «it seems to me»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "You read one small study. The best sentence for your essay:",
+     "options": [
+      "The results suggest that naps may help memory.",
+      "The results prove that naps help memory.",
+      "The results might perhaps possibly suggest something."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "One careful verb and one modal are enough.",
+      "es": "Basta un verbo prudente y un modal."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "He ___ to have misunderstood the question. (seem)",
+     "accept": [
+      "seems",
+      "appears"
+     ],
+     "explanation": {
+      "en": "seem to have + past participle, for a past event.",
+      "es": "seem to have + participio, para un hecho pasado."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "It ___ be argued that phones have improved photography.",
+     "accept": [
+      "could",
+      "can",
+      "might",
+      "may"
+     ],
+     "explanation": {
+      "en": "It could be argued that… presents an idea without owning it.",
+      "es": "It could be argued that… presenta una idea sin hacerla propia."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Make it tactful: \"Your slides are boring.\"",
+     "options": [
+      "Your slides could use a few more images.",
+      "Your slides are definitely rather boring.",
+      "Your slides tend to be the worst of all."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A suggestion for improvement is more useful than a label.",
+      "es": "Una sugerencia de mejora es más útil que una etiqueta."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "It",
+      "seems",
+      "to",
+      "me",
+      "that",
+      "we",
+      "need",
+      "more",
+      "time."
+     ],
+     "accept": [
+      "It seems to me that we need more time."
+     ],
+     "explanation": {
+      "en": "It seems to me, with to.",
+      "es": "It seems to me, con to."
+     }
+    },
+    {
+     "id": "g6",
+     "type": "mcq",
+     "prompt": "In which situation should you NOT hedge?",
+     "options": [
+      "The building is on fire.",
+      "You review a colleague's draft.",
+      "You describe a survey of thirty people."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "In danger, be blunt: \"Get out now!\"",
+      "es": "En peligro, sé directo: «Get out now!»."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Honest and kind",
+   "repeat": [
+    {
+     "text": "I'm not sure that's quite right.",
+     "es": "No estoy seguro de que eso sea del todo correcto."
+    },
+    {
+     "text": "It might be worth checking the numbers again.",
+     "es": "Quizá valga la pena revisar los números."
+    },
+    {
+     "text": "Arguably, the second part is stronger than the first.",
+     "es": "Se podría decir que la segunda parte es mejor que la primera."
+    }
+   ],
+   "challenge": {
+    "prompt": "A colleague asks for your opinion of a presentation. In fact it was too long, one number was wrong, and the ending was excellent. Give honest feedback that the person can use. Then say it again in fifteen seconds, bluntly, and compare the two.",
+    "promptEs": "Un colega te pide tu opinión sobre una presentación. En realidad fue demasiado larga, un dato era incorrecto y el final fue excelente. Da una opinión sincera que le sirva. Luego dilo otra vez en quince segundos, sin suavizar, y compara las dos versiones.",
+    "seconds": [
+     70,
+     110
+    ],
+    "think": "Remember useful criticism you once received. What words made you want to improve?",
+    "prepare": [
+     "a real strength",
+     "the wrong number",
+     "the length",
+     "one concrete suggestion"
+    ],
+    "model": "Thanks for asking. First of all, the ending was excellent. I could feel people leaning forward when you told the story about the first patient. I did have a small doubt about slide seven. I think it said forty per cent, but the report seems to say fourteen, so it might be worth checking before Thursday. And if I'm honest, the middle felt somewhat long. You could perhaps cut the two slides about methods and keep them for questions. That way you'd reach that ending while everyone is still fresh. — And now the blunt version: great ending, wrong number on slide seven, too long. It's faster, and it's true, but I'm not sure I'd want to hear it five minutes after speaking.",
+    "followUps": [
+     "A friend has written a poem. It isn't good. What do you say?",
+     "When is it kinder to be blunt?",
+     "Soften this: \"You never listen.\""
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The person would know exactly what to change.",
+      "es": "La persona sabría exactamente qué cambiar."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used one or two hedges per idea, not more.",
+      "es": "Usé uno o dos matices por idea, no más."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"La gente suele llegar tarde.\" People ___ to arrive late.",
+     "accept": [
+      "tend"
+     ],
+     "vocab": "w15-tend-to"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Me parece que…\" It seems ___ me that…",
+     "accept": [
+      "to"
+     ],
+     "explanation": {
+      "en": "It seems to me (to + person).",
+      "es": "It seems to me (to + persona)."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Se podría argumentar que…\" It could be ___ that…",
+     "accept": [
+      "argued"
+     ],
+     "vocab": "w15-arguably"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "The opposite of tactful:",
+     "options": [
+      "blunt",
+      "rough",
+      "general"
+     ],
+     "answer": 0,
+     "vocab": "w15-tactful"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "The results are somewhat surprising.",
+     "accept": [
+      "The results are somewhat surprising."
+     ],
+     "vocab": "w15-somewhat"
+    }
+   ]
+  }
+ ]
+}

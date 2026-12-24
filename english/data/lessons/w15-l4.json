@@ -1,0 +1,612 @@
+{
+ "id": "w15-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Organising ideas",
+ "level": "B2",
+ "week": 15,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can organise ideas so that a listener or reader always knows where I am going.",
+   "es": "Puedo organizar las ideas para que quien escucha o lee siempre sepa adónde voy."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w15-to-begin-with",
+  "w15-when-it-comes-to",
+  "w15-furthermore",
+  "w15-in-contrast",
+  "w15-boil-down-to",
+  "w15-overall",
+  "w15-outline"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Signposts are for the other person, not for you. Three good signals in two minutes are enough.",
+  "es": "Las señales son para la otra persona, no para ti. Tres buenas señales en dos minutos bastan."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Signposts",
+   "items": [
+    "w15-to-begin-with",
+    "w15-when-it-comes-to",
+    "w15-furthermore",
+    "w15-in-contrast",
+    "w15-boil-down-to",
+    "w15-overall",
+    "w15-outline"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "In a relaxed talk with friends, which one sounds too formal?",
+     "options": [
+      "Furthermore",
+      "Also",
+      "What's more"
+     ],
+     "answer": 0,
+     "vocab": "w15-furthermore"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "When it ___ to money, my parents are very careful.",
+     "accept": [
+      "comes"
+     ],
+     "vocab": "w15-when-it-comes-to"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"The city is loud and crowded. ___, the village is silent.\"",
+     "options": [
+      "In contrast",
+      "Overall",
+      "To begin with"
+     ],
+     "answer": 0,
+     "vocab": "w15-in-contrast"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "\"There are many arguments, but it all ___ one question: who pays?\"",
+     "options": [
+      "boils down to",
+      "comes to begin with",
+      "outlines"
+     ],
+     "answer": 0,
+     "vocab": "w15-boil-down-to"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "___, despite some small problems, the event was a success.",
+     "accept": [
+      "Overall",
+      "On the whole"
+     ],
+     "vocab": "w15-overall"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "A two-minute talk with a map",
+   "lines": [
+    {
+     "speaker": "Ravi",
+     "text": "Good morning. I'd like to look at one question: does working from home make teams weaker?",
+     "es": "Buenos días. Quiero examinar una pregunta: ¿el teletrabajo debilita a los equipos?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ravi",
+     "text": "I'll cover three things: trust, new people, and the famous coffee machine.",
+     "es": "Trataré tres cosas: la confianza, los nuevos y la famosa máquina de café.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ravi",
+     "text": "Let's start with trust. Teams that already know each other seem to cope well. They don't need to see each other to work together.",
+     "es": "Empecemos por la confianza. Los equipos que ya se conocen parecen arreglárselas bien. No necesitan verse para trabajar juntos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ravi",
+     "text": "That brings me to my second point, new people. Here the picture is quite different. If you've never met your colleagues, asking a silly question on a screen feels expensive.",
+     "es": "Esto me lleva al segundo punto, los nuevos. Aquí el panorama es muy distinto. Si nunca has visto a tus colegas, hacer una pregunta tonta por pantalla cuesta caro.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ravi",
+     "text": "And finally, the coffee machine. Everyone says that great ideas are born there. Perhaps. But I've been at our coffee machine for six years, and what I've mostly heard is complaints about the coffee.",
+     "es": "Y por último, la máquina de café. Todos dicen que ahí nacen las grandes ideas. Quizá. Pero llevo seis años en la nuestra y lo que más he oído son quejas del café.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Ravi",
+     "text": "So, to sum up: it isn't home or office. It boils down to who is new, and who is looking after them. Thank you.",
+     "es": "En resumen: no es casa u oficina. Se reduce a quién es nuevo y quién se ocupa de él. Gracias.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Ravi gives a short talk about working from home. Write down only the signposts, not the ideas.",
+    "es": "Ravi da una charla corta sobre el teletrabajo. Anota solo las señales, no las ideas."
+   },
+   "shadow": [
+    1,
+    3,
+    5
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "How does Ravi help the audience at the beginning?",
+     "options": [
+      "He announces three points.",
+      "He tells a personal story.",
+      "He gives his conclusion first."
+     ],
+     "answer": 0,
+     "quote": [
+      "Good morning. I'd like to look at one question: does working from home make teams weaker?",
+      "I'll cover three things: trust, new people, and the famous coffee machine."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What is his real concern?",
+     "options": [
+      "New employees who don't know anyone",
+      "The quality of office coffee",
+      "Teams that have worked together for years"
+     ],
+     "answer": 0,
+     "quote": [
+      "That brings me to my second point, new people. Here the picture is quite different. If you've never met your colleagues, asking a silly question on a screen feels expensive.",
+      "So, to sum up: it isn't home or office. It boils down to who is new, and who is looking after them. Thank you."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does the coffee machine story suggest?",
+     "options": [
+      "He doubts a popular belief.",
+      "He proves that offices are useless.",
+      "He thinks coffee improves ideas."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "He uses humour to question the idea that great ideas are born there.",
+      "es": "Usa el humor para cuestionar que ahí nazcan las grandes ideas."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "Which phrase moves the talk to a new section?",
+     "options": [
+      "That brings me to my second point",
+      "I'd like to look at one question",
+      "It isn't home or office"
+     ],
+     "answer": 0,
+     "quote": [
+      "That brings me to my second point, new people. Here the picture is quite different. If you've never met your colleagues, asking a silly question on a screen feels expensive."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "It boils down to who is new.",
+     "accept": [
+      "It boils down to who is new."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Building a paragraph",
+   "explanation": {
+    "en": "A clear paragraph has a topic sentence, support, an example and a link. Use this, these or such + noun to connect sentences without repeating: Prices rose by 9%. This increase affected families most. Such changes are never neutral. Avoid starting every sentence with a connector; often a good noun does the work.",
+    "es": "Un párrafo claro tiene una frase temática, apoyo, un ejemplo y un enlace. Usa this, these o such + sustantivo para conectar frases sin repetir: Prices rose by 9%. This increase affected families most. Such changes are never neutral. No empieces cada frase con un conector; a menudo basta un buen sustantivo."
+   },
+   "table": {
+    "head": [
+     "Part",
+     "Example"
+    ],
+    "rows": [
+     [
+      "topic sentence",
+      "Night buses make cities fairer."
+     ],
+     [
+      "support",
+      "People with late shifts are often the lowest paid."
+     ],
+     [
+      "example",
+      "In my city, a cleaner may pay two hours' wages for a taxi."
+     ],
+     [
+      "link",
+      "This cost disappears when a bus runs all night."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The shop closed in May. This decision surprised everyone.",
+     "es": "La tienda cerró en mayo. Esta decisión sorprendió a todos."
+    },
+    {
+     "en": "Such problems are common in small teams.",
+     "es": "Problemas así son comunes en equipos pequeños."
+    }
+   ],
+   "watchOut": {
+    "en": "\"This\" alone can be unclear. \"This is a problem\": what is? Add a noun: \"This delay is a problem.\"",
+    "es": "«This» solo puede ser ambiguo. «This is a problem»: ¿qué lo es? Añade un sustantivo: «This delay is a problem»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "\"The museum cut its opening hours. ___ has hurt local cafés.\"",
+     "options": [
+      "This decision",
+      "This",
+      "These decision"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "This + noun tells the reader exactly what you mean.",
+      "es": "This + sustantivo dice exactamente a qué te refieres."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Which is the best topic sentence for a paragraph about noise and sleep?",
+     "options": [
+      "Traffic noise seriously damages sleep.",
+      "Many people live near busy roads.",
+      "In this paragraph I will talk about noise."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It makes a claim that the paragraph can support.",
+      "es": "Hace una afirmación que el párrafo puede sostener."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "Some firms read private messages. ___ practices undermine trust.",
+     "accept": [
+      "Such",
+      "These"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "This"
+       ],
+       "feedback": {
+        "en": "Practices is plural: such or these.",
+        "es": "Practices es plural: such o these."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "such / these + plural noun.",
+      "es": "such / these + sustantivo plural."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Put the sentences in order: 1 This delay cost the team two weeks. 2 Small errors can be expensive. 3 Last year, one wrong date in a file stopped a project.",
+     "options": [
+      "2, 3, 1",
+      "1, 2, 3",
+      "3, 2, 1"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Claim, example, then \"this delay\" refers back to the example.",
+      "es": "Afirmación, ejemplo y «this delay» remite al ejemplo."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "gap",
+     "prompt": "Rents have doubled in ten years. This ___ has pushed students out of the centre.",
+     "accept": [
+      "rise",
+      "increase",
+      "trend",
+      "change"
+     ],
+     "explanation": {
+      "en": "A summary noun connects the two sentences.",
+      "es": "Un sustantivo resumen conecta las dos frases."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "One strong paragraph",
+   "prompt": "Write one paragraph (100–140 words) that answers: \"Should public libraries stay open late?\" Follow the order topic sentence, support, example, counterpoint, link or conclusion.",
+   "promptEs": "Escribe un párrafo (100–140 palabras) que responda: «Should public libraries stay open late?». Sigue el orden: frase temática, apoyo, ejemplo, contrapunto y enlace o conclusión.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 100,
+     "label": {
+      "en": "At least 100 words",
+      "es": "Al menos 100 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 155,
+     "label": {
+      "en": "No more than 155 words",
+      "es": "No más de 155 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(this|these|such)\\s+[a-z]{4,}"
+     ],
+     "label": {
+      "en": "Connects with this / these / such + noun",
+      "es": "Enlaza con this / these / such + sustantivo"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(although|however|despite|even though|in spite of|admittedly)\\b"
+     ],
+     "label": {
+      "en": "Includes a concession",
+      "es": "Incluye una concesión"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(for example|for instance|such as|in my)\\b"
+     ],
+     "label": {
+      "en": "Gives an example",
+      "es": "Da un ejemplo"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "excludes",
+     "patterns": [
+      "(^|\\W)(despite of|evidences|informations)\\b"
+     ],
+     "label": {
+      "en": "Avoids three common errors",
+      "es": "Evita tres errores frecuentes"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "Every sentence supports the first one.",
+      "es": "Todas las frases apoyan la primera."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "A reader could repeat my main idea in ten words.",
+      "es": "Un lector podría repetir mi idea principal en diez palabras."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Public libraries should stay open late, at least twice a week, because they are among the few warm places where nobody has to buy anything. Students who share small flats need somewhere quiet to work, and most of them are free only in the evening. In my town, for instance, the library shuts at six, exactly when secondary pupils and shift workers could finally use it. Admittedly, longer hours cost money, and some buildings would be almost empty in winter. However, this objection assumes that the only measure of success is the number of visitors. If ten teenagers a night have a safe place to study, that may be worth more than a hundred quick visits at noon. Late opening is not a luxury; it is a question of who the library is for."
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Your talk, with a map",
+   "repeat": [
+    {
+     "text": "I'll cover three things: cost, time and health.",
+     "es": "Trataré tres cosas: el costo, el tiempo y la salud."
+    },
+    {
+     "text": "That brings me to my second point.",
+     "es": "Esto me lleva al segundo punto."
+    },
+    {
+     "text": "So, to sum up, it all boils down to trust.",
+     "es": "En resumen, todo se reduce a la confianza."
+    }
+   ],
+   "challenge": {
+    "prompt": "Give a two-minute talk on a topic you know well (your work, a hobby or your city). Open with a question, announce three points, mark each change of section and close with one sentence that people will remember.",
+    "promptEs": "Da una charla de dos minutos sobre un tema que conoces bien (tu trabajo, una afición o tu ciudad). Abre con una pregunta, anuncia tres puntos, marca cada cambio de sección y cierra con una frase que se recuerde.",
+    "seconds": [
+     100,
+     140
+    ],
+    "think": "Draw your talk as a road with three stops. Say only the name of each stop in English.",
+    "prepare": [
+     "opening question",
+     "three points",
+     "transitions",
+     "last sentence"
+    ],
+    "model": "Why do people who hate running keep running? I'd like to suggest three reasons: the body, the head and the neighbours. Let's start with the body. After about three weeks, something changes. The same hill feels shorter, and you begin to trust your legs. That brings me to the head. When I run, nobody can send me an email. Those forty minutes are the only part of my day with one single task. And finally, the neighbours. I've lived in my street for ten years, but I learned people's names only when I started running past them every morning. So, to sum up: people think running is about speed. For me it boils down to something else. It's about being, for forty minutes, exactly where you are.",
+    "followUps": [
+     "Which of your three points is the weakest? Improve it now.",
+     "Say your whole talk again in twenty seconds.",
+     "Someone arrives late. Tell them where you are in the talk."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "A listener could name my three points.",
+      "es": "Un oyente podría nombrar mis tres puntos."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I marked the change from one section to the next.",
+      "es": "Marqué el paso de una sección a otra."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"En lo que se refiere al dinero\": when it comes ___ money",
+     "accept": [
+      "to"
+     ],
+     "vocab": "w15-when-it-comes-to"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Todo se reduce a esto.\" It all boils ___ to this.",
+     "accept": [
+      "down"
+     ],
+     "vocab": "w15-boil-down-to"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "Informal, spoken version of \"furthermore\":",
+     "options": [
+      "what's more",
+      "in contrast",
+      "overall"
+     ],
+     "answer": 0,
+     "vocab": "w15-furthermore"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "To",
+      "begin",
+      "with,",
+      "we",
+      "need",
+      "a",
+      "clear",
+      "plan."
+     ],
+     "accept": [
+      "To begin with, we need a clear plan."
+     ],
+     "vocab": "w15-to-begin-with"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "Overall, the talk was a success.",
+     "accept": [
+      "Overall, the talk was a success."
+     ],
+     "vocab": "w15-overall"
+    }
+   ]
+  }
+ ]
+}

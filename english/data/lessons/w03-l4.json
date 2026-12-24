@@ -1,0 +1,482 @@
+{
+ "id": "w03-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "There is / there are in my city",
+ "level": "A1",
+ "week": 3,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can say what there is in my city and what there isn't.",
+   "es": "Puedo decir qué hay en mi ciudad y qué no hay."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w03-street",
+  "w03-park",
+  "w03-bank",
+  "w03-library",
+  "w03-museum",
+  "w03-bridge",
+  "w03-quiet",
+  "w03-noisy"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Spanish has one word, \"hay\". English has two: there is (one) and there are (two or more).",
+  "es": "El español tiene una palabra, «hay». El inglés, dos: there is (uno) y there are (dos o más)."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "In the city",
+   "items": [
+    "w03-street",
+    "w03-park",
+    "w03-bank",
+    "w03-library",
+    "w03-museum",
+    "w03-bridge",
+    "w03-quiet",
+    "w03-noisy"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "You need a book, but you have no money. Go to the…",
+     "options": [
+      "library",
+      "bookstore",
+      "bank"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A library lends books for free. A bookstore sells them.",
+      "es": "Una library presta libros gratis. Una bookstore los vende."
+     },
+     "vocab": "w03-library"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "We cross the river on the old ___.",
+     "accept": [
+      "bridge"
+     ],
+     "vocab": "w03-bridge"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "Cars, music, people shouting. The street is…",
+     "options": [
+      "noisy",
+      "quiet",
+      "friendly"
+     ],
+     "answer": 0,
+     "vocab": "w03-noisy"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "A place with old and interesting things from history:",
+     "options": [
+      "a museum",
+      "a bank",
+      "a bridge"
+     ],
+     "answer": 0,
+     "vocab": "w03-museum"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "I can sleep well because my street is very ___.",
+     "accept": [
+      "quiet"
+     ],
+     "vocab": "w03-quiet"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "There is, there are",
+   "explanation": {
+    "en": "Use there is ('s) + one thing: There's a bank. Use there are + two or more: There are three banks. For no, say there isn't a… and there aren't any… For questions, change the order: Is there a park? Are there any museums?",
+    "es": "Usa there is ('s) + una cosa: There's a bank. Usa there are + dos o más: There are three banks. Para negar: there isn't a… y there aren't any… Para preguntar, cambia el orden: Is there a park? Are there any museums?"
+   },
+   "table": {
+    "head": [
+     "One",
+     "Two or more"
+    ],
+    "rows": [
+     [
+      "There's a park.",
+      "There are some parks."
+     ],
+     [
+      "There isn't a park.",
+      "There aren't any parks."
+     ],
+     [
+      "Is there a park?",
+      "Are there any parks?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Is there a pharmacy near here? — Yes, there is.",
+     "es": "¿Hay una farmacia cerca? — Sí."
+    },
+    {
+     "en": "There aren't any trees on my street.",
+     "es": "No hay árboles en mi calle."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Have\" is not \"hay\": \"In my city there is a river\", not \"In my city have a river\".",
+    "es": "«Have» no es «hay»: «In my city there is a river», no «In my city have a river»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "___ two schools on this street.",
+     "accept": [
+      "There are"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "There is",
+        "Have"
+       ],
+       "feedback": {
+        "en": "Two schools: there are.",
+        "es": "Two schools: there are."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Plural → there are.",
+      "es": "Plural → there are."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"En mi barrio no hay cine.\"",
+     "options": [
+      "There isn't a movie theater in my neighborhood.",
+      "It doesn't have a movie theater in my neighborhood.",
+      "There not is a movie theater in my neighborhood."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "No hay (one) = there isn't a.",
+      "es": "No hay (uno) = there isn't a."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Are there ___ good restaurants here?",
+     "options": [
+      "any",
+      "a",
+      "much"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Are there any + plural?",
+      "es": "Are there any + plural?"
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"Is there a bank near here?\" The correct short answer:",
+     "options": [
+      "Yes, there is.",
+      "Yes, it is.",
+      "Yes, there's."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Repeat there is, with no contraction.",
+      "es": "Repite there is, sin contracción."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "There",
+      "is",
+      "a",
+      "big",
+      "park",
+      "in",
+      "my",
+      "city."
+     ],
+     "accept": [
+      "There is a big park in my city.",
+      "There's a big park in my city.",
+      "In my city there is a big park."
+     ],
+     "explanation": {
+      "en": "There is + a + adjective + noun.",
+      "es": "There is + a + adjetivo + sustantivo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "listening",
+   "title": "A new neighborhood",
+   "lines": [
+    {
+     "speaker": "Mia",
+     "text": "Is it a quiet street?",
+     "es": "¿Es una calle tranquila?"
+    },
+    {
+     "speaker": "Owner",
+     "text": "Yes, very quiet. There's a small park and a library.",
+     "es": "Sí, muy tranquila. Hay un parque pequeño y una biblioteca."
+    },
+    {
+     "speaker": "Mia",
+     "text": "Nice. Are there any supermarkets?",
+     "es": "Qué bien. ¿Hay supermercados?"
+    },
+    {
+     "speaker": "Owner",
+     "text": "There's one on Fifth Street. It's five minutes on foot.",
+     "es": "Hay uno en la calle Quinta. Está a cinco minutos a pie."
+    },
+    {
+     "speaker": "Mia",
+     "text": "And is there a subway station?",
+     "es": "¿Y hay estación de metro?"
+    },
+    {
+     "speaker": "Owner",
+     "text": "No, there isn't. But there are two buses.",
+     "es": "No. Pero hay dos autobuses."
+    },
+    {
+     "speaker": "Mia",
+     "text": "Great. Sorry, what is that noise?",
+     "es": "Genial. Perdón, ¿qué es ese ruido?"
+    },
+    {
+     "speaker": "Owner",
+     "text": "Oh, that's the train. There's a train every ten minutes.",
+     "es": "Ah, es el tren. Pasa un tren cada diez minutos."
+    }
+   ],
+   "intro": {
+    "en": "Mia wants to rent an apartment. She calls the owner with some questions.",
+    "es": "Mia quiere alquilar un apartamento. Llama al dueño con algunas preguntas."
+   },
+   "shadow": [
+    1,
+    2,
+    5
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What is there near the apartment?",
+     "options": [
+      "A park and a library",
+      "A subway station",
+      "Two supermarkets"
+     ],
+     "answer": 0,
+     "quote": [
+      "Yes, very quiet. There's a small park and a library."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How can Mia travel from the apartment?",
+     "options": [
+      "By bus",
+      "By subway",
+      "By train"
+     ],
+     "answer": 0,
+     "quote": [
+      "No, there isn't. But there are two buses."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Is the street really quiet?",
+     "options": [
+      "No, trains pass all the time.",
+      "Yes, there are no cars at all.",
+      "Yes, everybody is in the library."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"A quiet street\" with a train every ten minutes!",
+      "es": "¡Una «calle tranquila» con un tren cada diez minutos!"
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "There aren't any trains at night.",
+     "accept": [
+      "There aren't any trains at night."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "My city in one minute",
+   "repeat": [
+    {
+     "text": "There are a lot of small shops on my street.",
+     "es": "Hay muchas tiendas pequeñas en mi calle."
+    },
+    {
+     "text": "There isn't a museum, but there's a beautiful library.",
+     "es": "No hay museo, pero hay una biblioteca preciosa."
+    },
+    {
+     "text": "Is there a good café near here?",
+     "es": "¿Hay un buen café por aquí?"
+    }
+   ],
+   "challenge": {
+    "prompt": "A visitor asks about your neighborhood. Say four things that there are, two things that there aren't, and your favorite place.",
+    "promptEs": "Un visitante pregunta por tu barrio. Di cuatro cosas que hay, dos que no hay y tu lugar favorito.",
+    "seconds": [
+     35,
+     60
+    ],
+    "think": "Walk to the bus stop in your head. What is there on the left? And on the right?",
+    "prepare": [
+     "there is",
+     "there are",
+     "there isn't",
+     "there aren't any",
+     "favorite place"
+    ],
+    "model": "I live in a small neighborhood near the river. There is a market on Saturdays, and there are two good bakeries. There's a park with old trees, and there are a lot of dogs! There isn't a movie theater, and there aren't any big supermarkets. My favorite place is a small bridge. It's quiet in the morning, and there are ducks under it.",
+    "followUps": [
+     "Is there a hospital near your house?",
+     "Are there any good restaurants?",
+     "What do you want in your neighborhood?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used there is for one and there are for more.",
+      "es": "Usé there is para uno y there are para varios."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I said two things that my area doesn't have.",
+      "es": "Dije dos cosas que mi zona no tiene."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Hay un banco en esta calle.\" ___ a bank on this street.",
+     "accept": [
+      "There is",
+      "There's"
+     ],
+     "vocab": "w03-bank"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"No hay puentes.\" There aren't ___ bridges.",
+     "accept": [
+      "any"
+     ],
+     "vocab": "w03-bridge"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Biblioteca\" is…",
+     "options": [
+      "library",
+      "bookstore",
+      "office"
+     ],
+     "answer": 0,
+     "vocab": "w03-library"
+    },
+    {
+     "id": "q4",
+     "type": "dictation",
+     "audio": "Is there a park near here?",
+     "accept": [
+      "Is there a park near here?"
+     ],
+     "vocab": "w03-park"
+    }
+   ]
+  }
+ ]
+}

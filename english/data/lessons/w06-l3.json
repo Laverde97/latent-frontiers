@@ -1,0 +1,609 @@
+{
+ "id": "w06-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Invitations",
+ "level": "A2",
+ "week": 6,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can invite someone and give the important details.",
+   "es": "Puedo invitar a alguien y dar los detalles importantes."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w06-invite",
+  "w06-party",
+  "w06-guest",
+  "w06-bring",
+  "w06-join",
+  "w06-celebrate",
+  "w06-feel-like"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "An invitation needs three details: what, when, where. If you want a quick yes, make it specific.",
+  "es": "Una invitación necesita tres datos: qué, cuándo y dónde. Si quieres un sí rápido, sé concreto."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Come with us!",
+   "items": [
+    "w06-invite",
+    "w06-party",
+    "w06-guest",
+    "w06-bring",
+    "w06-join",
+    "w06-celebrate",
+    "w06-feel-like"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Estamos haciendo una fiesta\" = \"We're ___ a party.\"",
+     "options": [
+      "having",
+      "making",
+      "doing"
+     ],
+     "answer": 0,
+     "vocab": "w06-party"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "Do you feel like ___ a pizza? (eat)",
+     "accept": [
+      "eating",
+      "having"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "eat",
+        "to eat"
+       ],
+       "feedback": {
+        "en": "Feel like + -ing.",
+        "es": "Feel like + -ing."
+       }
+      }
+     ],
+     "vocab": "w06-feel-like"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "In a café your friend says \"It's on me!\" What does it mean?",
+     "options": [
+      "Your friend is going to pay.",
+      "Your friend wants more coffee.",
+      "You are going to pay."
+     ],
+     "answer": 0,
+     "vocab": "w06-invite"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "We're going to have lunch. Do you want to ___ us?",
+     "accept": [
+      "join"
+     ],
+     "vocab": "w06-join"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"Can you ___ a cake to my house tonight?\"",
+     "options": [
+      "bring",
+      "take",
+      "join"
+     ],
+     "answer": 0,
+     "vocab": "w06-bring"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "Would you like to…?",
+   "explanation": {
+    "en": "To invite, choose the tone. Informal: Do you want to come? Friendly and polite: Would you like to come? A suggestion: Let's go! / How about going to the beach? / Why don't we go to the beach? After would like and want, use to + verb. After How about, use -ing. After Let's and Why don't we, use the verb alone.",
+    "es": "Para invitar, elige el tono. Informal: Do you want to come? Amable y educado: Would you like to come? Sugerencia: Let's go! / How about going to the beach? / Why don't we go to the beach? Después de would like y want, usa to + verbo. Después de How about, usa -ing. Después de Let's y Why don't we, el verbo solo."
+   },
+   "table": {
+    "head": [
+     "Say",
+     "+ form"
+    ],
+    "rows": [
+     [
+      "Would you like",
+      "to have dinner?"
+     ],
+     [
+      "How about",
+      "having dinner?"
+     ],
+     [
+      "Why don't we",
+      "have dinner?"
+     ],
+     [
+      "Let's",
+      "have dinner!"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Would you like to come to our wedding?",
+     "es": "¿Te gustaría venir a nuestra boda?"
+    },
+    {
+     "en": "How about meeting at six?",
+     "es": "¿Qué tal si nos vemos a las seis?"
+    }
+   ],
+   "watchOut": {
+    "en": "\"Do you like to come?\" asks about your tastes. For an invitation: \"Would you like to come?\"",
+    "es": "«Do you like to come?» pregunta por tus gustos. Para invitar: «Would you like to come?»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "___ you like to join us tonight?",
+     "accept": [
+      "Would"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "Do"
+       ],
+       "feedback": {
+        "en": "For an invitation: Would you like to…?",
+        "es": "Para invitar: Would you like to…?"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Would you like to + verb.",
+      "es": "Would you like to + verbo."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "How about ___ (go) to the movies?",
+     "accept": [
+      "going"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "go",
+        "to go"
+       ],
+       "feedback": {
+        "en": "How about + -ing.",
+        "es": "How about + -ing."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "How about + going.",
+      "es": "How about + going."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "Why don't we take a taxi?",
+      "Why don't we taking a taxi?",
+      "Why we don't take a taxi?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Why don't we + verb.",
+      "es": "Why don't we + verbo."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Would",
+      "you",
+      "like",
+      "to",
+      "have",
+      "dinner",
+      "with",
+      "us?"
+     ],
+     "accept": [
+      "Would you like to have dinner with us?"
+     ],
+     "explanation": {
+      "en": "Would you like + to + verb.",
+      "es": "Would you like + to + verbo."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "The best invitation for your new boss:",
+     "options": [
+      "Would you like to have lunch with us?",
+      "Hey boss, do you wanna eat with us?",
+      "Come on, let's go and eat with us!"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Would you like to is polite and friendly.",
+      "es": "Would you like to es amable y educado."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "reading",
+   "title": "You're invited!",
+   "text": "From: Maya Torres. To: Neighbors, floors 1 to 7.\n\nSubject: Goodbye, old elevator!\n\nDear neighbors,\n\nOn Saturday, May 14, our elevator is going to be 40 years old, and on Monday, May 16, it's going to retire. Why don't we give it a party?\n\nWhere? In the entrance hall, next to the elevator, of course. When? From 5 to 8 p.m. It's a potluck, so please bring one dish. Floors 1 to 3: something salty. Floors 4 to 7: something sweet. Tom from the second floor is going to play the guitar, and Mr. Lee will tell the story of the night in 1998 when four people and a birthday cake were in the elevator for five hours.\n\nChildren are welcome. Dogs too, but not Rocky. Sorry, Rocky. You know why.\n\nPlease answer before Wednesday, because I need to know how many chairs to bring.\n\nP.S. There won't be an elevator from Monday to Friday. Buy your water this weekend!\n\nMaya, 4B",
+   "glossary": {
+    "potluck": "comida en la que cada invitado lleva un plato",
+    "dish": "plato",
+    "retire": "jubilarse",
+    "welcome": "bienvenido"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "Why are the neighbors having a party?",
+     "options": [
+      "Their elevator is going to retire.",
+      "It's Maya's birthday on Saturday.",
+      "A new neighbor is going to arrive."
+     ],
+     "answer": 0,
+     "quote": [
+      "On Saturday, May 14, our elevator is going to be 40 years old, and on Monday, May 16, it's going to retire. Why don't we give it a party?"
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Mr. Lee lives on the seventh floor. What does he need to bring?",
+     "options": [
+      "Something sweet",
+      "Something salty",
+      "A guitar"
+     ],
+     "answer": 0,
+     "quote": [
+      "Where? In the entrance hall, next to the elevator, of course. When? From 5 to 8 p.m. It's a potluck, so please bring one dish. Floors 1 to 3: something salty. Floors 4 to 7: something sweet. Tom from the second floor is going to play the guitar, and Mr. Lee will tell the story of the night in 1998 when four people and a birthday cake were in the elevator for five hours."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What will people have to do from Monday to Friday?",
+     "options": [
+      "Use the stairs",
+      "Buy a new elevator",
+      "Bring chairs"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "There won't be an elevator that week.",
+      "es": "Esa semana no habrá ascensor."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What do we know about Rocky?",
+     "options": [
+      "He did something bad once.",
+      "He is afraid of loud music.",
+      "He is Maya's old dog."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"You know why\" suggests a story from before.",
+      "es": "«You know why» sugiere una historia anterior."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "Your invitation",
+   "prompt": "Invite some friends to something you are going to organize. Say what, when, where, what to bring and when to answer. Write 50–80 words.",
+   "promptEs": "Invita a unos amigos a algo que vas a organizar. Di qué, cuándo, dónde, qué llevar y cuándo responder. Escribe 50–80 palabras.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 50,
+     "label": {
+      "en": "At least 50 words",
+      "es": "Al menos 50 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 90,
+     "label": {
+      "en": "No more than 90 words",
+      "es": "No más de 90 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "(would you like to|why don't|how about|do you want to|join)"
+     ],
+     "label": {
+      "en": "Invites the reader",
+      "es": "Invita al lector"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\bgoing to\\b|'ll\\b|\\bwill\\b"
+     ],
+     "label": {
+      "en": "Talks about the future",
+      "es": "Habla del futuro"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "(bring|please)"
+     ],
+     "label": {
+      "en": "Says what to bring or do",
+      "es": "Dice qué llevar o hacer"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "excludes",
+     "patterns": [
+      "\\b(make a party|this night|do you like to come)\\b"
+     ],
+     "label": {
+      "en": "Avoids three common errors",
+      "es": "Evita tres errores frecuentes"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "What, when and where are easy to find.",
+      "es": "Es fácil encontrar qué, cuándo y dónde."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The tone is friendly.",
+      "es": "El tono es amable."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Hi everyone! I'm finally going to celebrate my new job. Would you like to join me for dinner on Friday, June 3? We're going to meet at my place, 25 River Street, at 7:30. I'll make pasta, and there will be music. Please bring something to drink and a warm jacket, because we're going to eat outside. Can you answer before Wednesday? I hope you can come! Lucas"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Three invitations",
+   "repeat": [
+    {
+     "text": "Would you like to come to my house on Saturday?",
+     "es": "¿Te gustaría venir a mi casa el sábado?"
+    },
+    {
+     "text": "How about having lunch by the river?",
+     "es": "¿Qué tal si almorzamos junto al río?"
+    },
+    {
+     "text": "It's on me!",
+     "es": "¡Yo invito!"
+    }
+   ],
+   "challenge": {
+    "prompt": "Make three invitations: one to your best friend (informal), one to a new neighbor (polite) and one to your boss or teacher (very polite). Give what, when and where each time.",
+    "promptEs": "Haz tres invitaciones: a tu mejor amigo (informal), a un vecino nuevo (amable) y a tu jefe o profesor (muy educada). Di qué, cuándo y dónde cada vez.",
+    "seconds": [
+     45,
+     75
+    ],
+    "think": "Before each invitation, see the person's face. Your voice will change by itself.",
+    "prepare": [
+     "Do you want to…?",
+     "Would you like to…?",
+     "How about…?",
+     "what, when, where"
+    ],
+    "model": "Hey, Lu! Do you want to come over tonight? I'm going to make tacos, and there's a new series. Eight o'clock, my place? … Hello, I'm Andrés, from 3A. We're having a small dinner on Sunday at two, and we'd love to meet you. Would you like to join us? … Good morning, Dr. Ruiz. The class is going to have lunch together on Friday at one, in the garden. We would be very happy if you could come. Would you like to join us?",
+    "followUps": [
+     "Your friend says \"What should I bring?\" Answer.",
+     "Invite a friend to do sport.",
+     "You want to pay for the coffee. What do you say?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My three invitations had three different tones.",
+      "es": "Mis tres invitaciones tenían tres tonos distintos."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I gave what, when and where.",
+      "es": "Dije qué, cuándo y dónde."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"¿Te gustaría venir?\" Would you like ___ come?",
+     "accept": [
+      "to"
+     ],
+     "explanation": {
+      "en": "Would you like + to + verb.",
+      "es": "Would you like + to + verbo."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Yo invito.\" It's on ___.",
+     "accept": [
+      "me"
+     ],
+     "vocab": "w06-invite"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"¿Qué tal si cenamos fuera?\"",
+     "options": [
+      "How about eating out?",
+      "How about eat out?",
+      "How about to eat out?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "How about + -ing.",
+      "es": "How about + -ing."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "\"Tengo ganas de bailar.\" I feel like ___.",
+     "accept": [
+      "dancing"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "dance",
+        "to dance"
+       ],
+       "feedback": {
+        "en": "Feel like + -ing.",
+        "es": "Feel like + -ing."
+       }
+      }
+     ],
+     "vocab": "w06-feel-like"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Why",
+      "don't",
+      "we",
+      "have",
+      "a",
+      "party",
+      "on",
+      "Saturday?"
+     ],
+     "accept": [
+      "Why don't we have a party on Saturday?",
+      "Why don't we have a party Saturday?"
+     ],
+     "vocab": "w06-party"
+    }
+   ]
+  }
+ ]
+}

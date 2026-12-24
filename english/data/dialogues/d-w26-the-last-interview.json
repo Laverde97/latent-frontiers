@@ -1,0 +1,157 @@
+{
+ "id": "d-w26-the-last-interview",
+ "title": "The last interview",
+ "level": "C1",
+ "minutes": 4,
+ "goal": {
+  "en": "Answer with precision and warmth, concede, defend, and turn the last question round.",
+  "es": "Responder con precisión y calidez, conceder, defender y darle la vuelta a la última pregunta."
+ },
+ "setting": {
+  "en": "The course ends as it began, with a conversation. The Examiner has read your project and has only a few questions. None of them is about grammar.",
+  "es": "El curso termina como empezó, con una conversación. La persona que examina ha leído tu proyecto y tiene pocas preguntas. Ninguna es de gramática."
+ },
+ "roles": {
+  "bot": "The Examiner"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Welcome. I enjoyed your essay, which is an unusual thing for me to say before the examination. What does it not say?",
+   "es": "Bienvenido. Disfruté tu ensayo, cosa rara que decir antes del examen. ¿Qué es lo que no dice?",
+   "options": [
+    {
+     "text": "It doesn't say that I'm still not sure. I cut that sentence, and I've been wondering whether I should have left it in.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "An honest, precise answer that opens the conversation.",
+      "es": "Respuesta honesta y precisa que abre la conversación."
+     }
+    },
+    {
+     "text": "It doesn't discuss the cost.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "True and useful. Why did you leave it out?",
+      "es": "Cierto y útil. ¿Por qué lo omitiste?"
+     }
+    },
+    {
+     "text": "I think it says everything.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "No essay does. It was a gift of a question.",
+      "es": "Ningún ensayo lo dice todo. Era un regalo de pregunta."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Suppose that you had left it in. Would your argument have been weaker?",
+   "es": "Supón que lo hubieras dejado. ¿Habría sido más débil tu argumento?",
+   "options": [
+    {
+     "text": "It'd have sounded weaker, and I think it would've been stronger. Readers can tell when you're hiding a doubt.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "You distinguish how it sounds from what it is.",
+      "es": "Distingues cómo suena de lo que es."
+     }
+    },
+    {
+     "text": "Maybe a little.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Say in what sense.",
+      "es": "Di en qué sentido."
+     }
+    },
+    {
+     "text": "Yes, so I removed it.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "Was it removed for the argument, or for you?",
+      "es": "¿La quitaste por el argumento o por ti?"
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Hm. I've got a colleague who'd say that your proposal is far too small to change anything.",
+   "es": "Hm. Tengo un colega que diría que tu propuesta es demasiado pequeña para cambiar algo.",
+   "options": [
+    {
+     "text": "Your colleague may well be right. But it's small enough to be tried by somebody who isn't convinced, and I'd rather have that than a big one nobody tests.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "Concession, reason, and a principle.",
+      "es": "Concesión, razón y principio."
+     }
+    },
+    {
+     "text": "Small changes are important too.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Everyone would agree, so it doesn't say much. Why this one?",
+      "es": "Todos estarían de acuerdo, así que dice poco. ¿Por qué esta?"
+     }
+    },
+    {
+     "text": "Your colleague hasn't understood it.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "Perhaps. Or perhaps the colleague is the Examiner.",
+      "es": "Quizá. O quizá el colega es quien te examina."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "I'll tell him. It was me, of course. Last question. What will you do with your English now that nobody's going to examine it?",
+   "es": "Se lo diré. Era yo, claro. Última pregunta. ¿Qué harás con tu inglés ahora que nadie lo va a examinar?",
+   "options": [
+    {
+     "text": "Use it for something I care about, and make mistakes in better company. May I ask what you'd do?",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "You answer, and you turn a test into a conversation.",
+      "es": "Respondes y conviertes una prueba en conversación."
+     }
+    },
+    {
+     "text": "I'll keep practising every day.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good. Practising what, and with whom?",
+      "es": "Bien. ¿Practicar qué y con quién?"
+     }
+    },
+    {
+     "text": "I'll take a rest.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "You've earned it. Just don't let it get rusty.",
+      "es": "Te lo has ganado. Pero que no se oxide."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Nobody's asked me that in thirty-one years. … Sit down again, would you? This may take some time.",
+   "es": "Nadie me ha preguntado eso en treinta y un años. … Siéntate otra vez, ¿quieres? Esto puede llevar un rato.",
+   "end": true
+  }
+ }
+}

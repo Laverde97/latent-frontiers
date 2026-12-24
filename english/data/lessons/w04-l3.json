@@ -1,0 +1,558 @@
+{
+ "id": "w04-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "At the restaurant",
+ "level": "A1",
+ "week": 4,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can order food and ask for the check politely.",
+   "es": "Puedo pedir comida y pedir la cuenta con educación."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w04-menu",
+  "w04-order",
+  "w04-main-course",
+  "w04-dessert",
+  "w04-water",
+  "w04-fork",
+  "w04-check",
+  "w04-tip"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "\"I want a coffee\" is correct but a little hard. \"I'd like a coffee, please\" or \"Can I have a coffee, please?\" opens every door.",
+  "es": "«I want a coffee» es correcto, pero suena algo duro. «I'd like a coffee, please» o «Can I have a coffee, please?» abre todas las puertas."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "In a restaurant",
+   "items": [
+    "w04-menu",
+    "w04-order",
+    "w04-main-course",
+    "w04-dessert",
+    "w04-water",
+    "w04-fork",
+    "w04-check",
+    "w04-tip"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "The meal is finished and you want to pay. You ask for the…",
+     "options": [
+      "check",
+      "menu",
+      "dessert"
+     ],
+     "answer": 0,
+     "vocab": "w04-check"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "Ice cream, cake or fruit after dinner: that is ___.",
+     "accept": [
+      "dessert"
+     ],
+     "vocab": "w04-dessert"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Are you ready to ___?\" asks the waiter.",
+     "options": [
+      "order",
+      "menu",
+      "tip"
+     ],
+     "answer": 0,
+     "vocab": "w04-order"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "You have soup and a knife, but you want to eat pasta. You need a…",
+     "options": [
+      "fork",
+      "tip",
+      "check"
+     ],
+     "answer": 0,
+     "vocab": "w04-fork"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "In the United States, people usually leave a ___ for the waiter.",
+     "accept": [
+      "tip"
+     ],
+     "vocab": "w04-tip"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Table for two",
+   "lines": [
+    {
+     "speaker": "Waiter",
+     "text": "Hi, are you ready to order?",
+     "es": "Hola, ¿ya saben qué van a pedir?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Yes. I'd like the chicken salad, please.",
+     "es": "Sí. Yo quiero la ensalada de pollo, por favor."
+    },
+    {
+     "speaker": "Father",
+     "text": "And can I have the soup of the day? What is it?",
+     "es": "¿Y me trae la sopa del día? ¿De qué es?"
+    },
+    {
+     "speaker": "Waiter",
+     "text": "It's tomato soup, with bread. Anything to drink?",
+     "es": "De tomate, con pan. ¿Algo de beber?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Two glasses of water, please.",
+     "es": "Dos vasos de agua, por favor."
+    },
+    {
+     "speaker": "Father",
+     "text": "Excuse me. I'm sorry, but this soup is cold.",
+     "es": "Disculpe. Lo siento, pero esta sopa está fría."
+    },
+    {
+     "speaker": "Waiter",
+     "text": "Oh, I'm so sorry! I'll bring you another one.",
+     "es": "¡Ay, lo siento mucho! Le traigo otra."
+    },
+    {
+     "speaker": "Father",
+     "text": "Thank you. And another piece of bread? It's delicious.",
+     "es": "Gracias. ¿Y otro trozo de pan? Está delicioso."
+    }
+   ],
+   "intro": {
+    "en": "Ana and her father are in a restaurant. He has a problem with his food.",
+    "es": "Ana y su padre están en un restaurante. Él tiene un problema con su comida."
+   },
+   "shadow": [
+    1,
+    2,
+    5
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What does Ana order?",
+     "options": [
+      "Chicken salad",
+      "Chicken soup",
+      "Tomato salad"
+     ],
+     "answer": 0,
+     "quote": [
+      "Yes. I'd like the chicken salad, please."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What is the problem with the soup?",
+     "options": [
+      "It is cold.",
+      "It is expensive.",
+      "It has no bread."
+     ],
+     "answer": 0,
+     "quote": [
+      "Excuse me. I'm sorry, but this soup is cold."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How does the father complain?",
+     "options": [
+      "He is polite and says sorry.",
+      "He is angry and shouts.",
+      "He says nothing and leaves."
+     ],
+     "answer": 0,
+     "quote": [
+      "Excuse me. I'm sorry, but this soup is cold."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "I'm sorry, but this soup is cold.",
+     "accept": [
+      "I'm sorry, but this soup is cold.",
+      "I am sorry, but this soup is cold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "I'd like, Can I have…?",
+   "explanation": {
+    "en": "I'd like = I would like. It is a polite \"I want\". Use I'd like + thing: I'd like a coffee. Use I'd like to + verb: I'd like to pay. To ask for something, use Can I have…? or Could I have…? The waiter asks: What would you like?",
+    "es": "I'd like = I would like. Es un «quiero» educado. Usa I'd like + cosa: I'd like a coffee. Usa I'd like to + verbo: I'd like to pay. Para pedir algo, usa Can I have…? o Could I have…? El mesero pregunta: What would you like?"
+   },
+   "table": {
+    "head": [
+     "Direct",
+     "Polite"
+    ],
+    "rows": [
+     [
+      "I want a tea.",
+      "I'd like a tea, please."
+     ],
+     [
+      "Give me the check.",
+      "Can I have the check, please?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Would you like some dessert? — Yes, please.",
+     "es": "¿Quiere postre? — Sí, por favor."
+    },
+    {
+     "en": "We'd like to order, please.",
+     "es": "Nos gustaría pedir, por favor."
+    }
+   ],
+   "watchOut": {
+    "en": "I like coffee = coffee is good (always). I'd like a coffee = I want one now.",
+    "es": "I like coffee = me gusta el café (siempre). I'd like a coffee = quiero uno ahora."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "You want a tea now. You say:",
+     "options": [
+      "I'd like a tea, please.",
+      "I like a tea, please.",
+      "I'd like to a tea, please."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "I'd like + a tea.",
+      "es": "I'd like + a tea."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "I'd like ___ pay by card, please.",
+     "accept": [
+      "to"
+     ],
+     "explanation": {
+      "en": "I'd like to + verb.",
+      "es": "I'd like to + verbo."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "___ you like some water?",
+     "accept": [
+      "Would"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "Do"
+       ],
+       "feedback": {
+        "en": "For an offer now: Would you like…?",
+        "es": "Para ofrecer ahora: Would you like…?"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Would you like + thing?",
+      "es": "Would you like + cosa?"
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "The most polite sentence:",
+     "options": [
+      "Could I have the menu, please?",
+      "I want the menu now, please.",
+      "Give me the menu, please."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Could I have…? is very polite.",
+      "es": "Could I have…? es muy educado."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Can",
+      "I",
+      "have",
+      "another",
+      "fork,",
+      "please?"
+     ],
+     "accept": [
+      "Can I have another fork, please?"
+     ],
+     "explanation": {
+      "en": "Can I have + another + thing.",
+      "es": "Can I have + another + cosa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "reading",
+   "title": "The Blue Door Café",
+   "text": "THE BLUE DOOR CAFÉ. Open Tuesday to Sunday, 8 a.m. to 9 p.m. Closed on Monday.\n\nSTARTERS. Tomato soup with bread, $5. Green salad, $6.\n\nMAIN COURSES. Grilled fish with rice, $16. Chicken with vegetables, $13. Cheese and onion pie (V), $11. Kids' plate: small chicken with potatoes, $7.\n\nDESSERTS. Apple cake, $5. Chocolate ice cream, $4. Fruit plate, $4.\n\nDRINKS. Tap water, free. Tea or coffee, $3. Fresh orange juice, $4.\n\nLUNCH SPECIAL, Tuesday to Friday, 12 to 2: soup, any main course and coffee for $17.\n\n(V) = vegetarian. Do you need gluten-free food? Please ask your waiter.",
+   "glossary": {
+    "grilled": "a la plancha",
+    "onion": "cebolla",
+    "gluten-free": "sin gluten",
+    "closed": "cerrado"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "Olga doesn't eat meat or fish. Which main course can she order?",
+     "options": [
+      "The pie",
+      "The kids' plate",
+      "The chicken"
+     ],
+     "answer": 0,
+     "quote": [
+      "MAIN COURSES. Grilled fish with rice, $16. Chicken with vegetables, $13. Cheese and onion pie (V), $11. Kids' plate: small chicken with potatoes, $7.",
+      "(V) = vegetarian. Do you need gluten-free food? Please ask your waiter."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "How much are one chicken with vegetables and one tea?",
+     "options": [
+      "$16",
+      "$13",
+      "$19"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "$13 + $3 = $16.",
+      "es": "13 + 3 = 16."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "You go on Saturday at one o'clock. Can you have the lunch special?",
+     "options": [
+      "No, it's only from Tuesday to Friday.",
+      "Yes, every day at lunch.",
+      "No, the café is closed on Saturday."
+     ],
+     "answer": 0,
+     "quote": [
+      "LUNCH SPECIAL, Tuesday to Friday, 12 to 2: soup, any main course and coffee for $17."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "Which drink costs nothing?",
+     "options": [
+      "Tap water",
+      "Orange juice",
+      "Coffee"
+     ],
+     "answer": 0,
+     "quote": [
+      "DRINKS. Tap water, free. Tea or coffee, $3. Fresh orange juice, $4."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Dinner for one, please",
+   "repeat": [
+    {
+     "text": "I'd like the fish, please.",
+     "es": "Quiero el pescado, por favor."
+    },
+    {
+     "text": "Can I have some more bread?",
+     "es": "¿Me trae más pan?"
+    },
+    {
+     "text": "Could we have the check, please?",
+     "es": "¿Nos trae la cuenta, por favor?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Use the menu of the Blue Door Café. Order a starter, a main course and a drink. Ask one question about the food, solve one problem (cold soup, wrong dish, no fork) and ask for the check.",
+    "promptEs": "Usa la carta del Blue Door Café. Pide un entrante, un plato principal y una bebida. Haz una pregunta sobre la comida, resuelve un problema (sopa fría, plato equivocado, sin tenedor) y pide la cuenta.",
+    "seconds": [
+     40,
+     70
+    ],
+    "think": "Sit at the table in your mind. What can you see, smell and hear? Name five things.",
+    "prepare": [
+     "I'd like…",
+     "Can I have…?",
+     "What is…?",
+     "I'm sorry, but…",
+     "the check, please"
+    ],
+    "model": "Hello, a table for one, please. Thank you. Can I see the menu? OK, I'd like the tomato soup and the grilled fish. Is there garlic in the fish? No? Great. And a glass of water, please. … Excuse me. I'm sorry, but this is chicken. I'd like the fish. No problem, thank you! Mmm, it's delicious. … No dessert, thanks. Could I have the check, please? Can I pay by card?",
+    "followUps": [
+     "What would you like for dinner tonight?",
+     "Do people leave a tip in your country?",
+     "What is your favorite dessert?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used I'd like and Can I have.",
+      "es": "Usé I'd like y Can I have."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I was polite when I had a problem.",
+      "es": "Fui educado al tener un problema."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Quisiera un café.\" ___ a coffee, please.",
+     "accept": [
+      "I'd like",
+      "I would like"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "I like"
+       ],
+       "feedback": {
+        "en": "I like = me gusta. Now: I'd like.",
+        "es": "I like = me gusta. Ahora: I'd like."
+       }
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"¿Me trae la cuenta?\" Can I have the ___, please?",
+     "accept": [
+      "check",
+      "bill"
+     ],
+     "vocab": "w04-check"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Postre\" is…",
+     "options": [
+      "des-SERT",
+      "DES-ert",
+      "DES-sert-o"
+     ],
+     "answer": 0,
+     "vocab": "w04-dessert"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "We",
+      "would",
+      "like",
+      "to",
+      "order",
+      "now."
+     ],
+     "accept": [
+      "We would like to order now.",
+      "We'd like to order now."
+     ],
+     "vocab": "w04-order"
+    }
+   ]
+  }
+ ]
+}

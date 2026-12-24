@@ -1,0 +1,561 @@
+{
+ "id": "w14-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Writing an organised text",
+ "level": "B1",
+ "week": 14,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can write an organised text of about 150 words with a clear idea in each paragraph.",
+   "es": "Puedo escribir un texto organizado de unas 150 palabras con una idea clara por párrafo."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w14-first-of-all",
+  "w14-besides",
+  "w14-for-instance",
+  "w14-as-a-result",
+  "w14-in-spite-of",
+  "w14-paragraph",
+  "w14-in-short"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Read only the first sentence of each paragraph. If the story makes sense, the text is organised.",
+  "es": "Lee solo la primera frase de cada párrafo. Si se entiende la historia, el texto está organizado."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "reading",
+   "title": "A paragraph is a promise",
+   "text": "Most messy texts don't have bad sentences. They have good sentences in the wrong place.\n\nThink of a paragraph as a promise. The first sentence tells the reader what the paragraph is about, and the rest keeps that promise. If the first sentence says, \"Living without a car is cheaper,\" the reader expects numbers, examples or reasons to do with money. If you suddenly mention your cousin's lovely bicycle, the promise is broken, however lovely the bicycle is.\n\nThere is a simple test. Write one word next to each sentence: price, price, price, bicycle, price. The bicycle has to leave. It may not go far, though. Perhaps it can be the first sentence of the next paragraph, where you talk about how pleasant it is to cycle.\n\nLinks between paragraphs help too, but don't use them like salt. \"Firstly\", \"moreover\" and \"in conclusion\" can't save a text with no order, and a text with good order hardly needs them. Often the best link is a word from the last paragraph that comes back in the next: money… money isn't everything, however.\n\nFinally, stop when you've finished. A good ending doesn't repeat the beginning in tired words. It shows the reader where the idea could go next.",
+   "glossary": {
+    "promise": "promesa",
+    "messy": "desordenado",
+    "pleasant": "agradable",
+    "link": "enlace",
+    "salt": "sal"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What makes a text messy, according to the writer?",
+     "options": [
+      "Sentences in the wrong place",
+      "Sentences that are too long",
+      "Too few linking words"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Good sentences in the wrong place.\"",
+      "es": "«Good sentences in the wrong place»."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What is the one-word test for?",
+     "options": [
+      "To find what doesn't belong",
+      "To check all your spelling",
+      "To count all the words"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The bicycle doesn't belong with price.",
+      "es": "La bicicleta no va con el precio."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What does \"don't use them like salt\" mean?",
+     "options": [
+      "Don't put linking words everywhere.",
+      "Don't use linking words at all.",
+      "Use them only at the end."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Salt on everything spoils the food.",
+      "es": "La sal en todo estropea la comida."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What should a good ending do?",
+     "options": [
+      "Take the idea a little further",
+      "Repeat the first paragraph",
+      "Apologise for mistakes"
+     ],
+     "answer": 0,
+     "quote": [
+      "Finally, stop when you've finished. A good ending doesn't repeat the beginning in tired words. It shows the reader where the idea could go next."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "vocab",
+   "title": "Words that organise",
+   "items": [
+    "w14-first-of-all",
+    "w14-besides",
+    "w14-for-instance",
+    "w14-as-a-result",
+    "w14-in-spite-of",
+    "w14-paragraph",
+    "w14-in-short"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "gap",
+     "prompt": "In spite ___ the noise, I slept well.",
+     "accept": [
+      "of"
+     ],
+     "vocab": "w14-in-spite-of"
+    },
+    {
+     "id": "v2",
+     "type": "mcq",
+     "prompt": "\"___ it was raining, they played.\"",
+     "options": [
+      "Although",
+      "In spite of",
+      "Despite of"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Although + sentence.",
+      "es": "Although + frase."
+     },
+     "vocab": "w14-in-spite-of"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"I don't want to go. It's late. ___, it's raining.\"",
+     "options": [
+      "Besides",
+      "Beside",
+      "As a result"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Besides adds another reason.",
+      "es": "Besides añade otro motivo."
+     },
+     "vocab": "w14-besides"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "Some animals, for ___ cats, sleep sixteen hours a day.",
+     "accept": [
+      "instance",
+      "example"
+     ],
+     "vocab": "w14-for-instance"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "He didn't study. As a ___, he failed.",
+     "accept": [
+      "result",
+      "consequence"
+     ],
+     "vocab": "w14-as-a-result"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Although, in spite of, however: three shapes of contrast",
+   "explanation": {
+    "en": "Although + sentence (subject + verb). In spite of / despite + noun or -ing. However starts a new sentence and has a comma. The meaning is similar; the shape is different. In spite of the cost, we bought it. Although it was expensive, we bought it. It was expensive. However, we bought it.",
+    "es": "Although + frase (sujeto + verbo). In spite of / despite + sustantivo o -ing. However empieza frase nueva y lleva coma. El significado es parecido; la forma cambia. In spite of the cost, we bought it. Although it was expensive, we bought it. It was expensive. However, we bought it."
+   },
+   "table": {
+    "head": [
+     "Connector",
+     "What follows",
+     "Example"
+    ],
+    "rows": [
+     [
+      "although",
+      "subject + verb",
+      "Although I was ill, I went."
+     ],
+     [
+      "despite / in spite of",
+      "noun, -ing",
+      "Despite being ill, I went."
+     ],
+     [
+      "however,",
+      "a new sentence",
+      "I was ill. However, I went."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Despite living in the city, she grows her own tomatoes.",
+     "es": "A pesar de vivir en la ciudad, cultiva sus tomates."
+    },
+    {
+     "en": "The plan is good. However, it needs more time.",
+     "es": "El plan es bueno. Sin embargo, necesita más tiempo."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Despite of\" is wrong: despite the rain, or in spite of the rain.",
+    "es": "«Despite of» es incorrecto: despite the rain, o in spite of the rain."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "Despite ___ (be) tired, he finished the race.",
+     "accept": [
+      "being"
+     ],
+     "explanation": {
+      "en": "Despite + -ing.",
+      "es": "Despite + -ing."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Choose the correct one.",
+     "options": [
+      "Despite the cold, we swam.",
+      "Despite of the cold, we swam.",
+      "Although the cold, we swam."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Despite + noun, without of.",
+      "es": "Despite + sustantivo, sin of."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "___ she knew the answer, she said nothing.",
+     "accept": [
+      "Although",
+      "Though",
+      "Even though"
+     ],
+     "explanation": {
+      "en": "A sentence follows, so although.",
+      "es": "Sigue una frase: although."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"The hotel was full. ___, they found us a room.\"",
+     "options": [
+      "However",
+      "Although",
+      "Despite"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A new sentence with a comma.",
+      "es": "Frase nueva con coma."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "Three paragraphs, one idea each",
+   "prompt": "Write an article of 140–170 words for a local magazine: \"One change that would make my town better\". Paragraph 1: the situation. Paragraph 2: your idea, with a reason and an example. Paragraph 3: an objection, your answer and an ending that looks forward.",
+   "promptEs": "Escribe un artículo de 140–170 palabras para una revista local: «One change that would make my town better». Párrafo 1: la situación. Párrafo 2: tu idea, con un motivo y un ejemplo. Párrafo 3: una objeción, tu respuesta y un final que mire adelante.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 125,
+     "label": {
+      "en": "At least 125 words",
+      "es": "Al menos 125 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 185,
+     "label": {
+      "en": "No more than 185 words",
+      "es": "No más de 185 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(although|however|despite|in spite of)\\b"
+     ],
+     "label": {
+      "en": "A contrast connector",
+      "es": "Un conector de contraste"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(for instance|for example|such as)\\b"
+     ],
+     "label": {
+      "en": "An example",
+      "es": "Un ejemplo"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(would|could)\\b"
+     ],
+     "label": {
+      "en": "An imagined improvement",
+      "es": "Una mejora imaginada"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(because|so|as a result|that's why)\\b"
+     ],
+     "label": {
+      "en": "A reason or a result",
+      "es": "Una causa o un resultado"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "Each first sentence tells the reader what the paragraph is about.",
+      "es": "Cada primera frase dice de qué trata el párrafo."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The ending adds something instead of repeating.",
+      "es": "El final añade algo en lugar de repetir."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "There are eleven benches in our town centre, and all of them look at the car park. People sit there with their shopping, watch other people reverse and go home. Although the river is only two minutes away, there is nowhere to sit beside it.\n\nMoving six of those benches would change the way we use the town. There would finally be somewhere quiet to sit. As a result, older people could rest on their way to the market, and children would have something better to look at than exhaust pipes. In my cousin's town, for instance, a few seats by the harbour turned an empty street into a meeting place.\n\nSome neighbours say that the river path floods in winter. It does, for about a week. However, nobody wants to sit outside in January anyway. In spite of its size, this is not really an idea about benches. It is about where we choose to look. Perhaps the car park could use the silence."
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Read less, say more",
+   "repeat": [
+    {
+     "text": "First of all, it's free.",
+     "es": "En primer lugar, es gratis."
+    },
+    {
+     "text": "Despite its size, it's a big idea.",
+     "es": "A pesar de su tamaño, es una gran idea."
+    },
+    {
+     "text": "As a result, people would meet more often.",
+     "es": "Como resultado, la gente se vería más."
+    }
+   ],
+   "challenge": {
+    "prompt": "Explain your article to a neighbour at the bus stop in about a minute. Don't read it. Keep the same three steps: situation, idea with example, objection and answer.",
+    "promptEs": "Explica tu artículo a un vecino en la parada en un minuto. No lo leas. Mantén los tres pasos: situación, idea con ejemplo, objeción y respuesta.",
+    "seconds": [
+     60,
+     90
+    ],
+    "prepare": [
+     "situation",
+     "idea",
+     "for instance",
+     "some people say…",
+     "ending"
+    ],
+    "model": "Have you noticed that all our benches look at the car park? Eleven benches! And the river's just there, behind the bank, and you can't sit down anywhere. I think they should move six of them. It'd cost almost nothing, and my grandmother, for instance, could rest on her way to the market. She has to lean on a rubbish bin at the moment. I know what you're going to say: the path floods. It does, but only for a week or so, and who sits outside in January? Besides, if people sat by the river, maybe they'd stop throwing shopping trolleys into it. Is this your bus? Think about it!",
+    "followUps": [
+     "Who would you have to convince first?",
+     "What would the drivers say?",
+     "What's the best public place you've ever sat in?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I kept the three steps without reading.",
+      "es": "Mantuve los tres pasos sin leer."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I answered an objection.",
+      "es": "Respondí a una objeción."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"A pesar de la lluvia\" = in ___ of the rain",
+     "accept": [
+      "spite"
+     ],
+     "vocab": "w14-in-spite-of"
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "Which one is wrong?",
+     "options": [
+      "Despite of the traffic, we arrived.",
+      "Despite the traffic, we arrived.",
+      "In spite of the traffic, we arrived."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Despite has no of. In spite of does.",
+      "es": "Despite va sin of; in spite, con of."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Además, es caro.\" ___, it's expensive.",
+     "accept": [
+      "Besides",
+      "Also",
+      "Moreover",
+      "What's more"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "Beside"
+       ],
+       "feedback": {
+        "en": "Beside = next to. You need besides.",
+        "es": "Beside = al lado de. Necesitas besides."
+       }
+      }
+     ],
+     "vocab": "w14-besides"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "In ___, we should move the benches.",
+     "accept": [
+      "short",
+      "conclusion",
+      "summary"
+     ],
+     "vocab": "w14-in-short"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Although",
+      "it",
+      "was",
+      "late",
+      "nobody",
+      "wanted",
+      "to",
+      "leave."
+     ],
+     "accept": [
+      "Although it was late nobody wanted to leave."
+     ]
+    }
+   ]
+  }
+ ]
+}

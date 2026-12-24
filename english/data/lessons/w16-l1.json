@@ -1,0 +1,530 @@
+{
+ "id": "w16-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Work meetings",
+ "level": "B2",
+ "week": 16,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can steer a work meeting: bring people in, park side issues and close with clear actions.",
+   "es": "Puedo dirigir una reunión de trabajo: dar la palabra, dejar temas secundarios para después y cerrar con acciones claras."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w16-chair-a-meeting",
+  "w16-bring-someone-in",
+  "w16-park",
+  "w16-action-point",
+  "w16-on-the-same-page",
+  "w16-overrun",
+  "w16-stakeholder",
+  "w16-sign-off",
+  "w16-keep-someone-in-the-loop"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "A meeting without owners and dates was a conversation. End every topic with a name, a verb and a day.",
+  "es": "Una reunión sin responsables ni fechas fue una charla. Cierra cada tema con un nombre, un verbo y un día."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Running the room",
+   "items": [
+    "w16-chair-a-meeting",
+    "w16-bring-someone-in",
+    "w16-park",
+    "w16-action-point",
+    "w16-on-the-same-page",
+    "w16-overrun",
+    "w16-stakeholder",
+    "w16-sign-off",
+    "w16-keep-someone-in-the-loop"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "Two people start a private argument about the car park. As chair, you say…",
+     "options": [
+      "Could we park that and pick it up afterwards?",
+      "Could we sign off that and pick it up afterwards?",
+      "Could we overrun that and pick it up afterwards?"
+     ],
+     "answer": 0,
+     "vocab": "w16-park"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "Before we go on, are we all on the same ___?",
+     "accept": [
+      "page"
+     ],
+     "vocab": "w16-on-the-same-page"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "The quietest person hasn't spoken. What does a good chair say?",
+     "options": [
+      "I'd like to bring Ines in. How does it look to you?",
+      "Ines, you never say anything. Is something wrong?",
+      "If Ines has nothing to add, we can finish here."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Name the person, and give them an easy way in.",
+      "es": "Nombra a la persona y dale una entrada fácil."
+     },
+     "vocab": "w16-bring-someone-in"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "We can't start until finance has signed ___ on the budget.",
+     "accept": [
+      "off"
+     ],
+     "vocab": "w16-sign-off"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"I don't need to come, but keep me in the loop.\" The speaker wants…",
+     "options": [
+      "information.",
+      "an invitation.",
+      "an apology."
+     ],
+     "answer": 0,
+     "vocab": "w16-keep-someone-in-the-loop"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "The data that didn't arrive",
+   "lines": [
+    {
+     "speaker": "Siobhan",
+     "text": "Right, we've twenty-five minutes, so I'll be strict. First up, the waiting-time data. Callum, where are we?",
+     "es": "Bien, tenemos veinticinco minutos, así que seré estricta. Primero, los datos de tiempos de espera. Callum, ¿cómo vamos?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Callum",
+     "text": "Honestly? Stuck. We were promised the file on the first, and it still hasn't been sent.",
+     "es": "¿La verdad? Atascados. Nos prometieron el archivo para el día uno y aún no lo han enviado.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Priya",
+     "text": "Hang on, that's not entirely fair. We sent it. It was rejected because the dates were in the wrong format.",
+     "es": "Un momento, eso no es del todo justo. Lo enviamos. Lo rechazaron porque las fechas estaban en formato incorrecto.",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Callum",
+     "text": "Nobody told me that.",
+     "es": "Nadie me lo dijo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Priya",
+     "text": "I told the inbox. I didn't realise the inbox was you.",
+     "es": "Se lo dije al buzón. No sabía que el buzón eras tú.",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Siobhan",
+     "text": "OK, let me stop you both there. It sounds as though it's a communication problem rather than a data problem. Is that a fair summary?",
+     "es": "Bien, los detengo ahí. Parece un problema de comunicación más que de datos. ¿Es un resumen justo?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Priya",
+     "text": "Pretty much.",
+     "es": "Más o menos.",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Siobhan",
+     "text": "Grand. So who can fix the dates, and by when?",
+     "es": "Estupendo. ¿Quién puede corregir las fechas y para cuándo?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Callum",
+     "text": "If I'm given access, I can do it by Thursday.",
+     "es": "Si me dan acceso, puedo hacerlo para el jueves.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Siobhan",
+     "text": "Priya, can that be arranged today? Lovely. And I'd like to bring Tom in, because he's been shaking his head for five minutes.",
+     "es": "Priya, ¿se puede arreglar hoy? Estupendo. Y quiero dar la palabra a Tom, que lleva cinco minutos negando con la cabeza.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Oh! No, sorry, there's a wasp in here.",
+     "es": "¡Ah! No, perdón, hay una avispa aquí.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "A project team at a hospital trust meets online. The chair, Siobhan, is from Belfast. Listen first for the decision, then for the way she handles tension.",
+    "es": "Un equipo de proyecto de un consorcio hospitalario se reúne en línea. La moderadora, Siobhan, es de Belfast. Escucha primero la decisión y luego cómo maneja la tensión."
+   },
+   "shadow": [
+    1,
+    5,
+    9
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why hadn't Callum received the data?",
+     "options": [
+      "The message didn't reach him.",
+      "Priya had forgotten to send it.",
+      "The hospital refused to share it."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The file went, failed, and the information stopped at a shared inbox.",
+      "es": "El archivo salió, falló y la información se quedó en un buzón compartido."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How does Siobhan reduce the tension?",
+     "options": [
+      "She doesn't name a guilty person.",
+      "She asks them to discuss it in private.",
+      "She tells Callum that he is wrong."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"A communication problem rather than a data problem.\"",
+      "es": "«A communication problem rather than a data problem»."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does \"Is that a fair summary?\" achieve?",
+     "options": [
+      "It lets both sides correct her.",
+      "It shows that she wasn't listening.",
+      "It delays the decision until Thursday."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A summary offered as a question invites agreement.",
+      "es": "Un resumen en forma de pregunta invita al acuerdo."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What condition does Callum set?",
+     "options": [
+      "He needs access to the system.",
+      "Priya has to apologise first.",
+      "He wants one more week."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"If I'm given access…\"",
+      "es": "«If I'm given access…»."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "It sounds as though it's a communication problem rather than a data problem.",
+     "accept": [
+      "It sounds as though it's a communication problem rather than a data problem."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Soft requests and passive tact",
+   "explanation": {
+    "en": "Meetings use the passive to talk about problems without accusing: The file hasn't been sent, instead of You haven't sent the file. Requests become softer with distance: Could we…?, Would you mind + -ing?, I was wondering if you could… (past form, present meaning). Careful: too much passive hides responsibility. When you agree on actions, go back to the active: Callum will fix the dates by Thursday.",
+    "es": "En reuniones se usa la pasiva para hablar de problemas sin acusar: The file hasn't been sent, en vez de You haven't sent the file. Las peticiones se suavizan con distancia: Could we…?, Would you mind + -ing?, I was wondering if you could… (forma pasada, significado presente). Cuidado: demasiada pasiva esconde la responsabilidad. Al acordar tareas, vuelve a la activa: Callum will fix the dates by Thursday."
+   },
+   "table": {
+    "head": [
+     "Accusing",
+     "Tactful",
+     "Clear action"
+    ],
+    "rows": [
+     [
+      "You didn't tell me.",
+      "I wasn't told.",
+      "Priya will copy me in."
+     ],
+     [
+      "You made a mistake here.",
+      "A mistake was made here.",
+      "I'll correct it today."
+     ],
+     [
+      "Send it again.",
+      "Would you mind sending it again?",
+      "Tom will resend it by noon."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I was wondering if we could move on to the budget.",
+     "es": "Quería proponer que pasáramos al presupuesto."
+    },
+    {
+     "en": "The figures haven't been checked yet.",
+     "es": "Las cifras aún no se han comprobado."
+    }
+   ],
+   "watchOut": {
+    "en": "Would you mind…? means \"does it bother you?\", so the helpful answer is \"No, not at all\".",
+    "es": "Would you mind…? significa «¿te molesta?», así que la respuesta amable es «No, not at all»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "Would you mind ___ (repeat) the last point?",
+     "accept": [
+      "repeating"
+     ],
+     "explanation": {
+      "en": "Would you mind + -ing.",
+      "es": "Would you mind + -ing."
+     },
+     "nearMiss": [
+      {
+       "answers": [
+        "to repeat",
+        "repeat"
+       ],
+       "feedback": {
+        "en": "Mind is followed by -ing: would you mind repeating…?",
+        "es": "Mind va con -ing: would you mind repeating…?"
+       }
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "Make it less accusing: \"You haven't updated the list.\" > The list ___ updated.",
+     "accept": [
+      "hasn't been",
+      "has not been",
+      "hasn't yet been",
+      "wasn't",
+      "was not"
+     ],
+     "explanation": {
+      "en": "Present perfect passive: has/have been + participle.",
+      "es": "Pasiva en present perfect: has/have been + participio."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"I was wondering if you could help me.\" When does the speaker want help?",
+     "options": [
+      "Now or soon",
+      "Yesterday",
+      "Never; it's only a thought"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The past form adds distance, not time.",
+      "es": "El pasado añade distancia, no tiempo."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Which sentence belongs in the list of action points?",
+     "options": [
+      "Marek will book the room by Friday.",
+      "The room should be booked by someone.",
+      "A room was discussed."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "An action point needs an owner and a date.",
+      "es": "Una tarea necesita responsable y fecha."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Chair for ninety seconds",
+   "repeat": [
+    {
+     "text": "Let me stop you both there.",
+     "es": "Los detengo ahí un momento."
+    },
+    {
+     "text": "I'd like to bring Ines in here.",
+     "es": "Me gustaría dar la palabra a Ines."
+    },
+    {
+     "text": "So, who can do that, and by when?",
+     "es": "Entonces, ¿quién puede hacerlo y para cuándo?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Chair the end of a meeting. Two colleagues disagree about whether to delay a product or publish it with a known problem. Summarise both views fairly, park one side issue, bring in a quiet person and close with two action points.",
+    "promptEs": "Modera el final de una reunión. Dos colegas discrepan sobre retrasar un producto o publicarlo con un problema conocido. Resume ambas posturas con justicia, aparca un tema secundario, da la palabra a alguien callado y cierra con dos tareas.",
+    "seconds": [
+     80,
+     120
+    ],
+    "think": "Picture the table. Who has been silent, and why might that be?",
+    "prepare": [
+     "summary of both views",
+     "park…",
+     "bring in…",
+     "decision",
+     "action points"
+    ],
+    "model": "OK, let me stop you both there, because I think you're closer than it sounds. Dana's worried that if we wait, we'll lose the school season. Felix is saying that a small number of users can't log in, and that those are exactly the people who need it most. Is that fair? Good. The colour of the logo I'd like to park; it matters, but not today. Jun, you've been taking notes for ten minutes, and you ran the last launch. How does it look from your side? Right, so a one-week delay, with a message to the schools. Can everybody live with that? Then we've got two action points. Felix fixes the login by Wednesday, and Dana writes to the schools this afternoon and copies me in. I'll keep the director in the loop. Thanks, everyone. We've even finished four minutes early.",
+    "followUps": [
+     "One of them says that your summary isn't fair. What do you do?",
+     "What if nobody wants to own the action?",
+     "How do you handle someone who talks for too long online?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "Both sides would accept my summary.",
+      "es": "Ambas partes aceptarían mi resumen."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "Each action had a name and a date.",
+      "es": "Cada tarea tenía un nombre y una fecha."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Aparquemos eso.\" Let's ___ that for now.",
+     "accept": [
+      "park"
+     ],
+     "vocab": "w16-park"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "Would you mind ___ me in the loop?",
+     "accept": [
+      "keeping"
+     ],
+     "vocab": "w16-keep-someone-in-the-loop"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"The meeting overran\" means that it…",
+     "options": [
+      "lasted too long.",
+      "was cancelled.",
+      "went well."
+     ],
+     "answer": 0,
+     "vocab": "w16-overrun"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "Tactful: \"Nobody told me.\" > I ___ told.",
+     "accept": [
+      "wasn't",
+      "was not",
+      "haven't been",
+      "have not been"
+     ],
+     "explanation": {
+      "en": "Passive: the person who didn't tell you disappears.",
+      "es": "Pasiva: desaparece la persona que no te avisó."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "The",
+      "figures",
+      "have",
+      "not",
+      "been",
+      "checked",
+      "yet."
+     ],
+     "accept": [
+      "The figures have not been checked yet."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "d-w14-any-questions",
+ "title": "Any questions?",
+ "level": "B1",
+ "minutes": 4,
+ "goal": {
+  "en": "Answer briefly, admit what you don't know and end with your message.",
+  "es": "Responder con brevedad, admitir lo que no sabes y terminar con tu mensaje."
+ },
+ "setting": {
+  "en": "You've just finished a short talk about your idea for your town. A hand goes up.",
+  "es": "Acabas de terminar una charla corta sobre tu idea para tu ciudad. Se levanta una mano."
+ },
+ "roles": {
+  "bot": "Woman in the third row"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Thank you, I enjoyed that. How much would your idea cost?",
+   "es": "Gracias, me ha gustado. ¿Cuánto costaría su idea?",
+   "options": [
+    {
+     "text": "Good question. I don't have an exact figure, but I can find out and write to you tomorrow.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "Honest, with a promise and a deadline.",
+      "es": "Sincero, con promesa y plazo."
+     }
+    },
+    {
+     "text": "I don't know.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Honest. Add how and when you'll find out.",
+      "es": "Sincero. Añade cómo y cuándo lo averiguarás."
+     }
+    },
+    {
+     "text": "It is free, more or less, I think.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "Careful: she may be the accountant.",
+      "es": "Cuidado: puede que sea la contable."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "I'd appreciate that. I'm the town accountant.",
+   "es": "Se lo agradecería. Soy la contable del ayuntamiento.",
+   "options": [
+    {
+     "text": "Then you're exactly the person I need! Could I ask you what you think?",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "Humour and an open question. You've gained an ally.",
+      "es": "Humor y pregunta abierta. Has ganado una aliada."
+     }
+    },
+    {
+     "text": "Oh. Nice to meet you.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Polite. Use the chance!",
+      "es": "Educado. ¡Aprovecha la ocasión!"
+     }
+    },
+    {
+     "text": "Oh no.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "Everybody heard that! Smile and go on.",
+      "es": "¡Lo ha oído todo el mundo! Sonríe y sigue."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "I like it, although some people will say that there are more urgent problems.",
+   "es": "Me gusta, aunque algunos dirán que hay problemas más urgentes.",
+   "options": [
+    {
+     "text": "They've got a point. However, this one could be solved by Friday, and people would see it.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "You accept, contrast and give a strong reason.",
+      "es": "Aceptas, contrastas y das un motivo fuerte."
+     }
+    },
+    {
+     "text": "Yes, that's true.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "You agree, but your idea has disappeared. Add \"however\".",
+      "es": "Asientes, pero tu idea ha desaparecido. Añade «however»."
+     }
+    },
+    {
+     "text": "Despite of that, it's a good idea.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "Despite that, or in spite of that.",
+      "es": "Despite that, o in spite of that."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "By Friday! So what's the one thing you'd like us to remember?",
+   "es": "¡Para el viernes! Entonces, ¿qué es lo único que le gustaría que recordáramos?",
+   "options": [
+    {
+     "text": "That small changes are the ones we actually make. Come and sit by the river with me.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "One sentence, one image. A perfect ending.",
+      "es": "Una frase, una imagen. Final perfecto."
+     }
+    },
+    {
+     "text": "That my idea is good.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Clear, but what is the idea? Say it in one sentence.",
+      "es": "Claro, pero ¿cuál es la idea? Dila en una frase."
+     }
+    },
+    {
+     "text": "Everything.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "Nobody remembers everything. Choose one thing.",
+      "es": "Nadie recuerda todo. Elige una cosa."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "I will. I'll bring the sandwiches, and the calculator.",
+   "es": "Lo haré. Llevaré los sándwiches y la calculadora.",
+   "end": true
+  }
+ }
+}

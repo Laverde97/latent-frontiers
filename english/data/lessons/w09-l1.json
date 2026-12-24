@@ -1,0 +1,533 @@
+{
+ "id": "w09-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Keeping a conversation going",
+ "level": "B1",
+ "week": 9,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can start a conversation and keep it alive by giving more than the minimum.",
+   "es": "Puedo iniciar una conversación y mantenerla viva dando más que lo mínimo."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w09-by-the-way",
+  "w09-actually",
+  "w09-be-into",
+  "w09-catch-up",
+  "w09-anyway",
+  "w09-speaking-of",
+  "w09-awkward",
+  "w09-mention"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Answer, add a detail, give the turn back. Three moves, and the other person always has something to say.",
+  "es": "Responde, añade un detalle y devuelve el turno. Tres movimientos, y la otra persona siempre tiene algo que decir."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Moving a conversation along",
+   "items": [
+    "w09-by-the-way",
+    "w09-actually",
+    "w09-be-into",
+    "w09-catch-up",
+    "w09-anyway",
+    "w09-speaking-of",
+    "w09-awkward",
+    "w09-mention"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Are you Spanish?\" — \"___, I'm from Colombia.\"",
+     "options": [
+      "Actually",
+      "Currently",
+      "Anyway"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Actually corrects an idea politely.",
+      "es": "«Actually» corrige una idea con amabilidad."
+     },
+     "vocab": "w09-actually"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "You've been talking about work for ten minutes and you want to leave: \"___, I'd better get going. Lovely to see you!\"",
+     "accept": [
+      "Anyway",
+      "Right",
+      "Well",
+      "OK",
+      "So"
+     ],
+     "explanation": {
+      "en": "Anyway signals that you are closing the topic.",
+      "es": "«Anyway» avisa de que cierras el tema."
+     },
+     "vocab": "w09-anyway"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"My son's really ___ dinosaurs. He knows two hundred names.\"",
+     "options": [
+      "into",
+      "about",
+      "with"
+     ],
+     "answer": 0,
+     "vocab": "w09-be-into"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "We haven't talked for a year! Let's meet and catch ___.",
+     "accept": [
+      "up"
+     ],
+     "vocab": "w09-catch-up"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "Your friend says: \"We had pasta in Rome every night.\" You want to talk about your cooking class. What do you say?",
+     "options": [
+      "Speaking of pasta, I've started a cooking class.",
+      "Actually pasta, I've started a cooking class.",
+      "I mention about pasta, I've started a cooking class."
+     ],
+     "answer": 0,
+     "vocab": "w09-speaking-of"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Two people at a leaving party",
+   "lines": [
+    {
+     "speaker": "Owen",
+     "text": "Hi. I don't think we've met. I'm Owen, from the third floor.",
+     "es": "Hola. Creo que no nos conocemos. Soy Owen, de la tercera planta.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Nadia",
+     "text": "Nadia. I'm in design, on the fifth. So how do you know Marta?",
+     "es": "Nadia. Estoy en diseño, en la quinta. ¿Y de qué conoces a Marta?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Owen",
+     "text": "We used to share an office. She'd bring in cake every Friday.",
+     "es": "Compartíamos oficina. Traía pastel todos los viernes.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Nadia",
+     "text": "Oh, the lemon one? I'm going to miss that cake more than Marta!",
+     "es": "Ah, ¿la de limón? ¡Voy a extrañar más ese pastel que a Marta!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Owen",
+     "text": "Ha! Don't let her hear you. Do you bake as well?",
+     "es": "¡Ja! Que no te oiga. ¿Tú también haces repostería?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Nadia",
+     "text": "Me? No, I burn toast. I'm more into gardening, actually.",
+     "es": "¿Yo? No, a mí se me quema el pan. En realidad me va más la jardinería.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Owen",
+     "text": "Really? I've just moved into a flat with a tiny balcony. Any ideas?",
+     "es": "¿De verdad? Acabo de mudarme a un apartamento con un balcón diminuto. ¿Alguna idea?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Nadia",
+     "text": "Loads! How much sun does it get?",
+     "es": "¡Un montón! ¿Cuánto sol le da?",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Nadia and Owen work in the same building but have never spoken. Listen once without the text: who does more to keep the conversation going?",
+    "es": "Nadia y Owen trabajan en el mismo edificio, pero nunca han hablado. Escucha una vez sin texto: ¿quién hace más por mantener la conversación?"
+   },
+   "shadow": [
+    0,
+    3,
+    5
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "How does Owen turn the gardening comment into a longer conversation?",
+     "options": [
+      "He asks for her advice.",
+      "He goes back to the cake.",
+      "He invites her to his flat."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "He mentions his balcony and asks \"Any ideas?\"",
+      "es": "Menciona su balcón y pregunta «Any ideas?»."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does Nadia mean by \"I burn toast\"?",
+     "options": [
+      "She is a very bad cook.",
+      "She likes well-done bread.",
+      "She works in a bakery."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It is a joke: toast is one of the easiest things to make.",
+      "es": "Es una broma: tostar pan es de lo más fácil."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What do Nadia and Owen have in common at the start?",
+     "options": [
+      "They both know Marta.",
+      "They both like gardening.",
+      "They work on the same floor."
+     ],
+     "answer": 0,
+     "quote": [
+      "Nadia. I'm in design, on the fifth. So how do you know Marta?",
+      "We used to share an office. She'd bring in cake every Friday."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "I'm more into gardening, actually.",
+     "accept": [
+      "I'm more into gardening, actually."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Used to and would: shared history",
+   "explanation": {
+    "en": "Use used to + verb for past habits and past situations that are not true now: We used to share an office. Use would ('d) only for repeated actions, not for situations: She'd bring in cake every Friday. In questions and negatives, did takes the past, so the d disappears: Did you use to live here? I didn't use to like tea.",
+    "es": "Usa used to + verbo para hábitos y situaciones del pasado que ya no son ciertos: We used to share an office. Usa would ('d) solo para acciones repetidas, no para situaciones: She'd bring in cake every Friday. En preguntas y negaciones, did lleva el pasado y la d desaparece: Did you use to live here? I didn't use to like tea."
+   },
+   "table": {
+    "head": [
+     "Meaning",
+     "used to",
+     "would"
+    ],
+    "rows": [
+     [
+      "repeated action",
+      "I used to walk to school.",
+      "I'd walk to school."
+     ],
+     [
+      "situation or feeling",
+      "I used to have long hair.",
+      "(not possible)"
+     ],
+     [
+      "question",
+      "Did you use to smoke?",
+      "—"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "There used to be a cinema here.",
+     "es": "Aquí antes había un cine."
+    },
+    {
+     "en": "On Sundays my dad would make pancakes and we'd eat them in bed.",
+     "es": "Los domingos mi padre hacía panqueques y nos las comíamos en la cama."
+    }
+   ],
+   "watchOut": {
+    "en": "For the present, English has no \"used to\": \"suelo correr\" is \"I usually run\", not \"I use to run\".",
+    "es": "Para el presente, el inglés no tiene «used to»: «suelo correr» es «I usually run», no «I use to run»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "I ___ live near the sea, but we moved when I was twelve.",
+     "accept": [
+      "used to"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "use to",
+        "would"
+       ],
+       "feedback": {
+        "en": "A past situation that ended: used to. Would is only for repeated actions.",
+        "es": "Situación pasada que terminó: used to. Would solo vale para acciones repetidas."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Live is a situation, so would is not possible.",
+      "es": "Live es una situación, así que would no es posible."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Choose the correct question.",
+     "options": [
+      "Did you use to play any sport?",
+      "Did you used to play any sport?",
+      "Were you used to play any sport?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Did already carries the past: use to.",
+      "es": "Did ya lleva el pasado: use to."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Which sentence is NOT correct?",
+     "options": [
+      "We would have a red car.",
+      "We used to have a red car.",
+      "We'd drive to the coast every August."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Have (possess) is a situation, so only used to works.",
+      "es": "Have (poseer) es una situación; solo vale used to."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "My grandmother ___ tell us the same story every Christmas.",
+     "accept": [
+      "would",
+      "used to",
+      "'d"
+     ],
+     "explanation": {
+      "en": "A repeated action: both forms are right.",
+      "es": "Acción repetida: valen las dos formas."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "gap",
+     "prompt": "He ___ like olives, but now he loves them. (negative)",
+     "accept": [
+      "didn't use to",
+      "did not use to",
+      "didn't used to",
+      "never used to"
+     ],
+     "explanation": {
+      "en": "didn't + use to. You will also see \"didn't used to\", which some guides avoid.",
+      "es": "didn't + use to. También verás «didn't used to», que algunas guías evitan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Keep it going for a minute",
+   "repeat": [
+    {
+     "text": "I don't think we've met. I'm from the third floor.",
+     "es": "Creo que no nos conocemos. Soy de la tercera planta."
+    },
+    {
+     "text": "Speaking of holidays, have you got any plans?",
+     "es": "Hablando de vacaciones, ¿tienes planes?"
+    },
+    {
+     "text": "Anyway, it was lovely to meet you.",
+     "es": "En fin, ha sido un placer conocerte."
+    }
+   ],
+   "challenge": {
+    "prompt": "You are at a party where you know only the host. Start a conversation, say how you know the host, talk about something you used to do, link to a new topic, and close politely.",
+    "promptEs": "Estás en una fiesta y solo conoces al anfitrión. Inicia una conversación, di de qué lo conoces, habla de algo que hacías antes, enlaza con otro tema y cierra con educación.",
+    "seconds": [
+     60,
+     90
+    ],
+    "think": "Imagine the kitchen at the party. Who is standing there? What can you see that you could comment on?",
+    "prepare": [
+     "opening line",
+     "how you know the host",
+     "something you used to do",
+     "link",
+     "close"
+    ],
+    "model": "Hi, I don't think we've met. I'm Daniela. I used to work with Tom at the old office, before he became famous for his barbecues! How do you know him? Oh, really? I used to play football too, but I broke my ankle, so now I just shout at the television. Speaking of television, did you see the match last night? I couldn't believe the ending. Actually, I think Tom needs some help with the food. Anyway, it was really nice to meet you. See you outside!",
+    "followUps": [
+     "So, what do you do when you're not working?",
+     "Your new friend says: \"I've just come back from Iceland.\" Reply and keep it going.",
+     "Nobody is speaking. How do you break the silence?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "Every answer had a detail and gave the turn back.",
+      "es": "Cada respuesta tenía un detalle y devolvía el turno."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I linked topics with by the way, speaking of or actually.",
+      "es": "Enlacé temas con by the way, speaking of o actually."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Actualmente trabajo en Madrid.\" I'm ___ working in Madrid.",
+     "accept": [
+      "currently",
+      "now",
+      "presently"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "actually"
+       ],
+       "feedback": {
+        "en": "False friend: actually = en realidad.",
+        "es": "Falso amigo: actually = en realidad."
+       }
+      }
+     ],
+     "vocab": "w09-actually"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Antes había un parque aquí.\" There ___ be a park here.",
+     "accept": [
+      "used to"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "would"
+       ],
+       "feedback": {
+        "en": "There was a park: a situation, so used to.",
+        "es": "Es una situación: used to."
+       }
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "An uncomfortable silence is an ___ silence.",
+     "accept": [
+      "awkward",
+      "uncomfortable"
+     ],
+     "vocab": "w09-awkward"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "You",
+      "mentioned",
+      "a",
+      "new",
+      "project",
+      "last",
+      "week."
+     ],
+     "accept": [
+      "You mentioned a new project last week.",
+      "Last week you mentioned a new project."
+     ],
+     "vocab": "w09-mention"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "By the way, did you get my message?",
+     "accept": [
+      "By the way, did you get my message?"
+     ],
+     "vocab": "w09-by-the-way"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "d-w13-bumping-into-an-old-classmate",
+ "title": "Bumping into an old classmate",
+ "level": "B1",
+ "minutes": 4,
+ "goal": {
+  "en": "React quickly, catch up, use a tag or a short answer and close warmly.",
+  "es": "Reaccionar rápido, ponerse al día, usar una coletilla o respuesta corta y cerrar con calidez."
+ },
+ "setting": {
+  "en": "You're choosing tomatoes at a market when somebody touches your arm.",
+  "es": "Estás eligiendo tomates en un mercado cuando alguien te toca el brazo."
+ },
+ "roles": {
+  "bot": "Greta"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "It can't be! It is you, isn't it?",
+   "es": "¡No puede ser! Eres tú, ¿verdad?",
+   "options": [
+    {
+     "text": "Greta! Long time no see! What are you up to these days?",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "Instant reaction and a natural question.",
+      "es": "Reacción inmediata y pregunta natural."
+     }
+    },
+    {
+     "text": "Yes, it's me. Hello, Greta.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Correct, but a bit cool. Show the surprise.",
+      "es": "Correcto pero algo frío. Muestra la sorpresa."
+     }
+    },
+    {
+     "text": "Who are you?",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "Even if you don't remember: \"Remind me…\" is kinder.",
+      "es": "Aunque no la recuerdes: «Remind me…» es más amable."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "I run a flower stall, just over there. I've never been so poor or so happy.",
+   "es": "Tengo un puesto de flores, ahí mismo. Nunca he sido tan pobre ni tan feliz.",
+   "options": [
+    {
+     "text": "Good for you! You always had plants in your bag, didn't you?",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "Warm, and the memory makes it personal.",
+      "es": "Cálido, y el recuerdo lo hace personal."
+     }
+    },
+    {
+     "text": "That's nice.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Polite. A memory or a question would add life.",
+      "es": "Educado. Un recuerdo o una pregunta le daría vida."
+     }
+    },
+    {
+     "text": "What a shame.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "She said that she's happy! Good for you!",
+      "es": "¡Dijo que es feliz! Good for you!"
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Ha, I did! I couldn't stand chemistry, though.",
+   "es": "¡Ja, sí! Pero no soportaba la química.",
+   "options": [
+    {
+     "text": "Neither could I. Do you remember when you set fire to the curtain?",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "Perfect auxiliary and a shared story.",
+      "es": "Auxiliar perfecto e historia compartida."
+     }
+    },
+    {
+     "text": "Me neither.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Right. Now tell her something she'll remember.",
+      "es": "Bien. Ahora cuéntale algo que recuerde."
+     }
+    },
+    {
+     "text": "Neither I could.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "The order is: neither could I.",
+      "es": "El orden es: neither could I."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "I'd put that out of my mind! Listen, we should have a proper chat.",
+   "es": "¡Lo había borrado de mi memoria! Oye, deberíamos hablar con calma.",
+   "options": [
+    {
+     "text": "I'd love to. I'd better get back now, but shall I pick you up on Friday after work?",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "Enthusiasm, a polite exit and a concrete plan.",
+      "es": "Entusiasmo, salida cortés y plan concreto."
+     }
+    },
+    {
+     "text": "Yes, one day.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "\"One day\" often means never. Suggest a day.",
+      "es": "«One day» suele ser nunca. Propón un día."
+     }
+    },
+    {
+     "text": "No, I'm busy.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "Soften it: \"I can't this week, but…\"",
+      "es": "Suavízalo: «I can't this week, but…»."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Friday's perfect. And take some tulips. No, never mind the money!",
+   "es": "El viernes, perfecto. Y llévate unos tulipanes. ¡No, olvídate del dinero!",
+   "end": true
+  }
+ }
+}

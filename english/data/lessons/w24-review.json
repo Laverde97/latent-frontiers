@@ -1,0 +1,490 @@
+{
+ "id": "w24-review",
+ "kind": "review",
+ "structure": 2,
+ "title": "Week 24 check: persuasive debate",
+ "level": "C1",
+ "week": 24,
+ "minutes": 75,
+ "objectives": [
+  {
+   "en": "I can persuade, negotiate and debate in the right register, and let a good objection improve my case.",
+   "es": "Puedo persuadir, negociar y debatir en el registro adecuado y dejar que una buena objeción mejore mi tesis."
+  }
+ ],
+ "prerequisites": [
+  "w24-l1",
+  "w24-l2",
+  "w24-l3",
+  "w24-l4",
+  "w24-l5"
+ ],
+ "vocabIds": [],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "This month, change your mind in public once, and say what changed it. It's the most persuasive thing you'll ever do.",
+  "es": "Este mes cambia de opinión en público una vez y di qué te hizo cambiar. Es lo más persuasivo que harás."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "The island's last ferry",
+   "lines": [
+    {
+     "speaker": "Moderator",
+     "text": "Mr Pell from the ferry company has kindly come across tonight. On the ferry.",
+     "es": "El señor Pell, de la compañía, ha tenido la amabilidad de venir esta noche. En el ferri.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Pell",
+     "text": "Thank you. I'd like to be frank. From November to March we carry, on average, four passengers a day. Each of them costs us sixty pounds. No company could go on like that, and I'd be misleading you if I said that ours would.",
+     "es": "Gracias. Quiero ser franco. De noviembre a marzo llevamos en promedio cuatro pasajeros al día. Cada uno nos cuesta sesenta libras. Ninguna empresa podría seguir así, y les engañaría si dijera que la nuestra sí.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Angus",
+     "text": "It's a disgrace! My grandfather built that pier!",
+     "es": "¡Es una vergüenza! ¡Mi abuelo construyó ese muelle!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Moderator",
+     "text": "Thank you, Angus. Dr Rahman?",
+     "es": "Gracias, Angus. ¿Doctora Rahman?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rahman",
+     "text": "I'm the doctor, for those on the mainland who may be listening. I accept Mr Pell's figure. Four a day. I'd like to add who they are. On most days, one of the four is somebody on the way to have treatment, and one is me, coming back with what they need.",
+     "es": "Soy la médica, para quienes escuchen desde tierra firme. Acepto la cifra del señor Pell. Cuatro al día. Quiero añadir quiénes son. Casi todos los días, uno va a recibir tratamiento y otra soy yo, que vuelvo con lo que necesitan.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Pell",
+     "text": "I don't doubt it, Doctor. But sympathy doesn't pay for diesel.",
+     "es": "No lo dudo, doctora. Pero la compasión no paga el gasóleo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rahman",
+     "text": "No. The health service does, as it happens. Were you to stop, they'd have to send a helicopter, at about four thousand pounds a flight. I've asked them whether they'd rather pay you. They'd rather pay you.",
+     "es": "No. Pero el servicio de salud sí. Si ustedes dejaran de navegar, tendrían que mandar un helicóptero, a unas cuatro mil libras por vuelo. Les he preguntado si preferirían pagarles a ustedes. Lo preferirían.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Pell",
+     "text": "… How much?",
+     "es": "… ¿Cuánto?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rahman",
+     "text": "That's what I was hoping you and I could discuss. Three days a week would do, provided they were always the same three.",
+     "es": "Eso esperaba que habláramos usted y yo. Con tres días a la semana bastaría, siempre que fueran los mismos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Angus",
+     "text": "Four!",
+     "es": "¡Cuatro!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rahman",
+     "text": "Three, Angus. I've only got three days' worth of patience.",
+     "es": "Tres, Angus. Solo tengo paciencia para tres días.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "A public meeting on a small island. The company wants to end the winter ferry. Follow three speakers: who persuades, who negotiates, who only complains?",
+    "es": "Reunión pública en una isla pequeña. La empresa quiere suprimir el ferri de invierno. Sigue a tres hablantes: ¿quién persuade, quién negocia y quién solo se queja?"
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why does Dr Rahman begin by accepting Pell's figure?",
+     "options": [
+      "It gives her credibility before she adds what it hides.",
+      "She hasn't had time to check whether it's right.",
+      "She agrees that the ferry should stop."
+     ],
+     "answer": 0,
+     "quote": [
+      "I'm the doctor, for those on the mainland who may be listening. I accept Mr Pell's figure. Four a day. I'd like to add who they are. On most days, one of the four is somebody on the way to have treatment, and one is me, coming back with what they need."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does \"who they are\" do to the statistic?",
+     "options": [
+      "It turns an average into people with needs.",
+      "It shows that the number was false.",
+      "It proves that tourists use the ferry."
+     ],
+     "answer": 0,
+     "quote": [
+      "I'm the doctor, for those on the mainland who may be listening. I accept Mr Pell's figure. Four a day. I'd like to add who they are. On most days, one of the four is somebody on the way to have treatment, and one is me, coming back with what they need."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How does she answer \"sympathy doesn't pay for diesel\"?",
+     "options": [
+      "She shows who would pay.",
+      "She appeals to his feelings.",
+      "She threatens to call the press."
+     ],
+     "answer": 0,
+     "quote": [
+      "No. The health service does, as it happens. Were you to stop, they'd have to send a helicopter, at about four thousand pounds a flight. I've asked them whether they'd rather pay you. They'd rather pay you."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What does she concede?",
+     "options": [
+      "A daily service isn't necessary.",
+      "The helicopter would be cheaper.",
+      "Angus is right about his grandfather."
+     ],
+     "answer": 0,
+     "quote": [
+      "That's what I was hoping you and I could discuss. Three days a week would do, provided they were always the same three."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "What is the effect of Angus's contributions?",
+     "options": [
+      "Passionate, but they give nobody a way forward",
+      "Decisive, because Pell changes his mind",
+      "Confusing, because he supports the company"
+     ],
+     "answer": 0,
+     "quote": [
+      "It's a disgrace! My grandfather built that pier!",
+      "Four!"
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "That's what I was hoping you and I could discuss.",
+     "accept": [
+      "That's what I was hoping you and I could discuss."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "The most persuasive man in the room",
+   "text": "My uncle Leopold sold vacuum cleaners for thirty-four years, and he was, by general agreement, the worst speaker in the family. He mumbled. He lost his thread. At weddings we asked him not to.\n\nNevertheless, he won the company's prize eleven times, and when I began to study rhetoric at university, with its three appeals and its twenty-six figures of speech, I went to ask him for his secret. I was expecting something about eye contact.\n\n\"I tell them when they don't need one,\" he said.\n\nAbout one visit in three, it turned out, he looked at the carpet, listened to the machine they already had, and told them to change the bag. He charged nothing for this. Then he left, and for the next few years, whenever a neighbour's vacuum cleaner died, someone would say, \"You should ring that man. The one who mumbles.\"\n\nI've thought about him often in a career spent among people who speak beautifully. He never glossed over a fault; he pointed it out, with his thumb. \"This part'll break. They all do. I'll show you how to fix it.\" He once talked a woman out of a model that would have paid for his holiday. Having no gift for words, he'd been obliged to rely on being believed.\n\nIt would be easy to make a saint of him, and he'd have hated that. He knew precisely what he was doing. \"It isn't goodness,\" he said. \"It's arithmetic. You can sell anybody one vacuum cleaner.\"\n\nIt took me years to see that this was the most sophisticated thing I'd ever heard about persuasion, and that he'd slipped it past me while looking for his glasses. Most rhetoric is concerned with how to win the argument that's in front of you. My uncle was thinking about the next one.",
+   "glossary": {
+    "vacuum cleaner": "aspiradora",
+    "mumble": "hablar entre dientes",
+    "carpet": "alfombra",
+    "fault": "defecto",
+    "rely on": "depender de"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "Why was Leopold successful, in spite of his speaking?",
+     "options": [
+      "People trusted his advice.",
+      "He had studied rhetoric.",
+      "He offered lower prices."
+     ],
+     "answer": 0,
+     "quote": [
+      "About one visit in three, it turned out, he looked at the carpet, listened to the machine they already had, and told them to change the bag. He charged nothing for this. Then he left, and for the next few years, whenever a neighbour's vacuum cleaner died, someone would say, \"You should ring that man. The one who mumbles.\"",
+      "I've thought about him often in a career spent among people who speak beautifully. He never glossed over a fault; he pointed it out, with his thumb. \"This part'll break. They all do. I'll show you how to fix it.\" He once talked a woman out of a model that would have paid for his holiday. Having no gift for words, he'd been obliged to rely on being believed."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What did he do on about a third of his visits?",
+     "options": [
+      "Advise people to keep the machine they had",
+      "Sell the most expensive model he carried",
+      "Repair the machine and charge for his time"
+     ],
+     "answer": 0,
+     "quote": [
+      "About one visit in three, it turned out, he looked at the carpet, listened to the machine they already had, and told them to change the bag. He charged nothing for this. Then he left, and for the next few years, whenever a neighbour's vacuum cleaner died, someone would say, \"You should ring that man. The one who mumbles.\""
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "\"It isn't goodness. It's arithmetic\" means that honesty…",
+     "options": [
+      "also brings more sales over time.",
+      "can be measured with numbers.",
+      "is only for people with savings."
+     ],
+     "answer": 0,
+     "quote": [
+      "It would be easy to make a saint of him, and he'd have hated that. He knew precisely what he was doing. \"It isn't goodness,\" he said. \"It's arithmetic. You can sell anybody one vacuum cleaner.\""
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What is the writer's attitude towards rhetoric?",
+     "options": [
+      "It often ignores what matters over the long term.",
+      "It should be taught to all salesmen.",
+      "It's useless, because nobody believes speakers."
+     ],
+     "answer": 0,
+     "quote": [
+      "It took me years to see that this was the most sophisticated thing I'd ever heard about persuasion, and that he'd slipped it past me while looking for his glasses. Most rhetoric is concerned with how to win the argument that's in front of you. My uncle was thinking about the next one."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "In what way was Leopold more skilled than he seemed?",
+     "options": [
+      "He presented a deep idea as if it were nothing.",
+      "He pretended to mumble in order to sell.",
+      "He had secretly studied the figures of speech."
+     ],
+     "answer": 0,
+     "quote": [
+      "It took me years to see that this was the most sophisticated thing I'd ever heard about persuasion, and that he'd slipped it past me while looking for his glasses. Most rhetoric is concerned with how to win the argument that's in front of you. My uncle was thinking about the next one."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "interaction",
+   "title": "The museum and the dinosaur",
+   "dialogue": "d-w24-the-museum-and-the-dinosaur",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "One page by Friday",
+   "prompt": "Write the page for Ms Okonjo's director, or a similar proposal from your own life: 240–280 words in a formal but human register. State the request, give the evidence, include one image, answer the strongest objection by changing the proposal, state conditions and costs, and close with a specific next step.",
+   "promptEs": "Escribe la página para la directora de la señora Okonjo, o una propuesta similar de tu vida: 240–280 palabras en registro formal pero humano. Haz la petición, da pruebas, incluye una imagen, responde a la objeción más fuerte cambiando la propuesta, indica condiciones y costos y cierra con un paso concreto.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 220,
+     "label": {
+      "en": "At least 220 words",
+      "es": "Al menos 220 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 300,
+     "label": {
+      "en": "No more than 300 words",
+      "es": "No más de 300 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(propose|proposal|request|would like to ask|suggest)\\b"
+     ],
+     "label": {
+      "en": "A clear request",
+      "es": "Petición clara"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(objection|concern|might be argued|understandably|precedent|critics)\\b"
+     ],
+     "label": {
+      "en": "The strongest objection",
+      "es": "La objeción más fuerte"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(provided|on condition|as long as|in return|in exchange)\\b"
+     ],
+     "label": {
+      "en": "A condition or a trade",
+      "es": "Condición o intercambio"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "\\d"
+     ],
+     "label": {
+      "en": "A figure",
+      "es": "Una cifra"
+     }
+    },
+    {
+     "id": "k7",
+     "type": "excludes",
+     "patterns": [
+      "\\b(gonna|wanna|gotta|kinda|super|stuff|heads-up)\\b"
+     ],
+     "label": {
+      "en": "Formal register",
+      "es": "Registro formal"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "A busy reader could say yes in one sentence.",
+      "es": "Alguien ocupado podría decir que sí en una frase."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The tone respects the reader and still sounds like me.",
+      "es": "El tono respeta al lector y sigue sonando a mí."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Dear Dr Vantongeren,\n\nI am writing to propose that the skeleton known here as Agnes remain in Harlow Museum until the national museum reopens, rather than being placed in storage.\n\nThe skeleton belongs to the national collection, and nobody here disputes this. Since 2004, however, it has been seen by an estimated 210,000 visitors, including every child who has attended school in the town. One of them is now a palaeontologist. Another, aged six, asked last week whether Agnes minded being looked at, and stood in front of her for some time so that she wouldn't feel it was rude to stop.\n\nMs Okonjo has explained that your priority is a complete inventory. We would therefore have the skeleton fully photographed, measured and documented to your standards by 30 April, at our own expense, estimated at £3,800.\n\nYour strongest objection will, I imagine, be one of precedent: if Harlow is granted an exception, others will ask for the same. For that reason I am not requesting an exception. I would suggest a rule, open to all regional museums. A piece may remain on loan during the building work, provided that the borrower documents it, insures it and accepts one inspection a year. You would receive a more complete inventory, sooner, and you would have less to store.\n\nThere is a cost. You would depend on small museums to meet a deadline, and some of us may need reminding. I would be glad to coordinate the first five.\n\nIf the idea seems worth exploring, could we speak in the week of 9 March?\n\nYours sincerely,\n\nInes Falk"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "From complaint to agreement",
+   "repeat": [
+    {
+     "text": "I accept your figure. I'd like to add who they are.",
+     "es": "Acepto su cifra. Quiero añadir quiénes son."
+    },
+    {
+     "text": "They'd rather pay you than send a helicopter.",
+     "es": "Prefieren pagarles a ustedes que mandar un helicóptero."
+    },
+    {
+     "text": "You can sell anybody one vacuum cleaner.",
+     "es": "Una aspiradora se la vendes a cualquiera; solo una."
+    }
+   ],
+   "challenge": {
+    "prompt": "You're at a public meeting about something that will be closed: a library, a school, a bus line, a research group. Speak for about three minutes. Accept a true fact from the other side, show what it hides, answer the strongest objection, propose a trade and ask for a specific step. Afterwards, answer three hostile or friendly questions without preparing.",
+    "promptEs": "Estás en una reunión pública sobre algo que van a cerrar: biblioteca, escuela, línea de autobús, grupo de investigación. Habla unos tres minutos. Acepta un dato cierto del otro lado, muestra lo que esconde, responde a la objeción más fuerte, propón un intercambio y pide un paso concreto. Luego responde a tres preguntas hostiles o amables sin preparar.",
+    "seconds": [
+     150,
+     220
+    ],
+    "think": "Which true sentence of theirs would you rather not hear? Begin with it.",
+    "prepare": [
+     "their true fact",
+     "who it hides",
+     "strongest objection",
+     "my trade",
+     "the next step"
+    ],
+    "model": "Good evening. Councillor Whitby has told us that the library lends forty per cent fewer books than it did ten years ago. That's true. I work there, I've checked it, and I wish that it weren't. So let me tell you what we do instead, because we aren't sitting there in the dark. On an ordinary Wednesday the first person through the door's a man who comes to fill in forms. They're all online now, and he hasn't got a line. After him there's a group of women who're learning to read. Not to read English. To read. At four o'clock it's thirty children whose homes are either cold or loud. None of those people borrows a book, so none of them shows up in your figures. Now, the councillor's best argument, and I've heard him make it well, is that this isn't a library's job. There should be an office for forms, and a school for reading, and a warm place for children. He's right. There should be. There isn't. And if you closed us in June, you'd have to build three of them. I'm not asking you to leave everything as it is. We could close on Mondays, and for two mornings a week the housing office could use the upstairs room and pay for the heating. I've spoken to them, and they'd bring their own kettle. What I'm asking you for is a vote tonight to wait until October, with those two changes, and to count the people as well as the books. I'll do the counting myself. I'm a librarian. It's more or less all we do.",
+    "followUps": [
+     "Isn't this simply sentimentality?",
+     "What would you say to somebody whose clinic will be closed instead?",
+     "Would you accept a job somewhere else?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I began with a true fact from the other side.",
+      "es": "Empecé con un dato cierto del otro lado."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I proposed a trade, not only a protest.",
+      "es": "Propuse un intercambio, no solo una protesta."
+     }
+    },
+    {
+     "id": "c3",
+     "label": {
+      "en": "I kept an appropriate register under pressure.",
+      "es": "Mantuve un registro adecuado bajo presión."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  }
+ ]
+}

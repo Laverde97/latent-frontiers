@@ -1,0 +1,124 @@
+{
+ "id": "d-w06-the-karaoke-night",
+ "title": "The karaoke night",
+ "level": "A2",
+ "minutes": 4,
+ "goal": {
+  "en": "Say no to the karaoke without saying no to Kim.",
+  "es": "Decir que no al karaoke sin decirle que no a Kim."
+ },
+ "setting": {
+  "en": "Your new colleague Kim invites you to karaoke. You don't like singing, but you like Kim.",
+  "es": "Tu nueva compañera Kim te invita a un karaoke. No te gusta cantar, pero Kim te cae bien."
+ },
+ "roles": {
+  "bot": "Kim"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Hey! A few of us are going to karaoke on Thursday. Would you like to come?",
+   "es": "¡Hola! Unos cuantos vamos a un karaoke el jueves. ¿Te gustaría venir?",
+   "options": [
+    {
+     "text": "Thanks for asking me! I'm afraid I'm a terrible singer, though.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "You thank Kim first and give an honest, funny reason.",
+      "es": "Primero das las gracias y luego una razón sincera y divertida."
+     }
+    },
+    {
+     "text": "I'm sorry, I can't on Thursday.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Polite. If you add a reason, Kim will feel better.",
+      "es": "Educado. Si añades una razón, Kim se sentirá mejor."
+     }
+    },
+    {
+     "text": "No, I don't want.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "Very direct. Start with \"Thanks\" or \"I'd love to, but…\"",
+      "es": "Muy directo. Empieza con «Thanks» o «I'd love to, but…»."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Oh, everybody is terrible! That's the idea!",
+   "es": "¡Todos cantan fatal! ¡De eso se trata!",
+   "options": [
+    {
+     "text": "Ha! Maybe another time. How about lunch on Friday instead?",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "You say no to the plan, but yes to the person.",
+      "es": "Dices no al plan, pero sí a la persona."
+     }
+    },
+    {
+     "text": "Maybe another time.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good. Offer something concrete, so it doesn't sound like an excuse.",
+      "es": "Bien. Ofrece algo concreto para que no suene a excusa."
+     }
+    },
+    {
+     "text": "I said no.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "That hurts! Repeat your no with a smile: \"Maybe another time.\"",
+      "es": "¡Eso duele! Repite el no con una sonrisa: «Maybe another time»."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Lunch on Friday sounds good. Do you know the Greek place?",
+   "es": "Almorzar el viernes suena bien. ¿Conoces el griego?",
+   "options": [
+    {
+     "text": "No, but I'd love to try it! What time?",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "Energy plus a question about the details.",
+      "es": "Energía y una pregunta sobre los detalles."
+     }
+    },
+    {
+     "text": "OK, good.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Fine. More energy: \"Sounds great!\"",
+      "es": "Bien. Con más energía: «Sounds great!»."
+     }
+    },
+    {
+     "text": "Yes, I'd love.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "Keep the to: \"I'd love to.\"",
+      "es": "Conserva el to: «I'd love to»."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "One o'clock. And I promise I won't sing.",
+   "es": "A la una. Y prometo no cantar.",
+   "end": true
+  }
+ }
+}

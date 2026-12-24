@@ -1,0 +1,621 @@
+{
+ "id": "w11-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Describing your experience",
+ "level": "B1",
+ "week": 11,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can summarise my work experience and achievements, saying what is finished and what continues.",
+   "es": "Puedo resumir mi experiencia y mis logros diciendo qué terminó y qué continúa."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w11-set-up",
+  "w11-run",
+  "w11-improve",
+  "w11-train",
+  "w11-achieve",
+  "w11-resign",
+  "w11-get-promoted",
+  "w11-be-made-redundant"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Choose three moments, not your whole life. Say what changed because you were there.",
+  "es": "Elige tres momentos, no toda tu vida. Di qué cambió gracias a ti."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Verbs for a CV",
+   "items": [
+    "w11-set-up",
+    "w11-run",
+    "w11-improve",
+    "w11-train",
+    "w11-achieve",
+    "w11-resign",
+    "w11-get-promoted",
+    "w11-be-made-redundant"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"I didn't do anything wrong. The company closed the department.\" The speaker was…",
+     "options": [
+      "made redundant.",
+      "fired for being late.",
+      "promoted."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Redundant: the job no longer exists.",
+      "es": "Redundant: el puesto deja de existir."
+     },
+     "vocab": "w11-be-made-redundant"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "My parents ___ a small hotel. They manage it together every day.",
+     "accept": [
+      "run",
+      "own"
+     ],
+     "vocab": "w11-run"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"In 2020 she ___ a charity that gives books to schools.\"",
+     "options": [
+      "set up",
+      "made up",
+      "got up"
+     ],
+     "answer": 0,
+     "vocab": "w11-set-up"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "After three years as an assistant, he got ___ to manager.",
+     "accept": [
+      "promoted"
+     ],
+     "vocab": "w11-get-promoted"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "A formal word for \"I left my job because I wanted to\":",
+     "options": [
+      "I resigned.",
+      "I was fired.",
+      "I retired."
+     ],
+     "answer": 0,
+     "vocab": "w11-resign"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Ten years in two minutes",
+   "lines": [
+    {
+     "speaker": "Interviewer",
+     "text": "I see you started out as a chemist.",
+     "es": "Veo que empezó como química.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Meera",
+     "text": "That's right. I worked in a laboratory in Hull for four years. I loved the science, but I hardly spoke to anybody.",
+     "es": "Así es. Trabajé cuatro años en un laboratorio de Hull. Me encantaba la ciencia, pero apenas hablaba con nadie.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "So what changed?",
+     "es": "¿Y qué cambió?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Meera",
+     "text": "They asked me to show some schoolchildren around. One girl asked if water gets tired of falling. I went home and wrote my resignation letter.",
+     "es": "Me pidieron que enseñara el laboratorio a unos escolares. Una niña preguntó si el agua se cansa de caer. Me fui a casa y escribí mi carta de renuncia.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Really? Just like that?",
+     "es": "¿En serio? ¿Sin más?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Meera",
+     "text": "Well, it took me three weeks to send it! Since then I've set up my own science workshops. I've worked with more than sixty schools so far.",
+     "es": "Bueno, ¡tardé tres semanas en enviarla! Desde entonces he creado mis propios talleres de ciencia. Hasta ahora he trabajado con más de sesenta escuelas.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "And what are you proudest of?",
+     "es": "¿Y de qué está más orgullosa?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Meera",
+     "text": "Last year I trained twelve teachers to run the workshops without me. That's when it stopped being about me.",
+     "es": "El año pasado formé a doce profesores para que dieran los talleres sin mí. Ahí dejó de tratarse de mí.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Meera is being interviewed for a job at a science museum. She has changed direction twice. Note what is finished and what continues.",
+    "es": "Entrevistan a Meera para un puesto en un museo de ciencia. Ha cambiado de rumbo dos veces. Anota qué terminó y qué continúa."
+   },
+   "shadow": [
+    1,
+    5,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Is Meera still working in Hull?",
+     "options": [
+      "No, that job is finished.",
+      "Yes, but only part-time.",
+      "We can't tell."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"I worked … for four years\": simple past, finished.",
+      "es": "«I worked … for four years»: pasado simple, terminado."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What made her leave?",
+     "options": [
+      "A child's question",
+      "A problem with her boss",
+      "A better salary"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The question about water made her want to work with children.",
+      "es": "La pregunta sobre el agua le hizo querer trabajar con niños."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Will she probably work with more schools?",
+     "options": [
+      "Yes, because she says \"so far\"",
+      "No, because she has finished",
+      "No, because the teachers do it"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"So far\" means up to now, and it isn't finished.",
+      "es": "«So far» = hasta ahora; no ha terminado."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "Why is she proudest of the twelve teachers?",
+     "options": [
+      "They can work without her.",
+      "They were her best students.",
+      "They paid for the workshops."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"That's when it stopped being about me.\"",
+      "es": "«That's when it stopped being about me»."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "gap",
+     "prompt": "I've worked with more than sixty schools so ___.",
+     "accept": [
+      "far"
+     ],
+     "explanation": {
+      "en": "So far = up to now.",
+      "es": "So far = hasta ahora."
+     }
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "Since then I've set up my own science workshops.",
+     "accept": [
+      "Since then I've set up my own science workshops."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Results, not dates: so far, already, over the last few years",
+   "explanation": {
+    "en": "For achievements that still matter, use the present perfect without a date: I've trained twelve teachers. If you give the date, change to the simple past: I trained them last year. Useful expressions with the present perfect: so far, already, over the last few years, since then, this year (if it isn't finished).",
+    "es": "Para logros que siguen importando usa el present perfect sin fecha: I've trained twelve teachers. Si das la fecha, pasa al pasado simple: I trained them last year. Expresiones útiles con present perfect: so far, already, over the last few years, since then, this year (si no ha terminado)."
+   },
+   "table": {
+    "head": [
+     "No date: it still matters",
+     "Date: it's history"
+    ],
+    "rows": [
+     [
+      "I've written two reports.",
+      "I wrote two reports in May."
+     ],
+     [
+      "She's managed large teams.",
+      "She managed a team of ten until 2022."
+     ],
+     [
+      "Sales have gone up this year.",
+      "Sales went up last year."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Over the last two years, we've doubled the number of visitors.",
+     "es": "En los últimos dos años hemos duplicado el número de visitantes."
+    },
+    {
+     "en": "I left in March, and since then I've worked for myself.",
+     "es": "Me fui en marzo y desde entonces trabajo por mi cuenta."
+    }
+   ],
+   "watchOut": {
+    "en": "Never put a finished date after the present perfect: \"I have finished in 2019\" is wrong; say I finished in 2019.",
+    "es": "Nunca pongas una fecha terminada con present perfect: «I have finished in 2019» es incorrecto; di I finished in 2019."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "In 2018 I ___ (set) up my first company.",
+     "accept": [
+      "set"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "have set"
+       ],
+       "feedback": {
+        "en": "In 2018 is a finished date: simple past.",
+        "es": "In 2018 es una fecha terminada: pasado simple."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Set doesn't change: set – set – set.",
+      "es": "Set no cambia: set – set – set."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "So far this year we ___ (receive) four hundred applications.",
+     "accept": [
+      "have received",
+      "'ve received"
+     ],
+     "explanation": {
+      "en": "So far + present perfect.",
+      "es": "So far + present perfect."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Which one is wrong?",
+     "options": [
+      "I've met her in 2015.",
+      "I've met her twice.",
+      "I met her in 2015."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A date needs the simple past.",
+      "es": "Con fecha, pasado simple."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"Things have changed ___ the last few years.\"",
+     "options": [
+      "over",
+      "since",
+      "during of"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Over the last few years = up to now.",
+      "es": "Over the last few years = hasta ahora."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "A short professional profile",
+   "prompt": "Write a professional profile of 90–120 words for your CV or website. Say who you are, two things you've achieved, one past job or course with its date, and what you're looking for now.",
+   "promptEs": "Escribe un perfil profesional de 90–120 palabras para tu CV o web. Di quién eres, dos logros, un trabajo o curso pasado con su fecha y qué buscas ahora.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 85,
+     "label": {
+      "en": "At least 85 words",
+      "es": "Al menos 85 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 135,
+     "label": {
+      "en": "No more than 135 words",
+      "es": "No más de 135 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(have|has|'ve|'s) \\w+"
+     ],
+     "label": {
+      "en": "An achievement in the present perfect",
+      "es": "Un logro en present perfect"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(in|from|until|between) (19|20)\\d\\d\\b"
+     ],
+     "label": {
+      "en": "A past job or course with a date",
+      "es": "Un trabajo o curso pasado con fecha"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(looking for|would like|'d like|hope to|interested in)\\b"
+     ],
+     "label": {
+      "en": "What you want now",
+      "es": "Qué buscas ahora"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "There are facts or numbers, not only adjectives.",
+      "es": "Hay hechos o cifras, no solo adjetivos."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "Dates go with the simple past.",
+      "es": "Las fechas van con pasado simple."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "I'm a physiotherapist with a special interest in older patients. Over the last six years I've helped more than four hundred people to walk again after an operation.\n\nI studied at the University of Seville and finished my degree in 2017. From 2017 to 2021 I worked in a private clinic, where I set up a free exercise class for people over seventy. Since then I've trained eight colleagues, and three hospitals have copied the idea.\n\nI speak Spanish and English, and I'm learning Portuguese very slowly. I'm looking for a team that believes, as I do, that nobody is too old to dance at a wedding."
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Three moments",
+   "repeat": [
+    {
+     "text": "I worked in a laboratory for four years.",
+     "es": "Trabajé cuatro años en un laboratorio."
+    },
+    {
+     "text": "Since then, I've set up my own workshops.",
+     "es": "Desde entonces he creado mis propios talleres."
+    },
+    {
+     "text": "I've worked with more than sixty schools so far.",
+     "es": "Hasta ahora he trabajado con más de sesenta escuelas."
+    }
+   ],
+   "challenge": {
+    "prompt": "Summarise your experience in three moments: how you started, what changed and what you've done since then. Work, studies, volunteering and family life all count.",
+    "promptEs": "Resume tu experiencia en tres momentos: cómo empezaste, qué cambió y qué has hecho desde entonces. Trabajo, estudios, voluntariado y vida familiar cuentan.",
+    "seconds": [
+     75,
+     120
+    ],
+    "prepare": [
+     "I started as…",
+     "then…",
+     "since then I've…",
+     "so far",
+     "I'm proudest of…"
+    ],
+    "model": "I started out in my uncle's garage when I was sixteen. I wasn't very good with engines, but I was good at explaining to customers why their cars were so expensive to repair. Then, in 2016, my uncle got ill, and I ran the business for eight months. I made plenty of mistakes. I forgot to pay the electricity bill, for example. But I learned more than in any course. Since then I've studied accounting in the evenings, and I've helped four small companies to organise their money. I'm proudest of the garage, though. It was losing money when I took over, and it's still open today. So far, nobody has forgotten the electricity bill again.",
+    "followUps": [
+     "What was the hardest moment?",
+     "What have you learned about yourself?",
+     "What would you like to have done in five years?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used dates with the simple past and results with the present perfect.",
+      "es": "Usé fechas con pasado simple y resultados con present perfect."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I explained what changed, not only what I did.",
+      "es": "Expliqué qué cambió, no solo qué hice."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Terminé la carrera en 2019.\" I ___ my degree in 2019.",
+     "accept": [
+      "finished",
+      "completed",
+      "got"
+     ],
+     "explanation": {
+      "en": "In 2019 is finished: simple past.",
+      "es": "In 2019 ya terminó: pasado simple."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Hasta ahora hemos vendido cien.\" So far we ___ a hundred.",
+     "accept": [
+      "have sold",
+      "'ve sold"
+     ],
+     "explanation": {
+      "en": "So far + present perfect.",
+      "es": "So far + present perfect."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"The factory closed and I lost my job.\" I was…",
+     "options": [
+      "made redundant.",
+      "fired for a mistake.",
+      "promoted."
+     ],
+     "answer": 0,
+     "vocab": "w11-be-made-redundant"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "\"Llevan un restaurante en Leeds.\" They ___ a restaurant in Leeds.",
+     "accept": [
+      "run",
+      "manage"
+     ],
+     "vocab": "w11-run"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "She",
+      "has",
+      "improved",
+      "her",
+      "English",
+      "a",
+      "lot",
+      "this",
+      "year."
+     ],
+     "accept": [
+      "She has improved her English a lot this year."
+     ],
+     "vocab": "w11-improve"
+    }
+   ]
+  }
+ ]
+}

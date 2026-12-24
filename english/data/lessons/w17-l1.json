@@ -1,0 +1,577 @@
+{
+ "id": "w17-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Fast conversations",
+ "level": "B2",
+ "week": 17,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can follow fast conversation by hearing reduced words as whole chunks.",
+   "es": "Puedo seguir una conversación rápida oyendo las palabras reducidas como bloques."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w17-i-mean",
+  "w17-sort-of",
+  "w17-or-something",
+  "w17-hang-on",
+  "w17-be-on-about",
+  "w17-miss-the-gist",
+  "w17-pick-up-on"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Don't ask for slower English every time. Listen three times to the same ten seconds: gist, chunks, then every sound.",
+  "es": "No pidas siempre inglés más lento. Escucha tres veces los mismos diez segundos: idea, bloques y luego cada sonido."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "pronunciation",
+   "title": "What disappears at full speed",
+   "focus": "Weak forms and lost sounds in natural British speech",
+   "tip": {
+    "en": "Fast English isn't careless; it's economical. Grammar words shrink: \"have\" becomes /əv/, \"to\" /tə/, \"them\" /əm/. T and D disappear between consonants: \"last night\" /lɑːs naɪt/. Whole phrases melt: \"I don't know\" /aɪ dəˈnəʊ/, \"What are you doing?\" /ˈwɒtʃə ˈduːɪn/. You don't have to speak like this, but you need to expect it.",
+    "es": "El inglés rápido no es descuidado, es económico. Las palabras gramaticales se encogen: «have» /əv/, «to» /tə/, «them» /əm/. T y D desaparecen entre consonantes: «last night» /lɑːs naɪt/. Hay frases que se funden: «I don't know» /aɪ dəˈnəʊ/, «What are you doing?» /ˈwɒtʃə ˈduːɪn/. No tienes que hablar así, pero sí esperarlo."
+   },
+   "repeat": [
+    {
+     "text": "I should've told them last night.",
+     "es": "Debería habérselo dicho anoche.",
+     "ipa": "aɪ ˈʃʊdəv ˈtəʊld əm lɑːs ˈnaɪt"
+    },
+    {
+     "text": "What are you going to do about it?",
+     "es": "¿Qué vas a hacer al respecto?",
+     "ipa": "ˈwɒtʃə ɡənə ˈduː əˌbaʊt ɪt"
+    },
+    {
+     "text": "I don't know what he's on about.",
+     "es": "No sé de qué habla.",
+     "ipa": "aɪ dəˈnəʊ wɒt ɪz ˈɒn əˌbaʊt"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "dictation",
+     "audio": "I should've told them last night.",
+     "accept": [
+      "I should've told them last night."
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "You hear /ˈkʊdəv bɪn ˈwɜːs/. The speaker is saying…",
+     "options": [
+      "It could have been worse.",
+      "It could be a nurse.",
+      "It couldn't be worse."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Could have been > /ˈkʊdəv bɪn/.",
+      "es": "Could have been > /ˈkʊdəv bɪn/."
+     }
+    },
+    {
+     "id": "p3",
+     "type": "mcq",
+     "prompt": "In \"next door\", which sound usually disappears?",
+     "options": [
+      "The t",
+      "The k",
+      "The d"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The t sits between two consonants: /neks dɔː/.",
+      "es": "La t está entre dos consonantes: /neks dɔː/."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "vocab",
+   "title": "Conversational glue",
+   "items": [
+    "w17-i-mean",
+    "w17-sort-of",
+    "w17-or-something",
+    "w17-hang-on",
+    "w17-be-on-about",
+    "w17-miss-the-gist",
+    "w17-pick-up-on"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"He's a biologist or something\" tells you that the speaker…",
+     "options": [
+      "isn't sure of the exact job.",
+      "thinks biology is boring.",
+      "knows him extremely well."
+     ],
+     "answer": 0,
+     "vocab": "w17-or-something"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "___ on, did you say Tuesday or Thursday?",
+     "accept": [
+      "Hang",
+      "Hold"
+     ],
+     "vocab": "w17-hang-on"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"What are you on about?\" is closest to…",
+     "options": [
+      "What on earth do you mean?",
+      "Which book are you reading?",
+      "Where are you standing?"
+     ],
+     "answer": 0,
+     "vocab": "w17-be-on-about"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "I didn't understand every word, but I got the ___.",
+     "accept": [
+      "gist"
+     ],
+     "vocab": "w17-miss-the-gist"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "She noticed that he was upset, although he said nothing. She…",
+     "options": [
+      "picked up on it.",
+      "missed the gist.",
+      "hung on."
+     ],
+     "answer": 0,
+     "vocab": "w17-pick-up-on"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "listening",
+   "title": "The missing trombone",
+   "lines": [
+    {
+     "speaker": "Jools",
+     "text": "You'll never guess what I left on the train.",
+     "es": "Ni te imaginas lo que me dejé en el tren.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bex",
+     "text": "Not your phone again.",
+     "es": "No me digas que el celular otra vez.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Jools",
+     "text": "Worse. My trombone.",
+     "es": "Peor. El trombón.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bex",
+     "text": "Your… hang on, how d'you leave a trombone? It's the size of a child!",
+     "es": "Tu… espera, ¿cómo te dejas un trombón? ¡Es del tamaño de un niño!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Jools",
+     "text": "I know! I mean, I'd put it up on the rack, and I was sort of half asleep, and then it was my stop, and…",
+     "es": "¡Ya! O sea, lo había puesto en el portaequipajes, iba como medio dormido, llegó mi parada y…",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bex",
+     "text": "So it's gone.",
+     "es": "Así que lo has perdido.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Jools",
+     "text": "Well, that's the thing. I rang lost property, and this bloke goes, \"Can you describe it, sir?\"",
+     "es": "Bueno, ahí está la cosa. Llamé a objetos perdidos y un tipo me dice: «¿Puede describirlo, señor?».",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bex",
+     "text": "No!",
+     "es": "¡No!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Jools",
+     "text": "And I could hear it. In the background. Somebody was playing it. Badly.",
+     "es": "Y lo oía. De fondo. Alguien lo estaba tocando. Mal.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bex",
+     "text": "Oh, that's brilliant. So you got it back?",
+     "es": "Ay, qué bueno. ¿Y lo recuperaste?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Jools",
+     "text": "Eventually. They'd got quite attached to it.",
+     "es": "Al final sí. Le habían cogido bastante cariño.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Two old friends talk fast and interrupt each other. First listening: where was the trombone? Don't stop the audio.",
+    "es": "Dos viejos amigos hablan rápido y se interrumpen. Primera escucha: ¿dónde estaba el trombón? No pares el audio."
+   },
+   "shadow": [
+    3,
+    4,
+    8
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why did he forget it?",
+     "options": [
+      "He was tired and got off in a hurry.",
+      "He was talking on his phone.",
+      "Somebody moved it to another seat."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Half asleep\", and then his stop came.",
+      "es": "«Half asleep», y llegó su parada."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "\"This bloke goes, 'Can you describe it?'\" Here goes means…",
+     "options": [
+      "says.",
+      "leaves.",
+      "plays."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "In informal stories, goes introduces direct speech.",
+      "es": "En relatos informales, goes introduce lo que alguien dice."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How did he know the trombone was there?",
+     "options": [
+      "Someone was playing it.",
+      "The man described it to him.",
+      "He saw it in a photograph."
+     ],
+     "answer": 0,
+     "quote": [
+      "And I could hear it. In the background. Somebody was playing it. Badly."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "\"They'd got quite attached to it\" suggests, as a joke, that…",
+     "options": [
+      "they were sorry to give it back.",
+      "they had tied it to a wall.",
+      "they wanted some money for it."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Attached to = fond of.",
+      "es": "Attached to = encariñado con."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "You'll never guess what I left on the train.",
+     "accept": [
+      "You'll never guess what I left on the train."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "grammar",
+   "title": "Spoken grammar: ellipsis and headers",
+   "explanation": {
+    "en": "Conversation drops words that everybody can recover: (Are you) coming? (I) don't know. (Have you) seen Bex? It also puts the topic first and then uses a pronoun: That bloke at the station, he was playing it. These forms are normal in speech, and wrong in an essay. For listeners the rule is: if the beginning of a sentence is missing, look for a missing subject (I, you, it) and auxiliary.",
+    "es": "La conversación omite palabras recuperables: (Are you) coming? (I) don't know. (Have you) seen Bex? También adelanta el tema y sigue con pronombre: That bloke at the station, he was playing it. Son normales al hablar y erróneas en un ensayo. Para escuchar: si falta el comienzo de una frase, busca un sujeto (I, you, it) y un auxiliar."
+   },
+   "table": {
+    "head": [
+     "You hear",
+     "Full form"
+    ],
+    "rows": [
+     [
+      "Coming?",
+      "Are you coming?"
+     ],
+     [
+      "Seen my keys?",
+      "Have you seen my keys?"
+     ],
+     [
+      "Doesn't matter.",
+      "It doesn't matter."
+     ],
+     [
+      "Been here before?",
+      "Have you been here before?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Fancy a coffee?",
+     "es": "¿Quieres un café?"
+    },
+    {
+     "en": "My brother, he never answers his phone.",
+     "es": "Mi hermano nunca contesta al teléfono."
+    }
+   ],
+   "watchOut": {
+    "en": "You can drop the subject and auxiliary at the start, but not in the middle: \"I don't know if coming\" is wrong.",
+    "es": "Puedes omitir sujeto y auxiliar al inicio, no en medio: «I don't know if coming» es incorrecto."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "\"Finished yet?\" The full question is…",
+     "options": [
+      "Have you finished yet?",
+      "Are you finished it yet?",
+      "Do you finish yet?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Yet + participle: have you.",
+      "es": "Yet + participio: have you."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"Want some help?\" The missing words are…",
+     "options": [
+      "Do you",
+      "Are you",
+      "Have you"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Want is a base form, so do you.",
+      "es": "Want es forma base: do you."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "Complete the full form: \"Raining again.\" > ___ raining again.",
+     "accept": [
+      "It's",
+      "It is"
+     ],
+     "explanation": {
+      "en": "The subject it and is have disappeared.",
+      "es": "Han desaparecido it e is."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "In which text is \"Can't come. Sorry!\" acceptable?",
+     "options": [
+      "A message to a friend",
+      "A letter to a court",
+      "A research article"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Ellipsis belongs to informal, shared contexts.",
+      "es": "La elipsis va en contextos informales y compartidos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Say it at two speeds",
+   "repeat": [
+    {
+     "text": "You'll never guess what happened.",
+     "es": "Ni te imaginas lo que pasó."
+    },
+    {
+     "text": "I mean, it was sort of my fault.",
+     "es": "O sea, fue un poco culpa mía."
+    },
+    {
+     "text": "Hang on, how d'you lose a trombone?",
+     "es": "Espera, ¿cómo se pierde un trombón?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Tell a friend about something you lost or nearly lost. Speak in chunks, use at least two pieces of conversational glue, quote someone and include a small surprise. Then repeat the first twenty seconds, faster and with more links between the words.",
+    "promptEs": "Cuenta a un amigo algo que perdiste o casi. Habla en bloques, usa al menos dos muletillas naturales, cita a alguien e incluye una sorpresa. Luego repite los primeros veinte segundos más rápido y enlazando más.",
+    "seconds": [
+     70,
+     110
+    ],
+    "think": "Hear the story in your head as a chat, not as a report.",
+    "prepare": [
+     "you'll never guess…",
+     "I mean / sort of",
+     "quote",
+     "surprise",
+     "faster version"
+    ],
+    "model": "You'll never guess where I found my passport. So I'm flying to Lisbon at six in the morning, right, and at midnight it's just not there. I looked everywhere. I mean everywhere, I even looked in the oven. My flatmate comes out in his pyjamas and he goes, \"When did you last have it?\" Really helpful, thanks. So I sort of gave up, sat down on the floor and opened the book I was going to take, to calm myself down. And there it was. Page ninety. I'd been using it as a bookmark for about three weeks. The worst thing is, I don't even like the book. Hang on, it gets better. When I got to the airport, the flight had been cancelled anyway. So I finished the book.",
+    "followUps": [
+     "What do you do first when you lose something?",
+     "Would you tell this story in the same way to your boss?",
+     "What's the strangest thing you've found?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I grouped words into chunks instead of separating them.",
+      "es": "Agrupé las palabras en bloques."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My fillers sounded natural and weren't in every sentence.",
+      "es": "Mis muletillas sonaron naturales y no en cada frase."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "Full form: \"Seen my glasses?\" > ___ you seen my glasses?",
+     "accept": [
+      "Have"
+     ],
+     "explanation": {
+      "en": "Seen is a participle: have.",
+      "es": "Seen es un participio: have."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "/ˈʃʊdəv/ is…",
+     "options": [
+      "should have.",
+      "should of course.",
+      "shouldn't."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "/əv/ after should is always have.",
+      "es": "/əv/ después de should es siempre have."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "He's a dentist ___ something. I'm not sure.",
+     "accept": [
+      "or"
+     ],
+     "vocab": "w17-or-something"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "She picked up ___ his mood straight away.",
+     "accept": [
+      "on"
+     ],
+     "vocab": "w17-pick-up-on"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I",
+      "should",
+      "have",
+      "told",
+      "them",
+      "last",
+      "night."
+     ],
+     "accept": [
+      "I should have told them last night."
+     ]
+    }
+   ]
+  }
+ ]
+}

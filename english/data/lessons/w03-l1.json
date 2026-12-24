@@ -1,0 +1,490 @@
+{
+ "id": "w03-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "My family",
+ "level": "A1",
+ "week": 3,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can say who is in my family and what we have.",
+   "es": "Puedo decir quiénes forman mi familia y qué tenemos."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w03-parents",
+  "w03-mother",
+  "w03-father",
+  "w03-brother",
+  "w03-sister",
+  "w03-son",
+  "w03-daughter",
+  "w03-children",
+  "w03-husband",
+  "w03-wife",
+  "w03-grandmother",
+  "w03-aunt",
+  "w03-uncle",
+  "w03-cousin"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "To talk about family, you need two small tools: have / has and 's. \"I have a brother. My brother's name is Leo.\"",
+  "es": "Para hablar de la familia necesitas dos herramientas: have / has y 's. «I have a brother. My brother's name is Leo.»"
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "My family",
+   "items": [
+    "w03-parents",
+    "w03-mother",
+    "w03-father",
+    "w03-brother",
+    "w03-sister",
+    "w03-son",
+    "w03-daughter",
+    "w03-children",
+    "w03-husband",
+    "w03-wife",
+    "w03-grandmother",
+    "w03-aunt",
+    "w03-uncle",
+    "w03-cousin"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "Your mother's son is your…",
+     "options": [
+      "brother",
+      "husband",
+      "uncle"
+     ],
+     "answer": 0,
+     "vocab": "w03-brother"
+    },
+    {
+     "id": "v2",
+     "type": "mcq",
+     "prompt": "\"I have two children: a boy and a girl.\" = \"I have a son and a ___.\"",
+     "options": [
+      "daughter",
+      "wife",
+      "sister"
+     ],
+     "answer": 0,
+     "vocab": "w03-daughter"
+    },
+    {
+     "id": "v3",
+     "type": "gap",
+     "prompt": "My mother's mother is my ___.",
+     "accept": [
+      "grandmother",
+      "grandma"
+     ],
+     "vocab": "w03-grandmother"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "\"Mis padres\" in English is…",
+     "options": [
+      "my parents",
+      "my fathers",
+      "my relatives"
+     ],
+     "answer": 0,
+     "vocab": "w03-parents"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "Laura is married to Tom. Tom is Laura's ___.",
+     "accept": [
+      "husband"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "wife"
+       ],
+       "feedback": {
+        "en": "Tom is a man: husband. Laura is his wife.",
+        "es": "Tom es hombre: husband. Laura es su wife."
+       }
+      }
+     ],
+     "vocab": "w03-husband"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "A photo on the phone",
+   "lines": [
+    {
+     "speaker": "Carlos",
+     "text": "Is this your family?",
+     "es": "¿Esta es tu familia?"
+    },
+    {
+     "speaker": "Mia",
+     "text": "Yes! This is my mom, and this is my brother, Ben.",
+     "es": "¡Sí! Esta es mi mamá y este es mi hermano, Ben."
+    },
+    {
+     "speaker": "Carlos",
+     "text": "Who is the little girl?",
+     "es": "¿Quién es la niña?"
+    },
+    {
+     "speaker": "Mia",
+     "text": "That's Ruby. She's Ben's daughter. She's four.",
+     "es": "Es Ruby. Es la hija de Ben. Tiene cuatro años."
+    },
+    {
+     "speaker": "Carlos",
+     "text": "So you're an aunt!",
+     "es": "¡Entonces eres tía!"
+    },
+    {
+     "speaker": "Mia",
+     "text": "I am! Do you have brothers or sisters?",
+     "es": "¡Sí! ¿Tú tienes hermanos?"
+    },
+    {
+     "speaker": "Carlos",
+     "text": "I have three sisters and one very small bathroom.",
+     "es": "Tengo tres hermanas y un baño muy pequeño."
+    }
+   ],
+   "intro": {
+    "en": "Mia shows Carlos a photo. Who are the people?",
+    "es": "Mia le enseña una foto a Carlos. ¿Quiénes son?"
+   },
+   "shadow": [
+    1,
+    3,
+    6
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Who is Ruby?",
+     "options": [
+      "Ben's daughter",
+      "Mia's daughter",
+      "Mia's sister"
+     ],
+     "answer": 0,
+     "quote": [
+      "That's Ruby. She's Ben's daughter. She's four."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How old is Ruby?",
+     "options": [
+      "Four",
+      "Forty",
+      "Fourteen"
+     ],
+     "answer": 0,
+     "quote": [
+      "That's Ruby. She's Ben's daughter. She's four."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Carlos says \"one very small bathroom\". Why is it funny?",
+     "options": [
+      "Four people share it every morning.",
+      "He doesn't like Mia's new house.",
+      "He is a very small man."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Three sisters and Carlos: four people and one bathroom!",
+      "es": "Tres hermanas y Carlos: ¡cuatro personas y un baño!"
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "She's Ben's daughter.",
+     "accept": [
+      "She's Ben's daughter.",
+      "She is Ben's daughter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Have, has and 's",
+   "explanation": {
+    "en": "Use have with I, you, we, they. Use has with he, she, it. To say that something belongs to a person, write the person + 's: Ben's daughter, my sister's car. After a plural in -s, write only the apostrophe: my parents' house. The order is the opposite of Spanish.",
+    "es": "Usa have con I, you, we, they. Usa has con he, she, it. Para decir de quién es algo, escribe la persona + 's: Ben's daughter, my sister's car. Tras un plural en -s, escribe solo el apóstrofo: my parents' house. El orden es el contrario del español."
+   },
+   "table": {
+    "head": [
+     "Spanish order",
+     "English order"
+    ],
+    "rows": [
+     [
+      "la hija de Ben",
+      "Ben's daughter"
+     ],
+     [
+      "el carro de mi hermana",
+      "my sister's car"
+     ],
+     [
+      "los padres de Ana",
+      "Ana's parents"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "My brother has two dogs.",
+     "es": "Mi hermano tiene dos perros."
+    },
+    {
+     "en": "What is your father's name?",
+     "es": "¿Cómo se llama tu padre?"
+    }
+   ],
+   "watchOut": {
+    "en": "For age, use be: \"I am 20\", not \"I have 20 years\".",
+    "es": "Para la edad usa be: «I am 20», no «I have 20 years»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "My sister ___ a new apartment.",
+     "accept": [
+      "has"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "have"
+       ],
+       "feedback": {
+        "en": "She → has.",
+        "es": "She → has."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "My sister = she: has.",
+      "es": "My sister = she: has."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"La casa de mis abuelos\":",
+     "options": [
+      "my grandparents' house",
+      "the house my grandparents",
+      "my house's grandparents"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Plural in -s takes only the apostrophe: grandparents'.",
+      "es": "El plural en -s lleva solo el apóstrofo: grandparents'."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "My son is ten years old.",
+      "My son has ten years.",
+      "My son have ten years old."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Age uses be.",
+      "es": "La edad se dice con be."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "What",
+      "is",
+      "your",
+      "brother's",
+      "name?"
+     ],
+     "accept": [
+      "What is your brother's name?",
+      "What's your brother's name?"
+     ],
+     "explanation": {
+      "en": "Your brother's name: first the person.",
+      "es": "Your brother's name: primero la persona."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "gap",
+     "prompt": "We ___ two cats and a bird.",
+     "accept": [
+      "have",
+      "'ve got",
+      "have got"
+     ],
+     "explanation": {
+      "en": "we → have.",
+      "es": "we → have."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "My family in one minute",
+   "repeat": [
+    {
+     "text": "This is my sister. Her name is Clara.",
+     "es": "Esta es mi hermana. Se llama Clara."
+    },
+    {
+     "text": "She has two sons.",
+     "es": "Ella tiene dos hijos."
+    },
+    {
+     "text": "My parents' house is small, but I love it.",
+     "es": "La casa de mis padres es pequeña, pero me encanta."
+    }
+   ],
+   "challenge": {
+    "prompt": "Look at a family photo (or think of one). Present three people: name, relation, age and one thing they have. If you prefer, invent a family.",
+    "promptEs": "Mira una foto de familia (o imagina una). Presenta a tres personas: nombre, relación, edad y algo que tienen. Si prefieres, inventa una familia.",
+    "seconds": [
+     30,
+     60
+    ],
+    "think": "Look around you. Say \"This is my mother's…\", \"This is my brother's…\" in your head.",
+    "prepare": [
+     "Who is this?",
+     "How old?",
+     "What does he or she have?"
+    ],
+    "model": "This is my family. This is my mother, Rosa. She is 58 and she has a small shop. This is my brother, Iván. He is 30. He has a big motorcycle, and my mother doesn't like it! And this is Iván's daughter, Sol. She is two. She has my grandmother's eyes.",
+    "followUps": [
+     "What is your best friend's name?",
+     "Do you have any pets?",
+     "Who is the funny person in your family?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I said he has and she has.",
+      "es": "Dije he has y she has."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used 's for people.",
+      "es": "Usé 's con personas."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"El hijo de Ana\": ___ son",
+     "accept": [
+      "Ana's"
+     ],
+     "vocab": "w03-son"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Ella tiene una hermana.\" She ___ a sister.",
+     "accept": [
+      "has"
+     ],
+     "vocab": "w03-sister"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Los hijos de Ana (un niño y una niña)\" =",
+     "options": [
+      "Ana's children",
+      "the children Ana",
+      "Ana's parents"
+     ],
+     "answer": 0,
+     "vocab": "w03-children"
+    },
+    {
+     "id": "q4",
+     "type": "dictation",
+     "audio": "My brother's wife is a teacher.",
+     "accept": [
+      "My brother's wife is a teacher.",
+      "My brother's wife's a teacher"
+     ],
+     "vocab": "w03-wife"
+    }
+   ]
+  }
+ ]
+}

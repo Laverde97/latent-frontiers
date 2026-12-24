@@ -1,0 +1,162 @@
+{
+ "id": "d-w03-tell-me-about-them",
+ "title": "Tell me about them",
+ "level": "A1",
+ "minutes": 4,
+ "goal": {
+  "en": "Talk about a person and your neighborhood, and ask a question back.",
+  "es": "Hablar de una persona y de tu barrio, y devolver una pregunta."
+ },
+ "setting": {
+  "en": "You start a new class. Emily sits next to you and wants to know you.",
+  "es": "Empiezas una clase nueva. Emily se sienta a tu lado y quiere conocerte."
+ },
+ "roles": {
+  "bot": "Emily"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Hi! Who is that in the photo on your phone?",
+   "es": "¡Hola! ¿Quién es el de la foto de tu celular?",
+   "options": [
+    {
+     "text": "That's my brother, Dani. He's 19, and he's really funny.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "Relation, age and personality. Lovely.",
+      "es": "Relación, edad y carácter. Muy bien."
+     }
+    },
+    {
+     "text": "That's my brother.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Correct. Add one more thing about him.",
+      "es": "Correcto. Añade algo más sobre él."
+     }
+    },
+    {
+     "text": "He is my brother, he has 19 years.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "Age with be: \"He's 19.\"",
+      "es": "La edad con be: «He's 19»."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "He looks nice! What does he do?",
+   "es": "¡Parece simpático! ¿A qué se dedica?",
+   "options": [
+    {
+     "text": "He's a waiter, and he studies at night.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "His job and one more detail. Great.",
+      "es": "Su profesión y un detalle más. Muy bien."
+     }
+    },
+    {
+     "text": "He works in a restaurant.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good. You can also name the job: \"He's a waiter.\"",
+      "es": "Bien. También puedes decir la profesión: «He's a waiter»."
+     }
+    },
+    {
+     "text": "He's waiter.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "Jobs need a: \"He's a waiter.\"",
+      "es": "Las profesiones llevan a: «He's a waiter»."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "And where do you live? Is it near here?",
+   "es": "¿Y tú dónde vives? ¿Cerca de aquí?",
+   "options": [
+    {
+     "text": "Yes, I live across from the park. There are two good cafés on my street.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "You invite her to talk more.",
+      "es": "La invitas a seguir hablando."
+     }
+    },
+    {
+     "text": "Yes, near the park.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Clear. What is there near your house?",
+      "es": "Claro. ¿Qué hay cerca de tu casa?"
+     }
+    },
+    {
+     "text": "Yes. In my street have two cafés.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "Hay = there are: \"There are two cafés on my street.\"",
+      "es": "Hay = there are: «There are two cafés on my street»."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "I love cafés!",
+   "es": "¡Me encantan los cafés!",
+   "options": [
+    {
+     "text": "Me too! Do you live near here?",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "You ask a question back. That is a real conversation.",
+      "es": "Devuelves la pregunta. Eso es una conversación de verdad."
+     }
+    },
+    {
+     "text": "Me too.",
+     "next": "f",
+     "fit": "ok",
+     "feedback": {
+      "en": "Nice. Now ask her something.",
+      "es": "Bien. Ahora pregúntale algo."
+     }
+    },
+    {
+     "text": "I too.",
+     "next": "f",
+     "fit": "off",
+     "feedback": {
+      "en": "Say \"Me too!\"",
+      "es": "Di «Me too!»."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Yes, five minutes from here. Coffee after class?",
+   "es": "Sí, a cinco minutos. ¿Un café después de clase?",
+   "end": true
+  },
+  "f": {
+   "say": "I live near here too, five minutes away. Coffee after class?",
+   "es": "Yo también vivo cerca, a cinco minutos. ¿Un café después de clase?",
+   "end": true
+  }
+ }
+}

@@ -1,0 +1,451 @@
+{
+ "id": "w14-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Semi-spontaneous conversation",
+ "level": "B1",
+ "week": 14,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can take part in a conversation about a topic I've read about, without a script.",
+   "es": "Puedo participar sin guion en una conversación sobre un tema del que he leído."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w14-what-i-mean-is",
+  "w14-thats-not-quite-what-i-meant",
+  "w14-to-a-certain-extent",
+  "w14-bring-up",
+  "w14-get-off-topic",
+  "w14-what-about-you",
+  "w14-depend-on"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Prepare ideas, not sentences. Sentences you learn by heart disappear when the first question arrives.",
+  "es": "Prepara ideas, no frases. Las frases aprendidas de memoria desaparecen con la primera pregunta."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "reading",
+   "title": "Two views on phones at the table",
+   "text": "**For:** At our house there's a bowl by the door. Phones go in when you arrive and come out when you leave. At first my teenagers behaved as if I'd asked for their kidneys. Now they defend the bowl more than I do. Last Sunday my son told a guest, very politely, that the bowl was waiting for him. Why does it work? Because the rule is for everybody, including me, and because dinner lasts forty minutes, not forty years. In that time we've learned that my daughter wants to be a pilot and that my husband hates my soup. You don't learn that from a screen. (Annika, 48)\n\n**Against:** I understand the bowl, but I don't like it. My mother lives alone, seven hours away. My phone on the table isn't a toy; it's a door that I leave open for her. And sometimes the phone brings people together. Last month nobody could remember the name of an actor, we looked him up, and that led to the best conversation of the year. The problem isn't the object. It's what we do when a conversation gets a bit slow: we run away. If you ban phones, people will find another way to escape, like washing the dishes with great passion. I'd rather teach my children to notice when somebody needs them to look up. (Rashid, 39)",
+   "glossary": {
+    "ban": "prohibir",
+    "rule": "norma",
+    "guest": "invitado",
+    "bowl": "cuenco",
+    "kidney": "riñón"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "Why does Annika's rule work, in her opinion?",
+     "options": [
+      "It's fair and short.",
+      "Her children always obey.",
+      "She locks the phones away."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She mentions both reasons.",
+      "es": "Menciona ambos motivos."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why does Rashid keep his phone on the table?",
+     "options": [
+      "To be there for his mother",
+      "To find the names of actors",
+      "To escape from boring dinners"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It's \"a door that I leave open for her\".",
+      "es": "Es «a door that I leave open for her»."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What does Rashid think the real problem is?",
+     "options": [
+      "Escaping from slow moments",
+      "The number of phones at home",
+      "Bad manners in young people"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"We run away.\"",
+      "es": "«We run away»."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "On which point would both probably agree?",
+     "options": [
+      "Attention to other people matters.",
+      "Phones should be banned at home.",
+      "Children shouldn't have phones."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "They want the same thing by different routes.",
+      "es": "Quieren lo mismo por caminos distintos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "vocab",
+   "title": "Taking and giving the floor",
+   "items": [
+    "w14-what-i-mean-is",
+    "w14-thats-not-quite-what-i-meant",
+    "w14-to-a-certain-extent",
+    "w14-bring-up",
+    "w14-get-off-topic",
+    "w14-what-about-you",
+    "w14-depend-on"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "Your friend has misunderstood you. You say…",
+     "options": [
+      "That's not quite what I meant.",
+      "You're wrong, listen to me again.",
+      "We're getting off topic, I think."
+     ],
+     "answer": 0,
+     "vocab": "w14-thats-not-quite-what-i-meant"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "It depends ___ how old the children are.",
+     "accept": [
+      "on"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "of"
+       ],
+       "feedback": {
+        "en": "Depend on, never of.",
+        "es": "Depend on, nunca of."
+       }
+      }
+     ],
+     "vocab": "w14-depend-on"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"I agree to a certain extent\" means…",
+     "options": [
+      "I agree partly.",
+      "I agree completely.",
+      "I don't agree at all."
+     ],
+     "answer": 0,
+     "vocab": "w14-to-a-certain-extent"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "She brought ___ the question of safety.",
+     "accept": [
+      "up"
+     ],
+     "vocab": "w14-bring-up"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "Sorry, we're getting ___ topic. Let's go back to phones.",
+     "accept": [
+      "off"
+     ],
+     "vocab": "w14-get-off-topic"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Making something conditional: it depends, unless, as long as",
+   "explanation": {
+    "en": "In discussions, few things are always true. Limit your opinion with a condition: It's fine as long as everybody agrees. I'd ban them unless there's an emergency. It depends on the age / on how old they are. After depend on use a noun or a question word with normal order: It depends on what you need, not \"on what do you need\".",
+    "es": "En un debate, pocas cosas son siempre ciertas. Limita tu opinión con una condición: It's fine as long as everybody agrees. I'd ban them unless there's an emergency. It depends on the age / on how old they are. Tras depend on va un sustantivo o una interrogativa con orden normal: It depends on what you need, no «on what do you need»."
+   },
+   "table": {
+    "head": [
+     "Total",
+     "Limited"
+    ],
+    "rows": [
+     [
+      "Phones are bad.",
+      "Phones can be a problem if nobody sets limits."
+     ],
+     [
+      "I'd never do it.",
+      "I wouldn't do it unless I had to."
+     ],
+     [
+      "Yes.",
+      "Yes, as long as it's only for ten minutes."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "You can stay up late as long as you get up on time.",
+     "es": "Puedes acostarte tarde siempre que te levantes a tiempo."
+    },
+    {
+     "en": "It depends on who's asking.",
+     "es": "Depende de quién lo pregunte."
+    }
+   ],
+   "watchOut": {
+    "en": "Everybody, nobody and everyone take a singular verb: everybody agrees, not \"everybody agree\".",
+    "es": "Everybody, nobody y everyone van con verbo singular: everybody agrees, no «everybody agree»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "It depends on how much it costs.",
+      "It depends of how much it costs.",
+      "It depends on how much does it cost."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Depend on + normal word order.",
+      "es": "Depend on + orden normal."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "I don't mind phones as ___ as they're on silent.",
+     "accept": [
+      "long"
+     ],
+     "explanation": {
+      "en": "As long as = only if.",
+      "es": "As long as = siempre que."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "Everybody ___ (know) that it's a problem.",
+     "accept": [
+      "knows"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "know"
+       ],
+       "feedback": {
+        "en": "Everybody is singular in English: everybody knows.",
+        "es": "Everybody es singular en inglés: everybody knows."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Everybody + singular verb.",
+      "es": "Everybody + verbo singular."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"I wouldn't bring it up ___ she asked me.\"",
+     "options": [
+      "unless",
+      "as long",
+      "if not"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Unless she asked = only if she asked.",
+      "es": "Unless she asked = solo si preguntara."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "interaction",
+   "title": "Coffee with someone who disagrees",
+   "dialogue": "d-w14-coffee-with-someone-who-disagrees",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Think, say, adjust",
+   "repeat": [
+    {
+     "text": "It depends on how old they are.",
+     "es": "Depende de la edad que tengan."
+    },
+    {
+     "text": "That's not quite what I meant.",
+     "es": "No es exactamente lo que quería decir."
+    },
+    {
+     "text": "I agree to a certain extent.",
+     "es": "Estoy de acuerdo hasta cierto punto."
+    }
+   ],
+   "challenge": {
+    "prompt": "Should schools ban phones completely? Give a first opinion, imagine that someone misunderstands you and correct them, bring up one new aspect, and finish with a position that includes a condition.",
+    "promptEs": "¿Deberían los colegios prohibir totalmente los celulares? Da una primera opinión, imagina que alguien te malinterpreta y corrígelo, saca un aspecto nuevo y termina con una postura con condición.",
+    "seconds": [
+     75,
+     110
+    ],
+    "think": "Argue the opposite of your real opinion in your head for fifteen seconds.",
+    "prepare": [
+     "first opinion",
+     "what I mean is",
+     "one new aspect",
+     "as long as / unless"
+    ],
+    "model": "My first reaction is yes, ban them. I teach, and I'm tired of talking to the tops of heads. But hold on, that's not quite what I meant, because I don't want to go back to 1980 either. What I mean is, during lessons a phone should be in the bag unless the teacher needs it. I'd like to bring up something else, though: the ten-minute break. When we took the phones away in our school last year, the first week was very quiet and quite sad. By the third week they were playing cards. Cards! And some of the shy ones found it harder, not easier, because a phone had been their hiding place. So I'd ban them in class and at break, as long as there's something else to do and an adult who notices the child in the corner.",
+    "followUps": [
+     "What would the shy pupils say?",
+     "Should teachers follow the same rule?",
+     "At what age would you give a child a phone?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I limited my opinion with at least one condition.",
+      "es": "Maticé mi opinión con al menos una condición."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I corrected or explained myself without starting again.",
+      "es": "Me corregí o expliqué sin empezar de nuevo."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Depende del precio.\" It depends ___ the price.",
+     "accept": [
+      "on"
+     ],
+     "vocab": "w14-depend-on"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Hasta cierto punto\" = to a certain ___",
+     "accept": [
+      "extent",
+      "degree"
+     ],
+     "vocab": "w14-to-a-certain-extent"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"Fue ella quien sacó el tema.\"",
+     "options": [
+      "She brought it up.",
+      "She brought up it.",
+      "She took it out."
+     ],
+     "answer": 0,
+     "vocab": "w14-bring-up"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "You can come as long ___ you're quiet.",
+     "accept": [
+      "as"
+     ],
+     "explanation": {
+      "en": "As long as = only if.",
+      "es": "As long as = siempre que."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "What",
+      "I",
+      "mean",
+      "is",
+      "that",
+      "everybody",
+      "needs",
+      "a",
+      "rest."
+     ],
+     "accept": [
+      "What I mean is that everybody needs a rest."
+     ],
+     "vocab": "w14-what-i-mean-is"
+    }
+   ]
+  }
+ ]
+}

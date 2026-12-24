@@ -1,0 +1,539 @@
+{
+ "id": "w10-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Past Continuous",
+ "level": "B1",
+ "week": 10,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can set the scene of a story: where people were, what they were doing and what it felt like.",
+   "es": "Puedo ambientar una historia: dónde estaba la gente, qué hacía y qué se sentía."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w10-drizzle",
+  "w10-packed",
+  "w10-stare-at",
+  "w10-whisper",
+  "w10-lean-against",
+  "w10-queue",
+  "w10-in-the-background",
+  "w10-pitch-dark"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "A good story starts with a picture, not with an event. Give the listener two or three things that were already happening.",
+  "es": "Una buena historia empieza con una imagen, no con un suceso. Da a quien escucha dos o tres cosas que ya estaban ocurriendo."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Painting the picture",
+   "items": [
+    "w10-drizzle",
+    "w10-packed",
+    "w10-stare-at",
+    "w10-whisper",
+    "w10-lean-against",
+    "w10-queue",
+    "w10-in-the-background",
+    "w10-pitch-dark"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"We couldn't move. There were people even on the stairs of the train.\" The train was…",
+     "options": [
+      "packed",
+      "pitch dark",
+      "whispering"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Packed means completely full of people.",
+      "es": "Packed significa completamente lleno de gente."
+     },
+     "vocab": "w10-packed"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "It wasn't real rain. It was only ___, so we didn't open the umbrella.",
+     "accept": [
+      "drizzling",
+      "drizzle",
+      "a drizzle"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "raining"
+       ],
+       "feedback": {
+        "en": "It says it wasn't real rain: drizzling.",
+        "es": "Dice que no era lluvia de verdad: drizzling."
+       }
+      }
+     ],
+     "vocab": "w10-drizzle"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Why is that man ___ me? Have I got something on my face?\"",
+     "options": [
+      "staring at",
+      "leaning against",
+      "queuing for"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "You stare at someone when you look for a long time.",
+      "es": "Stare at: mirar a alguien durante mucho tiempo."
+     },
+     "vocab": "w10-stare-at"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "The baby was asleep, so we had to speak very quietly: we had to ___.",
+     "accept": [
+      "whisper"
+     ],
+     "vocab": "w10-whisper"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "Which detail would you add to describe a sound?",
+     "options": [
+      "A dog was barking in the background.",
+      "A dog was leaning against the background.",
+      "A dog was queuing in the background."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "In the background describes sounds or things that are not the main focus.",
+      "es": "In the background: sonidos o cosas que no son el centro de atención."
+     },
+     "vocab": "w10-in-the-background"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "The night of the power cut",
+   "lines": [
+    {
+     "speaker": "Gwen",
+     "text": "It was a Thursday in November, about eight o'clock. It was drizzling outside.",
+     "es": "Era un jueves de noviembre, sobre las ocho. Fuera lloviznaba.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Gwen",
+     "text": "I was making soup, and my son was doing his homework at the kitchen table. Well, he was drawing dinosaurs.",
+     "es": "Yo hacía sopa y mi hijo hacía los deberes en la mesa de la cocina. Bueno, dibujaba dinosaurios.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Imran",
+     "text": "Sounds cosy.",
+     "es": "Suena acogedor.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Gwen",
+     "text": "It was! The neighbours upstairs were arguing, as usual, and somebody was practising the trumpet.",
+     "es": "¡Lo era! Los vecinos de arriba discutían, como siempre, y alguien practicaba la trompeta.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Imran",
+     "text": "Poor you.",
+     "es": "Pobre.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Gwen",
+     "text": "And then, click. Everything stopped. The fridge, the television, even the argument.",
+     "es": "Y entonces, clic. Todo se paró. La nevera, la televisión, hasta la discusión.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Imran",
+     "text": "And the trumpet?",
+     "es": "¿Y la trompeta?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Gwen",
+     "text": "No, the trumpet carried on! It was pitch dark, and somebody was playing \"Happy Birthday\", very badly.",
+     "es": "¡No, la trompeta siguió! Estaba oscuro como boca de lobo y alguien tocaba «Cumpleaños feliz», muy mal.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Gwen remembers a power cut in her building. Listen without the text. How many people does she describe before the lights go out?",
+    "es": "Gwen recuerda un apagón en su edificio. Escucha sin texto. ¿A cuántas personas describe antes de que se vaya la luz?"
+   },
+   "shadow": [
+    1,
+    3,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What was Gwen's son really doing?",
+     "options": [
+      "Drawing",
+      "Homework",
+      "Playing the trumpet"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She corrects herself: \"Well, he was drawing dinosaurs.\"",
+      "es": "Se corrige: «Well, he was drawing dinosaurs»."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What usually happens upstairs?",
+     "options": [
+      "The neighbours argue.",
+      "The neighbours watch television.",
+      "The lights go out."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"As usual\" tells you it happens often.",
+      "es": "«As usual» indica que pasa a menudo."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why is the end funny?",
+     "options": [
+      "The trumpet didn't stop.",
+      "Everybody began to sing.",
+      "It was really Gwen's birthday."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Everything stopped except the trumpet.",
+      "es": "Todo se paró menos la trompeta."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "It was drizzling outside.",
+     "accept": [
+      "It was drizzling outside."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Past continuous: what was already happening",
+   "explanation": {
+    "en": "Use was/were + -ing for an action in progress at a past moment. It gives the background: it started before and we don't say when it finished. Use while or as to join two actions in progress. State verbs (know, like, want, be, have = possess) normally stay in the simple past: I knew him, not I was knowing him.",
+    "es": "Usa was/were + -ing para una acción en curso en un momento del pasado. Da el fondo: empezó antes y no decimos cuándo terminó. Usa while o as para unir dos acciones en curso. Los verbos de estado (know, like, want, be, have = poseer) van normalmente en pasado simple: I knew him, no I was knowing him."
+   },
+   "table": {
+    "head": [
+     "Form",
+     "Example"
+    ],
+    "rows": [
+     [
+      "+",
+      "It was raining. They were waiting."
+     ],
+     [
+      "–",
+      "I wasn't listening. We weren't sleeping."
+     ],
+     [
+      "?",
+      "What were you doing at ten? Was she working?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "At midnight I was still working.",
+     "es": "A medianoche yo seguía trabajando."
+    },
+    {
+     "en": "While I was cooking, the children were laying the table.",
+     "es": "Mientras yo cocinaba, los niños ponían la mesa."
+    }
+   ],
+   "watchOut": {
+    "en": "Spanish \"llovía\", \"cocinaba\" can be two different forms in English. In progress at that moment: it was raining. A habit: it rained every day, it used to rain.",
+    "es": "«Llovía», «cocinaba» pueden ser dos formas distintas en inglés. En curso en ese momento: it was raining. Una costumbre: it rained every day, it used to rain."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "At nine o'clock last night we ___ (have) dinner.",
+     "accept": [
+      "were having"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "was having"
+       ],
+       "feedback": {
+        "en": "We + were.",
+        "es": "We + were."
+       }
+      },
+      {
+       "answers": [
+        "had"
+       ],
+       "feedback": {
+        "en": "At nine the dinner was in progress: were having.",
+        "es": "A las nueve la cena estaba en curso: were having."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Have dinner is an action, so it can be continuous.",
+      "es": "Have dinner es una acción, así que admite la forma continua."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"I called you at six. What ___?\"",
+     "options": [
+      "were you doing",
+      "did you do",
+      "you were doing"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The question is about the action in progress at six. The verb be goes before you.",
+      "es": "Pregunta por la acción en curso a las seis. Be va antes de you."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Which one is correct?",
+     "options": [
+      "I knew her brother.",
+      "I was knowing her brother.",
+      "I were knowing her brother."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Know is a state verb: simple past.",
+      "es": "Know es verbo de estado: pasado simple."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "While my father ___ (read), the cat was sleeping on his feet.",
+     "accept": [
+      "was reading"
+     ],
+     "explanation": {
+      "en": "Two actions in progress at the same time.",
+      "es": "Dos acciones en curso a la vez."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"Every summer when I was a child, we ___ to the coast.\"",
+     "options": [
+      "went",
+      "were going",
+      "are going"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A repeated habit, not one moment: simple past or used to.",
+      "es": "Una costumbre repetida, no un momento: pasado simple o used to."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Four sentences before anything happens",
+   "repeat": [
+    {
+     "text": "It was drizzling, and people were queuing for the bus.",
+     "es": "Lloviznaba y la gente hacía cola para el autobús."
+    },
+    {
+     "text": "A radio was playing in the background.",
+     "es": "Sonaba una radio de fondo."
+    },
+    {
+     "text": "What were you doing when the lights went out?",
+     "es": "¿Qué hacías cuando se fue la luz?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Choose a place you know well: a station, a kitchen, a waiting room. Describe one real or imaginary moment there. Say what the weather or the light was like, what three people were doing and what you could hear. Stop just before something happens.",
+    "promptEs": "Elige un lugar que conozcas bien: una estación, una cocina, una sala de espera. Describe un momento real o imaginario. Di cómo era el tiempo o la luz, qué hacían tres personas y qué se oía. Detente justo antes de que pase algo.",
+    "seconds": [
+     45,
+     75
+    ],
+    "think": "Close your eyes and stand in that place. Name, in English, one thing you can see, one you can hear and one you can smell.",
+    "prepare": [
+     "the light or weather",
+     "person 1",
+     "person 2",
+     "person 3",
+     "a sound"
+    ],
+    "model": "It was about seven in the morning, and the station was packed. It was still dark outside, and rain was running down the windows. A woman in a red coat was talking on the phone, very quietly, almost whispering. Next to her, two students were sharing one pair of headphones and laughing. An old man was leaning against the wall and staring at the clock. In the background somebody was sweeping the floor, and a voice was reading a list of cancelled trains. Nobody was really listening. And then…",
+    "followUps": [
+     "So, what happened next?",
+     "Why was the old man staring at the clock?",
+     "What were you doing there?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I described at least three actions in progress.",
+      "es": "Describí al menos tres acciones en curso."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My listener could draw the scene.",
+      "es": "Quien me escucha podría dibujar la escena."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"A las ocho estaba trabajando.\" At eight I ___.",
+     "accept": [
+      "was working"
+     ],
+     "explanation": {
+      "en": "Action in progress at a past moment.",
+      "es": "Acción en curso en un momento pasado."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"¿Qué estabas haciendo?\" What ___ you doing?",
+     "accept": [
+      "were"
+     ],
+     "explanation": {
+      "en": "You + were.",
+      "es": "You + were."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"The café was so full that we couldn't get in.\" It was…",
+     "options": [
+      "packed",
+      "drizzling",
+      "pitch dark"
+     ],
+     "answer": 0,
+     "vocab": "w10-packed"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "\"La gente hacía cola.\" People were ___.",
+     "accept": [
+      "queuing",
+      "queueing",
+      "standing in line",
+      "waiting in line"
+     ],
+     "explanation": {
+      "en": "Queue (UK), stand in line (US).",
+      "es": "Queue (Reino Unido), stand in line (EE. UU.)."
+     },
+     "vocab": "w10-queue"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Somebody",
+      "was",
+      "playing",
+      "the",
+      "piano",
+      "in",
+      "the",
+      "background."
+     ],
+     "accept": [
+      "Somebody was playing the piano in the background."
+     ]
+    }
+   ]
+  }
+ ]
+}

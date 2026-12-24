@@ -1,0 +1,463 @@
+{
+ "id": "w17-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Inference",
+ "level": "B2",
+ "week": 17,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can infer what a speaker thinks from evidence in their words and tone.",
+   "es": "Puedo inferir lo que piensa un hablante a partir de pruebas en sus palabras y su tono."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w17-infer",
+  "w17-imply",
+  "w17-read-between-the-lines",
+  "w17-reluctant",
+  "w17-hint",
+  "w17-understatement",
+  "w17-jump-to-conclusions",
+  "w17-presumably"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "An inference needs evidence. After each one, finish the sentence: \"I think so because the speaker said…\"",
+  "es": "Una inferencia necesita pruebas. Tras cada una, completa: «I think so because the speaker said…»."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Reading between the lines",
+   "items": [
+    "w17-infer",
+    "w17-imply",
+    "w17-read-between-the-lines",
+    "w17-reluctant",
+    "w17-hint",
+    "w17-understatement",
+    "w17-jump-to-conclusions",
+    "w17-presumably"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"I'm not saying he's lazy…\" The speaker is probably…",
+     "options": [
+      "implying it.",
+      "inferring it.",
+      "denying it completely."
+     ],
+     "answer": 0,
+     "vocab": "w17-imply"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "She looked at the clock three times, but he didn't take the ___.",
+     "accept": [
+      "hint"
+     ],
+     "vocab": "w17-hint"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "The kitchen is on fire. \"We've got a slight problem.\" This is…",
+     "options": [
+      "an understatement.",
+      "an exaggeration.",
+      "an inference."
+     ],
+     "answer": 0,
+     "vocab": "w17-understatement"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "The lights are on, so ___ someone's at home. (= I suppose)",
+     "accept": [
+      "presumably"
+     ],
+     "vocab": "w17-presumably"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"I suppose I could, if nobody else can.\" The speaker is…",
+     "options": [
+      "reluctant.",
+      "delighted.",
+      "furious."
+     ],
+     "answer": 0,
+     "vocab": "w17-reluctant"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Three short messages",
+   "lines": [
+    {
+     "speaker": "Celia",
+     "text": "Darling, I've read your novel. All of it! It's very… long. And I must say, the typing's excellent.",
+     "es": "Cariño, he leído tu novela. ¡Entera! Es muy… larga. Y debo decir que está muy bien mecanografiada.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Graham",
+     "text": "Yes, the holiday was, you know, an experience. The hotel had character. Let's just say I've never been so pleased to see Luton airport.",
+     "es": "Sí, las vacaciones fueron, bueno, toda una experiencia. El hotel tenía carácter. Digamos que nunca me ha alegrado tanto ver el aeropuerto de Luton.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Nkechi",
+     "text": "Did I get the job? Well, I've just bought a rather expensive bottle of something, and I'm looking for people who like parties.",
+     "es": "¿Que si me dieron el trabajo? Bueno, acabo de comprar una botella bastante cara de algo y busco gente a la que le gusten las fiestas.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Three people say less than they mean. For each one, decide what they really think, and which words show it.",
+    "es": "Tres personas dicen menos de lo que quieren decir. Decide qué piensan de verdad y qué palabras lo muestran."
+   },
+   "shadow": [
+    0,
+    1,
+    2
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What does Celia think of the novel?",
+     "options": [
+      "She didn't enjoy it.",
+      "She loved every page.",
+      "She hasn't finished it."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She praises the typing instead of the story.",
+      "es": "Elogia la mecanografía, no la historia."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Which words tell us that Graham didn't like the hotel?",
+     "options": [
+      "\"The hotel had character.\"",
+      "\"Yes, the holiday was…\"",
+      "\"you know\""
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "When people avoid \"comfortable\" or \"clean\", character is not a compliment.",
+      "es": "Si alguien evita «cómodo» o «limpio», character no es un elogio."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What can we infer about Nkechi?",
+     "options": [
+      "She got the job.",
+      "She is still waiting.",
+      "She was rejected."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Celebration without a direct answer.",
+      "es": "Celebración sin respuesta directa."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "Which strategy do all three share?",
+     "options": [
+      "They leave the main point unsaid.",
+      "They say the opposite of the truth.",
+      "They ask the other for advice."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Nobody lies; each says something true and incomplete.",
+      "es": "Nadie miente: dicen algo cierto e incompleto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Degrees of certainty: must, might, can't have",
+   "explanation": {
+    "en": "To talk about inferences, choose a modal by the strength of your evidence. Now: She must be tired (I'm almost sure). She might / could be tired (it's possible). She can't be tired (I'm almost sure it's not true). Past: modal + have + participle: She must have missed the train. The opposite of must (deduction) is can't, not mustn't.",
+    "es": "Para inferir, elige el modal según la fuerza de tus pruebas. Ahora: She must be tired (casi seguro). She might / could be tired (posible). She can't be tired (casi seguro que no). Pasado: modal + have + participio: She must have missed the train. Lo contrario de must (deducción) es can't, no mustn't."
+   },
+   "table": {
+    "head": [
+     "Evidence",
+     "Now",
+     "Past"
+    ],
+    "rows": [
+     [
+      "strong yes",
+      "It must be true.",
+      "It must have been true."
+     ],
+     [
+      "possible",
+      "It might be true.",
+      "It might have been true."
+     ],
+     [
+      "strong no",
+      "It can't be true.",
+      "It can't have been true."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "He can't have read it. He asked me who the main character was.",
+     "es": "No puede haberlo leído. Me preguntó quién era el protagonista."
+    },
+    {
+     "en": "They might have got lost.",
+     "es": "Quizá se han perdido."
+    }
+   ],
+   "watchOut": {
+    "en": "\"He mustn't be at home\" is not a deduction in standard British English. Say: He can't be at home.",
+    "es": "«He mustn't be at home» no es deducción en inglés británico estándar. Di: He can't be at home."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "The road is wet, so I'm almost sure: it ___ have rained in the night.",
+     "accept": [
+      "must"
+     ],
+     "explanation": {
+      "en": "Strong evidence: must have.",
+      "es": "Prueba fuerte: must have."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "She's in Peru this month, so that woman at the bus stop ___ her.",
+     "options": [
+      "can't be",
+      "mustn't be",
+      "might be"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Strong evidence against: can't be.",
+      "es": "Prueba fuerte en contra: can't be."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "I don't know why he's late. He might ___ missed the bus.",
+     "accept": [
+      "have"
+     ],
+     "explanation": {
+      "en": "Past possibility: might have + participle.",
+      "es": "Posibilidad pasada: might have + participio."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "He has just eaten two pizzas. \"He ___ hungry.\"",
+     "options": [
+      "must have been",
+      "must be",
+      "can't have been"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "He was hungry before eating: past deduction.",
+      "es": "Tenía hambre antes de comer: deducción pasada."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "interaction",
+   "title": "The friend who says \"fine\"",
+   "dialogue": "d-w17-the-friend-who-says-fine",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Evidence, please",
+   "repeat": [
+    {
+     "text": "She can't have enjoyed it.",
+     "es": "No puede haberle gustado."
+    },
+    {
+     "text": "He might have been embarrassed.",
+     "es": "Quizá le dio vergüenza."
+    },
+    {
+     "text": "Reading between the lines, I'd say no.",
+     "es": "Leyendo entre líneas, diría que no."
+    }
+   ],
+   "challenge": {
+    "prompt": "Describe a moment when somebody said one thing and meant another. Quote the words, describe the tone or the gesture, give two possible interpretations with different certainty and say which one turned out to be right, or why you still don't know.",
+    "promptEs": "Describe un momento en que alguien dijo una cosa y quería decir otra. Cita sus palabras, describe el tono o gesto, da dos interpretaciones con distinta certeza y di cuál resultó cierta o por qué aún no lo sabes.",
+    "seconds": [
+     80,
+     120
+    ],
+    "prepare": [
+     "the words",
+     "tone or gesture",
+     "might have…",
+     "must have…",
+     "what I know now"
+    ],
+    "model": "When I told my grandmother that I was going to study abroad, she said, \"How nice. And how far is that, exactly?\" Then she got up and started washing cups that were already clean. I remember thinking that she might have been angry with me, because she didn't turn round for a long time. But looking back, I think she must have been crying. She'd never have told me. Reading between the lines, the question about the distance wasn't about kilometres at all. She can't have been against the idea, though, because the next day there was an envelope in my bag with money in it and a note that said \"for the bus\". The bus! I was going to another continent. I've never asked her about the cups. I suppose I'm still not completely sure, and maybe that's all right.",
+    "followUps": [
+     "Is it better to ask directly in a case like that?",
+     "Do people in your country say \"no\" openly?",
+     "When has somebody misread you?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I gave the evidence for each interpretation.",
+      "es": "Di la prueba de cada interpretación."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My modals matched my degree of certainty.",
+      "es": "Mis modales correspondían a mi grado de certeza."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "The speaker ___; the listener ___.",
+     "options": [
+      "implies; infers",
+      "infers; implies",
+      "hints; implies"
+     ],
+     "answer": 0,
+     "vocab": "w17-infer"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "The lights are off. They must ___ gone to bed.",
+     "accept": [
+      "have"
+     ],
+     "explanation": {
+      "en": "Past deduction: must have + participle.",
+      "es": "Deducción en pasado: must have + participio."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "That ___ be Ana. She's in Peru!",
+     "accept": [
+      "can't",
+      "cannot",
+      "couldn't"
+     ],
+     "explanation": {
+      "en": "Strong evidence against: can't.",
+      "es": "Prueba fuerte en contra: can't."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"Don't jump to conclusions\" means:",
+     "options": [
+      "wait for more evidence.",
+      "finish quickly.",
+      "read the last page."
+     ],
+     "answer": 0,
+     "vocab": "w17-jump-to-conclusions"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "She",
+      "must",
+      "have",
+      "missed",
+      "the",
+      "last",
+      "train."
+     ],
+     "accept": [
+      "She must have missed the last train."
+     ]
+    }
+   ]
+  }
+ ]
+}

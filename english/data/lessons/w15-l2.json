@@ -1,0 +1,558 @@
+{
+ "id": "w15-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Justifying arguments",
+ "level": "B2",
+ "week": 15,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can support a claim with reasons, evidence and an honest degree of certainty.",
+   "es": "Puedo sostener una afirmación con razones, pruebas y un grado honesto de certeza."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w15-claim",
+  "w15-evidence",
+  "w15-sample",
+  "w15-account-for",
+  "w15-due-to",
+  "w15-consistent-with",
+  "w15-on-average"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Ask yourself three questions after each claim: How do I know? How much? Compared with what?",
+  "es": "Hazte tres preguntas tras cada afirmación: ¿cómo lo sé?, ¿cuánto?, ¿comparado con qué?"
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Evidence and claims",
+   "items": [
+    "w15-claim",
+    "w15-evidence",
+    "w15-sample",
+    "w15-account-for",
+    "w15-due-to",
+    "w15-consistent-with",
+    "w15-on-average"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Our app makes children smarter.\" Without proof, this is only a…",
+     "options": [
+      "claim",
+      "sample",
+      "piece of evidence"
+     ],
+     "answer": 0,
+     "vocab": "w15-claim"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "There ___ no evidence that the drink improves memory.",
+     "accept": [
+      "is",
+      "'s",
+      "was"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "are"
+       ],
+       "feedback": {
+        "en": "Evidence is uncountable: there is.",
+        "es": "Evidence es incontable: there is."
+       }
+      }
+     ],
+     "vocab": "w15-evidence"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"We asked eight friends and seven liked it.\" What is the main problem?",
+     "options": [
+      "The sample is small and not random.",
+      "The average is missing.",
+      "The question is not due to friends."
+     ],
+     "answer": 0,
+     "vocab": "w15-sample"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "Heating accounts ___ almost half of the bill.",
+     "accept": [
+      "for"
+     ],
+     "vocab": "w15-account-for"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"The new data don't contradict last year's theory.\" The data are ___ the theory.",
+     "options": [
+      "consistent with",
+      "due to",
+      "accounted for"
+     ],
+     "answer": 0,
+     "vocab": "w15-consistent-with"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Does the reading app work?",
+   "lines": [
+    {
+     "speaker": "Governor",
+     "text": "The company says children who use the app read forty per cent better. Is that true?",
+     "es": "La empresa dice que los niños que usan la app leen un cuarenta por ciento mejor. ¿Es verdad?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Researcher",
+     "text": "It's not false, but I'd be careful with it. Forty per cent better than whom?",
+     "es": "No es falso, pero yo tendría cuidado. ¿Un cuarenta por ciento mejor que quién?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Governor",
+     "text": "Than… children who don't use it, I suppose.",
+     "es": "Que… los niños que no la usan, supongo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Researcher",
+     "text": "Exactly. But parents chose whether to use it. Those families may well read together every night. The app might have little to do with it.",
+     "es": "Exacto. Pero los padres eligieron si usarla. Puede que esas familias lean juntas cada noche. Quizá la app tenga poco que ver.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Governor",
+     "text": "So it doesn't work?",
+     "es": "Entonces, ¿no funciona?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Researcher",
+     "text": "I didn't say that either. When a team in Leeds assigned the app at random, there was an effect. It was much smaller, about two extra weeks of progress in a year.",
+     "es": "Tampoco he dicho eso. Cuando un equipo de Leeds asignó la app al azar, hubo un efecto. Fue mucho menor: unas dos semanas más de avance en un año.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Governor",
+     "text": "Two weeks. For nine thousand pounds.",
+     "es": "Dos semanas. Por nueve mil libras.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Researcher",
+     "text": "That's the question I'd ask. Not \"does it work?\" but \"does it work better than spending the money on books?\"",
+     "es": "Esa es la pregunta que yo haría. No «¿funciona?», sino «¿funciona mejor que gastar el dinero en libros?».",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "A school governor interviews a researcher, Dr Amara Nwosu, about an app. Listen for what she refuses to say.",
+    "es": "Una consejera escolar entrevista a una investigadora, la Dra. Amara Nwosu, sobre una aplicación. Fíjate en lo que se niega a afirmar."
+   },
+   "shadow": [
+    1,
+    5,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why doesn't the researcher trust the forty per cent?",
+     "options": [
+      "The families may be different.",
+      "The company invented the number.",
+      "Children cheat when they use apps."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Parents chose the app; perhaps they already read more at home.",
+      "es": "Los padres eligieron la app; quizá ya leían más en casa."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Why is the Leeds result more convincing?",
+     "options": [
+      "The app was given by chance.",
+      "It was done by the company.",
+      "It found a much bigger effect."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Assigned the app at random\".",
+      "es": "«Assigned the app at random»."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does she suggest the school should compare?",
+     "options": [
+      "The app with other ways to spend the money",
+      "The results in Leeds with other large cities",
+      "The progress of boys with that of girls"
+     ],
+     "answer": 0,
+     "quote": [
+      "That's the question I'd ask. Not \"does it work?\" but \"does it work better than spending the money on books?\""
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "\"The app might have little to do with it\" means…",
+     "options": [
+      "it may not be the cause.",
+      "it is very easy to use.",
+      "it needs a little more time."
+     ],
+     "answer": 0,
+     "quote": [
+      "Exactly. But parents chose whether to use it. Those families may well read together every night. The app might have little to do with it."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "I'd be careful with that claim.",
+     "accept": [
+      "I'd be careful with that claim.",
+      "I would be careful with that claim"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Cause, result and honest certainty",
+   "explanation": {
+    "en": "Link causes with nouns: due to, because of, as a result of + noun. Link results with sentences: as a result, therefore, which is why. Show how sure you are with modal verbs: The app improves reading (fact); may / might improve (possible); is likely to improve (probable). Correlation needs careful verbs: be linked to, be associated with; cause only when an experiment supports it.",
+    "es": "Une causas con sustantivos: due to, because of, as a result of + sustantivo. Une resultados con frases: as a result, therefore, which is why. Muestra tu grado de certeza con modales: The app improves reading (hecho); may / might improve (posible); is likely to improve (probable). Una correlación pide verbos prudentes: be linked to, be associated with; usa cause solo si lo respalda un experimento."
+   },
+   "table": {
+    "head": [
+     "Certainty",
+     "Language"
+    ],
+    "rows": [
+     [
+      "observed link",
+      "is linked to, is associated with"
+     ],
+     [
+      "possible",
+      "may, might, could"
+     ],
+     [
+      "probable",
+      "is likely to, tends to"
+     ],
+     [
+      "supported by experiments",
+      "causes, leads to, improves"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Lack of sleep is associated with lower grades.",
+     "es": "Dormir poco se asocia con peores notas."
+    },
+    {
+     "en": "The study was small; as a result, we can't generalise.",
+     "es": "El estudio fue pequeño; por eso no podemos generalizar."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Due to it rained\" is wrong: due to takes a noun (\"due to the rain\"). With a sentence, use because.",
+    "es": "«Due to it rained» es incorrecto: due to lleva sustantivo («due to the rain»). Con una oración, usa because."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "Survey: people who own a dog report less stress. The most honest conclusion:",
+     "options": [
+      "Owning a dog is linked to lower stress.",
+      "Dogs cure stress in most people.",
+      "Stress is due to not having a dog."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A survey shows a link, not a cause. Calm people may choose dogs.",
+      "es": "Una encuesta muestra relación, no causa. Quizá la gente tranquila elige perros."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "The flight was cancelled due ___ strong winds.",
+     "accept": [
+      "to"
+     ],
+     "explanation": {
+      "en": "due to + noun.",
+      "es": "due to + sustantivo."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "Prices are ___ to rise next year. (probable)",
+     "accept": [
+      "likely",
+      "expected"
+     ],
+     "explanation": {
+      "en": "be likely to + verb.",
+      "es": "be likely to + verbo."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"The road was closed, ___ we arrived late.\"",
+     "options": [
+      "which is why",
+      "due to",
+      "because of"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Which is why introduces the result as a sentence.",
+      "es": "Which is why introduce el resultado como oración."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "Which sentence is grammatically correct?",
+     "options": [
+      "We can't generalise because of the small sample.",
+      "We can't generalise because of the sample was small.",
+      "We can't generalise due to the sample was small."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "because of + noun phrase.",
+      "es": "because of + grupo nominal."
+     }
+    },
+    {
+     "id": "g6",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Sleep",
+      "is",
+      "likely",
+      "to",
+      "improve",
+      "memory."
+     ],
+     "accept": [
+      "Sleep is likely to improve memory."
+     ],
+     "explanation": {
+      "en": "Subject + be likely to + base verb.",
+      "es": "Sujeto + be likely to + verbo base."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Selling an idea honestly",
+   "repeat": [
+    {
+     "text": "On average, people saved ten minutes a day.",
+     "es": "En promedio, la gente ahorró diez minutos al día."
+    },
+    {
+     "text": "This may be due to the season rather than the product.",
+     "es": "Puede deberse a la temporada y no al producto."
+    },
+    {
+     "text": "There's some evidence, but the sample was small.",
+     "es": "Hay algunas pruebas, pero la muestra era pequeña."
+    }
+   ],
+   "challenge": {
+    "prompt": "You tested a new study method on yourself and five friends for a month. You all improved. Present the result to your teacher: make a claim, give the evidence, admit two limits and suggest a fairer test.",
+    "promptEs": "Probaste un método de estudio nuevo contigo y con cinco amigos durante un mes. Todos mejoraron. Presenta el resultado a tu profesor: haz una afirmación, da las pruebas, admite dos límites y propón una prueba más justa.",
+    "seconds": [
+     80,
+     120
+    ],
+    "think": "Be your own critic for a moment. Whisper three questions that a sceptical scientist would ask you.",
+    "prepare": [
+     "claim",
+     "evidence with a number",
+     "limit 1",
+     "limit 2",
+     "a fairer test"
+    ],
+    "model": "My claim is modest: testing yourself seems to help more than reading your notes again. Six of us tried it for a month, and on average our marks went up by eight points out of a hundred. Now, I'd be careful with that number. First, there were only six of us, and we're all friends who wanted it to work. Second, the exam at the end may have been easier than the first one, which could account for part of the improvement. A fairer test would be to divide the whole class at random: half use the method, half study as usual, and everybody takes the same exam. If there's still a difference, then I'd be much more confident.",
+    "followUps": [
+     "Why does it matter that the groups are random?",
+     "Which advertising claim do you find hard to believe, and why?",
+     "What would convince you that a diet works?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I separated what I observed from what I think it means.",
+      "es": "Separé lo que observé de lo que creo que significa."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used careful verbs: may, seem to, is linked to.",
+      "es": "Usé verbos prudentes: may, seem to, is linked to."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Una prueba (evidencia)\" in English: a ___ of evidence",
+     "accept": [
+      "piece"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "one",
+        "proof"
+       ],
+       "feedback": {
+        "en": "Evidence is uncountable: a piece of evidence.",
+        "es": "Evidence es incontable: a piece of evidence."
+       }
+      }
+     ],
+     "vocab": "w15-evidence"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"En promedio\" in English: ___ average",
+     "accept": [
+      "on"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "in"
+       ],
+       "feedback": {
+        "en": "On average.",
+        "es": "On average."
+       }
+      }
+     ],
+     "vocab": "w15-on-average"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"The café closed ___ the lack of customers.\"",
+     "options": [
+      "because of",
+      "because",
+      "as a result"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Because of + noun; because + sentence.",
+      "es": "Because of + sustantivo; because + frase."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "The results are consistent ___ our first study.",
+     "accept": [
+      "with"
+     ],
+     "vocab": "w15-consistent-with"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "The",
+      "delay",
+      "was",
+      "due",
+      "to",
+      "a",
+      "technical",
+      "problem."
+     ],
+     "accept": [
+      "The delay was due to a technical problem."
+     ],
+     "vocab": "w15-due-to"
+    }
+   ]
+  }
+ ]
+}

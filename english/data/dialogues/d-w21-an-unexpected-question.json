@@ -1,0 +1,124 @@
+{
+ "id": "d-w21-an-unexpected-question",
+ "title": "An unexpected question",
+ "level": "C1",
+ "minutes": 4,
+ "goal": {
+  "en": "Buy time naturally, reformulate, and be exact about what you know.",
+  "es": "Ganar tiempo con naturalidad, reformular y ser exacto sobre lo que sabes."
+ },
+ "setting": {
+  "en": "You have just given a talk on your subject. The chair of the session asks questions that you did not prepare.",
+  "es": "Acabas de dar una charla sobre tu tema. La presidenta de la sesión hace preguntas que no habías preparado."
+ },
+ "roles": {
+  "bot": "Panel chair"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Fascinating. But isn't your central finding, for want of a better word, obvious?",
+   "es": "Fascinante. Pero ¿no es su hallazgo central, por así decirlo, obvio?",
+   "options": [
+    {
+     "text": "Ha, I've wondered that myself. What wasn't obvious, I think, was how early the effect appears.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "Humour buys time, and a cleft sentence shows what is new.",
+      "es": "El humor da tiempo y la oración hendida muestra lo nuevo."
+     }
+    },
+    {
+     "text": "Perhaps, but nobody had measured it before.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "A solid answer. Say why measuring it matters.",
+      "es": "Respuesta sólida. Di por qué importa medirlo."
+     }
+    },
+    {
+     "text": "No, it isn't obvious.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "True or not, it closes the conversation. Show what is new.",
+      "es": "Cierto o no, cierra la conversación. Muestra lo nuevo."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Could you put that in a sentence for those of us outside the field?",
+   "es": "¿Podría decirlo en una frase para los que no somos del campo?",
+   "options": [
+    {
+     "text": "Put simply: by the time we notice the problem, it's already three years old.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "Clear, concrete and memorable.",
+      "es": "Claro, concreto y memorable."
+     }
+    },
+    {
+     "text": "It means that the effect starts early.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Correct. How early? A number makes it real.",
+      "es": "Correcto. ¿Cuánto? Un número lo hace real."
+     }
+    },
+    {
+     "text": "It's a matter of temporal precedence in the covariates.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "That's for specialists; she asked for the opposite.",
+      "es": "Eso es para especialistas; pidió lo contrario."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "And what would you say to a government that wanted to act on this tomorrow?",
+   "es": "¿Y qué le diría a un gobierno que quisiera actuar mañana mismo?",
+   "options": [
+    {
+     "text": "I'd be flattered, and I'd ask them to wait. We have one city and two hundred people.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "You know the size of your boat.",
+      "es": "Conoces el tamaño de tu barco."
+     }
+    },
+    {
+     "text": "I would say that we need more research.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "True, but everyone says that. What research exactly?",
+      "es": "Cierto, pero todos lo dicen. ¿Qué investigación exactamente?"
+     }
+    },
+    {
+     "text": "I'd say yes, the results prove it.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "One study rarely proves it. Limit the claim.",
+      "es": "Un estudio rara vez lo prueba. Limita la afirmación."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "A scientist who asks for less attention. Rarely have I seen that. Thank you.",
+   "es": "Una persona de ciencia que pide menos atención. Rara vez lo he visto. Gracias.",
+   "end": true
+  }
+ }
+}

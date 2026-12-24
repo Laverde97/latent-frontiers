@@ -1,0 +1,490 @@
+{
+ "id": "w16-review",
+ "kind": "review",
+ "structure": 2,
+ "title": "Week 16 check: professional role-plays",
+ "level": "B2",
+ "week": 16,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can take a professional problem from a difficult meeting to a written agreement.",
+   "es": "Puedo llevar un problema profesional desde una reunión difícil hasta un acuerdo por escrito."
+  }
+ ],
+ "prerequisites": [
+  "w16-l1",
+  "w16-l2",
+  "w16-l3",
+  "w16-l4",
+  "w16-l5"
+ ],
+ "vocabIds": [],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Compare your spoken negotiation with your email. If the email promises more, or less, than you agreed, correct it before you send it.",
+  "es": "Compara tu negociación oral con tu correo. Si promete más o menos de lo acordado, corrígelo antes de enviarlo."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "The bridge and the bats",
+   "lines": [
+    {
+     "speaker": "Officer",
+     "text": "Thanks for coming at such short notice. As you know, work on the bridge was stopped on Tuesday. Duncan, could you start?",
+     "es": "Gracias por venir con tan poco aviso. Como saben, la obra del puente se paró el martes. Duncan, ¿empieza usted?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Duncan",
+     "text": "Every day we're not working costs us eleven thousand pounds. I've got thirty people sitting in vans, playing cards. All because of some bats.",
+     "es": "Cada día parados nos cuesta once mil libras. Tengo a treinta personas en camionetas jugando a las cartas. Todo por unos murciélagos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Moana",
+     "text": "With respect, Duncan, they were in the report we sent in February. The mothers can't be moved until the young can fly.",
+     "es": "Con todo respeto, Duncan, estaban en el informe que enviamos en febrero. No se puede mover a las madres hasta que las crías vuelen.",
+     "lang": "en-NZ"
+    },
+    {
+     "speaker": "Duncan",
+     "text": "Nobody showed me a report.",
+     "es": "Nadie me enseñó un informe.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Officer",
+     "text": "That may be our fault, and I'll look into it. But let's park who said what. Moana, how long are we talking about?",
+     "es": "Puede que sea culpa nuestra y lo investigaré. Pero aparquemos quién dijo qué. Moana, ¿de cuánto tiempo hablamos?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Moana",
+     "text": "Five weeks. Six to be safe.",
+     "es": "Cinco semanas. Seis para ir sobre seguro.",
+     "lang": "en-NZ"
+    },
+    {
+     "speaker": "Duncan",
+     "text": "Six! That's over three hundred thousand!",
+     "es": "¡Seis! ¡Son más de trescientas mil!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Moana",
+     "text": "Can I ask something, though? Do you need the whole bridge? They're only on the north side.",
+     "es": "¿Puedo preguntar algo? ¿Necesitan todo el puente? Solo están en el lado norte.",
+     "lang": "en-NZ"
+    },
+    {
+     "speaker": "Duncan",
+     "text": "Well… we'd planned to start in the north. If we'd known, we'd have started in the south.",
+     "es": "Bueno… pensábamos empezar por el norte. De haberlo sabido, habríamos empezado por el sur.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Officer",
+     "text": "So supposing you started in the south on Monday, would that work, provided there was no night work?",
+     "es": "Entonces, suponiendo que empezaran por el sur el lunes, ¿funcionaría, siempre que no haya trabajo nocturno?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Moana",
+     "text": "No lights after nine, and I'd be happy.",
+     "es": "Sin luces después de las nueve, me conformo.",
+     "lang": "en-NZ"
+    },
+    {
+     "speaker": "Duncan",
+     "text": "I'd need it in writing by tomorrow. And somebody can tell the lads to put the cards away.",
+     "es": "Lo necesitaría por escrito para mañana. Y que alguien diga a los chicos que guarden las cartas.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "A construction manager, a biologist and a council officer discuss a delay. The biologist is from New Zealand. Listen twice: what does each person really need?",
+    "es": "Un jefe de obra, una bióloga y una funcionaria hablan de un retraso. La bióloga es neozelandesa. Escucha dos veces: ¿qué necesita de verdad cada uno?"
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What is Duncan's real interest?",
+     "options": [
+      "To keep his people working",
+      "To get rid of the bats",
+      "To prove that the council was wrong"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Idle days cost him money; the north side doesn't matter to him.",
+      "es": "Los días parados le cuestan dinero; el lado norte le da igual."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Which question changes the negotiation?",
+     "options": [
+      "Do you need the whole bridge?",
+      "How long are we talking about?",
+      "Could you start?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It separates the position (\"open the bridge\") from the interest.",
+      "es": "Separa la posición («abrir el puente») del interés."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How does the officer deal with the missing report?",
+     "options": [
+      "She leaves the question for later.",
+      "She blames Moana for not calling.",
+      "She denies that it exists."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"That may be our fault… But let's park who said what.\"",
+      "es": "«That may be our fault… But let's park who said what»."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What does Moana ask for in return?",
+     "options": [
+      "No lights in the evening",
+      "More money for research",
+      "Six weeks without any work"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"No lights after nine.\"",
+      "es": "«No lights after nine»."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "gap",
+     "prompt": "If we'd known, we'd ___ started in the south.",
+     "accept": [
+      "have"
+     ],
+     "explanation": {
+      "en": "Third conditional: would have + participle.",
+      "es": "Tercer condicional: would have + participio."
+     }
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "If we'd known, we'd have started in the south.",
+     "accept": [
+      "If we'd known, we'd have started in the south."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "When the average lies to your face",
+   "text": "A clinic manager proudly announced last spring that the average waiting time was eighteen minutes. It was on a poster by the entrance. Patients read it while they waited, some of them for over an hour, and drew things on it.\n\nThe manager wasn't lying. Most people waited for less than ten minutes. A few, however, waited for ninety, and those few always came on Thursdays, when one doctor covered two rooms. If you put them all in one figure, you get eighteen, a number that described almost nobody's morning.\n\nA new analyst, on her second day, did something that annoyed several people: she took down the poster. In its place she put a simple chart with a dot for each patient. Nobody needed an explanation. There was a crowd of dots on the left, a long thin tail on the right, and next to the tail, in small letters, the word \"Thursday\".\n\nAt the next meeting, the manager objected that the chart \"looked bad\". She agreed. It looked bad, she said, because on Thursdays it was bad. He could have ended the conversation there, and it's to his credit that he didn't. By June there was a second doctor on Thursdays, paid for by closing on Monday evenings, when hardly anybody came.\n\nThe average is now sixteen minutes. The poster, if there were one, would say that things had barely improved. The people who used to wait for an hour and a half would say something else.\n\nThere is nothing wrong with averages. They're like a photograph of a family taken from a plane: accurate, and of very little use if you're looking for your grandmother.",
+   "glossary": {
+    "poster": "cartel",
+    "crowd": "multitud",
+    "tail": "cola (de una distribución)",
+    "barely": "apenas",
+    "accurate": "exacto"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "Why did patients react badly to the poster?",
+     "options": [
+      "It didn't match their experience.",
+      "It was written in small letters.",
+      "It gave the wrong average."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Some waited for over an hour under the words \"eighteen minutes\".",
+      "es": "Algunos esperaban más de una hora bajo «dieciocho minutos»."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What did the chart with dots reveal?",
+     "options": [
+      "One day was the real problem.",
+      "Most patients waited too long.",
+      "The doctors worked too slowly."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The long tail was \"Thursday\".",
+      "es": "La cola larga era «Thursday»."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What does the writer respect about the manager?",
+     "options": [
+      "He didn't end the discussion.",
+      "He designed the new chart himself.",
+      "He paid for the second doctor."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"It's to his credit that he didn't\" end the conversation.",
+      "es": "«It's to his credit that he didn't»."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "The average only went from 18 to 16. What does this show?",
+     "options": [
+      "Averages can hide real progress.",
+      "The changes had completely failed.",
+      "The analyst's work was poor."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A small change in the mean, a big change for a few.",
+      "es": "Un cambio pequeño en la media, enorme para unos pocos."
+     }
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "In the last sentence, what does the grandmother represent?",
+     "options": [
+      "One person you care about",
+      "An old method of analysis",
+      "The manager of the clinic"
+     ],
+     "answer": 0,
+     "quote": [
+      "There is nothing wrong with averages. They're like a photograph of a family taken from a plane: accurate, and of very little use if you're looking for your grandmother."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "interaction",
+   "title": "The delayed report",
+   "dialogue": "d-w16-the-delayed-report",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "Put it in writing",
+   "prompt": "Write the email that confirms an agreement, either the one with Dr Lindgren or the one about the bridge. In 130–170 words: thank the person, own any mistake briefly, list exactly who does what and by when, state one condition and invite corrections.",
+   "promptEs": "Escribe el correo que confirma un acuerdo, el de la Dra. Lindgren o el del puente. En 130–170 palabras: agradece, asume brevemente cualquier error, enumera quién hace qué y para cuándo, indica una condición e invita a corregir.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 115,
+     "label": {
+      "en": "At least 115 words",
+      "es": "Al menos 115 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 185,
+     "label": {
+      "en": "No more than 185 words",
+      "es": "No más de 185 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(provided|as long as|unless|if)\\b"
+     ],
+     "label": {
+      "en": "A condition",
+      "es": "Una condición"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\bby (monday|tuesday|wednesday|thursday|friday|noon|tomorrow|the|\\d)"
+     ],
+     "label": {
+      "en": "A deadline with by",
+      "es": "Un plazo con by"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(should have|could have|in hindsight|our mistake|my mistake|apologi[sz]e|sorry)\\b"
+     ],
+     "label": {
+      "en": "Owns a mistake",
+      "es": "Asume un error"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(let me know|correct me|please tell me|if i've missed|if i have missed)\\b"
+     ],
+     "label": {
+      "en": "Invites corrections",
+      "es": "Invita a corregir"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "Someone who wasn't there would understand the agreement.",
+      "es": "Quien no estuvo allí entendería el acuerdo."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The tone keeps the door open.",
+      "es": "El tono deja la puerta abierta."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Dear Dr Lindgren,\n\nThank you for being so understanding on the phone this morning. We should have repeated the final check last week, and I'm sorry that it affects your preparation.\n\nTo confirm what we agreed, I'll send you the main chart and one summary paragraph by noon tomorrow. Any figure that might still change will be marked with a star. The full report will reach you by nine o'clock on Monday 16 June, and Dr Okoro, who wasn't involved in the first version, will check it over the weekend. In return, you'll let us know by Friday evening if your funders ask for anything that we haven't covered.\n\nThe dates hold provided that the laboratory sends us the last two measurements tonight, as promised. If they don't, I'll ring you before eight tomorrow.\n\nIf I've missed or misunderstood anything, please correct me. I hope Thursday goes well.\n\nBest wishes, Matilde Arroyo"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "From conflict to contract",
+   "repeat": [
+    {
+     "text": "Supposing you started in the south, would that work?",
+     "es": "Suponiendo que empezaran por el sur, ¿funcionaría?"
+    },
+    {
+     "text": "That may be our fault, and I'll look into it.",
+     "es": "Puede que sea culpa nuestra, y lo investigaré."
+    },
+    {
+     "text": "Let me see if I've got this right.",
+     "es": "A ver si lo he entendido bien."
+    }
+   ],
+   "challenge": {
+    "prompt": "Choose a professional conflict: a delay, a budget, a shared room, a mistake in some data. Play the person who solves it. Explain the situation, give each side's position and real interest, make a conditional proposal, answer one objection and close with actions, names and dates.",
+    "promptEs": "Elige un conflicto profesional: un retraso, un presupuesto, una sala compartida, un error en unos datos. Haz de quien lo resuelve. Explica la situación, da la posición y el interés real de cada parte, propón algo condicionado, responde a una objeción y cierra con acciones, nombres y fechas.",
+    "seconds": [
+     120,
+     170
+    ],
+    "think": "For each person, finish this sentence in your head: \"What I'm really afraid of is…\"",
+    "prepare": [
+     "situation",
+     "position and interest A",
+     "position and interest B",
+     "supposing…",
+     "objection",
+     "actions"
+    ],
+    "model": "Let me see if I've got this right. We've got one laboratory and two teams. Ana's group has booked it every morning until July, and Bo's group says that's unfair. If we stay with positions, we'll be here till Christmas. So what's behind them? Ana isn't in love with mornings. Her samples arrive at eight, and they're useless after eleven. Bo doesn't really need mornings either. What worries him is that two of his students finish their contracts in May. So, supposing Ana kept the mornings, but Bo's students had every afternoon and Saturdays until the end of May, would that work? I know what you're going to say, Ana: the machines need an hour to cool down. True. In hindsight, we should have bought the second cooler. I can sign off on that today, provided that both groups share the cost. So: Ana's team leaves by twelve, Bo sends me the students' names by Wednesday, and I order the cooler this afternoon. We'll look at it again on the first of June. Can everybody live with that?",
+    "followUps": [
+     "What if one side refuses to say what it really wants?",
+     "Who should decide when there's no agreement?",
+     "Which part of your solution are you least sure about?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I separated positions from interests.",
+      "es": "Distinguí posiciones de intereses."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My proposal had a condition and a benefit for each side.",
+      "es": "Mi propuesta tenía una condición y un beneficio para cada parte."
+     }
+    },
+    {
+     "id": "c3",
+     "label": {
+      "en": "I closed with names, verbs and dates.",
+      "es": "Cerré con nombres, verbos y fechas."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  }
+ ]
+}

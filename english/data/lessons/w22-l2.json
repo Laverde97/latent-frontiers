@@ -1,0 +1,454 @@
+{
+ "id": "w22-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Academic presentations",
+ "level": "C1",
+ "week": 22,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can give a short academic presentation: motivate the problem, state the contribution and present results with their uncertainty.",
+   "es": "Puedo hacer una presentación académica breve: motivar el problema, enunciar la aportación y mostrar resultados con su incertidumbre."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w22-gap",
+  "w22-contribution",
+  "w22-robust",
+  "w22-baseline",
+  "w22-confidence-interval",
+  "w22-generalise",
+  "w22-overfit",
+  "w22-preliminary",
+  "w22-walk-someone-through"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Explain your main figure to someone outside your field in thirty seconds. If they can say what it means, keep it. If not, the figure isn't finished.",
+  "es": "Explica tu figura principal a alguien ajeno a tu campo en treinta segundos. Si puede decir qué significa, consérvala. Si no, la figura no está terminada."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Presenting your own research",
+   "items": [
+    "w22-gap",
+    "w22-contribution",
+    "w22-robust",
+    "w22-baseline",
+    "w22-confidence-interval",
+    "w22-generalise",
+    "w22-overfit",
+    "w22-preliminary",
+    "w22-walk-someone-through"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "The model is perfect on the old data and useless on new patients. It has…",
+     "options": [
+      "overfitted.",
+      "generalised.",
+      "become a baseline."
+     ],
+     "answer": 0,
+     "vocab": "w22-overfit"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "Is the result still true if we remove ten patients? In other words, is it ___?",
+     "accept": [
+      "robust"
+     ],
+     "vocab": "w22-robust"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Before showing our complicated method, we tested a very simple rule.\" The rule is…",
+     "options": [
+      "a baseline.",
+      "a gap.",
+      "a contribution."
+     ],
+     "answer": 0,
+     "vocab": "w22-baseline"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "The effect was 4 points, with a 95 per cent confidence ___ from 1 to 7.",
+     "accept": [
+      "interval"
+     ],
+     "vocab": "w22-confidence-interval"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "A model trained in Madrid works well in Manila. It…",
+     "options": [
+      "generalises.",
+      "overfits.",
+      "is preliminary."
+     ],
+     "answer": 0,
+     "vocab": "w22-generalise"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "The third slide",
+   "text": "Conference audiences make up their minds early. By the third slide most of them have decided whether to listen or to answer their email, and it is worth asking what a typical third slide contains. It is an outline: \"Introduction, Methods, Results, Conclusions.\" In other words, it announces that this talk will have the same parts as every other.\n\nConsider what might have been there instead. Dr Lena Osei, who works on early warnings in intensive care, opened a talk last year with a single line: \"At 02:40 the alarm rang for the ninth time, and the nurse switched it off.\" Slide two said what was known: that existing systems find most patients who are getting worse, at the cost of a great many false alarms. Slide three was the gap and the contribution in two sentences. \"Nobody has measured what the ninth alarm does to the response to the tenth. We did.\"\n\nThere was no outline, and nobody was lost.\n\nHer results slide contained one figure with visible error bars. She didn't say \"As you can see\", which is what people say when you can't. She said, \"The line goes down: after eight false alarms in a shift, responses take about forty seconds longer. The grey area's our uncertainty, and you'll notice that it's wide on the right, because few nights are that bad.\" Then she waited.\n\nTwo details deserve attention. First, she named the weak part of the figure before anybody else could, and in doing so she bought the audience's trust rather cheaply. Second, she ended not with \"Thank you\" on a blue background but with the figure, still there, while questions were asked. People ask better questions about something that they can see.\n\nSome of her older colleagues found the opening theatrical. They may have been right. They were also, unlike everybody else that afternoon, able to repeat her main result at dinner.",
+   "glossary": {
+    "outline": "esquema",
+    "gap": "vacío",
+    "shift": "turno",
+    "error bar": "barra de error",
+    "theatrical": "teatral"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What is the writer's objection to the typical third slide?",
+     "options": [
+      "It tells us nothing specific.",
+      "It uses too many technical words.",
+      "It should come at the end."
+     ],
+     "answer": 0,
+     "quote": [
+      "Conference audiences make up their minds early. By the third slide most of them have decided whether to listen or to answer their email, and it is worth asking what a typical third slide contains. It is an outline: \"Introduction, Methods, Results, Conclusions.\" In other words, it announces that this talk will have the same parts as every other."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What was Dr Osei's gap?",
+     "options": [
+      "Nobody had studied how repeated false alarms affect later responses.",
+      "Existing systems could not find patients who were getting worse.",
+      "Nurses had never been asked about their working conditions."
+     ],
+     "answer": 0,
+     "quote": [
+      "Consider what might have been there instead. Dr Lena Osei, who works on early warnings in intensive care, opened a talk last year with a single line: \"At 02:40 the alarm rang for the ninth time, and the nurse switched it off.\" Slide two said what was known: that existing systems find most patients who are getting worse, at the cost of a great many false alarms. Slide three was the gap and the contribution in two sentences. \"Nobody has measured what the ninth alarm does to the response to the tenth. We did.\""
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What did she achieve by pointing out the wide grey area?",
+     "options": [
+      "She gained trust by admitting the uncertainty first.",
+      "She hid the fact that she had few data.",
+      "She proved that the effect was larger on bad nights."
+     ],
+     "answer": 0,
+     "quote": [
+      "Two details deserve attention. First, she named the weak part of the figure before anybody else could, and in doing so she bought the audience's trust rather cheaply. Second, she ended not with \"Thank you\" on a blue background but with the figure, still there, while questions were asked. People ask better questions about something that they can see."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "\"Which is what people say when you can't\" is…",
+     "options": [
+      "an ironic comment.",
+      "advice about pronunciation.",
+      "a rule for writing slides."
+     ],
+     "answer": 0,
+     "quote": [
+      "Her results slide contained one figure with visible error bars. She didn't say \"As you can see\", which is what people say when you can't. She said, \"The line goes down: after eight false alarms in a shift, responses take about forty seconds longer. The grey area's our uncertainty, and you'll notice that it's wide on the right, because few nights are that bad.\" Then she waited."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "What is implied in the last sentence?",
+     "options": [
+      "Even her critics had listened.",
+      "Her colleagues hadn't understood.",
+      "Dinner talk is usually about work."
+     ],
+     "answer": 0,
+     "quote": [
+      "Some of her older colleagues found the opening theatrical. They may have been right. They were also, unlike everybody else that afternoon, able to repeat her main result at dinner."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Tense and voice across a research talk",
+   "explanation": {
+    "en": "Each part of a talk has its natural tense. What is known: present simple (Alarms save lives) or present perfect (Several groups have shown…). The gap: present perfect + negative (Nobody has measured…). What you did: past simple (We followed 40 nurses). What the figure shows: present (The line falls). What it may mean: modal (This may reflect tiredness). We is normal in most fields; the passive helps when the method matters more than you.",
+    "es": "Cada parte de una charla tiene su tiempo natural. Lo que se sabe: presente simple (Alarms save lives) o present perfect (Several groups have shown…). La laguna: present perfect negativo (Nobody has measured…). Lo que hiciste: pasado simple (We followed 40 nurses). Lo que muestra la figura: presente (The line falls). Lo que puede significar: modal (This may reflect tiredness). We es normal en casi todos los campos; la pasiva ayuda cuando importa más el método."
+   },
+   "table": {
+    "head": [
+     "Move",
+     "Example"
+    ],
+    "rows": [
+     [
+      "known",
+      "It is well established that…"
+     ],
+     [
+      "gap",
+      "Little attention has been paid to…"
+     ],
+     [
+      "method",
+      "Forty nurses were followed for a month."
+     ],
+     [
+      "figure",
+      "The blue line falls after eight alarms."
+     ],
+     [
+      "interpretation",
+      "One possible explanation is tiredness."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Although the effect has been reported before, its cause remains unclear.",
+     "es": "Aunque el efecto ya se ha descrito, su causa sigue sin estar clara."
+    },
+    {
+     "en": "We collected data in two hospitals, which limits what we can claim.",
+     "es": "Recogimos datos en dos hospitales, lo que limita lo que podemos afirmar."
+    }
+   ],
+   "watchOut": {
+    "en": "\"In the last years\" is Spanish. Say \"in recent years\" or \"over the last few years\", with the present perfect.",
+    "es": "«In the last years» es español. Di «in recent years» u «over the last few years», con present perfect."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "The gap, stated correctly:",
+     "options": [
+      "Little attention has been paid to night shifts.",
+      "Little attention was paid to night shifts so far.",
+      "Few attention has been paid to night shifts."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Present perfect; attention is uncountable: little.",
+      "es": "Present perfect; attention es incontable: little."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "In ___ years, several teams have studied this problem.",
+     "accept": [
+      "recent"
+     ],
+     "explanation": {
+      "en": "In recent years + present perfect.",
+      "es": "In recent years + present perfect."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "In 2023 we ___ (follow) forty nurses for a month.",
+     "accept": [
+      "followed"
+     ],
+     "explanation": {
+      "en": "A finished action with a date: past simple.",
+      "es": "Acción terminada con fecha: pasado simple."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "You're pointing at the figure.",
+     "options": [
+      "The curve rises after midnight.",
+      "The curve has risen after midnight.",
+      "The curve had risen after midnight."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Describe a visible figure in the present.",
+      "es": "Describe una figura visible en presente."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Four slides, two minutes",
+   "repeat": [
+    {
+     "text": "Nobody has measured what the ninth alarm does. We did.",
+     "es": "Nadie ha medido qué hace la novena alarma. Nosotros sí."
+    },
+    {
+     "text": "Let me walk you through this figure.",
+     "es": "Les explico esta figura paso a paso."
+    },
+    {
+     "text": "The grey area is our uncertainty.",
+     "es": "La zona gris es nuestra incertidumbre."
+    }
+   ],
+   "challenge": {
+    "prompt": "Present a piece of research, yours or one you know well, in four imaginary slides: a moment that shows the problem, what is known and the gap, one figure explained line by line with its uncertainty, and what follows from it. No outline, no \"as you can see\". Use the natural tense for each move.",
+    "promptEs": "Presenta una investigación, tuya o que conozcas bien, en cuatro diapositivas imaginarias: un momento que muestre el problema, lo que se sabe y la laguna, una figura explicada con su incertidumbre y lo que se deduce. Sin índice ni «as you can see». Usa el tiempo natural de cada parte.",
+    "seconds": [
+     120,
+     180
+    ],
+    "think": "Draw your figure in the air. What's the first thing you want the eye to do?",
+    "prepare": [
+     "a moment",
+     "known + gap",
+     "the figure: axes, shape, uncertainty",
+     "so what",
+     "limits"
+    ],
+    "model": "On a Tuesday in March, two radiologists looked at the same chest image. One of them wrote \"normal\", and the other one wrote \"urgent\". They were both very good. We've known for decades that experts disagree, and computer models are often compared with \"the expert\", as if there were only one. What nobody had checked in our region was how much the model's score depends on which expert you choose. So we took three hundred images and asked five radiologists to read each one, separately. Let me walk you through the figure. Across the bottom, you've got the five readers. The height of each bar is how often the model agrees with that person. If you look at the first bar, it's about ninety per cent. The last one's seventy-one. Same model, same images. The thin lines are the uncertainty. For the two readers in the middle, the interval for the difference includes zero, so I wouldn't make much of that one. What follows from this? When somebody tells you that a model's ninety per cent accurate, a fair question is: according to whom? This is preliminary, it's one hospital and five people, and one of those five is my supervisor. I haven't told her which bar she is.",
+    "followUps": [
+     "Why five readers rather than two?",
+     "Would your result generalise to another country?",
+     "What would you say to someone who concludes that experts are useless?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I stated the gap and the contribution in two sentences.",
+      "es": "Enuncié la laguna y la aportación en dos frases."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I explained the axes, the shape and the uncertainty.",
+      "es": "Expliqué los ejes, la forma y la incertidumbre."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "\"En los últimos años\":",
+     "options": [
+      "in recent years",
+      "in the last years",
+      "on the recent years"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "In recent years + present perfect.",
+      "es": "In recent years + present perfect."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "The model works on new data. It ___ well.",
+     "accept": [
+      "generalises",
+      "generalizes"
+     ],
+     "vocab": "w22-generalise"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "Which tense for the gap?",
+     "options": [
+      "Nobody has studied it.",
+      "Nobody studies it so far.",
+      "Nobody was studying it yet."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Not done up to now: present perfect.",
+      "es": "Sin hacer hasta ahora: present perfect."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "Let me ___ you through this figure.",
+     "accept": [
+      "walk",
+      "take",
+      "talk"
+     ],
+     "vocab": "w22-walk-someone-through"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Little",
+      "attention",
+      "has",
+      "been",
+      "paid",
+      "to",
+      "night",
+      "shifts."
+     ],
+     "accept": [
+      "Little attention has been paid to night shifts."
+     ]
+    }
+   ]
+  }
+ ]
+}

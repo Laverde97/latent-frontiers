@@ -1,0 +1,567 @@
+{
+ "id": "w22-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Discussing research",
+ "level": "C1",
+ "week": 22,
+ "minutes": 65,
+ "objectives": [
+  {
+   "en": "I can discuss research in a seminar or viva: clarify, defend, concede and admit what I don't know.",
+   "es": "Puedo debatir investigación en un seminario o defensa: aclarar, defender, conceder y admitir lo que no sé."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w22-viva",
+  "w22-scope",
+  "w22-shortcoming",
+  "w22-hold-up",
+  "w22-stand-by",
+  "w22-in-the-light-of",
+  "w22-contentious",
+  "w22-spell-out"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Write the question that you're most afraid of, and answer it out loud every day for a week. On Sunday it'll be your favourite.",
+  "es": "Escribe la pregunta que más temes y respóndela en voz alta cada día durante una semana. El domingo será tu favorita."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "The viva",
+   "lines": [
+    {
+     "speaker": "Prof Gale",
+     "text": "Thank you for the thesis; I enjoyed it, which isn't always the case. Could you begin by telling us what we know now that we didn't know four years ago?",
+     "es": "Gracias por la tesis; la he disfrutado, y no siempre es así. ¿Puede empezar diciéndonos qué sabemos ahora que no supiéramos hace cuatro años?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Marisol",
+     "text": "That the cheap sensors people buy for their windows can be trusted for comparing days, but not for comparing streets. That's the thesis in one sentence.",
+     "es": "Que los sensores baratos que la gente pone en la ventana sirven para comparar días, pero no calles. Es la tesis en una frase.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Dr Whitlock",
+     "text": "So you're saying that they're unreliable.",
+     "es": "O sea, que no son fiables.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Marisol",
+     "text": "Not quite. They're consistent with themselves. If yours says today is worse than yesterday, I'd believe it. If yours says that your street's worse than mine, I wouldn't.",
+     "es": "No exactamente. Son coherentes consigo mismos. Si el tuyo dice que hoy es peor que ayer, lo creo. Si dice que tu calle es peor que la mía, no.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Prof Gale",
+     "text": "In chapter four you exclude eleven sensors. It's a footnote. Why?",
+     "es": "En el capítulo cuatro excluye once sensores. Está en una nota al pie. ¿Por qué?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Marisol",
+     "text": "They'd been painted over. Literally. But you're right that it belongs in the main text, because if I put them back, the effect's about a fifth smaller. It doesn't disappear.",
+     "es": "Los habían pintado. Literalmente. Pero tiene razón en que debe ir en el texto, porque si los incluyo, el efecto es una quinta parte menor. No desaparece.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Dr Whitlock",
+     "text": "And would your method work for noise?",
+     "es": "¿Y su método funcionaría para el ruido?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Marisol",
+     "text": "I don't know. I'd expect the first half to transfer, because it only needs repeated measurements. The second half assumes that pollution spreads slowly, and noise doesn't. So if you asked me to bet, I'd say not without changes.",
+     "es": "No lo sé. Esperaría que la primera mitad sirviera, porque solo necesita medidas repetidas. La segunda supone que la contaminación se extiende despacio, y el ruido no. Si tuviera que apostar, diría que no sin cambios.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Prof Gale",
+     "text": "That's a better answer than yes.",
+     "es": "Es mejor respuesta que un sí.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Part of a doctoral examination. Two examiners question Marisol about her thesis on air quality. Listen for how she handles a misunderstanding, a weakness and a question she can't answer.",
+    "es": "Parte de una defensa doctoral. Dos examinadores preguntan a Marisol por su tesis sobre calidad del aire. Fíjate en cómo maneja un malentendido, una debilidad y una pregunta que no puede responder."
+   },
+   "shadow": [
+    1,
+    3,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "How does she correct Dr Whitlock's summary?",
+     "options": [
+      "She makes a distinction between two uses.",
+      "She repeats her sentence more loudly.",
+      "She agrees, although he is wrong."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Comparing days v. comparing streets.",
+      "es": "Comparar días frente a comparar calles."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How does she deal with the footnote?",
+     "options": [
+      "She concedes and gives the effect.",
+      "She says that footnotes don't matter.",
+      "She promises to delete the chapter."
+     ],
+     "answer": 0,
+     "quote": [
+      "They'd been painted over. Literally. But you're right that it belongs in the main text, because if I put them back, the effect's about a fifth smaller. It doesn't disappear."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What makes \"I don't know\" a strong answer here?",
+     "options": [
+      "She reasons from what the method assumes.",
+      "She changes the subject with a joke.",
+      "She asks the examiner for his opinion."
+     ],
+     "answer": 0,
+     "quote": [
+      "I don't know. I'd expect the first half to transfer, because it only needs repeated measurements. The second half assumes that pollution spreads slowly, and noise doesn't. So if you asked me to bet, I'd say not without changes."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "\"That's a better answer than yes\" means that Professor Gale values…",
+     "options": [
+      "careful reasoning.",
+      "very short answers.",
+      "optimism about the future."
+     ],
+     "answer": 0,
+     "quote": [
+      "That's a better answer than yes."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "What does \"cheap sensors can be trusted for comparing days\" say about them?",
+     "options": [
+      "Each one is consistent over time.",
+      "They all show the same figures.",
+      "They measure pollution perfectly."
+     ],
+     "answer": 0,
+     "quote": [
+      "Not quite. They're consistent with themselves. If yours says today is worse than yesterday, I'd believe it. If yours says that your street's worse than mine, I wouldn't."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "So if you asked me to bet, I'd say not without changes.",
+     "accept": [
+      "So if you asked me to bet, I'd say not without changes."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "vocab",
+   "title": "In the examiner's chair, and in yours",
+   "items": [
+    "w22-viva",
+    "w22-scope",
+    "w22-shortcoming",
+    "w22-hold-up",
+    "w22-stand-by",
+    "w22-in-the-light-of",
+    "w22-contentious",
+    "w22-spell-out"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Why didn't you study rural areas?\" A good first move:",
+     "options": [
+      "That was beyond my scope, because…",
+      "Nobody ever told me that I should.",
+      "I ran out of time, I'm afraid, so…"
+     ],
+     "answer": 0,
+     "vocab": "w22-scope"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I understand the criticism, but I stand ___ that conclusion.",
+     "accept": [
+      "by"
+     ],
+     "vocab": "w22-stand-by"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Could you ___ that assumption?\" (= explain it in detail)",
+     "options": [
+      "spell out",
+      "hold up",
+      "stand by"
+     ],
+     "answer": 0,
+     "vocab": "w22-spell-out"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "In the ___ of the new data, I'd be more careful.",
+     "accept": [
+      "light"
+     ],
+     "vocab": "w22-in-the-light-of"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "After the criticism the main claim still ___.",
+     "options": [
+      "holds up",
+      "spells out",
+      "falls in"
+     ],
+     "answer": 0,
+     "vocab": "w22-hold-up"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Answering hard questions: hypotheticals and stance",
+   "explanation": {
+    "en": "Examiners ask What if…? Answer with hypotheticals: If I'd included them, the effect would have been smaller. Were I to start again, I'd… (formal inversion = if I were to start again). Had I known, … (= if I had known). Mark your stance: I'd argue that…, I'd be reluctant to say…, I'd expect…, I'm fairly confident that… Should you need it = if you need it (formal).",
+    "es": "Los examinadores preguntan What if…? Responde con hipótesis: If I'd included them, the effect would have been smaller. Were I to start again, I'd… (inversión formal = if I were to start again). Had I known, … (= if I had known). Marca tu postura: I'd argue that…, I'd be reluctant to say…, I'd expect…, I'm fairly confident that… Should you need it = if you need it (formal)."
+   },
+   "table": {
+    "head": [
+     "Usual",
+     "Formal inversion"
+    ],
+    "rows": [
+     [
+      "If I were to repeat it, …",
+      "Were I to repeat it, …"
+     ],
+     [
+      "If I had known, …",
+      "Had I known, …"
+     ],
+     [
+      "If you need more data, …",
+      "Should you need more data, …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Had we used only one city, the pattern would have been invisible.",
+     "es": "De haber usado una sola ciudad, el patrón habría sido invisible."
+    },
+    {
+     "en": "Were I to begin again, I'd talk to the residents first.",
+     "es": "Si empezara de nuevo, hablaría primero con los vecinos."
+    }
+   ],
+   "watchOut": {
+    "en": "With inversion there's no if: \"If had I known\" is wrong. Negative: Had I not known, not \"Hadn't I known\".",
+    "es": "Con inversión no hay if: «If had I known» es incorrecto. Negativa: Had I not known, no «Hadn't I known»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "___ I known about the paint, I'd have checked them earlier.",
+     "accept": [
+      "Had"
+     ],
+     "explanation": {
+      "en": "Had I known = if I had known.",
+      "es": "Had I known = si lo hubiera sabido."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Choose the correct one.",
+     "options": [
+      "Were I to repeat it, I'd use two cities.",
+      "If were I to repeat it, I'd use two cities.",
+      "Was I repeat it, I'd use two cities."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Were I to + base form.",
+      "es": "Were I to + forma base."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "___ you require further information, please contact the secretary. (formal if)",
+     "accept": [
+      "Should"
+     ],
+     "explanation": {
+      "en": "Should you require = if you require.",
+      "es": "Should you require = si necesita."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "You aren't sure. The most precise answer:",
+     "options": [
+      "I'd expect so, but I haven't tested it.",
+      "I'm certain it would, in any situation.",
+      "It's impossible to say anything about it."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Expectation + limit.",
+      "es": "Expectativa + límite."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "pronunciation",
+   "title": "Thinking time without \"eh\"",
+   "focus": "Lengthening, pausing and controlled intonation while you think",
+   "tip": {
+    "en": "In a viva you may think. Do it on purpose: a slow opening phrase, a real pause, then a clear answer. \"That's a GOOD question ↘ … (one, two) … I'd say there are two PARTS to it.\" Avoid Spanish \"eh\" or \"este\": use a closed \"erm\" /ɜːm/ or silence. Fall at the end of each step; a constant rise makes you sound unsure.",
+    "es": "En una defensa puedes pensar. Hazlo a propósito: una frase de apertura lenta, una pausa real y una respuesta clara. «That's a GOOD question ↘ … (uno, dos) … I'd say there are two PARTS to it.» Evita «eh» o «este»: usa un «erm» /ɜːm/ cerrado o silencio. Baja la voz al final de cada paso; una subida constante suena insegura."
+   },
+   "repeat": [
+    {
+     "text": "That's a good question. Let me think for a moment.",
+     "es": "Es una buena pregunta. Déjeme pensar un momento.",
+     "ipa": "ˈðæts ə ˈɡʊd ˈkwestʃən let mi ˈθɪŋk fər ə ˈməʊmənt"
+    },
+    {
+     "text": "I'd say there are two parts to that.",
+     "es": "Diría que eso tiene dos partes.",
+     "ipa": "aɪd ˈseɪ ðər ə ˈtuː ˈpɑːts tə ˌðæt"
+    },
+    {
+     "text": "I don't know, but I can tell you what I'd expect.",
+     "es": "No lo sé, pero puedo decirle qué esperaría.",
+     "ipa": "aɪ ˈdəʊnt ˈnəʊ bət aɪ kən ˈtel ju wɒt aɪd ɪkˈspekt"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "dictation",
+     "audio": "I don't know but I can tell you what I'd expect.",
+     "accept": [
+      "I don't know but I can tell you what I'd expect."
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "A constant rising tone at the end of statements may make you sound…",
+     "options": [
+      "less certain than you are.",
+      "more expert.",
+      "angry with the examiner."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Statements that rise sound like questions.",
+      "es": "Las afirmaciones que suben suenan a preguntas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "interaction",
+   "title": "Your turn in the chair",
+   "dialogue": "d-w22-your-turn-in-the-chair",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s6",
+   "type": "speaking",
+   "title": "The question you're afraid of",
+   "repeat": [
+    {
+     "text": "Had I known, I'd have checked them earlier.",
+     "es": "De haberlo sabido, los habría revisado antes."
+    },
+    {
+     "text": "That's beyond the scope of this study.",
+     "es": "Eso excede el alcance de este estudio."
+    },
+    {
+     "text": "I stand by the direction, but not by the exact size.",
+     "es": "Mantengo la dirección, pero no el tamaño exacto."
+    }
+   ],
+   "challenge": {
+    "prompt": "Answer three examiner's questions about a project or an idea that you know well: What do we know now that we didn't know before? What is the weakest part? What would you do differently, and why didn't you? Use one formal inversion, one concession with its consequence and one honest \"I don't know, but…\".",
+    "promptEs": "Responde a tres preguntas de examinador sobre un proyecto o idea que conozcas bien: ¿Qué sabemos ahora que antes no? ¿Cuál es la parte más débil? ¿Qué harías distinto y por qué no lo hiciste? Usa una inversión formal, una concesión con su consecuencia y un «I don't know, but…» sincero.",
+    "seconds": [
+     120,
+     180
+    ],
+    "think": "Hear the voice of the examiner you fear. Now give them a kind face.",
+    "prepare": [
+     "one-sentence thesis",
+     "weakest part + consequence",
+     "Had I… / Were I to…",
+     "I don't know, but…"
+    ],
+    "model": "What we know now is quite small, and I'm rather proud of it: in our clinic, patients who were given a photograph of their own scan asked more questions, and better ones, than patients who were given a leaflet. The weakest part's the word \"better\". I decided what counted as a better question. A colleague scored half of them separately and we agreed most of the time, but it was still two people from the same corridor. If you took a stricter definition, the difference would shrink. I don't think it'd vanish, because the number of questions went up as well, and you can count those without any opinion. What would I do differently? Were I to start again, I'd let the patients judge whether a question had been useful. Why didn't I? To be honest, it didn't occur to me until a woman said, on the last day, \"You've written down all my questions. Did you want to know the answers?\" As for whether it'd work with children, I don't know, but I'd expect the photograph to matter less and the person holding it to matter more. I'd love somebody to prove me wrong.",
+    "followUps": [
+     "Why should we believe two people from the same corridor?",
+     "Isn't that just common sense?",
+     "What would you cut if you had to lose ten thousand words?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I conceded a weakness and explained its consequence.",
+      "es": "Concedí una debilidad y expliqué su consecuencia."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My \"I don't know\" was followed by reasoning.",
+      "es": "Mi «I don't know» fue seguido de un razonamiento."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "___ I to do it again, I'd ask the patients.",
+     "accept": [
+      "Were"
+     ],
+     "explanation": {
+      "en": "Were I to = if I were to.",
+      "es": "Were I to = if I were to."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"If we had known\" =",
+     "options": [
+      "Had we known",
+      "Would we have known",
+      "Have we known"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Had we known: formal, without if.",
+      "es": "Had we known: formal, sin if."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "That's beyond the ___ of this thesis.",
+     "accept": [
+      "scope"
+     ],
+     "vocab": "w22-scope"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"I stand by it\" means…",
+     "options": [
+      "I still defend it.",
+      "I'm waiting for it.",
+      "I agree to change it."
+     ],
+     "answer": 0,
+     "vocab": "w22-stand-by"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I",
+      "would",
+      "be",
+      "reluctant",
+      "to",
+      "say",
+      "that",
+      "it",
+      "proves",
+      "anything."
+     ],
+     "accept": [
+      "I would be reluctant to say that it proves anything."
+     ]
+    }
+   ]
+  }
+ ]
+}

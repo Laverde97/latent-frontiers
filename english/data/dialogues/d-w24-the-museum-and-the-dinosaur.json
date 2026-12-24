@@ -1,0 +1,157 @@
+{
+ "id": "d-w24-the-museum-and-the-dinosaur",
+ "title": "The museum and the dinosaur",
+ "level": "C1",
+ "minutes": 4,
+ "goal": {
+  "en": "Look for her interest, use evidence and image, offer a trade and keep a professional register with a little warmth.",
+  "es": "Buscar su interés, usar datos e imagen, ofrecer un intercambio y mantener un registro profesional con algo de calidez."
+ },
+ "setting": {
+  "en": "You run a small-town museum. Ms Okonjo, from the national museum, has come to take back the dinosaur that has been on loan to you for twenty years.",
+  "es": "Diriges un museo de pueblo. La señora Okonjo, del museo nacional, viene a recuperar el dinosaurio que les prestaron hace veinte años."
+ },
+ "roles": {
+  "bot": "Ms Okonjo"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "I'm sorry to be so direct. The loan has expired, and the skeleton belongs to the national collection.",
+   "es": "Siento ser tan directa. El préstamo ha vencido y el esqueleto pertenece a la colección nacional.",
+   "options": [
+    {
+     "text": "It does, and nobody here disputes that. May I ask what plans the national museum has for it?",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "You concede the fact and look for the interest.",
+      "es": "Concedes el hecho y buscas el interés."
+     }
+    },
+    {
+     "text": "It's been here for twenty years.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "True, but time isn't ownership.",
+      "es": "Cierto, pero el tiempo no es propiedad."
+     }
+    },
+    {
+     "text": "You can't take it. The children love it!",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "She can. And now it sounds like a war.",
+      "es": "Sí puede. Y ahora suena a guerra."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "To be honest, it would go into storage while we rebuild. Three years, perhaps four. We're under pressure to have a complete inventory.",
+   "es": "Sinceramente, iría al almacén mientras hacemos obras. Tres años, quizá cuatro. Nos exigen un inventario completo.",
+   "options": [
+    {
+     "text": "So what you need is the inventory rather than the bones. Supposing we had it fully documented, at our expense, and it stayed?",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "From position to interest, with a cheap, valuable offer.",
+      "es": "De la postura al interés, con una oferta barata y valiosa."
+     }
+    },
+    {
+     "text": "Then it would be in a box for four years.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "A strong image. Now turn it into a proposal.",
+      "es": "Buena imagen. Conviértela en propuesta."
+     }
+    },
+    {
+     "text": "That's ridiculous.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "She may agree, privately. You haven't helped her to say so.",
+      "es": "Puede que lo piense. No la ayudas a decirlo."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "That's… not uninteresting. But my director will say that if we make an exception for you, every small museum will want one.",
+   "es": "No deja de ser… interesante. Pero mi directora dirá que si hacemos una excepción, la querrán todos los museos pequeños.",
+   "options": [
+    {
+     "text": "She'd have a point. What if it weren't an exception but a rule: anyone who documents and insures a piece can keep it until you reopen?",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "You take the strongest objection and build it in.",
+      "es": "Tomas la objeción más fuerte y la incorporas."
+     }
+    },
+    {
+     "text": "We could keep it secret.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Ha. In a museum with a dinosaur?",
+      "es": "Ja. ¿En un museo con un dinosaurio?"
+     }
+    },
+    {
+     "text": "That's her problem.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "It has just become yours.",
+      "es": "Acaba de ser el tuyo."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "A rule. She likes rules. I'd need a page from you by Friday, something that I can put in front of her.",
+   "es": "Una regla. Le gustan las reglas. Necesitaría una página tuya antes del viernes, algo que ponerle delante.",
+   "options": [
+    {
+     "text": "You'll have it on Thursday: costs, conditions, and one photograph of the school that comes every June.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "Reason, detail, image, and a day early.",
+      "es": "Razón, detalle, imagen y un día antes."
+     }
+    },
+    {
+     "text": "I'll write it tonight.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good energy. Say what it'll contain.",
+      "es": "Buena energía. Di qué contendrá."
+     }
+    },
+    {
+     "text": "Can't you write it?",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "She's offered you the pen. Take it.",
+      "es": "Te ha ofrecido la pluma. Tómala."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Make it a good photograph. And may I see him before I go? I wrote my thesis on his left foot.",
+   "es": "Que sea buena foto. ¿Y puedo verlo antes de irme? Hice mi tesis sobre su pata izquierda.",
+   "end": true
+  }
+ }
+}

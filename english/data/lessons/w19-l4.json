@@ -1,0 +1,519 @@
+{
+ "id": "w19-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Culture and society",
+ "level": "B2",
+ "week": 19,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can discuss customs and social change without stereotypes and compare points of view.",
+   "es": "Puedo hablar de costumbres y cambios sociales sin estereotipos y comparar puntos de vista."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w19-custom",
+  "w19-take-for-granted",
+  "w19-stereotype",
+  "w19-fit-in",
+  "w19-generation-gap",
+  "w19-outsider",
+  "w19-frown-upon",
+  "w19-welcoming"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Replace \"The British are…\" with \"In the office where I worked, people often…\" You'll be more accurate and more interesting.",
+  "es": "Cambia «The British are…» por «In the office where I worked, people often…». Serás más exacto y más interesante."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Us, them and everybody",
+   "items": [
+    "w19-custom",
+    "w19-take-for-granted",
+    "w19-stereotype",
+    "w19-fit-in",
+    "w19-generation-gap",
+    "w19-outsider",
+    "w19-frown-upon",
+    "w19-welcoming"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"I always drink tea at five\" is a ___; \"People here shake hands\" is a ___.",
+     "options": [
+      "habit; custom",
+      "custom; habit",
+      "habit; habit"
+     ],
+     "answer": 0,
+     "vocab": "w19-custom"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "We take electricity for ___ until it stops.",
+     "accept": [
+      "granted"
+     ],
+     "vocab": "w19-take-for-granted"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "Arriving late is \"frowned upon\" here. This means that people…",
+     "options": [
+      "disapprove of it.",
+      "don't notice it.",
+      "find it funny."
+     ],
+     "answer": 0,
+     "vocab": "w19-frown-upon"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "At first I was an outsider, but after a year I started to fit ___.",
+     "accept": [
+      "in"
+     ],
+     "vocab": "w19-fit-in"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "Which sentence avoids a stereotype?",
+     "options": [
+      "Several neighbours told me they phone first.",
+      "People from here are cold and never phone.",
+      "Everyone from the north is always generous."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It reports what some people said.",
+      "es": "Cuenta lo que dijeron algunas personas."
+     },
+     "vocab": "w19-stereotype"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Shoes at the door",
+   "lines": [
+    {
+     "speaker": "Aisling",
+     "text": "Can I say something about the shoes? And I'm not having a go at anybody.",
+     "es": "¿Puedo decir algo de los zapatos? Y no estoy atacando a nadie.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Kwame",
+     "text": "You're having a go at me.",
+     "es": "Me estás atacando a mí.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Aisling",
+     "text": "A tiny one. Where I grew up, nobody took their shoes off. If you'd asked a guest to do it, my mother would have died of shame.",
+     "es": "Un poquito. Donde crecí nadie se quitaba los zapatos. Si se lo hubieras pedido a un invitado, mi madre se habría muerto de vergüenza.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Kwame",
+     "text": "In my family it's the other way round. If you walk in with your shoes on, you're bringing the whole street into the living room.",
+     "es": "En mi familia es al revés. Si entras con zapatos, metes toda la calle en el salón.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mei",
+     "text": "I take it for granted, to be honest. I'd never thought of it as a custom. It's just… floors.",
+     "es": "Yo lo doy por sentado, la verdad. Nunca lo había visto como costumbre. Son… suelos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Aisling",
+     "text": "That's exactly it, though. What's just a floor to you is a message to me. When you asked me to take mine off, I heard, \"You're dirty.\"",
+     "es": "Es justo eso. Lo que para ti es solo un suelo, para mí es un mensaje. Cuando me pediste que me los quitara, oí: «Estás sucia».",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Kwame",
+     "text": "And when you didn't, I heard, \"I don't respect your home.\"",
+     "es": "Y cuando no lo hiciste, yo oí: «No respeto tu casa».",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Mei",
+     "text": "So nobody was talking about shoes.",
+     "es": "O sea que nadie hablaba de zapatos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Aisling",
+     "text": "No. Grand. What if I bought slippers for everybody? Including guests?",
+     "es": "No. Estupendo. ¿Y si compro zapatillas para todos? ¿Incluidos los invitados?",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Kwame",
+     "text": "My mother's going to marry you.",
+     "es": "Mi madre se va a casar contigo.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Three flatmates discuss a small custom, and it becomes a big conversation. Pay attention to how they disagree without attacking.",
+    "es": "Tres compañeros de apartamento hablan de una pequeña costumbre que se vuelve una gran conversación. Fíjate en cómo discrepan sin atacarse."
+   },
+   "shadow": [
+    3,
+    5,
+    6
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What does Aisling's story about her mother explain?",
+     "options": [
+      "Asking guests was shameful.",
+      "Her mother disliked guests.",
+      "The floors there were cold."
+     ],
+     "answer": 0,
+     "quote": [
+      "A tiny one. Where I grew up, nobody took their shoes off. If you'd asked a guest to do it, my mother would have died of shame."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does Mei realise?",
+     "options": [
+      "Her habit is a custom too.",
+      "She was wrong about floors.",
+      "The others don't like her."
+     ],
+     "answer": 0,
+     "quote": [
+      "I take it for granted, to be honest. I'd never thought of it as a custom. It's just… floors.",
+      "That's exactly it, though. What's just a floor to you is a message to me. When you asked me to take mine off, I heard, \"You're dirty.\""
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How do Kwame and Aisling avoid a fight?",
+     "options": [
+      "They describe their feelings.",
+      "They ask Mei to decide for them.",
+      "They stop talking about family."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"I heard…\" describes a feeling, not a fault.",
+      "es": "«I heard…» describe una sensación, no un defecto."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "\"My mother's going to marry you\" is a joke that means…",
+     "options": [
+      "she'd love your idea.",
+      "she is looking for a husband.",
+      "she'll never forgive you."
+     ],
+     "answer": 0,
+     "quote": [
+      "No. Grand. What if I bought slippers for everybody? Including guests?"
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "What's just a floor to you is a message to me.",
+     "accept": [
+      "What's just a floor to you is a message to me."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Talking about groups fairly",
+   "explanation": {
+    "en": "\"The + adjective\" names a whole group: the young, the elderly, the unemployed (plural verb). It can sound cold; young people or people without a job is often better. Nationalities: the Irish, the Japanese, but Colombians, Mexicans. Limit your generalisations: some, many, most, a few; tend to; in my experience; where I grew up. Few = almost none; a few = some.",
+    "es": "«The + adjetivo» nombra a un grupo entero: the young, the elderly, the unemployed (verbo plural). Puede sonar frío; suele ser mejor young people o people without a job. Nacionalidades: the Irish, the Japanese, pero Colombians, Mexicans. Limita las generalizaciones: some, many, most, a few; tend to; in my experience; where I grew up. Few = casi nadie; a few = algunos."
+   },
+   "table": {
+    "head": [
+     "Too wide",
+     "Fair"
+    ],
+    "rows": [
+     [
+      "Young people are selfish.",
+      "Some young people I've met put work first."
+     ],
+     [
+      "The rich don't care.",
+      "Wealthier voters tended to oppose the plan."
+     ],
+     [
+      "Colombians are always late.",
+      "Among my friends, seven means half past seven."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Few people know this street. (= almost nobody)",
+     "es": "Poca gente conoce esta calle."
+    },
+    {
+     "en": "A few people know this street. (= some)",
+     "es": "Algunas personas conocen esta calle."
+    }
+   ],
+   "watchOut": {
+    "en": "Most people, not \"the most of people\" or \"most of people\". But: most of the people in this room.",
+    "es": "Most people, no «the most of people» ni «most of people». Pero: most of the people in this room."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "Choose the correct one.",
+     "options": [
+      "Most people here speak two languages.",
+      "The most people here speak two languages.",
+      "Most of people here speak two languages."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Most + plural noun in general.",
+      "es": "Most + sustantivo plural en general."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "I was lonely there. I had ___ friends. (= almost none)",
+     "accept": [
+      "few",
+      "very few"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "a few"
+       ],
+       "feedback": {
+        "en": "A few = some, a positive idea. Here: few.",
+        "es": "A few = algunos, idea positiva. Aquí: few."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Few, without a, is negative.",
+      "es": "Few, sin a, es negativo."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "The unemployed ___ often forgotten.",
+     "options": [
+      "are",
+      "is",
+      "be"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The + adjective takes a plural verb.",
+      "es": "The + adjetivo lleva verbo plural."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "The fairest generalisation:",
+     "options": [
+      "People there tend to eat late.",
+      "People there always eat late.",
+      "They eat late because they're lazy."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Tend to limits the claim.",
+      "es": "Tend to limita la afirmación."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "A custom seen from outside",
+   "repeat": [
+    {
+     "text": "I'd never thought of it as a custom.",
+     "es": "Nunca lo había visto como una costumbre."
+    },
+    {
+     "text": "In my experience, people tend to phone first.",
+     "es": "Según mi experiencia, la gente suele llamar antes."
+    },
+    {
+     "text": "It isn't rude there. It's just normal.",
+     "es": "Allí no es de mala educación. Es normal."
+    }
+   ],
+   "challenge": {
+    "prompt": "Explain a custom from your family, city or profession that an outsider might misunderstand. Say what people do, what it means to them, how it might look from outside, how it's changing between generations, and tell a story of a misunderstanding.",
+    "promptEs": "Explica una costumbre de tu familia, ciudad o profesión que alguien de fuera podría malinterpretar. Di qué se hace, qué significa, cómo se ve desde fuera, cómo cambia entre generaciones y cuenta un malentendido.",
+    "seconds": [
+     100,
+     140
+    ],
+    "prepare": [
+     "the custom",
+     "what it means",
+     "from outside…",
+     "generations",
+     "the misunderstanding"
+    ],
+    "model": "In my family you can't leave in one go. You say goodbye in the kitchen, and then again at the door, and then somebody walks down the stairs with you, and then you talk for another twenty minutes next to the car. It isn't that we've got something to say. It's a way of telling you that we aren't in a hurry for you to go. I took it completely for granted until I brought a Danish friend home. After the second goodbye he actually left. He closed the car door and drove away! My grandmother stood there on the pavement and asked me if she'd offended him. And he told me later that he'd thought we were trying to get rid of him and he was too slow. My younger cousins do it less. They say goodbye with a thumb on a screen, and some of my aunts frown upon that. But I've noticed that they send a second message five minutes later, and then a third. So perhaps the car's just moved.",
+    "followUps": [
+     "Which custom would you like to lose?",
+     "What have you learned from being an outsider?",
+     "When does \"it's our custom\" become an excuse?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I described people without stereotypes.",
+      "es": "Describí a las personas sin estereotipos."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I explained how it looks from both sides.",
+      "es": "Expliqué cómo se ve desde ambos lados."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "\"Aduana\" is…",
+     "options": [
+      "customs",
+      "custom",
+      "habit"
+     ],
+     "answer": 0,
+     "vocab": "w19-custom"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"La mayoría de la gente prefiere que le pregunten.\" ___ people prefer to be asked.",
+     "accept": [
+      "Most"
+     ],
+     "explanation": {
+      "en": "Most + plural noun, without the.",
+      "es": "Most + sustantivo plural, sin the."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"A few\" means…",
+     "options": [
+      "some.",
+      "none.",
+      "almost all."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A few = some; few = almost none.",
+      "es": "A few = algunos; few = casi ninguno."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "We take it for ___.",
+     "accept": [
+      "granted"
+     ],
+     "vocab": "w19-take-for-granted"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I",
+      "had",
+      "never",
+      "thought",
+      "of",
+      "it",
+      "as",
+      "a",
+      "custom."
+     ],
+     "accept": [
+      "I had never thought of it as a custom."
+     ]
+    }
+   ]
+  }
+ ]
+}

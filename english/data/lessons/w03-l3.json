@@ -1,0 +1,486 @@
+{
+ "id": "w03-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Describing people: adjectives",
+ "level": "A1",
+ "week": 3,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can describe how people look and what they are like.",
+   "es": "Puedo describir cómo son las personas por fuera y por dentro."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w03-tall",
+  "w03-short",
+  "w03-young",
+  "w03-friendly",
+  "w03-shy",
+  "w03-funny",
+  "w03-hair",
+  "w03-glasses"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Adjectives are easy in English: one form only. A tall man, a tall woman, tall people.",
+  "es": "Los adjetivos en inglés son fáciles: una sola forma. A tall man, a tall woman, tall people."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Describing people",
+   "items": [
+    "w03-tall",
+    "w03-short",
+    "w03-young",
+    "w03-friendly",
+    "w03-shy",
+    "w03-funny",
+    "w03-hair",
+    "w03-glasses"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "He doesn't talk much with new people. He is…",
+     "options": [
+      "shy",
+      "funny",
+      "tall"
+     ],
+     "answer": 0,
+     "vocab": "w03-shy"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "My grandfather can't read without his ___.",
+     "accept": [
+      "glasses"
+     ],
+     "vocab": "w03-glasses"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "Her hair is short and brown.",
+      "Her hairs are short and brown.",
+      "Her hair are short and brown."
+     ],
+     "answer": 0,
+     "vocab": "w03-hair"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "She makes everybody laugh. She is…",
+     "options": [
+      "funny",
+      "short",
+      "young"
+     ],
+     "answer": 0,
+     "vocab": "w03-funny"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "My brother is 1.95 m. People look up when they talk to him: he is very ___.",
+     "accept": [
+      "tall"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "high"
+       ],
+       "feedback": {
+        "en": "For people, say tall.",
+        "es": "Para personas, di tall."
+       }
+      }
+     ],
+     "vocab": "w03-tall"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Who is Sofia?",
+   "lines": [
+    {
+     "speaker": "Omar",
+     "text": "I don't know Sofia. What does she look like?",
+     "es": "No conozco a Sofia. ¿Cómo es?"
+    },
+    {
+     "speaker": "Kate",
+     "text": "She's tall, with short red hair. And she wears big blue glasses.",
+     "es": "Es alta, con el pelo corto y rojo. Y lleva unas gafas azules grandes."
+    },
+    {
+     "speaker": "Omar",
+     "text": "Red hair, blue glasses. OK. Is she friendly?",
+     "es": "Pelo rojo, gafas azules. Bien. ¿Es simpática?"
+    },
+    {
+     "speaker": "Kate",
+     "text": "Very! She's a little shy for five minutes, and then she never stops talking.",
+     "es": "¡Mucho! Es un poco tímida cinco minutos, y luego no para de hablar."
+    },
+    {
+     "speaker": "Omar",
+     "text": "Great. And how old is she?",
+     "es": "Genial. ¿Y cuántos años tiene?"
+    },
+    {
+     "speaker": "Kate",
+     "text": "She's 24. Oh, and Omar? You're driving, right? She has a very big dog.",
+     "es": "Tiene 24. Ah, y… ¿Omar? Tú manejas, ¿verdad? Tiene un perro muy grande."
+    },
+    {
+     "speaker": "Omar",
+     "text": "In my car?",
+     "es": "¿En mi carro?"
+    }
+   ],
+   "intro": {
+    "en": "Omar has to meet Sofia at the station, but he doesn't know her. Kate describes her.",
+    "es": "Omar tiene que recoger a Sofia en la estación, pero no la conoce. Kate la describe."
+   },
+   "shadow": [
+    0,
+    1,
+    3
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What color are Sofia's glasses?",
+     "options": [
+      "Blue",
+      "Red",
+      "Black"
+     ],
+     "answer": 0,
+     "quote": [
+      "She's tall, with short red hair. And she wears big blue glasses."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What is Sofia like after five minutes?",
+     "options": [
+      "She talks a lot.",
+      "She is very quiet.",
+      "She is angry."
+     ],
+     "answer": 0,
+     "quote": [
+      "Very! She's a little shy for five minutes, and then she never stops talking."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What is Omar's problem?",
+     "options": [
+      "He has to put a big dog in his car.",
+      "He doesn't have a car this week.",
+      "He doesn't like people with red hair."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "He asks \"In my car?\" because the dog is very big.",
+      "es": "Pregunta «In my car?» porque el perro es muy grande."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "What does she look like?",
+     "accept": [
+      "What does she look like?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Adjectives: before the noun, no plural",
+   "explanation": {
+    "en": "Put the adjective before the noun: a friendly teacher. It never changes: friendly teachers. With be, the adjective comes after: They are friendly. Two different questions: What does she look like? (body, hair) What is she like? (personality).",
+    "es": "Pon el adjetivo antes del sustantivo: a friendly teacher. Nunca cambia: friendly teachers. Con be, el adjetivo va después: They are friendly. Dos preguntas distintas: What does she look like? (físico) What is she like? (carácter)."
+   },
+   "table": {
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "What does he look like?",
+      "He's tall and has gray hair."
+     ],
+     [
+      "What is he like?",
+      "He's kind and a little shy."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "They have two young children.",
+     "es": "Tienen dos hijos pequeños."
+    },
+    {
+     "en": "She has long, dark hair and brown eyes.",
+     "es": "Tiene el pelo largo y oscuro y los ojos cafés."
+    }
+   ],
+   "watchOut": {
+    "en": "Use have for hair and eyes, but be for tall and young: \"She has blue eyes. She is tall.\"",
+    "es": "Usa have para pelo y ojos, pero be para alto y joven: «She has blue eyes. She is tall»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "Choose the correct phrase.",
+     "options": [
+      "two friendly nurses",
+      "two friendlies nurses",
+      "two nurses friendly"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "No plural, and before the noun.",
+      "es": "Sin plural y antes del sustantivo."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "My sister ___ green eyes.",
+     "accept": [
+      "has"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "is"
+       ],
+       "feedback": {
+        "en": "For eyes and hair: has.",
+        "es": "Para ojos y pelo: has."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "has + eyes / hair.",
+      "es": "has + eyes / hair."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "He",
+      "has",
+      "short",
+      "black",
+      "hair."
+     ],
+     "accept": [
+      "He has short black hair."
+     ],
+     "explanation": {
+      "en": "Size, color, noun.",
+      "es": "Tamaño, color, sustantivo."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"What is your boss like?\" The best answer:",
+     "options": [
+      "She's friendly but very busy.",
+      "She's tall with gray hair.",
+      "She likes tea."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "What is she like? asks about personality.",
+      "es": "What is she like? pregunta por el carácter."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"What does he look like?\" The best answer:",
+     "options": [
+      "He's short and wears glasses.",
+      "He's very friendly and funny.",
+      "He likes his job a lot."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Look like asks about appearance.",
+      "es": "Look like pregunta por el aspecto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Find this person",
+   "repeat": [
+    {
+     "text": "He is tall and has curly hair.",
+     "es": "Es alto y tiene el pelo rizado."
+    },
+    {
+     "text": "She is a little shy, but very funny.",
+     "es": "Es un poco tímida, pero muy graciosa."
+    },
+    {
+     "text": "What does your brother look like?",
+     "es": "¿Cómo es tu hermano?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Describe a famous person or a character without saying the name. Say what the person looks like and what he or she is like. A friend has to guess.",
+    "promptEs": "Describe a una persona famosa o un personaje sin decir su nombre. Di cómo es por fuera y de carácter. Un amigo tiene que adivinar.",
+    "seconds": [
+     30,
+     60
+    ],
+    "think": "Choose a person near you. Find three English adjectives for that person, fast.",
+    "prepare": [
+     "hair, eyes",
+     "tall or short",
+     "clothes",
+     "personality"
+    ],
+    "model": "This person is a man. He is old, and he has long white hair and a very long white beard. He is tall and thin. He wears a gray hat and gray clothes, and he has a long stick. He is very smart and a little funny. He is friendly with small people, but sometimes he is angry. He has a white horse. Who is he?",
+    "followUps": [
+     "What do you look like?",
+     "What is your best friend like?",
+     "Who is tall in your family?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used has for hair and eyes, and is for the rest.",
+      "es": "Usé has para pelo y ojos, e is para lo demás."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My adjectives come before the noun.",
+      "es": "Mis adjetivos van antes del sustantivo."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Tiene el pelo largo.\" She ___ long hair.",
+     "accept": [
+      "has",
+      "'s got",
+      "has got"
+     ],
+     "vocab": "w03-hair"
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"Dos personas jóvenes\" =",
+     "options": [
+      "two young people",
+      "two youngs people",
+      "two people youngs"
+     ],
+     "answer": 0,
+     "vocab": "w03-young"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"¿Cómo es (de aspecto)?\" What does he look ___?",
+     "accept": [
+      "like"
+     ],
+     "explanation": {
+      "en": "What does he look like? asks about appearance.",
+      "es": "What does he look like? pregunta por el aspecto."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Our",
+      "new",
+      "neighbors",
+      "are",
+      "very",
+      "friendly."
+     ],
+     "accept": [
+      "Our new neighbors are very friendly.",
+      "Our new neighbours are very friendly"
+     ],
+     "vocab": "w03-friendly"
+    }
+   ]
+  }
+ ]
+}

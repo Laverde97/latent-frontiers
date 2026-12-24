@@ -1,0 +1,472 @@
+{
+ "id": "w08-l4",
+ "kind": "core",
+ "structure": 2,
+ "title": "Superlatives",
+ "level": "A2",
+ "week": 8,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can say what is the best, the worst and the most… and explain why.",
+   "es": "Puedo decir qué es lo mejor, lo peor y lo más…, y explicar por qué."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w08-amazing",
+  "w08-awful",
+  "w08-favorite",
+  "w08-place",
+  "w08-view",
+  "w08-least",
+  "w08-record"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "A superlative needs a group: the oldest in my family, the best film I've ever seen. Without a group, it's only noise.",
+  "es": "Un superlativo necesita un grupo: the oldest in my family, the best film I've ever seen. Sin grupo, es solo ruido."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "The top of the list",
+   "items": [
+    "w08-amazing",
+    "w08-awful",
+    "w08-favorite",
+    "w08-place",
+    "w08-view",
+    "w08-least",
+    "w08-record"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"The soup was cold, salty and gray.\" It was…",
+     "options": [
+      "awful",
+      "amazing",
+      "awesome"
+     ],
+     "answer": 0,
+     "vocab": "w08-awful"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "From the top, there's a beautiful ___ of the city.",
+     "accept": [
+      "view"
+     ],
+     "vocab": "w08-view"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "Which one is correct?",
+     "options": [
+      "Blue is my favorite color.",
+      "Blue is my more favorite color.",
+      "Blue is my favoritest color."
+     ],
+     "answer": 0,
+     "vocab": "w08-favorite"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "Tickets are $10, $20 and $50. The first is the ___ expensive.",
+     "accept": [
+      "least"
+     ],
+     "vocab": "w08-least"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "The best, the most, the least",
+   "explanation": {
+    "en": "Short adjectives: the + -est (the oldest, the biggest, the easiest). Long ones: the most / the least + adjective. Irregular: the best, the worst, the farthest. Say the group with in (places, families) or of (numbers, periods): the oldest in the family, the best of the three. With the present perfect: It's the best soup I've ever eaten.",
+    "es": "Adjetivos cortos: the + -est (the oldest, the biggest, the easiest). Largos: the most / the least + adjetivo. Irregulares: the best, the worst, the farthest. Di el grupo con in (lugares, familias) u of (números, periodos): the oldest in the family, the best of the three. Con present perfect: It's the best soup I've ever eaten."
+   },
+   "table": {
+    "head": [
+     "Adjective",
+     "Superlative"
+    ],
+    "rows": [
+     [
+      "old",
+      "the oldest"
+     ],
+     [
+      "noisy",
+      "the noisiest"
+     ],
+     [
+      "beautiful",
+      "the most beautiful"
+     ],
+     [
+      "good / bad",
+      "the best / the worst"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "She's the tallest person in my class.",
+     "es": "Es la persona más alta de mi clase."
+    },
+    {
+     "en": "That was the longest day of my life.",
+     "es": "Fue el día más largo de mi vida."
+    }
+   ],
+   "watchOut": {
+    "en": "Not \"the best of the world\" for places: the best IN the world. And \"ever\", not \"never\": the best I've ever seen.",
+    "es": "Con lugares, no «the best of the world»: the best IN the world. Y «ever», no «never»: the best I've ever seen."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "Mount Everest is ___ (high) mountain in the world.",
+     "accept": [
+      "the highest"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "highest",
+        "the most high"
+       ],
+       "feedback": {
+        "en": "Short adjective: the highest.",
+        "es": "Adjetivo corto: the highest."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "the + -est.",
+      "es": "the + -est."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "It was the ___ (bad) movie of the year.",
+     "accept": [
+      "worst"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "baddest",
+        "worse"
+       ],
+       "feedback": {
+        "en": "Bad → the worst.",
+        "es": "Bad → the worst."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "bad → the worst.",
+      "es": "bad → the worst."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "It's the most comfortable chair in the house.",
+      "It's the comfortablest chair in the house.",
+      "It's the more comfortable chair of the house."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Long adjective: the most comfortable.",
+      "es": "Adjetivo largo: the most comfortable."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "This is the best coffee I've ___ had.",
+     "accept": [
+      "ever"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "never"
+       ],
+       "feedback": {
+        "en": "In English: the best I've EVER had.",
+        "es": "En inglés: the best I've EVER had."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "superlative + ever.",
+      "es": "superlativo + ever."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"Es el más joven de los cinco.\"",
+     "options": [
+      "He's the youngest of the five.",
+      "He's the youngest in the five.",
+      "He's the younger of all five."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "of + number.",
+      "es": "of + número."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "reading",
+   "title": "Five records you haven't heard of",
+   "text": "Every year, the small town of Little Wick gives its own prizes. They aren't world records. They are, says the mayor, much more important.\n\nTHE LONGEST QUEUE went to Shah's Bakery on December 24: 112 people, two dogs and a horse. \"The horse was the most patient,\" says Mr. Shah.\n\nTHE QUIETEST PLACE is the second floor of the library, between three and four. The least quiet is the first floor, at the same time, because of the baby music class.\n\nTHE OLDEST SHOPPER is Miss Alder, 101. She walks to the market every Tuesday and buys one pear. Why one? \"I'm not going to be here for ever,\" she says. \"And they're the most expensive pears in England.\"\n\nTHE BEST VIEW is from the car park roof. \"It's an awful building,\" says the architect, who designed it herself, \"but when you're on top of it, you can't see it.\"\n\nTHE WORST JOKE has gone to the mayor for six years. Nobody will tell us what it is.",
+   "glossary": {
+    "queue": "fila, cola",
+    "mayor": "alcalde",
+    "patient": "paciente",
+    "roof": "azotea, techo",
+    "pear": "pera"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "Why is the view from the car park the best?",
+     "options": [
+      "You can't see the car park.",
+      "It's the tallest building.",
+      "The architect works there."
+     ],
+     "answer": 0,
+     "quote": [
+      "THE BEST VIEW is from the car park roof. \"It's an awful building,\" says the architect, who designed it herself, \"but when you're on top of it, you can't see it.\""
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What is funny about Miss Alder's answer?",
+     "options": [
+      "She jokes about her age.",
+      "She buys too many pears.",
+      "She owns the market."
+     ],
+     "answer": 0,
+     "quote": [
+      "THE OLDEST SHOPPER is Miss Alder, 101. She walks to the market every Tuesday and buys one pear. Why one? \"I'm not going to be here for ever,\" she says. \"And they're the most expensive pears in England.\""
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "Which place is noisy between three and four?",
+     "options": [
+      "The library's first floor",
+      "The street near the bakery",
+      "The roof of the car park"
+     ],
+     "answer": 0,
+     "quote": [
+      "THE QUIETEST PLACE is the second floor of the library, between three and four. The least quiet is the first floor, at the same time, because of the baby music class."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What does the mayor think of the prizes?",
+     "options": [
+      "They're very important.",
+      "They're a bad idea.",
+      "They cost too much."
+     ],
+     "answer": 0,
+     "quote": [
+      "Every year, the small town of Little Wick gives its own prizes. They aren't world records. They are, says the mayor, much more important."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "My own records",
+   "repeat": [
+    {
+     "text": "It's the most beautiful beach I've ever seen.",
+     "es": "Es la playa más bonita que he visto nunca."
+    },
+    {
+     "text": "The worst part was the food.",
+     "es": "Lo peor fue la comida."
+    },
+    {
+     "text": "She's the funniest person in my family.",
+     "es": "Es la persona más graciosa de mi familia."
+    }
+   ],
+   "challenge": {
+    "prompt": "Give five prizes from your own life: the best meal, the worst trip, the funniest person, the most difficult day and one more of your choice. Explain two of them with a short story.",
+    "promptEs": "Da cinco premios de tu propia vida: la mejor comida, el peor viaje, la persona más graciosa, el día más difícil y otro que elijas. Explica dos con una historia corta.",
+    "seconds": [
+     50,
+     85
+    ],
+    "think": "Give a prize to three things in your room right now: the oldest, the ugliest, the most useful.",
+    "prepare": [
+     "the best… I've ever…",
+     "the worst…",
+     "the funniest…",
+     "the most…",
+     "two stories"
+    ],
+    "model": "Welcome to my awards! The best meal I've ever had was a cheese sandwich. I know! But I ate it on top of a mountain, after seven hours of walking. The worst trip was a bus to the coast: fourteen hours, with a chicken next to me. The funniest person in my family is my aunt Pili. She laughs before she finishes her own jokes, so we never hear the end. The most difficult day was my first day in a new country, because I couldn't even buy a stamp. And the prize for the most useful thing in my house goes to… my grandfather's umbrella. It's older than me, and it has never been lost.",
+    "followUps": [
+     "What is the most expensive thing you've ever bought?",
+     "Who is the kindest person you know?",
+     "What is the least useful thing in your kitchen?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used the + superlative + a group or ever.",
+      "es": "Usé the + superlativo + un grupo o ever."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I told two short stories.",
+      "es": "Conté dos historias cortas."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"La mejor película que he visto\": the best film I've ___ seen",
+     "accept": [
+      "ever"
+     ],
+     "explanation": {
+      "en": "The best I've EVER seen, not never.",
+      "es": "En inglés va ever, no never."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"El más caro\" =",
+     "options": [
+      "the most expensive",
+      "the more expensive",
+      "the expensivest"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The + most + long adjective.",
+      "es": "The + most + adjetivo largo."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"El peor día de mi vida\": the ___ day of my life",
+     "accept": [
+      "worst"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "worse"
+       ],
+       "feedback": {
+        "en": "The worst.",
+        "es": "The worst."
+       }
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "\"La más alta de la clase\": the tallest ___ the class",
+     "accept": [
+      "in"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "of"
+       ],
+       "feedback": {
+        "en": "Places and groups like a class: in.",
+        "es": "Lugares y grupos como una clase: in."
+       }
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "The room has an amazing view of the sea.",
+     "accept": [
+      "The room has an amazing view of the sea."
+     ],
+     "vocab": "w08-view"
+    }
+   ]
+  }
+ ]
+}

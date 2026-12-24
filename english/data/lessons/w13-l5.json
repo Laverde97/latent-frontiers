@@ -1,0 +1,542 @@
+{
+ "id": "w13-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Small talk",
+ "level": "B1",
+ "week": 13,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can make small talk with a stranger or a colleague and leave politely.",
+   "es": "Puedo mantener una charla informal con un desconocido o compañero y despedirme con cortesía."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w13-it-looks-like",
+  "w13-lovely-day-isnt-it",
+  "w13-busy-day",
+  "w13-cant-complain",
+  "w13-id-better-get-back",
+  "w13-bump-into-each-other",
+  "w13-nosy",
+  "w13-long-time-no-see"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Small talk isn't about information. It says: I've seen you, and I'm friendly. The topic can be the lift.",
+  "es": "La charla informal no trata de información. Dice: te he visto y soy amable. El tema puede ser el ascensor."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Little openings",
+   "items": [
+    "w13-it-looks-like",
+    "w13-lovely-day-isnt-it",
+    "w13-busy-day",
+    "w13-cant-complain",
+    "w13-id-better-get-back",
+    "w13-bump-into-each-other",
+    "w13-nosy",
+    "w13-long-time-no-see"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Lovely day, isn't it?\" The best reply:",
+     "options": [
+      "Gorgeous! Are you going anywhere nice?",
+      "Yes, it's twenty-one degrees with a light wind.",
+      "Is it? I haven't really looked outside."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Agree, then give the turn back.",
+      "es": "Asiente y devuelve el turno."
+     },
+     "vocab": "w13-lovely-day-isnt-it"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "\"How are things?\" — \"Can't ___. And you?\"",
+     "accept": [
+      "complain"
+     ],
+     "vocab": "w13-cant-complain"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "You want to finish the conversation at the coffee machine.",
+     "options": [
+      "Anyway, I'd better get back. See you!",
+      "I don't want to talk any more, sorry.",
+      "That's all, you can go now."
+     ],
+     "answer": 0,
+     "vocab": "w13-id-better-get-back"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "Which question is too personal for a stranger in a lift?",
+     "options": [
+      "How much do you earn?",
+      "Which floor would you like?",
+      "Busy day today?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "In the UK, money, age and politics are risky with strangers.",
+      "es": "En el Reino Unido, dinero, edad y política son temas arriesgados con desconocidos."
+     },
+     "vocab": "w13-nosy"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "It ___ like the lift isn't working again.",
+     "accept": [
+      "looks"
+     ],
+     "vocab": "w13-it-looks-like"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Three floors",
+   "lines": [
+    {
+     "speaker": "Marguerite",
+     "text": "Morning. Ninth, please. Lovely day, isn't it?",
+     "es": "Buenos días. A la novena, por favor. Qué buen día, ¿verdad?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Tariq",
+     "text": "For once! Oh. That doesn't sound good.",
+     "es": "¡Por una vez! Uy. Eso no suena bien.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Marguerite",
+     "text": "It looks like we've stopped.",
+     "es": "Parece que nos hemos parado.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Tariq",
+     "text": "Busy day? Or, well, was it going to be?",
+     "es": "¿Mucho lío hoy? O, bueno, ¿iba a haberlo?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Marguerite",
+     "text": "I've got a meeting at nine that I'd do anything to miss. So, take your time, lift!",
+     "es": "Tengo una reunión a las nueve que haría lo que fuera por perderme. Así que, ¡tómate tu tiempo, ascensor!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Tariq",
+     "text": "Ha! I'm Tariq, by the way. Seventh floor. I'm the one with the bicycle.",
+     "es": "¡Ja! Soy Tariq, por cierto. Séptima planta. El de la bici.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Marguerite",
+     "text": "I know! It leaves mud on my shoes every Tuesday. Marguerite.",
+     "es": "¡Lo sé! Me mancha los zapatos de barro cada martes. Marguerite.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Tariq",
+     "text": "Oh no, I'm so sorry! Can I buy you a coffee?",
+     "es": "¡Ay, lo siento mucho! ¿Te invito a un café?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Marguerite",
+     "text": "If we ever get out, yes. Tell me, where do you go with that bicycle?",
+     "es": "Si algún día salimos, sí. Cuéntame, ¿adónde vas con esa bici?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Tariq",
+     "text": "Down to the river, before work. You see the most amazing birds.",
+     "es": "Al río, antes de trabajar. Se ven unos pájaros increíbles.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Marguerite",
+     "text": "Do you? I used to paint birds.",
+     "es": "¿Sí? Yo antes pintaba pájaros.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Two people share a lift every day but have never spoken. Today it stops between floors. Listen for the moment when small talk becomes a real conversation.",
+    "es": "Dos personas comparten ascensor cada día sin hablar. Hoy se para entre dos plantas. Busca el momento en que la charla se vuelve conversación real."
+   },
+   "shadow": [
+    0,
+    4,
+    8
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What do they start with?",
+     "options": [
+      "The weather",
+      "Their jobs",
+      "The birds"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The safest topic in the UK.",
+      "es": "El tema más seguro en el Reino Unido."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How does Marguerite feel about being stuck?",
+     "options": [
+      "She doesn't mind at all.",
+      "She is afraid.",
+      "She is angry with Tariq."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She'd do anything to miss her meeting.",
+      "es": "Haría lo que fuera por perderse la reunión."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What changes the conversation from polite to real?",
+     "options": [
+      "They discover something they share.",
+      "The lift starts again.",
+      "Tariq offers to clean her shoes."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The birds connect his mornings with her painting.",
+      "es": "Los pájaros unen sus mañanas con la pintura de ella."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "How does she complain about the mud?",
+     "options": [
+      "With humour",
+      "With anger",
+      "In writing"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She says it lightly after they introduce themselves.",
+      "es": "Lo dice con ligereza tras presentarse."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "Funny how we keep bumping into each other.",
+     "accept": [
+      "Funny how we keep bumping into each other."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Question tags: inviting agreement",
+   "explanation": {
+    "en": "Add a short question to invite an answer. Positive sentence, negative tag: It's cold, isn't it? Negative sentence, positive tag: You don't live here, do you? The tag repeats the auxiliary; if there isn't one, use do, does or did: She works here, doesn't she? If your voice falls, you expect agreement. If it rises, you really want to know.",
+    "es": "Añade una pregunta corta para invitar a responder. Frase afirmativa, coletilla negativa: It's cold, isn't it? Frase negativa, coletilla afirmativa: You don't live here, do you? La coletilla repite el auxiliar; si no hay, usa do, does o did: She works here, doesn't she? Si la voz baja, esperas acuerdo. Si sube, quieres saberlo de verdad."
+   },
+   "table": {
+    "head": [
+     "Sentence",
+     "Tag"
+    ],
+    "rows": [
+     [
+      "You're from Leeds,",
+      "aren't you?"
+     ],
+     [
+      "They left early,",
+      "didn't they?"
+     ],
+     [
+      "He can't swim,",
+      "can he?"
+     ],
+     [
+      "I'm late,",
+      "aren't I?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "You haven't seen my umbrella, have you?",
+     "es": "No habrás visto mi paraguas, ¿verdad?"
+    },
+    {
+     "en": "That was a long meeting, wasn't it?",
+     "es": "Qué reunión tan larga, ¿no?"
+    }
+   ],
+   "watchOut": {
+    "en": "Spanish uses one tag for everything (¿no?, ¿verdad?). \"Right?\" does the same in informal English and is always safe. \"Isn't it?\" doesn't fit every sentence in standard English.",
+    "es": "El español usa una coletilla para todo (¿no?, ¿verdad?). «Right?» hace lo mismo en inglés informal y siempre sirve. «Isn't it?» no vale para todas las frases en inglés estándar."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "You work on the third floor, ___ you?",
+     "accept": [
+      "don't"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "aren't",
+        "isn't"
+       ],
+       "feedback": {
+        "en": "Work is a normal verb: don't you?",
+        "es": "Work es un verbo normal: don't you?"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Works with do: don't you?",
+      "es": "Va con do: don't you?"
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "It was a great film, ___ it?",
+     "accept": [
+      "wasn't"
+     ],
+     "explanation": {
+      "en": "Was > wasn't.",
+      "es": "Was > wasn't."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"You haven't got a pen, ___?\"",
+     "options": [
+      "have you",
+      "haven't you",
+      "do you have"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Negative sentence, positive tag.",
+      "es": "Frase negativa, coletilla afirmativa."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"She'll be here at six, ___?\"",
+     "options": [
+      "won't she",
+      "will she",
+      "isn't she"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Will > won't.",
+      "es": "Will > won't."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "You say \"We've met before, haven't we?\" with a rising voice. You…",
+     "options": [
+      "aren't sure.",
+      "are completely sure.",
+      "are angry."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Rising = a real question.",
+      "es": "Sube = pregunta real."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "From the weather to something real",
+   "repeat": [
+    {
+     "text": "Lovely day, isn't it?",
+     "es": "Qué buen día, ¿verdad?"
+    },
+    {
+     "text": "You work on the third floor, don't you?",
+     "es": "Trabajas en la tercera, ¿no?"
+    },
+    {
+     "text": "Anyway, I'd better get back.",
+     "es": "Bueno, tengo que volver."
+    }
+   ],
+   "challenge": {
+    "prompt": "You're waiting for a delayed train next to a stranger. Open with something you both can see, ask two light questions, find something in common and leave politely when the train comes. Play both people if you are alone.",
+    "promptEs": "Esperas un tren con retraso junto a un desconocido. Empieza por algo que veis los dos, haz dos preguntas ligeras, busca algo en común y despídete cuando llegue el tren. Haz los dos papeles si estás solo.",
+    "seconds": [
+     60,
+     95
+    ],
+    "think": "Look around the room. Turn three things you see into opening lines.",
+    "prepare": [
+     "opening + tag",
+     "light question",
+     "common ground",
+     "polite close"
+    ],
+    "model": "It looks like we'll be here for Christmas, doesn't it? Forty minutes, it says. Yes, I know, it was twenty an hour ago! Are you going far? Oh, York! I used to have an aunt there. She lived next to the chocolate factory, so you can imagine how popular she was. Is that a violin, by the way? I don't want to be nosy. Really? My daughter's just started, and our neighbours are being very kind about it. How long did it take before it sounded like music? Two years? Right. I'll tell the neighbours. Oh, look, that's my train. Well, it was lovely talking to you. Good luck with the concert!",
+    "followUps": [
+     "The stranger answers only \"Yes\". What do you do?",
+     "What topics do people avoid in your country?",
+     "Now close a conversation with someone who never stops talking."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I opened with something that both people could see.",
+      "es": "Empecé con algo visible para los dos."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used at least one question tag and a polite ending.",
+      "es": "Usé al menos una coletilla y un cierre cortés."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "It's freezing, ___ it?",
+     "accept": [
+      "isn't"
+     ],
+     "explanation": {
+      "en": "Positive sentence, negative tag.",
+      "es": "Frase afirmativa, coletilla negativa."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "They didn't pay, ___ they?",
+     "accept": [
+      "did"
+     ],
+     "explanation": {
+      "en": "Negative sentence, positive tag: didn't → did.",
+      "es": "Frase negativa, coletilla afirmativa: didn't → did."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"¡Cuánto tiempo!\" to an old friend:",
+     "options": [
+      "Long time no see!",
+      "How much time!",
+      "So long time!"
+     ],
+     "answer": 0,
+     "vocab": "w13-long-time-no-see"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "\"No me quejo.\" Can't ___.",
+     "accept": [
+      "complain"
+     ],
+     "vocab": "w13-cant-complain"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I'd",
+      "better",
+      "get",
+      "back",
+      "to",
+      "work."
+     ],
+     "accept": [
+      "I'd better get back to work."
+     ],
+     "vocab": "w13-id-better-get-back"
+    }
+   ]
+  }
+ ]
+}

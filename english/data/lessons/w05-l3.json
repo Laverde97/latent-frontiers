@@ -1,0 +1,575 @@
+{
+ "id": "w05-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Common irregular verbs",
+ "level": "A2",
+ "week": 5,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can use the most common irregular verbs to talk about the past.",
+   "es": "Puedo usar los verbos irregulares más comunes para hablar del pasado."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w05-went",
+  "w05-had",
+  "w05-saw",
+  "w05-bought",
+  "w05-took",
+  "w05-made",
+  "w05-told",
+  "w05-lost",
+  "w05-found"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Learn irregular verbs in small groups that sound alike, and always inside a phrase: went home, had lunch, made a cake.",
+  "es": "Aprende los irregulares en grupos pequeños que suenan parecido, y siempre dentro de una frase: went home, had lunch, made a cake."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Ten verbs you need every day",
+   "items": [
+    "w05-went",
+    "w05-had",
+    "w05-saw",
+    "w05-bought",
+    "w05-took",
+    "w05-made",
+    "w05-told",
+    "w05-lost",
+    "w05-found"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"I went to the store and ___ some milk.\"",
+     "options": [
+      "bought",
+      "took a photo",
+      "made"
+     ],
+     "answer": 0,
+     "vocab": "w05-bought"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "I ___ my wallet on Monday, and I found it on Tuesday!",
+     "accept": [
+      "lost"
+     ],
+     "vocab": "w05-lost"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"My grandfather ___ us a story about the war.\"",
+     "options": [
+      "told",
+      "said",
+      "talked"
+     ],
+     "answer": 0,
+     "vocab": "w05-told"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "The trip ___ three hours because of the rain.",
+     "accept": [
+      "took",
+      "lasted"
+     ],
+     "vocab": "w05-took"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "Which phrase is correct?",
+     "options": [
+      "made a mistake",
+      "did a mistake",
+      "had a mistake"
+     ],
+     "answer": 0,
+     "vocab": "w05-made"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "The lost suitcase",
+   "lines": [
+    {
+     "speaker": "Ben",
+     "text": "Hi, love. I'm at the hotel, but I have no clothes!",
+     "es": "Hola, cariño. Estoy en el hotel, ¡pero no tengo ropa!",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Rita",
+     "text": "What? What happened?",
+     "es": "¿Qué? ¿Qué pasó?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Ben",
+     "text": "At the airport I saw my black suitcase, so I took it and went outside.",
+     "es": "En el aeropuerto vi mi maleta negra, así que la cogí y salí.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Rita",
+     "text": "OK…",
+     "es": "Vale…",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Ben",
+     "text": "At the hotel I opened it and found six dresses and a hairdryer.",
+     "es": "En el hotel la abrí y encontré seis vestidos y un secador.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Rita",
+     "text": "Oh, Ben! You took the wrong suitcase!",
+     "es": "¡Ay, Ben! ¡Te llevaste la maleta equivocada!",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Ben",
+     "text": "I did. So I went back, and a very angry woman had mine.",
+     "es": "Sí. Así que volví, y una mujer muy enojada tenía la mía.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Rita",
+     "text": "And now you have your clothes?",
+     "es": "¿Y ahora tienes tu ropa?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Ben",
+     "text": "No! She left before I arrived. She sent me a message: \"Tomorrow, ten o'clock.\" So I bought a T-shirt.",
+     "es": "¡No! Se fue antes de que yo llegara. Me mandó un mensaje: «Mañana, a las diez». Así que compré una camiseta.",
+     "lang": "en-US"
+    }
+   ],
+   "intro": {
+    "en": "Ben calls his wife from another country. Something happened at the airport.",
+    "es": "Ben llama a su esposa desde otro país. Pasó algo en el aeropuerto."
+   },
+   "shadow": [
+    2,
+    4,
+    6
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What was in the suitcase that Ben opened?",
+     "options": [
+      "Another person's things",
+      "Only his own clothes",
+      "Nothing at all"
+     ],
+     "answer": 0,
+     "quote": [
+      "At the hotel I opened it and found six dresses and a hairdryer."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Why doesn't Ben have his clothes now?",
+     "options": [
+      "The other woman has his suitcase.",
+      "The airport lost his suitcase.",
+      "His wife has his suitcase."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She had his suitcase and left before he arrived.",
+      "es": "Ella tenía su maleta y se fue antes de que él llegara."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does Ben have to do tomorrow?",
+     "options": [
+      "Meet the woman at ten",
+      "Buy more new clothes",
+      "Fly home early"
+     ],
+     "answer": 0,
+     "quote": [
+      "No! She left before I arrived. She sent me a message: \"Tomorrow, ten o'clock.\" So I bought a T-shirt."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What does Rita mean when she says \"Oh, Ben!\"?",
+     "options": [
+      "You made a silly mistake.",
+      "That was a great idea.",
+      "I don't believe you."
+     ],
+     "answer": 0,
+     "quote": [
+      "Oh, Ben! You took the wrong suitcase!"
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "I took the wrong suitcase.",
+     "accept": [
+      "I took the wrong suitcase."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Irregular verbs: no -ed",
+   "explanation": {
+    "en": "Irregular verbs change inside: go → went, see → saw, buy → bought. Like regular verbs, they have one form for every person: I went, she went. Learn them in families: buy–bought, bring–brought, think–thought; tell–told, sell–sold; send–sent, spend–spent.",
+    "es": "Los verbos irregulares cambian por dentro: go → went, see → saw, buy → bought. Como los regulares, tienen una sola forma para todas las personas: I went, she went. Apréndelos por familias: buy–bought, bring–brought, think–thought; tell–told, sell–sold; send–sent, spend–spent."
+   },
+   "table": {
+    "head": [
+     "Family",
+     "Verbs"
+    ],
+    "rows": [
+     [
+      "-ought",
+      "bought, brought, thought"
+     ],
+     [
+      "-old",
+      "told, sold"
+     ],
+     [
+      "-ent",
+      "sent, spent"
+     ],
+     [
+      "change of vowel",
+      "saw, took, gave, came"
+     ],
+     [
+      "a different word",
+      "went (go), was / were (be)"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "She gave me her number, and I sent her a message.",
+     "es": "Me dio su número y le mandé un mensaje."
+    },
+    {
+     "en": "I spent forty dollars on a book.",
+     "es": "Gasté cuarenta dólares en un libro."
+    }
+   ],
+   "watchOut": {
+    "en": "Not \"buyed\", \"goed\" or \"taked\": people understand you, but these verbs have their own past.",
+    "es": "No «buyed», «goed» ni «taked»: te entienden, pero estos verbos tienen su propio pasado."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "My friend ___ (send) me a photo.",
+     "accept": [
+      "sent"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "sended"
+       ],
+       "feedback": {
+        "en": "Send belongs to the -ent family: sent.",
+        "es": "Send es de la familia -ent: sent."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "send → sent, spend → spent.",
+      "es": "send → sent, spend → spent."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "They ___ (bring) their children to the party.",
+     "accept": [
+      "brought"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "bringed",
+        "brang",
+        "bought"
+       ],
+       "feedback": {
+        "en": "Bring → brought. Bought is the past of buy.",
+        "es": "Bring → brought. Bought es el pasado de buy."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Brought = bring. Bought = buy.",
+      "es": "Brought = bring. Bought = buy."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "I ___ (think) the exam was on Friday, but it was on Thursday!",
+     "accept": [
+      "thought"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "thinked",
+        "tought"
+       ],
+       "feedback": {
+        "en": "Think → thought.",
+        "es": "Think → thought."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "think, bring and buy share the ending -ought.",
+      "es": "think, bring y buy comparten el final -ought."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "He gave me his umbrella.",
+      "He gived me his umbrella.",
+      "He gave to me his umbrella."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "give → gave, and give me takes no \"to\".",
+      "es": "give → gave, y give me no lleva «to»."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "We",
+      "went",
+      "home",
+      "and",
+      "then",
+      "made",
+      "dinner."
+     ],
+     "accept": [
+      "We went home and then made dinner.",
+      "Then we went home and made dinner."
+     ],
+     "explanation": {
+      "en": "Went home, with no to.",
+      "es": "Went home, sin to."
+     }
+    },
+    {
+     "id": "g6",
+     "type": "gap",
+     "prompt": "I ___ (come) here by bike this morning.",
+     "accept": [
+      "came"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "comed"
+       ],
+       "feedback": {
+        "en": "Come → came.",
+        "es": "Come → came."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "come → came.",
+      "es": "come → came."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "The best meal, the worst trip",
+   "repeat": [
+    {
+     "text": "We went to a small restaurant near the beach.",
+     "es": "Fuimos a un restaurante pequeño cerca de la playa."
+    },
+    {
+     "text": "I had fish, and my friend had soup.",
+     "es": "Yo tomé pescado y mi amigo, sopa."
+    },
+    {
+     "text": "Then I saw the bill and lost my smile!",
+     "es": "¡Luego vi la cuenta y se me borró la sonrisa!"
+    }
+   ],
+   "challenge": {
+    "prompt": "Choose one: the best meal of your life or a trip with a problem. Say where you went, who was there, what happened and how it ended.",
+    "promptEs": "Elige uno: la mejor comida de tu vida o un viaje con un problema. Di adónde fuiste, quién estaba, qué pasó y cómo terminó.",
+    "seconds": [
+     45,
+     80
+    ],
+    "think": "Remember one smell, one sound and one face from that day. Name them in English.",
+    "prepare": [
+     "place and people",
+     "what happened first",
+     "what happened next",
+     "the end"
+    ],
+    "model": "The best meal of my life was in Oaxaca. I went there with two friends in 2019. We took a very old bus, and the trip took five hours. We found a small restaurant in the market. A woman made fresh tortillas in front of us. I had mole with chicken, and my friends had soup. It was delicious, and we spent only ten dollars. She told us the recipe, but I lost the paper!",
+    "followUps": [
+     "How much did you spend?",
+     "Who did you tell about it?",
+     "What did you buy there?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used at least five irregular verbs.",
+      "es": "Usé al menos cinco verbos irregulares."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "My story has a beginning and an end.",
+      "es": "Mi historia tiene principio y final."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "Past of buy: ___",
+     "accept": [
+      "bought"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "brought",
+        "buyed"
+       ],
+       "feedback": {
+        "en": "Buy → bought. Brought is bring.",
+        "es": "Buy → bought. Brought es bring."
+       }
+      }
+     ],
+     "vocab": "w05-bought"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Encontré mis llaves.\" I ___ my keys.",
+     "accept": [
+      "found"
+     ],
+     "vocab": "w05-found"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Vimos a tu hermana.\" We ___ your sister.",
+     "accept": [
+      "saw"
+     ],
+     "vocab": "w05-saw"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"She ___ me the truth.\"",
+     "options": [
+      "told",
+      "said",
+      "spoke"
+     ],
+     "answer": 0,
+     "vocab": "w05-told"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "I went home and had lunch.",
+     "accept": [
+      "I went home and had lunch."
+     ],
+     "vocab": "w05-had"
+    }
+   ]
+  }
+ ]
+}

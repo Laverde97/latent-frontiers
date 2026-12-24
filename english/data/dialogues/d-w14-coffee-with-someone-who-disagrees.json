@@ -1,0 +1,157 @@
+{
+ "id": "d-w14-coffee-with-someone-who-disagrees",
+ "title": "Coffee with someone who disagrees",
+ "level": "B1",
+ "minutes": 4,
+ "goal": {
+  "en": "Keep a real exchange going: limit your opinion, correct a misunderstanding, return to the topic.",
+  "es": "Mantener un intercambio real: matizar, corregir un malentendido y volver al tema."
+ },
+ "setting": {
+  "en": "You and Wanda have both read the text about phones. She is completely in favour of the bowl. You choose your position as you go.",
+  "es": "Wanda y tú han leído el texto sobre los celulares. Ella defiende el cuenco. Tú eliges tu postura sobre la marcha."
+ },
+ "roles": {
+  "bot": "Wanda"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "I loved the bowl. I think every family should have one. What about you?",
+   "es": "Me encantó lo del cuenco. Creo que toda familia debería tener uno. ¿Y tú?",
+   "options": [
+    {
+     "text": "I like the idea to a certain extent, but it depends on the family.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "You accept part of it and add a condition.",
+      "es": "Aceptas una parte y añades una condición."
+     }
+    },
+    {
+     "text": "I'm not sure.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Honest. Say what makes you doubt.",
+      "es": "Sincero. Di qué te hace dudar."
+     }
+    },
+    {
+     "text": "It depends of the family.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "Depend on.",
+      "es": "Se dice depend on."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "So you think that parents should let children do what they want?",
+   "es": "¿Así que crees que los padres deberían dejar que los hijos hagan lo que quieran?",
+   "options": [
+    {
+     "text": "That's not quite what I meant. What I mean is, a rule only works if parents follow it too.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "A calm correction with a clear idea.",
+      "es": "Corrección serena con una idea clara."
+     }
+    },
+    {
+     "text": "No, I don't think that.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good. Now say what you do think.",
+      "es": "Bien. Ahora di qué piensas."
+     }
+    },
+    {
+     "text": "You don't understand me.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "That puts the fault on her. Try \"What I mean is…\"",
+      "es": "Eso le echa la culpa. Prueba «What I mean is…»."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Fair point. My dad used to read the newspaper at dinner. We hated it! He had this huge paper from… oh, I forget the name.",
+   "es": "Buen punto. Mi padre leía el periódico en la cena. ¡Lo odiábamos! Tenía un periódico enorme de… ay, no recuerdo el nombre.",
+   "options": [
+    {
+     "text": "Ha! So perhaps the problem isn't the phone. It's hiding behind something.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "You use her story to return to the topic. Excellent.",
+      "es": "Usas su historia para volver al tema. Excelente."
+     }
+    },
+    {
+     "text": "We're getting off topic.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "True, but a bit cold. Use her story to come back.",
+      "es": "Cierto, pero algo frío. Usa su historia para volver."
+     }
+    },
+    {
+     "text": "What was the name?",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "It keeps you away from the topic.",
+      "es": "Los aleja del tema."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "Oh, I like that. So, no bowl?",
+   "es": "Ah, eso me gusta. Entonces, ¿sin cuenco?",
+   "options": [
+    {
+     "text": "A bowl's fine, as long as everybody agrees and nobody's waiting for an important call.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "A limited, reasonable position.",
+      "es": "Una postura matizada y razonable."
+     }
+    },
+    {
+     "text": "Yes, no bowl.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Clear. A condition would make it more convincing.",
+      "es": "Clara. Una condición la haría más convincente."
+     }
+    },
+    {
+     "text": "Everybody agree with me.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "Everybody agrees: singular verb.",
+      "es": "Everybody agrees: verbo singular."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "I can live with that. Shall we order? And look, neither of us has touched the phone!",
+   "es": "Me parece bien. ¿Pedimos? ¡Y mira, ninguno ha tocado el celular!",
+   "end": true
+  }
+ }
+}

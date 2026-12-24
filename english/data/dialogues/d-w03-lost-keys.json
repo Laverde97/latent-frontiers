@@ -1,0 +1,124 @@
+{
+ "id": "d-w03-lost-keys",
+ "title": "Lost keys",
+ "level": "A1",
+ "minutes": 4,
+ "goal": {
+  "en": "Say exactly where things are.",
+  "es": "Decir exactamente dónde están las cosas."
+ },
+ "setting": {
+  "en": "You are at home, and your friend Ana can't find her keys. You see them.",
+  "es": "Estás en casa y tu amiga Ana no encuentra sus llaves. Tú las ves."
+ },
+ "roles": {
+  "bot": "Ana"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Oh no, I'm late! Where are my keys?",
+   "es": "¡Ay, no, llego tarde! ¿Dónde están mis llaves?",
+   "options": [
+    {
+     "text": "They're on the table, next to your bag.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "Two clues: on and next to. Perfect.",
+      "es": "Dos pistas: on y next to. Perfecto."
+     }
+    },
+    {
+     "text": "On the table.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Clear. For a plural, start with \"They're\".",
+      "es": "Claro. Para el plural, empieza con «They're»."
+     }
+    },
+    {
+     "text": "They are in the table.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "The keys are on top: on the table.",
+      "es": "Están encima: on the table."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "The table… No, there's only a book here.",
+   "es": "La mesa… No, aquí solo hay un libro.",
+   "options": [
+    {
+     "text": "Look under the book!",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "Short and useful.",
+      "es": "Corto y útil."
+     }
+    },
+    {
+     "text": "They are near.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Near what? \"Near the book.\"",
+      "es": "¿Cerca de qué? «Near the book»."
+     }
+    },
+    {
+     "text": "Look down of the book.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "\"Debajo de\" is under: under the book.",
+      "es": "«Debajo de» es under: under the book."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Yes! Thank you! And… is there a bus stop near here?",
+   "es": "¡Sí! ¡Gracias! Y… ¿hay una parada cerca?",
+   "options": [
+    {
+     "text": "Yes, there is. It's on the corner, across from the bank.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "Answer, place and reference. Great.",
+      "es": "Respuesta, lugar y referencia. Genial."
+     }
+    },
+    {
+     "text": "Yes, on the corner.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good. Which corner? Add a place she knows.",
+      "es": "Bien. ¿Qué esquina? Añade un lugar que conozca."
+     }
+    },
+    {
+     "text": "Yes, it has.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "Hay = there is: \"Yes, there is.\"",
+      "es": "Hay = there is: «Yes, there is»."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "You're the best. See you tonight!",
+   "es": "Eres lo máximo. ¡Nos vemos esta noche!",
+   "end": true
+  }
+ }
+}

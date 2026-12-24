@@ -1,0 +1,157 @@
+{
+ "id": "d-w07-missed-connection",
+ "title": "Missed connection",
+ "level": "A2",
+ "minutes": 4,
+ "goal": {
+  "en": "Explain what happened, ask about your options, and get a hotel.",
+  "es": "Explicar qué pasó, preguntar por tus opciones y conseguir un hotel."
+ },
+ "setting": {
+  "en": "Your first flight was late, and you missed the second one. You're at the airline desk in Dublin.",
+  "es": "Tu primer vuelo llegó tarde y perdiste el segundo. Estás en el mostrador de la aerolínea en Dublín."
+ },
+ "roles": {
+  "bot": "Agent"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Next, please. How can I help?",
+   "es": "El siguiente, por favor. ¿En qué puedo ayudar?",
+   "options": [
+    {
+     "text": "My flight from Rome was two hours late, so I missed my connection to New York.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "Cause and result in one clear sentence.",
+      "es": "Causa y resultado en una frase clara."
+     }
+    },
+    {
+     "text": "I missed my flight.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "OK. Explain why: it was the airline's delay.",
+      "es": "Está bien. Explica por qué: el retraso fue de la aerolínea."
+     }
+    },
+    {
+     "text": "I lost my flight.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "You lose a key; you miss a flight.",
+      "es": "Una llave se pierde con lose; un vuelo, con miss."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "I see. I'm sorry about that. The next flight is tomorrow at eleven.",
+   "es": "Entiendo. Lo siento. El próximo vuelo es mañana a las once.",
+   "options": [
+    {
+     "text": "Is there an earlier one, maybe with another airline?",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "A good question with a comparative.",
+      "es": "Buena pregunta con comparativo."
+     }
+    },
+    {
+     "text": "Tomorrow? OK.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "You can always ask for other options first.",
+      "es": "Siempre puedes preguntar antes por otras opciones."
+     }
+    },
+    {
+     "text": "No, I want now.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "Ask: \"Is there an earlier flight?\"",
+      "es": "Pregunta: «Is there an earlier flight?»."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "I'm afraid not. They're all full tonight.",
+   "es": "Me temo que no. Esta noche están todos llenos.",
+   "options": [
+    {
+     "text": "OK. Do I have to pay for a hotel, or is it included?",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "You ask about the rules with have to.",
+      "es": "Preguntas por las reglas con have to."
+     }
+    },
+    {
+     "text": "And where should I sleep?",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Clear, and a little funny.",
+      "es": "Claro y con un poco de humor."
+     }
+    },
+    {
+     "text": "You have to give me a hotel!",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "You're probably right, but ask: \"Is a hotel included?\"",
+      "es": "Quizá tengas razón, pero pregunta: «Is a hotel included?»."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "We'll pay for the hotel and your dinner. The bus leaves from door 4.",
+   "es": "Pagamos el hotel y la cena. El autobús sale de la puerta 4.",
+   "options": [
+    {
+     "text": "Thank you. So, the bus from door 4, and my flight is at eleven tomorrow.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "You check the two important details.",
+      "es": "Compruebas los dos datos importantes."
+     }
+    },
+    {
+     "text": "Thank you very much.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Polite. Repeat the details to be safe.",
+      "es": "Educado. Repite los datos por seguridad."
+     }
+    },
+    {
+     "text": "And my luggage? Where it is?",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "Good question! Order: \"Where is it?\"",
+      "es": "¡Buena pregunta! Orden: «Where is it?»."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Exactly. And your luggage will travel with you tomorrow. Good night!",
+   "es": "Exacto. Y su equipaje viajará con usted mañana. ¡Buenas noches!",
+   "end": true
+  }
+ }
+}

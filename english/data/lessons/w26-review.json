@@ -1,0 +1,433 @@
+{
+ "id": "w26-review",
+ "kind": "review",
+ "structure": 2,
+ "title": "Final competence-based assessment",
+ "level": "C1",
+ "week": 26,
+ "minutes": 90,
+ "objectives": [
+  {
+   "en": "I can complete a full communication project in English: read, listen, argue, present, answer and reflect.",
+   "es": "Puedo completar un proyecto de comunicación en inglés: leer, escuchar, argumentar, presentar, responder y reflexionar."
+  }
+ ],
+ "prerequisites": [
+  "w26-l1",
+  "w26-l2",
+  "w26-l3",
+  "w26-l4",
+  "w26-l5"
+ ],
+ "vocabIds": [],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "You've finished the course, not the language. Choose one person, one subject and one hour a week that will exist only in English.",
+  "es": "Has terminado el curso, no el idioma. Elige una persona, un tema y una hora a la semana que existan solo en inglés."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "Three voices on one future",
+   "lines": [
+    {
+     "speaker": "Farmer",
+     "text": "People assume I'll say the lambing, but honestly, a machine's welcome to that. It's two in the morning, it's sleeting, take it. No, what I'd hate to hand over is the bit where I'm wrong. I put trees in the bottom field and everybody said that they'd drown, and they drowned. I know that field now. If something had told me in advance, I'd have the trees and I wouldn't have the field, if you see what I mean.",
+     "es": "La gente supone que diré el parto de las ovejas, pero sinceramente, se lo cedo a una máquina. Son las dos de la mañana, cae aguanieve, que se lo quede. No, lo que odiaría ceder es la parte en que me equivoco. Planté árboles en el campo de abajo, todos dijeron que se ahogarían y se ahogaron. Ahora conozco ese campo. Si algo me hubiera avisado, tendría los árboles y no tendría el campo, no sé si me explico.",
+     "lang": "en-NZ"
+    },
+    {
+     "speaker": "Translator",
+     "text": "They already do a good part of my work, and I would be lying if I said that it was always worse. So I do not say, \"They will never translate poetry.\" Someone said that about chess. What I hope is smaller. When my mother phones, she says, \"Have you eaten?\" It has not been a question about food since 1998. I do not want anything to translate that for me, not because it would get it wrong, but because it might get it right.",
+     "es": "Ya hacen buena parte de mi trabajo, y mentiría si dijera que siempre es peor. Así que no digo «Nunca traducirán poesía». Alguien dijo eso del ajedrez. Lo que espero es más pequeño. Cuando llama mi madre, dice: «¿Has comido?». No es una pregunta sobre comida desde 1998. No quiero que nada me lo traduzca, no porque lo haría mal, sino porque quizá lo haría bien.",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Student",
+     "text": "Can I be annoying? I don't think there's anything. I've got a condition where I can't write by hand, and I've been told since I was five what I'd lose by using machines, always by people who could write. So when somebody says \"never\", I hear \"not for you\". What do I hope? I hope that whoever's making the list asks somebody like me before they finish it.",
+     "es": "¿Puedo ser pesada? Creo que no hay nada. Tengo una condición por la que no puedo escribir a mano, y desde los cinco años me dicen lo que perdería al usar máquinas, siempre personas que podían escribir. Así que cuando alguien dice «nunca», yo oigo «para ti no». ¿Qué espero? Que quien haga la lista le pregunte a alguien como yo antes de terminarla.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "The last listening of the course. Three people from different countries were asked: \"What do you hope a machine will never be able to do for you?\" Listen without reading. Then decide which answer you'd like to reply to.",
+    "es": "La última escucha del curso. A tres personas de distintos países les preguntaron: «¿Qué esperas que una máquina nunca pueda hacer por ti?». Escucha sin leer. Luego decide a cuál te gustaría responder."
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What does the farmer not want to lose?",
+     "options": [
+      "Learning through mistakes",
+      "Working outside at night",
+      "Planting trees in the field"
+     ],
+     "answer": 0,
+     "quote": [
+      "People assume I'll say the lambing, but honestly, a machine's welcome to that. It's two in the morning, it's sleeting, take it. No, what I'd hate to hand over is the bit where I'm wrong. I put trees in the bottom field and everybody said that they'd drown, and they drowned. I know that field now. If something had told me in advance, I'd have the trees and I wouldn't have the field, if you see what I mean."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does \"It has not been a question about food since 1998\" imply?",
+     "options": [
+      "The words carry love, worry and history.",
+      "The mother stopped cooking in that year.",
+      "The question has become rather annoying."
+     ],
+     "answer": 0,
+     "quote": [
+      "They already do a good part of my work, and I would be lying if I said that it was always worse. So I do not say, \"They will never translate poetry.\" Someone said that about chess. What I hope is smaller. When my mother phones, she says, \"Have you eaten?\" It has not been a question about food since 1998. I do not want anything to translate that for me, not because it would get it wrong, but because it might get it right."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why doesn't the translator want a machine to explain it?",
+     "options": [
+      "Some meanings are private.",
+      "Machines misread such phrases.",
+      "The translator would lose work."
+     ],
+     "answer": 0,
+     "quote": [
+      "They already do a good part of my work, and I would be lying if I said that it was always worse. So I do not say, \"They will never translate poetry.\" Someone said that about chess. What I hope is smaller. When my mother phones, she says, \"Have you eaten?\" It has not been a question about food since 1998. I do not want anything to translate that for me, not because it would get it wrong, but because it might get it right."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "How does the student challenge the question itself?",
+     "options": [
+      "By asking who says \"never\"",
+      "By proving that machines can write",
+      "By refusing to answer it at all"
+     ],
+     "answer": 0,
+     "quote": [
+      "Can I be annoying? I don't think there's anything. I've got a condition where I can't write by hand, and I've been told since I was five what I'd lose by using machines, always by people who could write. So when somebody says \"never\", I hear \"not for you\". What do I hope? I hope that whoever's making the list asks somebody like me before they finish it."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "What links the farmer and the translator, in spite of their differences?",
+     "options": [
+      "They value a process more than its result.",
+      "They both distrust every new machine.",
+      "They've both lost their jobs to a program."
+     ],
+     "answer": 0,
+     "quote": [
+      "People assume I'll say the lambing, but honestly, a machine's welcome to that. It's two in the morning, it's sleeting, take it. No, what I'd hate to hand over is the bit where I'm wrong. I put trees in the bottom field and everybody said that they'd drown, and they drowned. I know that field now. If something had told me in advance, I'd have the trees and I wouldn't have the field, if you see what I mean.",
+      "They already do a good part of my work, and I would be lying if I said that it was always worse. So I do not say, \"They will never translate poetry.\" Someone said that about chess. What I hope is smaller. When my mother phones, she says, \"Have you eaten?\" It has not been a question about food since 1998. I do not want anything to translate that for me, not because it would get it wrong, but because it might get it right."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "What I'd hate to hand over is the bit where I'm wrong.",
+     "accept": [
+      "What I'd hate to hand over is the bit where I'm wrong."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "A letter to whoever comes next",
+   "text": "Dear stranger,\n\nThey've asked me, as someone who has finished, to write to someone who's beginning. I've started this letter four times. The first version was full of advice, and I noticed that it was advice I hadn't followed.\n\nSo let me tell you what happened instead. For a long time I thought of English as a building that other people lived in, and of myself as somebody on the street, looking for the door. I believed that there'd be a day. I'd pass something, or wake up, and I'd be inside. I was so busy waiting for it that I hardly noticed the afternoon when I had an argument about a parking space, in the rain, in English, and only realised on the way home that I hadn't been thinking about the grammar. I'd been thinking about the parking space.\n\nThat's the best description I can give you. It isn't that you stop making mistakes. I made one this morning. It's that the language stops being what you're looking at, and becomes what you're looking through, like a window that needs cleaning.\n\nThere are things that I'd have liked to be told. That you'll be less funny for about two years, and that it's a kind of grief, and that it ends. That people who correct your accent are often telling you about themselves. That there's a flat stretch in the middle where nothing seems to happen, during which, as it turns out, everything does. That being understood is a pleasure, but that understanding is a greater one.\n\nI ought to finish with something wise. A teacher of mine used to say that a course is scaffolding: you'd be mad to build without it, and even madder to leave it up. I didn't care for this at the time. I'd become fond of the scaffolding.\n\nYou'll be all right. Be stubborn, be kind, and have the argument about the parking space.\n\nYours, from slightly further along the same street,\n\nM.",
+   "glossary": {
+    "scaffolding": "andamio",
+    "stubborn": "terco",
+    "grief": "duelo",
+    "wise": "sabio",
+    "stretch": "tramo",
+    "be fond of": "tener cariño a"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What had the writer expected of learning English?",
+     "options": [
+      "A single moment of arrival",
+      "A long process without an end",
+      "A building with many teachers"
+     ],
+     "answer": 0,
+     "quote": [
+      "So let me tell you what happened instead. For a long time I thought of English as a building that other people lived in, and of myself as somebody on the street, looking for the door. I believed that there'd be a day. I'd pass something, or wake up, and I'd be inside. I was so busy waiting for it that I hardly noticed the afternoon when I had an argument about a parking space, in the rain, in English, and only realised on the way home that I hadn't been thinking about the grammar. I'd been thinking about the parking space."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What did the argument about the parking space show?",
+     "options": [
+      "Attention had left the grammar.",
+      "The mistakes had all disappeared.",
+      "English people argue in the rain."
+     ],
+     "answer": 0,
+     "quote": [
+      "So let me tell you what happened instead. For a long time I thought of English as a building that other people lived in, and of myself as somebody on the street, looking for the door. I believed that there'd be a day. I'd pass something, or wake up, and I'd be inside. I was so busy waiting for it that I hardly noticed the afternoon when I had an argument about a parking space, in the rain, in English, and only realised on the way home that I hadn't been thinking about the grammar. I'd been thinking about the parking space.",
+      "That's the best description I can give you. It isn't that you stop making mistakes. I made one this morning. It's that the language stops being what you're looking at, and becomes what you're looking through, like a window that needs cleaning."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What does \"less funny for about two years\" refer to?",
+     "options": [
+      "Losing part of one's personality while learning",
+      "Having fewer friends in a new country",
+      "Not understanding the jokes on television"
+     ],
+     "answer": 0,
+     "quote": [
+      "There are things that I'd have liked to be told. That you'll be less funny for about two years, and that it's a kind of grief, and that it ends. That people who correct your accent are often telling you about themselves. That there's a flat stretch in the middle where nothing seems to happen, during which, as it turns out, everything does. That being understood is a pleasure, but that understanding is a greater one."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What does the scaffolding image mean?",
+     "options": [
+      "Support is only temporary.",
+      "Courses should never end.",
+      "Teachers are like buildings."
+     ],
+     "answer": 0,
+     "quote": [
+      "I ought to finish with something wise. A teacher of mine used to say that a course is scaffolding: you'd be mad to build without it, and even madder to leave it up. I didn't care for this at the time. I'd become fond of the scaffolding."
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "What is the tone of the letter?",
+     "options": [
+      "Warm and wry, without giving orders from above",
+      "Formal and distant, with practical instructions",
+      "Bitter about the years that were wasted"
+     ],
+     "answer": 0,
+     "quote": [
+      "You'll be all right. Be stubborn, be kind, and have the argument about the parking space."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "interaction",
+   "title": "The last interview",
+   "dialogue": "d-w26-the-last-interview",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "The reflection",
+   "prompt": "Write 240–280 words to the person who recorded your first lesson: yourself. Say what has changed, with one precise scene as proof. Admit something that hasn't changed. Keep one piece of advice that you followed and one that you ignored. End with a plan that has a day of the week in it.",
+   "promptEs": "Escribe 240–280 palabras a la persona que grabó tu primera lección: tú. Di qué ha cambiado, con una escena precisa como prueba. Admite algo que no ha cambiado. Incluye un consejo que seguiste y otro que ignoraste. Termina con un plan que tenga un día de la semana.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 220,
+     "label": {
+      "en": "At least 220 words",
+      "es": "Al menos 220 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 300,
+     "label": {
+      "en": "No more than 300 words",
+      "es": "No más de 300 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(used to|no longer|had never|couldn't|didn't dare|would have)\\b"
+     ],
+     "label": {
+      "en": "Then and now",
+      "es": "Antes y ahora"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(still|yet|even now)\\b"
+     ],
+     "label": {
+      "en": "Something that hasn't changed",
+      "es": "Algo que no ha cambiado"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)s?\\b"
+     ],
+     "label": {
+      "en": "A plan with a day",
+      "es": "Un plan con un día"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(which|whose|whom|having|what I|although|however)\\b"
+     ],
+     "label": {
+      "en": "Sentences of some complexity",
+      "es": "Frases con cierta complejidad"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The scene proves the change without my announcing it.",
+      "es": "La escena demuestra el cambio sin que yo lo anuncie."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The tone is mine: I'd recognise the person who wrote it.",
+      "es": "El tono es mío: reconocería a quien lo escribió."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Dear you,\n\nI've just listened to your first recording. You say your name as if you were asking permission for it. You spell it twice. Nobody had asked you to.\n\nI'd like to be able to tell you that everything's easy now, but you'd see through me. What I can tell you about is Thursday. A woman from the archive rang, spoke very fast, and said that the box I wanted didn't exist. You would have thanked her and hung up; I know, because that's what we did for years. I heard myself say, \"That's odd, because I'm looking at its number. Could you elaborate?\" There was a silence, and then she laughed, and then she went and found the box. It wasn't until I was making coffee that I noticed what language it had been in.\n\nSome things haven't changed. I still can't say \"world\" without preparing for it. I still translate numbers. When I'm tired, my sentences go home without me.\n\nYou'll be given a lot of advice. Someone will tell you to speak from the first day, however badly, and you'll do it, and it'll be horrible and right. Someone else will tell you to keep a notebook of your mistakes. You won't, and you'll make the same six for two years. I've started one now. It's rather good company.\n\nSo here's the plan. On Wednesdays, from seven to eight, there's a group which reads short stories aloud at the library, and nobody corrects anybody. I'm going this week.\n\nThank you for recording it. It can't have been easy to press the button.\n\nWith love, and one spelling mistake that I've left in on purpose,\n\nMe"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "The final presentation",
+   "repeat": [
+    {
+     "text": "That's all I know. Here's what I don't.",
+     "es": "Eso es todo lo que sé. Esto es lo que no."
+    },
+    {
+     "text": "Your colleague may well be right.",
+     "es": "Puede que su colega tenga razón."
+    },
+    {
+     "text": "I'd rather have a small change that somebody tests.",
+     "es": "Prefiero un cambio pequeño que alguien pruebe."
+    }
+   ],
+   "challenge": {
+    "prompt": "This is your final presentation. Speak for about four minutes without a script on the question of your project. Include: an opening scene, the question, what others think at their strongest, your evidence and its limits, a specific proposal and a close that returns to the beginning. Then answer the three follow-up questions immediately, without preparing. Keep the recording: compare it with your first one.",
+    "promptEs": "Esta es tu presentación final. Habla unos cuatro minutos sin guion sobre la pregunta de tu proyecto. Incluye: escena inicial, la pregunta, lo que piensan otros en su versión más fuerte, tus pruebas y sus límites, una propuesta concreta y un cierre que vuelva al inicio. Luego responde enseguida a las tres preguntas, sin preparar. Guarda la grabación y compárala con la primera.",
+    "seconds": [
+     200,
+     280
+    ],
+    "think": "You're about to be listened to. Breathe out first.",
+    "prepare": [
+     "scene",
+     "question",
+     "the other side at its best",
+     "evidence + limits",
+     "proposal",
+     "return to the scene"
+    ],
+    "model": "There's a drawer in our clinic that nobody opens in front of patients. It's full of thank-you cards. I counted them once, during a power cut: three hundred and twelve, going back to 1996. I'd like to tell you what's written in them, because I think that they answer a question we've been asking the wrong people. The question is this. We've got a program now that writes to patients after their appointments. It explains the results, it's polite, it never forgets, and it writes in eleven languages. Ought it to be the one that writes? The case for it is strong, and I want to be fair to it. Before the program, about a third of our patients got no letter at all. The rest got mine, and I've seen my letters. A clear letter from a machine's better than a silence from somebody kind. I believe that, and I voted for it. But then the power went out. And what struck me, sitting on the floor with a torch, was that hardly any of those cards said thank you for the information. They said, \"Thank you for ringing back.\" \"Thank you for remembering that it was his birthday.\" There's one that only says, \"You sat down.\" So I went through all of them and I wrote down the verb. It was a very unscientific evening. Two hundred and forty of them thanked us for something that nobody had been asked to do. Now, there's a serious problem with that evidence, and you've probably seen it already. People don't write cards about what didn't happen. Whoever got no letter in 1998 isn't in my drawer. The drawer's full of planes that came home, if you like. So I can't tell you that the old way was better. I don't think it was. What I can tell you's what people noticed when it went well, and it was never in the instructions. So here's what I'm proposing, and it's small. Let the program write every letter. And once a day, each of us picks one name, for no reason that we'd have to explain, and rings. Not to give results. Just to ask how they are. It'd take six minutes. We tried it for a month, and I can't show you that anybody got better any faster. What I can show you is this. It's the first card since we got the program. It came last week, it's from a man of seventy-nine, and it says, \"I thought you were a recording.\" And underneath, \"Thank you for not being.\" It's in the drawer. Three hundred and thirteen.",
+    "followUps": [
+     "What would you say to someone who got no letter in 1998?",
+     "Isn't six minutes a day exactly the kind of thing that the next program will remove?",
+     "What did this project change in you?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I spoke without a script and recovered when I got lost.",
+      "es": "Hablé sin guion y me recuperé cuando me perdí."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I showed the limits of my own evidence.",
+      "es": "Mostré los límites de mis propias pruebas."
+     }
+    },
+    {
+     "id": "c3",
+     "label": {
+      "en": "I answered three unprepared questions with substance.",
+      "es": "Respondí con contenido a tres preguntas sin preparar."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  }
+ ]
+}

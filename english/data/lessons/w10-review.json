@@ -1,0 +1,469 @@
+{
+ "id": "w10-review",
+ "kind": "review",
+ "structure": 2,
+ "title": "Week 10 check: tell a story",
+ "level": "B1",
+ "week": 10,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can tell and follow a complete story in conversation, with background, order and surprise.",
+   "es": "Puedo contar y seguir una historia completa en conversación, con ambiente, orden y sorpresa."
+  }
+ ],
+ "prerequisites": [
+  "w10-l1",
+  "w10-l2",
+  "w10-l3",
+  "w10-l4",
+  "w10-l5"
+ ],
+ "vocabIds": [],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Listen to your recording and find three verbs: one in progress, one that steps back, one that moves the story. If one is missing, tell the story again with it.",
+  "es": "Escucha tu grabación y busca tres verbos: uno en curso, uno que retrocede y uno que hace avanzar. Si falta alguno, cuenta la historia otra vez con él."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "The piano in the lift",
+   "lines": [
+    {
+     "speaker": "Podcaster",
+     "text": "Reggie, you've looked after this building for thirty years. What's the strangest thing you've seen?",
+     "es": "Reggie, llevas treinta años cuidando este edificio. ¿Qué es lo más raro que has visto?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Reggie",
+     "text": "That's easy. The piano. It was about two in the morning, and I was having a cup of tea downstairs when I heard Chopin.",
+     "es": "Eso es fácil. El piano. Eran como las dos de la mañana y estaba tomando un té abajo cuando oí a Chopin.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Podcaster",
+     "text": "Chopin?",
+     "es": "¿Chopin?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Reggie",
+     "text": "Beautiful, it was. But it was moving. It got louder, then quieter, then louder again.",
+     "es": "Precioso, era. Pero se movía. Sonaba más fuerte, luego más bajo, luego más fuerte otra vez.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Reggie",
+     "text": "So I called the lift. The doors opened, and there was Mrs Novak from the sixth floor, in her nightdress, playing a piano.",
+     "es": "Así que llamé al ascensor. Se abrieron las puertas y allí estaba la señora Novak, del sexto, en camisón, tocando un piano.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Podcaster",
+     "text": "In the lift? How had it got there?",
+     "es": "¿En el ascensor? ¿Cómo había llegado allí?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Reggie",
+     "text": "Her sons had tried to move it that afternoon. It had got stuck, so they'd left it and gone home, meaning to come back the next day.",
+     "es": "Sus hijos habían intentado moverlo esa tarde. Se había quedado atascado, así que lo dejaron y se fueron a casa, con idea de volver al día siguiente.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Reggie",
+     "text": "And she couldn't sleep without playing. So she'd just gone to where the piano was.",
+     "es": "Y ella no podía dormir sin tocar. Así que simplemente había ido adonde estaba el piano.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Podcaster",
+     "text": "What did you do?",
+     "es": "¿Qué hiciste?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Reggie",
+     "text": "I got in, pressed every button and listened. By the time we reached the top, half the building was sitting on the stairs.",
+     "es": "Entré, pulsé todos los botones y escuché. Para cuando llegamos arriba, medio edificio estaba sentado en las escaleras.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "A caretaker in an old block of flats talks to a podcaster. Listen twice without the text before you answer.",
+    "es": "El conserje de un edificio antiguo habla con una podcaster. Escucha dos veces sin texto antes de responder."
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why did the music sound louder and then quieter?",
+     "options": [
+      "The lift was going up and down.",
+      "Mrs Novak played with more energy.",
+      "The doors were broken."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The piano was moving with the lift.",
+      "es": "El piano se movía con el ascensor."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Why was the piano there?",
+     "options": [
+      "Moving it had gone wrong.",
+      "She wanted to give a concert.",
+      "The caretaker had put it there."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It got stuck, and her sons left it until the next day.",
+      "es": "Se atascó y los hijos lo dejaron hasta el día siguiente."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How did the neighbours react?",
+     "options": [
+      "They came out to listen.",
+      "They called the police.",
+      "They complained to Reggie."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Half the building was sitting on the stairs.",
+      "es": "Medio edificio estaba en las escaleras."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What kind of person is Reggie, from this story?",
+     "options": [
+      "Someone who enjoys the moment",
+      "Someone who follows every rule",
+      "Someone who dislikes music"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "He pressed every button so that the music could go on.",
+      "es": "Pulsó todos los botones para que siguiera la música."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "gap",
+     "prompt": "Half the building ___ sitting on the stairs.",
+     "accept": [
+      "was",
+      "were"
+     ],
+     "explanation": {
+      "en": "The picture at that moment.",
+      "es": "La imagen en ese momento."
+     }
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "Her sons had tried to move it that afternoon.",
+     "accept": [
+      "Her sons had tried to move it that afternoon."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "Is your memory telling the truth?",
+   "text": "Think of your first day at school. You can probably see the room, the teacher, perhaps a red bag. Now the uncomfortable question: are you sure?\n\nMost of us imagine that memory works like a camera. It doesn't. Every time we remember something, we build the scene again from pieces, and we fill the gaps with things that seem likely. The red bag may come from a photograph. The teacher's voice may belong to somebody else. We don't notice, because the new version feels exactly as real as the old one.\n\nStories make this stronger. The first time you tell an anecdote, you choose some details and leave others out. The second time, you remember the telling, not only the event. After ten years, the fish is enormous, and the storm lasted all night.\n\nIn daily life this hardly matters. Nobody is hurt by a bigger fish. In a court, however, a witness can be honest, confident and wrong at the same time, which is why careful questions are so important. \"What did you see?\" is safer than \"Did you see the red car?\", because the second question has already painted the car.\n\nSo should you stop telling stories? Not at all. But the next time your sister says, \"That's not what happened,\" don't be too quick to argue. She may be wrong. Then again, you may both be.",
+   "glossary": {
+    "memory": "recuerdo",
+    "scene": "escena",
+    "gap": "hueco",
+    "court": "tribunal",
+    "witness": "testigo"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What is the main idea of the text?",
+     "options": [
+      "Memories can change.",
+      "People often lie about the past.",
+      "Photographs improve memory."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It says we build the scene again each time.",
+      "es": "Dice que reconstruimos la escena cada vez."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why does the fish become enormous?",
+     "options": [
+      "Each telling changes the memory a little.",
+      "The storyteller wants to win a prize.",
+      "The fish was measured later."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "We remember the telling, not only the event.",
+      "es": "Recordamos el relato, no solo el hecho."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What is wrong with \"Did you see the red car?\"",
+     "options": [
+      "It puts an idea in the witness's mind.",
+      "It is too difficult to understand.",
+      "It asks about something that isn't important."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The question \"has already painted the car\".",
+      "es": "La pregunta «ya ha pintado el carro»."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "According to the text, a confident witness…",
+     "options": [
+      "can still be wrong.",
+      "is usually lying.",
+      "has a better memory."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A witness can be honest, confident and wrong.",
+      "es": "Un testigo puede ser honesto, estar seguro y equivocarse."
+     }
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "What does the last sentence suggest?",
+     "options": [
+      "You may both be wrong.",
+      "Your sister is usually right.",
+      "You should never argue."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"You may both be\" = both of you may be wrong.",
+      "es": "«You may both be» = quizá se equivoquen los dos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "interaction",
+   "title": "The lost laptop",
+   "dialogue": "d-w10-the-lost-laptop",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "The story behind a photo",
+   "prompt": "Choose a photo from your phone, or imagine one. Write 100–130 words about the story behind it. Describe the moment, explain what had happened before and say what happened next. End with one sentence that surprises the reader.",
+   "promptEs": "Elige una foto de tu celular o imagina una. Escribe 100–130 palabras sobre la historia que hay detrás. Describe el momento, explica qué había pasado antes y di qué ocurrió después. Termina con una frase que sorprenda.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 95,
+     "label": {
+      "en": "At least 95 words",
+      "es": "Al menos 95 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 145,
+     "label": {
+      "en": "No more than 145 words",
+      "es": "No más de 145 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(was|were|wasn't|weren't) \\w+ing\\b"
+     ],
+     "label": {
+      "en": "An action in progress",
+      "es": "Una acción en curso"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(had|hadn't|'d) \\w+"
+     ],
+     "label": {
+      "en": "One step back with had",
+      "es": "Un paso atrás con had"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(then|after|later|eventually|as soon as|by the time|in the end|meanwhile)\\b"
+     ],
+     "label": {
+      "en": "A time connector",
+      "es": "Un conector de tiempo"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I can see the photo when I read the text.",
+      "es": "Veo la foto cuando leo el texto."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The last sentence adds something new.",
+      "es": "La última frase aporta algo nuevo."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "In this photo my grandfather is dancing with a broom. It was New Year's Eve, and we were all waiting for midnight in his tiny kitchen. My grandmother had gone to bed early because she had a cold, so he didn't have a partner.\n\nMy uncle had put on an old record, and as soon as the music started, my grandfather stood up, bowed to the broom and asked it to dance. We were laughing so much that nobody was watching the clock. By the time we remembered, it was ten past twelve.\n\nThe next morning I showed the picture to my grandmother. She looked at it for a long time. Then she said, \"He's holding her better than he holds me.\""
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Pass the story on",
+   "repeat": [
+    {
+     "text": "I was having a cup of tea when I heard Chopin.",
+     "es": "Estaba tomando un té cuando oí a Chopin."
+    },
+    {
+     "text": "Her sons had tried to move it that afternoon.",
+     "es": "Sus hijos habían intentado moverlo esa tarde."
+    },
+    {
+     "text": "By the time we reached the top, half the building was listening.",
+     "es": "Para cuando llegamos arriba, medio edificio escuchaba."
+    }
+   ],
+   "challenge": {
+    "prompt": "Retell the story of the piano in the lift to someone who hasn't heard it. Use your own words, add your opinion of Reggie or Mrs Novak, and connect it to something that happened to you.",
+    "promptEs": "Vuelve a contar la historia del piano en el ascensor a alguien que no la ha oído. Usa tus palabras, opina sobre Reggie o la señora Novak y enlázala con algo que te haya pasado a ti.",
+    "seconds": [
+     90,
+     130
+    ],
+    "think": "See the lift doors open. What is the first thing you notice?",
+    "prepare": [
+     "hook",
+     "where and when",
+     "what Reggie heard",
+     "what had happened",
+     "the ending",
+     "my own link"
+    ],
+    "model": "I heard a lovely story the other day. There's this caretaker called Reggie, and one night he was having his tea when he heard piano music. Nothing strange about that, except that the music was moving. So he called the lift, and there was an old lady inside, in her nightdress, playing Chopin. It turned out that her sons had tried to move the piano that afternoon, and it had got stuck. She couldn't sleep without playing, so she'd simply gone to the lift. What I like is that Reggie didn't complain. He pressed all the buttons and listened. It reminds me of a night when our neighbour was singing on her balcony. We were angry at first, and then, I don't know, we just sat down and listened. She was terrible, actually, but it's one of my favourite memories.",
+    "followUps": [
+     "Would you have complained?",
+     "What do you do when you can't sleep?",
+     "Tell me about the strangest neighbour you've had."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I retold it in my own words.",
+      "es": "La conté con mis palabras."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I linked it naturally to my own experience.",
+      "es": "La enlacé con naturalidad a mi experiencia."
+     }
+    },
+    {
+     "id": "c3",
+     "label": {
+      "en": "I used the three past forms where they help.",
+      "es": "Usé los tres pasados donde ayudan."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  }
+ ]
+}

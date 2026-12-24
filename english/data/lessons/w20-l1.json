@@ -1,0 +1,541 @@
+{
+ "id": "w20-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Structured debate",
+ "level": "B2",
+ "week": 20,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can take part in a structured debate: state a case, rebut and concede a point fairly.",
+   "es": "Puedo participar en un debate estructurado: exponer una postura, rebatir y conceder con justicia."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w20-motion",
+  "w20-rebut",
+  "w20-concede",
+  "w20-burden-of-proof",
+  "w20-straw-man",
+  "w20-slippery-slope",
+  "w20-sweeping",
+  "w20-hold-water",
+  "w20-beside-the-point"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Argue tonight for the side you don't believe in. If you can't, you don't understand your own side yet.",
+  "es": "Defiende esta noche la postura en la que no crees. Si no puedes, todavía no entiendes la tuya."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "The moves of a debate",
+   "items": [
+    "w20-motion",
+    "w20-rebut",
+    "w20-concede",
+    "w20-burden-of-proof",
+    "w20-straw-man",
+    "w20-slippery-slope",
+    "w20-sweeping",
+    "w20-hold-water",
+    "w20-beside-the-point"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"You want shorter exams? So you want doctors who know nothing!\" This is…",
+     "options": [
+      "a straw man.",
+      "a concession.",
+      "the burden of proof."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It answers a position that nobody defended.",
+      "es": "Responde a una postura que nadie defendió."
+     },
+     "vocab": "w20-straw-man"
+    },
+    {
+     "id": "v2",
+     "type": "mcq",
+     "prompt": "\"If we let them eat in class today, tomorrow they'll be cooking there.\"",
+     "options": [
+      "a slippery slope",
+      "a straw man argument",
+      "a personal attack"
+     ],
+     "answer": 0,
+     "vocab": "w20-slippery-slope"
+    },
+    {
+     "id": "v3",
+     "type": "gap",
+     "prompt": "I ___ that it costs more. However, it lasts longer. (= admit)",
+     "accept": [
+      "concede",
+      "admit",
+      "accept"
+     ],
+     "vocab": "w20-concede"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "That argument doesn't hold ___.",
+     "accept": [
+      "water"
+     ],
+     "vocab": "w20-hold-water"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"All politicians lie\" is a ___ statement.",
+     "options": [
+      "sweeping",
+      "slippery",
+      "conceded"
+     ],
+     "answer": 0,
+     "vocab": "w20-sweeping"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "This house would ban homework",
+   "lines": [
+    {
+     "speaker": "Chair",
+     "text": "The motion is: this house would ban homework in primary schools. Esme, you have the floor.",
+     "es": "La moción es: esta cámara prohibiría los deberes en primaria. Esme, tiene la palabra.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Esme",
+     "text": "Thank you. Homework doesn't test children. It tests their houses. If you've got a desk and a parent who's home by six, you'll do well. If you share a room with two brothers, you won't.",
+     "es": "Gracias. Los deberes no evalúan a los niños. Evalúan sus casas. Si tienes escritorio y un padre que llega a las seis, te irá bien. Si compartes cuarto con dos hermanos, no.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Chair",
+     "text": "Rohan, your response.",
+     "es": "Rohan, su respuesta.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rohan",
+     "text": "That's a powerful point, and I'll concede half of it. Homes aren't equal. But banning homework won't make them equal. The child with the desk will still have books. The other one will simply lose the only extra practice she gets.",
+     "es": "Es un argumento potente y le concedo la mitad. Las casas no son iguales. Pero prohibir los deberes no las igualará. El niño del escritorio seguirá teniendo libros. La otra perderá la única práctica extra que recibe.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Esme",
+     "text": "Unless the school offers that practice itself, with help, before children go home.",
+     "es": "Salvo que el colegio ofrezca esa práctica, con ayuda, antes de que se vayan a casa.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rohan",
+     "text": "Which is homework at school. So you don't want to ban it. You want to move it.",
+     "es": "Que son deberes en el colegio. Entonces no quiere prohibirlos. Quiere trasladarlos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Esme",
+     "text": "I want to ban the \"home\" part. Yes.",
+     "es": "Quiero prohibir la parte de «casa». Sí.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rohan",
+     "text": "Then we're closer than the motion suggests. My worry is the cost. Who pays the teachers for that extra hour?",
+     "es": "Entonces estamos más cerca de lo que parece. Me preocupa el costo. ¿Quién paga a los docentes esa hora extra?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Esme",
+     "text": "That's fair. I don't have a figure. But I'd say the burden of proof's on the side that wants to keep something when there's little evidence that it works at that age.",
+     "es": "Es justo. No tengo una cifra. Pero diría que la carga de la prueba es de quien quiere mantener algo sin apenas pruebas de que funcione a esa edad.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Chair",
+     "text": "Time. Rohan, one sentence.",
+     "es": "Tiempo. Rohan, una frase.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Rohan",
+     "text": "Don't take away the ladder because some children can't reach it. Bring it closer.",
+     "es": "No quite la escalera porque algunos niños no llegan. Acérquela.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Two students debate a motion in front of a chair. Take notes in two columns, and mark each concession with a C.",
+    "es": "Dos estudiantes debaten una moción ante una moderadora. Toma notas en dos columnas y marca cada concesión con una C."
+   },
+   "shadow": [
+    1,
+    3,
+    10
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What is Esme's main argument?",
+     "options": [
+      "It rewards good homes.",
+      "Children don't like it.",
+      "Parents do it themselves."
+     ],
+     "answer": 0,
+     "quote": [
+      "Thank you. Homework doesn't test children. It tests their houses. If you've got a desk and a parent who's home by six, you'll do well. If you share a room with two brothers, you won't."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does Rohan concede?",
+     "options": [
+      "That homes are not equal",
+      "That homework never works",
+      "That schools have enough money"
+     ],
+     "answer": 0,
+     "quote": [
+      "That's a powerful point, and I'll concede half of it. Homes aren't equal. But banning homework won't make them equal. The child with the desk will still have books. The other one will simply lose the only extra practice she gets."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does he show about her position?",
+     "options": [
+      "She'd move it, not ban it.",
+      "She has changed her mind.",
+      "She's defending rich families."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"You want to move it.\"",
+      "es": "«You want to move it»."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What does Esme admit?",
+     "options": [
+      "She can't give the cost.",
+      "She has only studied one school.",
+      "She has the weaker evidence."
+     ],
+     "answer": 0,
+     "quote": [
+      "That's fair. I don't have a figure. But I'd say the burden of proof's on the side that wants to keep something when there's little evidence that it works at that age."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "What does the ladder stand for?",
+     "options": [
+      "Extra practice",
+      "A teacher's salary",
+      "The debate itself"
+     ],
+     "answer": 0,
+     "quote": [
+      "That's a powerful point, and I'll concede half of it. Homes aren't equal. But banning homework won't make them equal. The child with the desk will still have books. The other one will simply lose the only extra practice she gets.",
+      "Don't take away the ladder because some children can't reach it. Bring it closer."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "That's a powerful point, and I'll concede half of it.",
+     "accept": [
+      "That's a powerful point, and I'll concede half of it."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Concede and turn: granted, even if, that may be so",
+   "explanation": {
+    "en": "A strong rebuttal has three steps: recognise, limit, turn. Recognise: Granted, … / That may be so, but… / I take your point about… Limit: even if = supposing that it's true (Even if it's expensive, it's worth it); even though = it is true (Even though it's expensive, we bought it). Turn: the real question is… / what matters is…",
+    "es": "Una buena réplica tiene tres pasos: reconocer, limitar, girar. Reconocer: Granted, … / That may be so, but… / I take your point about… Limitar: even if = suponiendo que sea cierto (Even if it's expensive, it's worth it); even though = es cierto (Even though it's expensive, we bought it). Girar: the real question is… / what matters is…"
+   },
+   "table": {
+    "head": [
+     "Phrase",
+     "Is it a fact?"
+    ],
+    "rows": [
+     [
+      "Even if she's right, …",
+      "perhaps, perhaps not"
+     ],
+     [
+      "Even though she's right, …",
+      "yes"
+     ],
+     [
+      "Granted, she's right, but …",
+      "yes, but it isn't enough"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Even if it saved time, it would still be unfair.",
+     "es": "Aunque ahorrara tiempo, seguiría siendo injusto."
+    },
+    {
+     "en": "I take your point about cost, but the real question is who pays today.",
+     "es": "Entiendo lo del costo, pero la verdadera pregunta es quién paga hoy."
+    }
+   ],
+   "watchOut": {
+    "en": "Spanish \"aunque\" covers both. \"Aunque sea caro\" = even if it's expensive; \"aunque es caro\" = even though it's expensive.",
+    "es": "«Aunque» cubre ambos. «Aunque sea caro» = even if it's expensive; «aunque es caro» = even though it's expensive."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "\"Aunque llueva, iremos.\"",
+     "options": [
+      "Even if it rains, we'll go.",
+      "Even though it rains, we'll go.",
+      "Even it rains, we'll go."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The rain is only possible: even if.",
+      "es": "La lluvia es solo posible: even if."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "Even ___ he apologised, I'm still angry. (He did apologise.)",
+     "accept": [
+      "though"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "if"
+       ],
+       "feedback": {
+        "en": "He did apologise, so it's a fact: even though.",
+        "es": "Sí se disculpó, es un hecho: even though."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "A fact: even though.",
+      "es": "Un hecho: even though."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "The fairest first step in a rebuttal:",
+     "options": [
+      "I take your point about safety, but…",
+      "You clearly don't understand, because…",
+      "That's ridiculous. The truth is…"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Recognise before you turn.",
+      "es": "Reconoce antes de girar."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "That may be ___, but it doesn't answer my question.",
+     "accept": [
+      "so",
+      "true",
+      "right",
+      "correct"
+     ],
+     "explanation": {
+      "en": "That may be so = perhaps it's true.",
+      "es": "That may be so = puede que sea cierto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Two sides, one mouth",
+   "repeat": [
+    {
+     "text": "I take your point, but it doesn't hold water.",
+     "es": "Entiendo su argumento, pero no se sostiene."
+    },
+    {
+     "text": "Even if it were free, it would still be unfair.",
+     "es": "Aunque fuera gratis, seguiría siendo injusto."
+    },
+    {
+     "text": "That's a sweeping statement.",
+     "es": "Es una afirmación demasiado general."
+    }
+   ],
+   "challenge": {
+    "prompt": "Motion: \"This house would make public transport free.\" Speak first in favour for forty seconds and then against for forty seconds. In each part concede one point and turn it. End by saying which side convinced you and why.",
+    "promptEs": "Moción: «This house would make public transport free». Habla a favor cuarenta segundos y luego en contra otros cuarenta. En cada parte concede un punto y dale la vuelta. Di qué lado te convenció y por qué.",
+    "seconds": [
+     100,
+     150
+    ],
+    "think": "Before you begin, think of the best argument against each side.",
+    "prepare": [
+     "for: claim + reason + example",
+     "concede and turn",
+     "against: the same",
+     "my verdict"
+    ],
+    "model": "In favour, then. A bus is like a pavement: nobody asks you to pay before you walk on it. If buses were free, the woman who cleans offices at five in the morning would save almost a day's wages every month. Granted, somebody has to pay. But we already pay, for roads, for accidents and for asthma. We just don't see the ticket. Now, against. I love free things, but look at what people actually complain about. It isn't the price. It's the bus that doesn't come. Even if you made it free tomorrow, a free bus that's forty minutes late is still forty minutes late, and you've just thrown away the money that would have bought a second one. I take the point about the woman at five in the morning. So give her a free pass, and charge me. Which side won? The second one, slightly, because it started from what passengers say rather than from what I'd like them to say.",
+    "followUps": [
+     "Which fallacy are you most tempted to use?",
+     "Can a debate change what you believe?",
+     "Rebut your own last sentence."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "Both sides sounded sincere.",
+      "es": "Ambos lados sonaron sinceros."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I conceded a point and turned it.",
+      "es": "Concedí un punto y le di la vuelta."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "To attack something that nobody said:",
+     "options": [
+      "a straw man",
+      "a slippery slope",
+      "a sweeping motion"
+     ],
+     "answer": 0,
+     "vocab": "w20-straw-man"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "Even ___ it rains tomorrow, we'll play.",
+     "accept": [
+      "if"
+     ],
+     "explanation": {
+      "en": "Tomorrow's rain is only possible: even if.",
+      "es": "La lluvia de mañana es solo posible: even if."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "His accent is ___ the point. Listen to his argument.",
+     "accept": [
+      "beside"
+     ],
+     "vocab": "w20-beside-the-point"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"To rebut\" is…",
+     "options": [
+      "to argue against something.",
+      "to repeat something louder.",
+      "to begin a formal debate."
+     ],
+     "answer": 0,
+     "vocab": "w20-rebut"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "That",
+      "may",
+      "be",
+      "true",
+      "but",
+      "it",
+      "does",
+      "not",
+      "answer",
+      "my",
+      "question."
+     ],
+     "accept": [
+      "That may be true but it does not answer my question."
+     ]
+    }
+   ]
+  }
+ ]
+}

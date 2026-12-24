@@ -1,0 +1,546 @@
+{
+ "id": "w18-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Reported speech",
+ "level": "B2",
+ "week": 18,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can report what people said, asked, promised and denied, and choose a verb that shows their intention.",
+   "es": "Puedo contar lo que otros dijeron, preguntaron, prometieron y negaron, con un verbo que muestre su intención."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w18-admit",
+  "w18-deny",
+  "w18-refuse",
+  "w18-warn",
+  "w18-insist",
+  "w18-accuse",
+  "w18-point-out",
+  "w18-claim"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "\"Say\" and \"tell\" are safe but grey. Each time you report something, try one stronger verb: admit, insist, warn, suggest.",
+  "es": "«Say» y «tell» son seguros pero grises. Cada vez que cuentes algo, prueba un verbo más fuerte: admit, insist, warn, suggest."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Verbs that report and judge",
+   "items": [
+    "w18-admit",
+    "w18-deny",
+    "w18-refuse",
+    "w18-warn",
+    "w18-insist",
+    "w18-accuse",
+    "w18-point-out",
+    "w18-claim"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"I didn't do it!\" She ___ doing it.",
+     "options": [
+      "denied",
+      "refused",
+      "admitted"
+     ],
+     "answer": 0,
+     "vocab": "w18-deny"
+    },
+    {
+     "id": "v2",
+     "type": "mcq",
+     "prompt": "\"No, I won't show you the letter.\" He ___ to show us the letter.",
+     "options": [
+      "refused",
+      "denied",
+      "claimed"
+     ],
+     "answer": 0,
+     "vocab": "w18-refuse"
+    },
+    {
+     "id": "v3",
+     "type": "gap",
+     "prompt": "She insisted ___ carrying the bags herself.",
+     "accept": [
+      "on",
+      "upon"
+     ],
+     "vocab": "w18-insist"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "\"He claims to be a doctor.\" The speaker…",
+     "options": [
+      "isn't sure that it's true.",
+      "is sure that it's true.",
+      "wants to see a doctor."
+     ],
+     "answer": 0,
+     "vocab": "w18-claim"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "They accused me ___ copying.",
+     "accept": [
+      "of"
+     ],
+     "vocab": "w18-accuse"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Who broke the coffee machine?",
+   "lines": [
+    {
+     "speaker": "Harriet",
+     "text": "So who broke it?",
+     "es": "¿Y quién la rompió?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Femi",
+     "text": "Well, Rachel accused the interns, straight away. She said she'd seen two of them laughing next to it.",
+     "es": "Bueno, Rachel acusó a los practicantes enseguida. Dijo que había visto a dos riéndose al lado.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Harriet",
+     "text": "That's not evidence. Interns laugh.",
+     "es": "Eso no es prueba. Los practicantes se ríen.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Femi",
+     "text": "That's what I pointed out. And they denied touching it. One of them told me he didn't even drink coffee.",
+     "es": "Eso señalé yo. Y negaron haberla tocado. Uno me dijo que ni siquiera bebía café.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Harriet",
+     "text": "And Derek?",
+     "es": "¿Y Derek?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Femi",
+     "text": "Ah. Derek insisted that it had been making a strange noise for weeks. He claimed he'd reported it twice.",
+     "es": "Ah. Derek insistía en que llevaba semanas haciendo un ruido raro. Afirmaba que lo había comunicado dos veces.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Harriet",
+     "text": "Had he?",
+     "es": "¿Y era cierto?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Femi",
+     "text": "Nobody could find an email. Then Rachel asked him whether he'd put anything in it. And he went very quiet.",
+     "es": "Nadie encontró un correo. Entonces Rachel le preguntó si le había metido algo. Y se quedó muy callado.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Harriet",
+     "text": "No! What was it?",
+     "es": "¡No! ¿Qué era?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Femi",
+     "text": "Soup. He finally admitted trying to heat some tomato soup in it.",
+     "es": "Sopa. Al final admitió haber intentado calentar sopa de tomate.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Harriet",
+     "text": "Soup!",
+     "es": "¡Sopa!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Femi",
+     "text": "He's promised to buy a new one. He's also asked us not to tell anybody. So you haven't heard this from me.",
+     "es": "Ha prometido comprar una nueva. También nos ha pedido que no se lo digamos a nadie. Así que no te lo he contado yo.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Femi tells Harriet about an investigation at the office. Listen for what each person did with words: admit, deny, accuse, promise.",
+    "es": "Femi le cuenta a Harriet una investigación en la oficina. Escucha qué hizo cada cual con las palabras: admitir, negar, acusar, prometer."
+   },
+   "shadow": [
+    1,
+    5,
+    9
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why did Rachel accuse the interns?",
+     "options": [
+      "She had seen them laughing.",
+      "They had admitted using it.",
+      "She had found their email."
+     ],
+     "answer": 0,
+     "quote": [
+      "Well, Rachel accused the interns, straight away. She said she'd seen two of them laughing next to it."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does \"He claimed he'd reported it twice\" suggest?",
+     "options": [
+      "Femi doubts it.",
+      "There is written proof.",
+      "Rachel had read the reports."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Claim introduces something not proved.",
+      "es": "Claim introduce algo no probado."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What did Derek admit?",
+     "options": [
+      "Using the machine to heat food",
+      "Selling the machine to the interns",
+      "Writing two emails about the noise"
+     ],
+     "answer": 0,
+     "quote": [
+      "Soup. He finally admitted trying to heat some tomato soup in it."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What is comic about Femi's last lines?",
+     "options": [
+      "He's telling a secret.",
+      "He's still very angry.",
+      "He wants to buy soup."
+     ],
+     "answer": 0,
+     "quote": [
+      "He's promised to buy a new one. He's also asked us not to tell anybody. So you haven't heard this from me."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "gap",
+     "prompt": "Rachel asked him ___ he had put anything in it. (yes/no question)",
+     "accept": [
+      "if",
+      "whether"
+     ],
+     "explanation": {
+      "en": "A yes/no question is reported with if or whether.",
+      "es": "Una pregunta de sí/no se cuenta con if o whether."
+     }
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "He's also asked us not to tell anybody.",
+     "accept": [
+      "He's also asked us not to tell anybody."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Reporting patterns",
+   "explanation": {
+    "en": "Each reporting verb chooses its pattern. Verb + to: refuse, promise, offer, agree (He promised to come). Verb + person + to: ask, tell, warn, advise, encourage (She warned me not to go). Verb + -ing: admit, deny, suggest (He admitted taking it). Preposition + -ing: insist on, apologise for, accuse someone of. Verb + that: say, explain, point out, claim. Suggest never takes a person + to: She suggested that I (should) rest. After a past reporting verb, tenses usually move one step back (is > was, did > had done, will > would), and questions take statement order.",
+    "es": "Cada verbo elige su estructura. Verbo + to: refuse, promise, offer, agree (He promised to come). Verbo + persona + to: ask, tell, warn, advise, encourage (She warned me not to go). Verbo + -ing: admit, deny, suggest (He admitted taking it). Preposición + -ing: insist on, apologise for, accuse someone of. Verbo + that: say, explain, point out, claim. Suggest nunca lleva persona + to: She suggested that I (should) rest. Tras un verbo en pasado, los tiempos suelen retroceder un paso (is > was, did > had done, will > would) y las preguntas toman el orden de una afirmación."
+   },
+   "table": {
+    "head": [
+     "Words",
+     "Report"
+    ],
+    "rows": [
+     [
+      "\"I'll help.\"",
+      "He offered to help."
+     ],
+     [
+      "\"Don't touch it.\"",
+      "She warned us not to touch it."
+     ],
+     [
+      "\"I took it.\"",
+      "He admitted taking it."
+     ],
+     [
+      "\"Let's go out.\"",
+      "She suggested going out."
+     ],
+     [
+      "\"Did you see it?\"",
+      "He asked if I had seen it."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "He apologised for being late.",
+     "es": "Se disculpó por llegar tarde."
+    },
+    {
+     "en": "The doctor advised me to walk more.",
+     "es": "El médico me aconsejó caminar más."
+    }
+   ],
+   "watchOut": {
+    "en": "\"He suggested me to go\" is a direct copy of Spanish. Say: He suggested going, or He suggested that I go.",
+    "es": "«He suggested me to go» calca el español. Di: He suggested going, o He suggested that I go."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "\"Don't open the door!\" She told me ___ to open the door.",
+     "accept": [
+      "not"
+     ],
+     "explanation": {
+      "en": "Tell + person + not to.",
+      "es": "Tell + persona + not to."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Choose the correct one.",
+     "options": [
+      "She suggested taking a taxi.",
+      "She suggested me to take a taxi.",
+      "She suggested to take a taxi."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Suggest + -ing.",
+      "es": "Suggest + -ing."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "He apologised for ___ (break) the cup.",
+     "accept": [
+      "breaking",
+      "having broken"
+     ],
+     "explanation": {
+      "en": "For + -ing.",
+      "es": "For + -ing."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "\"Where do you live?\" She asked me…",
+     "options": [
+      "where I lived.",
+      "where did I live.",
+      "where I did live."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Statement order and one step back.",
+      "es": "Orden de afirmación y un paso atrás."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "gap",
+     "prompt": "\"I'll never do it again.\" He promised ___ to do it again.",
+     "accept": [
+      "never",
+      "not"
+     ],
+     "explanation": {
+      "en": "Promise + (not / never) to.",
+      "es": "Promise + (not / never) to."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "The scandal in the kitchen",
+   "repeat": [
+    {
+     "text": "She accused the interns of breaking it.",
+     "es": "Acusó a los practicantes de romperla."
+    },
+    {
+     "text": "He denied touching it.",
+     "es": "Negó haberla tocado."
+    },
+    {
+     "text": "I pointed out that it wasn't evidence.",
+     "es": "Señalé que eso no era una prueba."
+    }
+   ],
+   "challenge": {
+    "prompt": "Tell the story of a small scandal, real or invented, at home, at school or at work. Report what at least four people said with four different reporting verbs, include one reported question and make clear who you believe.",
+    "promptEs": "Cuenta un pequeño escándalo, real o inventado, en casa, clase o trabajo. Relata lo que dijeron al menos cuatro personas con cuatro verbos distintos, incluye una pregunta indirecta y deja claro a quién crees.",
+    "seconds": [
+     80,
+     120
+    ],
+    "prepare": [
+     "what happened",
+     "accused…",
+     "denied…",
+     "insisted…",
+     "asked whether…",
+     "I believe…"
+    ],
+    "model": "Somebody ate my sister's birthday cake the night before her birthday. The whole thing. In the morning there was a plate, a knife and a lot of silence. My mother accused my father, because he'd been downstairs at midnight. He admitted going to the kitchen, but he insisted that he'd only had a glass of water. My brother pointed out that he had chocolate on his sleeve. My father claimed that it was paint. Paint! We asked him what he'd been painting, and he refused to answer that. Then my grandmother came in and calmly asked us whether there was any more cake. It turned out she'd had a slice at eleven, my father had finished it at twelve, and my brother, the great detective, had eaten the first piece at six in the evening. My sister suggested buying three cakes the following year. Personally, I believe everybody except my father about the paint.",
+    "followUps": [
+     "How would your version change if you were one of the accused?",
+     "Is it better to admit something at once?",
+     "Report the last argument you heard."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used at least four different reporting verbs.",
+      "es": "Usé al menos cuatro verbos distintos."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "Each verb had its correct pattern.",
+      "es": "Cada verbo llevaba su estructura correcta."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "She said, \"I won't sign.\" She ___ to sign.",
+     "options": [
+      "refused",
+      "denied",
+      "accused"
+     ],
+     "answer": 0,
+     "vocab": "w18-refuse"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "He admitted ___ (lie).",
+     "accept": [
+      "lying",
+      "having lied"
+     ],
+     "vocab": "w18-admit"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "She warned us not ___ swim there.",
+     "accept": [
+      "to"
+     ],
+     "vocab": "w18-warn"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"He suggested that I rest.\" Which is also correct?",
+     "options": [
+      "He suggested I should rest.",
+      "He suggested me to rest.",
+      "He suggested me rest."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Suggest never takes a person + to.",
+      "es": "Suggest nunca lleva persona + to."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "He",
+      "pointed",
+      "out",
+      "that",
+      "the",
+      "shop",
+      "was",
+      "closed."
+     ],
+     "accept": [
+      "He pointed out that the shop was closed."
+     ],
+     "vocab": "w18-point-out"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "d-w04-at-the-tourist-office",
+ "title": "At the tourist office",
+ "level": "A1",
+ "minutes": 4,
+ "goal": {
+  "en": "Ask for a place, a price and directions, and repeat the information.",
+  "es": "Pedir un lugar, un precio y cómo llegar, y repetir la información."
+ },
+ "setting": {
+  "en": "You have one afternoon in a new city. You ask for help at the tourist office.",
+  "es": "Tienes una tarde en una ciudad nueva. Pides ayuda en la oficina de turismo."
+ },
+ "roles": {
+  "bot": "Clerk"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Hello! How can I help you?",
+   "es": "¡Hola! ¿En qué puedo ayudarle?",
+   "options": [
+    {
+     "text": "Hi! I have one afternoon here. Is there a good museum near here?",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "Situation and a clear question.",
+      "es": "Situación y una pregunta clara."
+     }
+    },
+    {
+     "text": "Hello. A museum, please?",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "She understands. A full question: \"Is there a museum near here?\"",
+      "es": "La entiende. Pregunta completa: «Is there a museum near here?»."
+     }
+    },
+    {
+     "text": "Hello, have a museum here?",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "Hay = is there: \"Is there a museum here?\"",
+      "es": "Hay = is there: «Is there a museum here?»."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Yes, the Ocean Museum. It's wonderful.",
+   "es": "Sí, el Museo del Océano. Es maravilloso.",
+   "options": [
+    {
+     "text": "Great! How much is a ticket?",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "Natural and correct.",
+      "es": "Natural y correcto."
+     }
+    },
+    {
+     "text": "What is the price?",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Correct. \"How much is it?\" is more common.",
+      "es": "Correcto. «How much is it?» es más común."
+     }
+    },
+    {
+     "text": "How many costs?",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "Money: \"How much does it cost?\"",
+      "es": "Dinero: «How much does it cost?»."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "It's fifteen dollars.",
+   "es": "Son quince dólares.",
+   "options": [
+    {
+     "text": "Sorry, fifteen or fifty?",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "Great question! It saves you thirty-five dollars.",
+      "es": "¡Gran pregunta! Te ahorra treinta y cinco dólares."
+     }
+    },
+    {
+     "text": "OK.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Are you sure about the number? You can check: \"One five?\"",
+      "es": "¿Seguro del número? Puedes comprobar: «One five?»."
+     }
+    },
+    {
+     "text": "Repeat.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "Too direct. Say: \"Could you repeat that, please?\"",
+      "es": "Demasiado directo. Di: «Could you repeat that, please?»."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "Fifteen, one five. Go straight for two blocks and turn left at the hotel.",
+   "es": "Quince, uno cinco. Siga recto dos cuadras y gire a la izquierda en el hotel.",
+   "options": [
+    {
+     "text": "Two blocks, then left at the hotel. Thank you very much!",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "You repeat the directions and thank her.",
+      "es": "Repites las indicaciones y das las gracias."
+     }
+    },
+    {
+     "text": "OK, thank you.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Polite. Repeat the directions to be sure.",
+      "es": "Educado. Repite las indicaciones para estar seguro."
+     }
+    },
+    {
+     "text": "Two blocks and right at the hotel.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "Careful: she said left.",
+      "es": "Cuidado: dijo izquierda."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Perfect! Enjoy the ocean!",
+   "es": "¡Perfecto! ¡Disfrute del océano!",
+   "end": true
+  }
+ }
+}

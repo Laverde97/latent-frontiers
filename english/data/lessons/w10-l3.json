@@ -1,0 +1,446 @@
+{
+ "id": "w10-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Past Perfect: introduction",
+ "level": "B1",
+ "week": 10,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can go back in time inside a story and explain what had happened before.",
+   "es": "Puedo retroceder en el tiempo dentro de una historia y explicar qué había pasado antes."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w10-realise",
+  "w10-by-the-time",
+  "w10-it-turned-out-that",
+  "w10-swap",
+  "w10-relief",
+  "w10-by-mistake"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Use had + participle only when you step back. If you tell events in order, the simple past is enough.",
+  "es": "Usa had + participio solo cuando das un paso atrás. Si cuentas los hechos en orden, basta el pasado simple."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "reading",
+   "title": "The woman in seat 14",
+   "text": "When I got on the night train to Aberdeen, a woman was already sitting in my seat. I showed her my ticket. She showed me hers. They were the same: coach C, seat 14.\n\nWe laughed about it, and I sat down opposite. Her name was Isla, and she was carrying a small blue suitcase, exactly like mine. She told me she had just left her job. She had worked in the same bank for twenty-two years, and that morning she had walked out in the middle of a meeting. She hadn't told anyone yet, not even her husband.\n\n\"What are you going to do?\" I asked. \"Sleep,\" she said, and she did.\n\nWhen I woke up, it was light, and the seat was empty. Isla had got off at Dundee. I took my suitcase, found a taxi and went to my hotel. Then I opened it. Inside there was a wedding dress, very old, and a label with a phone number.\n\nI rang the number. \"Thank goodness!\" said a voice, full of relief. \"I've got forty tins of cat food here.\" They were for my sister, who has six cats. We met halfway, in a café in Montrose, and swapped suitcases. The dress had been her grandmother's. She was taking it to her daughter, who was getting married on Saturday.\n\n\"And your husband?\" I asked. \"Have you told him?\" She smiled. \"He'd known for weeks. He said I'd been talking in my sleep.\"",
+   "glossary": {
+    "suitcase": "maleta",
+    "label": "etiqueta",
+    "relief": "alivio",
+    "tin": "lata",
+    "swap": "intercambiar"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "When did Isla leave her job?",
+     "options": [
+      "That same morning",
+      "Twenty-two years before",
+      "The day after the journey"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"That morning she had walked out in the middle of a meeting.\"",
+      "es": "«That morning she had walked out…»."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Where was Isla when the writer woke up?",
+     "options": [
+      "She was no longer on the train.",
+      "She was sitting in another seat.",
+      "She was at the hotel."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She had got off at Dundee while the writer was sleeping.",
+      "es": "Se había bajado en Dundee mientras dormía."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "How did the suitcases get mixed up?",
+     "options": [
+      "They looked the same.",
+      "Somebody changed the labels.",
+      "The taxi driver made a mistake."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The text says hers was exactly like the writer's.",
+      "es": "El texto dice que la suya era exactamente igual."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What do we learn at the end?",
+     "options": [
+      "Isla's husband already knew.",
+      "Isla's husband was very angry.",
+      "Isla went back to the bank."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Her husband already knew, because she talked in her sleep.",
+      "es": "Su marido ya lo sabía, porque hablaba dormida."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "Past perfect: one step further back",
+   "explanation": {
+    "en": "Had + past participle shows that something happened before another moment in the past. It is the past of the past. It is useful when you tell the events in a different order from real life. The short form is 'd: I'd forgotten. If the order is already clear, for example with before or after, the simple past is also correct.",
+    "es": "Had + participio indica que algo ocurrió antes de otro momento del pasado. Es el pasado del pasado. Es útil cuando cuentas los hechos en un orden distinto del real. La forma corta es 'd: I'd forgotten. Si el orden ya está claro, por ejemplo con before o after, el pasado simple también es correcto."
+   },
+   "table": {
+    "head": [
+     "Order in the story",
+     "Order in real life"
+    ],
+    "rows": [
+     [
+      "I got home. Somebody had eaten my dinner.",
+      "1 eat, 2 get home"
+     ],
+     [
+      "I got home. Somebody ate my dinner.",
+      "1 get home, 2 eat"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The shop had closed by the time we arrived.",
+     "es": "La tienda había cerrado cuando llegamos."
+    },
+    {
+     "en": "I'd never seen snow before that day.",
+     "es": "Nunca había visto nieve antes de ese día."
+    }
+   ],
+   "watchOut": {
+    "en": "'d can be had or would. Look at the next word: 'd + participle = had (I'd seen). 'd + base verb = would (I'd see).",
+    "es": "'d puede ser had o would. Mira la palabra siguiente: 'd + participio = had (I'd seen). 'd + verbo base = would (I'd see)."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "I couldn't pay because I ___ (leave) my card at home.",
+     "accept": [
+      "had left",
+      "'d left"
+     ],
+     "explanation": {
+      "en": "First you left the card; then you tried to pay.",
+      "es": "Primero dejaste la tarjeta; luego intentaste pagar."
+     },
+     "nearMiss": [
+      {
+       "answers": [
+        "have left"
+       ],
+       "feedback": {
+        "en": "The story is in the past, so have becomes had.",
+        "es": "La historia está en pasado: have pasa a had."
+       }
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"When I got to the airport, the plane had taken off.\" Did I catch the plane?",
+     "options": [
+      "No, I was too late.",
+      "Yes, I got on in time.",
+      "It isn't clear."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It took off before I got there.",
+      "es": "Despegó antes de que yo llegara."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "She was nervous because she ___ never flown before.",
+     "accept": [
+      "had",
+      "'d"
+     ],
+     "explanation": {
+      "en": "Never + past perfect: an experience up to that past moment.",
+      "es": "Never + past perfect: experiencia hasta ese momento pasado."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "In \"He said he'd call\", 'd means…",
+     "options": [
+      "would",
+      "had",
+      "did"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Call is a base verb, so 'd is would.",
+      "es": "Call es verbo base: 'd es would."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "In which sentence do we tell the events in the order they happened?",
+     "options": [
+      "I got up, made coffee and left.",
+      "I was hungry because I hadn't eaten.",
+      "The film had started when we got there."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The three events are in order, so the simple past is enough.",
+      "es": "Los tres hechos van en orden: basta el pasado simple."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "vocab",
+   "title": "Telling it afterwards",
+   "items": [
+    "w10-realise",
+    "w10-by-the-time",
+    "w10-it-turned-out-that",
+    "w10-swap",
+    "w10-relief",
+    "w10-by-mistake"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "gap",
+     "prompt": "\"Me di cuenta de que no tenía dinero.\" I ___ I had no money.",
+     "accept": [
+      "realised",
+      "realized"
+     ],
+     "vocab": "w10-realise"
+    },
+    {
+     "id": "v2",
+     "type": "mcq",
+     "prompt": "\"I thought she was a stranger, but ___ we'd been at school together.\"",
+     "options": [
+      "it turned out",
+      "by the time",
+      "by mistake"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "It turned out introduces a surprise discovered later.",
+      "es": "It turned out introduce una sorpresa que se descubre después."
+     },
+     "vocab": "w10-it-turned-out-that"
+    },
+    {
+     "id": "v3",
+     "type": "gap",
+     "prompt": "___ the time the police arrived, the thief had disappeared.",
+     "accept": [
+      "By"
+     ],
+     "vocab": "w10-by-the-time"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "You opened someone else's letter. You didn't want to. You did it…",
+     "options": [
+      "by mistake.",
+      "by relief.",
+      "by the time."
+     ],
+     "answer": 0,
+     "vocab": "w10-by-mistake"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "The missing hour",
+   "repeat": [
+    {
+     "text": "I'd forgotten my keys, so I had to wait outside.",
+     "es": "Había olvidado las llaves, así que tuve que esperar fuera."
+    },
+    {
+     "text": "By the time we got there, everybody had left.",
+     "es": "Para cuando llegamos, todos se habían ido."
+    },
+    {
+     "text": "It turned out that he'd known all the time.",
+     "es": "Resultó que lo había sabido todo el tiempo."
+    }
+   ],
+   "challenge": {
+    "prompt": "You come home and something is strange: the door is open, there is music and there is a cake on the table. Tell the story. Start with what you saw, then explain what had happened before.",
+    "promptEs": "Llegas a casa y algo es raro: la puerta está abierta, hay música y un pastel en la mesa. Cuenta la historia. Empieza por lo que viste y luego explica qué había pasado antes.",
+    "seconds": [
+     60,
+     90
+    ],
+    "think": "Decide the explanation first. Who had been there? Why?",
+    "prepare": [
+     "what I saw",
+     "what I thought",
+     "somebody had…",
+     "it turned out that…"
+    ],
+    "model": "When I got home on Tuesday, the front door was open. I could hear music, and there was a cake on the kitchen table with one slice missing. I was sure that somebody had broken in. But what kind of thief brings a cake? I picked up an umbrella and went upstairs. My brother was asleep in my bed. It turned out he'd lost his job that morning, and he hadn't wanted to be alone. He'd used the key I'd given him years before. He'd bought the cake for me, but by the time I arrived, he'd got hungry. I was so relieved that I forgot to be angry.",
+    "followUps": [
+     "What did you do with the umbrella?",
+     "Why hadn't your brother called you?",
+     "What would you have thought in my place?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I started in the middle and stepped back with had.",
+      "es": "Empecé en mitad de la historia y retrocedí con had."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The order of the events was clear.",
+      "es": "El orden de los hechos quedó claro."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Ya habían cenado.\" They ___ already had dinner.",
+     "accept": [
+      "had",
+      "'d"
+     ],
+     "explanation": {
+      "en": "Had + already + participle.",
+      "es": "Had + already + participio."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Para cuando llegué, se había ido.\" By the time I arrived, she had ___.",
+     "accept": [
+      "left",
+      "gone"
+     ],
+     "explanation": {
+      "en": "By the time + past, then had + participle.",
+      "es": "By the time + pasado, y luego had + participio."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Resultó que era su hermana.\" It turned ___ that she was his sister.",
+     "accept": [
+      "out"
+     ],
+     "vocab": "w10-it-turned-out-that"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "'d in \"I'd met him before\" is…",
+     "options": [
+      "had",
+      "would",
+      "did"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Met is a participle here, and before looks back.",
+      "es": "Met es participio y before mira atrás."
+     }
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I",
+      "realised",
+      "that",
+      "I",
+      "had",
+      "taken",
+      "the",
+      "wrong",
+      "bag."
+     ],
+     "accept": [
+      "I realised that I had taken the wrong bag."
+     ]
+    }
+   ]
+  }
+ ]
+}

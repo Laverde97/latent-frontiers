@@ -1,0 +1,474 @@
+{
+ "id": "w12-review",
+ "kind": "review",
+ "structure": 2,
+ "title": "Week 12 check: solve a problem",
+ "level": "B1",
+ "week": 12,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can discuss a real problem, weigh the options and defend a decision.",
+   "es": "Puedo hablar de un problema real, valorar opciones y defender una decisión."
+  }
+ ],
+ "prerequisites": [
+  "w12-l1",
+  "w12-l2",
+  "w12-l3",
+  "w12-l4",
+  "w12-l5"
+ ],
+ "vocabIds": [],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Check your recording for one \"if\" about the real future and one about an imagined situation. The verb forms should tell them apart.",
+  "es": "Busca en tu grabación un «if» sobre el futuro real y otro sobre una situación imaginada. Las formas verbales deben distinguirlos."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "The last bus",
+   "lines": [
+    {
+     "speaker": "Chair",
+     "text": "The company says that only nine people use the last bus. If numbers don't go up, it'll stop in June.",
+     "es": "La empresa dice que solo nueve personas usan el último autobús. Si no suben los números, dejará de circular en junio.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Eileen",
+     "text": "I'm one of the nine. I visit my husband in hospital. If it stopped, I'd have to leave him at five, before his dinner.",
+     "es": "Soy una de las nueve. Visito a mi marido en el hospital. Si dejara de circular, tendría que dejarlo a las cinco, antes de la cena.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Chair",
+     "text": "Thank you, Eileen. Yes, at the back?",
+     "es": "Gracias, Eileen. Sí, ¿allí al fondo?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Jamal",
+     "text": "I run the pub. To be honest, I'd use it myself if it came ten minutes later. My staff finish at eleven, and it goes at five to.",
+     "es": "Llevo el pub. Sinceramente, yo mismo lo usaría si pasara diez minutos más tarde. Mi personal termina a las once y pasa a menos cinco.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Chair",
+     "text": "Has anyone told the company that?",
+     "es": "¿Alguien se lo ha dicho a la empresa?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Jamal",
+     "text": "Not as far as I know.",
+     "es": "Que yo sepa, no.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Student",
+     "text": "Same for the college. The film club ends at eleven too. That's twenty of us.",
+     "es": "Lo mismo en el instituto. El cineclub también termina a las once. Somos veinte.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Eileen",
+     "text": "So nobody has to lose the bus. They just have to move it.",
+     "es": "Entonces nadie tiene que perder el autobús. Solo hay que cambiar la hora.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Chair",
+     "text": "Well, that's embarrassing. We've spent four months writing angry letters.",
+     "es": "Vaya, qué vergüenza. Llevamos cuatro meses escribiendo cartas de protesta.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "A village may lose its evening bus. Three people speak at a public meeting. Listen twice: who wants what, and why?",
+    "es": "Un pueblo puede perder su autobús nocturno. Tres personas hablan en una reunión. Escucha dos veces: ¿quién quiere qué y por qué?"
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Why does Eileen need the bus?",
+     "options": [
+      "To stay longer with her husband",
+      "To get to work at the hospital",
+      "To go to the pub in the evening"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Without it she would have to leave at five.",
+      "es": "Sin él tendría que irse a las cinco."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Why don't Jamal's staff use the bus now?",
+     "options": [
+      "It leaves too early.",
+      "It is too expensive.",
+      "They live near the pub."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "They finish at eleven; the bus goes at five to eleven.",
+      "es": "Terminan a las once; el autobús sale a las once menos cinco."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What had nobody told the company?",
+     "options": [
+      "That the time was wrong",
+      "That people were angry",
+      "That it was the last bus"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "They wrote angry letters but never explained the problem with the time.",
+      "es": "Escribieron cartas, pero nunca explicaron el problema de la hora."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What is the solution?",
+     "options": [
+      "Change the timetable.",
+      "Buy a smaller bus.",
+      "Close the pub earlier."
+     ],
+     "answer": 0,
+     "quote": [
+      "So nobody has to lose the bus. They just have to move it."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "gap",
+     "prompt": "If it ___ (stop), I'd have to leave him at five.",
+     "accept": [
+      "stopped"
+     ],
+     "explanation": {
+      "en": "Imagined situation: if + past.",
+      "es": "Situación imaginada: if + pasado."
+     }
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "I'd use it myself if it came ten minutes later.",
+     "accept": [
+      "I'd use it myself if it came ten minutes later."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "Five whys",
+   "text": "A machine stops in a factory. The easy question is \"Who broke it?\" A more useful one is simply \"Why?\", and then \"Why?\" again, about five times.\n\nWhy did the machine stop? Because a fuse blew. Why did the fuse blow? Because the machine was working too hard. Why? Because it hadn't been oiled properly. Why not? Because the oil pump wasn't working. Why wasn't it working? Because it was full of dust, and nobody had ever put a filter on it. If you only change the fuse, the machine will stop again next week. If you add a filter that costs almost nothing, it won't.\n\nThis method became famous in the car industry, but you don't need a factory to use it. A father we know was fed up with shouting at his son every morning. The boy was always late for school. Why? He got up late. Why? He was tired. Why? He read under the bedclothes until midnight. Why? Because it was the only time when his little brother wasn't in the room. They moved the little brother's bed. Nobody has shouted since, or at least not about that.\n\nThe method has its limits. Life is messy, and most problems have more than one cause, so if you follow only one line of whys, you may miss the others. It can also sound like a police interview if you use it on your partner. But it does something valuable: it moves the conversation away from blame and towards the place where a small change makes a big difference.",
+   "glossary": {
+    "factory": "fábrica",
+    "fuse": "fusible",
+    "pump": "bomba",
+    "dust": "polvo",
+    "blame": "culpa",
+    "bedclothes": "cobijas"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "In the machine example, what is the real cause?",
+     "options": [
+      "There was no filter.",
+      "The fuse was old.",
+      "Someone made a mistake that day."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The last \"why\" ends in the missing filter.",
+      "es": "El último «why» llega al filtro que faltaba."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why is changing only the fuse a bad solution?",
+     "options": [
+      "The cause is still there.",
+      "Fuses are very expensive.",
+      "The fuse is difficult to reach."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The machine would stop again next week.",
+      "es": "La máquina se pararía de nuevo."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What was the boy's problem really about?",
+     "options": [
+      "Having no quiet time of his own",
+      "Not liking school",
+      "Forgetting to set the alarm"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Midnight was the only time without his little brother.",
+      "es": "Era el único rato sin su hermano pequeño."
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "Which limit does the text mention?",
+     "options": [
+      "Problems can have several causes.",
+      "It works only in a big factory.",
+      "It takes too many people."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "One line of whys can miss other causes.",
+      "es": "Una sola línea de preguntas puede pasar por alto otras causas."
+     }
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "What is the main advantage of the method?",
+     "options": [
+      "It looks for causes, not guilt.",
+      "It always gives quick solutions.",
+      "It proves who was wrong."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Away from blame.\"",
+      "es": "«Away from blame»."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "interaction",
+   "title": "The noisy rehearsal",
+   "dialogue": "d-w12-the-noisy-rehearsal",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "A recommendation",
+   "prompt": "Your school, office or building has some money for one improvement. Write 120–150 words to the person who decides. Describe the problem, compare two options, say what will happen if nothing is done and recommend one option.",
+   "promptEs": "Tu escuela, oficina o edificio tiene dinero para una mejora. Escribe 120–150 palabras a quien decide. Describe el problema, compara dos opciones, di qué pasará si no se hace nada y recomienda una.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 105,
+     "label": {
+      "en": "At least 105 words",
+      "es": "Al menos 105 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 165,
+     "label": {
+      "en": "No more than 165 words",
+      "es": "No más de 165 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(if|unless)\\b"
+     ],
+     "label": {
+      "en": "A condition",
+      "es": "Una condición"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(on the one hand|on the other hand|however|although|whereas|but)\\b"
+     ],
+     "label": {
+      "en": "A contrast between options",
+      "es": "Un contraste entre opciones"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(than|as \\w+ as)\\b"
+     ],
+     "label": {
+      "en": "A comparison",
+      "es": "Una comparación"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(recommend|suggest|should|would go for|'d go for)\\b"
+     ],
+     "label": {
+      "en": "A recommendation",
+      "es": "Una recomendación"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The reader knows exactly what to decide.",
+      "es": "Quien lee sabe exactamente qué decidir."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I explained the consequences with a concrete example.",
+      "es": "Expliqué las consecuencias con un ejemplo concreto."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Dear Mr Lindqvist,\n\nThank you for asking us how to spend the money for the building. The biggest problem is the front steps. Three neighbours use a stick, and Mrs Osei hasn't been able to go out alone since January.\n\nWe've looked at two options. A lift would be the most comfortable solution. However, it is far more expensive, and the work would take a year. A ramp isn't as elegant as a lift, but it could be ready in two weeks, and it would also help parents with prams and anyone with a suitcase.\n\nIf nothing is done, somebody will fall this winter. In fact, somebody almost did on Tuesday. I would therefore recommend the ramp now, and a lift later if we can save enough.\n\nIf you came on a rainy morning, you would understand the problem in one minute.\n\nKind regards, Ilse Baumann"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "The five-minute committee",
+   "repeat": [
+    {
+     "text": "If numbers don't go up, it'll stop in June.",
+     "es": "Si no suben los números, dejará de circular en junio."
+    },
+    {
+     "text": "If it came ten minutes later, I'd use it.",
+     "es": "Si pasara diez minutos más tarde, lo usaría."
+    },
+    {
+     "text": "On second thoughts, there's a simpler way.",
+     "es": "Pensándolo bien, hay una forma más sencilla."
+    }
+   ],
+   "challenge": {
+    "prompt": "Present a problem that people in your town complain about. Ask \"why\" at least twice to find the cause, compare two solutions, say what you would do if you were the mayor and what will happen if nobody acts.",
+    "promptEs": "Presenta un problema del que se queja la gente de tu ciudad. Pregunta «why» al menos dos veces para encontrar la causa, compara dos soluciones, di qué harías si fueras alcalde y qué pasará si nadie actúa.",
+    "seconds": [
+     100,
+     140
+    ],
+    "think": "Choose the problem and ask yourself \"why?\" three times in English, silently.",
+    "prepare": [
+     "the problem",
+     "why?",
+     "why?",
+     "option 1",
+     "option 2",
+     "if I were mayor",
+     "if nobody acts"
+    ],
+    "model": "In my town everybody complains about the rubbish in the park on Sundays. Why is there so much? Because the bins are full by midday. And why are they full? Because they're emptied on Friday, and on Saturday half the town has a picnic. So it isn't really that people are rude. We could put up signs, but we've got signs already, and somebody has drawn moustaches on them. Or we could simply empty the bins on Saturday evening as well. It'd cost slightly more, but far less than cleaning the whole park on Monday. If I were mayor, I'd give it a try for three months and count the bags. If nobody does anything, the families will stop coming, and then we'll have a very clean park with no children in it. I know which one I'd choose.",
+    "followUps": [
+     "What if the extra workers cost too much?",
+     "Who would disagree with you, and why?",
+     "What problem would you solve first in your country?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I found a cause, not only a complaint.",
+      "es": "Encontré una causa, no solo una queja."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used if for a real and for an imagined situation.",
+      "es": "Usé if para una situación real y otra imaginada."
+     }
+    },
+    {
+     "id": "c3",
+     "label": {
+      "en": "I compared before deciding.",
+      "es": "Comparé antes de decidir."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  }
+ ]
+}

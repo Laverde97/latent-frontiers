@@ -1,0 +1,157 @@
+{
+ "id": "d-w24-the-scholarship-and-the-salary",
+ "title": "The scholarship and the salary",
+ "level": "C1",
+ "minutes": 4,
+ "goal": {
+  "en": "Find the interests beneath the number, trade rather than beg and keep your alternative in mind.",
+  "es": "Encontrar los intereses bajo la cifra, intercambiar en vez de rogar y tener presente tu alternativa."
+ },
+ "setting": {
+  "en": "You've been offered a two-year research post. The salary is below what you need. Dr Ferreira wants you, but says that her budget is closed.",
+  "es": "Te ofrecen un puesto de investigación de dos años. El sueldo está por debajo de lo que necesitas. La doctora Ferreira te quiere en el equipo, pero dice que el presupuesto está cerrado."
+ },
+ "roles": {
+  "bot": "Dr Ferreira"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "We'd love to have you. I should say straight away, though, that the salary isn't something I can move.",
+   "es": "Nos encantaría que vinieras. Pero debo decir de entrada que el sueldo no puedo moverlo.",
+   "options": [
+    {
+     "text": "I appreciate your being clear. May I ask which parts you can move? Start date, teaching, travel, equipment?",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "You accept the wall and look for doors.",
+      "es": "Aceptas el muro y buscas puertas."
+     }
+    },
+    {
+     "text": "That's a pity. It's lower than I'd expected.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Honest. Now open another topic.",
+      "es": "Sincero. Ahora abre otro tema."
+     }
+    },
+    {
+     "text": "Then I can't accept.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "You've walked away before the negotiation began.",
+      "es": "Te has ido antes de empezar a negociar."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Hm. Teaching, a little. Conferences come out of a different pocket. What is it that worries you, if I may ask?",
+   "es": "Hm. Las clases, un poco. Los congresos salen de otra partida. ¿Qué te preocupa, si puedo preguntar?",
+   "options": [
+    {
+     "text": "The rent, frankly. If I taught one paid course a term and worked from home on Fridays, the numbers would add up.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "You reveal the interest and offer a solution.",
+      "es": "Revelas el interés y ofreces solución."
+     }
+    },
+    {
+     "text": "Money. Living there is expensive.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "True. What exactly would solve it?",
+      "es": "Cierto. ¿Qué lo resolvería?"
+     }
+    },
+    {
+     "text": "Another university is paying more.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "If it's a bluff, she may call it.",
+      "es": "Si es un farol, puede que te lo descubra."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "The course is possible. Fridays, I'd rather you came in for the first three months, so that the team gets to know you.",
+   "es": "El curso es posible. Los viernes preferiría que vinieras los primeros tres meses, para que el equipo te conozca.",
+   "options": [
+    {
+     "text": "That's fair. Three months in the office, then Fridays at home, provided we put both things in the letter.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "You reciprocate, and you make it certain.",
+      "es": "Correspondes y lo dejas asegurado."
+     }
+    },
+    {
+     "text": "OK, three months.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good. Now get it in writing.",
+      "es": "Bien. Ahora, por escrito."
+     }
+    },
+    {
+     "text": "I'd rather not come in at all.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "She moved. It's your turn.",
+      "es": "Ella se movió. Te toca a ti."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "In the letter, of course. You negotiate well. I hope you'll do that for our grant applications.",
+   "es": "En la carta, por supuesto. Negocias bien. Espero que lo hagas con nuestras solicitudes de fondos.",
+   "options": [
+    {
+     "text": "I'd be glad to. Supposing I helped with the spring one, could my name go on it?",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "One more honest trade, made lightly.",
+      "es": "Un intercambio más, honesto y con ligereza."
+     }
+    },
+    {
+     "text": "Thank you. I'm looking forward to it.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "A warm close.",
+      "es": "Un cierre cálido."
+     }
+    },
+    {
+     "text": "So can you raise the salary?",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "She told you that at the beginning.",
+      "es": "Te lo dijo al principio."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Ha! Send me an email tomorrow, before I agree to anything else.",
+   "es": "¡Ja! Escríbeme mañana, antes de que acceda a algo más.",
+   "end": true
+  }
+ }
+}

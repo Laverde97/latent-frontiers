@@ -1,0 +1,157 @@
+{
+ "id": "d-w08-which-city",
+ "title": "Which city?",
+ "level": "A2",
+ "minutes": 4,
+ "goal": {
+  "en": "Compare the two options, give an opinion with a reason and share an experience.",
+  "es": "Comparar las dos opciones, dar una opinión con una razón y compartir una experiencia."
+ },
+ "setting": {
+  "en": "Your friend Tess has two job offers, one in your city and one in another city. She asks for your opinion.",
+  "es": "Tu amiga Tess tiene dos ofertas de trabajo, una en tu ciudad y otra en otra ciudad. Te pide tu opinión."
+ },
+ "roles": {
+  "bot": "Tess"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "I can't decide. The job here is easier, but the other one pays much more.",
+   "es": "No me decido. El trabajo de aquí es más fácil, pero el otro paga mucho más.",
+   "options": [
+    {
+     "text": "That's a hard one! Which job is more interesting for you?",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "You react, and you ask a question that helps her think.",
+      "es": "Reaccionas y haces una pregunta que le ayuda a pensar."
+     }
+    },
+    {
+     "text": "I think money is important.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "An opinion. Add because, or ask her what she wants.",
+      "es": "Una opinión. Añade because o pregúntale qué quiere."
+     }
+    },
+    {
+     "text": "The more better is the other.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "\"The other one is better.\" One comparative is enough.",
+      "es": "«The other one is better». Con un comparativo basta."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "The other one, I think. But I've never lived away from my family.",
+   "es": "El otro, creo. Pero nunca he vivido lejos de mi familia.",
+   "options": [
+    {
+     "text": "I have. I moved to another city five years ago, and the first month was the hardest.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "Experience with the present perfect, story with the past simple.",
+      "es": "Experiencia con present perfect; historia con pasado simple."
+     }
+    },
+    {
+     "text": "I understand. It's difficult.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Kind. Can you share something from your life?",
+      "es": "Amable. ¿Puedes compartir algo de tu vida?"
+     }
+    },
+    {
+     "text": "I have moved five years ago.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "With ago, use the past simple: \"I moved five years ago.\"",
+      "es": "Con ago, pasado simple: «I moved five years ago»."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "And was it worth it?",
+   "es": "¿Y valió la pena?",
+   "options": [
+    {
+     "text": "Yes! I've met some of my best friends here. But it isn't as cheap as home.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "Good point, bad point: an honest answer.",
+      "es": "Lo bueno y lo malo: respuesta honesta."
+     }
+    },
+    {
+     "text": "Yes, it was the best decision.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Strong. Why? Give one reason.",
+      "es": "Fuerte. ¿Por qué? Da una razón."
+     }
+    },
+    {
+     "text": "Yes, it was the most good decision.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "Good → the best.",
+      "es": "Good → the best."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "OK. So, what do you think I should do?",
+   "es": "Bueno. Entonces, ¿qué crees que debería hacer?",
+   "options": [
+    {
+     "text": "I think you should visit the city for a weekend before you decide.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "Practical advice with should.",
+      "es": "Consejo práctico con should."
+     }
+    },
+    {
+     "text": "I think you should go.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Clear opinion. Add because…",
+      "es": "Opinión clara. Añade because…"
+     }
+    },
+    {
+     "text": "You must to go!",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "\"You should go.\" No \"to\" after should or must.",
+      "es": "«You should go». Sin «to» tras should o must."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "That's the most sensible thing anyone has told me. Thank you!",
+   "es": "Es lo más sensato que me han dicho. ¡Gracias!",
+   "end": true
+  }
+ }
+}

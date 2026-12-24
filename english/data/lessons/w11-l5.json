@@ -1,0 +1,598 @@
+{
+ "id": "w11-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Taking part in a meeting",
+ "level": "B1",
+ "week": 11,
+ "minutes": 60,
+ "objectives": [
+  {
+   "en": "I can take part in a simple meeting: give an update, make a suggestion and ask for a decision.",
+   "es": "Puedo participar en una reunión sencilla: informar, proponer y pedir una decisión."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w11-agenda",
+  "w11-update",
+  "w11-behind-schedule",
+  "w11-suggest",
+  "w11-go-ahead",
+  "w11-sort-out",
+  "w11-minutes",
+  "w11-follow-up-on"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "You don't need perfect English to be useful in a meeting. You need one clear sentence at the right moment.",
+  "es": "No necesitas un inglés perfecto para ser útil en una reunión. Necesitas una frase clara en el momento adecuado."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Around the table",
+   "items": [
+    "w11-agenda",
+    "w11-update",
+    "w11-behind-schedule",
+    "w11-suggest",
+    "w11-go-ahead",
+    "w11-sort-out",
+    "w11-minutes",
+    "w11-follow-up-on"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Who's taking the ___ today?\" — \"I'll do it. I've got my laptop.\"",
+     "options": [
+      "minutes",
+      "agenda",
+      "update"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The minutes are the written record of a meeting.",
+      "es": "Las minutes son el acta de la reunión."
+     },
+     "vocab": "w11-minutes"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "We planned to finish on Monday, and it's Thursday. We're ___ schedule.",
+     "accept": [
+      "behind"
+     ],
+     "vocab": "w11-behind-schedule"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "Which one is correct?",
+     "options": [
+      "I suggest meeting on Friday.",
+      "I suggest you to meet on Friday.",
+      "I suggest to meet on Friday."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Suggest + -ing, or suggest that + sentence.",
+      "es": "Suggest + -ing, o suggest that + frase."
+     },
+     "vocab": "w11-suggest"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "\"Can I say something?\" — \"Sure, go ___.\"",
+     "accept": [
+      "ahead"
+     ],
+     "vocab": "w11-go-ahead"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"No tengo mi agenda aquí.\" What do you need?",
+     "options": [
+      "Your diary",
+      "Your agenda",
+      "Your minutes"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Agenda in English is the list of topics for a meeting.",
+      "es": "Agenda en inglés es el orden del día."
+     },
+     "vocab": "w11-agenda"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "The village festival",
+   "lines": [
+    {
+     "speaker": "Pauline",
+     "text": "Right, let's get started. Three things on the agenda: the band, the food and the tent. Dilip, can you give us a quick update on the band?",
+     "es": "Bueno, empecemos. Tres puntos: el grupo, la comida y la carpa. Dilip, ¿nos cuentas cómo va lo del grupo?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Dilip",
+     "text": "Yes. They've confirmed, but they've asked for two hundred pounds more.",
+     "es": "Sí. Han confirmado, pero piden doscientas libras más.",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Moira",
+     "text": "Two hundred! Sorry to interrupt, but we haven't got it.",
+     "es": "¡Doscientas! Perdón que interrumpa, pero no las tenemos.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Pauline",
+     "text": "Let Dilip finish, Moira.",
+     "es": "Deja terminar a Dilip, Moira.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Dilip",
+     "text": "Thank you. I suggest offering them dinner and a place to stay instead. My sister has two spare rooms.",
+     "es": "Gracias. Propongo ofrecerles cena y alojamiento a cambio. Mi hermana tiene dos habitaciones libres.",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Pauline",
+     "text": "That sounds sensible. Is everyone happy with that? Good. Moira, the food?",
+     "es": "Suena razonable. ¿Todos de acuerdo? Bien. Moira, ¿la comida?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Moira",
+     "text": "The food's fine. The tent isn't. The company has gone out of business.",
+     "es": "La comida, bien. La carpa, no. La empresa ha cerrado.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Pauline",
+     "text": "What? The festival's in nine days!",
+     "es": "¿Qué? ¡La fiesta es dentro de nueve días!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Greg",
+     "text": "Could I just say something? The school's empty in August. Why don't we use the gym?",
+     "es": "¿Puedo decir algo? El colegio está vacío en agosto. ¿Por qué no usamos el gimnasio?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Pauline",
+     "text": "Greg, you haven't said a word for three meetings, and now you've saved the festival. So, to sum up: Dilip talks to the band, Greg rings the school. Same time on Thursday?",
+     "es": "Greg, llevas tres reuniones sin decir palabra y ahora salvas la fiesta. En resumen: Dilip habla con el grupo y Greg llama al colegio. ¿El jueves a la misma hora?",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Four people organise a village festival. Listen twice. The first time, find the problem. The second time, find the decision.",
+    "es": "Cuatro personas organizan la fiesta de un pueblo. Escucha dos veces. La primera, busca el problema. La segunda, la decisión."
+   },
+   "shadow": [
+    4,
+    8,
+    9
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "How do they answer the band's request?",
+     "options": [
+      "With another offer",
+      "With a very clear no",
+      "With two hundred pounds"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Dinner and rooms instead of the money.",
+      "es": "Cena y habitaciones en lugar del dinero."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What is the serious problem?",
+     "options": [
+      "They have no tent.",
+      "They have no food.",
+      "The school is closed."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The tent company has gone out of business.",
+      "es": "La empresa de carpas ha cerrado."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How does Pauline run the meeting?",
+     "options": [
+      "She controls the turns and sums up.",
+      "She decides everything herself.",
+      "She lets everybody talk at the same time."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Let Dilip finish\" and \"to sum up\".",
+      "es": "«Let Dilip finish» y «to sum up»."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "What do we learn about Greg?",
+     "options": [
+      "He speaks little, but he helps.",
+      "He always interrupts.",
+      "He didn't come to the last three meetings."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "He hadn't said a word for three meetings.",
+      "es": "No había hablado en tres reuniones."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "Could I just say something?",
+     "accept": [
+      "Could I just say something?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Suggesting, offering and asking for a decision",
+   "explanation": {
+    "en": "After suggest and recommend use -ing, or that + subject + base verb: I suggest waiting. I suggest that we wait. After Why don't we…? and Let's… use the base verb; after How about…? use -ing. When you decide to do something during the meeting, use will: I'll ring the school.",
+    "es": "Tras suggest y recommend usa -ing, o that + sujeto + verbo base: I suggest waiting. I suggest that we wait. Tras Why don't we…? y Let's… va el verbo base; tras How about…?, -ing. Cuando decides algo durante la reunión usa will: I'll ring the school."
+   },
+   "table": {
+    "head": [
+     "Stronger to softer",
+     "What follows"
+    ],
+    "rows": [
+     [
+      "Let's… / We should…",
+      "use the gym"
+     ],
+     [
+      "I suggest…",
+      "using the gym"
+     ],
+     [
+      "How about…?",
+      "using the gym?"
+     ],
+     [
+      "Why don't we…?",
+      "use the gym?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "How about asking everyone to bring a dessert?",
+     "es": "¿Y si pedimos a todos que traigan un postre?"
+    },
+    {
+     "en": "I'll send you the list this afternoon.",
+     "es": "Les mando la lista esta tarde."
+    }
+   ],
+   "watchOut": {
+    "en": "Spanish uses the present to offer: \"Lo hago yo\". English needs will: I'll do it.",
+    "es": "El español usa el presente para ofrecerse: «Lo hago yo». El inglés necesita will: I'll do it."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "How about ___ (move) the talk to the afternoon?",
+     "accept": [
+      "moving"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "move",
+        "to move"
+       ],
+       "feedback": {
+        "en": "How about is followed by -ing: moving.",
+        "es": "Tras How about va -ing: moving."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "How about + -ing.",
+      "es": "How about + -ing."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"The projector's broken!\" — \"Don't worry, ___ my brother. He's got one.\"",
+     "options": [
+      "I'll ring",
+      "I ring",
+      "I'm ringing"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A decision made at this moment: will.",
+      "es": "Una decisión del momento: will."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "I suggest that we ___ (wait) until Thursday.",
+     "accept": [
+      "wait"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "waiting",
+        "to wait"
+       ],
+       "feedback": {
+        "en": "After that + subject use the base verb. Without that: I suggest waiting.",
+        "es": "Tras that + sujeto va el verbo base. Sin that: I suggest waiting."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Suggest that we + base verb.",
+      "es": "Suggest that we + verbo base."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Which one is the softest suggestion?",
+     "options": [
+      "Why don't we ask Greg?",
+      "Let's ask Greg.",
+      "We should ask Greg."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A question leaves the decision to the group.",
+      "es": "Una pregunta deja la decisión al grupo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "pronunciation",
+   "title": "Interrupting without sounding rude",
+   "focus": "Polite intonation in interruptions: a soft start and a small rise at the end",
+   "tip": {
+    "en": "The words Sorry to interrupt can sound friendly or furious. Start a little higher, keep your voice soft and let it rise at the end: Could I just say SOMEthing? A flat, low voice sounds annoyed.",
+    "es": "Las palabras Sorry to interrupt pueden sonar amables o furiosas. Empieza un poco más alto, mantén la voz suave y deja que suba al final: Could I just say SOMEthing? Una voz plana y grave suena a enfado."
+   },
+   "repeat": [
+    {
+     "text": "Sorry to interrupt, but could I ask a question?",
+     "es": "Perdón que interrumpa, ¿puedo hacer una pregunta?",
+     "ipa": "ˈsɒri tu ˌɪntəˈrʌpt bət kəd aɪ ˈɑːsk ə ˈkwestʃən"
+    },
+    {
+     "text": "Could I just say something?",
+     "es": "¿Puedo decir algo?",
+     "ipa": "kəd aɪ dʒəst ˈseɪ ˈsʌmθɪŋ"
+    },
+    {
+     "text": "Can we come back to that later?",
+     "es": "¿Podemos volver a eso luego?",
+     "ipa": "kən wi kʌm ˈbæk tə ðæt ˈleɪtə"
+    },
+    {
+     "text": "Is everyone happy with that?",
+     "es": "¿Todos de acuerdo?",
+     "ipa": "ɪz ˈevriwʌn ˈhæpi wɪð ðæt"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "dictation",
+     "audio": "Sorry to interrupt, but we haven't got the money.",
+     "accept": [
+      "Sorry to interrupt, but we haven't got the money."
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "Which ending sounds most open to other opinions?",
+     "options": [
+      "A small rise at the end",
+      "A flat, low voice at the end",
+      "A very loud last word"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A rise invites an answer.",
+      "es": "Una subida invita a responder."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "interaction",
+   "title": "Your first team meeting",
+   "dialogue": "d-w11-your-first-team-meeting",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s6",
+   "type": "speaking",
+   "title": "Your turn at the meeting",
+   "repeat": [
+    {
+     "text": "Can you give us a quick update?",
+     "es": "¿Nos cuentas brevemente cómo va?"
+    },
+    {
+     "text": "I suggest offering them dinner instead.",
+     "es": "Propongo ofrecerles cena a cambio."
+    },
+    {
+     "text": "So, to sum up, we've got two weeks.",
+     "es": "En resumen, tenemos dos semanas."
+    }
+   ],
+   "challenge": {
+    "prompt": "You are organising an event with three friends or colleagues, and you're behind schedule. Give an update, explain one problem, make a suggestion with a reason and sum up who does what.",
+    "promptEs": "Organizas un evento con tres amigos o compañeros y vais con retraso. Informa, explica un problema, propón algo con un motivo y resume quién hace qué.",
+    "seconds": [
+     75,
+     110
+    ],
+    "prepare": [
+     "update + number",
+     "the problem",
+     "I suggest + -ing",
+     "the reason",
+     "to sum up"
+    ],
+    "model": "Right, shall I give you a quick update? We've sold a hundred and ten tickets so far, which is brilliant. The bad news is that we're a week behind schedule with the food. The cook we'd booked has broken his arm. I've called two restaurants, and one of them can do it, but it's more expensive. So I suggest asking everybody to bring a dessert. That would save us about three hundred euros, and people love showing off their cakes. Is everyone happy with that? Great. So, to sum up: I'll ring the restaurant this afternoon, Ana, you'll write to the guests, and Joe, could you find some big tables? Same time on Friday?",
+    "followUps": [
+     "What if nobody brings a dessert?",
+     "Who's going to tell the cook?",
+     "Can we come back to the budget?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I gave at least one number and one deadline.",
+      "es": "Di al menos una cifra y un plazo."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I ended with who does what.",
+      "es": "Terminé con quién hace qué."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Propongo empezar antes.\" I suggest ___ earlier.",
+     "accept": [
+      "starting",
+      "beginning"
+     ],
+     "vocab": "w11-suggest"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Vamos con retraso.\" We're behind ___.",
+     "accept": [
+      "schedule"
+     ],
+     "vocab": "w11-behind-schedule"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "prompt": "\"What's next on the agenda?\" The speaker wants to know…",
+     "options": [
+      "the next topic.",
+      "the next date.",
+      "the next speaker's name."
+     ],
+     "answer": 0,
+     "vocab": "w11-agenda"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "I'll ___ out the hotel rooms. Don't worry about it.",
+     "accept": [
+      "sort"
+     ],
+     "vocab": "w11-sort-out"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Sorry",
+      "to",
+      "interrupt",
+      "but",
+      "could",
+      "I",
+      "ask",
+      "a",
+      "question?"
+     ],
+     "accept": [
+      "Sorry to interrupt but could I ask a question?"
+     ]
+    }
+   ]
+  }
+ ]
+}

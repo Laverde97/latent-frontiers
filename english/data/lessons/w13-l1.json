@@ -1,0 +1,552 @@
+{
+ "id": "w13-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Connected speech",
+ "level": "B1",
+ "week": 13,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can recognise words that change or disappear in fast speech, and use the most common links myself.",
+   "es": "Puedo reconocer palabras que cambian o desaparecen en el habla rápida y usar los enlaces más comunes."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w13-gonna",
+  "w13-wanna",
+  "w13-kind-of",
+  "w13-what-are-you-up-to",
+  "w13-give-me-a-second",
+  "w13-i-dunno"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "You don't have to speak fast. You have to expect words to touch each other.",
+  "es": "No tienes que hablar rápido. Tienes que esperar que las palabras se toquen."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "pronunciation",
+   "title": "Words that hold hands",
+   "focus": "Linking a final consonant to a vowel; /t/ and /d/ disappearing between consonants; have and of as /əv/",
+   "tip": {
+    "en": "English doesn't stop between words. A final consonant jumps to the next vowel: an apple sounds like \"a napple\", turn it off like \"tur ni toff\". The t in next week and the d in old man often disappear. Have and of are both /əv/, so \"should have\" sounds like \"should of\".",
+    "es": "El inglés no se detiene entre palabras. La consonante final salta a la vocal siguiente: an apple suena «a napple», turn it off, «tur ni toff». La t de next week y la d de old man suelen desaparecer. Have y of suenan /əv/, por eso «should have» suena «should of»."
+   },
+   "repeat": [
+    {
+     "text": "Turn it off.",
+     "es": "Apágalo.",
+     "ipa": "ˈtɜː nɪ ˈtɒf"
+    },
+    {
+     "text": "See you next week.",
+     "es": "Nos vemos la semana que viene.",
+     "ipa": "ˈsiː jə neks ˈwiːk"
+    },
+    {
+     "text": "A cup of tea and a bit of cake.",
+     "es": "Una taza de té y un poco de pastel.",
+     "ipa": "ə ˈkʌp ə ˈtiː ən ə ˈbɪt ə ˈkeɪk"
+    },
+    {
+     "text": "What are you up to?",
+     "es": "¿Qué haces? ¿En qué andas?",
+     "ipa": "ˈwɒt ə jə ˈʌp tuː"
+    },
+    {
+     "text": "I should have asked him.",
+     "es": "Debería haberle preguntado.",
+     "ipa": "aɪ ˈʃʊd əv ˈɑːskt ɪm"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "dictation",
+     "audio": "Turn it off and pick it up.",
+     "accept": [
+      "Turn it off and pick it up."
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "dictation",
+     "audio": "I'll see you next week.",
+     "accept": [
+      "I'll see you next week."
+     ]
+    },
+    {
+     "id": "p3",
+     "type": "mcq",
+     "prompt": "You hear \"a nold man\". What was said?",
+     "options": [
+      "an old man",
+      "a gold man",
+      "a cold man"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The n of an joins the vowel of old.",
+      "es": "La n de an se une a la vocal de old."
+     }
+    },
+    {
+     "id": "p4",
+     "type": "mcq",
+     "prompt": "In fast speech \"I should have asked\" sounds like \"I should ___ asked\".",
+     "options": [
+      "of",
+      "off",
+      "if"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Both are /əv/. Never write \"should of\".",
+      "es": "Ambas suenan /əv/. Nunca escribas «should of»."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "vocab",
+   "title": "Short forms you'll hear",
+   "items": [
+    "w13-gonna",
+    "w13-wanna",
+    "w13-kind-of",
+    "w13-what-are-you-up-to",
+    "w13-give-me-a-second",
+    "w13-i-dunno"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Whaddaya up to later?\" In standard spelling:",
+     "options": [
+      "What are you up to later?",
+      "What do you get up later?",
+      "Where are you off to later?"
+     ],
+     "answer": 0,
+     "vocab": "w13-what-are-you-up-to"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "\"I'm gonna ring her.\" In a formal email you write: I'm ___ to ring her.",
+     "accept": [
+      "going"
+     ],
+     "vocab": "w13-gonna"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "Which one is NOT possible?",
+     "options": [
+      "She wanna go home.",
+      "I wanna go home.",
+      "Do you wanna go home?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Wanna = want to. With she it's wants to.",
+      "es": "Wanna = want to. Con she es wants to."
+     },
+     "vocab": "w13-wanna"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "\"Is it cold?\" — \"Kind ___. Take a jacket.\"",
+     "accept": [
+      "of"
+     ],
+     "vocab": "w13-kind-of"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "Your manager asks when the report will be ready, and you don't know. You say…",
+     "options": [
+      "I'm not sure. Let me check.",
+      "I dunno, ask somebody else.",
+      "Dunno, mate. Friday, maybe?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Dunno is fine with friends, not here.",
+      "es": "Dunno vale con amigos, aquí no."
+     },
+     "vocab": "w13-i-dunno"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "listening",
+   "title": "Two messages from Jas",
+   "lines": [
+    {
+     "speaker": "Jas",
+     "text": "Hiya, it's me. What are you up to? I'm gonna be a bit late, 'cause the bus hasn't turned up.",
+     "es": "¡Hola, soy yo! ¿Qué haces? Voy a llegar un poco tarde, porque no ha aparecido el autobús.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Jas",
+     "text": "Do you wanna order for me? I'll have the soup, or, I dunno, whatever you're having.",
+     "es": "¿Pides por mí? Tomaré la sopa o, no sé, lo mismo que tú.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Jas",
+     "text": "Oh, and don't let Kieran sit next to me. He's kind of… you know. See you in a bit!",
+     "es": "Ah, y no dejes que Kieran se siente a mi lado. Es un poco… ya sabes. ¡Ahora nos vemos!",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Jas",
+     "text": "Good afternoon, Mr Petrov. This is Jasmine Gill from Brightwater. I'm afraid I'm going to be about fifteen minutes late, because of a problem with the buses.",
+     "es": "Buenas tardes, señor Petrov. Soy Jasmine Gill, de Brightwater. Me temo que llegaré unos quince minutos tarde por un problema con los autobuses.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Jas",
+     "text": "Would you like to start without me? The documents are in the blue folder. I do apologise, and I look forward to meeting you.",
+     "es": "¿Quieren empezar sin mí? Los documentos están en la carpeta azul. Le pido disculpas y tengo ganas de conocerle.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "The same person leaves two voice messages: one for a friend, one for a client. Listen to how the words change.",
+    "es": "La misma persona deja dos mensajes: uno a una amiga y otro a un cliente. Escucha cómo cambian las palabras."
+   },
+   "shadow": [
+    0,
+    1,
+    3
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "Which information is the same in both messages?",
+     "options": [
+      "The bus is making her late.",
+      "She wants to eat some soup.",
+      "The documents are ready."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Same fact, different style.",
+      "es": "Mismo hecho, estilo distinto."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "In the first message, 'cause means…",
+     "options": [
+      "because.",
+      "of course.",
+      "causes."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "'Cause /kəz/ is an informal short form of because.",
+      "es": "'Cause /kəz/ es la forma corta informal de because."
+     }
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does \"He's kind of… you know\" tell us?",
+     "options": [
+      "She finds Kieran difficult but doesn't say it directly.",
+      "She doesn't know Kieran, so she wants to meet him.",
+      "She has forgotten the word that describes Kieran."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She leaves the sentence open so that her friend completes it.",
+      "es": "Deja la frase abierta para que la complete su amiga."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "How does Jas ask the client to begin?",
+     "options": [
+      "Would you like to start without me?",
+      "Do you wanna start without me, then?",
+      "Just start, I'm gonna be late again."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Would you like to… is the polite version of the same structure.",
+      "es": "Would you like to… es la versión cortés."
+     }
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "I'm going to be a bit late.",
+     "accept": [
+      "I'm going to be a bit late."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "grammar",
+   "title": "What disappears in questions",
+   "explanation": {
+    "en": "In informal speech, the first words of a question often disappear if the meaning is clear: (Are you) ready? (Do you) want some tea? (Have you) seen my keys? In statements, I, it's or I'll can go too: (I) can't find it. (It) sounds good. Don't do this in writing to people you don't know well.",
+    "es": "En el habla informal, las primeras palabras de una pregunta suelen desaparecer si se entiende: (Are you) ready? (Do you) want some tea? (Have you) seen my keys? En afirmaciones también caen I, it's o I'll: (I) can't find it. (It) sounds good. No lo hagas al escribir a desconocidos."
+   },
+   "table": {
+    "head": [
+     "You hear",
+     "Full form"
+    ],
+    "rows": [
+     [
+      "Ready?",
+      "Are you ready?"
+     ],
+     [
+      "Seen Tom?",
+      "Have you seen Tom?"
+     ],
+     [
+      "Want a lift?",
+      "Do you want a lift?"
+     ],
+     [
+      "Sounds good.",
+      "That sounds good."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Fancy a walk?",
+     "es": "¿Se te antoja un paseo? (Do you fancy…?)"
+    },
+    {
+     "en": "Been here long?",
+     "es": "¿Llevas mucho aquí? (Have you been…?)"
+    }
+   ],
+   "watchOut": {
+    "en": "The verb form tells you which word is missing: seen, been, done > have; want, know, like > do; going, coming > are.",
+    "es": "La forma verbal indica qué falta: seen, been, done > have; want, know, like > do; going, coming > are."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "\"Seen it yet?\" The missing words are…",
+     "options": [
+      "Have you",
+      "Do you",
+      "Are you"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Seen is a participle: have.",
+      "es": "Seen es un participio: have."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"Want some more rice?\" The missing words are…",
+     "options": [
+      "Do you",
+      "Are you",
+      "Have you"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Want is a base verb, so do.",
+      "es": "Want es verbo base: do."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "\"Going out tonight?\" = ___ you going out tonight?",
+     "accept": [
+      "Are"
+     ],
+     "explanation": {
+      "en": "Going needs be.",
+      "es": "Going pide be."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "\"Heard from Ana lately?\" = ___ you heard from Ana lately?",
+     "accept": [
+      "Have"
+     ],
+     "explanation": {
+      "en": "Heard + lately: have.",
+      "es": "Heard + lately: have."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "Say it twice",
+   "repeat": [
+    {
+     "text": "What are you up to later?",
+     "es": "¿Qué haces luego?"
+    },
+    {
+     "text": "Want a cup of tea?",
+     "es": "¿Quieres un té?"
+    },
+    {
+     "text": "Give me a second, I'm nearly ready.",
+     "es": "Dame un segundo, ya casi estoy."
+    }
+   ],
+   "challenge": {
+    "prompt": "Leave two voice messages about the same problem: you can't come to something this evening. The first is for a close friend, with short forms and links. The second is for someone you've never met. Change the words, not only the speed.",
+    "promptEs": "Deja dos mensajes de voz sobre el mismo problema: no puedes ir a algo esta tarde. El primero, a un amigo íntimo, con formas cortas y enlaces. El segundo, a alguien que no conoces. Cambia las palabras, no solo la velocidad.",
+    "seconds": [
+     50,
+     90
+    ],
+    "prepare": [
+     "friend: what are you up to, gonna, kind of",
+     "stranger: I'm afraid, I'm going to, would you like"
+    ],
+    "model": "Hiya, what are you up to? Listen, I'm not gonna make it tonight. The cat's eaten something weird, and I'm at the vet's. She's fine, she's just kind of proud of herself. Wanna do Thursday instead? Give me a ring. Right, and the second one. Good evening, Dr Hall. This is Pilar Soto. I'm afraid I'm not going to be able to come to the lecture this evening, because of a small emergency at home. Would it be possible to receive the slides? I'd be very grateful. Thank you, and I do hope it goes well.",
+    "followUps": [
+     "Now leave a message for your boss. Which style is closer?",
+     "Say \"What are you going to do about it?\" as fast as you can and still be clear.",
+     "Which short forms do you have in your own language?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The two messages had different words, not only a different speed.",
+      "es": "Los dos mensajes tenían palabras distintas, no solo otra velocidad."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I linked at least three pairs of words.",
+      "es": "Enlacé al menos tres pares de palabras."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "Full form of \"Seen my glasses?\": ___ you seen my glasses?",
+     "accept": [
+      "Have"
+     ],
+     "explanation": {
+      "en": "Seen is a participle: have.",
+      "es": "Seen es un participio: have."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"I should /əv/ called\" is written…",
+     "options": [
+      "I should have called.",
+      "I should of called.",
+      "I should off called."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "/əv/ is have. \"Should of\" is a spelling mistake.",
+      "es": "/əv/ es have. «Should of» es una falta de ortografía."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"¿Qué haces el sábado?\" What are you up ___ on Saturday?",
+     "accept": [
+      "to"
+     ],
+     "vocab": "w13-what-are-you-up-to"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "In an email to a client, \"I'm gonna send it\" becomes…",
+     "options": [
+      "I'm going to send it.",
+      "I gonna send it.",
+      "I'm going send it."
+     ],
+     "answer": 0,
+     "vocab": "w13-gonna"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "Give me a second and I'll turn it off.",
+     "accept": [
+      "Give me a second and I'll turn it off."
+     ],
+     "vocab": "w13-give-me-a-second"
+    }
+   ]
+  }
+ ]
+}

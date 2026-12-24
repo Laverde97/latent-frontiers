@@ -1,0 +1,501 @@
+{
+ "id": "w07-l1",
+ "kind": "core",
+ "structure": 2,
+ "title": "Travel and the airport",
+ "level": "A2",
+ "week": 7,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can check in, go through an airport and solve a small travel problem.",
+   "es": "Puedo facturar, moverme por un aeropuerto y resolver un problema pequeño de viaje."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w07-flight",
+  "w07-boarding-pass",
+  "w07-gate",
+  "w07-luggage",
+  "w07-delay",
+  "w07-passport",
+  "w07-aisle",
+  "w07-land"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "At an airport, most questions are the same everywhere. If you know ten of them, you can fly anywhere.",
+  "es": "En un aeropuerto, casi todas las preguntas son iguales en todo el mundo. Con diez, puedes volar a cualquier parte."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "At the airport",
+   "items": [
+    "w07-flight",
+    "w07-boarding-pass",
+    "w07-gate",
+    "w07-luggage",
+    "w07-delay",
+    "w07-passport",
+    "w07-aisle",
+    "w07-land"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "The plane goes up into the sky. It…",
+     "options": [
+      "takes off",
+      "lands",
+      "delays"
+     ],
+     "answer": 0,
+     "vocab": "w07-land"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "You want to stand up often. Ask for an ___ seat.",
+     "accept": [
+      "aisle"
+     ],
+     "vocab": "w07-aisle"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "The flight leaves at 5:00, not at 3:00. There is a…",
+     "options": [
+      "delay",
+      "gate",
+      "pass"
+     ],
+     "answer": 0,
+     "vocab": "w07-delay"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "How much luggage do you have?",
+      "How many luggages do you have?",
+      "How many luggage do you have?"
+     ],
+     "answer": 0,
+     "vocab": "w07-luggage"
+    },
+    {
+     "id": "v5",
+     "type": "gap",
+     "prompt": "We're flying from ___ 14. It's on the screen.",
+     "accept": [
+      "gate"
+     ],
+     "vocab": "w07-gate"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "Too heavy!",
+   "lines": [
+    {
+     "speaker": "Agent",
+     "text": "Good morning. Where are you flying today?",
+     "es": "Buenos días. ¿Adónde vuela hoy?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Diego",
+     "text": "To London. Here's my passport.",
+     "es": "A Londres. Aquí está mi pasaporte.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Agent",
+     "text": "Thank you. Are you checking any bags?",
+     "es": "Gracias. ¿Va a facturar alguna maleta?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Diego",
+     "text": "Just this one.",
+     "es": "Solo esta.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Agent",
+     "text": "Mm. It's 26 kilos. The limit is 23, so there's an extra charge of sixty dollars.",
+     "es": "Mm. Pesa 26 kilos. El límite es 23, así que hay un cargo extra de sesenta dólares.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Diego",
+     "text": "Sixty! Can I take something out?",
+     "es": "¡Sesenta! ¿Puedo sacar algo?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Agent",
+     "text": "Of course. But please be quick. Boarding starts in forty minutes.",
+     "es": "Claro. Pero dese prisa. El embarque empieza en cuarenta minutos.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Diego",
+     "text": "OK. Then I'm going to wear two jackets and carry these books.",
+     "es": "Bien. Entonces me pongo dos chaquetas y llevo estos libros en la mano.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Agent",
+     "text": "Twenty-two point nine. Perfect! Gate 31. Have a good flight, and don't be too hot!",
+     "es": "Veintidós coma nueve. ¡Perfecto! Puerta 31. ¡Buen viaje y no pase mucho calor!",
+     "lang": "en-US"
+    }
+   ],
+   "intro": {
+    "en": "Diego is at the check-in desk. He has two problems: weight and time.",
+    "es": "Diego está en el mostrador de facturación. Tiene dos problemas: peso y tiempo."
+   },
+   "shadow": [
+    2,
+    5,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "How many kilos over the limit is the bag?",
+     "options": [
+      "Three",
+      "Twenty-three",
+      "Twenty-six"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "26 − 23 = 3.",
+      "es": "26 − 23 = 3."
+     }
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How does Diego solve the problem?",
+     "options": [
+      "He wears and carries things.",
+      "He pays the sixty dollars.",
+      "He leaves his books there."
+     ],
+     "answer": 0,
+     "quote": [
+      "OK. Then I'm going to wear two jackets and carry these books.",
+      "Twenty-two point nine. Perfect! Gate 31. Have a good flight, and don't be too hot!"
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What does \"check a bag\" mean?",
+     "options": [
+      "Give it to the airline",
+      "Look at it carefully",
+      "Buy another ticket"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "You check a big bag and carry a small one onto the plane.",
+      "es": "«Check a bag» = facturar la maleta grande; la pequeña la llevas contigo."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "Are you checking any bags?",
+     "accept": [
+      "Are you checking any bags?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Have to, don't have to, can't",
+   "explanation": {
+    "en": "Airports are full of rules. Have to = it's necessary: You have to show your passport. Don't have to = it isn't necessary, but you can: You don't have to print your ticket. Can't / mustn't = it's not allowed: You can't take water through security. With he and she: has to, doesn't have to.",
+    "es": "Los aeropuertos están llenos de reglas. Have to = es necesario: You have to show your passport. Don't have to = no es necesario, pero puedes: You don't have to print your ticket. Can't / mustn't = está prohibido: You can't take water through security. Con he y she: has to, doesn't have to."
+   },
+   "table": {
+    "head": [
+     "Necessary",
+     "Not necessary",
+     "Not allowed"
+    ],
+    "rows": [
+     [
+      "You have to be on time.",
+      "You don't have to pay now.",
+      "You can't smoke here."
+     ],
+     [
+      "She has to wait.",
+      "She doesn't have to wait.",
+      "She can't come in."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Do we have to take off our shoes?",
+     "es": "¿Tenemos que quitarnos los zapatos?"
+    },
+    {
+     "en": "He doesn't have to change planes. It's a direct flight.",
+     "es": "No tiene que hacer escala. Es un vuelo directo."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Don't have to\" is not a prohibition. \"You don't have to eat\" = eat only if you want.",
+    "es": "«Don't have to» no prohíbe. «You don't have to eat» = come solo si quieres."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "A sign says NO KNIVES.",
+     "options": [
+      "You can't bring a knife.",
+      "You don't have to bring a knife.",
+      "You have to bring a knife."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Not allowed = can't.",
+      "es": "Prohibido = can't."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "The coffee is free.",
+     "options": [
+      "You don't have to pay.",
+      "You can't pay in cash.",
+      "You have to pay first."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Not necessary = don't have to.",
+      "es": "No es necesario = don't have to."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "My sister ___ to renew her passport before June.",
+     "accept": [
+      "has"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "have"
+       ],
+       "feedback": {
+        "en": "My sister = she: has to.",
+        "es": "My sister = she: has to."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "she has to.",
+      "es": "she has to."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "___ I have to take my computer out of the bag?",
+     "accept": [
+      "Do"
+     ],
+     "explanation": {
+      "en": "Do I have to…?",
+      "es": "Do I have to…?"
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "You",
+      "have",
+      "to",
+      "arrive",
+      "two",
+      "hours",
+      "before",
+      "the",
+      "flight."
+     ],
+     "accept": [
+      "You have to arrive two hours before the flight."
+     ],
+     "explanation": {
+      "en": "have to + verb.",
+      "es": "have to + verbo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "From the door to the gate",
+   "repeat": [
+    {
+     "text": "I'd like a window seat, please.",
+     "es": "Quisiera un asiento de ventana, por favor."
+    },
+    {
+     "text": "Excuse me, where is gate 31?",
+     "es": "Disculpe, ¿dónde está la puerta 31?"
+    },
+    {
+     "text": "Is the flight on time?",
+     "es": "¿El vuelo sale a tiempo?"
+    }
+   ],
+   "challenge": {
+    "prompt": "Act out your journey through an airport: check in (one bag, seat preference), ask two questions about rules, find the gate and react to a delay of three hours.",
+    "promptEs": "Representa tu paso por un aeropuerto: factura (una maleta, asiento preferido), haz dos preguntas sobre las normas, encuentra la puerta y reacciona a un retraso de tres horas.",
+    "seconds": [
+     45,
+     80
+    ],
+    "think": "Listen to an airport in your memory. What does the voice say? \"Flight 208 to…\"",
+    "prepare": [
+     "check in",
+     "Do I have to…?",
+     "Can I take…?",
+     "Where is…?",
+     "delay"
+    ],
+    "model": "Good afternoon. I'm flying to Toronto. Here's my passport. Just one bag. I'd like an aisle seat, please, because I have long legs. Do I have to pay for this small backpack? No? Great. And can I take this cheese on the plane? It's for my aunt. OK, thank you. … Excuse me, where is gate 12? … Oh no. Three hours? Can I change to another flight? No? Well, then I'm going to call my aunt, and I'm going to eat some of her cheese.",
+    "followUps": [
+     "What do you always have in your carry-on bag?",
+     "Window or aisle? Why?",
+     "Tell me about a delay."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I asked about rules with have to and can.",
+      "es": "Pregunté por las normas con have to y can."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I solved the problem of the delay.",
+      "es": "Resolví el problema del retraso."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "\"No hace falta que imprima el boleto.\"",
+     "options": [
+      "You don't have to print the ticket.",
+      "You can't print the ticket.",
+      "You haven't to print the ticket."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Not necessary = don't have to.",
+      "es": "No es necesario = don't have to."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Hay un retraso de una hora.\" There's a one-hour ___.",
+     "accept": [
+      "delay"
+     ],
+     "vocab": "w07-delay"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Tarjeta de embarque\": boarding ___",
+     "accept": [
+      "pass"
+     ],
+     "vocab": "w07-boarding-pass"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"Aisle\" sounds like…",
+     "options": [
+      "I'll",
+      "easel",
+      "ale"
+     ],
+     "answer": 0,
+     "vocab": "w07-aisle"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "Do we have to change planes?",
+     "accept": [
+      "Do we have to change planes?"
+     ]
+    }
+   ]
+  }
+ ]
+}

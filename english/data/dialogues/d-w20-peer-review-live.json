@@ -1,0 +1,157 @@
+{
+ "id": "d-w20-peer-review-live",
+ "title": "Peer review, live",
+ "level": "B2",
+ "minutes": 4,
+ "goal": {
+  "en": "Take criticism well: clarify, concede, defend what is solid and end with a next step.",
+  "es": "Encajar bien la crítica: aclarar, conceder, defender lo sólido y cerrar con un paso siguiente."
+ },
+ "setting": {
+  "en": "You've just presented your proposal at a workshop. Dr Castellanos, who is known for difficult questions, raises her hand.",
+  "es": "Acabas de presentar tu propuesta en un taller. La Dra. Castellanos, conocida por sus preguntas difíciles, levanta la mano."
+ },
+ "roles": {
+  "bot": "Dr Castellanos"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Thank you. I enjoyed the opening. I'm afraid I got lost after your second slide, however.",
+   "es": "Gracias. Me gustó el comienzo. Pero me temo que me perdí tras la segunda diapositiva.",
+   "options": [
+    {
+     "text": "Thank you, that's useful. Was it the method that wasn't clear, or the reason for choosing it?",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "You ask where the problem is before you answer.",
+      "es": "Preguntas dónde está el problema antes de responder."
+     }
+    },
+    {
+     "text": "I'm sorry. I'll explain it again.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Kind, but you don't know yet which part.",
+      "es": "Amable, pero aún no sabes qué parte."
+     }
+    },
+    {
+     "text": "The slides are online if you need more time.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "That suggests that the problem is hers.",
+      "es": "Eso sugiere que el problema es de ella."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "The reason. You interviewed fourteen people. Why should anybody change a policy because of fourteen people?",
+   "es": "La razón. Entrevistó a catorce personas. ¿Por qué habría que cambiar una política por catorce personas?",
+   "options": [
+    {
+     "text": "Nobody should, and I'll concede that at once. The interviews don't measure how common the problem is; they show what kind of problem it is.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "You concede the limit and defend the real value.",
+      "es": "Concedes el límite y defiendes el valor real."
+     }
+    },
+    {
+     "text": "Fourteen is enough for interviews.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Possibly. Explain what it's enough for.",
+      "es": "Quizá. Explica para qué es suficiente."
+     }
+    },
+    {
+     "text": "Other studies have even fewer.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "That's beside the point.",
+      "es": "Eso no viene al caso."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Then your conclusion is too strong. You wrote \"the policy has failed\".",
+   "es": "Entonces su conclusión es demasiado fuerte. Escribió «the policy has failed».",
+   "options": [
+    {
+     "text": "You're right, that's more than the data can carry. \"Has failed these families\" would be fairer.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "An exact correction, made on the spot.",
+      "es": "Una corrección exacta, hecha en el momento."
+     }
+    },
+    {
+     "text": "I could change it.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good. To what?",
+      "es": "Bien. ¿Y cómo quedaría?"
+     }
+    },
+    {
+     "text": "Even though you don't like it, it's true.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "That's defensive, and it isn't an argument.",
+      "es": "Es defensivo y no es un argumento."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "Better. So what would convince me about everybody else?",
+   "es": "Mejor. ¿Y qué me convencería sobre el resto?",
+   "options": [
+    {
+     "text": "A survey of the whole district. What the interviews have given me is the right questions to ask in it. Would you look at a draft?",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "A next step that turns a critic into a partner.",
+      "es": "Un paso siguiente que convierte a la crítica en colaboradora."
+     }
+    },
+    {
+     "text": "I'd need more data.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "True. Say which data.",
+      "es": "Cierto. Di cuáles."
+     }
+    },
+    {
+     "text": "I don't think that you want to be convinced.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "She has just asked how!",
+      "es": "¡Acaba de preguntar cómo!"
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "I would. Send it before the fifteenth. And keep the first slide exactly as it is.",
+   "es": "Sí. Envíelo antes del quince. Y deje la primera diapositiva tal como está.",
+   "end": true
+  }
+ }
+}

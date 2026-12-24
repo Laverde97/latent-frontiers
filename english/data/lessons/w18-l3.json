@@ -1,0 +1,532 @@
+{
+ "id": "w18-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Relative clauses",
+ "level": "B2",
+ "week": 18,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can join ideas with relative clauses to give precise, well-connected descriptions.",
+   "es": "Puedo unir ideas con oraciones de relativo para describir con precisión y fluidez."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w18-keen-on",
+  "w18-stand-out",
+  "w18-resemble",
+  "w18-belong-to",
+  "w18-be-made-of",
+  "w18-stubborn",
+  "w18-down-to-earth"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Take two short sentences you've written today and join them with who, which, where or whose. Then read both versions aloud and choose.",
+  "es": "Toma dos frases cortas que hayas escrito hoy y únelas con who, which, where o whose. Léelas en voz alta y elige."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "grammar",
+   "title": "Relative clauses: necessary or extra?",
+   "explanation": {
+    "en": "A defining clause tells us which one: The woman who lives upstairs is a pilot. No commas; that is possible; the pronoun can disappear when it's the object: the book (that) I bought. A non-defining clause adds extra information: Ana, who lives upstairs, is a pilot. Commas; never that; the pronoun can't disappear. Whose shows possession: a man whose dog barks. Which can refer to a whole idea: He was late, which surprised nobody.",
+    "es": "Una relativa especificativa dice cuál: The woman who lives upstairs is a pilot. Sin comas; that es posible; el pronombre puede desaparecer si es objeto: the book (that) I bought. Una explicativa añade información: Ana, who lives upstairs, is a pilot. Con comas; nunca that; el pronombre no desaparece. Whose indica posesión: a man whose dog barks. Which puede referirse a toda una idea: He was late, which surprised nobody."
+   },
+   "table": {
+    "head": [
+     "Use",
+     "Example"
+    ],
+    "rows": [
+     [
+      "which person",
+      "the nurse who helped me"
+     ],
+     [
+      "which thing",
+      "the key that opens the gate"
+     ],
+     [
+      "object, no pronoun",
+      "the film we saw"
+     ],
+     [
+      "possession",
+      "a singer whose voice I love"
+     ],
+     [
+      "whole idea",
+      "It rained, which was perfect."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "My brother who lives in Oslo is a chef. (I've got more than one brother.)",
+     "es": "Mi hermano que vive en Oslo es chef. (Tengo más de uno.)"
+    },
+    {
+     "en": "My brother, who lives in Oslo, is a chef. (I've only got one.)",
+     "es": "Mi hermano, que vive en Oslo, es chef. (Solo tengo uno.)"
+    }
+   ],
+   "watchOut": {
+    "en": "Don't repeat the object: \"the book that I bought it\" is wrong. The relative pronoun has already done that job.",
+    "es": "No repitas el objeto: «the book that I bought it» es incorrecto. El relativo ya hace esa función."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "Choose the correct one.",
+     "options": [
+      "The man I met yesterday is her uncle.",
+      "The man I met him yesterday is her uncle.",
+      "The man which I met yesterday is her uncle."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Object relative without pronoun, and no \"him\".",
+      "es": "Relativa de objeto sin pronombre y sin «him»."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "That's the writer ___ house burned down.",
+     "accept": [
+      "whose"
+     ],
+     "explanation": {
+      "en": "Whose + noun = possession.",
+      "es": "Whose + sustantivo = posesión."
+     },
+     "nearMiss": [
+      {
+       "answers": [
+        "who's",
+        "which",
+        "that"
+       ],
+       "feedback": {
+        "en": "House belongs to the writer: whose house.",
+        "es": "La casa es del escritor: whose house."
+       }
+      }
+     ]
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "\"The students, who had revised, passed.\" How many students passed?",
+     "options": [
+      "All of them",
+      "Only those who had revised",
+      "We can't tell anything"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Commas = extra information about all of them.",
+      "es": "Comas = información extra sobre todos."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "She said yes at once, ___ surprised everybody.",
+     "accept": [
+      "which"
+     ],
+     "explanation": {
+      "en": "Which refers to the whole idea.",
+      "es": "Which se refiere a toda la idea."
+     },
+     "nearMiss": [
+      {
+       "answers": [
+        "what",
+        "that"
+       ],
+       "feedback": {
+        "en": "After a comma, for a whole idea: which.",
+        "es": "Tras coma, para toda la idea: which."
+       }
+      }
+     ]
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "Where can the pronoun disappear?",
+     "options": [
+      "The song that you wrote is lovely.",
+      "The song that made you famous is lovely.",
+      "The song, which you wrote, is lovely."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "That is the object of wrote in a defining clause.",
+      "es": "That es objeto de wrote en una especificativa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "vocab",
+   "title": "People and things worth describing",
+   "items": [
+    "w18-keen-on",
+    "w18-stand-out",
+    "w18-resemble",
+    "w18-belong-to",
+    "w18-be-made-of",
+    "w18-stubborn",
+    "w18-down-to-earth"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "gap",
+     "prompt": "He looks just like his grandfather. He ___ him. (one verb, no preposition)",
+     "accept": [
+      "resembles"
+     ],
+     "explanation": {
+      "en": "No \"to\" after resemble.",
+      "es": "Sin «to» tras resemble."
+     },
+     "vocab": "w18-resemble"
+    },
+    {
+     "id": "v2",
+     "type": "mcq",
+     "prompt": "She won a Nobel Prize, and she still takes the bus and talks to everyone. She's…",
+     "options": [
+      "down-to-earth.",
+      "stubborn.",
+      "outspoken."
+     ],
+     "answer": 0,
+     "vocab": "w18-down-to-earth"
+    },
+    {
+     "id": "v3",
+     "type": "gap",
+     "prompt": "This watch belonged ___ my father.",
+     "accept": [
+      "to"
+     ],
+     "vocab": "w18-belong-to"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "\"Among two hundred portraits, one ___.\"",
+     "options": [
+      "stands out",
+      "is made of",
+      "belongs to"
+     ],
+     "answer": 0,
+     "vocab": "w18-stand-out"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "listening",
+   "title": "Lost property, one word at a time",
+   "lines": [
+    {
+     "speaker": "Clerk",
+     "text": "Lost property, good morning. What have you lost?",
+     "es": "Objetos perdidos, buenos días. ¿Qué ha perdido?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Woman",
+     "text": "A bag. It's a sort of… bag.",
+     "es": "Un bolso. Es una especie de… bolso.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Clerk",
+     "text": "We've got two hundred and eleven bags, madam. Is there anything that makes it stand out?",
+     "es": "Tenemos doscientos once bolsos, señora. ¿Algo que lo haga destacar?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Woman",
+     "text": "Well, it's got a handle that's been mended with blue string.",
+     "es": "Bueno, tiene un asa que arreglaron con cuerda azul.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Clerk",
+     "text": "That's better. What was in it?",
+     "es": "Eso está mejor. ¿Qué había dentro?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Woman",
+     "text": "A pair of shoes which don't match, a photo of a man whose name I can't remember and a sandwich.",
+     "es": "Un par de zapatos que no hacen juego, una foto de un hombre cuyo nombre no recuerdo y un sándwich.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Clerk",
+     "text": "Shoes that don't match?",
+     "es": "¿Zapatos que no hacen juego?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Woman",
+     "text": "I'm an actress. The woman I'm playing is somebody who gets dressed in the dark.",
+     "es": "Soy actriz. La mujer que interpreto es alguien que se viste a oscuras.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Clerk",
+     "text": "And the sandwich? What kind?",
+     "es": "¿Y el sándwich? ¿De qué?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Woman",
+     "text": "Cheese. Why?",
+     "es": "De queso. ¿Por qué?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Clerk",
+     "text": "Because the bag I'm looking at has got blue string, two shoes, a photograph… and a colleague of mine who isn't hungry any more.",
+     "es": "Porque el bolso que estoy mirando tiene cuerda azul, dos zapatos, una foto… y un compañero mío que ya no tiene hambre.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "A woman describes a lost object by phone. She starts badly. Notice how the clerk's questions push her towards precise descriptions.",
+    "es": "Una mujer describe por teléfono un objeto perdido. Empieza mal. Fíjate en cómo las preguntas del empleado la llevan a ser precisa."
+   },
+   "shadow": [
+    3,
+    5,
+    10
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What detail identifies the bag?",
+     "options": [
+      "The blue string on the handle",
+      "The name of the man in the photo",
+      "The colour of the shoes"
+     ],
+     "answer": 0,
+     "quote": [
+      "Well, it's got a handle that's been mended with blue string."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Why doesn't the pair of shoes match?",
+     "options": [
+      "They are for a character in a play.",
+      "She left the house in the dark.",
+      "Somebody has stolen the other ones."
+     ],
+     "answer": 0,
+     "quote": [
+      "I'm an actress. The woman I'm playing is somebody who gets dressed in the dark."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What probably happened to the sandwich?",
+     "options": [
+      "Another employee ate it.",
+      "It was thrown away.",
+      "It fell out of the bag."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"A colleague of mine who isn't hungry any more.\"",
+      "es": "«A colleague of mine who isn't hungry any more»."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "The woman I'm playing is somebody who gets dressed in the dark.",
+     "accept": [
+      "The woman I'm playing is somebody who gets dressed in the dark."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "One person, five clauses",
+   "repeat": [
+    {
+     "text": "She's somebody who never gives up.",
+     "es": "Es alguien que nunca se rinde."
+    },
+    {
+     "text": "He's got a laugh that you can hear from the street.",
+     "es": "Tiene una risa que se oye desde la calle."
+    },
+    {
+     "text": "She forgot my birthday, which wasn't like her.",
+     "es": "Olvidó mi cumpleaños, lo cual no era propio de ella."
+    }
+   ],
+   "challenge": {
+    "prompt": "Describe a person who matters to you to somebody who will meet them tomorrow at a station. Say who they are, what makes them stand out, something that belongs to them, one habit you love or hate and one story. Join your ideas with at least five relative clauses.",
+    "promptEs": "Describe a una persona importante para ti a alguien que la recogerá mañana en una estación. Di quién es, qué la hace destacar, algo que le pertenece, un hábito que amas u odias y una anécdota. Une las ideas con al menos cinco relativas.",
+    "seconds": [
+     75,
+     110
+    ],
+    "think": "See the person walking towards you. What do you notice first?",
+    "prepare": [
+     "who",
+     "that makes her stand out",
+     "whose…",
+     "which…",
+     "a story"
+    ],
+    "model": "You're looking for my aunt Pilar, who's seventy-three and will be the only person on the platform telling the guard how to do his job. She's a small woman whose coat is always too big, because it belonged to her husband, and she refuses to have it shortened. She'll have a suitcase that's tied with a belt. Don't offer to carry it, or rather, offer twice. She's somebody who says no the first time, which is a test. The thing that I love most about her is the way she remembers people. There's a baker in Cork she met once, in 1988, who still gets a card from her every Christmas. The thing I like less is that she corrects my driving from the back seat. If you can't find her, go to the café where they sell the worst coffee. She'll be there, explaining why.",
+    "followUps": [
+     "What would this person say about you?",
+     "Which of the five clauses could you leave out?",
+     "Describe an object of theirs in one sentence."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used at least five relative clauses.",
+      "es": "Usé al menos cinco relativas."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I didn't repeat the object (no \"that I bought it\").",
+      "es": "No repetí el objeto (nada de «that I bought it»)."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "A woman ___ son is in my class rang this morning.",
+     "accept": [
+      "whose"
+     ],
+     "explanation": {
+      "en": "Whose + noun = possession.",
+      "es": "Whose + sustantivo = posesión."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "Which one needs commas?",
+     "options": [
+      "My mother who is ninety still swims.",
+      "The key that opens this door is lost.",
+      "People who smoke cough more."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "You only have one mother: extra information.",
+      "es": "Solo tienes una madre: información extra."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "He never says thank you, ___ annoys me.",
+     "accept": [
+      "which"
+     ],
+     "explanation": {
+      "en": "Which refers to the whole idea.",
+      "es": "Which se refiere a toda la idea."
+     }
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"She resembles her aunt\" means that she…",
+     "options": [
+      "looks like her.",
+      "belongs to her.",
+      "remembers her."
+     ],
+     "answer": 0,
+     "vocab": "w18-resemble"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "The",
+      "film",
+      "we",
+      "saw",
+      "last",
+      "night",
+      "was",
+      "terrible."
+     ],
+     "accept": [
+      "The film we saw last night was terrible."
+     ]
+    }
+   ]
+  }
+ ]
+}

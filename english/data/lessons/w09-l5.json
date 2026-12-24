@@ -1,0 +1,644 @@
+{
+ "id": "w09-l5",
+ "kind": "core",
+ "structure": 2,
+ "title": "Asking for clarification",
+ "level": "B1",
+ "week": 9,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can say that I didn't understand and get exactly the help I need.",
+   "es": "Puedo decir que no entendí y conseguir justo la ayuda que necesito."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w09-catch",
+  "w09-go-over",
+  "w09-in-other-words",
+  "w09-make-sense",
+  "w09-mix-up",
+  "w09-spell-out",
+  "w09-straightforward"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Don't say only \"What?\" or \"Repeat, please\". Say which part you missed: \"Sorry, the last number?\"",
+  "es": "No digas solo «What?» o «Repeat, please». Di qué parte se te escapó: «Sorry, the last number?»."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Repairing a conversation",
+   "items": [
+    "w09-catch",
+    "w09-go-over",
+    "w09-in-other-words",
+    "w09-make-sense",
+    "w09-mix-up",
+    "w09-spell-out",
+    "w09-straightforward"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "It's a noisy station and you missed the platform number.",
+     "options": [
+      "Sorry, I didn't catch the platform.",
+      "What do you say about the platform?",
+      "You must speak more clearly, please."
+     ],
+     "answer": 0,
+     "vocab": "w09-catch"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "\"We'll be closed from the 24th to the 2nd.\" — \"So, in other ___, nine days?\"",
+     "accept": [
+      "words"
+     ],
+     "vocab": "w09-in-other-words"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "Which is correct?",
+     "options": [
+      "It doesn't make sense.",
+      "It hasn't got sense.",
+      "It doesn't do sense."
+     ],
+     "answer": 0,
+     "vocab": "w09-make-sense"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "I always mix ___ those two brothers. They look the same!",
+     "accept": [
+      "up"
+     ],
+     "vocab": "w09-mix-up"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"Don't worry, the instructions are ___: three steps and that's all.\"",
+     "options": [
+      "straightforward",
+      "awkward",
+      "complicated"
+     ],
+     "answer": 0,
+     "vocab": "w09-straightforward"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "listening",
+   "title": "A call about a parcel",
+   "lines": [
+    {
+     "speaker": "Agent",
+     "text": "Your parcel's at our depot in Sidcup. You can pick it up from eight till quarter to six.",
+     "es": "Su paquete está en nuestro almacén de Sidcup. Puede recogerlo de ocho a seis menos cuarto.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Leo",
+     "text": "Sorry, I didn't catch the name of the place. Could you spell it for me?",
+     "es": "Perdone, no he captado el nombre del sitio. ¿Me lo deletrea?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Agent",
+     "text": "Of course. S-I-D-C-U-P.",
+     "es": "Claro. S-I-D-C-U-P.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Leo",
+     "text": "Got it. And you said you close at a quarter past six?",
+     "es": "Entendido. ¿Y dijo que cierran a las seis y cuarto?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Agent",
+     "text": "Quarter to. Five forty-five.",
+     "es": "Menos cuarto. A las cinco cuarenta y cinco.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Leo",
+     "text": "Ah, five forty-five. So, in other words, I need to be there before a quarter to six.",
+     "es": "Ah, cinco cuarenta y cinco. O sea, tengo que estar allí antes de las seis menos cuarto.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Agent",
+     "text": "That's right. And bring some ID with you, a passport or a driving licence.",
+     "es": "Eso es. Y traiga un documento, pasaporte o permiso de conducir.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Leo",
+     "text": "What do you mean by \"ID\"? Is a bank card OK?",
+     "es": "¿A qué se refiere con «ID»? ¿Sirve una tarjeta bancaria?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Agent",
+     "text": "I'm afraid not. It has to have your photo on it.",
+     "es": "Me temo que no. Tiene que llevar su foto.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "The line is bad. Listen to how Leo checks each piece of information.",
+    "es": "La línea es mala. Escucha cómo Leo comprueba cada dato."
+   },
+   "shadow": [
+    1,
+    5,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What did Leo mix up?",
+     "options": [
+      "The closing time",
+      "The name of the depot",
+      "The day"
+     ],
+     "answer": 0,
+     "quote": [
+      "Got it. And you said you close at a quarter past six?",
+      "Quarter to. Five forty-five."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does Leo need to bring?",
+     "options": [
+      "A document with his photo",
+      "A bank card",
+      "The number of the parcel"
+     ],
+     "answer": 0,
+     "quote": [
+      "That's right. And bring some ID with you, a passport or a driving licence.",
+      "I'm afraid not. It has to have your photo on it."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Which technique does Leo use with \"So, in other words…\"?",
+     "options": [
+      "He checks the meaning.",
+      "He asks for a spelling.",
+      "He changes the subject."
+     ],
+     "answer": 0,
+     "quote": [
+      "Ah, five forty-five. So, in other words, I need to be there before a quarter to six."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "You can pick it up from eight till quarter to six.",
+     "accept": [
+      "You can pick it up from eight till quarter to six.",
+      "You can pick it up from 8 till quarter to 6",
+      "You can pick it up from eight till a quarter to six"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "Indirect questions",
+   "explanation": {
+    "en": "\"Where is the office?\" is direct. To sound polite, start with Could you tell me…? or Do you know…? After that, use normal sentence order, with no do, does or did: Could you tell me where the office is? Do you know what time it starts? For yes/no questions, add if: Do you know if they're open?",
+    "es": "«Where is the office?» es directa. Para sonar amable, empieza con Could you tell me…? o Do you know…? Después usa el orden normal de la frase, sin do, does ni did: Could you tell me where the office is? Do you know what time it starts? Si la pregunta es de sí o no, añade if: Do you know if they're open?"
+   },
+   "table": {
+    "head": [
+     "Direct",
+     "Polite and indirect"
+    ],
+    "rows": [
+     [
+      "Where is it?",
+      "Could you tell me where it is?"
+     ],
+     [
+      "What does this mean?",
+      "Could you tell me what this means?"
+     ],
+     [
+      "Did she call?",
+      "Do you know if she called?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Do you know how long the course lasts?",
+     "es": "¿Sabe cuánto dura el curso?"
+    },
+    {
+     "en": "Sorry, could you explain what \"overdue\" means?",
+     "es": "Perdone, ¿podría explicar qué significa «overdue»?"
+    }
+   ],
+   "watchOut": {
+    "en": "Not \"Can you tell me where is the station?\" but \"where the station is\". The verb goes to the end.",
+    "es": "No «Can you tell me where is the station?», sino «where the station is». El verbo va al final."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Could",
+      "you",
+      "tell",
+      "me",
+      "where",
+      "the",
+      "toilets",
+      "are?"
+     ],
+     "accept": [
+      "Could you tell me where the toilets are?"
+     ],
+     "explanation": {
+      "en": "Normal order after where: the toilets are.",
+      "es": "Orden normal después de where: the toilets are."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "Choose the correct question.",
+     "options": [
+      "Do you know what time the bank closes?",
+      "Do you know what time does the bank close?",
+      "Do you know what time closes the bank?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "No does inside the indirect question, so the -s returns: closes.",
+      "es": "Sin does dentro de la pregunta indirecta, vuelve la -s: closes."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "Do you know ___ there's a pharmacy near here?",
+     "accept": [
+      "if",
+      "whether"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "that"
+       ],
+       "feedback": {
+        "en": "A yes/no question takes if or whether.",
+        "es": "Una pregunta de sí o no lleva if o whether."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "If / whether for yes/no questions.",
+      "es": "If / whether para preguntas de sí o no."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "Could you tell me what this word ___? (mean)",
+     "accept": [
+      "means"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "mean",
+        "does mean"
+       ],
+       "feedback": {
+        "en": "This word = it: means.",
+        "es": "This word = it: means."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Normal sentence: this word means.",
+      "es": "Frase normal: this word means."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"How much did it cost?\" → \"Do you remember ___?\"",
+     "options": [
+      "how much it cost",
+      "how much did it cost",
+      "how much it costed"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "No did, and cost is the same in the past.",
+      "es": "Sin did; cost no cambia en pasado."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "Sorry, one question",
+   "prompt": "You received this email from a landlord: \"The flat is available from the 1st. Rent is 780 pcm excl. bills. Viewings Sat am. Bring refs.\" Reply in 50–80 words. Say you are interested, ask politely about two things you don't understand, and check the day and time.",
+   "promptEs": "Recibes este correo de un casero: «The flat is available from the 1st. Rent is 780 pcm excl. bills. Viewings Sat am. Bring refs.» Responde en 50–80 palabras. Di que te interesa, pregunta con educación por dos cosas que no entiendes y comprueba el día y la hora.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 50,
+     "label": {
+      "en": "At least 50 words",
+      "es": "Al menos 50 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 95,
+     "label": {
+      "en": "No more than 95 words",
+      "es": "No más de 95 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "(could you|would you|do you know|i was wondering)"
+     ],
+     "label": {
+      "en": "Uses a polite question",
+      "es": "Usa una pregunta amable"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "(mean|explain|clear|sure)"
+     ],
+     "label": {
+      "en": "Asks for clarification",
+      "es": "Pide una aclaración"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(saturday|sat)\\b"
+     ],
+     "label": {
+      "en": "Checks the day",
+      "es": "Comprueba el día"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "excludes",
+     "patterns": [
+      "(tell me|know|explain)\\s+(what|where|how much|how|when)\\s+(is|are|does|do|did)\\b"
+     ],
+     "label": {
+      "en": "Normal word order in indirect questions",
+      "es": "Orden normal en las preguntas indirectas"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "The landlord can answer each question in one line.",
+      "es": "El casero puede responder a cada pregunta en una línea."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The tone is friendly and polite.",
+      "es": "El tono es amable y educado."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Dear Mr Hale,\n\nThank you for your message. I'm very interested in the flat. Could you tell me what \"pcm\" means, and which bills I would need to pay separately? I'm also not sure what \"refs\" are. Do you mean a letter from my last landlord?\n\nI'd love to come on Saturday morning. Would half past ten be convenient, or do you prefer a different time?\n\nKind regards,\n\nElena Duarte"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "The bad line",
+   "repeat": [
+    {
+     "text": "Sorry, I didn't catch the last part.",
+     "es": "Perdona, no he captado la última parte."
+    },
+    {
+     "text": "Do you mean this Friday or next Friday?",
+     "es": "¿Te refieres a este viernes o al siguiente?"
+    },
+    {
+     "text": "So, in other words, I pay when I arrive.",
+     "es": "O sea, que pago al llegar."
+    }
+   ],
+   "challenge": {
+    "prompt": "You are on the phone with a hotel. You didn't hear the price, you don't understand \"full board\", and you are not sure about the check-in time. Clear up the three problems with three different techniques, then summarise everything.",
+    "promptEs": "Hablas por teléfono con un hotel. No oíste el precio, no entiendes «full board» y no tienes clara la hora de entrada. Resuelve los tres problemas con tres técnicas distintas y luego resume todo.",
+    "seconds": [
+     60,
+     95
+    ],
+    "think": "Which part of a phone call is hardest for you: numbers, names or speed? Say the phrase you need for it.",
+    "prepare": [
+     "didn't catch…",
+     "what do you mean by…",
+     "could you tell me if…",
+     "so, in other words…"
+    ],
+    "model": "Sorry, the line isn't very good. I didn't catch the price. Was that sixty or sixteen? Sixty, thank you. And what do you mean by \"full board\"? Ah, breakfast, lunch and dinner are included. That's great. Could you tell me what time I can check in? From two o'clock, OK. So, just to check: it's sixty pounds a night with all meals, and my room is ready from two. Is that right? Perfect, that makes sense now.",
+    "followUps": [
+     "Someone gives you directions very fast. What do you say?",
+     "Explain the word \"deadline\" to a friend in other words.",
+     "You mixed up two people's names. Apologise."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I said exactly what I didn't understand.",
+      "es": "Dije exactamente qué no entendí."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I repeated the information in my own words.",
+      "es": "Repetí la información con mis palabras."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"No tiene sentido.\" It doesn't ___ sense.",
+     "accept": [
+      "make"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "have"
+       ],
+       "feedback": {
+        "en": "Make sense.",
+        "es": "Make sense."
+       }
+      }
+     ],
+     "vocab": "w09-make-sense"
+    },
+    {
+     "id": "q2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Do",
+      "you",
+      "know",
+      "if",
+      "they",
+      "are",
+      "open",
+      "today?"
+     ],
+     "accept": [
+      "Do you know if they are open today?"
+     ]
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Perdone, no oí su nombre.\" Sorry, I didn't ___ your name.",
+     "accept": [
+      "catch",
+      "get",
+      "hear"
+     ],
+     "vocab": "w09-catch"
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "prompt": "\"¿Podemos repasar el plan?\" Can we go ___ the plan?",
+     "accept": [
+      "over",
+      "through"
+     ],
+     "vocab": "w09-go-over"
+    },
+    {
+     "id": "q5",
+     "type": "mcq",
+     "prompt": "\"Could you tell me ___?\"",
+     "options": [
+      "how old it is",
+      "how old is it",
+      "how is it old"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "After \"Could you tell me\", use normal sentence order.",
+      "es": "Después de «Could you tell me», orden normal de la frase."
+     }
+    }
+   ]
+  }
+ ]
+}

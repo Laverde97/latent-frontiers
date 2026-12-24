@@ -1,0 +1,157 @@
+{
+ "id": "d-w09-the-office-move",
+ "title": "The office move",
+ "level": "B1",
+ "minutes": 4,
+ "goal": {
+  "en": "Disagree politely and reach a compromise.",
+  "es": "Mostrar desacuerdo con educación y llegar a un acuerdo intermedio."
+ },
+ "setting": {
+  "en": "Your company may close the office on Fridays. Priya, your team leader, loves the idea. You don't.",
+  "es": "Tu empresa quizá cierre la oficina los viernes. A Priya, tu jefa de equipo, le encanta la idea. A ti no."
+ },
+ "roles": {
+  "bot": "Priya"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "So, everybody works from home on Fridays. Brilliant, isn't it?",
+   "es": "Entonces, todos trabajamos desde casa los viernes. Genial, ¿no?",
+   "options": [
+    {
+     "text": "I can see why people like it, but I'm not so sure it works for me.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "Partial agreement first, then your doubt.",
+      "es": "Primero acuerdo parcial, luego tu duda."
+     }
+    },
+    {
+     "text": "I'm not sure.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Polite. She will want to know why.",
+      "es": "Educado. Querrá saber por qué."
+     }
+    },
+    {
+     "text": "No, I'm not agree.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "Say \"I don't agree\", and soften it: \"I'm afraid I don't agree.\"",
+      "es": "Di «I don't agree» y suavízalo: «I'm afraid I don't agree»."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Oh? How come?",
+   "es": "¿Ah, sí? ¿Y eso?",
+   "options": [
+    {
+     "text": "I live with three flatmates, so it's hard to concentrate at home.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "A concrete reason she can understand.",
+      "es": "Una razón concreta que ella puede entender."
+     }
+    },
+    {
+     "text": "It's noisy.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Clear. A little more context makes it stronger.",
+      "es": "Claro. Un poco más de contexto le da fuerza."
+     }
+    },
+    {
+     "text": "Because yes.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "\"Because yes\" doesn't exist. Give a reason: \"Because my flat is noisy.\"",
+      "es": "«Because yes» no existe. Da una razón: «Because my flat is noisy»."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "You've got a point. But keeping the whole building open for two people is expensive.",
+   "es": "Tienes algo de razón. Pero mantener abierto todo el edificio para dos personas es caro.",
+   "options": [
+    {
+     "text": "That's fair. How about opening just one floor on Fridays?",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "You accept her problem and offer a compromise.",
+      "es": "Aceptas su problema y ofreces un punto medio."
+     }
+    },
+    {
+     "text": "That's true.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good listening. Now offer something.",
+      "es": "Buena escucha. Ahora ofrece algo."
+     }
+    },
+    {
+     "text": "That's not my problem.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "Direct and rather aggressive. Try \"That's fair, but…\"",
+      "es": "Directo y bastante agresivo. Prueba «That's fair, but…»."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "One floor… I like that. Could you write me a couple of lines about it?",
+   "es": "Una planta… Me gusta. ¿Me escribes un par de líneas?",
+   "options": [
+    {
+     "text": "Of course. I'll send it to you this afternoon.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "A promise with a time closes the talk well.",
+      "es": "Una promesa con hora cierra bien la conversación."
+     }
+    },
+    {
+     "text": "OK.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Fine. \"Of course\" sounds warmer.",
+      "es": "Bien. «Of course» suena más cálido."
+     }
+    },
+    {
+     "text": "I send you.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "For a promise, use will: \"I'll send it to you.\"",
+      "es": "Para prometer, usa will: «I'll send it to you»."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Perfect. Thanks for being honest about it.",
+   "es": "Perfecto. Gracias por ser sincero.",
+   "end": true
+  }
+ }
+}

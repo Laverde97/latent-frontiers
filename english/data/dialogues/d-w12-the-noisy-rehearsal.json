@@ -1,0 +1,157 @@
+{
+ "id": "d-w12-the-noisy-rehearsal",
+ "title": "The noisy rehearsal",
+ "level": "B1",
+ "minutes": 4,
+ "goal": {
+  "en": "Find the real problem, offer options and agree on a plan.",
+  "es": "Encontrar el problema real, ofrecer opciones y acordar un plan."
+ },
+ "setting": {
+  "en": "Your band rehearses in your garage. Your neighbour rings the bell. You want to keep playing and to stay on good terms.",
+  "es": "Tu grupo ensaya en tu garaje. Llama tu vecina. Quieres seguir tocando y llevarte bien con ella."
+ },
+ "roles": {
+  "bot": "Mrs Whitlock"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "I'm sorry, but I can't put up with this any more.",
+   "es": "Lo siento, pero ya no aguanto más.",
+   "options": [
+    {
+     "text": "I'm really sorry. What exactly is the problem: the volume or the time?",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "An apology and a question that defines the problem.",
+      "es": "Una disculpa y una pregunta que define el problema."
+     }
+    },
+    {
+     "text": "Sorry. We'll play more quietly.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Kind, but are you sure that the volume is the problem?",
+      "es": "Amable, pero ¿seguro que el problema es el volumen?"
+     }
+    },
+    {
+     "text": "It's my garage.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "True, but it closes the conversation. Ask first.",
+      "es": "Cierto, pero cierra la conversación. Pregunta antes."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "It's the time. My granddaughter sleeps here on Thursdays, and she wakes up every time you hit a drum.",
+   "es": "Es la hora. Mi nieta duerme aquí los jueves y se despierta con cada tambor.",
+   "options": [
+    {
+     "text": "I didn't know that. What if we moved to Wednesdays?",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "A soft, open idea that goes to the cause.",
+      "es": "Una idea suave y abierta que va a la causa."
+     }
+    },
+    {
+     "text": "Then we'll stop at nine.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Reasonable. Would nine be early enough for a child?",
+      "es": "Razonable. ¿Las nueve es bastante pronto para una niña?"
+     }
+    },
+    {
+     "text": "If you will close the window, you won't hear us.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "No will after if, and it makes it her problem.",
+      "es": "Sin will tras if, y le pasas el problema a ella."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Wednesdays would be better. But what about the summer, when my windows are open?",
+   "es": "Los miércoles sería mejor. Pero ¿y en verano, con las ventanas abiertas?",
+   "options": [
+    {
+     "text": "If it's still too loud then, we'll look for another place. Could you ring me rather than wait?",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "A real condition, a promise and a request.",
+      "es": "Condición real, promesa y petición."
+     }
+    },
+    {
+     "text": "We'll be careful.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Polite, but vague. What will you do exactly?",
+      "es": "Amable pero vago. ¿Qué van a hacer exactamente?"
+     }
+    },
+    {
+     "text": "You'd better buy earplugs.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "\"You'd better\" sounds like a threat here.",
+      "es": "Aquí «You'd better» suena a amenaza."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "That seems fair. You know, you're not bad. Except for the singer.",
+   "es": "Me parece justo. ¿Sabe? No lo hacen mal. Salvo quien canta.",
+   "options": [
+    {
+     "text": "To be honest, I'm the singer!",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "Humour is an excellent way to close.",
+      "es": "El humor es una forma excelente de cerrar."
+     }
+    },
+    {
+     "text": "Thank you.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Polite. You could laugh at yourself a little.",
+      "es": "Educado. Podrías reírte un poco de ti."
+     }
+    },
+    {
+     "text": "That's not fair!",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "She's joking. Smile.",
+      "es": "Está bromeando. Sonríe."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Oh dear. Well, on second thoughts, perhaps it was the microphone.",
+   "es": "Ay, Dios. Bueno, pensándolo bien, quizá era el micrófono.",
+   "end": true
+  }
+ }
+}

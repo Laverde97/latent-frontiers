@@ -1,0 +1,578 @@
+{
+ "id": "w05-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Regular verbs in the past",
+ "level": "A2",
+ "week": 5,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can say what I did, using regular verbs.",
+   "es": "Puedo decir qué hice con verbos regulares."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w05-arrive",
+  "w05-stay",
+  "w05-visit",
+  "w05-travel",
+  "w05-wait-for",
+  "w05-decide",
+  "w05-enjoy",
+  "w05-miss"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Listen to the end of the verb. If you hear /ɪd/ after t or d, you hear a new syllable: want-ed, need-ed.",
+  "es": "Escucha el final del verbo. Si oyes /ɪd/ después de t o d, oyes una sílaba nueva: want-ed, need-ed."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "A day in the past",
+   "items": [
+    "w05-arrive",
+    "w05-stay",
+    "w05-visit",
+    "w05-travel",
+    "w05-wait-for",
+    "w05-decide",
+    "w05-enjoy",
+    "w05-miss"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"The train left at 8:00. I arrived at 8:05.\" I ___ the train.",
+     "options": [
+      "missed",
+      "lost",
+      "waited"
+     ],
+     "answer": 0,
+     "vocab": "w05-miss"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "We waited ___ Ana in front of the theater.",
+     "accept": [
+      "for"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "to",
+        "a"
+       ],
+       "feedback": {
+        "en": "Wait takes for.",
+        "es": "Wait lleva for."
+       }
+      }
+     ],
+     "vocab": "w05-wait-for"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "They arrived in Mexico City at night.",
+      "They arrived to Mexico City at night.",
+      "They arrived Mexico City at night."
+     ],
+     "answer": 0,
+     "vocab": "w05-arrive"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "We ___ at a small hotel for three nights. (stay)",
+     "accept": [
+      "stayed"
+     ],
+     "vocab": "w05-stay"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"The food was good, the music was good… I really ___ it!\"",
+     "options": [
+      "enjoyed",
+      "decided",
+      "visited"
+     ],
+     "answer": 0,
+     "vocab": "w05-enjoy"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "Regular past: -ed",
+   "explanation": {
+    "en": "For most verbs, add -ed: worked, stayed. If the verb ends in e, add only d: arrived, decided. Consonant + y becomes -ied: study, studied. Short verbs with one vowel + one consonant double the last letter: stop, stopped. The form is the same for every person: I worked, she worked, they worked.",
+    "es": "En la mayoría de los verbos, añade -ed: worked, stayed. Si termina en e, añade solo d: arrived, decided. Consonante + y cambia a -ied: study, studied. Los verbos cortos con una vocal y una consonante doblan la última letra: stop, stopped. La forma es igual para todas las personas: I worked, she worked, they worked."
+   },
+   "table": {
+    "head": [
+     "Verb",
+     "Past",
+     "Rule"
+    ],
+    "rows": [
+     [
+      "visit",
+      "visited",
+      "+ ed"
+     ],
+     [
+      "arrive",
+      "arrived",
+      "+ d"
+     ],
+     [
+      "study",
+      "studied",
+      "y → ied"
+     ],
+     [
+      "stop",
+      "stopped",
+      "double letter"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "We walked for two hours and then stopped for lunch.",
+     "es": "Caminamos dos horas y luego paramos a comer."
+    },
+    {
+     "en": "She decided to study medicine.",
+     "es": "Ella decidió estudiar medicina."
+    }
+   ],
+   "watchOut": {
+    "en": "There is no -s in the past: he worked, she worked. \"He workeds\" does not exist.",
+    "es": "En pasado no hay -s: he worked, she worked. «He workeds» no existe."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "Last year, I ___ (study) French for six months.",
+     "accept": [
+      "studied"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "studyed",
+        "study"
+       ],
+       "feedback": {
+        "en": "Consonant + y becomes -ied: studied.",
+        "es": "Consonante + y pasa a -ied: studied."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "study → studied.",
+      "es": "study → studied."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "The bus ___ (stop) in front of the school.",
+     "accept": [
+      "stopped"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "stoped"
+       ],
+       "feedback": {
+        "en": "Double the p: stopped.",
+        "es": "Se dobla la p: stopped."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "One vowel + one consonant: stop → stopped.",
+      "es": "Una vocal + una consonante: stop → stopped."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "She ___ (arrive) late and missed the start.",
+     "accept": [
+      "arrived"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "arriveed",
+        "arrive"
+       ],
+       "feedback": {
+        "en": "Add only -d: arrived.",
+        "es": "Añade solo -d: arrived."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Verbs in -e take only -d.",
+      "es": "Los verbos en -e llevan solo -d."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "My brother played chess last night.",
+      "My brother plays chess last night.",
+      "My brother playeds chess last night."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Last night needs the past, and the past has no -s.",
+      "es": "Last night pide pasado, y el pasado no lleva -s."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "We",
+      "waited",
+      "for",
+      "the",
+      "bus",
+      "for",
+      "an",
+      "hour."
+     ],
+     "accept": [
+      "We waited for the bus for an hour.",
+      "We waited for an hour for the bus."
+     ],
+     "explanation": {
+      "en": "Wait for + the bus; for + an hour. Two different \"for\".",
+      "es": "Wait for + the bus; for + an hour. Son dos «for» distintos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "pronunciation",
+   "title": "One ending, three sounds",
+   "focus": "/t/ walked · /d/ stayed · /ɪd/ wanted",
+   "tip": {
+    "en": "Say the extra syllable only after t and d: want-ed, decid-ed. Walked is one syllable: \"walkt\". Do not say \"walk-ed\".",
+    "es": "Di la sílaba extra solo después de t y d: want-ed, decid-ed. Walked es una sola sílaba: «walkt». No digas «walk-ed»."
+   },
+   "repeat": [
+    {
+     "text": "I walked to the park.",
+     "es": "Caminé hasta el parque.",
+     "ipa": "/wɔːkt/"
+    },
+    {
+     "text": "We stayed at home.",
+     "es": "Nos quedamos en casa.",
+     "ipa": "/steɪd/"
+    },
+    {
+     "text": "They decided to wait.",
+     "es": "Decidieron esperar.",
+     "ipa": "/dɪˈsaɪdɪd/"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "p1",
+     "type": "mcq",
+     "prompt": "In which verb do you say an extra syllable?",
+     "options": [
+      "visited",
+      "missed",
+      "enjoyed"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Visit ends in t, so -ed is a new syllable: vis-it-ed.",
+      "es": "Visit termina en t, así que -ed es una sílaba nueva: vis-it-ed."
+     }
+    },
+    {
+     "id": "p2",
+     "type": "mcq",
+     "prompt": "Which pair has the same final sound?",
+     "options": [
+      "stopped, missed",
+      "stopped, stayed",
+      "wanted, walked"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "After p and s, -ed sounds /t/.",
+      "es": "Después de p y s, -ed suena /t/."
+     }
+    },
+    {
+     "id": "p3",
+     "type": "minimalPair",
+     "pair": [
+      "walk",
+      "walked"
+     ],
+     "say": "walked"
+    },
+    {
+     "id": "p4",
+     "type": "minimalPair",
+     "pair": [
+      "stay",
+      "stayed"
+     ],
+     "say": "stayed"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "reading",
+   "title": "A postcard from the train",
+   "text": "Dear Tom,\n\nI'm writing this on the train to Edinburgh. What a day! I arrived at King's Cross station at nine, very early, and I waited on Platform 4 with my coffee. At half past nine, the train on Platform 4 was ready to leave, so I jumped on. I was very happy until a man asked me: \"Are you going to Leeds too?\"\n\nI looked at my ticket, and then at him, and we both laughed. I stayed on that train for two hours. In Leeds, a very kind woman at the station changed my ticket for free, and I travelled north on a small local train. It was slow, but I enjoyed the views.\n\nI arrived in Edinburgh six hours late. The hotel was closed, so I went to my cousin's flat, and she cooked dinner for me at midnight. I miss you. Come with me next time and read the signs!\n\nLove, Priya",
+   "glossary": {
+    "platform": "andén",
+    "ticket": "boleto",
+    "laugh": "reír",
+    "flat": "apartamento (inglés británico)",
+    "miss": "extrañar (a una persona)"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What was Priya's mistake?",
+     "options": [
+      "She was on the wrong train.",
+      "She arrived late at the station.",
+      "She lost her ticket."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She was early, but the train on her platform went to Leeds.",
+      "es": "Llegó temprano, pero el tren de su andén iba a Leeds."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "How did the woman in Leeds help?",
+     "options": [
+      "She changed Priya's ticket for free.",
+      "She called the hotel in Edinburgh.",
+      "She drove Priya to Edinburgh."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Changed my ticket for free.\"",
+      "es": "«Changed my ticket for free»."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "Where did Priya have dinner?",
+     "options": [
+      "At her cousin's flat",
+      "At the hotel",
+      "On the train"
+     ],
+     "answer": 0,
+     "quote": [
+      "I arrived in Edinburgh six hours late. The hotel was closed, so I went to my cousin's flat, and she cooked dinner for me at midnight. I miss you. Come with me next time and read the signs!"
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "\"I miss you\" at the end means…",
+     "options": [
+      "she wants to be with Tom.",
+      "she arrived late for Tom.",
+      "she can't find Tom."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Miss has two meanings: miss a train and miss a person.",
+      "es": "Miss tiene dos significados: perder un tren y extrañar a alguien."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "My day yesterday",
+   "repeat": [
+    {
+     "text": "I worked until five and then visited my parents.",
+     "es": "Trabajé hasta las cinco y luego visité a mis padres."
+    },
+    {
+     "text": "We cooked dinner and watched a movie.",
+     "es": "Cocinamos la cena y vimos una película."
+    },
+    {
+     "text": "I wanted to sleep early, but I missed the bus.",
+     "es": "Quería dormir temprano, pero perdí el bus."
+    }
+   ],
+   "challenge": {
+    "prompt": "Tell the story of yesterday with at least six regular verbs in the past. Say one thing you enjoyed.",
+    "promptEs": "Cuenta tu día de ayer con al menos seis verbos regulares en pasado. Di una cosa que disfrutaste.",
+    "seconds": [
+     45,
+     75
+    ],
+    "think": "Start at the end of yesterday and go back: I watched… I cooked… I worked…",
+    "prepare": [
+     "worked, studied, cooked, called, watched, walked",
+     "one thing you enjoyed"
+    ],
+    "model": "Yesterday I started work at eight. I answered a lot of emails and talked to two customers. At noon, I walked to the park and called my sister. I finished at five, but I missed the bus, so I waited for thirty minutes. At home, I cooked rice and vegetables. Then I watched a documentary about whales. I really enjoyed it.",
+    "followUps": [
+     "Who did you talk to yesterday?",
+     "What did you want to do, but didn't?",
+     "Tell me about a train or a bus that you missed."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used at least six past verbs.",
+      "es": "Usé al menos seis verbos en pasado."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I said worked and walked as one syllable.",
+      "es": "Dije worked y walked en una sola sílaba."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Esperé a mi hermano.\" I waited ___ my brother.",
+     "accept": [
+      "for"
+     ],
+     "vocab": "w05-wait-for"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Perdimos el tren.\" We ___ the train.",
+     "accept": [
+      "missed"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "lost"
+       ],
+       "feedback": {
+        "en": "You lose things; you miss a train.",
+        "es": "Se pierden cosas con lose; un tren se pierde con miss."
+       }
+      }
+     ],
+     "vocab": "w05-miss"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Decidieron quedarse.\" They ___ to stay.",
+     "accept": [
+      "decided"
+     ],
+     "vocab": "w05-decide"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "She",
+      "traveled",
+      "by",
+      "train",
+      "last",
+      "summer."
+     ],
+     "accept": [
+      "She traveled by train last summer.",
+      "Last summer she traveled by train."
+     ],
+     "vocab": "w05-travel"
+    },
+    {
+     "id": "q5",
+     "type": "dictation",
+     "audio": "We arrived at the hotel at midnight.",
+     "accept": [
+      "We arrived at the hotel at midnight."
+     ]
+    }
+   ]
+  }
+ ]
+}

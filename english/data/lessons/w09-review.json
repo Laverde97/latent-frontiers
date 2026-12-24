@@ -1,0 +1,442 @@
+{
+ "id": "w09-review",
+ "kind": "review",
+ "structure": 2,
+ "title": "Week 9 check: a 5-minute conversation",
+ "level": "B1",
+ "week": 9,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can keep a real five-minute conversation going, with opinions, reactions and repairs.",
+   "es": "Puedo mantener una conversación real de cinco minutos, con opiniones, reacciones y aclaraciones."
+  }
+ ],
+ "prerequisites": [
+  "w09-l1",
+  "w09-l2",
+  "w09-l3",
+  "w09-l4",
+  "w09-l5"
+ ],
+ "vocabIds": [],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Listen to your recording and mark each time you gave the turn back. In a good conversation, both people speak about half of the time.",
+  "es": "Escucha tu grabación y marca cada vez que devolviste el turno. En una buena conversación, cada persona habla más o menos la mitad del tiempo."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "The allotment",
+   "lines": [
+    {
+     "speaker": "Bernard",
+     "text": "Morning! You're the new people from number twelve, aren't you?",
+     "es": "¡Buenas! Sois los nuevos del número doce, ¿verdad?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Yusra",
+     "text": "That's us. I'm Yusra. I've been meaning to say hello, but we've been buried in boxes.",
+     "es": "Los mismos. Soy Yusra. Quería saludar, pero estamos enterrados en cajas.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bernard",
+     "text": "I can imagine. I'm Bernard. So, what are you growing there? Weeds?",
+     "es": "Me lo imagino. Soy Bernard. ¿Y qué cultivas ahí? ¿Malas hierbas?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Yusra",
+     "text": "Ha! They're carrots, actually. At least, I think they are.",
+     "es": "¡Ja! Son zanahorias, en realidad. Al menos, eso creo.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bernard",
+     "text": "Are they? Well, in my view this soil's too heavy for carrots. I'd go for potatoes.",
+     "es": "¿Ah, sí? Pues, en mi opinión, esta tierra es muy pesada para zanahorias. Yo pondría papas.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Yusra",
+     "text": "You've got a point, but my daughter chose them, so I can't really win.",
+     "es": "Tienes algo de razón, pero las eligió mi hija, así que no puedo ganar.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bernard",
+     "text": "Fair enough! Tell you what, mix in some sand. That should do the trick.",
+     "es": "¡Me parece bien! Mira, mézclale un poco de arena. Con eso debería funcionar.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Yusra",
+     "text": "Sorry, mix in some…?",
+     "es": "Perdona, ¿mezclar un poco de…?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Bernard",
+     "text": "Sand. From the beach! Well, from the garden centre. The beach is free, but they don't like it.",
+     "es": "Arena. ¡De la playa! Bueno, del vivero. La de la playa es gratis, pero no les gusta.",
+     "lang": "en-GB"
+    }
+   ],
+   "intro": {
+    "en": "Two neighbours who hardly know each other talk over a fence. An allotment is a small piece of public land where people grow vegetables. Listen without the text.",
+    "es": "Dos vecinos que apenas se conocen hablan por encima de una valla. Un allotment es un huerto pequeño en terreno público. Escucha sin texto."
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What does Yusra mean by \"buried in boxes\"?",
+     "options": [
+      "They are still busy moving in.",
+      "They are selling old things.",
+      "They work in a storage company."
+     ],
+     "answer": 0,
+     "quote": [
+      "That's us. I'm Yusra. I've been meaning to say hello, but we've been buried in boxes."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "Why does she keep the carrots?",
+     "options": [
+      "Because of her daughter",
+      "Because Bernard likes them",
+      "Because the soil is good for them"
+     ],
+     "answer": 0,
+     "quote": [
+      "You've got a point, but my daughter chose them, so I can't really win."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "How does Yusra ask for clarification?",
+     "options": [
+      "She repeats what she heard.",
+      "She asks him to slow down.",
+      "She pretends to understand."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Sorry, mix in some…?\" shows exactly which word is missing.",
+      "es": "«Sorry, mix in some…?» muestra exactamente qué palabra falta."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "\"That should do the trick\" means…",
+     "options": [
+      "that will probably solve it.",
+      "that is a joke.",
+      "that is difficult to do."
+     ],
+     "answer": 0,
+     "quote": [
+      "Fair enough! Tell you what, mix in some sand. That should do the trick."
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "What can we say about Bernard?",
+     "options": [
+      "He jokes but wants to help.",
+      "He is annoyed by new neighbours.",
+      "He never gives advice."
+     ],
+     "answer": 0,
+     "quote": [
+      "I can imagine. I'm Bernard. So, what are you growing there? Weeds?",
+      "Sand. From the beach! Well, from the garden centre. The beach is free, but they don't like it."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "I've been meaning to say hello, but we've been buried in boxes.",
+     "accept": [
+      "I've been meaning to say hello, but we've been buried in boxes."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "Dear Annie: I kill conversations",
+   "text": "Dear Annie,\n\nI've got a problem that sounds silly. I kill conversations. People ask me a question, I answer it, and then… nothing. At my cousin's wedding, I said \"Fine, thanks\" eleven times. I counted. I'm not shy, I just can't think of anything to say. My flatmate says I should ask more questions, but when I tried it, my colleague asked me if I was from the police. Help!\n\nMartin\n\nDear Martin,\n\nYour flatmate is half right. Questions are good, but ten questions in a row are an interrogation. What's missing is you. When someone asks how your weekend was, they're giving you a door, not a form to fill in. \"Fine\" closes it. \"Fine, except that my neighbour's cat has decided to live with me\" leaves it wide open.\n\nTry this: one answer, one small detail, one question. And don't be afraid of silence. Two seconds feel like two minutes to you, but the other person is probably just chewing.\n\nAnd by the way, anyone who counts eleven \"fine thanks\" at a wedding has a sense of humour. Start with that story.\n\nAnnie",
+   "glossary": {
+    "in a row": "seguidos",
+    "interrogation": "interrogatorio",
+    "wide open": "abierta de par en par",
+    "chew": "masticar"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What did Martin do wrong when he followed his flatmate's advice?",
+     "options": [
+      "He shared nothing himself.",
+      "He told too many stories.",
+      "He talked to the police."
+     ],
+     "answer": 0,
+     "quote": [
+      "Your flatmate is half right. Questions are good, but ten questions in a row are an interrogation. What's missing is you. When someone asks how your weekend was, they're giving you a door, not a form to fill in. \"Fine\" closes it. \"Fine, except that my neighbour's cat has decided to live with me\" leaves it wide open."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What does Annie mean by \"a door, not a form\"?",
+     "options": [
+      "A chance to keep talking",
+      "A question that is too private",
+      "A polite way to say goodbye"
+     ],
+     "answer": 0,
+     "quote": [
+      "Your flatmate is half right. Questions are good, but ten questions in a row are an interrogation. What's missing is you. When someone asks how your weekend was, they're giving you a door, not a form to fill in. \"Fine\" closes it. \"Fine, except that my neighbour's cat has decided to live with me\" leaves it wide open."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "According to Annie, silence…",
+     "options": [
+      "feels longer than it is.",
+      "should always be avoided.",
+      "means people are bored."
+     ],
+     "answer": 0,
+     "quote": [
+      "Try this: one answer, one small detail, one question. And don't be afraid of silence. Two seconds feel like two minutes to you, but the other person is probably just chewing."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What does Annie think of Martin at the end?",
+     "options": [
+      "He is funnier than he thinks.",
+      "He should not go to weddings.",
+      "He needs professional help."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She says he has a sense of humour and should tell that story.",
+      "es": "Dice que tiene sentido del humor y que debe contar esa historia."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "interaction",
+   "title": "A long train delay",
+   "dialogue": "d-w09-a-long-train-delay",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "An answer to a problem",
+   "prompt": "A friend writes: \"I've moved to a new city and I don't know anyone. When I meet people, the conversation dies after two minutes.\" Write an answer of 90–120 words. React, give an opinion, share something from your own life and suggest two things.",
+   "promptEs": "Un amigo escribe: «Me mudé a una ciudad nueva y no conozco a nadie. Cuando conozco gente, la conversación muere a los dos minutos». Escribe una respuesta de 90–120 palabras. Reacciona, da tu opinión, comparte algo de tu vida y sugiere dos cosas.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 90,
+     "label": {
+      "en": "At least 90 words",
+      "es": "Al menos 90 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 135,
+     "label": {
+      "en": "No more than 135 words",
+      "es": "No más de 135 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "(must be|sorry to hear|no wonder|i can imagine|sounds)"
+     ],
+     "label": {
+      "en": "Reacts to the feeling",
+      "es": "Reacciona a la emoción"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "(i think|i'd say|in my view|in my opinion|i don't think|i reckon|if you ask me)"
+     ],
+     "label": {
+      "en": "Gives an opinion",
+      "es": "Da una opinión"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "(used to|when i|would)"
+     ],
+     "label": {
+      "en": "Shares an experience",
+      "es": "Comparte una experiencia"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "(you could|why don't you|how about|try)"
+     ],
+     "label": {
+      "en": "Suggests something",
+      "es": "Sugiere algo"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My friend would feel better after reading it.",
+      "es": "Mi amigo se sentiría mejor al leerla."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The ideas are concrete, not general.",
+      "es": "Las ideas son concretas, no generales."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Hi Sven,\n\nThat must be hard, especially in winter. When I moved to Bristol, I used to eat lunch in my car because I didn't know what to say to anybody!\n\nI don't think the problem is your English. I'd say you're waiting for the perfect topic, and there isn't one. Why don't you join something where you do things with your hands, like cooking or climbing? When people are busy, silence isn't awkward.\n\nYou could also try a small trick: when someone asks you a question, answer it, add one detail and ask something back. It sounds simple, but it changed my first year here.\n\nCall me on Sunday and tell me how it goes!\n\nLucía"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "A five-minute conversation",
+   "repeat": [
+    {
+     "text": "That's interesting. What made you choose it?",
+     "es": "Qué interesante. ¿Qué te hizo elegirlo?"
+    },
+    {
+     "text": "I see it a bit differently, actually.",
+     "es": "En realidad, yo lo veo un poco distinto."
+    }
+   ],
+   "challenge": {
+    "prompt": "Have a conversation with yourself, a friend or an empty chair for two to five minutes. Topic: \"Is it easier to make friends as a child or as an adult?\" Give your view, tell something you used to do, react to the other view, disagree politely and finish naturally.",
+    "promptEs": "Conversa contigo mismo, con un amigo o con una silla vacía de dos a cinco minutos. Tema: «¿Es más fácil hacer amigos de niño o de adulto?». Da tu opinión, cuenta algo que solías hacer, reacciona a la otra opinión, discrepa con amabilidad y termina con naturalidad.",
+    "seconds": [
+     120,
+     300
+    ],
+    "think": "Remember your first friend. What did you use to do together? Stay inside that memory in English for thirty seconds.",
+    "prepare": [
+     "my view",
+     "a memory with used to / would",
+     "the other view",
+     "a polite disagreement",
+     "a natural ending"
+    ],
+    "model": "I'd say it's easier for children. When I was seven, I used to knock on a neighbour's door and say, \"Can Marco come out?\" And that was it, we were friends. We'd play until it got dark. — That's true, but don't you think children change friends every week? — You've got a point. I don't know where Marco is now! But as adults, we need an excuse: a course, a dog, a baby. — I see it differently, actually. I've made my best friends in the last five years, because now I know what I like. — Have you? How did you meet them? — In a choir. I can't sing, by the way. — Neither can I! Maybe that's the secret. Anyway, I should let you go. Same time next week?",
+    "followUps": [
+     "Can people be real friends online?",
+     "Have you ever lost a friend? What happened?",
+     "What would you say to a new neighbour tomorrow?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I reacted and asked follow-up questions.",
+      "es": "Reaccioné e hice preguntas de seguimiento."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I disagreed politely at least once.",
+      "es": "Discrepé con educación al menos una vez."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  }
+ ]
+}

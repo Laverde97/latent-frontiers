@@ -1,0 +1,157 @@
+{
+ "id": "d-w09-a-long-train-delay",
+ "title": "A long train delay",
+ "level": "B1",
+ "minutes": 4,
+ "goal": {
+  "en": "Keep the conversation going for five turns: detail, reaction, opinion, polite disagreement, close.",
+  "es": "Mantener la conversación cinco turnos: detalle, reacción, opinión, desacuerdo amable, cierre."
+ },
+ "setting": {
+  "en": "Your train has stopped in the middle of a field. The man opposite you starts to talk.",
+  "es": "Tu tren se ha parado en medio del campo. El hombre de enfrente empieza a hablar."
+ },
+ "roles": {
+  "bot": "Fergus"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Forty minutes! Are you in a hurry?",
+   "es": "¡Cuarenta minutos! ¿Tiene prisa?",
+   "options": [
+    {
+     "text": "I was, actually! I'm meeting an old friend. How about you?",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "Honest, with a detail and a question back.",
+      "es": "Sincero, con un detalle y una pregunta de vuelta."
+     }
+    },
+    {
+     "text": "Yes, a little.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Fine, but the door is almost closed. Add one detail.",
+      "es": "Bien, pero la puerta casi se cierra. Añade un detalle."
+     }
+    },
+    {
+     "text": "Yes, I have hurry.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "Say \"I'm in a hurry\".",
+      "es": "Di «I'm in a hurry»."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "I'm going home. I've been in hospital for three weeks. Nothing serious.",
+   "es": "Vuelvo a casa. He estado tres semanas en el hospital. Nada grave.",
+   "options": [
+    {
+     "text": "Have you? That must have been boring. How are you feeling now?",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "Echo, empathy and a follow-up. Excellent.",
+      "es": "Eco, empatía y seguimiento. Excelente."
+     }
+    },
+    {
+     "text": "Oh, I'm sorry.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Kind. A question would let him say more.",
+      "es": "Amable. Una pregunta le dejaría contar más."
+     }
+    },
+    {
+     "text": "That's great!",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "Careful: react to the hospital, not to the journey home.",
+      "es": "Cuidado: reacciona al hospital, no a la vuelta a casa."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Much better, thanks. The nurses were wonderful. They should earn twice as much, if you ask me.",
+   "es": "Mucho mejor, gracias. Las enfermeras fueron maravillosas. Deberían cobrar el doble, en mi opinión.",
+   "options": [
+    {
+     "text": "I completely agree. My sister's a nurse, and she never stops.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "Agreement plus a personal link.",
+      "es": "Acuerdo y un enlace personal."
+     }
+    },
+    {
+     "text": "Yes, I agree with you.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Correct. Why do you agree?",
+      "es": "Correcto. ¿Por qué estás de acuerdo?"
+     }
+    },
+    {
+     "text": "Yes, I'm agree.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "\"I agree\". No am.",
+      "es": "«I agree». Sin am."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "And trains should be free. Then nobody would complain about delays!",
+   "es": "Y los trenes deberían ser gratis. ¡Así nadie se quejaría de los retrasos!",
+   "options": [
+    {
+     "text": "Ha! I see what you mean, but I'm not sure we'd get any trains at all.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "Humour, partial agreement and a doubt. Very natural.",
+      "es": "Humor, acuerdo parcial y duda. Muy natural."
+     }
+    },
+    {
+     "text": "Maybe, but it's expensive.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Polite. You could start with \"I see what you mean\".",
+      "es": "Educado. Podrías empezar con «I see what you mean»."
+     }
+    },
+    {
+     "text": "No, that's stupid.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "Too strong with a stranger. Try \"I'm not so sure\".",
+      "es": "Demasiado fuerte con un desconocido. Prueba «I'm not so sure»."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Ha, fair enough! Oh, look, we're moving. Lovely talking to you.",
+   "es": "¡Ja, me parece bien! Oh, mira, nos movemos. Ha sido un placer.",
+   "end": true
+  }
+ }
+}

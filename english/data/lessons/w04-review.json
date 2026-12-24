@@ -1,0 +1,423 @@
+{
+ "id": "w04-review",
+ "kind": "review",
+ "structure": 2,
+ "title": "A1 integrated assessment",
+ "level": "A1",
+ "week": 4,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can spend a day in an English-speaking city: move, buy, eat and ask for help.",
+   "es": "Puedo pasar un día en una ciudad de habla inglesa: moverme, comprar, comer y pedir ayuda."
+  }
+ ],
+ "prerequisites": [
+  "w04-l1",
+  "w04-l2",
+  "w04-l3",
+  "w04-l4",
+  "w04-l5"
+ ],
+ "vocabIds": [],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "You finished A1. You can solve real problems in English now. The next step: talk about yesterday.",
+  "es": "Terminaste A1. Ya puedes resolver problemas reales en inglés. El siguiente paso: hablar de ayer."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "A morning with problems",
+   "lines": [
+    {
+     "speaker": "Rafa",
+     "text": "Excuse me, does this train go to the airport?",
+     "es": "Disculpe, ¿este tren va al aeropuerto?"
+    },
+    {
+     "speaker": "Woman",
+     "text": "Yes, but you're on the wrong side! Go under the street and take it on the other side.",
+     "es": "Sí, ¡pero está en el lado equivocado! Pase por debajo de la calle y tómelo al otro lado."
+    },
+    {
+     "speaker": "Rafa",
+     "text": "Oh! Thank you. How much is a ticket?",
+     "es": "¡Ah! Gracias. ¿Cuánto cuesta el boleto?"
+    },
+    {
+     "speaker": "Woman",
+     "text": "Two fifty. The machine takes cards.",
+     "es": "Dos cincuenta. La máquina acepta tarjetas."
+    },
+    {
+     "speaker": "Rafa",
+     "text": "Hi, can I have a coffee and a cheese sandwich, please?",
+     "es": "Hola, ¿me da un café y un sándwich de queso, por favor?"
+    },
+    {
+     "speaker": "Seller",
+     "text": "Sorry, we don't have any cheese. There's chicken or egg.",
+     "es": "Lo siento, no tenemos queso. Hay pollo o huevo."
+    },
+    {
+     "speaker": "Rafa",
+     "text": "Egg, please. Can I pay in cash?",
+     "es": "Huevo, por favor. ¿Puedo pagar en efectivo?"
+    },
+    {
+     "speaker": "Seller",
+     "text": "Sure. That's eight thirty.",
+     "es": "Claro. Son ocho treinta."
+    },
+    {
+     "speaker": "Rafa",
+     "text": "Excuse me, sir. Is this your bag? It was under your chair.",
+     "es": "Disculpe, señor. ¿Esta bolsa es suya? Estaba debajo de su silla."
+    },
+    {
+     "speaker": "Man",
+     "text": "Oh my goodness, yes! My passport is in that bag. Thank you!",
+     "es": "¡Dios mío, sí! Mi pasaporte está en esa bolsa. ¡Gracias!"
+    }
+   ],
+   "intro": {
+    "en": "New situation: Rafa is in Chicago for the first time. He speaks with three people.",
+    "es": "Situación nueva: Rafa está en Chicago por primera vez. Habla con tres personas."
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What is Rafa's first mistake?",
+     "options": [
+      "He is on the wrong side.",
+      "He takes the wrong bus.",
+      "He forgets his money."
+     ],
+     "answer": 0,
+     "quote": [
+      "Yes, but you're on the wrong side! Go under the street and take it on the other side."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "How much does he pay for his food?",
+     "options": [
+      "$8.30",
+      "$2.50",
+      "$8.13"
+     ],
+     "answer": 0,
+     "quote": [
+      "Sure. That's eight thirty."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "What sandwich does he eat?",
+     "options": [
+      "Egg",
+      "Cheese",
+      "Chicken"
+     ],
+     "answer": 0,
+     "quote": [
+      "Egg, please. Can I pay in cash?"
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "Why is the man so happy?",
+     "options": [
+      "He has his passport again.",
+      "Rafa buys him a coffee.",
+      "His train is on time."
+     ],
+     "answer": 0,
+     "quote": [
+      "Excuse me, sir. Is this your bag? It was under your chair.",
+      "Oh my goodness, yes! My passport is in that bag. Thank you!"
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "dictation",
+     "audio": "Does this train go to the airport?",
+     "accept": [
+      "Does this train go to the airport?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "One day, twenty dollars",
+   "text": "Can you enjoy our city with only $20? Yes, you can! Follow this plan.\n\n9:00. Start at Green Market. It's next to the central station. You can try fruit and cheese for free. Buy some bread and two apples for later: about $4.\n\n11:00. Walk to the City Museum. Go straight on River Road for six blocks. It's usually $12, but on Wednesdays it's free.\n\n1:00. Eat your bread and apples in the park behind the museum. Don't buy water: there are fountains near the gate.\n\n3:00. Take the number 2 boat to the old bridge. It isn't a tourist boat; it's public transport! A ticket is $3. Sit on the left: you can see the whole city.\n\n6:00. Go to Mama Lu's on the corner of First and Lake. A big plate of rice with vegetables is $8. There aren't many tables, so arrive early.\n\n8:00. Can you walk for fifteen more minutes? Go up the hill and watch the sunset. The price: nothing.\n\nTotal: about $15. You have $5 for ice cream.",
+   "glossary": {
+    "free": "gratis",
+    "boat": "barco",
+    "hill": "colina",
+    "sunset": "puesta de sol"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "Which day is best for this plan?",
+     "options": [
+      "Wednesday",
+      "Saturday",
+      "Any day"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The museum is free only on Wednesdays.",
+      "es": "El museo es gratis solo los miércoles."
+     }
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Why is the boat cheap?",
+     "options": [
+      "It's public transport.",
+      "It's very old and slow.",
+      "It's only for children."
+     ],
+     "answer": 0,
+     "quote": [
+      "3:00. Take the number 2 boat to the old bridge. It isn't a tourist boat; it's public transport! A ticket is $3. Sit on the left: you can see the whole city."
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "Why do you need to arrive early at Mama Lu's?",
+     "options": [
+      "There are few tables.",
+      "It closes at six.",
+      "The food is free early."
+     ],
+     "answer": 0,
+     "quote": [
+      "6:00. Go to Mama Lu's on the corner of First and Lake. A big plate of rice with vegetables is $8. There aren't many tables, so arrive early."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What is there behind the museum?",
+     "options": [
+      "A park",
+      "A bridge",
+      "A hill"
+     ],
+     "answer": 0,
+     "quote": [
+      "1:00. Eat your bread and apples in the park behind the museum. Don't buy water: there are fountains near the gate."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "interaction",
+   "title": "At the tourist office",
+   "dialogue": "d-w04-at-the-tourist-office",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "Come and visit",
+   "prompt": "A friend visits your city tomorrow, but you have to work. Write a message with a plan for the day: one place to eat, one thing to do, prices and simple directions. Write 50–80 words.",
+   "promptEs": "Un amigo visita tu ciudad mañana, pero tú trabajas. Escribe un mensaje con un plan para el día: un sitio para comer, algo que hacer, precios e indicaciones sencillas. Escribe 50–80 palabras.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 50,
+     "label": {
+      "en": "At least 50 words",
+      "es": "Al menos 50 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 90,
+     "label": {
+      "en": "No more than 90 words",
+      "es": "No más de 90 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(go|turn|take|walk)\\b"
+     ],
+     "label": {
+      "en": "Gives directions",
+      "es": "Da indicaciones"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "(\\$|€|£|dollars?|euros?|pesos?|pounds?|free)"
+     ],
+     "label": {
+      "en": "Says a price",
+      "es": "Dice un precio"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\byou can\\b"
+     ],
+     "label": {
+      "en": "Says what your friend can do",
+      "es": "Dice qué puede hacer tu amigo"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "there(('s)| is| are)"
+     ],
+     "label": {
+      "en": "Uses there is or there are",
+      "es": "Usa there is o there are"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "My friend can follow the plan without calling me.",
+      "es": "Mi amigo puede seguir el plan sin llamarme."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The plan has an order.",
+      "es": "El plan tiene un orden."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "Hi Mark! I'm sorry, I can't be with you tomorrow morning. Here is a plan. Take the number 5 bus to the center and get off at the library. There is a small café on the corner. You can have eggs, bread and coffee for six dollars. Then go straight for three blocks and visit the old market. It's free! We can meet at five in front of the market. Call me if you need help!"
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "One day in a new city",
+   "repeat": [
+    {
+     "text": "Could you help me, please? I'm looking for the station.",
+     "es": "¿Me puede ayudar? Busco la estación."
+    },
+    {
+     "text": "I'd like two tickets for the next boat.",
+     "es": "Quiero dos boletos para el próximo barco."
+    }
+   ],
+   "challenge": {
+    "prompt": "Act out a full day in a new city, with both voices: ask for directions, buy a ticket, order lunch and solve one problem.",
+    "promptEs": "Representa un día completo en una ciudad nueva, haciendo las dos voces: pide indicaciones, compra un boleto, pide el almuerzo y resuelve un problema.",
+    "seconds": [
+     60,
+     90
+    ],
+    "think": "See the day like a film with four scenes. In each scene, what do you say first?",
+    "prepare": [
+     "directions",
+     "ticket and price",
+     "lunch",
+     "the problem",
+     "thank you"
+    ],
+    "model": "Excuse me, is there a bus to the old town? — Yes, the number 4. The stop is across from the bank. — Thank you! … One ticket, please. How much is it? — Two eighty. — Here you are. … Hello, can I have the fish and some water, please? — I'm sorry, there isn't any fish today. — OK, then I'd like the soup. … Oh no! Where is my phone? Excuse me, can you help me? I can't find my phone. — Is it under the table? — No… Oh! It's in my hand. I'm so sorry! — No problem! Would you like some dessert?",
+    "followUps": [
+     "What is the first phrase you say when you need help?",
+     "Order your favorite meal.",
+     "Give directions from your home to a shop."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I asked, bought, ordered and solved a problem.",
+      "es": "Pregunté, compré, pedí y resolví un problema."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I was polite: please, could you, I'd like.",
+      "es": "Fui educado: please, could you, I'd like."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  }
+ ]
+}

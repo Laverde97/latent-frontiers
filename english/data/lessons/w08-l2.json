@@ -1,0 +1,469 @@
+{
+ "id": "w08-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Experiences and achievements",
+ "level": "A2",
+ "week": 8,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can talk about what I have achieved and what I haven't done yet.",
+   "es": "Puedo hablar de lo que he logrado y de lo que aún no he hecho."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w08-already",
+  "w08-just",
+  "w08-since",
+  "w08-achieve",
+  "w08-goal",
+  "w08-proud",
+  "w08-pass"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Already = sooner than expected. Just = a moment ago. Yet = still waiting. Three small words, three feelings.",
+  "es": "Already = antes de lo esperado. Just = hace un momento. Yet = aún pendiente. Tres palabras pequeñas, tres sensaciones."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Small wins",
+   "items": [
+    "w08-already",
+    "w08-just",
+    "w08-since",
+    "w08-achieve",
+    "w08-goal",
+    "w08-proud",
+    "w08-pass"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "\"Acabo de llegar a casa.\"",
+     "options": [
+      "I've just gotten home.",
+      "I've already get home.",
+      "I've yet got home."
+     ],
+     "answer": 0,
+     "vocab": "w08-just"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "We've been friends ___ 2010.",
+     "accept": [
+      "since"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "for",
+        "from"
+       ],
+       "feedback": {
+        "en": "2010 is the start: since.",
+        "es": "2010 es el inicio: since."
+       }
+      }
+     ],
+     "vocab": "w08-since"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"I took the exam, but I didn't ___ it. I'll try again in June.\"",
+     "options": [
+      "pass",
+      "take",
+      "achieve"
+     ],
+     "answer": 0,
+     "vocab": "w08-pass"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "My parents are very proud ___ my sister.",
+     "accept": [
+      "of"
+     ],
+     "vocab": "w08-proud"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "\"Don't wash the dishes. I've ___ done it.\"",
+     "options": [
+      "already",
+      "yet",
+      "ever"
+     ],
+     "answer": 0,
+     "vocab": "w08-already"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "For and since, already and yet",
+   "explanation": {
+    "en": "Use the present perfect for something that started in the past and is still true: I've worked here for three years. Use for + how long (for two weeks) and since + when it started (since Tuesday). Already goes in the middle of positive sentences; yet goes at the end of negatives and questions.",
+    "es": "Usa el present perfect para algo que empezó en el pasado y sigue siendo cierto: I've worked here for three years. Usa for + cuánto tiempo (for two weeks) y since + cuándo empezó (since Tuesday). Already va en medio de frases afirmativas; yet, al final de negaciones y preguntas."
+   },
+   "table": {
+    "head": [
+     "for + time",
+     "since + start"
+    ],
+    "rows": [
+     [
+      "for ten minutes",
+      "since ten o'clock"
+     ],
+     [
+      "for a year",
+      "since last year"
+     ],
+     [
+      "for a long time",
+      "since I was a child"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "How long have you known her? — Since school.",
+     "es": "¿Desde cuándo la conoces? — Desde el colegio."
+    },
+    {
+     "en": "Have you had lunch yet? — Yes, I've already eaten.",
+     "es": "¿Ya almorzaste? — Sí, ya comí."
+    }
+   ],
+   "watchOut": {
+    "en": "\"Vivo aquí desde hace diez años\": not \"I live here for ten years\" but \"I've lived here for ten years\".",
+    "es": "«Vivo aquí desde hace diez años»: no «I live here for ten years», sino «I've lived here for ten years»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "gap",
+     "prompt": "I've had this phone ___ four years.",
+     "accept": [
+      "for"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "since",
+        "from"
+       ],
+       "feedback": {
+        "en": "Four years is a length: for.",
+        "es": "Four years es una duración: for."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "for + length of time.",
+      "es": "for + duración."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "\"Trabajo aquí desde enero.\"",
+     "options": [
+      "I've worked here since January.",
+      "I work here since January.",
+      "I've worked here for January."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Still true + start: present perfect + since.",
+      "es": "Sigue siendo cierto + inicio: present perfect + since."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "How long ___ you known your best friend?",
+     "accept": [
+      "have"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "do",
+        "are"
+       ],
+       "feedback": {
+        "en": "How long + present perfect: have you known.",
+        "es": "How long + present perfect: have you known."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "How long have you + participle.",
+      "es": "How long have you + participio."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "mcq",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "Have you done your homework yet?",
+      "Have you yet done your homework?",
+      "Did you yet do have homework?"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Yet goes at the end.",
+      "es": "Yet va al final."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "We",
+      "have",
+      "already",
+      "seen",
+      "this",
+      "movie."
+     ],
+     "accept": [
+      "We have already seen this movie.",
+      "We've already seen this movie."
+     ],
+     "explanation": {
+      "en": "have + already + participle.",
+      "es": "have + already + participio."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "reading",
+   "title": "Wall of small victories",
+   "text": "There is a wall in the Riverside Library where people write their small victories on yellow paper. The librarian, Ms. Osei, started it three years ago. \"We have already filled eleven boxes,\" she says.\n\n\"I have slept in my own bed for seven nights.\" Leo, 5.\n\n\"I've read a whole book in English. It took me fourteen months. It was a very short book.\" Hassan.\n\n\"I haven't smoked since March 2.\" No name.\n\n\"I've just called my brother. We hadn't spoken for years. He was angry for two minutes, and then he asked me about my knee.\" R.\n\n\"I haven't found a job yet. But I've ironed five shirts, and that's not nothing.\" Dana.\n\n\"I've never spoken in public because I stutter. Yesterday I said my name in front of thirty people. It took a while. They waited.\" Imani, 16.\n\nMs. Osei reads every one. Has she written one herself? \"Not yet,\" she says. Then she thinks. \"Actually, yes. The wall.\"",
+   "glossary": {
+    "wall": "pared",
+    "librarian": "bibliotecaria",
+    "stutter": "tartamudear",
+    "iron": "planchar"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What is the wall for?",
+     "options": [
+      "To celebrate small achievements",
+      "To help people to find a job",
+      "To sell old library books"
+     ],
+     "answer": 0,
+     "quote": [
+      "There is a wall in the Riverside Library where people write their small victories on yellow paper. The librarian, Ms. Osei, started it three years ago. \"We have already filled eleven boxes,\" she says."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What do we know about Dana?",
+     "options": [
+      "She is preparing for a job.",
+      "She has just got a job.",
+      "She sells old shirts."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "She has no job yet, but she has ironed five shirts for interviews.",
+      "es": "Todavía no tiene trabajo, pero ha planchado cinco camisas para entrevistas."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "Why does Imani write \"They waited\"?",
+     "options": [
+      "People were patient with her.",
+      "She arrived very late.",
+      "The room was almost empty."
+     ],
+     "answer": 0,
+     "quote": [
+      "\"I've never spoken in public because I stutter. Yesterday I said my name in front of thirty people. It took a while. They waited.\" Imani, 16."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What does Ms. Osei realize at the end?",
+     "options": [
+      "The wall is her own victory.",
+      "She has to write more books.",
+      "Nobody reads the wall."
+     ],
+     "answer": 0,
+     "quote": [
+      "Ms. Osei reads every one. Has she written one herself? \"Not yet,\" she says. Then she thinks. \"Actually, yes. The wall.\""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "What I've done this year",
+   "repeat": [
+    {
+     "text": "I've lived in this city for six years.",
+     "es": "Vivo en esta ciudad desde hace seis años."
+    },
+    {
+     "text": "I haven't learned to swim yet.",
+     "es": "Todavía no he aprendido a nadar."
+    },
+    {
+     "text": "I've just started a new course.",
+     "es": "Acabo de empezar un curso nuevo."
+    }
+   ],
+   "challenge": {
+    "prompt": "Talk about your year: three things you have already done, one thing you have just started and two things you haven't done yet. Say which one makes you proud and why.",
+    "promptEs": "Habla de tu año: tres cosas que ya has hecho, una que acabas de empezar y dos que aún no has hecho. Di cuál te hace sentir orgulloso y por qué.",
+    "seconds": [
+     45,
+     80
+    ],
+    "think": "Choose your own yellow paper. What small victory do you write today, in English?",
+    "prepare": [
+     "I've already…",
+     "I've just…",
+     "I haven't … yet",
+     "I'm proud of… because…"
+    ],
+    "model": "This year I've already read six books, and I've learned to make bread. I've been to the dentist too, and for me that's a big achievement! I've just started a drawing class. I'm the oldest student, but I don't mind. I haven't visited my friend in Medellín yet, and I haven't cleaned the garage. I'm most proud of the bread, because my first ten loaves were terrible. My dog didn't eat them. Now my neighbors ask me for one every Sunday.",
+    "followUps": [
+     "How long have you studied English?",
+     "What haven't you done yet this week?",
+     "Who are you proud of?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used already, just and yet in the right place.",
+      "es": "Puse already, just y yet en su lugar."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I used for or since.",
+      "es": "Usé for o since."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Vivo aquí desde hace dos años.\" I've lived here ___ two years.",
+     "accept": [
+      "for"
+     ],
+     "vocab": "w08-since"
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "prompt": "\"Acabo de verla.\"",
+     "options": [
+      "I've just seen her.",
+      "I finish to see her.",
+      "I've yet seen her."
+     ],
+     "answer": 0,
+     "vocab": "w08-just"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Estoy orgulloso de ti.\" I'm proud ___ you.",
+     "accept": [
+      "of"
+     ],
+     "vocab": "w08-proud"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I",
+      "haven't",
+      "had",
+      "breakfast",
+      "yet."
+     ],
+     "accept": [
+      "I haven't had breakfast yet."
+     ]
+    },
+    {
+     "id": "q5",
+     "type": "gap",
+     "prompt": "\"Aprobar un examen\": to ___ an exam",
+     "accept": [
+      "pass"
+     ],
+     "vocab": "w08-pass"
+    }
+   ]
+  }
+ ]
+}

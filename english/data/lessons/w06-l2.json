@@ -1,0 +1,481 @@
+{
+ "id": "w06-l2",
+ "kind": "core",
+ "structure": 2,
+ "title": "Will: predictions and offers",
+ "level": "A2",
+ "week": 6,
+ "minutes": 50,
+ "objectives": [
+  {
+   "en": "I can make predictions, promises and quick offers with will.",
+   "es": "Puedo hacer predicciones, promesas y ofrecimientos con will."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w06-future",
+  "w06-probably",
+  "w06-promise",
+  "w06-forecast",
+  "w06-umbrella",
+  "w06-carry",
+  "w06-im-sure"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "The phone rings. \"I'll get it!\" You decide now, so you say 'll, not going to.",
+  "es": "Suena el teléfono. «I'll get it!» Lo decides ahora, así que dices 'll, no going to."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Looking ahead",
+   "items": [
+    "w06-future",
+    "w06-probably",
+    "w06-promise",
+    "w06-forecast",
+    "w06-umbrella",
+    "w06-carry",
+    "w06-im-sure"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "mcq",
+     "prompt": "Your friend has two heavy bags. You say: \"I'll ___ one!\"",
+     "options": [
+      "carry",
+      "wear",
+      "promise"
+     ],
+     "answer": 0,
+     "vocab": "w06-carry"
+    },
+    {
+     "id": "v2",
+     "type": "gap",
+     "prompt": "The weather ___ says that it will be sunny.",
+     "accept": [
+      "forecast"
+     ],
+     "vocab": "w06-forecast"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "You are 80% sure. You say: \"It'll ___ rain.\"",
+     "options": [
+      "probably",
+      "sure",
+      "promise"
+     ],
+     "answer": 0,
+     "vocab": "w06-probably"
+    },
+    {
+     "id": "v4",
+     "type": "mcq",
+     "prompt": "\"I ___ I won't tell anybody.\"",
+     "options": [
+      "promise",
+      "carry",
+      "forecast"
+     ],
+     "answer": 0,
+     "vocab": "w06-promise"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "grammar",
+   "title": "Will and won't",
+   "explanation": {
+    "en": "Will + verb is the same for every person: I will, she will. In conversation, use 'll. The negative is won't. Use it for predictions (I think it'll be cold), promises (I won't forget), quick decisions (I'll have the soup) and offers (I'll help you). For a plan you made before, use going to.",
+    "es": "Will + verbo es igual para todas las personas: I will, she will. Al conversar, usa 'll. La negación es won't. Sirve para predicciones (I think it'll be cold), promesas (I won't forget), decisiones rápidas (I'll have the soup) y ofrecimientos (I'll help you). Para un plan que ya tenías, usa going to."
+   },
+   "table": {
+    "head": [
+     "Situation",
+     "Say"
+    ],
+    "rows": [
+     [
+      "a plan from before",
+      "I'm going to visit Rome in May."
+     ],
+     [
+      "a decision now",
+      "It's hot. I'll open the window."
+     ],
+     [
+      "a promise",
+      "I'll pay you tomorrow."
+     ],
+     [
+      "an opinion about the future",
+      "I think you'll pass."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Don't worry, I won't tell her.",
+     "es": "No te preocupes, no se lo diré."
+    },
+    {
+     "en": "Do you think it'll be expensive?",
+     "es": "¿Crees que será caro?"
+    }
+   ],
+   "watchOut": {
+    "en": "To offer help, Spanish uses the present: \"¿Te ayudo?\" English uses will or shall: \"I'll help you.\"",
+    "es": "Para ofrecer ayuda, el español usa el presente: «¿Te ayudo?». El inglés usa will: «I'll help you»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "The doorbell rings. You stand up and say:",
+     "options": [
+      "I'll get it!",
+      "I'm going to get it next week!",
+      "I get it every day!"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "A decision at this moment: I'll.",
+      "es": "Una decisión en este momento: I'll."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "mcq",
+     "prompt": "You bought plane tickets last month. You say:",
+     "options": [
+      "I'm going to fly to Lima.",
+      "I'll fly to Lima.",
+      "I fly to Lima."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "The plan is old, so use going to.",
+      "es": "El plan ya existía: going to."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "gap",
+     "prompt": "I'm sorry! It ___ happen again. (promise, negative)",
+     "accept": [
+      "won't",
+      "will not"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "doesn't"
+       ],
+       "feedback": {
+        "en": "A promise about the future: won't.",
+        "es": "Una promesa sobre el futuro: won't."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "will + not = won't.",
+      "es": "will + not = won't."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "I think robots ___ do all the cleaning in 2050.",
+     "accept": [
+      "will",
+      "'ll"
+     ],
+     "explanation": {
+      "en": "An opinion about the future: will.",
+      "es": "Opinión sobre el futuro: will."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"No creo que llueva.\" The natural sentence:",
+     "options": [
+      "I don't think it'll rain.",
+      "I think it won't to rain.",
+      "I don't think it'll raining."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Make think negative: I don't think it'll…",
+      "es": "Se niega think: I don't think it'll…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "listening",
+   "title": "Three offers",
+   "lines": [
+    {
+     "speaker": "Mr. Lee",
+     "text": "Oh no. The elevator isn't working, and I have all these boxes.",
+     "es": "Ay, no. El ascensor no funciona y tengo todas estas cajas.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Ana",
+     "text": "I'll carry the big one, Mr. Lee.",
+     "es": "Yo llevo la grande, señor Lee.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Mr. Lee",
+     "text": "Thank you, Ana. Be careful, it's heavy.",
+     "es": "Gracias, Ana. Cuidado, pesa.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Tom",
+     "text": "And I'll hold the door.",
+     "es": "Y yo sujeto la puerta.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Mr. Lee",
+     "text": "You're very kind. Will the elevator be OK tomorrow, Tom?",
+     "es": "Son muy amables. ¿Funcionará mañana el ascensor, Tom?",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Tom",
+     "text": "I don't think so. The man will probably come on Thursday.",
+     "es": "No creo. El técnico vendrá probablemente el jueves.",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Mr. Lee",
+     "text": "Thursday! I live on the seventh floor!",
+     "es": "¡El jueves! ¡Vivo en el séptimo piso!",
+     "lang": "en-US"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Then we'll have coffee on the fourth floor. That's my apartment!",
+     "es": "Entonces tomaremos café en el cuarto. ¡Es mi apartamento!",
+     "lang": "en-US"
+    }
+   ],
+   "intro": {
+    "en": "A bad day for Mr. Lee. Three people help him. What does each person offer?",
+    "es": "Un mal día para el señor Lee. Tres personas lo ayudan. ¿Qué ofrece cada una?"
+   },
+   "shadow": [
+    1,
+    5,
+    7
+   ],
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "What does Tom offer to do?",
+     "options": [
+      "Hold the door",
+      "Carry a box",
+      "Repair the elevator"
+     ],
+     "answer": 0,
+     "quote": [
+      "And I'll hold the door."
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "When will the elevator work again?",
+     "options": [
+      "Maybe on Thursday",
+      "Tomorrow morning",
+      "Tonight"
+     ],
+     "answer": 0,
+     "quote": [
+      "I don't think so. The man will probably come on Thursday."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Why does Ana talk about coffee?",
+     "options": [
+      "So Mr. Lee can rest on the way up",
+      "Because she sells coffee",
+      "Because she is on the seventh floor"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "Seven floors is a lot; the fourth is a good place to stop.",
+      "es": "Siete pisos son muchos; el cuarto es buen sitio para parar."
+     }
+    },
+    {
+     "id": "l4",
+     "type": "dictation",
+     "audio": "The man will probably come on Thursday.",
+     "accept": [
+      "The man will probably come on Thursday.",
+      "The man'll probably come on Thursday"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "The year 2050",
+   "repeat": [
+    {
+     "text": "I think cars will be very different.",
+     "es": "Creo que los carros serán muy distintos."
+    },
+    {
+     "text": "People won't use cash.",
+     "es": "La gente no usará efectivo."
+    },
+    {
+     "text": "I'll help you with that.",
+     "es": "Yo te ayudo con eso."
+    }
+   ],
+   "challenge": {
+    "prompt": "Make four predictions for the year 2050: about homes, work, food and your city. Say how sure you are. Then make one promise to yourself for this month.",
+    "promptEs": "Haz cuatro predicciones para el año 2050: casas, trabajo, comida y tu ciudad. Di qué tan seguro estás. Luego hazte una promesa para este mes.",
+    "seconds": [
+     45,
+     75
+    ],
+    "think": "Open your eyes in 2050. What is the first thing you see in your bedroom?",
+    "prepare": [
+     "I'm sure…",
+     "I think…",
+     "…will probably…",
+     "I don't think…",
+     "I promise…"
+    ],
+    "model": "In 2050, I think homes will be smaller, but smarter. I'm sure our windows will clean themselves! People will probably work four days a week, and robots will do the boring jobs. I don't think we'll eat much meat; we'll eat insects, and children will love them. In my city, there won't be any cars in the center. And my promise for this month: I'll study English for twenty minutes every day. I won't look at my phone!",
+    "followUps": [
+     "Will people still read paper books?",
+     "What will you do if it rains on Sunday?",
+     "Your friend is cold. Offer something."
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I used will, won't and I don't think…",
+      "es": "Usé will, won't y I don't think…"
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I showed how sure I am.",
+      "es": "Mostré qué tan seguro estoy."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "prompt": "\"¿Te ayudo?\" (offer)",
+     "options": [
+      "I'll help you.",
+      "Do I help you?",
+      "I'm helping you."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "An offer takes 'll: I'll help you.",
+      "es": "Un ofrecimiento lleva 'll: I'll help you."
+     }
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Probablemente llegará tarde.\" He'll ___ be late.",
+     "accept": [
+      "probably"
+     ],
+     "vocab": "w06-probably"
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Te prometo que no lo olvidaré.\" I promise I ___ forget.",
+     "accept": [
+      "won't",
+      "will not"
+     ],
+     "vocab": "w06-promise"
+    },
+    {
+     "id": "q4",
+     "type": "dictation",
+     "audio": "I don't think it'll be expensive.",
+     "accept": [
+      "I don't think it'll be expensive.",
+      "I don't think it will be expensive"
+     ]
+    },
+    {
+     "id": "q5",
+     "type": "gap",
+     "prompt": "It's raining. Take an ___.",
+     "accept": [
+      "umbrella"
+     ],
+     "vocab": "w06-umbrella"
+    }
+   ]
+  }
+ ]
+}

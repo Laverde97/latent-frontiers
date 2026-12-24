@@ -1,0 +1,495 @@
+{
+ "id": "w25-review",
+ "kind": "review",
+ "structure": 2,
+ "title": "Week 25 check: real-world simulation",
+ "level": "C1",
+ "week": 25,
+ "minutes": 75,
+ "objectives": [
+  {
+   "en": "I can handle a demanding working day in English: a conflict, a meeting, an explanation and the unexpected.",
+   "es": "Puedo afrontar un día de trabajo exigente en inglés: un conflicto, una reunión, una explicación y lo inesperado."
+  }
+ ],
+ "prerequisites": [
+  "w25-l1",
+  "w25-l2",
+  "w25-l3",
+  "w25-l4",
+  "w25-l5"
+ ],
+ "vocabIds": [],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "Next week, choose the hardest conversation in your diary and have it in English in your head first. Then have it.",
+  "es": "La semana que viene elige la conversación más difícil de tu agenda y tenla primero en inglés en tu cabeza. Luego tenla de verdad."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "listening",
+   "title": "The day the system went down",
+   "lines": [
+    {
+     "speaker": "Manager",
+     "text": "Thank you for coming down. We've been without records since six. I need to know what's happened, what we're doing, and what I tell the press at eleven.",
+     "es": "Gracias por bajar. Llevamos sin historiales desde las seis. Necesito saber qué ha pasado, qué estamos haciendo y qué le digo a la prensa a las once.",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Doctor",
+     "text": "What's happened is that I've got a woman upstairs who's allergic to something and I don't know what it is. I told your department in August that this would happen.",
+     "es": "Lo que pasa es que tengo arriba a una mujer alérgica a algo y no sé a qué. En agosto avisé a su departamento de que esto pasaría.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Engineer",
+     "text": "You did, and we should have answered you. I wish we had. May I tell you what I can do in the next five minutes, and then you can be angry with me?",
+     "es": "Es verdad, y debimos responderle. Ojalá lo hubiéramos hecho. ¿Puedo decirle qué puedo hacer en los próximos cinco minutos y luego se enfada conmigo?",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Doctor",
+     "text": "… Go on.",
+     "es": "… Adelante.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Engineer",
+     "text": "The records are not lost. Think of a library where the books are all on the shelves, but the catalogue has burnt. I can't search. But if you give me her date of birth and the day of her last visit, I can walk to the shelf.",
+     "es": "Los historiales no se han perdido. Piense en una biblioteca con todos los libros en su sitio, pero con el catálogo quemado. No puedo buscar. Pero si me da su fecha de nacimiento y el día de su última visita, puedo ir a la estantería.",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Doctor",
+     "text": "How many can you do like that?",
+     "es": "¿Cuántos puede hacer así?",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Engineer",
+     "text": "Off the top of my head, twelve an hour. That's where my library's a bad comparison. In a library, more people would help. Here they would only stand in the same door.",
+     "es": "A ojo, doce por hora. Ahí mi biblioteca es mala comparación. En una biblioteca, más gente ayudaría. Aquí solo se quedarían atascados en la misma puerta.",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Manager",
+     "text": "So twelve an hour, and Dr Keane decides which twelve. Anything that isn't urgent is deferred. By eleven we'll have done about twenty. What do I say to the press?",
+     "es": "Entonces doce por hora, y la doctora Keane decide cuáles. Lo que no sea urgente se aplaza. A las once llevaremos unos veinte. ¿Qué digo a la prensa?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Doctor",
+     "text": "Say that nothing's been lost. If that's true.",
+     "es": "Diga que no se ha perdido nada. Si es verdad.",
+     "lang": "en-IE"
+    },
+    {
+     "speaker": "Engineer",
+     "text": "It's true. Say also that we were warned.",
+     "es": "Es verdad. Diga también que nos avisaron.",
+     "lang": "en-IN"
+    },
+    {
+     "speaker": "Manager",
+     "text": "… I beg your pardon?",
+     "es": "… ¿Cómo dice?",
+     "lang": "en-GB"
+    },
+    {
+     "speaker": "Engineer",
+     "text": "It'll come out anyway. Better that it comes from us.",
+     "es": "Se sabrá de todos modos. Mejor que venga de nosotros.",
+     "lang": "en-IN"
+    }
+   ],
+   "intro": {
+    "en": "A hospital's computers have failed. An engineer, a doctor and a manager have ten minutes. Follow the conflict, the explanation and the decision.",
+    "es": "Han fallado las computadoras de un hospital. Un ingeniero, una médica y una gestora tienen diez minutos. Sigue el conflicto, la explicación y la decisión."
+   },
+   "exercises": [
+    {
+     "id": "l1",
+     "type": "mcq",
+     "prompt": "How does the engineer defuse the doctor's anger?",
+     "options": [
+      "He agrees, then offers help.",
+      "He says August was too busy.",
+      "He asks the manager for support."
+     ],
+     "answer": 0,
+     "quote": [
+      "You did, and we should have answered you. I wish we had. May I tell you what I can do in the next five minutes, and then you can be angry with me?"
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "mcq",
+     "prompt": "What does the library analogy explain?",
+     "options": [
+      "The data are safe, but searching isn't possible.",
+      "The hospital's records are only on paper.",
+      "Doctors ought to read more about computers."
+     ],
+     "answer": 0,
+     "quote": [
+      "The records are not lost. Think of a library where the books are all on the shelves, but the catalogue has burnt. I can't search. But if you give me her date of birth and the day of her last visit, I can walk to the shelf."
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "mcq",
+     "prompt": "Where does the analogy break down?",
+     "options": [
+      "Adding people wouldn't make it faster.",
+      "The books might have been burnt as well.",
+      "A library doesn't have any doctors."
+     ],
+     "answer": 0,
+     "quote": [
+      "Off the top of my head, twelve an hour. That's where my library's a bad comparison. In a library, more people would help. Here they would only stand in the same door."
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "mcq",
+     "prompt": "Who decides the order of the records?",
+     "options": [
+      "Dr Keane",
+      "The engineer",
+      "The press"
+     ],
+     "answer": 0,
+     "quote": [
+      "So twelve an hour, and Dr Keane decides which twelve. Anything that isn't urgent is deferred. By eleven we'll have done about twenty. What do I say to the press?"
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "mcq",
+     "prompt": "Why does the engineer want to mention the warning?",
+     "options": [
+      "It will come out anyway.",
+      "He wants to blame the manager.",
+      "The doctor has asked him to."
+     ],
+     "answer": 0,
+     "quote": [
+      "It'll come out anyway. Better that it comes from us."
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "dictation",
+     "audio": "Here they would only stand in the same door.",
+     "accept": [
+      "Here they would only stand in the same door."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "The interpreter's silence",
+   "text": "Interpreters aren't supposed to be noticed. For twenty-two years Katarzyna Zeman sat in a glass booth at the back of international meetings and spoke half a second behind other people, in the first person, so that she has said \"I\" more often than most politicians and has hardly ever meant herself.\n\nShe told me about a negotiation over fishing rights. The names have been changed, she said, and so have the fish. On the third day, one of the ministers lost his temper and used a phrase from his own region about the other side's mothers. Forty people were wearing headphones. She had, as usual, about half a second.\n\n\"There were three things that I could do,\" she told me. \"I could say it. That would be faithful. I could say something softer. That's not my job; I'm not the minister of manners. Or I could tell them what had happened.\" What came through the headphones was this: \"The speaker has used an expression which is offensive in his language, and which I'm able to translate if the meeting wishes.\"\n\nThere was a silence. Nobody wished. The minister, who understood some English, listened to his own words coming back to him in that form, and went slowly red. Then he asked for a break. The agreement was signed two days later.\n\nIn the profession, opinions are divided about what she did. Some of her colleagues believe that she overstepped the mark: the interpreter is a window, and a window doesn't have views. Others teach the case as an example of perfect accuracy, since what she rendered wasn't the insult but the event. She herself is less sure than either side. \"I had half a second,\" she says. \"If I'd had a minute, I'd probably have done something worse.\"\n\nWhat stays with me is the clause at the end: \"if the meeting wishes\". She hadn't refused, and she hadn't censored him. She'd simply handed forty people a door, and let them decide whether to open it.",
+   "glossary": {
+    "booth": "cabina",
+    "headphones": "audífonos",
+    "lost his temper": "perdió los estribos",
+    "faithful": "fiel",
+    "render": "traducir, transmitir"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "Why has Katarzyna said \"I\" so often without meaning herself?",
+     "options": [
+      "Interpreters speak in the voice of the speaker.",
+      "She has always avoided talking about herself.",
+      "She used to be a politician before that."
+     ],
+     "answer": 0,
+     "quote": [
+      "Interpreters aren't supposed to be noticed. For twenty-two years Katarzyna Zeman sat in a glass booth at the back of international meetings and spoke half a second behind other people, in the first person, so that she has said \"I\" more often than most politicians and has hardly ever meant herself."
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "What was original about her solution?",
+     "options": [
+      "She described the event.",
+      "She softened the insult a little.",
+      "She pretended not to hear it."
+     ],
+     "answer": 0,
+     "quote": [
+      "\"There were three things that I could do,\" she told me. \"I could say it. That would be faithful. I could say something softer. That's not my job; I'm not the minister of manners. Or I could tell them what had happened.\" What came through the headphones was this: \"The speaker has used an expression which is offensive in his language, and which I'm able to translate if the meeting wishes.\""
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "Why did the minister turn red?",
+     "options": [
+      "He heard how his words sounded from outside.",
+      "He was angry with the interpreter's mistake.",
+      "The other side had insulted him in return."
+     ],
+     "answer": 0,
+     "quote": [
+      "There was a silence. Nobody wished. The minister, who understood some English, listened to his own words coming back to him in that form, and went slowly red. Then he asked for a break. The agreement was signed two days later."
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "What is the objection of some of her colleagues?",
+     "options": [
+      "An interpreter should have no visible role.",
+      "She ought to have asked for a longer break.",
+      "Her English wasn't accurate enough."
+     ],
+     "answer": 0,
+     "quote": [
+      "In the profession, opinions are divided about what she did. Some of her colleagues believe that she overstepped the mark: the interpreter is a window, and a window doesn't have views. Others teach the case as an example of perfect accuracy, since what she rendered wasn't the insult but the event. She herself is less sure than either side. \"I had half a second,\" she says. \"If I'd had a minute, I'd probably have done something worse.\""
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "mcq",
+     "prompt": "How does she judge her own decision?",
+     "options": [
+      "With doubt, as something done under pressure",
+      "With pride, as the best moment of her career",
+      "With regret, because the agreement failed"
+     ],
+     "answer": 0,
+     "quote": [
+      "In the profession, opinions are divided about what she did. Some of her colleagues believe that she overstepped the mark: the interpreter is a window, and a window doesn't have views. Others teach the case as an example of perfect accuracy, since what she rendered wasn't the insult but the event. She herself is less sure than either side. \"I had half a second,\" she says. \"If I'd had a minute, I'd probably have done something worse.\""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "interaction",
+   "title": "Eleven o'clock",
+   "dialogue": "d-w25-eleven-oclock",
+   "difficulty": "challenge"
+  },
+  {
+   "id": "s4",
+   "type": "writing",
+   "title": "The explanation we owe",
+   "prompt": "Write the hospital's public statement for the end of the month: 230–270 words. Explain in plain English what happened, use one short analogy and admit its limits or avoid exaggeration, say what you were told and what you failed to do, describe what will have changed by a given date and apologise without hiding behind the passive.",
+   "promptEs": "Escribe el comunicado público del hospital para final de mes: 230–270 palabras. Explica en inglés claro qué pasó, usa una analogía breve sin exagerar, di qué les advirtieron y qué no hicieron, describe qué habrá cambiado en una fecha y pide disculpas sin esconderte en la pasiva.",
+   "checks": [
+    {
+     "id": "k1",
+     "type": "minWords",
+     "n": 210,
+     "label": {
+      "en": "At least 210 words",
+      "es": "Al menos 210 palabras"
+     }
+    },
+    {
+     "id": "k2",
+     "type": "maxWords",
+     "n": 290,
+     "label": {
+      "en": "No more than 290 words",
+      "es": "No más de 290 palabras"
+     }
+    },
+    {
+     "id": "k3",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(we|I) (should have|failed to|did not|didn't)\\b"
+     ],
+     "label": {
+      "en": "Takes responsibility",
+      "es": "Asume la responsabilidad"
+     }
+    },
+    {
+     "id": "k4",
+     "type": "includesAny",
+     "patterns": [
+      "\\bwill have\\b"
+     ],
+     "label": {
+      "en": "What will be finished by a date",
+      "es": "Lo que estará terminado en una fecha"
+     }
+    },
+    {
+     "id": "k5",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(like|as if|as though|imagine|think of|just as)\\b"
+     ],
+     "label": {
+      "en": "A short analogy",
+      "es": "Una analogía breve"
+     }
+    },
+    {
+     "id": "k6",
+     "type": "includesAny",
+     "patterns": [
+      "\\b(sorry|apologise|apologize)\\b"
+     ],
+     "label": {
+      "en": "A direct apology",
+      "es": "Disculpa directa"
+     }
+    },
+    {
+     "id": "k7",
+     "type": "excludes",
+     "patterns": [
+      "\\b(mistakes were made|any inconvenience caused|regrettably|unforeseen)\\b"
+     ],
+     "label": {
+      "en": "No hiding phrases",
+      "es": "Sin frases para esconderse"
+     }
+    },
+    {
+     "id": "capI",
+     "type": "capitalI",
+     "label": {
+      "en": "The pronoun I is a capital letter",
+      "es": "El pronombre I va en mayúscula"
+     }
+    },
+    {
+     "id": "caps",
+     "type": "sentenceCase",
+     "label": {
+      "en": "Sentences start with a capital letter",
+      "es": "Las frases empiezan con mayúscula"
+     }
+    }
+   ],
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "A patient could understand every sentence.",
+      "es": "Un paciente entendería cada frase."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "The verbs show who did what.",
+      "es": "Los verbos muestran quién hizo qué."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ],
+   "model": "On 3 March, between six in the morning and four in the afternoon, our staff couldn't search patients' records. We want to tell you why, what it meant, and what we've done.\n\nNo records were lost. It was as if a library had lost its catalogue: every book was on its shelf, but nobody could look one up. Our engineers found the most urgent records one by one. Dr Keane and her colleagues decided which came first. We put off 214 appointments, and all of those patients have now been seen.\n\nOne patient couldn't tell us what she was allergic to. It took us nineteen minutes to find out. She's well, and she has allowed us to mention her. Nineteen minutes is too long.\n\nWe were warned. In August a doctor wrote to us to say that the system depended on a single machine, and that if it stopped, everything would. She was right. We didn't answer her letter. We should have acted on it, and we should at least have replied. We have apologised to her, and we apologise to you.\n\nBy 30 June we will have installed a second machine in a different building. We will have tested it twice, at night, with the first one switched off. Every ward will have a printed list of its patients' allergies, renewed each morning, because paper doesn't need a password.\n\nWe'll also publish, every three months, the warnings that our staff send us and what we've done about them. We're sorry. If you were affected and we haven't spoken to you yet, please ring us, and a person will answer."
+  },
+  {
+   "id": "s5",
+   "type": "speaking",
+   "title": "The day in three minutes",
+   "repeat": [
+    {
+     "text": "You did, and we should have answered you.",
+     "es": "Es verdad, y debimos responderle."
+    },
+    {
+     "text": "By eleven we'll have done about twenty.",
+     "es": "A las once habremos hecho unos veinte."
+    },
+    {
+     "text": "Better that it comes from us.",
+     "es": "Mejor que venga de nosotros."
+    }
+   ],
+   "challenge": {
+    "prompt": "Tell the story of a very difficult day at work, real or invented, to a colleague who's starting next week. Include a conflict and how it was defused, a decision made in a meeting, one technical idea explained with an analogy and its limit, and something unexpected. Then answer three questions with no preparation.",
+    "promptEs": "Cuenta un día muy difícil de trabajo, real o inventado, a alguien que empieza la semana que viene. Incluye un conflicto y cómo se calmó, una decisión tomada en reunión, una idea técnica con analogía y su límite, y algo inesperado. Luego responde a tres preguntas sin preparar.",
+    "seconds": [
+     150,
+     220
+    ],
+    "think": "Where were you standing when it began? Start there.",
+    "prepare": [
+     "where I was",
+     "the conflict",
+     "what defused it",
+     "analogy + limit",
+     "the decision",
+     "the surprise"
+    ],
+    "model": "I was in the car park, eating a banana, when every phone in the building rang. That's how I remember it. The system had stopped, and by the time I got upstairs, a surgeon was shouting at a boy called Dilan, who'd been with us for nine days. I wish I could say that I did something clever. What defused it was Dilan. He said, \"You're right, and I don't know the answer, and I'm going to find someone who does.\" You can't really go on shouting at that. Then we had the shortest meeting of my life, standing up, in a corridor. Our manager asked three questions: what do we know, what don't we know, and who needs to be told? We decided to go back to paper until noon, and one person, only one, was to speak to the wards, because until then they'd been getting six different versions. You'll want to know what had broken. Imagine a post office where all of the letters arrive but the addresses are written in invisible ink. Everything was there, and nobody could deliver it. It's not a perfect comparison, since you could always open a letter, and we couldn't even do that. And the unexpected part? At about eleven, the oldest nurse in the hospital came down with a trolley. She'd been printing the allergy lists every morning for fourteen years. We'd asked her to stop. Twice. It was in the minutes. So, when you start on Monday, there are two people I'd like you to meet. One's Dilan. He runs the department now. The other one retired in June, and we've kept the trolley.",
+    "followUps": [
+     "Why had you asked her to stop?",
+     "What would you do if it happened tomorrow?",
+     "What didn't you tell your family that night?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I explained a technical idea without jargon.",
+      "es": "Expliqué una idea técnica sin jerga."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I showed how the conflict was defused.",
+      "es": "Mostré cómo se calmó el conflicto."
+     }
+    },
+    {
+     "id": "c3",
+     "label": {
+      "en": "I answered three questions without preparing.",
+      "es": "Respondí a tres preguntas sin preparar."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  }
+ ]
+}

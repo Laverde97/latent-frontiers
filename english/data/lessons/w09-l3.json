@@ -1,0 +1,495 @@
+{
+ "id": "w09-l3",
+ "kind": "core",
+ "structure": 2,
+ "title": "Giving and asking for opinions",
+ "level": "B1",
+ "week": 9,
+ "minutes": 55,
+ "objectives": [
+  {
+   "en": "I can give my opinion, ask for other people's, and sound more or less certain.",
+   "es": "Puedo dar mi opinión, pedir la de otros y sonar más o menos seguro."
+  }
+ ],
+ "prerequisites": [],
+ "vocabIds": [
+  "w09-reckon",
+  "w09-point-of-view",
+  "w09-convinced",
+  "w09-overrated",
+  "w09-waste",
+  "w09-depend-on",
+  "w09-worth-it"
+ ],
+ "completion": {
+  "reviewThreshold": 0.7,
+  "rule": "All steps saved. Automatic steps below 70 % are flagged for review."
+ },
+ "review": {
+  "status": "pending-human-review",
+  "author": "AI-assisted draft for Latent Frontiers",
+  "date": "2026-12-23",
+  "checks": "schema, answer keys and references validated automatically"
+ },
+ "feedback": {
+  "en": "\"I think\" is fine. Now you also have three volumes: soft (I'd say), neutral (I think) and loud (I'm convinced).",
+  "es": "«I think» está bien. Ahora tienes además tres volúmenes: suave (I'd say), neutro (I think) y fuerte (I'm convinced)."
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "vocab",
+   "title": "Weighing things up",
+   "items": [
+    "w09-reckon",
+    "w09-point-of-view",
+    "w09-convinced",
+    "w09-overrated",
+    "w09-waste",
+    "w09-depend-on",
+    "w09-worth-it"
+   ],
+   "exercises": [
+    {
+     "id": "v1",
+     "type": "gap",
+     "prompt": "Is it a good idea? It depends ___ how much it costs.",
+     "accept": [
+      "on"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "of"
+       ],
+       "feedback": {
+        "en": "English uses depend on.",
+        "es": "En inglés es depend on."
+       }
+      }
+     ],
+     "vocab": "w09-depend-on"
+    },
+    {
+     "id": "v2",
+     "type": "mcq",
+     "prompt": "\"Two hours in the rain for a three-minute ride! It wasn't ___.\"",
+     "options": [
+      "worth it",
+      "convinced",
+      "overrated"
+     ],
+     "answer": 0,
+     "vocab": "w09-worth-it"
+    },
+    {
+     "id": "v3",
+     "type": "mcq",
+     "prompt": "\"Everybody loves that restaurant, but honestly the food is ordinary.\" The speaker thinks it's…",
+     "options": [
+      "overrated",
+      "underrated",
+      "worth it"
+     ],
+     "answer": 0,
+     "vocab": "w09-overrated"
+    },
+    {
+     "id": "v4",
+     "type": "gap",
+     "prompt": "Buying a new phone every year is a ___ of money.",
+     "accept": [
+      "waste"
+     ],
+     "vocab": "w09-waste"
+    },
+    {
+     "id": "v5",
+     "type": "mcq",
+     "prompt": "The most informal way to ask for an opinion:",
+     "options": [
+      "What do you reckon?",
+      "What is your point of view?",
+      "Are you convinced?"
+     ],
+     "answer": 0,
+     "vocab": "w09-reckon"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "reading",
+   "title": "Should shops close on Sundays?",
+   "text": "The question on our local radio this week was simple: should shops close on Sundays, as they used to?\n\nMoira, 61, is convinced they should. \"When I was young, Sunday was slow. You'd visit your aunt, you'd get bored, and being bored is good for you! Now my son works every weekend, and we never eat together.\"\n\nDev, 34, runs a small bookshop on the high street, and he sees it differently. \"Sunday is my best day. My landlord doesn't give me one day a week for free. In my view, people should choose, but I'd say staff need two days off together, whatever those days are.\"\n\nFor Aoife, a 20-year-old student, it depends on who you ask. \"I work on Sundays because lectures are Monday to Friday. No Sunday shift, no rent. I do get what Moira is saying, though. My flatmates and I have dinner together on Tuesdays instead. It's not the day that matters, is it?\"",
+   "glossary": {
+    "staff": "personal",
+    "shift": "turno",
+    "landlord": "casero, arrendador",
+    "high street": "calle comercial principal"
+   },
+   "exercises": [
+    {
+     "id": "r1",
+     "type": "mcq",
+     "prompt": "What is Moira's main argument?",
+     "options": [
+      "A shared day off helps families.",
+      "Sunday shops are too expensive.",
+      "Young people work too much."
+     ],
+     "answer": 0,
+     "quote": [
+      "Moira, 61, is convinced they should. \"When I was young, Sunday was slow. You'd visit your aunt, you'd get bored, and being bored is good for you! Now my son works every weekend, and we never eat together.\""
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "mcq",
+     "prompt": "Dev's position is best described as…",
+     "options": [
+      "open shops, but with fair rest for workers.",
+      "close all shops except bookshops.",
+      "let owners decide the staff's days without limits."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "He says staff need two days off together.",
+      "es": "Dice que el personal necesita dos días libres seguidos."
+     }
+    },
+    {
+     "id": "r3",
+     "type": "mcq",
+     "prompt": "What does Aoife's Tuesday dinner show?",
+     "options": [
+      "You can protect time together on any day.",
+      "She agrees with Moira about closing.",
+      "Students have too much free time."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"It's not the day that matters, is it?\"",
+      "es": "«It's not the day that matters, is it?»"
+     }
+    },
+    {
+     "id": "r4",
+     "type": "mcq",
+     "prompt": "\"I do get what Moira is saying, though.\" What does she do here?",
+     "options": [
+      "She accepts part of a different view.",
+      "She says she didn't hear Moira.",
+      "She asks Moira to explain it again."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "\"Do\" adds strength, and \"though\" adds a contrast.",
+      "es": "«Do» da fuerza y «though» añade un contraste."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "grammar",
+   "title": "How sure are you?",
+   "explanation": {
+    "en": "Put your opinion on a scale. Soft: I'd say, I suppose, it seems to me that. Neutral: I think, in my view. Strong: I'm convinced, there's no doubt that. To give a negative opinion, English normally makes think negative, not the second verb: I don't think it's a good idea. Ask openly: What do you think about…? How do you feel about…?",
+    "es": "Coloca tu opinión en una escala. Suave: I'd say, I suppose, it seems to me that. Neutra: I think, in my view. Fuerte: I'm convinced, there's no doubt that. Para una opinión negativa, el inglés suele negar think, no el segundo verbo: I don't think it's a good idea. Pregunta de forma abierta: What do you think about…? How do you feel about…?"
+   },
+   "table": {
+    "head": [
+     "Soft",
+     "Neutral",
+     "Strong"
+    ],
+    "rows": [
+     [
+      "I'd say it's too long.",
+      "I think it's too long.",
+      "I'm convinced it's too long."
+     ],
+     [
+      "I suppose it's useful.",
+      "In my view, it's useful.",
+      "There's no doubt it's useful."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I don't think he understood the question.",
+     "es": "Creo que no entendió la pregunta."
+    },
+    {
+     "en": "It seems to me that we're all tired.",
+     "es": "Me parece que todos estamos cansados."
+    }
+   ],
+   "watchOut": {
+    "en": "\"According to me\" is not natural. Use according to for other people: \"according to the report\". For you: \"in my opinion\".",
+    "es": "«According to me» no es natural. According to es para otros: «according to the report». Para ti: «in my opinion»."
+   },
+   "exercises": [
+    {
+     "id": "g1",
+     "type": "mcq",
+     "prompt": "The most natural sentence:",
+     "options": [
+      "I don't think it's worth the money.",
+      "I don't think it isn't worth the money.",
+      "I think not it's worth the money."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "English usually puts not with think.",
+      "es": "El inglés suele poner not con think."
+     }
+    },
+    {
+     "id": "g2",
+     "type": "gap",
+     "prompt": "___ my view, homework is useful.",
+     "accept": [
+      "In"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "For",
+        "On",
+        "According"
+       ],
+       "feedback": {
+        "en": "In my view / in my opinion.",
+        "es": "In my view / in my opinion."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "In my view, with in.",
+      "es": "In my view, con in."
+     }
+    },
+    {
+     "id": "g3",
+     "type": "mcq",
+     "prompt": "Which opinion sounds the softest?",
+     "options": [
+      "I'd say it's a bit expensive.",
+      "There's no doubt it's expensive.",
+      "I'm convinced it's expensive."
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "I'd say + a bit makes the opinion gentle.",
+      "es": "I'd say + a bit suaviza la opinión."
+     }
+    },
+    {
+     "id": "g4",
+     "type": "gap",
+     "prompt": "How do you ___ about working at weekends?",
+     "accept": [
+      "feel"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "think"
+       ],
+       "feedback": {
+        "en": "What do you think about…? but How do you feel about…?",
+        "es": "What do you think about…? pero How do you feel about…?"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "How goes with feel; what goes with think.",
+      "es": "How va con feel; what va con think."
+     }
+    },
+    {
+     "id": "g5",
+     "type": "mcq",
+     "prompt": "\"___ the newspaper, the bridge will close in May.\"",
+     "options": [
+      "According to",
+      "In opinion of",
+      "From view of"
+     ],
+     "answer": 0,
+     "explanation": {
+      "en": "According to + source.",
+      "es": "According to + fuente."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "speaking",
+   "title": "Sixty seconds on Sundays",
+   "repeat": [
+    {
+     "text": "I'd say it depends on the person.",
+     "es": "Yo diría que depende de la persona."
+    },
+    {
+     "text": "I'm not convinced that it's worth it.",
+     "es": "No estoy convencido de que valga la pena."
+    },
+    {
+     "text": "From a worker's point of view, it's quite different.",
+     "es": "Desde el punto de vista de un trabajador, es muy distinto."
+    }
+   ],
+   "challenge": {
+    "prompt": "Choose a question: Should shops close on Sundays? Are phones a waste of time? Should children have homework? Give a soft opinion, one strong opinion and another person's point of view. Finish by asking what others think.",
+    "promptEs": "Elige una pregunta: ¿deberían cerrar las tiendas los domingos?, ¿los celulares son una pérdida de tiempo?, ¿los niños deberían tener deberes? Da una opinión suave, una fuerte y el punto de vista de otra persona. Termina preguntando qué piensan los demás.",
+    "seconds": [
+     60,
+     95
+    ],
+    "think": "First picture someone who disagrees with you. Say their sentence in English, and then yours.",
+    "prepare": [
+     "soft opinion",
+     "strong opinion + reason",
+     "another point of view",
+     "question"
+    ],
+    "model": "I'd say phones aren't a waste of time by themselves. It depends on what you do with them. I'm convinced, though, that they don't belong at the dinner table. When my family leaves them in a basket, we talk for an hour; when we don't, we talk for ten minutes. From my daughter's point of view, that's unfair, because all her friends are in that phone. And I do understand that. But I don't think one hour is too much to ask. What do you reckon?",
+    "followUps": [
+     "Give the best argument against your own opinion.",
+     "Which famous place or film is overrated?",
+     "Has anyone ever changed your mind? How?"
+    ]
+   },
+   "rubric": [
+    {
+     "id": "c1",
+     "label": {
+      "en": "I showed how certain I was.",
+      "es": "Mostré qué tan seguro estaba."
+     }
+    },
+    {
+     "id": "c2",
+     "label": {
+      "en": "I gave a reason and another person's view.",
+      "es": "Di una razón y el punto de vista de otra persona."
+     }
+    },
+    {
+     "id": "fluency",
+     "label": {
+      "en": "I kept going without long pauses, and rephrased instead of stopping.",
+      "es": "Seguí hablando sin pausas largas y reformulé en vez de detenerme."
+     }
+    },
+    {
+     "id": "clarity",
+     "label": {
+      "en": "A listener who does not know me would understand every idea.",
+      "es": "Alguien que no me conoce entendería todas las ideas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "retrieval",
+   "title": "From memory",
+   "exercises": [
+    {
+     "id": "q1",
+     "type": "gap",
+     "prompt": "\"Depende del clima.\" It depends ___.",
+     "accept": [
+      "on the weather",
+      "on the climate"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "of the weather"
+       ],
+       "feedback": {
+        "en": "Depend on.",
+        "es": "Depend on."
+       }
+      }
+     ],
+     "vocab": "w09-depend-on"
+    },
+    {
+     "id": "q2",
+     "type": "gap",
+     "prompt": "\"Creo que no es verdad.\" I ___ it's true.",
+     "accept": [
+      "don't think",
+      "do not think"
+     ],
+     "explanation": {
+      "en": "In English, \"not\" usually goes with think.",
+      "es": "En inglés, la negación suele ir con think."
+     }
+    },
+    {
+     "id": "q3",
+     "type": "gap",
+     "prompt": "\"Vale la pena visitarlo.\" It's worth ___ it.",
+     "accept": [
+      "visiting",
+      "seeing"
+     ],
+     "nearMiss": [
+      {
+       "answers": [
+        "to visit",
+        "visit"
+       ],
+       "feedback": {
+        "en": "Worth + -ing.",
+        "es": "Worth + -ing."
+       }
+      }
+     ],
+     "vocab": "w09-worth-it"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "prompt": "\"I'm ___ that she's right. I have no doubts.\"",
+     "options": [
+      "convinced",
+      "convincing",
+      "reckoned"
+     ],
+     "answer": 0,
+     "vocab": "w09-convinced"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "What",
+      "do",
+      "you",
+      "think",
+      "about",
+      "the",
+      "new",
+      "law?"
+     ],
+     "accept": [
+      "What do you think about the new law?"
+     ]
+    }
+   ]
+  }
+ ]
+}

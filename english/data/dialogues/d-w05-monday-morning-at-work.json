@@ -1,0 +1,157 @@
+{
+ "id": "d-w05-monday-morning-at-work",
+ "title": "Monday morning at work",
+ "level": "A2",
+ "minutes": 4,
+ "goal": {
+  "en": "Tell her what you did and ask about her weekend.",
+  "es": "Contarle qué hiciste y preguntarle por el suyo."
+ },
+ "setting": {
+  "en": "It is Monday. Your co-worker Kate wants to know about your weekend.",
+  "es": "Es lunes. Tu compañera Kate quiere saber de tu fin de semana."
+ },
+ "roles": {
+  "bot": "Kate"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Morning! You look happy. What did you do this weekend?",
+   "es": "¡Buenas! Se te ve contento. ¿Qué hiciste el fin de semana?",
+   "options": [
+    {
+     "text": "I went to the mountains with my brother. It was amazing!",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "Fact plus feeling: a great start.",
+      "es": "Un hecho y una sensación: gran comienzo."
+     }
+    },
+    {
+     "text": "I went to the mountains.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Correct. Add who you went with or how it was.",
+      "es": "Correcto. Añade con quién fuiste o qué tal."
+     }
+    },
+    {
+     "text": "I go to the mountains with my brother.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "For last weekend use the past: went.",
+      "es": "Para el fin de semana pasado usa el pasado: went."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "Lucky you! Did you stay the night there?",
+   "es": "¡Qué suerte! ¿Pasaron la noche allí?",
+   "options": [
+    {
+     "text": "Yes, we did. We stayed in a small cabin, but we didn't sleep much.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "You add a detail that makes her ask more.",
+      "es": "Añades un detalle que invita a preguntar."
+     }
+    },
+    {
+     "text": "Yes, we did.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good short answer. One more detail helps the conversation.",
+      "es": "Buena respuesta corta. Un detalle más ayuda a la conversación."
+     }
+    },
+    {
+     "text": "Yes, we stay.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "Say \"Yes, we did\" or \"Yes, we stayed\".",
+      "es": "Di «Yes, we did» o «Yes, we stayed»."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Why not? What happened?",
+   "es": "¿Por qué no? ¿Qué pasó?",
+   "options": [
+    {
+     "text": "We heard a noise at two in the morning, so I went outside. It was a cow!",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "A mini story with a problem and an end.",
+      "es": "Una minihistoria con problema y final."
+     }
+    },
+    {
+     "text": "There was a cow.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Funny! Tell her when and what you did.",
+      "es": "¡Divertido! Cuéntale cuándo y qué hiciste."
+     }
+    },
+    {
+     "text": "Because of we heard a noise.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "Use because + sentence: \"Because we heard a noise.\"",
+      "es": "Usa because + oración: «Because we heard a noise»."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "A cow! That's a great story.",
+   "es": "¡Una vaca! Qué buena historia.",
+   "options": [
+    {
+     "text": "And you? How was your weekend?",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "You return the question. That is good conversation.",
+      "es": "Devuelves la pregunta. Eso es buena conversación."
+     }
+    },
+    {
+     "text": "Yes, very funny.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Now ask about her weekend.",
+      "es": "Ahora pregúntale por el suyo."
+     }
+    },
+    {
+     "text": "And you? What you did?",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "Use did before the person: \"What did you do?\"",
+      "es": "Pon did delante de la persona: «What did you do?»."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "It was quiet! I read a whole book on Sunday. Coffee?",
+   "es": "¡Tranquilo! El domingo me leí un libro entero. ¿Un café?",
+   "end": true
+  }
+ }
+}

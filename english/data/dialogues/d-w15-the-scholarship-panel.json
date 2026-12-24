@@ -1,0 +1,157 @@
+{
+ "id": "d-w15-the-scholarship-panel",
+ "title": "The scholarship panel",
+ "level": "B2",
+ "minutes": 4,
+ "goal": {
+  "en": "Defend your view with evidence, concede a point and keep calm under pressure.",
+  "es": "Defender tu opinión con pruebas, conceder un punto y mantener la calma bajo presión."
+ },
+ "setting": {
+  "en": "You want a scholarship to study abroad. A professor tests how you defend your ideas.",
+  "es": "Quieres una beca para estudiar en el extranjero. Una profesora pone a prueba cómo defiendes tus ideas."
+ },
+ "roles": {
+  "bot": "Professor Idowu"
+ },
+ "start": "a",
+ "nodes": {
+  "a": {
+   "say": "Your essay says that all university courses should be free. Isn't that rather naive?",
+   "es": "Tu ensayo dice que todos los estudios universitarios deberían ser gratuitos. ¿No es bastante ingenuo?",
+   "options": [
+    {
+     "text": "I can see why it sounds that way. My claim is narrower, though: free for students from low-income families.",
+     "next": "b",
+     "fit": "good",
+     "feedback": {
+      "en": "You accept the reaction and define your claim.",
+      "es": "Aceptas la reacción y defines tu afirmación."
+     }
+    },
+    {
+     "text": "I don't think it's naive.",
+     "next": "b",
+     "fit": "ok",
+     "feedback": {
+      "en": "Calm. Now show why.",
+      "es": "Tranquilo. Ahora muestra por qué."
+     }
+    },
+    {
+     "text": "No, it's not true, you're wrong.",
+     "next": "b",
+     "fit": "off",
+     "feedback": {
+      "en": "It attacks and gives no argument. Restate your claim instead.",
+      "es": "Ataca y no da argumentos. Mejor reformula tu afirmación."
+     }
+    }
+   ]
+  },
+  "b": {
+   "say": "And what evidence do you have that price is the real barrier?",
+   "es": "¿Y qué pruebas tienes de que el precio sea la verdadera barrera?",
+   "options": [
+    {
+     "text": "In my region, applications tended to rise after fees were cut, although other factors may have played a part.",
+     "next": "c",
+     "fit": "good",
+     "feedback": {
+      "en": "Evidence with an honest limit.",
+      "es": "Prueba con un límite honesto."
+     }
+    },
+    {
+     "text": "There are studies about it.",
+     "next": "c",
+     "fit": "ok",
+     "feedback": {
+      "en": "Which studies? One concrete example is stronger.",
+      "es": "¿Qué estudios? Un ejemplo concreto pesa más."
+     }
+    },
+    {
+     "text": "Everybody knows that.",
+     "next": "c",
+     "fit": "off",
+     "feedback": {
+      "en": "\"Everybody knows\" isn't evidence.",
+      "es": "«Everybody knows» no es una prueba."
+     }
+    }
+   ]
+  },
+  "c": {
+   "say": "Other factors. Such as?",
+   "es": "Otros factores. ¿Como cuáles?",
+   "options": [
+    {
+     "text": "Transport, for one. Despite lower fees, students from villages still couldn't get to class. I'd concede that money isn't the whole story.",
+     "next": "d",
+     "fit": "good",
+     "feedback": {
+      "en": "A concession that makes you more credible.",
+      "es": "Una concesión que te da más credibilidad."
+     }
+    },
+    {
+     "text": "Transport, perhaps.",
+     "next": "d",
+     "fit": "ok",
+     "feedback": {
+      "en": "Good idea. Develop it in one sentence.",
+      "es": "Buena idea. Desarróllala en una frase."
+     }
+    },
+    {
+     "text": "Despite of the transport is a problem.",
+     "next": "d",
+     "fit": "off",
+     "feedback": {
+      "en": "Despite + noun, no \"of\": \"Despite transport problems…\"",
+      "es": "Despite + sustantivo, sin «of»: «Despite transport problems…»."
+     }
+    }
+   ]
+  },
+  "d": {
+   "say": "So if you had one million pounds, fees or buses?",
+   "es": "Entonces, si tuvieras un millón de libras, ¿matrículas o autobuses?",
+   "options": [
+    {
+     "text": "Buses first, provided that they ran in the evening. Then I'd measure what changed before spending the rest.",
+     "next": "e",
+     "fit": "good",
+     "feedback": {
+      "en": "Decision, condition and a plan to check it.",
+      "es": "Decisión, condición y un plan para comprobarlo."
+     }
+    },
+    {
+     "text": "Probably buses.",
+     "next": "e",
+     "fit": "ok",
+     "feedback": {
+      "en": "Clear choice. Give the condition or the reason.",
+      "es": "Elección clara. Da la condición o la razón."
+     }
+    },
+    {
+     "text": "It depends.",
+     "next": "e",
+     "fit": "off",
+     "feedback": {
+      "en": "It does, but on what? Finish the sentence.",
+      "es": "Sí, pero ¿de qué? Termina la frase."
+     }
+    }
+   ]
+  },
+  "e": {
+   "say": "Good. Thank you. The panel will write to you by Friday, whatever it decides.",
+   "es": "Bien. Gracias. El comité le escribirá antes del viernes, decida lo que decida.",
+   "end": true
+  }
+ }
+}
